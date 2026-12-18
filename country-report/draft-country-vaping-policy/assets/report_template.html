@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -465,11 +466,10 @@ a:hover { color: #1d4ed8; }
 .sec-deck { position: relative; }
 .sec-page {
   display: none;
-  animation: pageFadeIn 0.2s ease-out;
 }
 .sec-page.active { display: block; }
 @keyframes pageFadeIn {
-  from { opacity: 0; transform: translateY(3px); }
+  from { opacity: 0.9; transform: translateY(3px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
@@ -836,6 +836,120 @@ details.drawer[open] .s-arrow { transform: rotate(180deg); color: var(--navy); }
   .main-content { max-width: 100%; padding: 0; }
 }
 
+
+/* 正文、结构化组件和图表共用样稿色板。 */
+button, input, svg text { font-family: inherit; }
+.main-content, .report-section, .ib-row > :last-child { min-width: 0; }
+.report-section, .hero-banner { overflow-wrap: anywhere; }
+.report-section { font-size: .93rem; line-height: 1.75; color: var(--ink-2); }
+.report-section :is(h3, h4) { line-height: 1.48; }
+.report-section h3 {
+  color: var(--navy-dark);
+  font-size: 1.04rem;
+  margin: 22px 0 10px;
+  border-left: 3px solid var(--navy);
+  padding-left: 10px;
+}
+.report-section > p, .sec-page > p { margin: 10px 0; }
+.report-section :is(p, li, td, .ib-row, .enc-v) strong { color: var(--navy); }
+.report-section :is(.ib-row, .enc-v, .tl-ds, .mini-card li, .mini-card p, .need-cell p, td) {
+  font-size: .9rem;
+  line-height: 1.68;
+}
+.report-section :is(.kpi-label, .enc-k, .kpi-foot, .chart-sub, .sc-box .k) { font-size: .8rem; }
+.report-section :is(.tl-ds, .kpi-label, .kpi-foot, .chart-foot, .chart-sub) { color: #52637b; }
+.sref-group, .kpi-foot, .tl-top { flex-wrap: wrap; }
+.sref-group { max-width: 100%; vertical-align: text-top; }
+.local-ref { font-size: .78rem; color: var(--muted); }
+.tone-emerald { --accent: var(--emerald); --tint: var(--emerald-soft); }
+.tone-amber { --accent: var(--amber); --tint: var(--amber-soft); }
+.tone-crimson { --accent: var(--crimson); --tint: var(--crimson-soft); }
+.tone-violet { --accent: var(--violet); --tint: var(--violet-soft); }
+.tone-teal { --accent: var(--teal); --tint: var(--teal-soft); }
+.tone-navy { --accent: var(--navy); --tint: var(--navy-soft); }
+.visual-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+  gap: 14px;
+}
+.visual-group > * { min-width: 0; }
+.visual-group .kpi-card, .visual-group .mini-card {
+  border-top: 3px solid var(--accent);
+  background: linear-gradient(180deg, var(--tint), white 76px);
+}
+.visual-group .kpi-num, .visual-group .mini-card h4 { color: var(--accent); }
+.visual-group .kpi-num { font-size: 1.42rem; letter-spacing: -.02em; }
+.visual-group .kpi-tags { font-size: .88rem; line-height: 1.65; }
+.visual-group .kpi-foot { margin-top: auto; gap: 5px; }
+.visual-group .tl-card { border-left-color: var(--accent); }
+.visual-group .tl-dt { color: var(--accent); }
+.section-blocks > * + * { margin-top: 16px; }
+.section-blocks .drawer { margin-top: 10px; }
+.section-blocks .drawer-body > :last-child { margin-bottom: 0; }
+.report-section :is(.mini-card, .enc-panel, .kpi-card, .tl-card, .need-row) { break-inside: avoid; }
+.report-section .table-wrap thead th { background: var(--navy-soft); color: var(--navy-dark); }
+.report-section .table-wrap tbody tr:nth-child(even) { background: #f8fafc; }
+.report-section .table-wrap tbody tr:hover { background: #edf5ff; }
+.report-section .table-wrap table { min-width: 480px; }
+.chart-box .bar-chart { max-width: 520px; margin: 10px auto; color: var(--ink-2); }
+.bar-chart text { fill: currentColor; font-variant-numeric: tabular-nums; }
+.bar-chart .bar-value { fill: var(--accent); font-weight: 700; }
+.bar-chart .track { fill: var(--line); }
+.bar-chart .bar { fill: var(--accent); }
+@media screen and (max-width: 640px) {
+  .hero-banner { padding: 20px 17px; }
+  .hero-banner h1 { font-size: 1.38rem; }
+  .sec-head h2 { font-size: 1.15rem; }
+  .ib-row { display: block; }
+  .ib-tag { margin-right: 6px; }
+  .insight-bar { padding: 12px; }
+  .search-input { max-width: 100%; min-width: 0; width: 100%; }
+  .badge { white-space: normal; }
+}
+@media print {
+  .report-section { box-shadow: none; }
+  .section-blocks .drawer > .drawer-body { display: block; }
+}
+
+.analysis-entry + .analysis-entry { border-top: 1px solid var(--line); padding-top: 14px; }
+.analysis-entry dl { display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: 8px 12px; }
+.analysis-entry dt { font-weight: 700; color: var(--navy); }
+.analysis-entry dd { margin: 0; }
+@media screen and (max-width: 540px) {
+  .analysis-entry dl { grid-template-columns: 1fr; gap: 4px; }
+  .analysis-entry dd { margin-bottom: 6px; }
+}
+
+/* 每章图集不参与子页切换。奇数先排三幅，其余成对。 */
+.chapter-figures {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+.chapter-figures > .chart-box {
+  grid-column: span 3;
+  margin: 0;
+  min-width: 0;
+  padding: clamp(10px, 1.1vw, 18px);
+  overflow-wrap: anywhere;
+  break-inside: avoid;
+}
+.chapter-figures:has(> :last-child:nth-child(odd)) > :nth-child(-n+3) {
+  grid-column: span 2;
+}
+.chapter-figures > .chart-box:only-child { grid-column: 1 / -1; }
+.chapter-figures :is(svg, img) { display: block; width: 100%; height: auto; }
+.chapter-figures [data-chart] > svg { max-width: 560px; margin: 12px auto; }
+.chapter-figures details { overflow-x: auto; }
+.chapter-figures details td { padding: 7px 5px; }
+.chapter-figures .chart-title { line-height: 1.5; margin-bottom: 8px; }
+.chapter-figures .chart-foot { font-size: .82rem; line-height: 1.6; }
+.chapter-figures details { margin-top: 8px; font-size: .82rem; }
+.chapter-figures summary { cursor: pointer; color: var(--navy); }
+@media screen and (max-width: 760px) {
+  .chapter-figures { display: flex; flex-direction: column; }
+}
 </style>
 </head>
 
@@ -849,10 +963,10 @@ details.drawer[open] .s-arrow { transform: rotate(180deg); color: var(--navy); }
   <a href="#timeline">02 监管时间表</a>
   <a href="#inventory">03 国家政策版图</a>
   <a href="#structure">04 合规产品结构</a>
-  <a href="#duty">05 税收与税标监管</a>
+  <a href="#duty">05 税收与流通监管</a>
   <a href="#features">06 外观、风味与营销</a>
   <a href="#execution">07 执行效果与执法</a>
-  <a href="#outlook">08 跨法耦合与趋势</a>
+  <a href="#outlook">08 政策联动与趋势</a>
   <a href="#needs">09 政策驱动产品需求</a>
   <a href="#dossiers">10 政策议题索引</a>
   <a href="#important-laws">重点法规独立档案</a>
@@ -883,26 +997,20 @@ details.drawer[open] .s-arrow { transform: rotate(180deg); color: var(--navy); }
     <div class="nav-group-label">专项机制穿透</div>
     <ul class="toc-list">
       <li><a class="toc-link" href="#structure"><span class="toc-num">04</span><span>合规产品结构</span></a></li>
-      <li><a class="toc-link" href="#duty"><span class="toc-num">05</span><span>税收与税标监管</span></a></li>
+      <li><a class="toc-link" href="#duty"><span class="toc-num">05</span><span>税收与流通监管</span></a></li>
       <li><a class="toc-link" href="#features"><span class="toc-num">06</span><span>外观、风味与营销</span></a></li>
       <li><a class="toc-link" href="#execution"><span class="toc-num">07</span><span>执行效果与执法</span></a></li>
     </ul>
 
     <div class="nav-group-label">研判、需求与底账</div>
     <ul class="toc-list">
-      <li><a class="toc-link" href="#outlook"><span class="toc-num">08</span><span>跨法耦合与趋势</span></a></li>
+      <li><a class="toc-link" href="#outlook"><span class="toc-num">08</span><span>政策联动与趋势</span></a></li>
       <li><a class="toc-link" href="#needs"><span class="toc-num">09</span><span>政策驱动产品需求</span></a></li>
       <li><a class="toc-link" href="#dossiers"><span class="toc-num">10</span><span>政策议题索引</span></a></li>
       <li><a class="toc-link" href="#important-laws"><span class="toc-num">档案</span><span>重点法规独立档案</span></a></li>
       <li><a class="toc-link" href="#sources"><span class="toc-num">11</span><span>来源与研究边界</span></a></li>
     </ul>
 
-    <div class="sidebar-legend">
-      <div><span class="dot" style="background:#10b981;"></span><strong>已生效</strong>：四要素与从量税现行红线</div>
-      <div><span class="dot" style="background:#f43f5e;"></span><strong>法定死线</strong>：2027 上半年三道硬关口</div>
-      <div><span class="dot" style="background:#f59e0b;"></span><strong>文本冲突</strong>：上位强制法优先排产</div>
-      <div><span class="dot" style="background:#8b5cf6;"></span><strong>北爱分轨</strong>：《温莎框架》欧盟规则</div>
-    </div>
   </aside>
 
   <main class="main-content">
@@ -917,662 +1025,224 @@ details.drawer[open] .s-arrow { transform: rotate(180deg); color: var(--navy); }
         <span class="hero-chip"><strong>证据底座：</strong>{{EVIDENCE_BASE}}</span>
       </div>
     </header>
-<!-- ═══ 章体骨架示例（2026-12-17，problems.md P26）═══
-以下 13 个 section 是照抄样稿结构的「骨架」：组件嵌套、类名、分页与筛选脚本挂点均已就位。
-成稿时保留全部结构，只把【】占位换成本国事实内容；示例数字一律替换，不得照抄进报告。
-通用章体（每章必有）：sec-head（sec-kicker＋badge＋结论式 h2）→ insight-bar（ib-row 两行）
-→ sec-pager＋sec-deck（sec-page ≥2，页 tab 点名本页内容）。逐章下限见 references/chapters.md。
-sref 写法：<span class="sref-group"><a class="sref" href="底账URL" target="_blank" rel="noopener" title="S编号｜标题">S01</a></span> -->
+
 <section class="report-section" id="summary">
   <div class="sec-head">
     <div class="sec-meta">
       <div class="sec-kicker"><span class="sec-num">01</span> 核心结论</div>
-      <span class="badge b-navy">【一句格局判断，如：五重闭环锁死 · 效率决胜】</span>
     </div>
-    <h2>01｜核心结论：【结论式长标题——给判断，不是栏目名复述】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【一两句战略级论断：合法地位走向＋被掐断的旧模式，句尾挂 sref】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【一两句死线前必须完成的动作，按业务影响排序】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
-  <div class="sec-pager" data-deck="summary-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('summary-deck', 0)">1 · 核心红线指标</button><button class="pager-tab" onclick="goSecPage('summary-deck', 1)">2 · 准入监管闸门</button><button class="pager-tab" onclick="goSecPage('summary-deck', 2)">3 · 决策辨析速览</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 3 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('summary-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('summary-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="summary-deck">
-    <div class="sec-page active"><div class="kpi-grid">
-      <!-- KPI 卡 ≥4，四色各一：emerald 物理门槛／amber 税／crimson 死线／violet 执法实证 -->
-      <div class="kpi-card emerald">
-        <div class="kpi-label">【物理与复用硬门槛（已生效）】</div>
-        <div class="kpi-num">【核心数值，如 2ml · 10ml · 20mg】</div>
-        <div class="kpi-tags"><span>• 【要点一】</span><span>• 【要点二】</span></div>
-        <div class="kpi-foot"><span>【一句适用范围】</span><span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S01</a></span></div>
-      </div>
-      <div class="kpi-card amber">
-        <div class="kpi-label">【从量税与 VAT】</div>
-        <div class="kpi-num">【税额/费率】</div>
-        <div class="kpi-tags"><span>• 【要点】</span></div>
-        <div class="kpi-foot"><span>【口径】</span><span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S02</a></span></div>
-      </div>
-      <div class="kpi-card crimson">
-        <div class="kpi-label">【法定刚性死线】</div>
-        <div class="kpi-num">【日期序列】</div>
-        <div class="kpi-tags"><span>• 【各死线内容】</span></div>
-        <div class="kpi-foot"><span>【上位法依据】</span><span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S03</a></span></div>
-      </div>
-      <div class="kpi-card violet">
-        <div class="kpi-label">【执法与市场实证】</div>
-        <div class="kpi-num">【关键实证数字】</div>
-        <div class="kpi-tags"><span>• 【结构变化】</span></div>
-        <div class="kpi-foot"><span>【来源口径】</span><span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S04</a></span></div>
-      </div>
-    </div></div>
-    <div class="sec-page"><div class="pillar-grid">
-      <!-- 闸门柱 ≥4：每柱＝编号标题＋badge＋h4＋mini-chip 要点＋pillar-law 引文 -->
-      <div class="pillar-box">
-        <div class="pillar-top"><span>01 【闸门名，如 硬件寿命锁】</span><span class="badge b-ok">已生效</span></div>
-        <h4>【一句话硬条件】</h4>
-        <div class="chip-list"><span class="mini-chip">【条件一】</span><span class="mini-chip">【条件二】</span><span class="mini-chip">【条件三】</span></div>
-        <div class="pillar-law">【法源简称】<span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S05</a></span></div>
-      </div>
-      <div class="pillar-box">
-        <div class="pillar-top"><span>02 【闸门名，如 容量与通报】</span><span class="badge b-ok">已生效</span></div>
-        <h4>【一句话硬条件】</h4>
-        <div class="chip-list"><span class="mini-chip">【条件一】</span><span class="mini-chip">【条件二】</span></div>
-        <div class="pillar-law">【法源简称】<span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S06</a></span></div>
-      </div>
-      <div class="pillar-box">
-        <div class="pillar-top"><span>03 【闸门名，如 财税与溯源】</span><span class="badge b-dead">【死线】</span></div>
-        <h4>【一句话硬条件】</h4>
-        <div class="chip-list"><span class="mini-chip">【条件一】</span><span class="mini-chip">【条件二】</span></div>
-        <div class="pillar-law">【法源简称】<span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S07</a></span></div>
-      </div>
-      <div class="pillar-box">
-        <div class="pillar-top"><span>04 【闸门名，如 触达与外观】</span><span class="badge b-pend">分步激活</span></div>
-        <h4>【一句话硬条件】</h4>
-        <div class="chip-list"><span class="mini-chip">【条件一】</span><span class="mini-chip">【条件二】</span></div>
-        <div class="pillar-law">【法源简称】<span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S08</a></span></div>
-      </div>
-      <!-- …按本国闸门数继续复制 pillar-box（样稿 5 柱）… -->
-    </div></div>
-    <div class="sec-page"><div class="table-wrap">
-      <table>
-        <thead><tr><th style="width:18%;">辨析维度</th><th style="width:26%;">常见误判</th><th style="width:32%;">成文法精确边界</th><th style="width:24%;">商业实质影响</th></tr></thead>
-        <tbody>
-          <tr><td class="b">【维度】</td><td>【误判】</td><td>【精确边界＋sref】</td><td>【影响】</td></tr>
-        </tbody>
-      </table>
-    </div></div>
-  </div>
+  <div class="chapter-figures">【本章图集】</div>
+
+  【本章正文】
 </section>
+
 <section class="report-section" id="industry-baseline">
   <div class="sec-head">
     <div class="sec-meta">
       <div class="sec-kicker"><span class="sec-num">基线</span> 行业与市场基线</div>
-      <span class="badge b-teal">【规模与格局一句】</span>
     </div>
-    <h2>行业与市场基线｜【结论式长标题：规模＋结构＋最大增长点】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【表面数字 vs 真实结构，带 sref】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【该抢什么】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
-  <div class="sec-pager" data-deck="baseline-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('baseline-deck', 0)">1 · 人群与结构图</button><button class="pager-tab" onclick="goSecPage('baseline-deck', 1)">2 · 核心基线约束表</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 2 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('baseline-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('baseline-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="baseline-deck">
-    <div class="sec-page active"><div class="grid-2">
-      <!-- chart-box ≥2：图题＝带数字的结论＋期间；chart-sub 写期间与样本；chart-foot 写读图要点＋sref -->
-      <div class="chart-box" style="margin:0;">
-        <div class="chart-top">
-          <div><h4 class="chart-title">图 B1｜【带数字结论的图题】</h4><p class="chart-sub">【期间与样本口径，如 2024→2026，n=…】</p></div>
-          <span class="badge b-navy">【一句要点】</span>
-        </div>
-        <div class="svg-wrap">
-          <svg viewBox="0 0 540 250" role="img" aria-label="【图描述】">
-            <!-- 手打内联 SVG：网格线＋数据图形＋数值标签；颜色用模板 CSS 变量；数据逐点回指 facts -->
-            <line x1="46" y1="204" x2="520" y2="204" stroke="#94a3b8" stroke-width="1.3"/>
-            <rect x="80" y="80" width="40" height="124" fill="var(--navy)"/>
-            <text x="100" y="72" text-anchor="middle" font-size="12" fill="var(--ink)">【数值】</text>
-          </svg>
-        </div>
-        <div class="chart-foot">【读图要点一句】<span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S06</a></span></div>
-      </div>
-      <div class="chart-box" style="margin:0;">
-        <div class="chart-top">
-          <div><h4 class="chart-title">图 B2｜【带数字结论的图题】</h4><p class="chart-sub">【期间与口径】</p></div>
-        </div>
-        <div class="svg-wrap"><svg viewBox="0 0 540 250" role="img" aria-label="【图描述】"><!-- 【数据图形】 --></svg></div>
-        <div class="chart-foot">【读图要点】<span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S07</a></span></div>
-      </div>
-    </div></div>
-    <div class="sec-page"><div class="table-wrap">
-      <table>
-        <thead><tr><th>核心指标</th><th>数值与期间</th><th>口径与来源</th><th>对产品的含义</th></tr></thead>
-        <tbody><tr><td class="b">【指标】</td><td>【数值】</td><td>【口径＋sref】</td><td>【含义】</td></tr></tbody>
-      </table>
-    </div></div>
-  </div>
+  <div class="chapter-figures">【本章图集】</div>
+
+  【本章正文】
 </section>
+
 <section class="report-section" id="timeline">
   <div class="sec-head">
     <div class="sec-meta">
       <div class="sec-kicker"><span class="sec-num">02</span> 监管时间表</div>
-      <span class="badge b-dead">【死线密度一句】</span>
     </div>
-    <h2>02｜监管时间表：【结论式长标题：最紧迫窗口＋倒排要求】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【最紧迫风险在哪个窗口，带 sref】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【按月倒排动作】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
-  <div class="sec-pager" data-deck="timeline-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('timeline-deck', 0)">1 · 双泳道法定里程碑图</button><button class="pager-tab" onclick="goSecPage('timeline-deck', 1)">2 · 关键死线排产行动卡</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 2 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('timeline-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('timeline-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="timeline-deck">
-    <div class="sec-page active"><div class="chart-box">
-      <div class="chart-top">
-        <div><h4 class="chart-title">【带数字结论的时间轴图题】</h4><p class="chart-sub">实线＝法定死线/已生效 · 虚线＝征求意见/待出细则 · 绿色标记＝当前截点</p></div>
-      </div>
-      <div class="svg-wrap">
-        <!-- 双泳道时间轴（必配）：viewBox 宽 ≥1000；上泳道法定节点、下泳道待出细则；分区色块＋图例 -->
-        <svg width="100%" viewBox="0 0 1100 248" role="img" aria-label="监管时间轴">
-          <rect x="0" y="20" width="360" height="90" fill="var(--emerald-soft)" rx="8"/>
-          <text x="16" y="44" font-size="13" fill="var(--emerald)">【已生效分区】</text>
-          <line x1="40" y1="150" x2="1060" y2="150" stroke="var(--navy)" stroke-width="2"/>
-          <circle cx="200" cy="150" r="7" fill="var(--crimson)"/>
-          <text x="200" y="136" text-anchor="middle" font-size="12" fill="var(--ink)">【日期＋事件】</text>
-          <line x1="40" y1="210" x2="1060" y2="210" stroke="var(--violet)" stroke-width="2" stroke-dasharray="6,4"/>
-          <circle cx="700" cy="210" r="7" fill="var(--violet)"/>
-          <text x="700" y="196" text-anchor="middle" font-size="12" fill="var(--ink)">【待出细则窗口】</text>
-        </svg>
-      </div>
-      <div class="chart-foot">【读图要点】<span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S08</a></span></div>
-    </div></div>
-    <div class="sec-page"><div class="tl-grid">
-      <!-- tl-card ≥5：状态类 ok（默认）/dead/warn/pend；每卡日期＋badge＋标题＋说明带 sref -->
-      <div class="tl-card dead">
-        <div class="tl-top"><span class="tl-dt">【日期】</span><span class="badge b-dead">法定硬死线</span></div>
-        <div class="tl-tt">【事件标题】</div>
-        <div class="tl-ds">【说明＋sref】</div>
-      </div>
-      <div class="tl-card">
-        <div class="tl-top"><span class="tl-dt">【日期】</span><span class="badge b-ok">已生效</span></div>
-        <div class="tl-tt">【已生效节点标题】</div>
-        <div class="tl-ds">【说明＋sref】</div>
-      </div>
-      <div class="tl-card warn">
-        <div class="tl-top"><span class="tl-dt">【日期】</span><span class="badge b-warn">过渡/文本冲突</span></div>
-        <div class="tl-tt">【冲突或过渡节点标题】</div>
-        <div class="tl-ds">【上位法优先说明＋sref】</div>
-      </div>
-      <div class="tl-card dead">
-        <div class="tl-top"><span class="tl-dt">【日期】</span><span class="badge b-dead">法定硬死线</span></div>
-        <div class="tl-tt">【死线节点标题】</div>
-        <div class="tl-ds">【说明＋sref】</div>
-      </div>
-      <div class="tl-card pend" style="grid-column: 1 / -1;">
-        <div class="tl-top"><span class="tl-dt">【待出细则预期窗口】</span><span class="badge b-pend">待发布配套实施细则</span></div>
-        <div class="tl-tt">【拟议内容】</div>
-        <div class="tl-ds">【咨询进度＋sref】</div>
-      </div>
-      <!-- …按本国节点数继续复制 tl-card（样稿 7 卡）… -->
-    </div></div>
-  </div>
+  <div class="chapter-figures">【本章图集】</div>
+
+  【本章正文】
 </section>
+
 <section class="report-section" id="inventory">
   <div class="sec-head">
     <div class="sec-meta">
       <div class="sec-kicker"><span class="sec-num">03</span> 国家政策版图</div>
-      <span class="badge b-navy">【辖区格局＋规则数】</span>
     </div>
-    <h2>03｜国家政策版图：【结论式长标题：谁统一管、谁各自把关】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【统一层与地方差异的关键判断，带 sref】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【准入动作】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
+  <div class="chapter-figures">【本章图集】</div>
   <div class="filter-bar">
     <button class="filter-btn active" data-inv-filter onclick="filterInventory('all', this)">全部</button>
-    <button class="filter-btn" data-inv-filter onclick="filterInventory('enacted', this)">现行已生效</button>
-    <button class="filter-btn" data-inv-filter onclick="filterInventory('transition', this)">过渡/死线</button>
-    <button class="filter-btn" data-inv-filter onclick="filterInventory('pending', this)">待出细则</button>
-    <input type="search" class="search-input" id="inv-search" placeholder="快速检索（如 税标 / 北爱）..." oninput="searchInventory()">
+    <input type="search" class="search-input" id="inv-search" placeholder="检索本章" oninput="searchInventory()">
   </div>
-  <div class="sec-pager" data-deck="inventory-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('inventory-deck', 0)">1 · 辖区对比</button><button class="pager-tab" onclick="goSecPage('inventory-deck', 1)">2 · 政策矩阵（上）</button><button class="pager-tab" onclick="goSecPage('inventory-deck', 2)">3 · 政策矩阵（下）</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 3 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('inventory-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('inventory-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="inventory-deck">
-    <div class="sec-page active"><div class="table-wrap">
-      <table>
-        <thead><tr><th>辖区</th><th>人口占比</th><th>通报/登记门户</th><th>登记进度</th><th>罚则</th><th>露出上限</th></tr></thead>
-        <tbody><tr><td class="b">【辖区】</td><td>【占比】</td><td>【门户＋sref】</td><td>【进度】</td><td>【罚则】</td><td>【上限】</td></tr></tbody>
-      </table>
-    </div></div>
-    <!-- 矩阵页必须带 inv-table-page 类＋inv-filter-table 表＋行 data-cat（筛选脚本挂点） -->
-    <div class="sec-page inv-table-page"><div class="table-wrap"><table class="inv-filter-table"><thead>
-      <tr><th style="width:7%;">编号</th><th style="width:20%;">政策议题</th><th style="width:16%;">当前状态</th><th style="width:37%;">核心规则精要</th><th style="width:20%;">节点与辖区要点</th></tr>
-    </thead><tbody>
-      <tr data-cat="enacted"><td class="b">【编号】</td><td class="b">【议题】</td><td><span class="badge b-ok">已生效</span></td><td>【规则精要＋sref】</td><td>【节点】</td></tr>
-      <tr data-cat="pending"><td class="b">【编号】</td><td class="b">【议题】</td><td><span class="badge b-pend">待出细则</span></td><td>【规则精要＋sref】</td><td>【节点】</td></tr>
-    </tbody></table></div></div>
-    <div class="sec-page inv-table-page"><div class="table-wrap"><table class="inv-filter-table"><thead>
-      <tr><th style="width:7%;">编号</th><th style="width:20%;">政策议题</th><th style="width:16%;">当前状态</th><th style="width:37%;">核心规则精要</th><th style="width:20%;">节点与辖区要点</th></tr>
-    </thead><tbody>
-      <tr data-cat="transition"><td class="b">【编号】</td><td class="b">【议题】</td><td><span class="badge b-dead">【死线】</span></td><td>【规则精要＋sref】</td><td>【节点】</td></tr>
-    </tbody></table></div></div>
-  </div>
+  【本章正文】
 </section>
+
 <section class="report-section" id="structure">
   <div class="sec-head">
     <div class="sec-meta">
       <div class="sec-kicker"><span class="sec-num">04</span> 合规产品结构</div>
-      <span class="badge b-ok">【形态红线一句】</span>
     </div>
-    <h2>04｜合规产品结构：【结论式长标题：什么形态合法、什么被清退】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【合法/清退分水岭，带 sref】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【研发与合规动作】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
-  <div class="sec-pager" data-deck="structure-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('structure-deck', 0)">1 · 门槛卡与深度校核</button><button class="pager-tab" onclick="goSecPage('structure-deck', 1)">2 · 原型消融矩阵</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 2 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('structure-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('structure-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="structure-deck">
-    <div class="sec-page active">
-      <div class="grid-3">
-        <!-- mini-card ≥3：h4＋badge＋p -->
-        <div class="mini-card"><h4>【门槛一，如 容量上限】 <span class="badge b-ok">已生效</span></h4><p>【数值与边界＋sref】</p></div>
-        <div class="mini-card"><h4>【门槛二，如 复用四条件】</h4><p>【条件清单＋sref】</p></div>
-        <div class="mini-card"><h4>【门槛三，如 变体分水岭】</h4><p>【合法/违法分界＋sref】</p></div>
-      </div>
-      <details class="drawer">
-        <summary><div class="s-left"><span class="badge b-navy">深度校核</span><span>【校核主题，如 监管免责声明与机型审计】</span></div><span class="s-arrow">▼</span></summary>
-        <div class="drawer-body"><p>【校核细节＋sref】</p></div>
-      </details>
-    </div>
-    <div class="sec-page">
-      <!-- 消融表：id=ablation-table 是 switchAblation 脚本挂点；行 data-<stage>-pct/tag/cls 三时点切换 -->
-      <div class="filter-bar">
-        <button class="filter-btn active" onclick="switchAblation('now', this)">当前截点</button>
-        <button class="filter-btn" onclick="switchAblation('t1', this)">【时点一情景】</button>
-        <button class="filter-btn" onclick="switchAblation('t2', this)">【时点二情景】</button>
-      </div>
-      <div class="table-wrap">
-        <table id="ablation-table">
-          <thead><tr><th>对照原型（每次只变 1 个条件）</th><th>唯一变动变量</th><th>命中法源</th><th>禁售人口暴露</th><th>辖区判定</th></tr></thead>
-          <tbody>
-            <tr data-now-pct="100.0%" data-now-tag="全境禁售" data-now-cls="b-dead" data-t1-pct="100.0%" data-t1-tag="全境禁售" data-t1-cls="b-dead" data-t2-pct="100.0%" data-t2-tag="全境禁售" data-t2-cls="b-dead">
-              <td class="b">【原型01｜形态】</td><td>【变动变量】</td><td>【法源＋sref】</td><td class="num ab-pct">100.0%</td><td><span class="badge b-dead ab-tag">全境禁售</span></td>
-            </tr>
-            <tr data-now-pct="0.0%" data-now-tag="现行可售" data-now-cls="b-ok" data-t1-pct="0.0%" data-t1-tag="现行可售" data-t1-cls="b-ok" data-t2-pct="100.0%" data-t2-tag="细则落地后受限" data-t2-cls="b-pend">
-              <td class="b">【原型02｜形态】</td><td>【变动变量】</td><td>【法源＋sref】</td><td class="num ab-pct">0.0%</td><td><span class="badge b-ok ab-tag">现行可售</span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
+  <div class="chapter-figures">【本章图集】</div>
+
+  【本章正文】
 </section>
+
 <section class="report-section" id="duty">
   <div class="sec-head">
     <div class="sec-meta">
-      <div class="sec-kicker"><span class="sec-num">05</span> 税收与税标监管</div>
-      <span class="badge b-navy">【税负一句】</span>
+      <div class="sec-kicker"><span class="sec-num">05</span> 税收与流通监管</div>
     </div>
-    <h2>05｜税收与税标监管：【结论式长标题：税额＋价格结构变化】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【哪种规格性价比胜出，带 sref】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【定价与产线动作】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
-  <div class="sec-pager" data-deck="duty-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('duty-deck', 0)">1 · 税额与处罚阶梯</button><button class="pager-tab" onclick="goSecPage('duty-deck', 1)">2 · 价格结构与细则</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 2 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('duty-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('duty-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="duty-deck">
-    <div class="sec-page active"><div class="chart-box">
-      <div class="chart-top">
-        <div><h4 class="chart-title">【带数字结论的税额/阶梯图题】</h4><p class="chart-sub">【期间与计费单位】</p></div>
-      </div>
-      <div class="svg-wrap"><svg width="100%" viewBox="0 0 1000 235" role="img" aria-label="税额与处罚阶梯"><!-- 【阶梯图形＋数值标签】 --></svg></div>
-      <div class="chart-foot">【读图要点】<span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S09</a></span></div>
-    </div></div>
-    <div class="sec-page">
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>规格</th><th>税额</th><th>VAT</th><th>完税后价格结构</th><th>来源</th></tr></thead>
-          <tbody><tr><td class="b">【规格】</td><td>【税额】</td><td>【VAT】</td><td>【价格变化】</td><td><span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S10</a></span></td></tr></tbody>
-        </table>
-      </div>
-      <details class="drawer">
-        <summary><div class="s-left"><span class="badge b-navy">细则</span><span>【税标/过渡安排主题】</span></div><span class="s-arrow">▼</span></summary>
-        <div class="drawer-body"><p>【细则细节＋sref】</p></div>
-      </details>
-    </div>
-  </div>
+  <div class="chapter-figures">【本章图集】</div>
+
+  【本章正文】
 </section>
+
 <section class="report-section" id="features">
   <div class="sec-head">
     <div class="sec-meta">
       <div class="sec-kicker"><span class="sec-num">06</span> 外观、风味与营销</div>
-      <span class="badge b-pend">【现行 vs 拟议一句】</span>
     </div>
-    <h2>06｜外观、风味与营销：【结论式长标题】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【已生效与待指定的分界，带 sref】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【包装与营销动作】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
-  <div class="sec-pager" data-deck="features-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('features-deck', 0)">1 · 现行限制</button><button class="pager-tab" onclick="goSecPage('features-deck', 1)">2 · 拟议与过渡</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 2 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('features-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('features-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="features-deck">
-    <div class="sec-page active"><div class="grid-3">
-      <!-- mini-card ≥3：包装/风味/广告/陈列分栏，已生效与拟议分开 -->
-      <div class="mini-card"><h4>【包装/外观】 <span class="badge b-ok">已生效</span></h4><p>【限制＋sref】</p></div>
-      <div class="mini-card"><h4>【风味】 <span class="badge b-pend">待指定</span></h4><p>【拟议＋sref】</p></div>
-      <div class="mini-card"><h4>【广告与赞助】 <span class="badge b-dead">【死线】</span></h4><p>【限制＋sref】</p></div>
-    </div></div>
-    <div class="sec-page"><div class="table-wrap">
-      <table>
-        <thead><tr><th>限制项</th><th>现行状态</th><th>拟议内容</th><th>过渡期</th><th>来源</th></tr></thead>
-        <tbody><tr><td class="b">【项】</td><td>【状态】</td><td>【拟议】</td><td>【过渡】</td><td><span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S11</a></span></td></tr></tbody>
-      </table>
-    </div></div>
-  </div>
+  <div class="chapter-figures">【本章图集】</div>
+
+  【本章正文】
 </section>
+
 <section class="report-section" id="execution">
   <div class="sec-head">
     <div class="sec-meta">
       <div class="sec-kicker"><span class="sec-num">07</span> 执行效果与执法</div>
-      <span class="badge b-navy">【执法力度一句】</span>
     </div>
-    <h2>07｜执行效果与执法：【结论式长标题：查获/违规率＋实际效果】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【执法数据说明什么，带 sref】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【渠道合规动作】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
-  <div class="sec-pager" data-deck="execution-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('execution-deck', 0)">1 · 执法数据图</button><button class="pager-tab" onclick="goSecPage('execution-deck', 1)">2 · 地方与机构样本</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 2 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('execution-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('execution-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="execution-deck">
-    <div class="sec-page active"><div class="chart-box">
-      <div class="chart-top">
-        <div><h4 class="chart-title">【带数字结论的执法图题】</h4><p class="chart-sub">【期间与分母口径——不同行动环节不合并估计】</p></div>
-      </div>
-      <div class="svg-wrap"><svg width="100%" viewBox="0 0 1000 242" role="img" aria-label="执法数据多联面板"><!-- 【多联面板：查获量/违规率/试购失败率，各自分母】 --></svg></div>
-      <div class="chart-foot">【读图要点】<span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S12</a></span></div>
-    </div></div>
-    <div class="sec-page">
-      <details class="drawer">
-        <summary><div class="s-left"><span class="badge b-navy">地方样本</span><span>【郡/市交易标准局执法通报】</span></div><span class="s-arrow">▼</span></summary>
-        <div class="drawer-body"><p>【查扣/试购/处罚细节＋sref】</p></div>
-      </details>
-      <details class="drawer">
-        <summary><div class="s-left"><span class="badge b-navy">机构样本</span><span>【国家机构年报/专项行动】</span></div><span class="s-arrow">▼</span></summary>
-        <div class="drawer-body"><p>【细节＋sref】</p></div>
-      </details>
-    </div>
-  </div>
+  <div class="chapter-figures">【本章图集】</div>
+
+  【本章正文】
 </section>
+
 <section class="report-section" id="outlook">
   <div class="sec-head">
     <div class="sec-meta">
-      <div class="sec-kicker"><span class="sec-num">08</span> 跨法耦合与趋势</div>
-      <span class="badge b-navy">【方向一句】</span>
+      <div class="sec-kicker"><span class="sec-num">08</span> 政策联动与趋势</div>
     </div>
-    <h2>08｜跨法耦合与趋势：【结论式长标题：多部法怎么合拢】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【法与法相互作用的关键判断，带 sref】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【布局动作＋证伪条件】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
-  <div class="sec-pager" data-deck="outlook-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('outlook-deck', 0)">1 · 合拢卡</button><button class="pager-tab" onclick="goSecPage('outlook-deck', 1)">2 · 三情景推演</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 2 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('outlook-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('outlook-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="outlook-deck">
-    <div class="sec-page active"><div class="grid-3">
-      <!-- mini-card ≥3：每对法相互作用一张卡 -->
-      <div class="mini-card"><h4>【法A × 法B】</h4><p>【合拢效应＋sref】</p></div>
-      <div class="mini-card"><h4>【法B × 法C】</h4><p>【合拢效应＋sref】</p></div>
-      <div class="mini-card"><h4>【法C × 法A】</h4><p>【合拢效应＋sref】</p></div>
-    </div></div>
-    <div class="sec-page"><div class="table-wrap">
-      <table>
-        <thead><tr><th>情景</th><th>方向判断</th><th>触发条件</th><th>证伪条件</th><th>依据</th></tr></thead>
-        <tbody>
-          <tr><td class="b">基准</td><td>【判断，不用数字概率】</td><td>【条件】</td><td>【什么观察推翻】</td><td><span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S13</a></span></td></tr>
-          <tr><td class="b">强收紧</td><td>【判断】</td><td>【条件】</td><td>【证伪】</td><td>【sref】</td></tr>
-          <tr><td class="b">减害缓冲</td><td>【判断】</td><td>【条件】</td><td>【证伪】</td><td>【sref】</td></tr>
-        </tbody>
-      </table>
-    </div></div>
-  </div>
+  <div class="chapter-figures">【本章图集】</div>
+
+  【本章正文】
 </section>
+
 <section class="report-section" id="needs">
   <div class="sec-head">
     <div class="sec-meta">
       <div class="sec-kicker"><span class="sec-num">09</span> 政策驱动产品需求</div>
-      <span class="badge b-teal">【原声/需求规模一句；voices 未登记时写缺口】</span>
     </div>
-    <h2>09｜政策驱动产品需求：【结论式长标题：被清退形态＋攻坚指标】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【政策对形态的真实切分，带 sref】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【研发攻坚优先级】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
-  <div class="sec-pager" data-deck="needs-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('needs-deck', 0)">1 · 痛点实证图</button><button class="pager-tab" onclick="goSecPage('needs-deck', 1)">2 · 立项靶心卡</button><button class="pager-tab" onclick="goSecPage('needs-deck', 2)">3 · 矛盾解决表</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 3 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('needs-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('needs-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="needs-deck">
-    <div class="sec-page active"><div class="chart-box">
-      <div class="chart-top">
-        <div><h4 class="chart-title">【带数字结论的痛点/原声图题】</h4><p class="chart-sub">【样本口径；voices 未登记时本页写缺口说明，不硬画】</p></div>
-      </div>
-      <div class="svg-wrap"><svg width="100%" viewBox="0 0 1000 235" role="img" aria-label="需求痛点图"><!-- 【四维/痛点图形】 --></svg></div>
-      <div class="chart-foot">【读图要点】<span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S14</a></span></div>
-    </div></div>
-    <div class="sec-page"><div class="need-grid">
-      <!-- 靶心卡：need-row＝need-title-box（badge＋编号标题）＋3 个 need-cell（触发/规格/交付） -->
-      <div class="need-row">
-        <div class="need-title-box"><span class="badge b-ok" style="margin-bottom:4px;">【议题编号】</span><strong>N01｜【立项名】</strong></div>
-        <div class="need-cell"><span class="k">法规+痛点触发</span><p>【触发证据＋sref】</p></div>
-        <div class="need-cell"><span class="k">产品工程规格</span><p>【可核验规格】</p></div>
-        <div class="need-cell"><span class="k">商业核验交付</span><p>【交付与核验＋sref】</p></div>
-      </div>
-      <!-- …按攻坚指标数复制 need-row（样稿 N01–N05）… -->
-    </div></div>
-    <div class="sec-page"><div class="table-wrap">
-      <table>
-        <thead><tr><th>矛盾</th><th>政策要求</th><th>体验/工程诉求</th><th>解决路径</th><th>来源</th></tr></thead>
-        <tbody><tr><td class="b">【矛盾】</td><td>【要求】</td><td>【诉求】</td><td>【路径】</td><td><span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S15</a></span></td></tr></tbody>
-      </table>
-    </div></div>
-  </div>
+  <div class="chapter-figures">【本章图集】</div>
+
+  【本章正文】
 </section>
+
 <section class="report-section" id="dossiers">
   <div class="sec-head">
     <div class="sec-meta">
       <div class="sec-kicker"><span class="sec-num">10</span> 政策议题索引</div>
-      <span class="badge b-navy">【议题数】项议题速查</span>
     </div>
-    <h2>10｜政策议题索引：【结论式长标题】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【议题全景一句】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【怎么用本索引】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
+  <div class="chapter-figures">【本章图集】</div>
   <div class="filter-bar">
     <button class="filter-btn active" data-tgrp-btn onclick="filterTopicCards('all', this)">全部</button>
-    <button class="filter-btn" data-tgrp-btn onclick="filterTopicCards('access', this)">准入</button>
-    <button class="filter-btn" data-tgrp-btn onclick="filterTopicCards('tax', this)">税与标</button>
-    <button class="filter-btn" data-tgrp-btn onclick="filterTopicCards('market', this)">营销触达</button>
     <button class="filter-btn" onclick="toggleAllDetails('.uk-topic-card', true)">展开全部</button>
     <button class="filter-btn" onclick="toggleAllDetails('.uk-topic-card', false)">折叠全部</button>
-    <input type="search" class="search-input" id="topic-search" placeholder="搜议题细则（如 税标 / 罚款 / 过渡期）..." oninput="searchTopicCards()">
+    <input type="search" class="search-input" id="topic-search" placeholder="检索本章" oninput="searchTopicCards()">
   </div>
-  <div class="sec-pager" data-deck="dossiers-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('dossiers-deck', 0)">1 · 议题卡（一）</button><button class="pager-tab" onclick="goSecPage('dossiers-deck', 1)">2 · 议题卡（二）</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 2 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('dossiers-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('dossiers-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="dossiers-deck">
-    <!-- 议题卡 ≥15，每卡六面板（enc-panel ≥卡数×4）；data-tgroup 供筛选；本章是全稿最厚章（≥2 万字） -->
-    <div class="sec-page active"><details class="drawer uk-topic-card" data-tgroup="access" style="margin-top:8px;" open>
-      <summary>
-        <div class="s-left"><span class="badge b-navy">【编号】</span><span style="font-size:0.88rem;">【议题名】</span><span class="badge b-dead">【状态/日期】</span></div>
-        <span class="s-arrow">▼</span>
-      </summary>
-      <div class="drawer-body">
-        <div class="enc-summary-box"><strong class="lbl">【议题全景定性与商业结论】</strong>【一段战略定性＋sref】</div>
-        <div class="enc-grid-3">
-          <div class="enc-panel"><div class="enc-k">1. 精确法源与官方指南</div><div class="enc-v">【法条号＋官方指南＋sref】</div></div>
-          <div class="enc-panel"><div class="enc-k">2. 适用产品与豁免边界</div><div class="enc-v">【纳入/豁免清单】</div></div>
-          <div class="enc-panel"><div class="enc-k">3. 辖区差异</div><div class="enc-v">【各地差异】</div></div>
-        </div>
-        <div class="enc-grid-2">
-          <div class="enc-panel"><div class="enc-k">4. 核心规则与定量参数</div><div class="enc-v">【数值参数，原文用 <code>code</code>】</div></div>
-          <div class="enc-panel"><div class="enc-k">5. 执法机关与罚则阶梯</div><div class="enc-v">【机关＋金额阶梯＋sref】</div></div>
-        </div>
-        <div class="enc-grid-2" style="margin-bottom:0;">
-          <div class="enc-panel act"><div class="enc-k">6. 企业实操合规清单</div><div class="enc-v">【研发/包装/供应链/渠道动作】</div></div>
-          <div class="enc-panel trg"><div class="enc-k">7. 未决悬念与立法触发器</div><div class="enc-v">【跟踪信号】</div></div>
-        </div>
-      </div>
-    </details>
-    <!-- …按议题数复制 uk-topic-card，分页装放… -->
-    </div>
-    <div class="sec-page"><!-- 【议题卡（二）：同上结构】 --></div>
-  </div>
+  【本章正文】
 </section>
+
 <section class="report-section" id="important-laws">
   <div class="sec-head">
     <div class="sec-meta">
       <div class="sec-kicker"><span class="sec-num">档案</span> 重点法规独立档案</div>
-      <span class="badge b-navy">【档案数】部核心法速查</span>
     </div>
-    <h2>重点法规独立档案｜【结论式长标题】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【档案用法一句】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【速查入口】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
-  <div class="sec-pager" data-deck="laws-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('laws-deck', 0)">1 · 档案（一）</button><button class="pager-tab" onclick="goSecPage('laws-deck', 1)">2 · 档案（二）</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 2 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('laws-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('laws-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="laws-deck">
-    <!-- 速查卡不是正文：本章纯文本 ≤1 万字；每法一 drawer，字段齐全即可，不展开论述 -->
-    <div class="sec-page active"><details class="drawer">
-      <summary><div class="s-left"><span class="badge b-navy">【法名简称】</span><span>【一句话定位】</span><span class="badge b-ok">【状态】</span></div><span class="s-arrow">▼</span></summary>
-      <div class="drawer-body"><div class="status-6-grid">
-        <div class="sc-box"><div class="k">管辖机构</div><div class="v">【机构】</div></div>
-        <div class="sc-box"><div class="k">硬条件</div><div class="v">【条件＋sref】</div></div>
-        <div class="sc-box"><div class="k">关键日期</div><div class="v">【日期】</div></div>
-        <div class="sc-box"><div class="k">处罚</div><div class="v">【金额/措施】</div></div>
-        <div class="sc-box"><div class="k">适用辖区</div><div class="v">【辖区】</div></div>
-        <div class="sc-box"><div class="k">引文</div><div class="v"><span class="sref-group"><a class="sref" href="【底账URL】" target="_blank" rel="noopener">S16</a></span></div></div>
-      </div></div>
-    </details></div>
-    <div class="sec-page"><!-- 【档案（二）：同上结构】 --></div>
-  </div>
+  <div class="chapter-figures">【本章图集】</div>
+
+  【本章正文】
 </section>
+
 <section class="report-section" id="sources">
   <div class="sec-head">
     <div class="sec-meta">
       <div class="sec-kicker"><span class="sec-num">11</span> 来源与研究边界</div>
-      <span class="badge b-navy">【来源数】项底账</span>
     </div>
-    <h2>11｜来源与研究边界：【结论式长标题：证据底座与边界】</h2>
+    <h2>【本章判断】</h2>
   </div>
-  <div class="insight-bar" role="note" aria-label="板块高阶洞察">
-    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【证据底座一句】</span></div>
-    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【边界与缺口提示】</span></div>
+  <div class="insight-bar" role="note">
+    <div class="ib-row"><span class="ib-tag truth">关键洞察</span><span>【判断与证据】</span></div>
+    <div class="ib-row"><span class="ib-tag edge">应对重点</span><span>【行动与条件】</span></div>
   </div>
+  <div class="chapter-figures">【本章图集】</div>
   <div class="filter-bar">
-    <input type="search" class="search-input" id="src-search" placeholder="搜来源（如 HMRC / ASH / 税标）..." oninput="searchSources()">
+    <input type="search" class="search-input" id="src-search" placeholder="检索本章" oninput="searchSources()">
   </div>
-  <div class="sec-pager" data-deck="sources-deck">
-    <div class="pager-tabs"><button class="pager-tab active" onclick="goSecPage('sources-deck', 0)">1 · 研究边界</button><button class="pager-tab" onclick="goSecPage('sources-deck', 1)">2 · 底账（一）</button><button class="pager-tab" onclick="goSecPage('sources-deck', 2)">3 · 底账（二）</button></div>
-    <div class="pager-ctrl">
-      <span class="pager-count">第 1 / 3 页</span>
-      <button class="pager-arrow" onclick="stepSecPage('sources-deck', -1)" disabled>‹ 上一页</button>
-      <button class="pager-arrow" onclick="stepSecPage('sources-deck', 1)">下一页 ›</button>
-    </div>
-  </div>
-  <div class="sec-deck" id="sources-deck">
-    <div class="sec-page active"><div class="grid-3">
-      <div class="mini-card"><h4>未检索范围</h4><p>【本期未扫描的辖区/家族，逐条写明】</p></div>
-      <div class="mini-card"><h4>下载缺口</h4><p>【未能取得正文的来源与原因】</p></div>
-      <div class="mini-card"><h4>无法判断项</h4><p>【材料不足以判断的事项】</p></div>
-    </div></div>
-    <!-- 底账页必须带 src-table-page 类＋sources-filter-table 表（搜索脚本挂点）；每页 ≤20 行 -->
-    <div class="sec-page src-table-page"><div class="table-wrap"><table class="sources-filter-table"><thead><tr><th style="width:8%;">编号</th><th style="width:54%;">官方文献 / 法规 / 研究标题（点击直达）</th><th style="width:22%;">机构</th><th style="width:16%;">日期/状态</th></tr></thead><tbody>
-      <tr><td class="b">S01</td><td><a href="【底账URL】" target="_blank" rel="noopener">【标题】</a></td><td>【机构或角色】</td><td style="white-space:nowrap;">【日期·状态；缺口行标「未能取得正文」】</td></tr>
-    </tbody></table></div></div>
-    <div class="sec-page src-table-page"><div class="table-wrap"><table class="sources-filter-table"><thead><tr><th style="width:8%;">编号</th><th style="width:54%;">官方文献 / 法规 / 研究标题（点击直达）</th><th style="width:22%;">机构</th><th style="width:16%;">日期/状态</th></tr></thead><tbody>
-      <tr><td class="b">S21</td><td><a href="【底账URL】" target="_blank" rel="noopener">【标题】</a></td><td>【机构】</td><td style="white-space:nowrap;">【日期·状态】</td></tr>
-    </tbody></table></div></div>
-  </div>
+  【本章正文】
 </section>
-
   </main>
 </div>
 
@@ -1603,6 +1273,9 @@ function goSecPage(deckId, pageIdx) {
   const target = Math.max(0, Math.min(pages.length - 1, pageIdx));
   pages.forEach((p, idx) => p.classList.toggle('active', idx === target));
 
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    pages[target].style.animation = 'pageFadeIn 0.2s ease-out';
+  }
   const pager = document.querySelector('.sec-pager[data-deck="' + deckId + '"]');
   if (pager) {
     const tabs = Array.from(pager.querySelectorAll('.pager-tab'));
@@ -1661,7 +1334,7 @@ function applyInv() {
   }
   document.querySelectorAll('.inv-filter-table tbody tr').forEach(tr => {
     const okCat = invCat === 'all' || tr.getAttribute('data-cat') === invCat;
-    const okTxt = !q || tr.innerText.toLowerCase().includes(q);
+    const okTxt = !q || tr.textContent.toLowerCase().includes(q);
     tr.style.display = (okCat && okTxt) ? '' : 'none';
   });
 }
@@ -1708,7 +1381,7 @@ function applyTopicFilter() {
 
   document.querySelectorAll('.uk-topic-card').forEach(card => {
     const okGrp = topicGrp === 'all' || card.getAttribute('data-tgroup') === topicGrp;
-    const okTxt = !q || card.innerText.toLowerCase().includes(q);
+    const okTxt = !q || card.textContent.toLowerCase().includes(q);
     card.style.display = (okGrp && okTxt) ? '' : 'none';
     if (q && okGrp && okTxt) card.open = true;
   });
@@ -1736,7 +1409,7 @@ function searchSources() {
     }
   }
   document.querySelectorAll('.sources-filter-table tbody tr').forEach(tr => {
-    tr.style.display = (!q || tr.innerText.toLowerCase().includes(q)) ? '' : 'none';
+    tr.style.display = (!q || tr.textContent.toLowerCase().includes(q)) ? '' : 'none';
   });
 }
 

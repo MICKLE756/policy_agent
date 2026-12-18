@@ -1,72 +1,30 @@
-# 引文契约
+# 来源与事实
 
-容器不能出网，无法自验 URL。来源底账在本机下载时预生成，随成稿调用
-以 `ledger_sources.json` 提供。本技能只引用底账里已存在的编号。
+## 取得与版本
 
-## 底账
+每个链接核实实际标题、机构、正文、附件及版本，目录页沿链接找到具体条款。记录抓取日和网页更新日，另记法规的公布、实施、过渡、失效等事件。以截点当时可适用的版本为准。截点后更新的页面需核实历史版本或同期官方佐证。无法确定时标记版本待核。下载失败记录原因，搜索摘要只作线索。
 
-每条来源一个编号 `S01`、`S02`……，与本机底账的 `s` 字段逐字相同。字段：`s`、`source_id`、`title`、`url`、
-`role`、`family`、`date`、`jurisdiction`、`status`。编号与 URL 一一对应，
-照抄使用，不改写、不合并、不补新链接。没有 URL 的本地文本不进底账，
-正文需要时写「本地文本，无公开地址」，不挂引文标记。
+保存稳定的原文文本和行号，网页另记标题路径、条款或锚点，PDF 另记页码、表号或条款。扫描表格核对表头、注释与单位。读取原语言，注明译本地位。为需复核的网页版本保留本地快照。已有底账沿用编号，不覆盖旧版本。
 
-## 正文引文
+## 文件与引用
 
-关键数字、法律状态、日期、税额与机构结论，句尾挂来源组：
+ledger_sources.json 为数组，每个版本独立编号。下面是字段示意。status 表示取得情况，另记法规效力。无公开地址时 url 留空，正文用纯文本标明本地材料。
 
-```html
-<span class="sref-group"><a class="sref" href="底账URL" target="_blank"
-  rel="noopener" title="S01｜标题｜机构">S01</a>·<a class="sref"
-  href="底账URL" target="_blank" rel="noopener" title="S02｜标题｜机构">S02</a></span>
+```json
+[{"s":"S01","source_id":"doc1","title":"文书原题","url":"https://example.org/doc","role":"发布机构及文种","family":"准入","date":"版本日期","retrieved_at":"获取日期","jurisdiction":"适用地区","status":"已取得","origin_id":"work1","version_status":"verified"}]
 ```
 
-- 只用底账里有的编号；禁止编造不存在的 S 编号（机检按幻觉编号判失败）。
-- `href` 照抄底账同一编号的 `url`，不写别的地址（机检逐条比对）。
-- 一条结论引用 1–3 个来源，用 `·` 连接，不堆砌。
-- **制定版优先**：规定类结论（现行规定、处罚、死线）优先引制定版/成文法源；
-  指南版作操作解释与执行口径补充，不替代法条原文的引用（2026-12-16 增，
-  UK 实测 8 部制定版平行源零引用）。
-- `title` 属性写 `编号｜标题｜机构`，机构按底账 role 写中文（立法/法典、
-  主管机构、司法、议会记录、地方政府、执法机构、统计机构）。
+facts.json 使用 {"Facts":[...]} 或数组。每条保留 fact_id、source_id、locator、quote、date、kind、family。locator 如 L15-L17，指向同一版本的原文，quote 为连续原句或保留表头对应关系的原始表格摘录。若提供文本快照，在底账加 text_path（相对报告目录的 UTF-8 文本路径，从 1 计行），检查器会比对原句。缺少快照时按条款或页码人工复查。多批 facts.NN.json 合并时保持 ID 唯一。
 
-## 原文语言与中文化
-
-正文一律中文。照抄原文仅限：法条号与条款号、专有名词（机构、法规名、
-系统名）、数字与单位。原文中的英文谓语、量词与连接短语必须中文化转述
-（"six years" 写「六年」、"at least six months" 写「至少六个月」），
-不得把英文短语直接嵌进中文句子（2026-12-16 增，UK 实测碎片「存 six
-years。」「6 months 启动」等）。机检按中文句中夹英文小写词组报警。
-
-## 状态徽章
-
-法规与议题条目用状态徽章，全文口径一致（2026-12-16 由三态扩为五态）。
-类名以 `assets/report_template.html` 已有样式为准（`b-ok`/`b-dead`/`b-warn`/`b-pend`），
-不得使用模板没有的类名（旧稿曾用 `b-live`/`b-deadline`，模板无样式、徽章渲染丢失）：
-
-| 徽章 | 类 | 含义 |
-|---|---|---|
-| 已生效 | `b-ok` | 截止日期当天现行有效的红线 |
-| 法定死线 | `b-dead` | 已通过、未来生效的硬日期 |
-| 分条启动 | `b-pend` | 部分条款已启动，其余待启用注或二级立法指定 |
-| 待指定 | `b-pend` | 生效日或细则待指定，尚无硬日期（样稿「待出细则」「分步激活」同此类） |
-| 文本冲突 | `b-warn` | 文本互相冲突，上位强制法优先（样稿「日期打架」同此类） |
-
-写法：`<span class="badge b-ok">已生效</span>`。
-
-## 11｜来源与研究边界
-
-最后一节渲染底账全表，格式：
+- 规则事实补 jurisdiction、product、actor、action、conditions、exceptions、legal_status、event_type，未知项按 [抽取规范](evidence-extraction.md) 写具体缺口。把草案、咨询、授权、已通过待生效、分条启动、现行、暂停、废止分别记录。徽章用 b-ok、b-dead、b-pend、b-warn，另用文字说明状态。
+- 统计事实补 period、population、denominator、value、unit、method。推算写在正文或图下，保留公式、假设与各输入事实编号。
+- 逐句、逐行或按同一口径的一组数据挂引用。使用 [工作流](workflow.md) 中的引用标记，由脚本生成下列结构。每个公开引文用 data-facts 列出本来源支持该判断的事实编号，空格分隔。不同来源各挂一枚。正文和属性对原文进行 HTML 转义。
 
 ```html
-<table class="ledger">
-<tr><td class="b">S01</td><td><a href="底账URL" target="_blank"
-  rel="noopener">标题</a></td><td>机构</td><td>效力状态/日期</td></tr>
-</table>
+<a class="sref" data-facts="F01 F02" href="https://example.org/doc" target="_blank" rel="noopener" title="S01｜文书原题｜条款位置">S01</a>
+<span class="local-ref" data-facts="F03">本地材料 S02</span>
+<table class="sources-filter-table"><thead><tr><th>编号</th><th>文书</th><th>机构</th><th>版本与状态</th></tr></thead>
+<tbody><tr><td class="b">S01</td><td><a href="https://example.org/doc">文书原题</a></td><td>机构</td><td>日期与状态</td></tr></tbody></table>
 ```
 
-每行：编号（`td.b`）、标题链接（`href` 与底账一致）、机构、效力状态
-（现行有效/已修订/未来生效）或日期。底账条目必须全部在表里出现。
-
-表后写研究边界：未检索的地区或家族（按调用给的 `not_searched`）、
-下载缺口、证据不足无法判断的项——写明「无法判断＋缺什么＋下一步」，
-不补造。缺失的数据明说没有，不硬编。
+本地底账行第二格直接写标题。来源章汇总图用 data-ledger="S01 S02" 标明参与统计的全部来源编号，图下注明去重口径。未引用的材料在底账注明原因。证据冲突先对齐时间、法域、产品、行为和例外，再依据本地法源效力处理，仍冲突时并列与标明待核项。
