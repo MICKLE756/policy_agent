@@ -1,0 +1,8 @@
+- {id: Q1, q: 过去 90 天美国电子烟政策有什么变化？, dims: [P05], objects: {}}
+- {id: Q2, q: 2028 年起双电池分体结构在加州还能卖吗？, dims: [P07, P02, P12], objects: {jurisdiction: CA, structure: dual_battery_pod, day: '2028-01-01'}}
+- {id: Q3, q: 未来 12 个月哪些州的名录门槛会生效？, dims: [P06, P09], objects: {family: directory}}
+- {id: Q4, q: 名录法扩散对一次性产品的销量暴露有多大？, dims: [P09, P11], objects: {structure: one_piece}}
+- {id: Q5, q: 在得州卖烟弹，灌装和包装可以在哪里做？, dims: [P02, P12], objects: {jurisdiction: TX}}
+- {id: Q6, q: PMTA 框架改革最可能怎么走，什么时候有结果？, dims: [P10, P08], objects: {theme: TH1}}
+- {id: Q7, q: 获授权的门控水果味产品在哪些州能卖？, dims: [P07, P10], objects: {archetype: A8}}
+- {id: Q8, q: 关税对中国制造电子烟的影响现在是多少？, dims: [P01, P02], objects: {family: tariff}}

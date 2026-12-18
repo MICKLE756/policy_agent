@@ -1,0 +1,11 @@
+# 运行时（expert-group 与 country-report 硬依赖）
+PyYAML>=6
+pypdf>=4
+beautifulsoup4>=4
+# 测试
+pytest>=8
+# 封存 legacy 包按需安装（skills/legacy/ 不演进，用到再装）
+# PyMuPDF>=1.23
+# Pillow>=10
+# jsonschema>=4
+# plotly>=5

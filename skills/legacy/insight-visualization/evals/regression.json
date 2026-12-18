@@ -1,0 +1,98 @@
+{
+  "schema": "shared-visual-eval/1.0",
+  "gallery_types": 60,
+  "interactive_types": 37,
+  "invalid_input_rejected": 17,
+  "invalid_input_checks": [
+    {
+      "case": "bar",
+      "rejected": true,
+      "reason": "unknown component type"
+    },
+    {
+      "case": "bar",
+      "rejected": true,
+      "reason": "observed data requires references"
+    },
+    {
+      "case": "bar",
+      "rejected": true,
+      "reason": "unresolved source ID"
+    },
+    {
+      "case": "bar",
+      "rejected": true,
+      "reason": "array length mismatch"
+    },
+    {
+      "case": "bar",
+      "rejected": true,
+      "reason": "numeric array required"
+    },
+    {
+      "case": "line",
+      "rejected": true,
+      "reason": "domain excludes observed values"
+    },
+    {
+      "case": "percent_stacked",
+      "rejected": true,
+      "reason": "composition denominator required"
+    },
+    {
+      "case": "treemap",
+      "rejected": true,
+      "reason": "parent total differs from children"
+    },
+    {
+      "case": "funnel",
+      "rejected": true,
+      "reason": "ordered cohort required"
+    },
+    {
+      "case": "interval",
+      "rejected": true,
+      "reason": "interval invalid"
+    },
+    {
+      "case": "causal_dag",
+      "rejected": true,
+      "reason": "edge endpoint/status invalid"
+    },
+    {
+      "case": "radar",
+      "rejected": true,
+      "reason": "radar requires normalized 0–100 scores and scale basis"
+    },
+    {
+      "case": "contour",
+      "rejected": true,
+      "reason": "contour needs complete regular observed grid and grid basis"
+    },
+    {
+      "case": "annotated_image",
+      "rejected": true,
+      "reason": "marker coordinates percent required"
+    },
+    {
+      "case": "control_chart",
+      "rejected": true,
+      "reason": "control limits invalid or missing baseline"
+    },
+    {
+      "case": "image_compare",
+      "rejected": true,
+      "reason": "only embedded PNG/JPEG/WebP; no arbitrary markup or URL"
+    },
+    {
+      "case": "network",
+      "rejected": true,
+      "reason": "edge invalid"
+    }
+  ],
+  "mi09_cards_preserved": 14,
+  "mi09_original_visuals_preserved": 22,
+  "mi09_hypothesis_flows": 5,
+  "mi09_source_snapshot_sha256": "2a02c5979154f9dbaada3426e332ee52cb89ab74e29e2fb67a8574d7a48f5710",
+  "status": "passed"
+}

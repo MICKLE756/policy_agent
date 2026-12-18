@@ -1,0 +1,105 @@
+# 专家依赖登记表（单一来源）：谁读谁、读什么、怎么读、接到了没有。
+# status：wired＝代码或运行脚本直接读对方文件；cited＝报告引用对方数字，人工对齐，未在代码中读；
+#         declared＝一方已声明（订阅表、协同专家、读者字段），尚未接入；request＝向对方要数据或核对（请求单）
+# 维护：新增或接入一条依赖，改这里；tools/deps.py 生成依赖总表页，并与各状态文件的 readers、MI08 订阅表对账。
+schema: dependencies/1.0
+updated: '2026-11-21'  # MI02 R1 后更新
+experts:
+  MI01: 用户、场景与行为
+  MI02: 需求发现（DN）
+  MI03: 价值权衡
+  MI04: 产品、服务与供给演进
+  MI05: 竞争者战略与能力
+  MI06: 市场规模、结构与演变
+  MI07: 渠道与商业生态
+  MI08: 法规政策
+  MI09: 宏观趋势
+  MI10: 品牌认知与传播
+  MI11: 细分市场与定位
+  MV: 监控与验证中枢
+shared:
+  SOC: 共享社媒语料（MI01 维护）
+  FMCG: FMCG 新导出（数据团队上传，MI06 为规模单写者）
+  ST: ST 批发网站数据（数据团队上传）
+  IND: 美国市场综合报告（MV 重建）
+edges:
+  # reader: [writer, 读什么, 怎么读, status, 用在哪]
+  - [MI01, MI06, 品牌份额与形态结构, 'engine --mi06 run.json', wired, 原声按市场重要性加权]
+  - [MI01, SOC, 社媒整批语料, corpus.jsonl, wired, 场景与旅程]
+  - [MI01, MI08, 口味与一次性约束、法规卡 C9, policy_state.json, declared, 换购与取舍的政策背景]
+  - [MI02, MI01, 人群与场景, 'update_run --mi01', wired, 需求链路]
+  - [MI02, MI03, 取舍与否决, 'update_run --mi03', wired, 需求价值]
+  - [MI02, MI06, 规模与结构, 'update_run --mi06', wired, 需求规模]
+  - [MI02, MI05, 分体衍生金额代理（新导出）, 'r1_calc（mi05 r1.json）', wired, D04 细分规模与增长]
+  - [MI02, MI07, 可得性与渠道信号, 'update_run --mi07', wired, 获取与补给类需求]
+  - [MI02, MI09, 趋势卡, 'update_run --mi09', wired, 新需求线索]
+  - [MI02, MI10, 品牌认知, 'update_run --mi10', wired, 信任类需求]
+  - [MI02, MI08, 约束与法规卡 C9, policy_state.json, declared, 政策驱动的新需求]
+  - [MI03, MI01, 人群与场景, 'engine --mi01', wired, 取舍分层]
+  - [MI03, MI06, 份额、同款价格与件数, 'engine --mi06；market_state.json（R1）', wired, 加权、D08 价格环境]
+  - [MI03, MI07, 渠道, 'engine --mi07', wired, 渠道条件下的取舍]
+  - [MI03, MI08, 法规族进程（名录、口味禁令、一次性结构）, policy_state.json（R1）, wired, D10 政策造成的被迫转换]
+  - [MI03, MI07, 名录接住率, mi07 r1.json（R1）, wired, D10 政策造成的被迫转换]
+  - [MI03, SOC, 换用帖与政策批次, corpus.jsonl（R1，逐条判读）, wired, D01、D09、D10]
+  - [MI03, FMCG, 一次性按口数分层（金额）, r1_calc.py, wired, D15 细分规模（交 MI06 采纳）]
+  - [MI04, MI02, 评论编码与痛点, 'run.json（voc 缓存）', wired, 痛点与功能]
+  - [MI04, MI06, 渠道口径、门店样本框、零售单位, market_state.json, declared, 结构份额口径]
+  - [MI04, MI07, 批发供给、缺货、背离型号, channel_state.json, declared, 型号生命周期]
+  - [MI04, MI08, 约束与单法影响, policy_state.json, declared, 合规边界与换代]
+  - [MI04, MI05, 企业、授权关系与品牌真实性, —, request, 品牌归属]
+  - [MI05, MI06, 份额与集中度, 报告引用, cited, 竞争格局]
+  - [MI05, MI08, 名录在执行州与时间表, 'r1_calc（policy_state.json）', wired, D10 名录法暴露]
+  - [MI05, MI07, 批发网站品牌信号集中, channel_state.json, declared, 信号单源提示]
+  - [MI05, MI10, 品牌搜索热度（Google Trends 三组）, 'r1_calc（industry/search/brand_index）', wired, D07 竞争动量]
+  - [MI06, MI04, 形态本体与新品目录, 'N03 读 MI04 本体', wired, 品牌与形态身份]
+  - [MI06, MI08, 可售矩阵、名录在执行、单法影响, policy_state.json, cited, 情景驱动因子、合法与非法拆分]
+  - [MI06, MI07, 跟踪／未跟踪桥、面板口径, channel_state.json, cited, 全渠道与面板代表性]
+  - [MI06, MI05, 品牌到母公司映射, REQ-OWNER, request, 集中度]
+  - [MI06, FMCG, 跟踪渠道金额、件数、交易量, 美国FMCG数据导出, wired, 规模与结构]
+  - [MI06, ST, 批发网站, 封闭式ST销量, wired, 专门店路径方向]
+  - [MI07, MI06, 分渠道规模、全渠道、批发同站点修订, 'engine --mi06；market_state.json（R1）', wired, 跟踪桥、面板代表性]
+  - [MI07, MI08, 名录在执行状态, policy_state.json（R1）, wired, 闸门]
+  - [MI07, MI01, 原声与社媒购买帖, 'engine --voc；corpus.jsonl（R1）', wired, 可得性]
+  - [MI07, MI04, 零售价带, 经 MI06 台账, cited, 价格层级]
+  - [MI07, FMCG, 州 × 期金额（名录差中差）, gate_flow.py, wired, 闸门效果]
+  - [MI07, ST, 站点 × 型号, gate_flow.py, wired, 站点结构与同站点信号]
+  - [MI08, MI04, 结构份额（一体整机、双电池分体）, 'engine --mi04', wired, 暴露度与市场结构]
+  - [MI08, MI02, 需求与评论, 'engine --needs', wired, B-III 消费者需求]
+  - [MI08, MI06, FMCG 州级金额, dir_effect.py／exposure_fmcg.py, wired, 执行强度与州级暴露]
+  - [MI08, MI07, 执法后渠道行为、接住率, channel_state.json, declared, 执行强度结果口径]
+  - [MI08, SOC, 政策社媒批次, raw/Vaping_policy, wired, 法规卡 C9]
+  - [MI09, MI04, 目录与零售信号, 'engine --mi04', wired, 形态、规格、CMF]
+  - [MI09, MI06, 同款价格、件数与件均价（预算环境）, market_state.json（R1）, wired, D08 预算环境、Q08]
+  - [MI09, MI01, 场景与人群, mi01_state.json, declared, 场景类趋势]
+  - [MI09, MI08, 法规族状态与法规卡（F05、F06、F08）, policy_state.json／law_cards.json（R1）, wired, D16 屏幕与交互、D17 可重复使用、Q09]
+  - [MI09, MI07, 两条路径用户与品牌不同, 报告引用（Q13）, cited, 便利店路径口味组合]
+  - [MI09, SOC, 社媒整批语料（换用、戒断、场景码）, corpus.jsonl（R1）, wired, D14 替代品类、D20 场景]
+  - [MI09, FMCG, 跟踪渠道一次性口味（FLAVOR 字段，金额）, r1_calc.py, wired, 口味项第三数据源、Q13]
+  - [MI09, ST, 批发网站一次性口味（同站点，件数）, r1_calc.py, wired, 口味项第二数据源]
+  - [MI10, MI01, 人群与场景, 'engine --mi01', wired, 品牌认知分层]
+  - [MI10, MI03, 取舍, 'engine --mi03', wired, 信任与否决]
+  - [MI10, MI06, 份额, 'engine --mi06', wired, 品牌规模]
+  - [MI10, MI08, 名录在执行州与时间表, 'r1_calc（policy_state.json）', wired, D17 政策与品牌]
+  - [MI10, MI07, 名录接住率与渠道结构, 'r1_calc（mi07 r1.json、channel_state.json）', wired, D14／D17 实体可得性]
+  - [MI11, MI01, 人群与场景, mi01_state.json, wired, 细分框架]
+  - [MI11, MI02, 需求, need_state.json, wired, 细分框架]
+  - [MI11, MI03, 取舍, value_state.json, wired, 候选定位]
+  - [MI11, MI04, 供给与形态, run.json, wired, 定位地图]
+  - [MI11, MI05, 竞争者, competitor_state.json, wired, 定位地图]
+  - [MI11, MI06, 份额, market_state.json, wired, 细分规模]
+  - [MI11, MI07, 渠道, channel_state.json, wired, 可达性]
+  - [MI11, MI08, 可售矩阵与单法影响, policy_state.json, wired, 可行性边界]
+  - [MI11, MI10, 品牌认知, brand_state.json, wired, 定位空间]
+  - [MV, ALL, 冻结预测、观察、假设、决策, 各专家 run.json／状态文件, wired, 台账与回检]
+  - [IND, ALL, 各专家状态文件, sources.yaml, wired, 综合报告重建]
+  # 写方在状态文件 readers 里声明的下游（读方代码尚未读；2026-11-21 对账补登）
+  - [MI06, MI01, 条件模式中可被调查辨认的部分, mi01_state.json（写方声明）, declared, 调查口径的人群拆分]
+  - [MI01, MI03, 分人群的取舍对, value_state.json（写方声明）, declared, 场景与取舍]
+  - [MI04, MI03, 属性理解问题（显示不准、误触、套装关系）, value_state.json（写方声明）, declared, 功能定义]
+  - [MI06, MI03, 原声与市场份额的覆盖比, value_state.json（写方声明）, declared, 原声代表性]
+  - [MI01, MI07, 购买地点与“买不到”率, channel_state.json（写方声明）, declared, 获取与补给场景]
+  - [MI01, MI10, 品牌联想结构, brand_state.json（写方声明）, declared, 品牌与场景]
+  - [MI03, MI10, 品牌信任约束（硬伤指数）, brand_state.json（R1）, wired, D01 否决条件]
+  - [MI04, MI10, 品牌识别资产（形态、配色）, brand_state.json（写方声明）, declared, 外观与识别]
+  - [MI06, MI10, 品牌集合覆盖缺口；品牌份额金额口径（修订单 RO-005）, brand_state.json（R1）, declared, 品牌口径]
+  - [MI07, MI10, 铺货 × 在售州内拉力的分解, brand_state.json（R1：availability）, declared, 可得性]

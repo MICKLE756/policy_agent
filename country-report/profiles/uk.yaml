@@ -1,0 +1,105 @@
+# 2026-12-17 清理轮：截点随运行日（数据目录 raw-data/UK/2026-12-17，98 源）；
+# 旧 2026-12-31 未来日期目录与 2026-12-16 junction/残留已清除（P19 口径）。
+default_as_of: 2026-12-17
+country: UK
+industry_id: e-cigarette
+region: UK
+purpose: 雾化产品政策研究
+product: 雾化产品
+source_map:
+  - legislature
+  - code
+  - regulator
+  - court
+  - parliament_record
+  - local_gov
+  - enforcement
+  - statistics
+  - survey
+# 2026-12-16 评审：单一辖区国家，官方源已由版图把关，家族门放开为合同七家族+federal
+families:
+  - federal
+  - directory
+  - flavor
+  - disposable
+  - origin
+  - presentation
+  - tariff
+  - tax
+  - other
+# 2026-12-17 批次 G（problems.md P28）：样稿引用过、raw-data 未下载的 47 条已验证入口，
+# 按家族固化；投影时与版图 sources 合并过同一道角色门/家族门（method.md 5.2/6.1）。
+# 同日清理轮追加 14 条：历史轮次已下载、有 facts 产出但不在版图/补充清单的孤儿源收编入册
+# （WEEE/WEA 环保、EXIT19 脱欧修订、ORG/NIT/NITAR/TAR 关税原产地、HM 义务指南、LOCAL/WD 地方、
+# NICT 司法、OP 产品安全、SC26/NI26 构成国 SI），防「底账有、正文无」断链。
+# 同日补样稿仍缺的 4 条（HL2730、ONS25、NTS、CONSD），只追加地址与底账，不重投影。
+# 同轮删除 4 个同法异格式冗余目录：A（=ACT 现行修订版）、B（=BILLS stages）、
+# T338（=SI338C 同 SI 2026/338）、V331（=STAMP 同 SI 2026/331），留册内版本。
+extra_sources: |
+  [
+  {"source_id": "ASHBAN", "url": "https://ash.org.uk/media-centre/news/press-releases/disposable-vape-use-falls-sharply-during-the-first-year-of-the-ban", "role": "survey", "family": "other", "title": "ASH：禁令首年一次性电子烟使用骤降", "jurisdiction": "UK", "date": "2026"},
+  {"source_id": "BILLS", "url": "https://bills.parliament.uk/bills/3879/stages", "role": "parliament_record", "family": "federal", "title": "Tobacco and Vapes Bill 议会进程 stages", "jurisdiction": "UK", "date": null},
+  {"source_id": "CBP", "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10889/", "role": "parliament_record", "family": "federal", "title": "下议院图书馆研究简报 CBP-10889", "jurisdiction": "UK", "date": null},
+  {"source_id": "HAN1", "url": "https://hansard.parliament.uk/Commons/2025-01-30/debates/b919f3e9-fbdf-4f4b-ae25-834e486c7506/tobacco-and-vapes-bill-sixteenth-sitting", "role": "parliament_record", "family": "federal", "title": "Hansard：TVA 法案委员会第十六次审议（2025-01-30）", "jurisdiction": "UK", "date": "2025-01-30"},
+  {"source_id": "HAN2", "url": "https://hansard.parliament.uk/Commons/2025-03-26/debates/AB0F9438-782E-4884-AFFC-0E30C18D1E36/TobaccoAndVapesBill", "role": "parliament_record", "family": "federal", "title": "Hansard：TVA 法案辩论（2025-03-26）", "jurisdiction": "UK", "date": "2025-03-26"},
+  {"source_id": "DHSC1", "url": "https://healthmedia.blog.gov.uk/2026/06/01/ending-the-advertising-and-sponsorship-of-vaping-and-nicotine-products-from-1-june-2027/", "role": "regulator", "family": "presentation", "title": "DHSC 博客：2027-06-01 起终结电子烟与尼古丁制品广告赞助", "jurisdiction": "UK", "date": "2026-06-01"},
+  {"source_id": "DHSC2", "url": "https://healthmedia.blog.gov.uk/2026/10/29/new-vape-and-nicotine-rules-explained/", "role": "regulator", "family": "federal", "title": "DHSC 博客：电子烟与尼古丁新规解读（2026-10-29）", "jurisdiction": "UK", "date": "2026-10-29"},
+  {"source_id": "MF", "url": "https://materialfocus.org.uk/?press-releases=6m-vapes-and-pods-are-thrown-away-every-week-despite-the-vape-ban", "role": "survey", "family": "other", "title": "Material Focus：禁令后每周仍丢弃 600 万支电子烟与烟弹", "jurisdiction": "UK", "date": "2026"},
+  {"source_id": "WQ", "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-11/9286", "role": "parliament_record", "family": "federal", "title": "议会书面答复 2026-06-11/9286", "jurisdiction": "UK", "date": "2026-06-11"},
+  {"source_id": "ASA", "url": "https://www.asa.org.uk/news/new-advertising-guidance-on-tobacco-vapes-and-related-products.html", "role": "regulator", "family": "presentation", "title": "ASA：烟草、电子烟及相关产品广告新指南", "jurisdiction": "UK", "date": null},
+  {"source_id": "CAMBS", "url": "https://www.cambridgeshire.gov.uk/business/trading-standards/trading-standards-for-consumers/vapes", "role": "local_gov", "family": "other", "title": "Cambridgeshire 交易标准局：电子烟消费者指引", "jurisdiction": "England", "date": null},
+  {"source_id": "FIFE", "url": "https://www.fife.gov.uk/business/trading-standards/the-single-use-vapes-ban", "role": "local_gov", "family": "disposable", "title": "Fife 交易标准局：单一用途电子烟禁令", "jurisdiction": "Scotland", "date": null},
+  {"source_id": "SCOTU18", "url": "https://www.gov.scot/news/sale-of-nicotine-products-to-under-18s-banned/", "role": "regulator", "family": "federal", "title": "苏格兰政府：向 18 岁以下售尼古丁制品禁令", "jurisdiction": "Scotland", "date": null},
+  {"source_id": "NAS", "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation", "role": "regulator", "family": "federal", "title": "尼古丁审批方案：详细设计与实施咨询", "jurisdiction": "UK", "date": null},
+  {"source_id": "SFPL", "url": "https://www.gov.uk/government/consultations/smoke-free-heated-tobacco-free-and-vape-free-places-in-england/smoke-free-heated-tobacco-free-and-vape-free-places-in-england", "role": "regulator", "family": "presentation", "title": "英格兰无烟/无加热烟草/无雾化场所咨询", "jurisdiction": "England", "date": null},
+  {"source_id": "VPDNEWS", "url": "https://www.gov.uk/government/news/new-vaping-products-duty-comes-into-effect", "role": "regulator", "family": "tax", "title": "GOV.UK 新闻：雾化产品消费税开征", "jurisdiction": "UK", "date": "2026-10-01"},
+  {"source_id": "U18NEWS", "url": "https://www.gov.uk/government/news/under-18-sales-ban-extended-to-nicotine-products-and-all-vapes", "role": "regulator", "family": "federal", "title": "GOV.UK 新闻：18 岁以下禁售扩至尼古丁制品与全部电子烟", "jurisdiction": "UK", "date": null},
+  {"source_id": "PRODADV", "url": "https://www.gov.uk/government/publications/advice-for-producers-of-e-cigarette-and-vape-products/advice-for-producers-of-e-cigarette-and-vape-products", "role": "guidance", "family": "directory", "title": "电子烟与雾化产品生产者建议", "jurisdiction": "UK", "date": null},
+  {"source_id": "RETADV", "url": "https://www.gov.uk/government/publications/advice-for-retailers-and-producers", "role": "guidance", "family": "directory", "title": "零售商与生产者建议（单一用途禁令合规）", "jurisdiction": "UK", "date": null},
+  {"source_id": "DD9", "url": "https://www.gov.uk/government/publications/chapter-9-general-advice-on-due-diligence-great-britain/chapter-9-general-advice-on-due-diligence-electronic-cigarette-devices-and-refill-containers-vaping-products", "role": "guidance", "family": "tax", "title": "HMRC 尽职调查第 9 章：电子烟设备与补液容器", "jurisdiction": "UK", "date": null},
+  {"source_id": "CCFS87", "url": "https://www.gov.uk/government/publications/compliance-checks-vaping-duty-stamps-penalties-and-sanctions-ccfs87/vaping-duty-stamps-penalties-and-sanctions-ccfs87", "role": "guidance", "family": "tax", "title": "HMRC CC/FS87：雾化税标处罚与制裁", "jurisdiction": "UK", "date": null},
+  {"source_id": "VPDINTRO", "url": "https://www.gov.uk/government/publications/introduction-of-vaping-products-duty-from-1-october-2026/introduction-of-vaping-products-duty-from-1-october-2026", "role": "guidance", "family": "tax", "title": "HMRC：VPD 2026-10-01 开征政策文件（含 OBR 测算）", "jurisdiction": "UK", "date": "2026"},
+  {"source_id": "MHRAPROF", "url": "https://www.gov.uk/government/publications/mhra-e-cigarette-and-vape-products-regulator-profile/mhra-e-cigarette-and-vape-products-regulator-profile", "role": "regulator", "family": "directory", "title": "MHRA 电子烟与雾化产品监管者档案", "jurisdiction": "UK", "date": null},
+  {"source_id": "VPDPREP", "url": "https://www.gov.uk/government/publications/preparing-for-vaping-products-duty-and-the-vaping-duty-stamps-scheme/prepare-for-vaping-products-duty-and-the-vaping-duty-stamps-scheme", "role": "guidance", "family": "tax", "title": "HMRC：VPD 与税标方案准备指南", "jurisdiction": "UK", "date": null},
+  {"source_id": "FOL", "url": "https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice", "role": "guidance", "family": "tax", "title": "HMRC 法定通告：VPD 与 VDS Force of Law Notice", "jurisdiction": "UK", "date": "2026-11-30"},
+  {"source_id": "WHOLE", "url": "https://www.gov.uk/guidance/handling-wholesale-or-retail-vaping-products-in-the-uk", "role": "guidance", "family": "tax", "title": "英国批发/零售雾化产品处理指南", "jurisdiction": "UK", "date": null},
+  {"source_id": "STAMPS", "url": "https://www.gov.uk/guidance/how-vaping-duty-stamps-work", "role": "guidance", "family": "tax", "title": "雾化税标如何运作", "jurisdiction": "UK", "date": null},
+  {"source_id": "HERBAL", "url": "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers", "role": "guidance", "family": "other", "title": "销售烟草、草本吸烟制品与卷烟纸指南", "jurisdiction": "UK", "date": null},
+  {"source_id": "SELLVAP", "url": "https://www.gov.uk/guidance/selling-vaping-and-nicotine-products", "role": "guidance", "family": "directory", "title": "销售雾化与尼古丁制品指南", "jurisdiction": "UK", "date": null},
+  {"source_id": "VEND", "url": "https://www.gov.uk/guidance/tobacco-and-vaping-product-vending-machine-ban", "role": "guidance", "family": "presentation", "title": "烟草与雾化产品自动售货机禁令", "jurisdiction": "UK", "date": null},
+  {"source_id": "VPDS154", "url": "https://www.gov.uk/hmrc-internal-manuals/vaping-products-duty-and-vaping-duty-stamps-guidance/vpds154000", "role": "guidance", "family": "tax", "title": "HMRC VPDS 手册 vpds154000", "jurisdiction": "UK", "date": null},
+  {"source_id": "VPDS195", "url": "https://www.gov.uk/hmrc-internal-manuals/vaping-products-duty-and-vaping-duty-stamps-guidance/vpds195300", "role": "guidance", "family": "tax", "title": "HMRC VPDS 手册 vpds195300", "jurisdiction": "UK", "date": null},
+  {"source_id": "NI152", "url": "https://www.legislation.gov.uk/nisr/2026/152", "role": "statute", "family": "federal", "title": "北爱尔兰法定规则 NISR 2026/152", "jurisdiction": "Northern Ireland", "date": "2026"},
+  {"source_id": "UKIA", "url": "https://www.legislation.gov.uk/ukia/2024/176/pdfs/ukia_20240176_en.pdf", "role": "statute", "family": "other", "title": "UKIA 2024/176 影响评估（Defra 表 40 关税）", "jurisdiction": "UK", "date": "2024"},
+  {"source_id": "FA125", "url": "https://www.legislation.gov.uk/ukpga/2026/11/section/125/2026-03-18/data.xht?view=snippet&wrap=true", "role": "statute", "family": "tax", "title": "Finance Act 2026 s.125（2026-03-18 版）", "jurisdiction": "UK", "date": "2026-03-18"},
+  {"source_id": "TVAC", "url": "https://www.legislation.gov.uk/ukpga/2026/18/contents", "role": "statute", "family": "federal", "title": "Tobacco and Vapes Act 2026 目录", "jurisdiction": "UK", "date": "2026"},
+  {"source_id": "TVANOTES", "url": "https://www.legislation.gov.uk/ukpga/2026/18/notes/division/10/index.htm", "role": "statute", "family": "federal", "title": "TVA 2026 解释性注释 division 10", "jurisdiction": "UK", "date": "2026"},
+  {"source_id": "TVAP8", "url": "https://www.legislation.gov.uk/ukpga/2026/18/part/8/enacted?view=plain", "role": "statute", "family": "federal", "title": "TVA 2026 Part 8 生效与地域效力（制定版）", "jurisdiction": "UK", "date": "2026-04-29"},
+  {"source_id": "TRPR26", "url": "https://www.legislation.gov.uk/uksi/2016/507/2026-10-29?view=plain", "role": "statute", "family": "directory", "title": "TRPR 2016 现行有效修订版（2026-10-29）", "jurisdiction": "UK", "date": "2026-10-29"},
+  {"source_id": "ENBANC", "url": "https://www.legislation.gov.uk/uksi/2024/1216/contents", "role": "statute", "family": "disposable", "title": "英格兰单一用途电子烟禁令 SI 2024/1216 目录", "jurisdiction": "England", "date": "2024"},
+  {"source_id": "SI331C", "url": "https://www.legislation.gov.uk/uksi/2026/331/contents", "role": "statute", "family": "tax", "title": "SI 2026/331（税标）目录", "jurisdiction": "UK", "date": "2026"},
+  {"source_id": "SI338C", "url": "https://www.legislation.gov.uk/uksi/2026/338/contents", "role": "statute", "family": "tax", "title": "SI 2026/338（VPD）目录", "jurisdiction": "UK", "date": "2026"},
+  {"source_id": "UCL", "url": "https://www.medrxiv.org/content/10.64898/2026.06.09.26355241v1", "role": "survey", "family": "other", "title": "UCL 反事实研究（medRxiv 预印本）", "jurisdiction": "UK", "date": "2026-06-09"},
+  {"source_id": "PORTS", "url": "https://www.portsmouth.gov.uk/services/environmental-health/trading-standards/vapes-and-single-use-vape-ban", "role": "local_gov", "family": "disposable", "title": "Portsmouth 交易标准局：电子烟与单一用途禁令", "jurisdiction": "England", "date": null},
+  {"source_id": "STAFFS", "url": "https://www.staffordshire.gov.uk/newsroom/2026/ban-disposable-vapes-has-impact-fight-against-illegal-products-continues", "role": "local_gov", "family": "disposable", "title": "Staffordshire：一次性禁令见效、打击非法产品持续", "jurisdiction": "England", "date": "2026"},
+  {"source_id": "GROCER", "url": "https://www.thegrocer.co.uk/news/vape-ban-fallout-deepens-as-sales-and-volumes-continue-to-fall/718556.article", "role": "survey", "family": "other", "title": "The Grocer：禁令后销量与销售额持续下滑", "jurisdiction": "UK", "date": "2026"},
+  {"source_id": "LGA", "url": "https://www2.local.gov.uk/parliament/briefings-and-responses/tobacco-and-vapes-act-faqs", "role": "local_gov", "family": "federal", "title": "LGA：Tobacco and Vapes Act 常见问题简报", "jurisdiction": "UK", "date": null},
+  {"source_id": "EXIT19", "url": "https://www.legislation.gov.uk/uksi/2019/41/part/3", "role": "statute", "family": "directory", "title": "SI 2019/41 烟草与尼古丁吸入产品脱欧修订 Part 3", "jurisdiction": "UK", "date": "2019"},
+  {"source_id": "HM", "url": "https://www.gov.uk/guidance/check-if-youre-impacted-by-vaping-products-duty-and-the-vaping-duty-stamps-scheme", "role": "guidance", "family": "tax", "title": "HMRC：你是否受 VPD 与税标方案影响", "jurisdiction": "UK", "date": null},
+  {"source_id": "LOCAL", "url": "https://www.anglesey.gov.wales/en/business/trading-standards/trading-standards-guidance/age-restricted-products/280809", "role": "local_gov", "family": "federal", "title": "Anglesey 交易标准局：烟草与电子烟年龄限制指引", "jurisdiction": "Wales", "date": null},
+  {"source_id": "NI26", "url": "https://www.legislation.gov.uk/nisr/2026/214/pdfs/nisr_20260214_en.pdf", "role": "statute", "family": "federal", "title": "北爱 SR 2026/214：TVA 2026 销售年龄告示与连带修订", "jurisdiction": "Northern Ireland", "date": "2026"},
+  {"source_id": "NICT", "url": "https://www.judiciaryni.uk/judicial-decisions", "role": "court", "family": "other", "title": "北爱司法机构：司法判决与指引入口", "jurisdiction": "Northern Ireland", "date": null},
+  {"source_id": "NIT", "url": "https://www.gov.uk/hmrc-internal-manuals/customs-cds-volume-3-tariff-step-by-step-guide/cdssg08020", "role": "guidance", "family": "tariff", "title": "HMRC CDSSG08020：商品编码与报关税费", "jurisdiction": "UK", "date": null},
+  {"source_id": "NITAR", "url": "https://www.gov.uk/guidance/categorising-goods-for-internal-market-movements-from-great-britain-to-northern-ireland", "role": "guidance", "family": "tariff", "title": "GB→北爱内部市场货物流转分类指南", "jurisdiction": "UK", "date": null},
+  {"source_id": "OP", "url": "https://www.gov.uk/product-safety-alerts-reports-recalls", "role": "regulator", "family": "other", "title": "OPSS 产品安全警报、报告与召回入口", "jurisdiction": "UK", "date": null},
+  {"source_id": "ORG", "url": "https://www.gov.uk/guidance/check-your-goods-meet-the-rules-of-origin", "role": "guidance", "family": "origin", "title": "核查货物是否符合原产地规则", "jurisdiction": "UK", "date": null},
+  {"source_id": "SC26", "url": "https://www.legislation.gov.uk/ssi/2026/278/pdfs/ssi_20260278_en.pdf", "role": "statute", "family": "federal", "title": "苏格兰 SSI 2026/278：烟草销售杂项与连带修订", "jurisdiction": "Scotland", "date": "2026"},
+  {"source_id": "TAR", "url": "https://www.gov.uk/trade-tariff", "role": "guidance", "family": "tariff", "title": "Trade Tariff：商品编码、关税与 VAT 查询入口", "jurisdiction": "UK", "date": null},
+  {"source_id": "WD", "url": "https://www.gov.wales/single-use-vapes-ban-direction-local-authorities", "role": "local_gov", "family": "disposable", "title": "威尔士政府：单一用途电子烟禁令对地方当局的指令（仅 1KB 薄页，缺口候选）", "jurisdiction": "Wales", "date": null},
+  {"source_id": "WEA", "url": "https://www.legislation.gov.uk/uksi/2025/910/pdfs/uksi_20250910_en.pdf", "role": "statute", "family": "other", "title": "SI 2025/910 WEEE 修订条例（电子烟单列 7.1 类独立吨位）", "jurisdiction": "UK", "date": "2025"},
+  {"source_id": "WEEE", "url": "https://www.legislation.gov.uk/uksi/2013/3113/pdfs/uksi_20133113_en.pdf", "role": "statute", "family": "other", "title": "SI 2013/3113 WEEE 条例（废弃电子电气设备基础法）", "jurisdiction": "UK", "date": "2013"},
+  {"source_id": "HL2730", "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-23/hl2730", "role": "parliament_record", "family": "federal", "title": "上议院书面答复 HL2730：烟草与电子烟二级立法时间表", "jurisdiction": "UK", "date": "2026-07-23"},
+  {"source_id": "ONS25", "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/adultsmokinghabitsingreatbritain/2025", "role": "statistics", "family": "other", "title": "ONS 成年人吸烟习惯与电子烟流行率公报（2025）", "jurisdiction": "UK", "date": "2026"},
+  {"source_id": "NTS", "url": "https://www.nationaltradingstandards.uk/uploads/annual%20report%2024-25.pdf", "role": "enforcement", "family": "other", "title": "国家贸易标准局 2024–25 年报（查扣 227.3 万支）", "jurisdiction": "UK", "date": "2025"},
+  {"source_id": "CONSD", "url": "https://www.gov.uk/government/consultations/tobacco-and-vapes-packaging-appearance-and-display/tobacco-and-vapes-packaging-appearance-and-display", "role": "regulator", "family": "presentation", "title": "烟草与电子烟包装、外观与陈列征求意见正文", "jurisdiction": "UK", "date": null}
+  ]

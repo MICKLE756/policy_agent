@@ -1,0 +1,2715 @@
+{
+ "schema_version": "2.2",
+ "title": "英国液态电子烟结构平台库雏形：换弹、补液换雾化组件与热液耦合",
+ "scope": {
+  "industry": "e-cigarette",
+  "region": "UK",
+  "as_of": "2026-12-17",
+  "mode": "full",
+  "text": "按英国品牌站说明书识别可维护边界，以专利具体图例补充内部结构参照。三个英国型号、一个专利图例进入矩阵；另核读一份部件手册作边界对照。截止日是研究边界，不表示已证明型号在该日仍在售。",
+  "geography": "英国站英文配置；未验证英格兰、苏格兰、威尔士、北爱尔兰各自的铺货。欧洲专利及未锁定英国整机的部件手册不计英国商品实例。",
+  "exclusions": [
+   "加热烟草、尼古丁袋、药用替代品",
+   "市场份额、销量、使用率和法规状态",
+   "用非英国同名型号补写配置",
+   "将专利披露、品牌兼容声明或说明书存续视为商业采用量"
+  ],
+  "classification_version": "UK-A1-r1-draft"
+ },
+ "sources": [
+  {
+   "id": "E1",
+   "title": "Vuse Pro User Guide",
+   "url": "https://www.vuse.com/en-gb/blogs/guides/vuse-pro-user-guide",
+   "kind": "manufacturer_manual",
+   "locator": "Quick Start；How to charge；Charge level indicators",
+   "scope": "英国 Vuse Pro；非 Pro One。([vuse.com](https://www.vuse.com/en-gb/blogs/guides/vuse-pro-user-guide))",
+   "root_evidence_id": "E1",
+   "read_status": "original_read",
+   "access_date": "2026-12-17"
+  },
+  {
+   "id": "E2",
+   "title": "Discover the Classic Vuse Pro",
+   "url": "https://www.vuse.com/en-gb/pages/discover-vuse-pro",
+   "kind": "manufacturer_model_page",
+   "locator": "Battery Capacity；Get to know your device；How to change your pod；FAQ",
+   "scope": "与 E1 同品牌同型号，补证电池归属与换弹，不另计独立型号。([vuse.com](https://www.vuse.com/en-gb/pages/discover-vuse-pro))",
+   "root_evidence_id": "E1",
+   "read_status": "original_read",
+   "access_date": "2026-12-17"
+  },
+  {
+   "id": "E3",
+   "title": "Vuse eTank Mini User Guide",
+   "url": "https://gb.vuse.com/en-gb/blogs/guides/etank-mini-user-guide",
+   "kind": "manufacturer_manual",
+   "locator": "Quick Start；How to fill；How to replace your atomiser；Important product use information",
+   "scope": "英国 eTank Mini。([gb.vuse.com](https://gb.vuse.com/en-gb/blogs/guides/etank-mini-user-guide))",
+   "root_evidence_id": "E3",
+   "read_status": "original_read",
+   "access_date": "2026-12-17"
+  },
+  {
+   "id": "E4",
+   "title": "How to use your Vuse GO Reload 1000 Pen",
+   "url": "https://gb.vuse.com/en-gb/blogs/guides/how-to-use-your-vuse-go-reload-1000-pen-a-complete-guide",
+   "kind": "manufacturer_manual",
+   "locator": "How to use guide，第1至6节",
+   "scope": "英国 Pen，不含 Box 或非 Reload 型号。([gb.vuse.com](https://gb.vuse.com/en-gb/blogs/guides/how-to-use-your-vuse-go-reload-1000-pen-a-complete-guide))",
+   "root_evidence_id": "E4",
+   "read_status": "original_read",
+   "access_date": "2026-12-17"
+  },
+  {
+   "id": "E5",
+   "title": "EP 3 629 784 B1 — Electronic cigarette wick",
+   "url": "https://patentimages.storage.googleapis.com/33/64/03/04343d5a08c34d/EP3629784B1.pdf",
+   "kind": "patent_publication",
+   "locator": "[0018]–[0026]；图1，PDF第8页，部件20、22、24、26、30、32、34、36、38",
+   "scope": "EPO公报原文的镜像；只取图1所示构型，不把权利要求材料或图2试件移入图1。([patentimages.storage.googleapis.com](https://patentimages.storage.googleapis.com/33/64/03/04343d5a08c34d/EP3629784B1.pdf#page=4))",
+   "root_evidence_id": "E5",
+   "read_status": "original_read",
+   "access_date": "2026-12-17"
+  },
+  {
+   "id": "E6",
+   "title": "INNOKIN Prism T18E Tank User Manual",
+   "url": "https://www.innokin.com/hubfs/User%20Manual/T18%20Tank_Manual.pdf",
+   "kind": "manufacturer_manual",
+   "locator": "正文型号 Prism T18E；How to refill；How to replacing a coil",
+   "scope": "仅雾化罐。按正文而非文件名 T18 辨型，不绑定英国整机。([innokin.com](https://www.innokin.com/hubfs/User%20Manual/T18%20Tank_Manual.pdf#page=1))",
+   "root_evidence_id": "E6",
+   "read_status": "original_read",
+   "access_date": "2026-12-17"
+  }
+ ],
+ "dimensions": [
+  {
+   "id": "lifecycle",
+   "name": "维护边界",
+   "definition": "用户保留什么、更换什么、能否补液；只就明确动作编码。",
+   "required": true,
+   "applies_to": [
+    "system",
+    "subsystem"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E2",
+    "E3",
+    "E4"
+   ]
+  },
+  {
+   "id": "power",
+   "name": "电源边界",
+   "definition": "电池归属、能否充电与充电接口；不等同于能否换芯。",
+   "required": true,
+   "applies_to": [
+    "system"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+   ]
+  },
+  {
+   "id": "conversion",
+   "name": "能量转换",
+   "definition": "液体转为气溶胶的作用方式，不按抽吸启动反推。",
+   "required": true,
+   "applies_to": [
+    "system",
+    "subsystem"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E5"
+   ]
+  },
+  {
+   "id": "heater",
+   "name": "发热元件",
+   "definition": "元件形态；不将可换的整颗 atomiser 译为裸发热丝。",
+   "required": true,
+   "applies_to": [
+    "subsystem"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E3",
+    "E5",
+    "E6"
+   ]
+  },
+  {
+   "id": "medium",
+   "name": "导液介质",
+   "definition": "导液件的存在、角色及明确的材料。",
+   "required": true,
+   "applies_to": [
+    "subsystem"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E3",
+    "E5"
+   ]
+  },
+  {
+   "id": "coupling",
+   "name": "热液接触",
+   "definition": "发热元件与导液件的具体接触几何。",
+   "required": true,
+   "applies_to": [
+    "subsystem"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E5"
+   ]
+  },
+  {
+   "id": "storage_feed",
+   "name": "储液与输送",
+   "definition": "记录已知的储液位置、补充方式或供液路径，区分用户灌入与工作时输送。",
+   "required": true,
+   "applies_to": [
+    "system",
+    "subsystem"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E1",
+    "E3",
+    "E4",
+    "E5"
+   ]
+  },
+  {
+   "id": "air_pressure",
+   "name": "气路与压力平衡",
+   "definition": "分别标明吸入、出雾、储液仓补气；知道一段不代表全路已知。",
+   "required": true,
+   "applies_to": [
+    "system",
+    "subsystem"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E3",
+    "E5"
+   ]
+  },
+  {
+   "id": "branch_control",
+   "name": "多支路与控制",
+   "definition": "各仓、芯、驱动的连接与汇合；图示一路不等于全系均为单路。",
+   "required": true,
+   "applies_to": [
+    "subsystem"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E5"
+   ]
+  },
+  {
+   "id": "interfaces",
+   "name": "定位、密封与装配",
+   "definition": "接口两端与接合方式，定位与阻液分别查证。",
+   "required": true,
+   "applies_to": [
+    "system",
+    "subsystem"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E1",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+   ]
+  },
+  {
+   "id": "capacity_class",
+   "name": "标称液量",
+   "definition": "容器最大容量或标称灌装量，须注明对象；本轮不设档位阈值。",
+   "required": true,
+   "applies_to": [
+    "subsystem"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E3"
+   ]
+  },
+  {
+   "id": "tank_visibility",
+   "name": "液位可视",
+   "definition": "能否从外部观察仓内液面，不按壳体名称判定。",
+   "required": true,
+   "applies_to": [
+    "subsystem"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E3"
+   ]
+  },
+  {
+   "id": "user_controls",
+   "name": "启用与人机界面",
+   "definition": "抽吸、按键、锁定与指示分别记录，不由启动动作认定传感器类型。",
+   "required": true,
+   "applies_to": [
+    "system"
+   ],
+   "seed_or_discovered": "seed",
+   "source_ids": [
+    "E1",
+    "E3",
+    "E4",
+    "E5"
+   ]
+  }
+ ],
+ "samples": [
+  {
+   "id": "M1",
+   "name": "Vuse Pro（英国经典款）",
+   "unit_type": "product_model",
+   "status": "原文已核，内部未核",
+   "signature": {
+    "维护": "保留充电主机、换弹",
+    "对接": "磁吸",
+    "启动": "抽吸"
+   },
+   "evidence_unit": "经典 Pro 主机及用户可换烟弹；不指定某一口味或芯体 SKU。",
+   "role": "seed",
+   "market_scope": "英国品牌站，不证明四地在售",
+   "source_ids": [
+    "E1",
+    "E2"
+   ],
+   "confidence": "高",
+   "reason": "型号指南与产品页分别给出对接动作、换弹和主机电池；两页不能作为独立拆解。",
+   "facets": {
+    "lifecycle": {
+     "value": "可充电主机换整弹",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E1",
+      "E2"
+     ],
+     "locator": "Charge level indicators；How to change your pod",
+     "confidence": "高",
+     "reason": "电量耗尽不必弃弹，耗材更换单位则是整颗 pod。"
+    },
+    "power": {
+     "value": "主机内置360 mAh锂离子电池；磁吸USB充电线",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E2"
+     ],
+     "locator": "Battery Capacity；Charging Port；How long does Vuse Pro last",
+     "confidence": "高",
+     "reason": "容量与充电口各有独立规格项，FAQ明确电池在主机内。"
+    },
+    "conversion": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E1"
+     ],
+     "locator": "Quick Start",
+     "confidence": "未知",
+     "reason": "抽吸后出雾不是能量转换形式的直接描述。"
+    },
+    "heater": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E2"
+     ],
+     "locator": "Compatible with all pods",
+     "confidence": "未知",
+     "reason": "兼容多个弹系列，未锁定其中某一发热件。"
+    },
+    "medium": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E2"
+     ],
+     "locator": "How to use your pod",
+     "confidence": "未知",
+     "reason": "换弹图不能分辨储液棉与导液件。"
+    },
+    "coupling": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E1"
+     ],
+     "locator": "Quick Start",
+     "confidence": "未知",
+     "reason": "没有揭示热源与湿润表面的接触位置。"
+    },
+    "storage_feed": {
+     "value": "烟液在弹内；至发热区的路径不详",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E1"
+     ],
+     "locator": "Charge level indicators末段",
+     "confidence": "高",
+     "reason": "指南明确主机需充电时弹中仍可能剩液。"
+    },
+    "air_pressure": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E1"
+     ],
+     "locator": "Quick Start",
+     "confidence": "未知",
+     "reason": "含住弹端的动作不能定位进气孔或补气口。"
+    },
+    "branch_control": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E2"
+     ],
+     "locator": "Get to know your device",
+     "confidence": "未知",
+     "reason": "整颗弹只有一个外部标号，内部支路数未披露。"
+    },
+    "interfaces": {
+     "value": "烟弹—主机磁吸定位；不据此确认导电或密封结构",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E1"
+     ],
+     "locator": "Quick Start，插弹图",
+     "confidence": "高",
+     "reason": "原文将磁力与烟弹就位直接联系。"
+    },
+    "capacity_class": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E2"
+     ],
+     "locator": "Dimensions；Battery Capacity",
+     "confidence": "未知",
+     "reason": "列出的电池容量不是烟液体积。"
+    },
+    "tank_visibility": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E2"
+     ],
+     "locator": "Get to know your device",
+     "confidence": "未知",
+     "reason": "部件示意未说明装机后能否观察实际液面。"
+    },
+    "user_controls": {
+     "value": "抽吸启动；白色LED指示启用及电量",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E1"
+     ],
+     "locator": "Quick Start；Charge level indicators",
+     "confidence": "高",
+     "reason": "抽吸开始、结束及低电量分别有说明。"
+    }
+   }
+  },
+  {
+   "id": "M2",
+   "name": "Vuse eTank Mini",
+   "unit_type": "product_model",
+   "status": "原文已核，历史参照",
+   "signature": {
+    "维护": "顶补液、换雾化组件、保留罐体",
+    "启动": "按键",
+    "电池": "不可更换、可充电"
+   },
+   "evidence_unit": "英国 eTank Mini recharging unit、clearomiser及可换atomiser，不混用其他 eTank。",
+   "role": "seed",
+   "market_scope": "英国型号说明书；现售状态无法判断",
+   "source_ids": [
+    "E3"
+   ],
+   "confidence": "高",
+   "reason": "同一手册在补液、换件和电池说明中分别标明操作对象。",
+   "facets": {
+    "lifecycle": {
+     "value": "可充电主机、保留罐体补液并独立换雾化组件",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "How to fill；How to replace；Important product use information",
+     "confidence": "高",
+     "reason": "换件时先卸罐，替换 atomiser 后原罐装回。"
+    },
+    "power": {
+     "value": "主机含不可换锂离子聚合物充电电池；micro-USB",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "Quick Start；Important product use information，电池段",
+     "confidence": "高",
+     "reason": "电池的不可更换与可充电由原文并列给出。"
+    },
+    "conversion": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "Important product use information，coil flooded段",
+     "confidence": "未知",
+     "reason": "确认内部有coil；未取得解释电热作用位置的对应剖面或工作说明。"
+    },
+    "heater": {
+     "value": "atomiser 内有 coil；未指定线径、截面或数量",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "Important product use information，coil flooded段",
+     "confidence": "高",
+     "reason": "手册区分内部 coil 与用户整颗更换的 atomiser。"
+    },
+    "medium": {
+     "value": "wick 接收液体；材质未指明",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "Quick Start，dry puffs段",
+     "confidence": "高",
+     "reason": "原文说明不按键抽吸时液体被引入 wick。"
+    },
+    "coupling": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "Quick Start；换atomiser段",
+     "confidence": "未知",
+     "reason": "两种部件都获提及，却没有缠绕、嵌入或贴合的陈述。"
+    },
+    "storage_feed": {
+     "value": "开顶沿罐壁补液；初次润湿时液体进入wick",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "Quick Start，填充及润湿段",
+     "confidence": "高",
+     "reason": "外部补液路径与润湿动作可分开定位；不据此推定运行阀控。"
+    },
+    "air_pressure": {
+     "value": "中心atomiser孔与沿壁注液位置分开；仓体补气未知",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "Quick Start，避免向中心孔加液",
+     "confidence": "高",
+     "reason": "有明确的路径区分，未画出完整气流回路。"
+    },
+    "branch_control": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "How to replace your atomiser",
+     "confidence": "未知",
+     "reason": "一次换一颗组件不限定其内部的驱动路数。"
+    },
+    "interfaces": {
+     "value": "罐底与充电主机旋接；雾化组件底座有螺纹",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "Quick Start首段；How to replace末两步",
+     "confidence": "高",
+     "reason": "两处旋接有各自的装配动作，未将螺纹视为密封件。"
+    },
+    "capacity_class": {
+     "value": "clearomiser最大容量2 mL；非实灌量",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "How to fill，maximum capacity",
+     "confidence": "高",
+     "reason": "数值直接限定于该罐最大容量而非补充瓶。"
+    },
+    "tank_visibility": {
+     "value": "可观察液位相对atomiser肩部；玻璃罐",
+     "state": "known",
+     "kind": "inference",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "Quick Start，液位提示；Important product use information，玻璃段",
+     "confidence": "中",
+     "reason": "依据玻璃罐与液位对齐操作判断，不外推可视角度或剩液精度。"
+    },
+    "user_controls": {
+     "value": "按住按钮启用；可锁定；可调节蒸气温度控制孔",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E3"
+     ],
+     "locator": "Quick Start；How to fill末段",
+     "confidence": "高",
+     "reason": "按钮和可调孔是两个用户动作，不将后者误作闭环温控。"
+    }
+   }
+  },
+  {
+   "id": "T1",
+   "name": "EP3629784B1 图1：储液仓向横跨气道的导液芯供液",
+   "unit_type": "patent_embodiment",
+   "status": "图文已核，仅技术参照",
+   "signature": {
+    "供液": "36至32",
+    "耦合": "30绕32",
+    "气路": "20经34至38"
+   },
+   "evidence_unit": "仅图1装置10及[0018]–[0025]对应叙述；[0023]、[0026]的替代项不并入。",
+   "role": "boundary",
+   "market_scope": "跨地域技术证据；不是英国商品",
+   "source_ids": [
+    "E5"
+   ],
+   "confidence": "高",
+   "reason": "核对了第8页原图编号和说明书中的流向；不据图认定材料或专利权地域状态。",
+   "facets": {
+    "lifecycle": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "[0026]",
+     "confidence": "未知",
+     "reason": "一次用毕、补液和更换模块被列作不同选择，没有唯一指定给图1。"
+    },
+    "power": {
+     "value": "供电段14内电池22与电控24相连；充值方式未固定",
+     "state": "known",
+     "kind": "patent_disclosure",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "[0019]；图1",
+     "confidence": "高",
+     "reason": "22和24在同一供电段，文字明确其电连接。"
+    },
+    "conversion": {
+     "value": "电控启用加热线圈使芯内液体汽化",
+     "state": "known",
+     "kind": "patent_disclosure",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "[0025]",
+     "confidence": "高",
+     "reason": "该段按信号、线圈启用、液体汽化的顺序叙述。"
+    },
+    "heater": {
+     "value": "加热线圈30",
+     "state": "known",
+     "kind": "patent_disclosure",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "[0021]；图1",
+     "confidence": "高",
+     "reason": "图中螺旋形30与当段所述线圈对应。"
+    },
+    "medium": {
+     "value": "导液芯32从端部向中央输液；具体材料未固定",
+     "state": "known",
+     "kind": "patent_disclosure",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "[0022]",
+     "confidence": "高",
+     "reason": "玻纤、棉、竹纱属于可选实例，已知的是芯的输液作用。"
+    },
+    "coupling": {
+     "value": "线圈外绕导液芯",
+     "state": "known",
+     "kind": "patent_disclosure",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "[0021]–[0022]；图1，30/32",
+     "confidence": "高",
+     "reason": "原文明确缠绕方向，图1同时给出两个编号。"
+    },
+    "storage_feed": {
+     "value": "仓36经毛细作用向芯32补液",
+     "state": "known",
+     "kind": "patent_disclosure",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "[0022]、[0025]",
+     "confidence": "高",
+     "reason": "供液由仓至芯，与同段中气溶胶沿气道的运动不同。"
+    },
+    "air_pressure": {
+     "value": "进气20→中心通道34→吸入口38；未确认仓体均压通路",
+     "state": "known",
+     "kind": "patent_disclosure",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "[0018]、[0024]–[0025]；图1",
+     "confidence": "高",
+     "reason": "正文点名三段流向，压力变化用于抽吸检测而非证明仓体补气。"
+    },
+    "branch_control": {
+     "value": "图示电控24驱动线圈30；无第二支路被纳入本图例",
+     "state": "known",
+     "kind": "patent_disclosure",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "图1；[0025]",
+     "confidence": "高",
+     "reason": "仅记录图示支路，不把未示出另一支路当成整族的排他特征。"
+    },
+    "interfaces": {
+     "value": "芯32两端接触或延伸入储液区36；深度未定",
+     "state": "known",
+     "kind": "patent_disclosure",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "[0022]",
+     "confidence": "高",
+     "reason": "原文保留接触与伸入两种端部状态，共性是供液接界。"
+    },
+    "capacity_class": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "图1，36",
+     "confidence": "未知",
+     "reason": "示意剖面不能换算仓容量。"
+    },
+    "tank_visibility": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "图1；[0025]",
+     "confidence": "未知",
+     "reason": "端盖透光用于观察LED，不足以判断储液段可视。"
+    },
+    "user_controls": {
+     "value": "抽吸引起压力变化，传感器26向电控24发信号；LED18点亮",
+     "state": "known",
+     "kind": "patent_disclosure",
+     "source_ids": [
+      "E5"
+     ],
+     "locator": "[0020]、[0025]",
+     "confidence": "高",
+     "reason": "检测、控制和显示分属不同部件。"
+    }
+   }
+  },
+  {
+   "id": "M3",
+   "name": "Vuse GO Reload 1000 Pen（英国）",
+   "unit_type": "product_model",
+   "status": "留出型号操作原文已核",
+   "signature": {
+    "维护": "主机充电、换预装烟弹",
+    "定位": "磁吸",
+    "锁定": "三击",
+    "启动": "抽吸"
+   },
+   "evidence_unit": "英国 Reload 1000 Pen starter kit及其预装弹；不使用同名Box资料。",
+   "role": "holdout",
+   "market_scope": "英国指南，未核逐地铺货",
+   "source_ids": [
+    "E4"
+   ],
+   "confidence": "高",
+   "reason": "同一份分步指南分别交代换弹、充电、按键锁和抽吸启用。",
+   "facets": {
+    "lifecycle": {
+     "value": "可充电主机换整弹",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§5–6",
+     "confidence": "高",
+     "reason": "电量不足要充电，而消耗完的弹要换新；两项动作不联动。"
+    },
+    "power": {
+     "value": "主机电池可充电；本记录不指定连接器",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§5–6",
+     "confidence": "高",
+     "reason": "灯态明确区分充电中与充满，接口型号未在所引步骤中落实。"
+    },
+    "conversion": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§4",
+     "confidence": "未知",
+     "reason": "puff activation说明触发动作，不说明转换元件。"
+    },
+    "heater": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§1–2",
+     "confidence": "未知",
+     "reason": "预装弹说明不含发热件图号。"
+    },
+    "medium": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§1、6",
+     "confidence": "未知",
+     "reason": "运输硅塞不是运行时导液介质的材料证明。"
+    },
+    "coupling": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§2",
+     "confidence": "未知",
+     "reason": "烟弹定位图没有揭示弹内热液界面。"
+    },
+    "storage_feed": {
+     "value": "套装含预装弹，液耗尽后换弹；内部供液方式不明",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§1、6",
+     "confidence": "高",
+     "reason": "开箱状态与换弹条件可对应，不能由预装断定是自由液仓。"
+    },
+    "air_pressure": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§4",
+     "confidence": "未知",
+     "reason": "抽吸启用不能证明储液仓与气道连通。"
+    },
+    "branch_control": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§3–4",
+     "confidence": "未知",
+     "reason": "锁定和解锁不是在两个雾化支路间切换。"
+    },
+    "interfaces": {
+     "value": "磁力使烟弹在主机上就位；另有开箱时移除的运输硅塞",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§1–2",
+     "confidence": "高",
+     "reason": "使用中定位与运输封堵分别对应不同状态。"
+    },
+    "capacity_class": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§1",
+     "confidence": "未知",
+     "reason": "型号中的1000不是容量单位。"
+    },
+    "tank_visibility": {
+     "value": null,
+     "state": "unknown",
+     "kind": "unknown",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§5–6",
+     "confidence": "未知",
+     "reason": "电量LED不等于液位显示。"
+    },
+    "user_controls": {
+     "value": "三击锁定或解锁，抽吸启动；LED反馈充电及电量",
+     "state": "known",
+     "kind": "manufacturer_disclosure",
+     "source_ids": [
+      "E4"
+     ],
+     "locator": "§3–5",
+     "confidence": "高",
+     "reason": "按钮改变可启用状态，实际雾化由抽吸启动。"
+    }
+   }
+  }
+ ],
+ "entities": [
+  {
+   "id": "Pbody",
+   "sample_id": "M1",
+   "name": "Vuse Pro device",
+   "role": "R-SYSTEM",
+   "attributes": {
+    "boundary": "host"
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E2"
+   ],
+   "locator": "Get to know your device"
+  },
+  {
+   "id": "Ppod",
+   "sample_id": "M1",
+   "name": "flavour pod",
+   "role": "R-SYSTEM",
+   "attributes": {
+    "boundary": "replaceable_pod"
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E2"
+   ],
+   "locator": "How to change your pod"
+  },
+  {
+   "id": "Pbat",
+   "sample_id": "M1",
+   "name": "Lithium ION Battery",
+   "role": "R-BATT",
+   "attributes": {
+    "capacity_mAh": 360
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E2"
+   ],
+   "locator": "Battery Capacity；FAQ"
+  },
+  {
+   "id": "Pchg",
+   "sample_id": "M1",
+   "name": "Magnetic USB Charger",
+   "role": "R-CHG",
+   "attributes": {},
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E2"
+   ],
+   "locator": "Charging Port"
+  },
+  {
+   "id": "Etank",
+   "sample_id": "M2",
+   "name": "clearomiser",
+   "role": "R-SYSTEM",
+   "attributes": {
+    "boundary": "retained_tank"
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "How to replace"
+  },
+  {
+   "id": "Eres",
+   "sample_id": "M2",
+   "name": "tank",
+   "role": "R-RES",
+   "attributes": {
+    "max_mL": 2
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "How to fill"
+  },
+  {
+   "id": "Eatom",
+   "sample_id": "M2",
+   "name": "atomiser",
+   "role": "R-ATOM",
+   "attributes": {
+    "service": "replaceable"
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "How to replace"
+  },
+  {
+   "id": "Ewick",
+   "sample_id": "M2",
+   "name": "wick",
+   "role": "R-WICK",
+   "attributes": {
+    "material": "unknown"
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "Quick Start"
+  },
+  {
+   "id": "Ecoil",
+   "sample_id": "M2",
+   "name": "coil within the atomiser",
+   "role": "R-HEATER",
+   "attributes": {
+    "form": "coil"
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "Important product use information，flooded段"
+  },
+  {
+   "id": "Ehost",
+   "sample_id": "M2",
+   "name": "recharging unit",
+   "role": "R-SYSTEM",
+   "attributes": {
+    "boundary": "host"
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "Quick Start"
+  },
+  {
+   "id": "Ebat",
+   "sample_id": "M2",
+   "name": "rechargable battery",
+   "role": "R-BATT",
+   "attributes": {
+    "replaceable": false
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "Important product use information，battery段"
+  },
+  {
+   "id": "Tres",
+   "sample_id": "T1",
+   "name": "liquid reservoir 36",
+   "role": "R-RES",
+   "attributes": {},
+   "kind": "patent_disclosure",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0022]，图1"
+  },
+  {
+   "id": "Twick",
+   "sample_id": "T1",
+   "name": "wick 32",
+   "role": "R-WICK",
+   "attributes": {
+    "material": "unknown"
+   },
+   "kind": "patent_disclosure",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0022]，图1"
+  },
+  {
+   "id": "Theat",
+   "sample_id": "T1",
+   "name": "heating coil 30",
+   "role": "R-HEATER",
+   "attributes": {
+    "form": "coil"
+   },
+   "kind": "patent_disclosure",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0021]，图1"
+  },
+  {
+   "id": "Tctrl",
+   "sample_id": "T1",
+   "name": "control electronics 24",
+   "role": "R-CTRL",
+   "attributes": {},
+   "kind": "patent_disclosure",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0019]、[0025]"
+  },
+  {
+   "id": "Tair",
+   "sample_id": "T1",
+   "name": "air inlets 20",
+   "role": "R-AIRIN",
+   "attributes": {},
+   "kind": "patent_disclosure",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0018]，图1"
+  },
+  {
+   "id": "Tway",
+   "sample_id": "T1",
+   "name": "central passage 34",
+   "role": "R-AIRWAY",
+   "attributes": {},
+   "kind": "patent_disclosure",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0025]，图1"
+  },
+  {
+   "id": "Rhost",
+   "sample_id": "M3",
+   "name": "Vuse GO Reload 1000 device",
+   "role": "R-SYSTEM",
+   "attributes": {
+    "boundary": "host"
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E4"
+   ],
+   "locator": "§2、5"
+  },
+  {
+   "id": "Rpod",
+   "sample_id": "M3",
+   "name": "pre-loaded pod",
+   "role": "R-SYSTEM",
+   "attributes": {
+    "boundary": "replaceable_pod"
+   },
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E4"
+   ],
+   "locator": "§1、6"
+  }
+ ],
+ "relations": [
+  {
+   "id": "r1",
+   "sample_id": "M1",
+   "from_id": "Pbody",
+   "to_id": "Ppod",
+   "predicate": "houses",
+   "source_label": "pull the pod into place",
+   "qualifier": "magnetic_location",
+   "condition": "插入烟弹时",
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E1"
+   ],
+   "locator": "Quick Start",
+   "confidence": "高",
+   "reason": "受力后就位的是烟弹，不是充电线。",
+   "support": "source_stated"
+  },
+  {
+   "id": "r2",
+   "sample_id": "M1",
+   "from_id": "Pbody",
+   "to_id": "Pbat",
+   "predicate": "contains",
+   "source_label": "battery inside each Vuse Pro device",
+   "qualifier": "inside_host",
+   "condition": "主机装配态",
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E2"
+   ],
+   "locator": "How long does Vuse Pro last",
+   "confidence": "高",
+   "reason": "FAQ明确电池所属的边界。",
+   "support": "source_stated"
+  },
+  {
+   "id": "r3",
+   "sample_id": "M1",
+   "from_id": "Pchg",
+   "to_id": "Pbat",
+   "predicate": "charges",
+   "source_label": "Charging the device",
+   "qualifier": "magnetic_USB",
+   "condition": "充电线接入USB电源且对接主机",
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E1",
+    "E2"
+   ],
+   "locator": "How to charge；Battery Capacity",
+   "confidence": "高",
+   "reason": "补能对象是主机内电池；不指称线缆直接连接裸电芯。",
+   "support": "source_stated"
+  },
+  {
+   "id": "r4",
+   "sample_id": "M2",
+   "from_id": "Etank",
+   "to_id": "Eatom",
+   "predicate": "houses",
+   "source_label": "Remove the atomiser and replace it",
+   "qualifier": "serviceable_from_base",
+   "condition": "排空、卸下罐体并打开底座后可取出",
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "How to replace your atomiser",
+   "confidence": "高",
+   "reason": "取出后仍要重新装回原罐，说明容纳件与换件不同。",
+   "support": "source_stated"
+  },
+  {
+   "id": "r5",
+   "sample_id": "M2",
+   "from_id": "Eatom",
+   "to_id": "Ecoil",
+   "predicate": "contains",
+   "source_label": "coil within the atomiser",
+   "qualifier": "internal",
+   "condition": "组件装配态",
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "Important product use information",
+   "confidence": "高",
+   "reason": "原文用空间关系区分线圈与组件。",
+   "support": "source_stated"
+  },
+  {
+   "id": "r6",
+   "sample_id": "M2",
+   "from_id": "Eres",
+   "to_id": "Ewick",
+   "predicate": "feeds_liquid_to",
+   "source_label": "draw liquid into the wick",
+   "qualifier": "priming",
+   "condition": "补液后不按键抽吸时",
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "Quick Start，润湿说明",
+   "confidence": "高",
+   "reason": "仅确认首次润湿时的供液，不延伸为持续主动输液。",
+   "support": "source_stated"
+  },
+  {
+   "id": "r7",
+   "sample_id": "T1",
+   "from_id": "Theat",
+   "to_id": "Twick",
+   "predicate": "couples_to",
+   "source_label": "wrapped around a wick",
+   "qualifier": "wraps",
+   "condition": "图1所示装配",
+   "kind": "patent_disclosure",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0021]，图1，30/32",
+   "confidence": "高",
+   "reason": "缠绕者和被缠绕者由句法及部件号共同确定。",
+   "support": "source_stated"
+  },
+  {
+   "id": "r8",
+   "sample_id": "T1",
+   "from_id": "Tres",
+   "to_id": "Twick",
+   "predicate": "feeds_liquid_to",
+   "source_label": "by capillary action",
+   "qualifier": "capillary",
+   "condition": "芯中液体消耗后",
+   "kind": "patent_disclosure",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0022]、[0025]",
+   "confidence": "高",
+   "reason": "说明书给出补液驱动力与目的部件，不能据此计算流量。",
+   "support": "source_stated"
+  },
+  {
+   "id": "r9",
+   "sample_id": "T1",
+   "from_id": "Tctrl",
+   "to_id": "Theat",
+   "predicate": "controls",
+   "source_label": "activate the heating coil",
+   "qualifier": "puff_triggered",
+   "condition": "电控收到抽吸检测信号",
+   "kind": "patent_disclosure",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0025]",
+   "confidence": "高",
+   "reason": "被启动的是30，不能把传感器当成供电部件。",
+   "support": "source_stated"
+  },
+  {
+   "id": "r10",
+   "sample_id": "T1",
+   "from_id": "Tair",
+   "to_id": "Tway",
+   "predicate": "conducts_air_to",
+   "source_label": "drawn through the central passage",
+   "qualifier": "inflow",
+   "condition": "抽吸时",
+   "kind": "patent_disclosure",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0025]，图1",
+   "confidence": "高",
+   "reason": "入口到中心气道是抽吸气流，不是仓体泄压。",
+   "support": "source_stated"
+  },
+  {
+   "id": "r11",
+   "sample_id": "M3",
+   "from_id": "Rhost",
+   "to_id": "Rpod",
+   "predicate": "houses",
+   "source_label": "magnet will pull the pod into place",
+   "qualifier": "magnetic_location",
+   "condition": "移除运输包装后插入烟弹",
+   "kind": "manufacturer_disclosure",
+   "source_ids": [
+    "E4"
+   ],
+   "locator": "§1–2",
+   "confidence": "高",
+   "reason": "安装步骤直接指认接收烟弹的是Reload主机。",
+   "support": "source_stated"
+  }
+ ],
+ "structures": [
+  {
+   "id": "st1",
+   "sample_id": "T1",
+   "name": "导液芯横跨中心气道，线圈位于芯中央",
+   "entity_ids": [
+    "Twick",
+    "Theat",
+    "Tway",
+    "Tres"
+   ],
+   "relation_ids": [
+    "r7",
+    "r8"
+   ],
+   "status": "图文已核",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0021]–[0022]；图1"
+  }
+ ],
+ "interfaces": [
+  {
+   "id": "i1",
+   "sample_id": "M1",
+   "name": "弹—主机磁吸定位",
+   "entity_ids": [
+    "Ppod",
+    "Pbody"
+   ],
+   "relation_ids": [
+    "r1"
+   ],
+   "status": "仅定位已核",
+   "source_ids": [
+    "E1"
+   ],
+   "locator": "Quick Start"
+  },
+  {
+   "id": "i2",
+   "sample_id": "M2",
+   "name": "罐底—供电主机螺纹对接",
+   "entity_ids": [
+    "Etank",
+    "Ehost"
+   ],
+   "status": "装配已核，密封截面未知",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "Quick Start首段；How to replace末步"
+  },
+  {
+   "id": "i3",
+   "sample_id": "T1",
+   "name": "线圈外绕湿芯",
+   "entity_ids": [
+    "Theat",
+    "Twick"
+   ],
+   "relation_ids": [
+    "r7"
+   ],
+   "status": "仅图例已核",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0021]；图1"
+  },
+  {
+   "id": "i4",
+   "sample_id": "M3",
+   "name": "预装弹—Pen主机磁吸定位",
+   "entity_ids": [
+    "Rpod",
+    "Rhost"
+   ],
+   "relation_ids": [
+    "r11"
+   ],
+   "status": "操作已核",
+   "source_ids": [
+    "E4"
+   ],
+   "locator": "§2"
+  }
+ ],
+ "interface_groups": [],
+ "combinations": [],
+ "comparisons": [
+  {
+   "id": "cmp1",
+   "sample_ids": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "同为充电主机，耗材维护层级不同",
+   "status": "原文比较",
+   "source_ids": [
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "result": "M1、M3更换整弹；M2保留罐体，补液与换内部雾化组件分别执行。仅凭“可充电”无法归入同一维护原型。"
+  },
+  {
+   "id": "cmp2",
+   "sample_ids": [
+    "M2",
+    "T1"
+   ],
+   "name": "同时出现coil与wick不等于确认缠绕",
+   "status": "一例支持、一例关系未知",
+   "source_ids": [
+    "E3",
+    "E5"
+   ],
+   "result": "M2知道两部件但没有接触几何；只有T1支持外绕。它们不是两个独立的外绕实例。"
+  }
+ ],
+ "prototypes": [
+  {
+   "id": "SYS-P",
+   "name": "保留充电主机、整弹更换",
+   "definition": "以主机和可取出的烟弹为维护分界；更换烟弹和给电池充电是两项独立任务。",
+   "required_relations": [
+    "使用者保留可充电主机并换整颗烟弹",
+    "主机接纳可更换烟弹"
+   ],
+   "required_patterns": [
+    {
+     "type": "facet",
+     "dimension": "lifecycle",
+     "value_in": [
+      "可充电主机换整弹"
+     ]
+    },
+    {
+     "type": "relation",
+     "from": {
+      "role": "R-SYSTEM",
+      "attrs": {
+       "boundary": "host"
+      }
+     },
+     "predicate": "houses",
+     "to": {
+      "role": "R-SYSTEM",
+      "attrs": {
+       "boundary": "replaceable_pod"
+      }
+     }
+    }
+   ],
+   "level": "system",
+   "parent_ids": [],
+   "subsystem": "整机维护边界",
+   "assessments": {
+    "existence": "两份型号指南给出相同维护分界。",
+    "independence": "区别依据是换件边界而非外形、颜色或口数。",
+    "typicality": "仅为同品牌两例，不能认定英国主流。",
+    "adoption": "有英国型号文档；无销量、现货或四地覆盖证明。"
+   },
+   "origin": "a1_samples",
+   "variants": [
+    "Reload Pen明确有按键锁；不能据Pro资料沉默判定Pro一定无锁。"
+   ],
+   "exclusions": [
+    "仅能充电而没有换弹证据",
+    "仅更换罐内雾化组件的配置"
+   ],
+   "sample_ids": [
+    "M1",
+    "M3"
+   ],
+   "source_ids": [
+    "E1",
+    "E2",
+    "E4"
+   ],
+   "confidence": "高",
+   "reason": "换弹、供电模块保留和装弹位置可分别在操作原文中定位。",
+   "status": "provisional",
+   "user_tasks": [
+    {
+     "task": "UT-CHARGE",
+     "applies": "yes",
+     "basis": "E1、E4：电量可独立耗尽。"
+    },
+    {
+     "task": "UT-SWAP",
+     "applies": "yes",
+     "basis": "E2、E4：更换整颗烟弹。"
+    },
+    {
+     "task": "UT-DOCK",
+     "applies": "yes",
+     "basis": "E1、E4：插入主机。"
+    }
+   ],
+   "product_states": [
+    {
+     "state": "PS-IN-USE",
+     "applies": "yes",
+     "basis": "M1、M3均有烟弹就位后的抽吸动作。"
+    },
+    {
+     "state": "PS-SEALED-USER",
+     "applies": "conditional",
+     "basis": "仅M3明确描述首次使用前的锁定与运输塞。"
+    }
+   ],
+   "flow_templates": [
+    {
+     "flow": "power",
+     "chain": [
+      "R-CHG",
+      "R-BATT"
+     ],
+     "interfaces": [
+      "M1磁吸USB充电口；内部充电电路未解析"
+     ],
+     "supported_by": [
+      "M1"
+     ],
+     "status": "sample_supported"
+    },
+    {
+     "flow": "liquid",
+     "chain": [
+      "R-SYSTEM",
+      "R-ATOM"
+     ],
+     "interfaces": [
+      "仅储液在弹内获证；弹内供液接口未知"
+     ],
+     "supported_by": [
+      "M1",
+      "M3"
+     ],
+     "status": "partially_supported"
+    }
+   ]
+  },
+  {
+   "id": "SYS-T",
+   "name": "保留可补液罐、独立更换雾化组件",
+   "definition": "可充电主机与罐体保留；用户既能开罐补液，也能在不丢弃罐体的情况下更换内部雾化组件。",
+   "required_relations": [
+    "充电、补液与换雾化组件均有型号级操作依据",
+    "可保留罐体容纳可更换雾化组件"
+   ],
+   "required_patterns": [
+    {
+     "type": "facet",
+     "dimension": "lifecycle",
+     "value_in": [
+      "可充电主机、保留罐体补液并独立换雾化组件"
+     ]
+    },
+    {
+     "type": "relation",
+     "from": {
+      "role": "R-SYSTEM",
+      "attrs": {
+       "boundary": "retained_tank"
+      }
+     },
+     "predicate": "houses",
+     "to": {
+      "role": "R-ATOM",
+      "attrs": {
+       "service": "replaceable"
+      }
+     }
+    }
+   ],
+   "level": "system",
+   "parent_ids": [],
+   "subsystem": "整机维护边界",
+   "assessments": {
+    "existence": "eTank Mini的填充和换件章分别支持两个维护入口。",
+    "independence": "耗材边界深入罐体内部；不能只按有无可拆罐体区分。",
+    "typicality": "一个整机锚点；T18E仅补充罐体层反例核查。",
+    "adoption": "有英国说明书，不证明截至日仍销售或结构占比。"
+   },
+   "origin": "a1_samples",
+   "variants": [
+    "本锚点为顶补液、开底换组件；未将开口朝向写为同类必要条件。"
+   ],
+   "exclusions": [
+    "仅整罐换新",
+    "只允许补液而无可换雾化组件依据"
+   ],
+   "sample_ids": [
+    "M2"
+   ],
+   "source_ids": [
+    "E3"
+   ],
+   "confidence": "高",
+   "reason": "同一说明书明确要求换件后重新装回原罐，排除了把换芯等同于换罐。",
+   "status": "provisional",
+   "user_tasks": [
+    {
+     "task": "UT-REFILL",
+     "applies": "yes",
+     "basis": "E3：开启罐顶注液。"
+    },
+    {
+     "task": "UT-SWAP",
+     "applies": "yes",
+     "basis": "E3：从罐底更换atomiser。"
+    },
+    {
+     "task": "UT-CHARGE",
+     "applies": "yes",
+     "basis": "E3：主机端micro-USB补电。"
+    }
+   ],
+   "product_states": [
+    {
+     "state": "PS-ACTIVATED",
+     "applies": "yes",
+     "basis": "E3：已补液且导液件已润湿。"
+    },
+    {
+     "state": "PS-IN-USE",
+     "applies": "yes",
+     "basis": "E3：解锁后按住按钮使用。"
+    }
+   ],
+   "flow_templates": [
+    {
+     "flow": "liquid",
+     "chain": [
+      "R-RES",
+      "R-WICK"
+     ],
+     "interfaces": [
+      "补液后的润湿路径；实际进液孔形状未知"
+     ],
+     "supported_by": [
+      "M2"
+     ],
+     "status": "sample_supported"
+    },
+    {
+     "flow": "heat",
+     "chain": [
+      "R-HEATER",
+      "R-WICK"
+     ],
+     "interfaces": [
+      "两端部件有证；接触几何未知"
+     ],
+     "supported_by": [
+      "M2"
+     ],
+     "status": "partially_supported"
+    }
+   ]
+  },
+  {
+   "id": "SUB-W",
+   "name": "仓供液、线圈外绕导液芯",
+   "definition": "储液区向导液件供液，加热线圈绕在导液件外部；供液与接触方向均是必要关系。",
+   "required_relations": [
+    "储液区供液至导液芯",
+    "线圈与导液芯耦合，方向为线圈外绕"
+   ],
+   "required_patterns": [
+    {
+     "type": "relation",
+     "from": {
+      "role": "R-RES"
+     },
+     "predicate": "feeds_liquid_to",
+     "to": {
+      "role": "R-WICK"
+     }
+    },
+    {
+     "type": "relation",
+     "from": {
+      "role": "R-HEATER"
+     },
+     "predicate": "couples_to",
+     "to": {
+      "role": "R-WICK"
+     }
+    },
+    {
+     "type": "facet",
+     "dimension": "coupling",
+     "value_in": [
+      "线圈外绕导液芯"
+     ]
+    }
+   ],
+   "level": "subsystem",
+   "parent_ids": [],
+   "subsystem": "储供液与发热耦合",
+   "assessments": {
+    "existence": "专利图1与[0021]–[0022]共同支持特定结构。",
+    "independence": "以热件与湿芯的空间关系区别于仅有两个部件名称。",
+    "typicality": "图例不能反映英国设备的典型芯体。",
+    "adoption": "英国样本中未确认该内部实现。"
+   },
+   "origin": "a1_samples",
+   "variants": [
+    "具体导液材料不作为必要条件；本图例不选定任一可选材料。"
+   ],
+   "exclusions": [
+    "只有coil、wick标签",
+    "只有仓到芯供液，但接触位置未知"
+   ],
+   "sample_ids": [
+    "T1"
+   ],
+   "source_ids": [
+    "E5"
+   ],
+   "confidence": "高",
+   "reason": "专利证据能支持技术存在，不能支持与任一英国主机的应用关系。",
+   "status": "provisional"
+  }
+ ],
+ "matches": [
+  {
+   "id": "m1p",
+   "sample_id": "M1",
+   "prototype_id": "SYS-P",
+   "status": "confirmed",
+   "reason": "整弹更换字段和主机容纳烟弹的r1均有型号原文。",
+   "source_ids": [
+    "E1",
+    "E2"
+   ],
+   "missing_relations": [],
+   "computed": {
+    "status": "confirmed",
+    "satisfied": [
+     "{\"type\": \"facet\", \"dimension\": \"lifecycle\", \"value_in\": [\"可充电主机换整弹\"]}",
+     "{\"type\": \"relation\", \"from\": {\"role\": \"R-SYSTEM\", \"attrs\": {\"boundary\": \"host\"}}, \"predicate\": \"houses\", \"to\": {\"role\": \"R-SYSTEM\", \"attrs\": {\"boundary\": \"replaceable_pod\"}}}"
+    ],
+    "missing": [],
+    "silent_negations": [],
+    "gate_version": "2.2.0"
+   }
+  },
+  {
+   "id": "m2t",
+   "sample_id": "M2",
+   "prototype_id": "SYS-T",
+   "status": "confirmed",
+   "reason": "罐内组件可取换，罐体可重复补液，主机可充电。",
+   "source_ids": [
+    "E3"
+   ],
+   "missing_relations": [],
+   "computed": {
+    "status": "confirmed",
+    "satisfied": [
+     "{\"type\": \"facet\", \"dimension\": \"lifecycle\", \"value_in\": [\"可充电主机、保留罐体补液并独立换雾化组件\"]}",
+     "{\"type\": \"relation\", \"from\": {\"role\": \"R-SYSTEM\", \"attrs\": {\"boundary\": \"retained_tank\"}}, \"predicate\": \"houses\", \"to\": {\"role\": \"R-ATOM\", \"attrs\": {\"service\": \"replaceable\"}}}"
+    ],
+    "missing": [],
+    "silent_negations": [],
+    "gate_version": "2.2.0"
+   }
+  },
+  {
+   "id": "m3p",
+   "sample_id": "M3",
+   "prototype_id": "SYS-P",
+   "status": "confirmed",
+   "reason": "留出手册第2、5、6节分别支持安装、充电、换弹。",
+   "source_ids": [
+    "E4"
+   ],
+   "missing_relations": [],
+   "computed": {
+    "status": "confirmed",
+    "satisfied": [
+     "{\"type\": \"facet\", \"dimension\": \"lifecycle\", \"value_in\": [\"可充电主机换整弹\"]}",
+     "{\"type\": \"relation\", \"from\": {\"role\": \"R-SYSTEM\", \"attrs\": {\"boundary\": \"host\"}}, \"predicate\": \"houses\", \"to\": {\"role\": \"R-SYSTEM\", \"attrs\": {\"boundary\": \"replaceable_pod\"}}}"
+    ],
+    "missing": [],
+    "silent_negations": [],
+    "gate_version": "2.2.0"
+   }
+  },
+  {
+   "id": "t1w",
+   "sample_id": "T1",
+   "prototype_id": "SUB-W",
+   "status": "confirmed",
+   "reason": "r7、r8与外绕方向均有图例对应文字；只确认专利图例匹配。",
+   "source_ids": [
+    "E5"
+   ],
+   "missing_relations": [],
+   "computed": {
+    "status": "confirmed",
+    "satisfied": [
+     "{\"type\": \"relation\", \"from\": {\"role\": \"R-RES\"}, \"predicate\": \"feeds_liquid_to\", \"to\": {\"role\": \"R-WICK\"}}",
+     "{\"type\": \"relation\", \"from\": {\"role\": \"R-HEATER\"}, \"predicate\": \"couples_to\", \"to\": {\"role\": \"R-WICK\"}}",
+     "{\"type\": \"facet\", \"dimension\": \"coupling\", \"value_in\": [\"线圈外绕导液芯\"]}"
+    ],
+    "missing": [],
+    "silent_negations": [],
+    "gate_version": "2.2.0"
+   }
+  },
+  {
+   "id": "m2w",
+   "sample_id": "M2",
+   "prototype_id": "SUB-W",
+   "status": "conditional",
+   "reason": "润湿时罐向wick供液，但coil是否外绕无对应证据。",
+   "source_ids": [
+    "E3"
+   ],
+   "missing_relations": [
+    "发热件与导液件接触",
+    "线圈在导液件外侧缠绕"
+   ],
+   "computed": {
+    "status": "conditional",
+    "satisfied": [
+     "{\"type\": \"relation\", \"from\": {\"role\": \"R-RES\"}, \"predicate\": \"feeds_liquid_to\", \"to\": {\"role\": \"R-WICK\"}}"
+    ],
+    "missing": [
+     "{\"type\": \"relation\", \"from\": {\"role\": \"R-HEATER\"}, \"predicate\": \"couples_to\", \"to\": {\"role\": \"R-WICK\"}}",
+     "{\"type\": \"facet\", \"dimension\": \"coupling\", \"value_in\": [\"线圈外绕导液芯\"]}"
+    ],
+    "silent_negations": [],
+    "gate_version": "2.2.0"
+   }
+  },
+  {
+   "id": "m1w",
+   "sample_id": "M1",
+   "prototype_id": "SUB-W",
+   "status": "evidence_missing",
+   "reason": "主机资料不足以确认指定烟弹的供液及缠绕关系。",
+   "source_ids": [
+    "E1",
+    "E2"
+   ],
+   "missing_relations": [
+    "仓向芯供液",
+    "线圈外绕湿芯"
+   ],
+   "computed": {
+    "status": "evidence_missing",
+    "satisfied": [],
+    "missing": [
+     "{\"type\": \"relation\", \"from\": {\"role\": \"R-RES\"}, \"predicate\": \"feeds_liquid_to\", \"to\": {\"role\": \"R-WICK\"}}",
+     "{\"type\": \"relation\", \"from\": {\"role\": \"R-HEATER\"}, \"predicate\": \"couples_to\", \"to\": {\"role\": \"R-WICK\"}}",
+     "{\"type\": \"facet\", \"dimension\": \"coupling\", \"value_in\": [\"线圈外绕导液芯\"]}"
+    ],
+    "silent_negations": [],
+    "gate_version": "2.2.0"
+   }
+  },
+  {
+   "id": "m3w",
+   "sample_id": "M3",
+   "prototype_id": "SUB-W",
+   "status": "evidence_missing",
+   "reason": "预装烟弹与运输塞没有说明雾化支路内部。",
+   "source_ids": [
+    "E4"
+   ],
+   "missing_relations": [
+    "储液区至导液件",
+    "热液接触及外绕方向"
+   ],
+   "computed": {
+    "status": "evidence_missing",
+    "satisfied": [],
+    "missing": [
+     "{\"type\": \"relation\", \"from\": {\"role\": \"R-RES\"}, \"predicate\": \"feeds_liquid_to\", \"to\": {\"role\": \"R-WICK\"}}",
+     "{\"type\": \"relation\", \"from\": {\"role\": \"R-HEATER\"}, \"predicate\": \"couples_to\", \"to\": {\"role\": \"R-WICK\"}}",
+     "{\"type\": \"facet\", \"dimension\": \"coupling\", \"value_in\": [\"线圈外绕导液芯\"]}"
+    ],
+    "silent_negations": [],
+    "gate_version": "2.2.0"
+   }
+  }
+ ],
+ "classification_decisions": [
+  {
+   "id": "d1",
+   "sample_ids": [
+    "M1"
+   ],
+   "decision": "new_system",
+   "level": "system",
+   "reason": "按可保留主机与可换整弹建立维护原型，不限定芯材。",
+   "evidence_ids": [
+    "E1",
+    "E2"
+   ],
+   "next_action": "以其他品牌英国说明书复查可迁移性。"
+  },
+  {
+   "id": "d2",
+   "sample_ids": [
+    "M2"
+   ],
+   "decision": "new_system",
+   "level": "system",
+   "reason": "罐体保留而其内部组件可换，用户补液与换件互不替代。",
+   "evidence_ids": [
+    "E3"
+   ],
+   "next_action": "寻找不同补液口或换芯接口的同类英国整机。"
+  },
+  {
+   "id": "d3",
+   "sample_ids": [
+    "T1"
+   ],
+   "decision": "new_subplatform",
+   "level": "subsystem",
+   "reason": "两个有方向的关系定义一个热液子系统，不产生英国整机实例。",
+   "evidence_ids": [
+    "E5"
+   ],
+   "next_action": "取得明确对应某英国耗材SKU的剖面后再审应用关系。"
+  },
+  {
+   "id": "d4",
+   "sample_ids": [
+    "M3"
+   ],
+   "decision": "existing_instance",
+   "level": "system",
+   "reason": "按键锁改变启用条件，不改变主机与烟弹的更换边界。",
+   "evidence_ids": [
+    "E4"
+   ],
+   "next_action": "锁定方式保留在控制维度，不另建整机原型。"
+  },
+  {
+   "id": "d5",
+   "sample_ids": [
+    "M2"
+   ],
+   "decision": "insufficient_evidence",
+   "level": "subsystem",
+   "reason": "独立换雾化组件不意味着其线圈外绕导液芯。",
+   "evidence_ids": [
+    "E3",
+    "E5"
+   ],
+   "next_action": "先核eTank Mini雾化组件料号，再查同料号剖面或拆解。"
+  }
+ ],
+ "platform_contracts": [
+  {
+   "id": "C-P",
+   "name": "可充电主机换整弹：维护边界合约",
+   "version": "0.1-draft",
+   "system_id": "SYS-P",
+   "subsystem_rules": {
+    "required": [],
+    "allowed": [],
+    "excluded": []
+   },
+   "axis_values": {
+    "补液": "整弹替换已核；用户能否向弹内加液不作为本合约断言",
+    "电源": "保留可充电主机",
+    "启用": "两锚点均抽吸启动，非整机分类必要条件",
+    "容量档": null,
+    "油仓可视": null,
+    "芯材": null,
+    "子系统约束": "主机必须接纳可换整弹；未锁定任何目录内热液子平台"
+   },
+   "tasks": [
+    "UT-DOCK",
+    "UT-SWAP",
+    "UT-CHARGE"
+   ],
+   "states": [
+    "PS-IN-USE"
+   ],
+   "flow_templates": [
+    {
+     "flow": "power",
+     "chain": [
+      "R-CHG",
+      "R-BATT"
+     ],
+     "interfaces": [
+      "M1磁吸USB；不迁移至M3"
+     ],
+     "supported_by": [
+      "M1"
+     ],
+     "status": "sample_supported"
+    }
+   ],
+   "anchor_samples": [
+    "M1",
+    "M3"
+   ],
+   "unknowns": [
+    "不同弹SKU的介质、耦合、容量、仓体补气"
+   ],
+   "downstream_refs": []
+  },
+  {
+   "id": "C-T",
+   "name": "可补液罐与可换内部雾化组件：维护边界合约",
+   "version": "0.1-draft",
+   "system_id": "SYS-T",
+   "subsystem_rules": {
+    "required": [],
+    "allowed": [],
+    "excluded": []
+   },
+   "axis_values": {
+    "补液": "用户向保留的罐体补液",
+    "电源": "可充电主机",
+    "启用": "锚点按键启动",
+    "容量档": null,
+    "锚点最大容量_mL": 2,
+    "油仓可视": "锚点有间接证据；不设为必要条件",
+    "芯材": null,
+    "子系统约束": "罐内雾化组件必须独立可换；SUB-W未确认，不列为必需"
+   },
+   "tasks": [
+    "UT-REFILL",
+    "UT-SWAP",
+    "UT-CHARGE"
+   ],
+   "states": [
+    "PS-ACTIVATED",
+    "PS-IN-USE"
+   ],
+   "flow_templates": [
+    {
+     "flow": "liquid",
+     "chain": [
+      "R-RES",
+      "R-WICK"
+     ],
+     "interfaces": [
+      "锚点补液后润湿；运行时压差未核"
+     ],
+     "supported_by": [
+      "M2"
+     ],
+     "status": "sample_supported"
+    }
+   ],
+   "anchor_samples": [
+    "M2"
+   ],
+   "unknowns": [
+    "密封件所在接面",
+    "工作时仓体补气",
+    "发热件与导液件接触方式"
+   ],
+   "downstream_refs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "card-T",
+   "prototype_id": "SYS-T",
+   "title": "eTank Mini：换的是罐内雾化组件，不是整罐",
+   "summary": "顶端补液、底端换组件，主机另行充电。三个动作各有不同接口；这是与整弹更换最有辨识力的差别。",
+   "claims": [
+    {
+     "id": "cl1",
+     "text": "打开底座换入新atomiser后，原clearomiser重新装回主机。",
+     "kind": "manufacturer_disclosure",
+     "confidence": "高",
+     "reason": "换件步骤连续指向同一罐体。",
+     "source_ids": [
+      "E3"
+     ]
+    },
+    {
+     "id": "cl2",
+     "text": "润湿操作能证明液体进入wick，不能证明coil外绕wick。",
+     "kind": "inference",
+     "confidence": "高",
+     "reason": "介质、线圈均有文字定位，接触几何没有。",
+     "source_ids": [
+      "E3"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "role": "appearance",
+     "status": "missing",
+     "relation": "corresponding_product",
+     "caption": "英国eTank Mini整机外观槽位",
+     "reason": "未交付可移植位图；下一步从E3提取并锁定对应型号图。",
+     "source_id": "E3"
+    },
+    {
+     "role": "internal",
+     "status": "missing",
+     "relation": "corresponding_product",
+     "caption": "该机可换atomiser内部剖面",
+     "reason": "换件说明不等于内部剖面；需同料号厂图或拆解，不以EP图1替代。",
+     "source_id": "E3"
+    }
+   ],
+   "modules": [
+    "充电主机与不可换电池",
+    "玻璃罐、罐顶、底座",
+    "可换atomiser、内部coil、导液wick",
+    "按钮；电控板拓扑未知"
+   ],
+   "paths": [
+    "补液→罐壁内侧；中心孔不是注液口",
+    "初次润湿：罐内液体→wick",
+    "用户操作：罐体与主机分离→开底换组件→原罐装回"
+   ],
+   "variants": [
+    "2 mL为此型号罐体最大容量，不定义整个原型。"
+   ],
+   "gaps": [
+    "缺同件号内部原图、电连接细节及密封截面。"
+   ]
+  },
+  {
+   "id": "card-W",
+   "prototype_id": "SUB-W",
+   "title": "专利图1：仓36、导液芯32与外绕线圈30",
+   "summary": "图1把供液、热液接触与吸入气路分开画出。此卡说明一种内部实现，不是Vuse产品拆解。",
+   "claims": [
+    {
+     "id": "cl3",
+     "text": "线圈30包绕导液芯32，仓36向芯补液；气流经过中心通道34。",
+     "kind": "patent_disclosure",
+     "confidence": "高",
+     "reason": "图1编号分别与[0021]、[0022]、[0025]对应。",
+     "source_ids": [
+      "E5"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "role": "appearance",
+     "status": "missing",
+     "relation": "analogous_patent",
+     "caption": "EP3629784B1图1，PDF第8页为剖面，不是商业宿主外观",
+     "reason": "没有已确认采用此图例的英国商品，不能指定外观图。",
+     "source_id": "E5"
+    },
+    {
+     "role": "internal",
+     "status": "missing",
+     "relation": "analogous_patent",
+     "caption": "EP3629784B1，图1，PDF第8页；已核30/32/34/36，仅作技术参照。",
+     "reason": "原图已在公报中逐号核对，但本JSON未嵌入图片资产；可按页提取，不能标为已交付图片。",
+     "source_id": "E5"
+    }
+   ],
+   "modules": [
+    "供电段14与电池22",
+    "电控24、传感器26",
+    "仓36、芯32、线圈30",
+    "中心通道34与吸入口38"
+   ],
+   "paths": [
+    "液：36→32端部→32中央",
+    "热：30作用于32内液体",
+    "气：20→34→38"
+   ],
+   "variants": [
+    "[0023]吸液填料是替代描述，未并入图1。"
+   ],
+   "gaps": [
+    "材料未唯一指定；英国产品采用情况无法判断。"
+   ]
+  }
+ ],
+ "coverage": {
+  "summary": "4个矩阵单元包含3个英国型号、1个境外技术图例，不是4个英国商品。两个整机原型按换件边界区分；热液子平台仅在专利图例中匹配。三款商品全部来自同一品牌。2张代表卡覆盖3个目录项中的2项，未交付本地图片资产。",
+  "gaps": [
+   {
+    "priority": "P0",
+    "object": "M1、M3具体配套弹SKU；M2具体atomiser料号",
+    "judgment": "无法判断三款产品的发热—导液接触几何。",
+    "missing": "带版本和件号的厂商剖面、BOM或对应拆解；优先能同时定位发热件、导液件与储液区。",
+    "next": "先锁定英国套装条码和耗材件号，再按件号取图并逐边核验；未取得前不得连接SUB-W。"
+   },
+   {
+    "priority": "P0",
+    "object": "三个英国型号的仓体均压与密封",
+    "judgment": "无法判断补气是否与抽吸气路共用，也不能认定漏液根因。",
+    "missing": "同配置气液剖面、密封接触双方及阀的工作状态。",
+    "next": "对照仓—气道—外界三端建立接口表；运输塞与运行阀分列。"
+   },
+   {
+    "priority": "P1",
+    "object": "英国地域与路线覆盖",
+    "judgment": "无法判断其他品牌、一次用毕历史型、带外置补充仓型、可注液换整弹型的代表性。",
+    "missing": "带时间的英国型号目录、配置对应的手册及四地渠道证据。",
+    "next": "分品牌和维护动作取样；整机资料与耗材资料用条码或兼容表连接。"
+   },
+   {
+    "priority": "P1",
+    "object": "Prism T18E",
+    "judgment": "罐可沿壁补液、从底部换coil已核；英国宿主整机无法判断。",
+    "missing": "英国套装型号、配套电源与该罐的明确关联。",
+    "next": "查英国包装或同配置整机手册；不可借T18非E版参数补齐。",
+    "source_ids": [
+     "E6"
+    ]
+   },
+   {
+    "priority": "P0",
+    "object": "正式发布",
+    "judgment": "无法判断包校验、S1正式准入和稳定性是否通过。",
+    "missing": "执行环境、完整共享协议文件、Library回执、独立审核。",
+    "next": "先履行共享入口与补证工单，再运行匹配、校验、正式标签和独立复核。"
+   }
+  ],
+  "unmatched_sample_ids": [],
+  "dimension_counts": {
+   "lifecycle": {
+    "known": 3,
+    "unknown": 1,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "power": {
+    "known": 4,
+    "unknown": 0,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "conversion": {
+    "known": 1,
+    "unknown": 3,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "heater": {
+    "known": 2,
+    "unknown": 2,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "medium": {
+    "known": 2,
+    "unknown": 2,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "coupling": {
+    "known": 1,
+    "unknown": 3,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "storage_feed": {
+    "known": 4,
+    "unknown": 0,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "air_pressure": {
+    "known": 2,
+    "unknown": 2,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "branch_control": {
+    "known": 1,
+    "unknown": 3,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "interfaces": {
+    "known": 4,
+    "unknown": 0,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "capacity_class": {
+    "known": 1,
+    "unknown": 3,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "tank_visibility": {
+    "known": 1,
+    "unknown": 3,
+    "conflict": 0,
+    "not_applicable": 0
+   },
+   "user_controls": {
+    "known": 4,
+    "unknown": 0,
+    "conflict": 0,
+    "not_applicable": 0
+   }
+  },
+  "cross_checks": [
+   {
+    "test": "产品形态×热液子平台",
+    "rows": [
+     {
+      "system": "SYS-P",
+      "samples": [
+       "M1",
+       "M3"
+      ],
+      "SUB-W": "均缺证"
+     },
+     {
+      "system": "SYS-T",
+      "samples": [
+       "M2"
+      ],
+      "SUB-W": "仅供液段支持；外绕待证"
+     },
+     {
+      "system": null,
+      "samples": [
+       "T1"
+      ],
+      "SUB-W": "专利图例支持；维护形态未锁定"
+     }
+    ]
+   },
+   {
+    "test": "同为可换件但粒度不同",
+    "result": "M1换整弹，M2换罐内组件；E6说明罐体层可单独核实，但不能仅凭罐体说明推定整机电源。",
+    "source_ids": [
+     "E2",
+     "E3",
+     "E6"
+    ]
+   },
+   {
+    "test": "图号和备选项",
+    "result": "E5图1的线圈30不是图2的210；备选的声学元件和权利要求中的金属网不计为图1采用。",
+    "source_ids": [
+     "E5"
+    ]
+   },
+   {
+    "test": "known计数口径",
+    "result": "只要限定子事实有值即计known，不表示整个维度都已解决。例如storage_feed四例均有储液或供液信息，三个商品的完整运行供液路径仍未核。M2可视性是推断，不参与确认门控。"
+   }
+  ],
+  "not_searched": [
+   "MHRA逐SKU通报名单与四地铺货",
+   "独立拆解数据库及样件采购",
+   "超声路线的独立实施例和英国宿主",
+   "跨品牌供应商平台、论文与专利族扩展",
+   "专利英国生效或法律状态、截至日法规、销量和市场份额"
+  ],
+  "match_disagreements": [],
+  "ctq_focus": {
+   "ctq_ids": [],
+   "dimensions": [
+    "storage_feed",
+    "air_pressure",
+    "interfaces",
+    "coupling"
+   ],
+   "known": [
+    "E3：初次润湿与中心孔避让；E5：毛细供液与外绕关系。"
+   ],
+   "unknown": [
+    "无A2冻结CTQ；无商品的仓体补气、运行密封与漏液发生率证据。"
+   ]
+  },
+  "holdout_note": "M3占4个矩阵单元的25%，只用于检验既定换弹边界；同品牌留出，不是跨品牌、独立执行或盲测验证。"
+ },
+ "runs": [
+  {
+   "id": "B1",
+   "inputs": [
+    "用户提供的技能、输出契约、液态雾化字典和词表",
+    "用户提供的K0 provisional快照"
+   ],
+   "queries": [],
+   "evidence_ids": [],
+   "decisions": [
+    "以K0-002限定地域，以K0-003区分充电、换弹、补液和换芯，以K0-004建立三流骨架；仅作检索先验。"
+   ],
+   "outputs": [
+    "13维字典；功能骨架：电源与控制、储供液、能量转换、进出气、用户维护接口。输入为液体、空气、电能和操作；输出为气溶胶及状态指示。"
+   ],
+   "gaps": [
+    "未提供市场桥接及S1 v3.2独立协议全文、A1_context或可执行仓库；仅按已给契约工作。"
+   ],
+   "status": "原型范围已界定，前置集成未运行"
+  },
+  {
+   "id": "B2",
+   "inputs": [
+    "型号—操作—部件矩阵",
+    "储液—导液—发热反向检索"
+   ],
+   "queries": [
+    "site:vuse.com gb UK Vuse Pro One device prefilled pod guide click magnetic charging mesh",
+    "site:innokin.com UK Endura T18E tank replace coil refill UK manual",
+    "site:patentimages.storage.googleapis.com electronic cigarette wick encircled heating wire electronic atomizer Fig wick patent EP",
+    "从Reload英国指南的关联条目打开eTank Mini指南；在Pro产品页查ceramic、1.9ml，未得到对应文本。"
+   ],
+   "evidence_ids": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+   ],
+   "decisions": [
+    "Pro One瑞士站不移入英国；英国经典Pro按实际命中另建。",
+    "T18E按PDF正文定名，仅作部件旁证。",
+    "EP3629784B1不同页合并为一份公报；其他专利检索命中未做实施例核读，不入矩阵。"
+   ],
+   "outputs": [
+    "三份英国型号单元、一个专利图例；六份核读原文，E1/E2同源同型号。"
+   ],
+   "gaps": [
+    "无同型号独立拆解；产品侧严重偏向一个品牌。"
+   ],
+   "status": "双向召回已执行，非穷尽"
+  },
+  {
+   "id": "B3",
+   "inputs": [
+    "四个配置单元及原文定位"
+   ],
+   "queries": [
+    "核读E5图1第8页，逐号对照[0018]–[0025]；核对E3换件与润湿章节。"
+   ],
+   "evidence_ids": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+   ],
+   "decisions": [
+    "只把原文支持的部分写入关系；材料备选不选定，推断不作为门控证据。"
+   ],
+   "outputs": [
+    "逐样本facets、实体、条件关系、装配接口及专利图例结构。"
+   ],
+   "gaps": [
+    "正式S1记录和独立语义审核未完成。"
+   ],
+   "status": "原文标注草案完成"
+  },
+  {
+   "id": "B4",
+   "inputs": [
+    "结构关系与维护维度"
+   ],
+   "queries": [],
+   "evidence_ids": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+   ],
+   "decisions": [
+    "整机按维护分界，热液子平台按有方向的内部关系；不以一个英国商品同时匹配两层为前提。"
+   ],
+   "outputs": [
+    "2个整机原型、1个技术子平台、2份草案合约、人工匹配及必要原子。"
+   ],
+   "gaps": [
+    "未运行compute_matches.py；computed依约留给落盘脚本。"
+   ],
+   "status": "人工归纳，待复算"
+  },
+  {
+   "id": "B5",
+   "inputs": [
+    "M3留出型号",
+    "M2与T1的同名部件对照",
+    "E6罐体手册"
+   ],
+   "queries": [],
+   "evidence_ids": [
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+   ],
+   "decisions": [
+    "锁定功能不拆整机；无热液几何不判外绕；罐体与整机不混计。"
+   ],
+   "outputs": [
+    "逐维覆盖计数、形态×子平台对照、留出与补证清单。"
+   ],
+   "gaps": [
+    "无跨品牌整机留出、固定输入重复、实体工程验证或计算分歧裁决。"
+   ],
+   "status": "完成本轮人工边界审查"
+  },
+  {
+   "id": "B6",
+   "inputs": [
+    "本轮草案目录及来源定位"
+   ],
+   "queries": [],
+   "evidence_ids": [
+    "E3",
+    "E5"
+   ],
+   "decisions": [
+    "商品卡与技术参照卡分开；已阅原图而未携带图片资产仍标missing。"
+   ],
+   "outputs": [
+    "两张代表卡；可落盘的待校验bundle。"
+   ],
+   "gaps": [
+    "未执行test_match_gate.py、compute_matches.py、validate_bundle.py、validate_v32.py formal或render_atlas.py；未获发布批准。"
+   ],
+   "status": "草案交接，不是正式入库"
+  }
+ ],
+ "round": 1,
+ "vocab_version": "2.1.0",
+ "legacy_option_map": {},
+ "peer_inputs": [],
+ "writebacks": [],
+ "receipt": {
+  "input": "用户随请求提供的01_k0/core_brief.json",
+  "base_sha256": "8ad6959a2d53aef267c5dcbbb22c6c30c1df5d148de0ff0d84629344ad72df5a",
+  "used": [
+   "K0-002：地域限制",
+   "K0-003：维护边界拆分",
+   "K0-004：功能检索骨架"
+  ],
+  "use_limit": "未将K0先验作为产品证据。没有group_entry或Library执行回执；未声称已查库、派单、提交或审批。"
+ },
+ "s1_candidate_notes": [
+  {
+   "sample_id": "M1",
+   "source_ids": [
+    "E1",
+    "E2"
+   ],
+   "locator": "E1 Quick Start、Charge level indicators；E2 How to change your pod",
+   "S1a": "主机固定烟弹，充电与换弹的对象不同。",
+   "S1b": "厂商提示主机先缺电时烟弹仍可能有液；低出雾不能单独判断耗材耗尽。无诊断准确率。",
+   "S1c": "具体动作：先识别电量与弹状态→分别补电或换弹→抽象为两个独立维护边界。",
+   "S1d": "分析候选：按可更换单元分割；不表述为厂商设计动机。"
+  },
+  {
+   "sample_id": "M2",
+   "source_ids": [
+    "E3"
+   ],
+   "locator": "Quick Start；How to replace；液位与wick提示",
+   "S1a": "罐内可换雾化组件；保留罐体向wick供液。",
+   "S1b": "指南将液位低于atomiser肩部与wick干燥风险联系；不是已验证失效率。",
+   "S1c": "沿壁补液和开底换件分别服务液体耗尽与组件劣化→区分物料补充和部件维护。",
+   "S1d": "分析候选：将耗损组件分离为独立换件；不推断寿命改善量。"
+  },
+  {
+   "sample_id": "T1",
+   "source_ids": [
+    "E5"
+   ],
+   "locator": "[0021]、[0022]、[0025]，图1",
+   "S1a": "仓36向芯32补液；线圈30绕芯；气流通过中央通道34。",
+   "S1b": "原文给出芯内液体汽化后由仓补液的因果链；能否在特定抽吸间隔维持一致供液未经本轮验证。",
+   "S1c": "导液件跨越储液区和作用区→以毛细输送连接液体储存与局部汽化。",
+   "S1d": "分析候选：利用多孔介质输送液体；不能把特定纤维材料认作图1必需特征。"
+  },
+  {
+   "sample_id": "M3",
+   "source_ids": [
+    "E4"
+   ],
+   "locator": "§1–6",
+   "S1a": "磁吸安装、按键解锁、抽吸启用和换弹是不同动作。",
+   "S1b": "首次使用前主机锁定，须解锁才进入可抽吸启用状态；指南没有误启动率数据。",
+   "S1c": "把启用许可与实际触发分开→状态门控不等于多芯切换。",
+   "S1d": "分析候选：按状态分离控制动作；无依据认定锁定电路的实现方式。"
+  }
+ ],
+ "validation_status": {
+  "publication": "未发布",
+  "originals": "品牌原文和专利图例已核；不等于实物验证",
+  "candidate_separation": "原文事实见facets、entities、relations；原型和合约为草案，S1笔记非正式标签。未定宿主的T18E仅作旁证。",
+  "formal_tags": "未运行；无正式深打入库记录",
+  "match_gate": "待落盘执行",
+  "bundle_validator": "未运行",
+  "independent_review": "未执行",
+  "engineering_validation": "未执行",
+  "stability": "单轮，不主张稳定性"
+ }
+}

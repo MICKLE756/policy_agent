@@ -1,0 +1,299 @@
+{
+  "schema": "library-source-profiles/1.2",
+  "profiles": {
+    "coded_product_table": {
+      "domains": [
+        "I",
+        "S",
+        "F",
+        "P",
+        "DES",
+        "M",
+        "L"
+      ],
+      "role": "archived_secondary",
+      "kinds": [
+        "product_table_row"
+      ],
+      "specialist_domains": []
+    },
+    "coded_voc": {
+      "domains": [
+        "U",
+        "H"
+      ],
+      "role": "archived_coded_summary",
+      "kinds": [
+        "voc_coded",
+        "social_coded_row"
+      ],
+      "specialist_domains": [
+        "U",
+        "H"
+      ]
+    },
+    "structure_review": {
+      "domains": [
+        "I",
+        "S",
+        "L",
+        "T"
+      ],
+      "role": "archived_structure_review",
+      "kinds": [
+        "research_observation"
+      ],
+      "specialist_domains": [
+        "S",
+        "T"
+      ]
+    },
+    "official_manual_or_spec": {
+      "domains": [
+        "I",
+        "S",
+        "F",
+        "P",
+        "DES",
+        "M",
+        "L"
+      ],
+      "role": "manufacturer_statement",
+      "kinds": [
+        "extraction_source",
+        "source_block"
+      ],
+      "specialist_domains": [
+        "S"
+      ]
+    },
+    "regulatory_document": {
+      "domains": [
+        "I",
+        "R",
+        "S",
+        "P",
+        "M",
+        "H",
+        "T"
+      ],
+      "role": "regulatory_record",
+      "kinds": [
+        "extraction_source",
+        "source_block"
+      ],
+      "specialist_domains": [
+        "R",
+        "S",
+        "T"
+      ]
+    },
+    "teardown_or_test": {
+      "domains": [
+        "I",
+        "S",
+        "F",
+        "P",
+        "T",
+        "DES"
+      ],
+      "role": "independent_observation",
+      "kinds": [
+        "extraction_source",
+        "source_block"
+      ],
+      "specialist_domains": [
+        "S",
+        "P",
+        "T"
+      ]
+    },
+    "product_image": {
+      "domains": [
+        "I",
+        "DES"
+      ],
+      "role": "visual_observation",
+      "kinds": [
+        "source_block"
+      ],
+      "specialist_domains": [
+        "I",
+        "DES"
+      ]
+    },
+    "sales_snapshot": {
+      "domains": [
+        "V",
+        "I"
+      ],
+      "role": "statistical_observation",
+      "kinds": [
+        "sales_label_row"
+      ],
+      "specialist_domains": [
+        "V",
+        "I"
+      ]
+    },
+    "patent_or_paper": {
+      "domains": [
+        "S",
+        "P",
+        "T",
+        "I"
+      ],
+      "role": "technical_document",
+      "kinds": [
+        "extraction_source",
+        "source_block"
+      ],
+      "specialist_domains": [
+        "S",
+        "P",
+        "T",
+        "I"
+      ]
+    },
+    "historical_report": {
+      "domains": [
+        "I",
+        "S",
+        "F",
+        "P",
+        "M",
+        "H",
+        "U",
+        "V",
+        "R",
+        "L",
+        "T",
+        "DES",
+        "Q",
+        "C"
+      ],
+      "role": "secondary_report",
+      "kinds": [
+        "source_block"
+      ],
+      "specialist_domains": [
+        "I",
+        "S",
+        "F",
+        "P",
+        "M",
+        "H",
+        "U",
+        "V",
+        "R",
+        "L",
+        "T",
+        "DES",
+        "Q",
+        "C"
+      ]
+    },
+    "raw_voc": {
+      "domains": [
+        "U",
+        "H"
+      ],
+      "role": "user_self_report",
+      "kinds": [
+        "extraction_source",
+        "source_block"
+      ],
+      "specialist_domains": [
+        "U",
+        "H"
+      ]
+    },
+    "liquid_spec": {
+      "domains": [
+        "I",
+        "Q",
+        "R"
+      ],
+      "role": "manufacturer_statement",
+      "kinds": [
+        "extraction_source",
+        "source_block"
+      ],
+      "specialist_domains": [
+        "Q",
+        "R"
+      ]
+    },
+    "channel_transaction_record": {
+      "domains": [
+        "C",
+        "V",
+        "I"
+      ],
+      "role": "authorized_transaction_or_observation",
+      "kinds": [
+        "extraction_source",
+        "source_block"
+      ],
+      "specialist_domains": [
+        "C",
+        "V",
+        "I"
+      ]
+    },
+    "search_observation": {
+      "domains": [
+        "H"
+      ],
+      "role": "search_measurement",
+      "kinds": [
+        "extraction_source",
+        "source_block"
+      ],
+      "specialist_domains": [
+        "H"
+      ]
+    }
+  },
+  "always_specialist": [
+    "S.06",
+    "S.25",
+    "S.26",
+    "S.28",
+    "S.29",
+    "S.30",
+    "S.31",
+    "S.32",
+    "S.33",
+    "S.34",
+    "S.35",
+    "DES.09",
+    "DES.10",
+    "L.02",
+    "L.04",
+    "L.05",
+    "L.06",
+    "L.08",
+    "R.05",
+    "P.06",
+    "P.07",
+    "P.08",
+    "P.09",
+    "P.10"
+  ],
+  "source_not_applicable_is_not_product_absence": true,
+  "field_source_limits": {
+    "DES.09": [
+      "product_image"
+    ],
+    "DES.10": [
+      "product_image"
+    ],
+    "R.04": [
+      "regulatory_document"
+    ],
+    "U.01": [
+      "raw_voc"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+ "release_id": "EWM-<ctq>-<yyyymmdd>-r<n>",
+ "ctq_id": "",
+ "as_of": "",
+ "round": 1,
+ "shared_layer_version": "2.0.0",
+ "variable_dictionary": {
+  "path": "",
+  "version": "",
+  "sha256": ""
+ },
+ "snapshots": [
+  {
+   "expert": "process_card|case_records|a1|a2|manufacturing|conditions|tree|cross_tree|component_tree|a4|maturity|mechanism|failure|causality|solutions|monitoring",
+   "snapshot_id": "",
+   "skill_version": "",
+   "path": "",
+   "sha256": "",
+   "produced_in_round": 1,
+   "consumes": [
+    {
+     "snapshot_id": "",
+     "produced_in_round": 0,
+     "fields_used": []
+    }
+   ],
+   "waivers": [
+    {
+     "expert": "",
+     "reason": "",
+     "approved_by": ""
+    }
+   ],
+   "consumes_writebacks": []
+  }
+ ],
+ "dependency_triggers": [
+  {
+   "trigger_id": "",
+   "event": "",
+   "source_snapshot": "",
+   "affected": [
+    {
+     "expert": "",
+     "object_ids": [],
+     "action": "recheck|rescore|redraw"
+    }
+   ],
+   "status": "open|done"
+  }
+ ],
+ "joint_validation_matrix": {
+  "path": "",
+  "rows": 0
+ },
+ "independence": {
+  "root_evidence_dedup": true,
+  "note": ""
+ },
+ "mode": "normal|refresh"
+}

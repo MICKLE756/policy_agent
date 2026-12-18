@@ -1,0 +1,112 @@
+[
+  {
+    "id": "C001",
+    "publisher": "Financial Times Visual Journalism Team",
+    "url": "https://github.com/Financial-Times/chart-doctor/blob/main/visual-vocabulary/README.md",
+    "purpose": [
+      "图表选型",
+      "信息关系",
+      "报告表达"
+    ],
+    "cadence_days": 90
+  },
+  {
+    "id": "C002",
+    "publisher": "Gapminder",
+    "url": "https://www.gapminder.org/fw/world-health-chart/",
+    "purpose": [
+      "多维关联",
+      "时间演变",
+      "交互"
+    ],
+    "cadence_days": 30
+  },
+  {
+    "id": "C003",
+    "publisher": "Our World in Data",
+    "url": "https://ourworldindata.org/grapher/life-expectancy",
+    "purpose": [
+      "长期趋势",
+      "数据溯源",
+      "可复算"
+    ],
+    "cadence_days": 30
+  },
+  {
+    "id": "C004",
+    "publisher": "UK Office for National Statistics",
+    "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/showing-uncertainty-in-charts",
+    "purpose": [
+      "不确定性",
+      "证据强度",
+      "统计比较"
+    ],
+    "cadence_days": 90
+  },
+  {
+    "id": "C005",
+    "publisher": "UK Office for National Statistics",
+    "url": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/small-multiple-charts",
+    "purpose": [
+      "交叉比较",
+      "多对象趋势",
+      "共同基准"
+    ],
+    "cadence_days": 90
+  },
+  {
+    "id": "C006",
+    "publisher": "UK Office for National Statistics",
+    "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/annotations",
+    "purpose": [
+      "事件",
+      "转折",
+      "时间轴"
+    ],
+    "cadence_days": 90
+  },
+  {
+    "id": "C007",
+    "publisher": "Lawrence Livermore National Laboratory",
+    "url": "https://star.llnl.gov/energy-homeland-security/energy-security/energy-flow-charts",
+    "purpose": [
+      "流向",
+      "守恒",
+      "系统关系"
+    ],
+    "cadence_days": 30
+  },
+  {
+    "id": "C008",
+    "publisher": "NIST/SEMATECH Engineering Statistics Handbook",
+    "url": "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc322.htm",
+    "purpose": [
+      "工程质量",
+      "过程监控",
+      "异常检测"
+    ],
+    "cadence_days": 30
+  },
+  {
+    "id": "C009",
+    "publisher": "World Meteorological Organization / Ed Hawkins",
+    "url": "https://public.wmo.int/site/science-action/warming-stripes",
+    "purpose": [
+      "长时序",
+      "模式识别",
+      "热力图"
+    ],
+    "cadence_days": 30
+  },
+  {
+    "id": "C010",
+    "publisher": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=65344",
+    "purpose": [
+      "口径差异",
+      "并列对照",
+      "数据审核"
+    ],
+    "cadence_days": 30
+  }
+]

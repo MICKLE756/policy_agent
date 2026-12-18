@@ -1,0 +1,95 @@
+{
+  "schema": "vis-learning-regression/1.1",
+  "tests": [
+    {
+      "test": "13 seed records persist",
+      "result": "pass"
+    },
+    {
+      "test": "duplicate case revision",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "duplicate original source/locator",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "unsafe source URL",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "same author cannot self-approve",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "text-only source cannot be classic",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "low score blocks approval",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "separate reference review persisted (fixture only)",
+      "result": "pass"
+    },
+    {
+      "test": "case revision invalidates approval",
+      "result": "pass"
+    },
+    {
+      "test": "stale case review",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "feedback accepted",
+      "result": "pass"
+    },
+    {
+      "test": "feedback research trigger",
+      "result": "pass"
+    },
+    {
+      "test": "periodic source and open scan triggers",
+      "result": "pass"
+    },
+    {
+      "test": "external runner protocol fixture",
+      "result": "pass"
+    },
+    {
+      "test": "proposal binds candidate file and case hash",
+      "result": "pass"
+    },
+    {
+      "test": "proposal self-approval blocked",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "changed source case blocks proposal release",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "event hash chain tampering detected",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "shared reference repeated with identical values",
+      "result": "pass"
+    },
+    {
+      "test": "reference length mismatch",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "reference missing basis",
+      "result": "rejected_as_expected"
+    },
+    {
+      "test": "reference duplicates series name",
+      "result": "rejected_as_expected"
+    }
+  ],
+  "status": "passed",
+  "scope": "程序合成测试；不构成真实搜索、专家复审或生产部署"
+}

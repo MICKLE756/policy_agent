@@ -1,0 +1,868 @@
+[
+  {
+    "id": "bar",
+    "name": "横向条形图",
+    "group": "G01",
+    "implementation": "plotly",
+    "use": "离散类别排名或绝对量比较",
+    "guard": "单位、分母不一致时不直接比较",
+    "required_data": [
+      "labels",
+      "values",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "grouped_bar",
+    "name": "分组柱状图",
+    "group": "G01",
+    "implementation": "plotly",
+    "use": "同一类别多组同期数据对照",
+    "guard": "组间口径必须一致，独立调查不可假装同一序列",
+    "required_data": [
+      "labels",
+      "series",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "lollipop",
+    "name": "棒棒糖图",
+    "group": "G01",
+    "implementation": "plotly",
+    "use": "多类别单指标的稀疏比较",
+    "guard": "不是趋势图，不编码不明精度",
+    "required_data": [
+      "labels",
+      "values",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "dumbbell",
+    "name": "哑铃图",
+    "group": "G01",
+    "implementation": "plotly",
+    "use": "同一对象的前后值、两组值对照",
+    "guard": "不是同一对象或可比组时禁用",
+    "required_data": [
+      "labels",
+      "start",
+      "end",
+      "periods",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "slope",
+    "name": "坡度图",
+    "group": "G01",
+    "implementation": "plotly",
+    "use": "两个离散观察点的方向差异",
+    "guard": "只能表示两点，不补造期间趋势",
+    "required_data": [
+      "labels",
+      "start",
+      "end",
+      "periods",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "bullet",
+    "name": "子弹图",
+    "group": "G01",
+    "implementation": "plotly",
+    "use": "实际量与事先设定目标对照",
+    "guard": "目标不能当实际，不能任意设置阈值",
+    "required_data": [
+      "labels",
+      "actual",
+      "target",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "pareto",
+    "name": "帕累托图",
+    "group": "G01",
+    "implementation": "plotly",
+    "use": "互斥问题类别的累计贡献",
+    "guard": "类别重叠或存在未计量类别时不能视作完整总体",
+    "required_data": [
+      "labels",
+      "values",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "line",
+    "name": "多序列折线图",
+    "group": "G02",
+    "implementation": "plotly",
+    "use": "同口径连续时间序列",
+    "guard": "缺失不能默认为零；不连接缺失点",
+    "required_data": [
+      "labels",
+      "series",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "area",
+    "name": "面积图",
+    "group": "G02",
+    "implementation": "plotly",
+    "use": "单个非负量随时间变化",
+    "guard": "非可加的多系列不要叠面积",
+    "required_data": [
+      "labels",
+      "series",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "stacked_area",
+    "name": "堆积面积图",
+    "group": "G02",
+    "implementation": "plotly",
+    "use": "可加类别随时间的总量和结构",
+    "guard": "重叠人群、非互斥分类不可堆叠",
+    "required_data": [
+      "labels",
+      "series",
+      "unit",
+      "denominator"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "indexed_line",
+    "name": "指数化趋势图",
+    "group": "G02",
+    "implementation": "plotly",
+    "use": "消除绝对量差异、比较相对演化",
+    "guard": "基期须可比且为正；不能解释为绝对规模",
+    "required_data": [
+      "labels",
+      "series",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "band_line",
+    "name": "区间带趋势图",
+    "group": "G02",
+    "implementation": "plotly",
+    "use": "估计值与置信区间、测量区间",
+    "guard": "区间类型、测法不同或缺失时不得混画",
+    "required_data": [
+      "labels",
+      "values",
+      "lower",
+      "upper",
+      "interval_label",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "timeline",
+    "name": "事件时间轴",
+    "group": "G02",
+    "implementation": "native",
+    "use": "法规、技术事件、代际发布与生效时间",
+    "guard": "公告、生效、实施和计划必须区别",
+    "required_data": [
+      "items"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "gantt",
+    "name": "甘特图",
+    "group": "G02",
+    "implementation": "plotly",
+    "use": "有明确起止的项目阶段与交叉关系",
+    "guard": "不把计划表示成实际完成",
+    "required_data": [
+      "items"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "stacked_bar",
+    "name": "堆积柱状图",
+    "group": "G03",
+    "implementation": "plotly",
+    "use": "互斥子类的总量与贡献",
+    "guard": "类别重叠时禁用",
+    "required_data": [
+      "labels",
+      "series",
+      "unit",
+      "denominator"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "percent_stacked",
+    "name": "百分比堆积图",
+    "group": "G03",
+    "implementation": "plotly",
+    "use": "各自完整分母下的构成比较",
+    "guard": "不能把非互斥选择归一成100%",
+    "required_data": [
+      "labels",
+      "series",
+      "unit",
+      "denominator"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "donut",
+    "name": "环形图",
+    "group": "G03",
+    "implementation": "plotly",
+    "use": "单个整体的少量互斥类别",
+    "guard": "高维、重叠类别或总体未知时禁用",
+    "required_data": [
+      "labels",
+      "values",
+      "denominator",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "treemap",
+    "name": "矩形树图",
+    "group": "G03",
+    "implementation": "plotly",
+    "use": "多层级规模和细分面积",
+    "guard": "父级与子级不能重复加总",
+    "required_data": [
+      "labels",
+      "ids",
+      "parents",
+      "values",
+      "unit",
+      "denominator"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "sunburst",
+    "name": "旭日图",
+    "group": "G03",
+    "implementation": "plotly",
+    "use": "层级结构与整体比例",
+    "guard": "不适合大量长标签或缺失父子关系",
+    "required_data": [
+      "labels",
+      "ids",
+      "parents",
+      "values",
+      "unit",
+      "denominator"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "waterfall",
+    "name": "瀑布图",
+    "group": "G03",
+    "implementation": "plotly",
+    "use": "从基期到期末的已核实增减贡献",
+    "guard": "差值不代表因果；总量必须可对账",
+    "required_data": [
+      "labels",
+      "values",
+      "measure",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "sankey",
+    "name": "桑基流向图",
+    "group": "G03",
+    "implementation": "plotly",
+    "use": "同一单位的真实流向和分流",
+    "guard": "不能从两个独立横截面推断个体迁移",
+    "required_data": [
+      "labels",
+      "source",
+      "target",
+      "values",
+      "unit",
+      "denominator"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "funnel",
+    "name": "漏斗图",
+    "group": "G03",
+    "implementation": "plotly",
+    "use": "同一队列逐步筛选或留存",
+    "guard": "不同分母、非嵌套阶段禁止作为转化漏斗",
+    "required_data": [
+      "labels",
+      "values",
+      "unit",
+      "denominator"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "histogram",
+    "name": "直方图",
+    "group": "G04",
+    "implementation": "plotly",
+    "use": "连续变量的样本频数分布",
+    "guard": "仅有均值或组均值不能重建分布",
+    "required_data": [
+      "samples",
+      "bins",
+      "x_label",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "box",
+    "name": "箱线图",
+    "group": "G04",
+    "implementation": "plotly",
+    "use": "中位数、四分位和离群观察",
+    "guard": "不代表全部分布形态，小样本应列原值",
+    "required_data": [
+      "samples",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "violin",
+    "name": "小提琴图",
+    "group": "G04",
+    "implementation": "plotly",
+    "use": "连续分布形态及密度",
+    "guard": "小样本密度不可靠，必须展示原值与n",
+    "required_data": [
+      "samples",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "ecdf",
+    "name": "经验累积分布图",
+    "group": "G04",
+    "implementation": "plotly",
+    "use": "无需分箱的比例阈值判断",
+    "guard": "不是概率模型，也不是未观察总体的CDF",
+    "required_data": [
+      "samples",
+      "x_label",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "interval",
+    "name": "区间估计图／森林图",
+    "group": "G04",
+    "implementation": "plotly",
+    "use": "估计值与上下限的对照",
+    "guard": "不同区间含义、估计量或研究对象不可直接合并",
+    "required_data": [
+      "labels",
+      "values",
+      "lower",
+      "upper",
+      "interval_label",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "scatter",
+    "name": "散点图",
+    "group": "G05",
+    "implementation": "plotly",
+    "use": "同一观察单位的两个数值关系",
+    "guard": "不能将边际汇总伪造成联合样本；关联不是因果",
+    "required_data": [
+      "points",
+      "x_label",
+      "y_label"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "bubble",
+    "name": "气泡图",
+    "group": "G05",
+    "implementation": "plotly",
+    "use": "增加一个非负的规模维度",
+    "guard": "气泡面积对应规模，不以半径编码；缺值不可填0",
+    "required_data": [
+      "points",
+      "x_label",
+      "y_label",
+      "size_label"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "heatmap",
+    "name": "交叉热力矩阵",
+    "group": "G05",
+    "implementation": "plotly",
+    "use": "多维交叉表、CTQ×任务、群体差异",
+    "guard": "单元必须使用相同尺度，缺失保留未知",
+    "required_data": [
+      "columns",
+      "rows",
+      "values",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "correlation",
+    "name": "相关矩阵",
+    "group": "G05",
+    "implementation": "plotly",
+    "use": "同一数据集变量相关性",
+    "guard": "相关不等于因果；注明方法、样本和缺失处理",
+    "required_data": [
+      "columns",
+      "rows",
+      "values",
+      "method"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "quadrant",
+    "name": "二维象限图",
+    "group": "G05",
+    "implementation": "plotly",
+    "use": "可解释阈值划分的任务优先级",
+    "guard": "阈值必须事先明确；不可伪造评分",
+    "required_data": [
+      "points",
+      "x_label",
+      "y_label",
+      "x_cut",
+      "y_cut",
+      "threshold_basis"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "flow",
+    "name": "分阶段过程图",
+    "group": "G06",
+    "implementation": "native",
+    "use": "顺序明确的流程、旅程与任务链",
+    "guard": "观察顺序不能自动变成因果关系",
+    "required_data": [
+      "steps"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "causal_dag",
+    "name": "因果 DAG 与边证据",
+    "group": "G06",
+    "implementation": "native",
+    "use": "有明确节点、边、方向及验证状态的竞争机理",
+    "guard": "不能把推断边包装成已证实机理；不允许环",
+    "required_data": [
+      "nodes",
+      "edges"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "tree",
+    "name": "可展开技术树",
+    "group": "G06",
+    "implementation": "native",
+    "use": "组件、技术原理、路线与证据的层级",
+    "guard": "不能将多父节点网络强制变成单父树而丢边",
+    "required_data": [
+      "root"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "architecture",
+    "name": "分层系统架构图",
+    "group": "G06",
+    "implementation": "native",
+    "use": "模块、系统层、接口与层级关系",
+    "guard": "不表示未证实的具体功能连接",
+    "required_data": [
+      "layers"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "fishbone",
+    "name": "竞争原因鱼骨图",
+    "group": "G06",
+    "implementation": "native",
+    "use": "多个原因族共同解释待诊断现象",
+    "guard": "候选原因不代表根因；保留验证状态",
+    "required_data": [
+      "effect",
+      "branches"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "kpi",
+    "name": "核心指标组",
+    "group": "G07",
+    "implementation": "native",
+    "use": "少量关键事实、样本数量和变化",
+    "guard": "单个大数字不能脱离单位、时间和分母",
+    "required_data": [
+      "items"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "pairs",
+    "name": "前后数值对照",
+    "group": "G07",
+    "implementation": "native",
+    "use": "一个事实的前后比较及变化单位",
+    "guard": "分母、时间或定义不同不能计算变化率",
+    "required_data": [
+      "items"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "evidence_chain",
+    "name": "证据链卡",
+    "group": "G07",
+    "implementation": "native",
+    "use": "每条证据证明什么及未证明什么",
+    "guard": "转述同源数据不算独立验证",
+    "required_data": [
+      "items"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "demand_card",
+    "name": "产品需求卡",
+    "group": "G07",
+    "implementation": "native",
+    "use": "用户任务、场景、已有满足、行为与价值",
+    "guard": "不可把研究方法当需求；未证实价值不能包装成高价值",
+    "required_data": [
+      "need",
+      "metrics",
+      "context",
+      "behavior",
+      "gap",
+      "judgment"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "trend_card",
+    "name": "趋势研究卡",
+    "group": "G07",
+    "implementation": "native",
+    "use": "外部变化、目标响应、竞争解释、证伪",
+    "guard": "外部信号不等于目标行业已响应",
+    "required_data": [
+      "claim",
+      "metrics",
+      "external",
+      "response",
+      "rival",
+      "test"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "case_compare",
+    "name": "并列案例对照",
+    "group": "G07",
+    "implementation": "native",
+    "use": "不同案例的可比较特点和边界",
+    "guard": "个案不可当均值；不要选择性展示支持案例",
+    "required_data": [
+      "items"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "checklist",
+    "name": "检查清单",
+    "group": "G07",
+    "implementation": "native",
+    "use": "运行验收、字段检查和任务列表",
+    "guard": "列入清单不代表完成；状态应有回执",
+    "required_data": [
+      "items"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "table",
+    "name": "精确对照表",
+    "group": "G07",
+    "implementation": "native",
+    "use": "原始数字、属性、条件及多字段",
+    "guard": "数据规模过大应折叠、分页或提供底表",
+    "required_data": [
+      "headers",
+      "rows"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "roadmap",
+    "name": "研发路线图",
+    "group": "G08",
+    "implementation": "native",
+    "use": "阶段、依赖与验收里程碑",
+    "guard": "计划与完成状态必须分开",
+    "required_data": [
+      "items",
+      "dependency"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "maturity",
+    "name": "技术成熟度矩阵",
+    "group": "G08",
+    "implementation": "native",
+    "use": "按复现、验证、量产等维度保留证据等级",
+    "guard": "未知不可填0；主观评分必须有等级定义",
+    "required_data": [
+      "rows",
+      "columns",
+      "values",
+      "scale"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "resource",
+    "name": "资源分配结构",
+    "group": "G08",
+    "implementation": "native",
+    "use": "同口径预算、时间或投入结构",
+    "guard": "不从公开表述推断内部资源；区分计划和实际",
+    "required_data": [
+      "items",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "experiment_matrix",
+    "name": "实验设计矩阵",
+    "group": "G08",
+    "implementation": "native",
+    "use": "因素、水平和对照组设计",
+    "guard": "设计参数不是实测结果；不得推断因果已验证",
+    "required_data": [
+      "rows",
+      "columns",
+      "values",
+      "scale"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "decision_matrix",
+    "name": "多准则决策矩阵",
+    "group": "G08",
+    "implementation": "native",
+    "use": "不同方案的分项量化与保留未知",
+    "guard": "不得用无依据权重求伪精确总分",
+    "required_data": [
+      "rows",
+      "columns",
+      "values",
+      "scale"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "small_multiples",
+    "name": "同轴小多图",
+    "group": "G02",
+    "implementation": "plotly",
+    "use": "多个同口径对象的趋势分别展示",
+    "guard": "各图必须使用同轴范围和同一单位；不同时间不得强行对齐",
+    "required_data": [
+      "labels",
+      "series",
+      "unit",
+      "comparison_basis"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。",
+    "optional_data": {
+      "reference": {
+        "label": "共同参考名称",
+        "values": "与 labels 对齐的数值/缺测数组",
+        "basis": "共同测量口径、时间和单位说明"
+      }
+    }
+  },
+  {
+    "id": "calendar_heatmap",
+    "name": "日历热力图",
+    "group": "G02",
+    "implementation": "plotly",
+    "use": "每日记录密度和周期性变化",
+    "guard": "缺日不能填零；非日级数据不应假造日级值",
+    "required_data": [
+      "dates",
+      "values",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "control_chart",
+    "name": "过程控制图",
+    "group": "G04",
+    "implementation": "plotly",
+    "use": "检验过程的时间漂移与预定控制限",
+    "guard": "控制限需独立基线或明确标准，不能任意设定",
+    "required_data": [
+      "labels",
+      "values",
+      "lower",
+      "center",
+      "upper",
+      "limit_basis",
+      "unit"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "contour",
+    "name": "温场／等高线图",
+    "group": "G04",
+    "implementation": "plotly",
+    "use": "空间网格测量或仿真场的可视化",
+    "guard": "须提供原始坐标和矩阵；插值不是实测，禁用仅均值数据",
+    "required_data": [
+      "x",
+      "y",
+      "values",
+      "unit",
+      "x_label",
+      "y_label",
+      "grid_basis"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "radar",
+    "name": "多维雷达图",
+    "group": "G05",
+    "implementation": "plotly",
+    "use": "同尺度、方向一致的多维能力对照",
+    "guard": "指标未归一、权重或方向不一致时不要使用；面积非总分",
+    "required_data": [
+      "labels",
+      "series",
+      "scale_basis"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "parallel_coordinates",
+    "name": "平行坐标对照图",
+    "group": "G05",
+    "implementation": "plotly",
+    "use": "多因素联测的剖面及差异",
+    "guard": "须提供各轴真实量纲及声明范围；不解释为因果",
+    "required_data": [
+      "dimensions",
+      "records"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "region_map",
+    "name": "区域分布地图",
+    "group": "G05",
+    "implementation": "native",
+    "use": "将同口径指标映射到用户提供的区域边界",
+    "guard": "必须有可靠地理边界和分母；不能当成距离/导航地图",
+    "required_data": [
+      "regions",
+      "unit",
+      "geometry_basis"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "network",
+    "name": "关系网络图",
+    "group": "G06",
+    "implementation": "native",
+    "use": "真实共同出现、接口、引用或知识关联",
+    "guard": "网络关联不表示因果；坐标布局不是地理位置",
+    "required_data": [
+      "nodes",
+      "edges"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "image_compare",
+    "name": "原图／案例图并列",
+    "group": "G07",
+    "implementation": "native",
+    "use": "产品图片、实验前后照片、结构界面并列",
+    "guard": "保留原始照片、视角与尺度；不同样本不得冒充前后对照",
+    "required_data": [
+      "items"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  },
+  {
+    "id": "annotated_image",
+    "name": "图片证据定位图",
+    "group": "G07",
+    "implementation": "native",
+    "use": "原图上标注证据点、观察位置及编号",
+    "guard": "坐标仅为原图百分比定位；不改原图、不制造缺陷",
+    "required_data": [
+      "image",
+      "markers"
+    ],
+    "expert_notes": "依据任务选择；研究范围与证据等级不可由图表提升。"
+  }
+]

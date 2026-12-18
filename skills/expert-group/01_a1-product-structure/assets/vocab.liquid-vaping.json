@@ -1,0 +1,60 @@
+{
+ "vocab_version": "2.1.0",
+ "domain": "liquid_vaping",
+ "note": "受控词表用于跨样本比较关系；原始名称保留在entity.name与relation.source_label。新增词条须给定义与例子，并回查旧样本。",
+ "roles": {
+  "R-SYSTEM":   {"name": "整机/耗材模块", "category": "housing", "def": "承载其他组件的整机、耗材或模块边界"},
+  "R-HOUSING":  {"name": "壳体", "category": "housing", "def": "外壳或结构件；含油仓外壁时同时标R-RES"},
+  "R-RES":      {"name": "储液区（自由液）", "category": "container", "def": "以自由液体形态储存烟液的仓或腔"},
+  "R-RES-SORB": {"name": "吸附储液介质", "category": "medium", "def": "以纤维/多孔体吸附储液（储油棉等）"},
+  "R-WICK":     {"name": "导液/支撑介质", "category": "medium", "def": "把液体输送到发热区的介质；材料用attributes.material（fiber/ceramic/composite/unknown）"},
+  "R-HEATER":   {"name": "发热元件", "category": "energy_converter", "def": "电热元件；形态用attributes.form（wire/mesh/film/embedded/unknown）"},
+  "R-ATOM":     {"name": "雾化组件/雾化支路", "category": "energy_converter", "def": "发热元件与导液介质的组合或一条雾化支路"},
+  "R-ULTRA":    {"name": "超声雾化元件/支路", "category": "energy_converter", "def": "超声换能雾化"},
+  "R-AIRIN":    {"name": "进气口", "category": "flow_path", "def": "外部空气进入"},
+  "R-AIRWAY":   {"name": "气道/出雾通道", "category": "flow_path", "def": "气流与气溶胶通道"},
+  "R-MOUTH":    {"name": "吸嘴", "category": "flow_path", "def": "口端出口"},
+  "R-VENT":     {"name": "均压/补气口", "category": "flow_path", "def": "储液区与外部或气道之间的气体交换口"},
+  "R-TRAP":     {"name": "捕液/冷凝收集件", "category": "medium", "def": "气道内截留液体的结构或吸液件"},
+  "R-FILLPORT": {"name": "注液口", "category": "interface", "def": "灌装或用户补液入口"},
+  "R-SEAL":     {"name": "密封件/密封界面", "category": "interface", "def": "两组件之间阻液或阻气的接触界面"},
+  "R-VALVE":    {"name": "阀/启闭件", "category": "actuator", "def": "改变液路或气路连通状态的部件"},
+  "R-ACT":      {"name": "用户操作/启用机构", "category": "actuator", "def": "按压、拉拔、旋转等用户动作的执行件"},
+  "R-SPRING":   {"name": "复位件", "category": "actuator", "def": "使机构回到初始位置"},
+  "R-CTRL":     {"name": "控制器", "category": "control", "def": "MCU/控制板"},
+  "R-SENSOR":   {"name": "传感器", "category": "control", "def": "抽吸、液位等检测"},
+  "R-UI":       {"name": "人机界面", "category": "control", "def": "按钮、屏幕、指示灯"},
+  "R-BATT":     {"name": "电池", "category": "power", "def": "储能"},
+  "R-CHG":      {"name": "充电接口/充电仓", "category": "power", "def": "补能接口或复用充电模块"},
+  "R-ELEC":     {"name": "电连接/引线", "category": "power", "def": "引线、触点、电极"},
+  "R-MATERIAL": {"name": "材料标签", "category": "attribute", "def": "仅作made_of的宾语（如“陶瓷”），不是组件"}
+ },
+ "predicates": {
+  "contains":            {"name": "包含", "def": "A在结构上包含B"},
+  "houses":              {"name": "容纳/固定", "def": "A容纳或固定B（含“配置”“固定内置”）"},
+  "feeds_liquid_to":     {"name": "供液至", "def": "液体由A流向B；条件写在condition（如按压时、阀开时）"},
+  "gates_liquid":        {"name": "控制液路连通", "def": "A改变某液路的连通状态"},
+  "conducts_air_to":     {"name": "导气至", "def": "气体由A流向B"},
+  "vents_to":            {"name": "均压至", "def": "A与B之间气体交换以平衡压力"},
+  "couples_to":          {"name": "热—液耦合", "def": "发热元件与导液介质的接触关系；子类写qualifier（wraps/surface_film/embedded/contact）"},
+  "seals":               {"name": "密封", "def": "A在B处形成阻液/阻气界面"},
+  "actuates":            {"name": "驱动/启用", "def": "A的动作改变B的状态"},
+  "resets":              {"name": "复位", "def": "A使B回到初始状态"},
+  "controls":            {"name": "控制", "def": "A的信号控制B"},
+  "electrically_connects": {"name": "电连接", "def": "A与B之间导电连接"},
+  "charges":             {"name": "充电", "def": "A向B补能"},
+  "corresponds_to":      {"name": "一一对应", "def": "A与B成对工作（如油仓A对应芯A）"},
+  "adjusts_output":      {"name": "调节输出", "def": "A调节B的输出"},
+  "made_of":             {"name": "材料为", "def": "A的材料为B（B为R-MATERIAL或文本）"},
+  "co_assembled":        {"name": "同属组件", "def": "A与B属于同一组件，未说明接触关系"}
+ },
+ "tasks": {
+  "UT-OPEN": "开封/首次启用", "UT-PUFF": "抽吸使用", "UT-CHARGE": "充电", "UT-CARRY": "携带/储存", "UT-REFILL": "补液",
+  "UT-SWAP": "更换耗材/烟弹", "UT-DOCK": "耗材与电源模块对接", "UT-SWITCH": "切换/调节输出", "UT-DISPOSE": "弃置/停用", "UT-STATUS": "查看余量/状态"
+ },
+ "states": {
+  "PS-FACTORY": "工厂灌装封装", "PS-TRANSIT": "运输与商家储存", "PS-SEALED-USER": "购买后未启用", "PS-ACTIVATED": "首次启用后",
+  "PS-IN-USE": "使用中", "PS-IDLE": "使用后闲置", "PS-EOL": "寿命末期/处置"
+ },
+ "flows": {"liquid": "液路", "air": "气路", "pressure_balance": "压力平衡", "power": "电路", "heat": "热路", "information": "信息/控制"}
+}

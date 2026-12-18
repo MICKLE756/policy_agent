@@ -1,0 +1,130 @@
+{
+  "as_of": "2026-12-17",
+  "sources": {
+    "R01": {
+      "title": "HMRC：Classifying tobacco for import and export",
+      "url": "https://www.gov.uk/guidance/classifying-tobacco",
+      "level": "官方分类指引",
+      "accessed": "2026-12-17"
+    },
+    "R02": {
+      "title": "UK Trade Tariff：指定日期商品行，访问未取得措施",
+      "url": "https://www.trade-tariff.service.gov.uk/commodities/8543400000?day=17&month=12&year=2026",
+      "level": "官方检索入口，未获结果",
+      "accessed": "2026-12-17"
+    },
+    "R03": {
+      "title": "HMRC：Vaping Products Duty and Vaping Duty Stamps — Force of Law Notice",
+      "url": "https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice",
+      "level": "官方法定公告",
+      "accessed": "2026-12-17"
+    },
+    "R04": {
+      "title": "HMRC：How vaping duty stamps work",
+      "url": "https://www.gov.uk/guidance/how-vaping-duty-stamps-work",
+      "level": "官方操作指引",
+      "accessed": "2026-12-17"
+    },
+    "R05": {
+      "title": "Carr等英国成人禁前访谈",
+      "url": "https://doi.org/10.1371/journal.pgph.0004686",
+      "level": "同行评议原始研究",
+      "accessed": "2026-12-17"
+    },
+    "R06": {
+      "title": "University of Bristol：访谈数据仓库",
+      "url": "https://data.bristol.ac.uk/data/dataset/3n5i9qcm8p50f2r6leehw0rns0",
+      "level": "原始数据目录，全文逐字稿未取得",
+      "accessed": "2026-12-17"
+    },
+    "R07": {
+      "title": "ASH：2026年GB成人设备与复用调查",
+      "url": "https://ash.org.uk/resources/view/use-of-e-cigarettes-among-adults-in-great-britain",
+      "level": "调查发布方原报告",
+      "accessed": "2026-12-17"
+    },
+    "R08": {
+      "title": "Talysis Convenience Review 2025，第17页",
+      "url": "https://cdn.mercury.emap.com/wp-content/uploads/sites/9/2026/02/Talysis-Convenience-Review-2025.pdf",
+      "level": "渠道数据方原报告，镜像PDF",
+      "accessed": "2026-12-17"
+    },
+    "R09": {
+      "title": "DHSC：包装、外观和陈列咨询正文",
+      "url": "https://www.gov.uk/government/consultations/tobacco-and-vapes-packaging-appearance-and-display/tobacco-and-vapes-packaging-appearance-and-display",
+      "level": "官方咨询非成法",
+      "accessed": "2026-12-17"
+    }
+  },
+  "new_items": [
+    {
+      "id": "R-TAR",
+      "jurisdiction": "UK；GB/NI路线分查",
+      "family": "tariff",
+      "name": "先按实物归类，再取2026-12-17日期化措施",
+      "enacted": null,
+      "effective": null,
+      "what": "HMRC区分带一包烟弹的电子烟套装（8543 40）、满足特定条件且内含吸入物的一次性设备（2404 12 00 10）及指引描述的空吸嘴弹壳（8543 90 00）。不能把一行8543400000用于所有原型。实征税率无法判断：缺货物配置、原产地、优惠资格、GB/NI路线与当日措施响应。下一步逐单保存日期化商品行和措施编号；必要时取正式归类决定。VPD、VAT另列。",
+      "sources": [
+        "R01",
+        "R02"
+      ],
+      "certainty": "分类指引已核；实征税率待查"
+    },
+    {
+      "id": "R-STAMP",
+      "jurisdiction": "UK",
+      "family": "tax",
+      "name": "最外零售包装和开封后税票可读性",
+      "enacted": null,
+      "effective": null,
+      "what": "在A轮12月15日过渡票更新基础上，本轮补核reg.26授权段：贴于最外零售包装，扫码区须平整，不得遮挡其他规定标识；开封若毁票，扫码元素或字母数字码仍须可读。交包装样张验收。不把12月15日写成该包装条款首次生效日。",
+      "sources": [
+        "R03",
+        "R04"
+      ],
+      "certainty": "法定公告已核；具体SKU符合性待实物"
+    },
+    {
+      "id": "R-VOC",
+      "jurisdiction": "UK研究样本",
+      "family": "disposable",
+      "name": "复用的产品负担和渠道负担需用同款事件区分",
+      "enacted": null,
+      "effective": null,
+      "what": "已读禁前访谈中有定位的成人原话及相反体验；已找到逐字稿目录。下一步获取全套文本、复核国家与事件年龄，再连接禁后同款有货/缺货时的复购结果。不是新法规。",
+      "sources": [
+        "R05",
+        "R06"
+      ],
+      "certainty": "公开引文已核；全库统计和禁后归因待查"
+    },
+    {
+      "id": "R-MARKET",
+      "jurisdiction": "GB成人调查；UK便利渠道另列",
+      "family": "disposable",
+      "name": "以两个独立总体检查换弹迁移",
+      "enacted": null,
+      "effective": null,
+      "what": "GB主设备构成、禁后回忆与便利店套装/弹销售提供不同观察。下一步索取同店同周条码、每包颗数、套装内含物及成交价，再区分新采用、替换与重复弃机。",
+      "sources": [
+        "R07",
+        "R08"
+      ],
+      "certainty": "两个报告口径已核；全国销量和个人重复弃机率无法判断"
+    },
+    {
+      "id": "R-PRESENT",
+      "jurisdiction": "UK，实施地待最终文书",
+      "family": "presentation",
+      "name": "复查咨询结果而非提前禁味",
+      "enacted": null,
+      "effective": null,
+      "what": "A轮候选保留；核到当期咨询涉及名称、外观与陈列，未取得最终实施件。下一轮查政府答复、正式文书、启动和通知期；届时才重算对应呈现或配方格。",
+      "sources": [
+        "R09"
+      ],
+      "certainty": "咨询文本已核；产品限制仍为候选"
+    }
+  ]
+}

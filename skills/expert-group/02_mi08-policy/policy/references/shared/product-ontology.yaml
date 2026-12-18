@@ -1,0 +1,28 @@
+# 专家群共享：电子烟产品属性本体 v1.0（MI04 结构层 × MI08 条款标签共用）
+# 规则：条款只能用这里的属性写适用条件；MI04 的 structure_of() 输出必须映射到 structure 取值。
+version: "1.0"
+attributes:
+  structure:            # 结构（MI04 J5 结构层同名取值）
+    values:
+      one_piece:        {label: 一体整机, mi04: 一体整机, note: 整机内置供电，消耗后整机替换}
+      dual_battery_pod: {label: 双电池分体, mi04: "双电池分体（烟弹小电池＋底座大电池）", note: 烟弹含小电池，底座含大电池}
+      host_powered_pod: {label: 主机供电换弹, mi04: 主机供电换弹, note: 烟弹无电池}
+      closed_pod_system: {label: 预灌闭式换弹系统, mi04: 主机供电换弹, note: 主机可充电＋预灌烟弹单独销售（如 JUUL/Vuse/NJOY 类）}
+      open_refillable:  {label: 开放式可补液, mi04: 可补液}
+  refill:               # 补液／换液方式（加州 AB 762 “可补液”判断项）
+    values: {none: 不可补液也不可换液, replaceable_container_sold_separately: 可单独购买的可换容器, refillable_container: 可重新灌装的容器}
+  battery_rechargeable: # 是否“设计含不可充电电池”（AB 762 (a)(2)(A)(ii)；HI Act 189）
+    values: {all_rechargeable: 全部电池可充电, contains_non_rechargeable: 含不可充电电池（如烟弹内一次性小电池）, unknown: 待核}
+  flavor:
+    values: {tobacco: 烟草, menthol_cooling: 薄荷／可辨识凉感, fruit_sweet: 水果／甜味等非烟草口味, unflavored: 无味}
+  market_access:        # 通用上市准入状态（中央/超国家层）：各国约束按本国口径填；与 fda_status 二选一或并存
+    values: {authorized: 已获上市许可/通报通过, notified: 已通报/在审，落入低优先执法条件, none: 未通报/被拒且无救济, not_applicable: 该国无此中央准入层}
+  fda_status:           # 美国联邦准入状态（US 专用别名，等同于 market_access 的 US 口径；保留以兼容历史数据）
+    values: {mgo: 已获营销许可（MGO）, pending_priority: 已提交 PMTA 且在审，落入 2026 执法优先指南低优先条件, none: 未提交或已被拒且无救济}
+  fill_origin:          # 烟液调配、灌装、预灌容器包装地（仅 US-TX 产地法用；其他国家约束不引用本属性）
+    values: {CN: 中国, non_CN: 非中国, unknown: 待核}
+  access_control:       # 设备访问／年龄门控
+    values: {none: 无, device_age_gate: 设备内年龄门控（如 Glas 类）}
+  presentation:         # 外形与功能呈现（TX SB 2024、CA AB 2667）
+    values: {plain: 常规外形, disguised: 伪装成文具/手机/手表/耳机/玩具等, interactive_game: 含互动游戏功能}
+actions: [manufacture, import, wholesale, retail, online]

@@ -1,0 +1,82 @@
+{
+  "scope": {
+    "country": "UK",
+    "basis": "结构原型，不是对品牌、SKU、四地在售或合法性的认定。口味、通报、外观及门控值均为比较情景；不以品牌按钮锁代替年龄核验。"
+  },
+  "checkpoints": [
+    "2016-05-20",
+    "2025-06-01",
+    "2026-10-01",
+    "2026-10-29",
+    "2026-12-17",
+    "2027-01-01",
+    "2027-02-28",
+    "2027-03-01",
+    "2027-04-01",
+    "2027-04-29",
+    "2027-07-01",
+    "2028-01-01"
+  ],
+  "archetypes": [
+    {
+      "id": "UK-POD",
+      "label": "充电主机＋可单购预灌烟弹",
+      "structure": "closed_pod_system",
+      "refill": "replaceable_container_sold_separately",
+      "battery_rechargeable": "all_rechargeable",
+      "flavor": "fruit_sweet",
+      "market_access": "authorized",
+      "presentation": "plain",
+      "access_control": "none",
+      "note": "源于A1 SYS-P的换整弹动作，Reload Pen指南区分充电与换弹。这里另设烟弹可单购、全机仅有可充电电池、目的地已公示；不是对品牌当前库存的断言。仍须核同料号含芯弹能否日常替换。([gb.vuse.com](https://gb.vuse.com/en-gb/blogs/guides/how-to-use-your-vuse-go-reload-1000-pen-a-complete-guide))"
+    },
+    {
+      "id": "UK-TANK",
+      "label": "保留补液罐＋可换雾化组件",
+      "structure": "open_refillable",
+      "refill": "refillable_container",
+      "battery_rechargeable": "all_rechargeable",
+      "flavor": "fruit_sweet",
+      "market_access": "authorized",
+      "presentation": "plain",
+      "access_control": "none",
+      "note": "A1 SYS-T；eTank Mini说明书提供补液及更换atomiser的不同步骤。该组件不是裸发热丝；另购件在截止日是否有供应须凭SKU另核。([gb.vuse.com](https://gb.vuse.com/en-gb/blogs/guides/etank-mini-user-guide))"
+    },
+    {
+      "id": "UK-NOREFILL",
+      "label": "可充电、不可补液或换容器的整机对照",
+      "structure": "one_piece",
+      "refill": "none",
+      "battery_rechargeable": "all_rechargeable",
+      "flavor": "fruit_sweet",
+      "market_access": "authorized",
+      "presentation": "plain",
+      "access_control": "none",
+      "note": "反事实压力测试，不是在售实例。即使设定已公示且可充电，仍命中不可补液分支。"
+    },
+    {
+      "id": "UK-MIXCELL",
+      "label": "可换弹、弹内含不可充电电池的对照",
+      "structure": "dual_battery_pod",
+      "refill": "replaceable_container_sold_separately",
+      "battery_rechargeable": "contains_non_rechargeable",
+      "flavor": "fruit_sweet",
+      "market_access": "authorized",
+      "presentation": "plain",
+      "access_control": "none",
+      "note": "假设型；验证只看底座USB会漏掉的电池分支。未将专利图例计作英国商品。"
+    },
+    {
+      "id": "UK-POD-PENDING",
+      "label": "与UK-POD同结构、仅提交通报",
+      "structure": "closed_pod_system",
+      "refill": "replaceable_container_sold_separately",
+      "battery_rechargeable": "all_rechargeable",
+      "flavor": "fruit_sweet",
+      "market_access": "notified",
+      "presentation": "plain",
+      "access_control": "none",
+      "note": "与UK-POD只差market_access；只用于显示提交和公示的差别。"
+    }
+  ]
+}

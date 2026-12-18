@@ -1,0 +1,2528 @@
+{
+  "schema_version": "mi08-policy-inventory/1.0",
+  "snapshot": {
+    "inventory_id": "MI08-UK-ECIG-20261217",
+    "version": "1.0.0",
+    "as_of": "2026-12-17",
+    "mode": "baseline",
+    "parent_inventory_id": null,
+    "scope": {
+      "country": "UK",
+      "product": "消费用电子烟：主机、烟弹、补充液、配件分列；含尼古丁与不含尼古丁分列。一次性与可重复使用的法律边界按文书另核。",
+      "included_jurisdictions": [
+        "UK",
+        "England",
+        "Scotland",
+        "Wales",
+        "Northern Ireland"
+      ],
+      "excluded_jurisdictions": [
+        "王室属地",
+        "英国海外领地"
+      ],
+      "limitations": [
+        "GB是英格兰、苏格兰、威尔士的组合标签，不是第五个构成地。欧盟法仅追踪与北爱尔兰相关的依赖。地方议会仅作实施与执法层，不以个案代表全国。",
+        "主窗为2024—2026年；2023年价格材料仅作历史对照；2013、2016年基础文书和脱欧修订链保留。只核身份、关键日期和来源路径，不作SKU准入、税额或合法性判定。",
+        "verified表示读到所列官方正文，不保证所有后续修订均已合并。Tobacco and Vapes Act合并目录的更新声明止于2026-12-15；12月16—17日刊发差额未完整排除。",
+        "market_weight为ONS年中2025人口占UK人口的比例，数值单位为百分比，保留一位小数；100代表全国制度的地理上限，不代表全部居民、SKU或销量受影响。",
+        "调查仅供行业基线、政策前后测量设计与执法对照。不把使用率当销量、查获量当非法份额、受访者支出当成交单价，也不把同一调查的不同年份当独立验证。",
+        "优先交接英格兰及威尔士2027-01-01节点、全国税票2027-04-01节点、苏格兰分期登记，以及GB/NI关税差异。广告2027-06-01是已查到的政府目标，不与法定生效日混列。",
+        "未运行seal或validate；content_hash按约定留空。"
+      ]
+    },
+    "content_hash": "6c57ee1defd69b5bc4168d9f727f473fdc978b4a29ad7f312297f371e05a0785"
+  },
+  "policies": [
+    {
+      "policy_id": "UK-UKPGA-2026-18",
+      "policy_family_id": "UK-TOBACCO-VAPES",
+      "name": "烟草与电子烟法",
+      "official_title": "Tobacco and Vapes Act 2026",
+      "instrument_number": "2026 c.18",
+      "session": "UK Public General Acts 2026",
+      "instrument_type": "Act",
+      "jurisdiction": "UK；按Part及构成地分流",
+      "authority": "UK Parliament",
+      "status": "已获御准，分期实施；并非全部授权措施已落地",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "电子烟及烟液；与烟草、其他尼古丁产品分别核对"
+      ],
+      "business_stages": [
+        "产品设计",
+        "零售",
+        "营销",
+        "使用",
+        "执法"
+      ],
+      "relevance": "四地销售、产品要求、广告与场所规则的母法；先查启动文书，再查实施细则。",
+      "priority": "P1",
+      "priority_reason": "市场暴露：全国框架；节点临近：英威年龄核验文书将于2027-01-01生效，广告目标另待启动文书。",
+      "source_ids": [
+        "ACT",
+        "ACT-R",
+        "BILL",
+        "DH",
+        "AGE",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "EW-UKSI-2026-1278",
+        "SCT-SSI-2026-210",
+        "NI-SR-2026-152",
+        "UK-DHSC-PACKAGING-2026"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2024-11-05",
+          "type": "本届法案一读"
+        },
+        {
+          "date": "2026-04-29",
+          "type": "御准"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "一批销售和推广规定启动"
+        },
+        {
+          "date": "2027-06-01",
+          "type": "政府广告及赞助实施目标，非本轮核定法定日期"
+        }
+      ],
+      "instrument_family": "other",
+      "market_weight": 100
+    },
+    {
+      "policy_id": "EW-UKSI-2026-1278",
+      "policy_family_id": "UK-TOBACCO-VAPES",
+      "name": "英格兰和威尔士未成年销售年龄核验抗辩文书",
+      "official_title": "The Tobacco and Vapes Act 2026 (Age Verification Defence to Underage Sales) (England and Wales) Regulations 2026",
+      "instrument_number": "SI 2026/1278",
+      "session": "UKSI 2026",
+      "instrument_type": "Regulations",
+      "jurisdiction": "England and Wales",
+      "authority": "Secretary of State，经Welsh Ministers同意",
+      "status": "已制定，尚未生效",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "电子烟销售；与烟草销售分轨核对"
+      ],
+      "business_stages": [
+        "零售",
+        "年龄核验",
+        "执法"
+      ],
+      "relevance": "近端具体文书，不能以母法御准日代替其生效日。",
+      "priority": "P1",
+      "priority_reason": "市场暴露：英威合计89.2%；节点临近：2027-01-01生效。",
+      "source_ids": [
+        "AGE",
+        "ACT",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKPGA-2026-18"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2026-12-01",
+          "type": "制定"
+        },
+        {
+          "date": "2027-01-01",
+          "type": "生效"
+        }
+      ],
+      "instrument_family": "other",
+      "market_weight": 89.2
+    },
+    {
+      "policy_id": "SCT-SSI-2026-210",
+      "policy_family_id": "UK-TOBACCO-VAPES",
+      "name": "苏格兰零售名录扩围启动及保留规定",
+      "official_title": "The Tobacco and Vapes Act 2026 (Commencement No. 1, Transitional and Saving Provisions) (Scotland) Regulations 2026",
+      "instrument_number": "SSI 2026/210 (C.22)",
+      "session": "SSI 2026",
+      "instrument_type": "Commencement Regulations",
+      "jurisdiction": "Scotland",
+      "authority": "Scottish Ministers",
+      "status": "启动文书已生效，母法所指定项目分期启动",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "零售电子烟及同一登记制度中的其他品类，分列"
+      ],
+      "business_stages": [
+        "零售登记",
+        "执法"
+      ],
+      "relevance": "经营者名录，不是MHRA产品清单；新增经营类别不能误写为电子烟零售商首次纳管。",
+      "priority": "P1",
+      "priority_reason": "市场暴露：苏格兰8.0%；节点临近：2027-04-29部分登记执法修订启动。",
+      "source_ids": [
+        "SCREG",
+        "ACT",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKPGA-2026-18",
+        "SCT-SSI-2026-213"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2026-10-29",
+          "type": "文书生效及第一批指定条文启动"
+        },
+        {
+          "date": "2027-04-29",
+          "type": "部分登记违法行为修订启动"
+        }
+      ],
+      "instrument_family": "directory",
+      "market_weight": 8.0
+    },
+    {
+      "policy_id": "SCT-SSI-2026-213",
+      "policy_family_id": "UK-TOBACCO-VAPES",
+      "name": "苏格兰衔接、过渡及保留规定",
+      "official_title": "The Tobacco and Vapes Act 2026 (Consequential, Transitional and Saving Provisions) (Scotland) Regulations 2026",
+      "instrument_number": "SSI 2026/213",
+      "session": "SSI 2026",
+      "instrument_type": "Regulations",
+      "jurisdiction": "Scotland",
+      "authority": "Scottish Ministers",
+      "status": "分期生效；最后一批日期尚未到达",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "电子烟相关衔接事项；各批次另核"
+      ],
+      "business_stages": [
+        "零售",
+        "执法"
+      ],
+      "relevance": "与SSI 2026/210对读，不能将每个启动日一概归于电子烟。",
+      "priority": "P1",
+      "priority_reason": "市场暴露：苏格兰8.0%；节点临近：reg.10于2027-01-01启动，须辨明产品关联。",
+      "source_ids": [
+        "SC213",
+        "SCREG",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "SCT-SSI-2026-210",
+        "UK-UKPGA-2026-18"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2026-10-29",
+          "type": "首批生效"
+        },
+        {
+          "date": "2027-01-01",
+          "type": "reg.10生效"
+        }
+      ],
+      "instrument_family": "other",
+      "market_weight": 8.0
+    },
+    {
+      "policy_id": "NI-SR-2026-152",
+      "policy_family_id": "UK-TOBACCO-VAPES",
+      "name": "北爱尔兰零售商登记扩围启动令",
+      "official_title": "The Tobacco and Vapes (2026 Act) (Commencement No.1) Order (Northern Ireland) 2026",
+      "instrument_number": "SR 2026/152 (C.6)",
+      "session": "NISR 2026",
+      "instrument_type": "Commencement Order",
+      "jurisdiction": "Northern Ireland",
+      "authority": "Department of Health (Northern Ireland)",
+      "status": "指定启动日已届",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "电子烟零售商登记；非产品通报"
+      ],
+      "business_stages": [
+        "零售登记"
+      ],
+      "relevance": "对应母法第87条及附表10；不是北爱全部许可条文的启动令。",
+      "priority": "P1",
+      "priority_reason": "市场暴露：北爱2.8%，有独立准入路径；节点临近：2026-10-29刚启动，未来12个月其他许可节点待核。",
+      "source_ids": [
+        "NIREG",
+        "ACT",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKPGA-2026-18"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2026-07-28",
+          "type": "制定"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "指定条文启动"
+        }
+      ],
+      "instrument_family": "directory",
+      "market_weight": 2.8
+    },
+    {
+      "policy_id": "UK-DHSC-PACKAGING-2026",
+      "policy_family_id": "UK-TOBACCO-VAPES",
+      "name": "包装、外观和陈列咨询",
+      "official_title": "Tobacco and vapes: packaging, appearance and display",
+      "instrument_number": "未编号",
+      "session": "不适用：行政咨询",
+      "instrument_type": "Closed consultation",
+      "jurisdiction": "UK",
+      "authority": "DHSC，会同三个权力下放政府",
+      "status": "已结束征求意见；未据此认定有最终规则",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "电子烟设备",
+        "零售包装",
+        "口味描述语"
+      ],
+      "business_stages": [
+        "设计",
+        "包装",
+        "零售陈列"
+      ],
+      "relevance": "研究咨询原文、影响评估、答复与后续文书；口味名称和烟液配方不是同一种限制。",
+      "priority": "P2",
+      "priority_reason": "市场暴露：全国；节点临近：咨询已结束，未来12个月实施日无法判断，缺最终文书。",
+      "source_ids": [
+        "CONS",
+        "DH",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKPGA-2026-18"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2026-07-10",
+          "type": "发布咨询"
+        },
+        {
+          "date": "2026-10-02",
+          "type": "咨询关闭"
+        }
+      ],
+      "instrument_family": "presentation",
+      "market_weight": 100
+    },
+    {
+      "policy_id": "UK-UKSI-2016-507",
+      "policy_family_id": "UK-TRPR",
+      "name": "烟草及相关产品条例（TRPR）",
+      "official_title": "The Tobacco and Related Products Regulations 2016",
+      "instrument_number": "SI 2016/507",
+      "session": "UKSI 2016",
+      "instrument_type": "Regulations",
+      "jurisdiction": "UK；GB和NI分别核查",
+      "authority": "Secretary of State；产品通报入口MHRA",
+      "status": "已制定、经修订；已核原始正文及MHRA实施路径，非逐条现行合并版认证",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "电子烟",
+        "补充容器",
+        "含尼古丁烟液；零尼古丁及药用边界另核"
+      ],
+      "business_stages": [
+        "设计",
+        "制造",
+        "进口",
+        "通报",
+        "包装",
+        "上市后监测"
+      ],
+      "relevance": "基础准入锚点；通报、公示、经营者登记与药品许可须分开。",
+      "priority": "P1",
+      "priority_reason": "市场暴露：覆盖全国两套通报入口；节点临近：未来12个月替代制度启动日未核定，不因2026母法已通过而移除本锚点。",
+      "source_ids": [
+        "TRPR",
+        "MHRA",
+        "EXIT20",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKSI-2020-1316",
+        "UK-UKPGA-2026-18"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2016-05-20",
+          "type": "原始制度起始节点"
+        }
+      ],
+      "instrument_family": "directory",
+      "market_weight": 100
+    },
+    {
+      "policy_id": "UK-UKSI-2020-1316",
+      "policy_family_id": "UK-TRPR",
+      "name": "脱欧后通报地域分流修订",
+      "official_title": "The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020",
+      "instrument_number": "SI 2020/1316",
+      "session": "UKSI 2020",
+      "instrument_type": "Amending Regulations",
+      "jurisdiction": "UK；区分GB与NI",
+      "authority": "Secretary of State",
+      "status": "已制定；作为2019修订链及GB/NI分流依据收录",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "电子烟",
+        "补充容器"
+      ],
+      "business_stages": [
+        "进口",
+        "通报",
+        "费用"
+      ],
+      "relevance": "说明为什么不能用一份GB产品清单回答北爱上市问题。",
+      "priority": "P2",
+      "priority_reason": "市场暴露：全国路径分流；节点临近：本件未核到未来12个月新节点，随TRPR复核。",
+      "source_ids": [
+        "EXIT20",
+        "MHRA",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKSI-2019-41",
+        "UK-UKSI-2016-507"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2020-11-18",
+          "type": "制定"
+        },
+        {
+          "date": "2021-01-01",
+          "type": "MHRA新产品分流通报节点"
+        }
+      ],
+      "instrument_family": "directory",
+      "market_weight": 100
+    },
+    {
+      "policy_id": "UK-UKSI-2019-41",
+      "policy_family_id": "UK-TRPR",
+      "name": "脱欧通报修订前件",
+      "official_title": "The Tobacco Products and Nicotine Inhaling Products (Amendment etc.) (EU Exit) Regulations 2019",
+      "instrument_number": "SI 2019/41",
+      "session": "UKSI 2019",
+      "instrument_type": "Amending Regulations",
+      "jurisdiction": "UK；适用分区须与后件合读",
+      "authority": "Secretary of State",
+      "status": "候选：官方索引及2020后件已定位，未独立核对本件正文版本",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "电子烟通报相关产品"
+      ],
+      "business_stages": [
+        "通报",
+        "进口"
+      ],
+      "relevance": "连接原始TRPR与2020修订。",
+      "priority": "P2",
+      "priority_reason": "市场暴露：全国制度分流；节点临近：近12个月节点无法判断，先核合并文本。",
+      "source_ids": [
+        "EXIT19",
+        "EXIT20",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKSI-2016-507",
+        "UK-UKSI-2020-1316"
+      ],
+      "discovery_status": "candidate",
+      "deep_research_status": "not_started",
+      "key_dates": [],
+      "instrument_family": "directory",
+      "market_weight": 100
+    },
+    {
+      "policy_id": "UK-UKPGA-2026-11",
+      "policy_family_id": "UK-VPD",
+      "name": "财政法第四部：电子烟产品消费税",
+      "official_title": "Finance Act 2026",
+      "instrument_number": "2026 c.11",
+      "session": "UK Public General Acts 2026, Part 4",
+      "instrument_type": "Act",
+      "jurisdiction": "UK",
+      "authority": "UK Parliament；HMRC",
+      "status": "第四部分期实施，征税节点已到，另有未来启动条文",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "vaping products税目下的烟液；不以设备台数代替"
+      ],
+      "business_stages": [
+        "制造",
+        "进口",
+        "仓储",
+        "批发",
+        "零售"
+      ],
+      "relevance": "消费税母法，不是进口关税税则。",
+      "priority": "P1",
+      "priority_reason": "市场暴露：全国制造、进口与库存链；节点临近：2027-04-01另有法定启动节点。",
+      "source_ids": [
+        "FIN",
+        "IMPORT",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKSI-2026-331",
+        "UK-UKSI-2026-338",
+        "UK-HMRC-VPD-NOTICE"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2026-10-01",
+          "type": "第115条征税启动"
+        },
+        {
+          "date": "2027-04-01",
+          "type": "第130、131条指定生效日"
+        }
+      ],
+      "instrument_family": "other",
+      "market_weight": 100
+    },
+    {
+      "policy_id": "UK-UKSI-2026-331",
+      "policy_family_id": "UK-VPD",
+      "name": "生产、税票及启动条例",
+      "official_title": "The Vaping Products (Production, Duty Stamps and Commencement) Regulations 2026",
+      "instrument_number": "SI 2026/331 (C.28)",
+      "session": "UKSI 2026",
+      "instrument_type": "Regulations",
+      "jurisdiction": "UK",
+      "authority": "HMRC Commissioners及HM Treasury",
+      "status": "已分批生效，有过渡安排",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "应税电子烟产品及税票"
+      ],
+      "business_stages": [
+        "生产",
+        "进口",
+        "仓储",
+        "贴票"
+      ],
+      "relevance": "连接母法、制造审批和税票实施公告。",
+      "priority": "P1",
+      "priority_reason": "市场暴露：全国应税供应链；节点临近：2027-04-01库存节点前须对读最新公告。",
+      "source_ids": [
+        "SI331",
+        "FIN",
+        "NOTICE",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKPGA-2026-11",
+        "UK-HMRC-VPD-NOTICE"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2026-04-01",
+          "type": "第一批生效"
+        },
+        {
+          "date": "2026-10-01",
+          "type": "其余规定生效"
+        }
+      ],
+      "instrument_family": "other",
+      "market_weight": 100
+    },
+    {
+      "policy_id": "UK-UKSI-2026-338",
+      "policy_family_id": "UK-VPD",
+      "name": "税票要求、复核与申诉条例",
+      "official_title": "The Vaping Duty Stamps (Requirements, Reviews and Appeals) Regulations 2026",
+      "instrument_number": "SI 2026/338",
+      "session": "UKSI 2026",
+      "instrument_type": "Regulations",
+      "jurisdiction": "UK",
+      "authority": "HMRC Commissioners",
+      "status": "已生效；存量处理另有节点",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "应税电子烟产品"
+      ],
+      "business_stages": [
+        "制造",
+        "进口",
+        "存货",
+        "税务复核"
+      ],
+      "relevance": "核对税票时点、复核和申诉入口。",
+      "priority": "P1",
+      "priority_reason": "市场暴露：全国应税存货；节点临近：2027-04-01是原文所列存量税票节点。",
+      "source_ids": [
+        "SI338",
+        "NOTICE",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKPGA-2026-11",
+        "UK-HMRC-VPD-NOTICE"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2026-04-01",
+          "type": "文书生效"
+        },
+        {
+          "date": "2027-04-01",
+          "type": "特定存量税票节点"
+        }
+      ],
+      "instrument_family": "other",
+      "market_weight": 100
+    },
+    {
+      "policy_id": "UK-HMRC-VPD-NOTICE",
+      "policy_family_id": "UK-VPD",
+      "name": "消费税与税票法定公告",
+      "official_title": "Vaping Products Duty and Vaping Duty Stamps — Force of Law Notice",
+      "instrument_number": "未编号",
+      "session": "不适用：HMRC法定公告，按标题与更新日定位",
+      "instrument_type": "Force of Law Notice",
+      "jurisdiction": "UK；含NI流转事项",
+      "authority": "HMRC Commissioners",
+      "status": "已发布；已核2026-12-15更新及公告正文",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "应税产品",
+        "数字税票",
+        "过渡税票"
+      ],
+      "business_stages": [
+        "制造",
+        "贴票",
+        "进口",
+        "流转"
+      ],
+      "relevance": "普通业务指南不能替代具有法定效力的公告，旧版过渡日期亦不可直接沿用。",
+      "priority": "P1",
+      "priority_reason": "市场暴露：全国税票使用者；节点临近：12月15日刚更新，涉及2027-04-01。",
+      "source_ids": [
+        "NOTICE",
+        "NOTICE-H",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKPGA-2026-11",
+        "UK-UKSI-2026-331",
+        "UK-UKSI-2026-338"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2026-04-01",
+          "type": "首次发布"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "过渡税票说明更新"
+        },
+        {
+          "date": "2027-04-01",
+          "type": "更新所指过渡税票节点"
+        }
+      ],
+      "instrument_family": "other",
+      "market_weight": 100
+    },
+    {
+      "policy_id": "ENG-UKSI-2024-1216",
+      "policy_family_id": "UK-SINGLE-USE",
+      "name": "英格兰一次性电子烟条例",
+      "official_title": "The Environmental Protection (Single-use Vapes) (England) Regulations 2024",
+      "instrument_number": "SI 2024/1216",
+      "session": "UKSI 2024",
+      "instrument_type": "Regulations",
+      "jurisdiction": "England；法律延及英威但仅适用于英格兰",
+      "authority": "Secretary of State",
+      "status": "已生效",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "一次性电子烟；含及不含尼古丁"
+      ],
+      "business_stages": [
+        "设计",
+        "供货",
+        "零售",
+        "执法"
+      ],
+      "relevance": "四份平行文书之一，不能当作全英母法。",
+      "priority": "P1",
+      "priority_reason": "市场暴露：英格兰84.7%；节点临近：初始节点已过，未来12个月新节点未核到；既有供应限制造成高暴露。",
+      "source_ids": [
+        "D-EN",
+        "BAN",
+        "POP"
+      ],
+      "related_policy_ids": [],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2025-06-01",
+          "type": "生效"
+        }
+      ],
+      "instrument_family": "disposable",
+      "market_weight": 84.7
+    },
+    {
+      "policy_id": "SCT-SSI-2024-269",
+      "policy_family_id": "UK-SINGLE-USE",
+      "name": "苏格兰一次性电子烟条例",
+      "official_title": "The Environmental Protection (Single-use Vapes) (Scotland) Regulations 2024",
+      "instrument_number": "SSI 2024/269",
+      "session": "SSI 2024",
+      "instrument_type": "Regulations",
+      "jurisdiction": "Scotland",
+      "authority": "Scottish Ministers",
+      "status": "已按修订后日期生效",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "一次性电子烟；含及不含尼古丁"
+      ],
+      "business_stages": [
+        "设计",
+        "供货",
+        "零售"
+      ],
+      "relevance": "原件首页日期被后件改动，不可单引原件。",
+      "priority": "P2",
+      "priority_reason": "市场暴露：苏格兰8.0%；节点临近：已实施，未核到未来12个月新节点。",
+      "source_ids": [
+        "D-SC",
+        "D-SCA",
+        "SC-G",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "SCT-SSI-2025-28"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2025-06-01",
+          "type": "经修订实际生效日"
+        }
+      ],
+      "instrument_family": "disposable",
+      "market_weight": 8.0
+    },
+    {
+      "policy_id": "SCT-SSI-2025-28",
+      "policy_family_id": "UK-SINGLE-USE",
+      "name": "苏格兰定额罚款及一次性条例修订",
+      "official_title": "The Environmental Protection (Injurious Articles) (Fixed Penalty Notices and Miscellaneous Amendments) (Scotland) Regulations 2025",
+      "instrument_number": "SSI 2025/28",
+      "session": "SSI 2025",
+      "instrument_type": "Amending Regulations",
+      "jurisdiction": "Scotland",
+      "authority": "Scottish Ministers",
+      "status": "已生效",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "一次性电子烟相关修订"
+      ],
+      "business_stages": [
+        "供货",
+        "执法"
+      ],
+      "relevance": "一次性限制实际启动日的必要依赖。",
+      "priority": "P2",
+      "priority_reason": "市场暴露：苏格兰8.0%；节点临近：修订已实施，未来12个月新节点未核到。",
+      "source_ids": [
+        "D-SCA",
+        "SC-G",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "SCT-SSI-2024-269"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2025-03-31",
+          "type": "修订文书生效"
+        }
+      ],
+      "instrument_family": "disposable",
+      "market_weight": 8.0
+    },
+    {
+      "policy_id": "WLS-WSI-2024-1324",
+      "policy_family_id": "UK-SINGLE-USE",
+      "name": "威尔士一次性电子烟条例",
+      "official_title": "The Environmental Protection (Single-use Vapes) (Wales) Regulations 2024",
+      "instrument_number": "SI 2024/1324 (W.223)",
+      "session": "WSI 2024",
+      "instrument_type": "Regulations",
+      "jurisdiction": "Wales",
+      "authority": "Welsh Ministers",
+      "status": "已生效，另有2025年修订",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "一次性电子烟；含及不含尼古丁"
+      ],
+      "business_stages": [
+        "设计",
+        "供货",
+        "零售"
+      ],
+      "relevance": "威尔士独立制定，须与本地执法修订合读。",
+      "priority": "P2",
+      "priority_reason": "市场暴露：威尔士4.6%；节点临近：已实施，未来12个月新节点未核到。",
+      "source_ids": [
+        "D-W",
+        "W-G",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "WLS-WSI-2025-708"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2025-06-01",
+          "type": "生效"
+        }
+      ],
+      "instrument_family": "disposable",
+      "market_weight": 4.6
+    },
+    {
+      "policy_id": "WLS-WSI-2025-708",
+      "policy_family_id": "UK-SINGLE-USE",
+      "name": "威尔士一次性电子烟执法修订",
+      "official_title": "The Environmental Protection (Single-use Vapes) (Wales) (Amendment) Regulations 2025",
+      "instrument_number": "SI 2025/708 (W.121)",
+      "session": "WSI 2025",
+      "instrument_type": "Amending Regulations",
+      "jurisdiction": "Wales",
+      "authority": "Welsh Ministers",
+      "status": "已生效",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "一次性电子烟"
+      ],
+      "business_stages": [
+        "执法",
+        "处置"
+      ],
+      "relevance": "补足原条例实施后的执法变化。",
+      "priority": "P2",
+      "priority_reason": "市场暴露：威尔士4.6%；节点临近：2025年修订已落地，未来12个月新节点未核到。",
+      "source_ids": [
+        "D-WA",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "WLS-WSI-2024-1324"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2025-06-19",
+          "type": "生效"
+        }
+      ],
+      "instrument_family": "disposable",
+      "market_weight": 4.6
+    },
+    {
+      "policy_id": "NI-SR-2024-212",
+      "policy_family_id": "UK-SINGLE-USE",
+      "name": "北爱尔兰一次性电子烟条例",
+      "official_title": "The Environmental Protection (Single-use Vapes) Regulations (Northern Ireland) 2024",
+      "instrument_number": "SR 2024/212",
+      "session": "NISR 2024",
+      "instrument_type": "Statutory Rule",
+      "jurisdiction": "Northern Ireland",
+      "authority": "Department of Agriculture, Environment and Rural Affairs（DAERA）",
+      "status": "已生效，另有2025年修订",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "一次性电子烟；含及不含尼古丁"
+      ],
+      "business_stages": [
+        "设计",
+        "供货",
+        "零售"
+      ],
+      "relevance": "北爱环境法规路径，不能以GB文书替代。",
+      "priority": "P2",
+      "priority_reason": "市场暴露：北爱2.8%；节点临近：已实施，未来12个月新节点未核到。",
+      "source_ids": [
+        "D-NI",
+        "BAN",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "NI-SR-2025-126"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2025-06-01",
+          "type": "生效"
+        }
+      ],
+      "instrument_family": "disposable",
+      "market_weight": 2.8
+    },
+    {
+      "policy_id": "NI-SR-2025-126",
+      "policy_family_id": "UK-SINGLE-USE",
+      "name": "北爱尔兰一次性电子烟执法修订",
+      "official_title": "The Environmental Protection (Single-use Vapes) (Amendment) Regulations (Northern Ireland) 2025",
+      "instrument_number": "SR 2025/126",
+      "session": "NISR 2025",
+      "instrument_type": "Amending Regulations",
+      "jurisdiction": "Northern Ireland",
+      "authority": "DAERA",
+      "status": "已生效",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "一次性电子烟"
+      ],
+      "business_stages": [
+        "地方执法"
+      ],
+      "relevance": "核对district council执法角色；2025年6月指引不得覆盖其后修订。",
+      "priority": "P2",
+      "priority_reason": "市场暴露：北爱2.8%；节点临近：授权修订已实施，未来12个月新节点未核到。",
+      "source_ids": [
+        "D-NIA",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "NI-SR-2024-212"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2025-07-29",
+          "type": "生效"
+        }
+      ],
+      "instrument_family": "disposable",
+      "market_weight": 2.8
+    },
+    {
+      "policy_id": "UK-UKSI-2013-3113",
+      "policy_family_id": "UK-WEEE",
+      "name": "废弃电气电子设备基础条例",
+      "official_title": "The Waste Electrical and Electronic Equipment Regulations 2013",
+      "instrument_number": "SI 2013/3113",
+      "session": "UKSI 2013",
+      "instrument_type": "Regulations",
+      "jurisdiction": "UK",
+      "authority": "Secretary of State；执行分工见OPSS指南",
+      "status": "已实施并经修订；原件作制度锚点",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "电子烟设备及电气部件；不把全部烟液归为电器"
+      ],
+      "business_stages": [
+        "投放市场",
+        "分销",
+        "回收"
+      ],
+      "relevance": "回收与生产者责任不是一次性供应禁令的附属条款。",
+      "priority": "P2",
+      "priority_reason": "市场暴露：全国；节点临近：本次未逐项核未来12个月申报周期。",
+      "source_ids": [
+        "WEEE",
+        "WEEE-G",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKSI-2025-910"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2013-12-07",
+          "type": "制定，非统一生效日"
+        }
+      ],
+      "instrument_family": "other",
+      "market_weight": 100
+    },
+    {
+      "policy_id": "UK-UKSI-2025-910",
+      "policy_family_id": "UK-WEEE",
+      "name": "废电器电子烟类别及平台责任修订",
+      "official_title": "The Waste Electrical and Electronic Equipment (Amendment, etc.) Regulations 2025",
+      "instrument_number": "SI 2025/910",
+      "session": "UKSI 2025",
+      "instrument_type": "Amending Regulations",
+      "jurisdiction": "UK",
+      "authority": "Secretary of State，经权力下放主管机关同意",
+      "status": "已生效；有过渡安排",
+      "status_as_of": "2026-12-17",
+      "product_scope": [
+        "电子烟电器及相关部件"
+      ],
+      "business_stages": [
+        "制造",
+        "进口",
+        "在线平台",
+        "回收申报"
+      ],
+      "relevance": "平台和电子烟类别的具体研究入口，不应仅收2013年原件。",
+      "priority": "P2",
+      "priority_reason": "市场暴露：全国生产者及相关平台；节点临近：修订已生效，近12个月具体申报期另核。",
+      "source_ids": [
+        "WEEE-A",
+        "WEEE-G",
+        "POP"
+      ],
+      "related_policy_ids": [
+        "UK-UKSI-2013-3113"
+      ],
+      "discovery_status": "verified",
+      "deep_research_status": "not_started",
+      "key_dates": [
+        {
+          "date": "2025-07-22",
+          "type": "制定"
+        },
+        {
+          "date": "2025-08-12",
+          "type": "依reg.1(2)制定后21日生效"
+        }
+      ],
+      "instrument_family": "other",
+      "market_weight": 100
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "POP",
+      "title": "Population estimates for the UK, England, Wales, Scotland and Northern Ireland: mid-2025，表1",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
+      "publisher": "ONS",
+      "source_type": "statistics",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读表1",
+      "permitted_use": "人口权重；分母69,483,900，非销量。([ons.gov.uk](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025))"
+    },
+    {
+      "source_id": "ACT",
+      "title": "Tobacco and Vapes Act 2026：御准文本",
+      "url": "https://www.legislation.gov.uk/ukpga/2026/18/pdfs/ukpga_20260018_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核正文及第175—176条",
+      "permitted_use": "身份、地域及启动权限。([legislation.gov.uk](https://www.legislation.gov.uk/ukpga/2026/18/pdfs/ukpga_20260018_en.pdf#page=138))"
+    },
+    {
+      "source_id": "ACT-R",
+      "title": "Tobacco and Vapes Act 2026：合并目录",
+      "url": "https://www.legislation.gov.uk/ukpga/2026/18/contents",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读更新声明",
+      "permitted_use": "定位合并版本和待启动条文。([legislation.gov.uk](https://www.legislation.gov.uk/ukpga/2026/18/contents))"
+    },
+    {
+      "source_id": "BILL",
+      "title": "Tobacco and Vapes Act 2026：Parliamentary stages，Bill 3879",
+      "url": "https://bills.parliament.uk/bills/3879/stages",
+      "publisher": "UK Parliament",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读",
+      "permitted_use": "2024—2026议程与御准日，不以一读日代生效日。([bills.parliament.uk](https://bills.parliament.uk/bills/3879/stages))"
+    },
+    {
+      "source_id": "DH",
+      "title": "Men’s Health Strategy: one year on report，烟草及电子烟实施段",
+      "url": "https://www.gov.uk/government/publications/mens-health-strategy-one-year-on-report/mens-health-strategy-one-year-on-report",
+      "publisher": "DHSC",
+      "source_type": "regulator",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读实施段",
+      "permitted_use": "区分10月已实施措施、咨询关闭和广告目标。([gov.uk](https://www.gov.uk/government/publications/mens-health-strategy-one-year-on-report/mens-health-strategy-one-year-on-report))"
+    },
+    {
+      "source_id": "AGE",
+      "title": "SI 2026/1278：Age Verification Defence to Underage Sales",
+      "url": "https://www.legislation.gov.uk/uksi/2026/1278/pdfs/uksi_20261278_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核正文",
+      "permitted_use": "适用地、授权和生效日。([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/1278/pdfs/uksi_20261278_en.pdf#page=1))"
+    },
+    {
+      "source_id": "SCREG",
+      "title": "SSI 2026/210：Commencement No.1, Transitional and Saving Provisions",
+      "url": "https://www.legislation.gov.uk/ssi/2026/210/made/data.html",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核正文",
+      "permitted_use": "登记扩围与分期启动。([legislation.gov.uk](https://www.legislation.gov.uk/ssi/2026/210/made/data.html))"
+    },
+    {
+      "source_id": "SC213",
+      "title": "SSI 2026/213：Consequential, Transitional and Saving Provisions",
+      "url": "https://www.legislation.gov.uk/ssi/2026/213/pdfs/ssi_20260213_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核原件",
+      "permitted_use": "衔接文书和分期节点；另查correction slip。([legislation.gov.uk](https://www.legislation.gov.uk/ssi/2026/213/pdfs/ssi_20260213_en.pdf))"
+    },
+    {
+      "source_id": "NIREG",
+      "title": "SR 2026/152：北爱第一号启动令",
+      "url": "https://www.legislation.gov.uk/nisr/2026/152/pdfs/nisr_20260152_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核正文",
+      "permitted_use": "名录扩围启动范围与日期。([legislation.gov.uk](https://www.legislation.gov.uk/nisr/2026/152/pdfs/nisr_20260152_en.pdf))"
+    },
+    {
+      "source_id": "CONS",
+      "title": "Tobacco and vapes: packaging, appearance and display",
+      "url": "https://www.gov.uk/government/consultations/tobacco-and-vapes-packaging-appearance-and-display",
+      "publisher": "DHSC",
+      "source_type": "regulator",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读咨询页",
+      "permitted_use": "四地咨询状态及影响评估入口，不证明方案已成法。([gov.uk](https://www.gov.uk/government/consultations/tobacco-and-vapes-packaging-appearance-and-display))"
+    },
+    {
+      "source_id": "FLAV",
+      "title": "Tobacco and vapes: evidence to support legislation",
+      "url": "https://www.gov.uk/government/calls-for-evidence/tobacco-and-vapes-evidence-to-support-legislation/tobacco-and-vapes-evidence-to-support-legislation",
+      "publisher": "DHSC",
+      "source_type": "regulator",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读2025征证原文",
+      "permitted_use": "定位配方、口味及成分议程，不作2026年禁令证据。([gov.uk](https://www.gov.uk/government/calls-for-evidence/tobacco-and-vapes-evidence-to-support-legislation/tobacco-and-vapes-evidence-to-support-legislation))"
+    },
+    {
+      "source_id": "PLACE",
+      "title": "Smoke-free, heated tobacco-free and vape-free places in England",
+      "url": "https://www.gov.uk/government/consultations/smoke-free-heated-tobacco-free-and-vape-free-places-in-england",
+      "publisher": "DHSC",
+      "source_type": "regulator",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读",
+      "permitted_use": "仅英格兰场所咨询，不等于全国禁用。([gov.uk](https://www.gov.uk/government/consultations/smoke-free-heated-tobacco-free-and-vape-free-places-in-england))"
+    },
+    {
+      "source_id": "TRPR",
+      "title": "SI 2016/507：The Tobacco and Related Products Regulations 2016",
+      "url": "https://www.legislation.gov.uk/uksi/2016/507/pdfs/uksi_20160507_en.pdf#page=19",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读官方原始PDF第六部；合并HTML直读失败",
+      "permitted_use": "原始法规身份及通报制度；不可单用2016原件判2026门槛。([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2016/507/pdfs/uksi_20160507_en.pdf#page=19))"
+    },
+    {
+      "source_id": "MHRA",
+      "title": "E-cigarettes: regulations for consumer products",
+      "url": "https://www.gov.uk/guidance/e-cigarettes-regulations-for-consumer-products",
+      "publisher": "MHRA",
+      "source_type": "regulator",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读GB/NI分流及产品问题入口",
+      "permitted_use": "主管机构、产品通报、医药边界与问题报告。([gov.uk](https://www.gov.uk/guidance/e-cigarettes-regulations-for-consumer-products))"
+    },
+    {
+      "source_id": "EXIT19",
+      "title": "SI 2019/41：EU Exit Regulations",
+      "url": "https://www.legislation.gov.uk/uksi/2019/41/data.html",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "仅官方检索摘要",
+      "permitted_use": "仅候选定位。([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2019/41/data.html?utm_source=openai))"
+    },
+    {
+      "source_id": "EXIT20",
+      "title": "SI 2020/1316：EU Exit Amendment Regulations",
+      "url": "https://www.legislation.gov.uk/uksi/2020/1316/pdfs/uksi_20201316_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读原件",
+      "permitted_use": "修订对象和地域分流。([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2020/1316/pdfs/uksi_20201316_en.pdf#page=1))"
+    },
+    {
+      "source_id": "FIN",
+      "title": "Finance Act 2026, Part 4，2026-10-01时点文本",
+      "url": "https://www.legislation.gov.uk/ukpga/2026/11/part/4/2026-10-01?view=plain",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读第四部及启动段",
+      "permitted_use": "消费税法源与分期节点。([legislation.gov.uk](https://www.legislation.gov.uk/ukpga/2026/11/part/4/2026-10-01?view=plain))"
+    },
+    {
+      "source_id": "SI331",
+      "title": "SI 2026/331：Production, Duty Stamps and Commencement",
+      "url": "https://www.legislation.gov.uk/uksi/2026/331/pdfs/uksi_20260331_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核官方PDF",
+      "permitted_use": "联合制定机关、分期启动与实施关系。([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/331/pdfs/uksi_20260331_en.pdf))"
+    },
+    {
+      "source_id": "SI338",
+      "title": "SI 2026/338：Duty Stamps, Requirements, Reviews and Appeals",
+      "url": "https://www.legislation.gov.uk/uksi/2026/338/pdfs/uksi_20260338_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核正文",
+      "permitted_use": "税票、存量与申诉入口。([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/338/pdfs/uksi_20260338_en.pdf#page=1))"
+    },
+    {
+      "source_id": "NOTICE",
+      "title": "Vaping Products Duty and Vaping Duty Stamps — Force of Law Notice",
+      "url": "https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice",
+      "publisher": "HMRC",
+      "source_type": "regulator",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读公告正文",
+      "permitted_use": "授权范围内的公告文本，不将整站指南视同法律。([gov.uk](https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice))"
+    },
+    {
+      "source_id": "NOTICE-H",
+      "title": "Force of Law Notice：发布与更新记录",
+      "url": "https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice",
+      "publisher": "HMRC",
+      "source_type": "regulator",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核12月15日更新",
+      "permitted_use": "公告版本与变更线索。([gov.uk](https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice))"
+    },
+    {
+      "source_id": "IMPORT",
+      "title": "Importing and exporting vaping products",
+      "url": "https://www.gov.uk/guidance/importing-and-exporting-vaping-products",
+      "publisher": "HMRC",
+      "source_type": "guidance",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读，含NI段",
+      "permitted_use": "进口、出口与北爱流转路径；不提供特定原产地关税税率。([gov.uk](https://www.gov.uk/guidance/importing-and-exporting-vaping-products))"
+    },
+    {
+      "source_id": "TAR",
+      "title": "Trade Tariff: look up commodity codes, duty and VAT rates",
+      "url": "https://www.gov.uk/trade-tariff",
+      "publisher": "UK Government",
+      "source_type": "regulator",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读服务入口",
+      "permitted_use": "按货品、日期、贸易路径复查。([gov.uk](https://www.gov.uk/trade-tariff))"
+    },
+    {
+      "source_id": "TAR-FAIL",
+      "title": "UK Integrated Online Tariff：heading 8543",
+      "url": "https://www.trade-tariff.service.gov.uk/headings/8543",
+      "publisher": "UK Trade Tariff Service",
+      "source_type": "regulator",
+      "accessed_at": "2026-12-17",
+      "read_status": "工具直读失败；无镜像替代",
+      "permitted_use": "仅记录访问失败，不作税率证据。([]())"
+    },
+    {
+      "source_id": "CLASS-E",
+      "title": "Classifying electrical equipment for import and export",
+      "url": "https://www.gov.uk/guidance/classifying-electrical-equipment-for-import-and-export",
+      "publisher": "HMRC",
+      "source_type": "guidance",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读Electronic Cigarettes段",
+      "permitted_use": "设备与一次性产品归类检索起点，非SKU裁定。([gov.uk](https://www.gov.uk/guidance/classifying-electrical-equipment-for-import-and-export))"
+    },
+    {
+      "source_id": "CLASS-L",
+      "title": "Classifying tobacco for import and export",
+      "url": "https://www.gov.uk/guidance/classifying-tobacco",
+      "publisher": "HMRC",
+      "source_type": "guidance",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读烟弹及NI税则分流段",
+      "permitted_use": "部件与税则路线检索，不能替代完整商品行。([gov.uk](https://www.gov.uk/guidance/classifying-tobacco))"
+    },
+    {
+      "source_id": "BAN",
+      "title": "Single-use vapes ban: information for businesses",
+      "url": "https://www.gov.uk/guidance/single-use-vapes-ban",
+      "publisher": "Defra等四地主管机关",
+      "source_type": "guidance",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读地域执法及回收段",
+      "permitted_use": "四地对照、回收及地方执法入口，后续修订优先。([gov.uk](https://www.gov.uk/guidance/single-use-vapes-ban))"
+    },
+    {
+      "source_id": "D-EN",
+      "title": "SI 2024/1216：England single-use vapes",
+      "url": "https://www.legislation.gov.uk/uksi/2024/1216/pdfs/uksi_20241216_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核原件",
+      "permitted_use": "区分extent与application，定位结构定义。([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2024/1216/pdfs/uksi_20241216_en.pdf#page=1))"
+    },
+    {
+      "source_id": "D-SC",
+      "title": "SSI 2024/269：Scotland single-use vapes",
+      "url": "https://www.legislation.gov.uk/ssi/2024/269/pdfs/ssi_20240269_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核原件",
+      "permitted_use": "身份与原定日期；实际日期须合读修订。([legislation.gov.uk](https://www.legislation.gov.uk/ssi/2024/269/pdfs/ssi_20240269_en.pdf))"
+    },
+    {
+      "source_id": "D-SCA",
+      "title": "SSI 2025/28：Fixed Penalty Notices and Miscellaneous Amendments",
+      "url": "https://www.legislation.gov.uk/ssi/2025/28/pdfs/ssi_20250028_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核原件",
+      "permitted_use": "启动日调整及执法修订。([legislation.gov.uk](https://www.legislation.gov.uk/ssi/2025/28/pdfs/ssi_20250028_en.pdf))"
+    },
+    {
+      "source_id": "SC-G",
+      "title": "Single-use vapes: enforcement guidance, B: Key information",
+      "url": "https://www.gov.scot/publications/environmental-protection-single-use-vapes-scotland-regulations-2024-enforcement-guidance/pages/2/",
+      "publisher": "Scottish Government",
+      "source_type": "guidance",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读",
+      "permitted_use": "交叉核对改期，不以原定4月日期定稿。([gov.scot](https://www.gov.scot/publications/environmental-protection-single-use-vapes-scotland-regulations-2024-enforcement-guidance/pages/2/))"
+    },
+    {
+      "source_id": "D-W",
+      "title": "SI 2024/1324 (W.223)：Wales single-use vapes",
+      "url": "https://www.legislation.gov.uk/wsi/2024/1324/pdfs/wsi_20241324_mi.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核双语原件",
+      "permitted_use": "身份、地域及生效。([legislation.gov.uk](https://www.legislation.gov.uk/wsi/2024/1324/pdfs/wsi_20241324_mi.pdf))"
+    },
+    {
+      "source_id": "D-WA",
+      "title": "SI 2025/708 (W.121)：Wales amendment",
+      "url": "https://www.legislation.gov.uk/wsi/2025/708/pdfs/wsi_20250708_mi.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核双语原件",
+      "permitted_use": "执法修订与生效日。([legislation.gov.uk](https://www.legislation.gov.uk/wsi/2025/708/pdfs/wsi_20250708_mi.pdf))"
+    },
+    {
+      "source_id": "W-G",
+      "title": "Single-use vapes ban",
+      "url": "https://www.gov.wales/single-use-vapes-ban",
+      "publisher": "Welsh Government",
+      "source_type": "guidance",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读",
+      "permitted_use": "当地实施、回收及双语文书入口。([gov.wales](https://www.gov.wales/single-use-vapes-ban))"
+    },
+    {
+      "source_id": "D-NI",
+      "title": "SR 2024/212：Northern Ireland single-use vapes",
+      "url": "https://www.legislation.gov.uk/nisr/2024/212/pdfs/nisr_20240212_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核原件",
+      "permitted_use": "身份、DAERA制定权限及启动日。([legislation.gov.uk](https://www.legislation.gov.uk/nisr/2024/212/pdfs/nisr_20240212_en.pdf))"
+    },
+    {
+      "source_id": "D-NIA",
+      "title": "SR 2025/126：Northern Ireland amendment",
+      "url": "https://www.legislation.gov.uk/nisr/2025/126/pdfs/nisr_20250126_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核原件",
+      "permitted_use": "区议会授权及修订日期。([legislation.gov.uk](https://www.legislation.gov.uk/nisr/2025/126/pdfs/nisr_20250126_en.pdf#page=1))"
+    },
+    {
+      "source_id": "WEEE",
+      "title": "SI 2013/3113：Waste Electrical and Electronic Equipment Regulations",
+      "url": "https://www.legislation.gov.uk/uksi/2013/3113/pdfs/uksi_20133113_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核原件",
+      "permitted_use": "回收责任基础制度。([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2013/3113/pdfs/uksi_20133113_en.pdf))"
+    },
+    {
+      "source_id": "WEEE-A",
+      "title": "SI 2025/910：Waste Electrical and Electronic Equipment (Amendment, etc.)",
+      "url": "https://www.legislation.gov.uk/uksi/2025/910/pdfs/uksi_20250910_en.pdf",
+      "publisher": "The National Archives",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已核原件",
+      "permitted_use": "四地权限、品类、平台及过渡安排入口。([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2025/910/pdfs/uksi_20250910_en.pdf))"
+    },
+    {
+      "source_id": "WEEE-G",
+      "title": "Regulations: Waste Electrical and Electronic Equipment (WEEE)",
+      "url": "https://www.gov.uk/guidance/regulations-waste-electrical-and-electronic-equipment",
+      "publisher": "OPSS",
+      "source_type": "guidance",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读入口",
+      "permitted_use": "回收执行及相关机关。([gov.uk](https://www.gov.uk/guidance/regulations-waste-electrical-and-electronic-equipment))"
+    },
+    {
+      "source_id": "OPSS",
+      "title": "Product Safety Alerts, Reports and Recalls",
+      "url": "https://www.gov.uk/product-safety-alerts-reports-recalls",
+      "publisher": "OPSS",
+      "source_type": "regulator",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读检索入口",
+      "permitted_use": "查型号、批次与召回，不证明某款产品有问题。([gov.uk](https://www.gov.uk/product-safety-alerts-reports-recalls))"
+    },
+    {
+      "source_id": "S-PARL",
+      "title": "Bills and laws",
+      "url": "https://www.parliament.scot/bills-and-laws",
+      "publisher": "Scottish Parliament",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读入口",
+      "permitted_use": "议会程序，不作法令生效证据。([parliament.scot](https://www.parliament.scot/bills-and-laws))"
+    },
+    {
+      "source_id": "W-PARL",
+      "title": "Senedd Business",
+      "url": "https://business.senedd.wales/",
+      "publisher": "Senedd Cymru",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "入口直读失败",
+      "permitted_use": "仅记录议程检索缺口。([]())"
+    },
+    {
+      "source_id": "N-PARL",
+      "title": "Committee for Agriculture, Environment and Rural Affairs：Minutes, 7 November 2024",
+      "url": "https://www.niassembly.gov.uk/globalassets/documents/committees/2022-2027/agriculture-environment-and-rural-affairs/minutes-of-proceedings/2024-2025/committee-for-agriculture-environment-and-rural-affairs---minutes-of-proceedings-7-november-2024.pdf",
+      "publisher": "Northern Ireland Assembly",
+      "source_type": "legislation",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读委员会记录",
+      "permitted_use": "DAERA—委员会—区议会权限线索，非成法文本。([niassembly.gov.uk](https://www.niassembly.gov.uk/globalassets/documents/committees/2022-2027/agriculture-environment-and-rural-affairs/minutes-of-proceedings/2024-2025/committee-for-agriculture-environment-and-rural-affairs---minutes-of-proceedings-7-november-2024.pdf#page=6))"
+    },
+    {
+      "source_id": "CASE",
+      "title": "Find Case Law",
+      "url": "https://caselaw.nationalarchives.gov.uk/",
+      "publisher": "The National Archives",
+      "source_type": "court",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读入口",
+      "permitted_use": "裁判检索；不声称覆盖所有基层裁判。([caselaw.nationalarchives.gov.uk](https://caselaw.nationalarchives.gov.uk/))"
+    },
+    {
+      "source_id": "SC-CASE",
+      "title": "Judgments",
+      "url": "https://www.scotcourts.gov.uk/judgments/",
+      "publisher": "Scottish Courts and Tribunals Service",
+      "source_type": "court",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读入口",
+      "permitted_use": "苏格兰裁判检索。([scotcourts.gov.uk](https://www.scotcourts.gov.uk/judgments/))"
+    },
+    {
+      "source_id": "NI-CASE",
+      "title": "Judicial decisions and directions",
+      "url": "https://www.judiciaryni.uk/judicial-decisions",
+      "publisher": "Judiciary NI",
+      "source_type": "court",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读入口",
+      "permitted_use": "北爱裁判检索。([judiciaryni.uk](https://www.judiciaryni.uk/judicial-decisions))"
+    },
+    {
+      "source_id": "Q1",
+      "title": "Use of vapes and other novel tobacco and nicotine products among adults in Great Britain，2026",
+      "url": "https://ash.org.uk/resources/view/use-of-e-cigarettes-among-adults-in-great-britain",
+      "publisher": "Action on Smoking and Health（ASH）；YouGov调查",
+      "source_type": "survey",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读",
+      "permitted_use": "GB成年人使用率、估计人数及设备类型；非UK销量。([ash.org.uk](https://ash.org.uk/resources/view/use-of-e-cigarettes-among-adults-in-great-britain))"
+    },
+    {
+      "source_id": "Q2",
+      "title": "Use of vapes among adults in Great Britain，2025",
+      "url": "https://ash.org.uk/uploads/Use-of-Vapes-Among-Adults-in-Great-Britain-2025_2025-09-15-135357_rziu.pdf",
+      "publisher": "ASH；YouGov调查",
+      "source_type": "survey",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读历史版设备题与分母",
+      "permitted_use": "设备类型及一次性占比历史对照；与Q1同一系列。([ash.org.uk](https://ash.org.uk/uploads/Use-of-Vapes-Among-Adults-in-Great-Britain-2025_2025-09-15-135357_rziu.pdf?v=1757944437#page=33))"
+    },
+    {
+      "source_id": "Q3",
+      "title": "Use of vapes and other novel tobacco and nicotine products among young people in Great Britain，2026",
+      "url": "https://ash.org.uk/resources/view/use-of-e-cigarettes-among-young-people-in-great-britain",
+      "publisher": "ASH；YouGov调查",
+      "source_type": "survey",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读，含产品取得来源",
+      "permitted_use": "GB青少年使用与购买渠道；非全英青少年或渠道销售构成。([ash.org.uk](https://ash.org.uk/resources/view/use-of-e-cigarettes-among-young-people-in-great-britain))"
+    },
+    {
+      "source_id": "Q4",
+      "title": "Trading Standards survey 2024 to 2025",
+      "url": "https://www.gov.uk/government/publications/trading-standards-ip-crime-survey-and-successes-2024-to-2025/trading-standards-survey-2024-to-2025",
+      "publisher": "Intellectual Property Office",
+      "source_type": "survey",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读调查及查获案例",
+      "permitted_use": "查获、执法部门与地方个案；烟草和电子烟混合口径不得整项计入。([gov.uk](https://www.gov.uk/government/publications/trading-standards-ip-crime-survey-and-successes-2024-to-2025/trading-standards-survey-2024-to-2025))"
+    },
+    {
+      "source_id": "Q5",
+      "title": "Breaking new ground: Local authority stop smoking services and wider tobacco control in England, 2025",
+      "url": "https://ash.org.uk/uploads/ASH_Breaking-new-ground_Dec-2025.pdf",
+      "publisher": "ASH",
+      "source_type": "survey",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读表7及执法段",
+      "permitted_use": "英格兰地方主管机关试购与执法活动；非查获率或非法市场份额。([ash.org.uk](https://ash.org.uk/uploads/ASH_Breaking-new-ground_Dec-2025.pdf?v=1765904489#page=30))"
+    },
+    {
+      "source_id": "Q6",
+      "title": "Understanding the vaping market，HMRC Research Report 740",
+      "url": "https://www.gov.uk/government/publications/understanding-the-vaping-market/executive-summary-understanding-the-vaping-market",
+      "publisher": "HMRC；Ipsos研究",
+      "source_type": "survey",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读方法、购买渠道与价格情景",
+      "permitted_use": "2023年实地调查的渠道与价格敏感度；不作2026年实际价格。([gov.uk](https://www.gov.uk/government/publications/understanding-the-vaping-market/executive-summary-understanding-the-vaping-market))"
+    },
+    {
+      "source_id": "PRICE",
+      "title": "Youth vaping call for evidence analysis：price and composition",
+      "url": "https://www.gov.uk/government/calls-for-evidence/youth-vaping-call-for-evidence/outcome/youth-vaping-call-for-evidence-analysis",
+      "publisher": "DHSC",
+      "source_type": "regulator",
+      "accessed_at": "2026-12-17",
+      "read_status": "已读回应分析",
+      "permitted_use": "历史价格报告与检索口径；非代表性成交价面板。([gov.uk](https://www.gov.uk/government/calls-for-evidence/youth-vaping-call-for-evidence/outcome/youth-vaping-call-for-evidence-analysis))"
+    }
+  ],
+  "coverage": [
+    {
+      "coverage_id": "A01",
+      "jurisdiction": "UK；England的Westminster路径",
+      "topic": "立法议程",
+      "product_scope": "电子烟",
+      "business_stage": "政策形成",
+      "status": "found",
+      "source_ids": [
+        "BILL"
+      ],
+      "query": "site:bills.parliament.uk tobacco and vapes bill royal assent 2026 2024 bill stages",
+      "checked_at": "2026-12-17",
+      "gap": "不同议会届次的同名法案不可按标题合并。",
+      "next_action": "以Bill 3879的阶段和文本版本衔接御准本。"
+    },
+    {
+      "coverage_id": "A02",
+      "jurisdiction": "UK",
+      "topic": "官方公布及现行法",
+      "product_scope": "电子烟",
+      "business_stage": "制定、启动",
+      "status": "found",
+      "source_ids": [
+        "ACT",
+        "ACT-R",
+        "FIN"
+      ],
+      "query": "Tobacco and Vapes Act 2026 commencement regulations December November 2026 site:legislation.gov.uk",
+      "checked_at": "2026-12-17",
+      "gap": "合并页和刊发日有时差，无法排除最后两日新件。",
+      "next_action": "重查12月16—17日new legislation、changes to legislation及未并入修订。"
+    },
+    {
+      "coverage_id": "A03",
+      "jurisdiction": "UK",
+      "topic": "主管机关入口",
+      "product_scope": "设备、烟液、废电器",
+      "business_stage": "通报、税务、回收",
+      "status": "found",
+      "source_ids": [
+        "MHRA",
+        "NOTICE",
+        "WEEE-G",
+        "OPSS"
+      ],
+      "query": "E-cigarettes: regulations for consumer products；Vaping Products Duty and Vaping Duty Stamps；Product Safety Alerts, Reports and Recalls",
+      "checked_at": "2026-12-17",
+      "gap": "产品安全、电池及化学品职责尚未逐项拆分。",
+      "next_action": "从MHRA、OPSS按产品用途分流至地方Trading Standards及环境机关。"
+    },
+    {
+      "coverage_id": "A04",
+      "jurisdiction": "UK",
+      "topic": "司法及税务申诉入口",
+      "product_scope": "电子烟及应税产品",
+      "business_stage": "争议、执法",
+      "status": "found",
+      "source_ids": [
+        "CASE",
+        "SI338"
+      ],
+      "query": "Find Case Law；SI 2026/338 Requirements Reviews and Appeals",
+      "checked_at": "2026-12-17",
+      "gap": "只核入口，未核个案或上诉结果。",
+      "next_action": "以文书号及当事人查tribunal、上诉和裁判终局性。"
+    },
+    {
+      "coverage_id": "A05",
+      "jurisdiction": "England",
+      "topic": "官方公布及适用地",
+      "product_scope": "一次性电子烟",
+      "business_stage": "供货",
+      "status": "found",
+      "source_ids": [
+        "D-EN"
+      ],
+      "query": "single use vapes regulations 2024 England legislation",
+      "checked_at": "2026-12-17",
+      "gap": "不能以England and Wales的extent扩大application。",
+      "next_action": "按reg.1建立适用地字段。"
+    },
+    {
+      "coverage_id": "A06",
+      "jurisdiction": "England",
+      "topic": "主管机构",
+      "product_scope": "电子烟",
+      "business_stage": "销售、使用",
+      "status": "found",
+      "source_ids": [
+        "BAN",
+        "PLACE"
+      ],
+      "query": "Smoke-free heated tobacco-free and vape-free places in England；single-use vapes ban businesses",
+      "checked_at": "2026-12-17",
+      "gap": "场所咨询与环境供应限制来自不同权限。",
+      "next_action": "由DHSC与Defra两条线路分别追实施件。"
+    },
+    {
+      "coverage_id": "A07",
+      "jurisdiction": "England",
+      "topic": "司法执行入口",
+      "product_scope": "电子烟",
+      "business_stage": "零售执法",
+      "status": "found",
+      "source_ids": [
+        "CASE",
+        "BAN",
+        "Q4",
+        "Q5"
+      ],
+      "query": "illegal vapes trading standards survey seizures vaping England tobacco control survey report",
+      "checked_at": "2026-12-17",
+      "gap": "调查不是处罚决定或判决。",
+      "next_action": "按Q4地名向当地议会回查案件号，再查法院。"
+    },
+    {
+      "coverage_id": "A08",
+      "jurisdiction": "Scotland",
+      "topic": "立法议程",
+      "product_scope": "电子烟",
+      "business_stage": "制定",
+      "status": "found",
+      "source_ids": [
+        "S-PARL",
+        "SC-G"
+      ],
+      "query": "Scottish Parliament Bills and laws；Environmental Protection Single-use Vapes Scotland enforcement guidance",
+      "checked_at": "2026-12-17",
+      "gap": "未收齐各委员会报告。",
+      "next_action": "按SSI编号查laid、批准及审议记录。"
+    },
+    {
+      "coverage_id": "A09",
+      "jurisdiction": "Scotland",
+      "topic": "官方公布及现行法",
+      "product_scope": "一次性设备、零售登记",
+      "business_stage": "供货、准入",
+      "status": "found",
+      "source_ids": [
+        "D-SC",
+        "D-SCA",
+        "SCREG",
+        "SC213"
+      ],
+      "query": "site:legislation.gov.uk 2026/210 Scottish Tobacco Vapes Act commencement；Single-use Vapes Amendment Scotland 2025",
+      "checked_at": "2026-12-17",
+      "gap": "SSI 2026/213勘误及后续增补未完整核对。",
+      "next_action": "核corrected text、2027年启动清单。"
+    },
+    {
+      "coverage_id": "A10",
+      "jurisdiction": "Scotland",
+      "topic": "主管机构",
+      "product_scope": "一次性电子烟",
+      "business_stage": "实施",
+      "status": "found",
+      "source_ids": [
+        "SC-G"
+      ],
+      "query": "Environmental Protection Single-use Vapes Scotland enforcement guidance key information",
+      "checked_at": "2026-12-17",
+      "gap": "政府业务指引不是合并法。",
+      "next_action": "沿指引回查Scottish Ministers制定件。"
+    },
+    {
+      "coverage_id": "A11",
+      "jurisdiction": "Scotland",
+      "topic": "司法执行入口",
+      "product_scope": "电子烟",
+      "business_stage": "地方执法、司法",
+      "status": "found",
+      "source_ids": [
+        "SC-CASE",
+        "BAN",
+        "SCREG"
+      ],
+      "query": "Scottish Courts and Tribunals Service Judgments；single-use vapes ban enforcement Scotland",
+      "checked_at": "2026-12-17",
+      "gap": "未逐案查sheriff裁判及检控结果。",
+      "next_action": "按地方议会、banning order与COPFS追溯。"
+    },
+    {
+      "coverage_id": "A12",
+      "jurisdiction": "Wales",
+      "topic": "立法议程",
+      "product_scope": "电子烟",
+      "business_stage": "审议",
+      "status": "inaccessible",
+      "source_ids": [
+        "W-PARL",
+        "W-G"
+      ],
+      "query": "直访Senedd Business；由GOV.WALES single-use vapes ban回溯",
+      "checked_at": "2026-12-17",
+      "gap": "Senedd主页直读失败；已取得WSI不等于已查议程。",
+      "next_action": "从Senedd会议文件以英文、威尔士文双查WSI 1324、708及2026年销售文书。"
+    },
+    {
+      "coverage_id": "A13",
+      "jurisdiction": "Wales",
+      "topic": "官方公布及现行法",
+      "product_scope": "一次性电子烟",
+      "business_stage": "供货、执法",
+      "status": "found",
+      "source_ids": [
+        "D-W",
+        "D-WA"
+      ],
+      "query": "Single-use Vapes Wales Regulations 2024 Amendment 2025 legislation",
+      "checked_at": "2026-12-17",
+      "gap": "已核双语PDF，非全体销售文书扫描。",
+      "next_action": "补按Tobacco and Vapes Act检索2026年威尔士令。"
+    },
+    {
+      "coverage_id": "A14",
+      "jurisdiction": "Wales",
+      "topic": "主管机构",
+      "product_scope": "一次性电子烟",
+      "business_stage": "供应、回收",
+      "status": "found",
+      "source_ids": [
+        "W-G"
+      ],
+      "query": "single-use vapes ban GOV.WALES",
+      "checked_at": "2026-12-17",
+      "gap": "业务材料未替代后续执法修订。",
+      "next_action": "将地方环境、零售监管指引与WSI对读。"
+    },
+    {
+      "coverage_id": "A15",
+      "jurisdiction": "Wales",
+      "topic": "司法执行入口",
+      "product_scope": "电子烟",
+      "business_stage": "地方执法、司法",
+      "status": "found",
+      "source_ids": [
+        "CASE",
+        "BAN",
+        "D-WA"
+      ],
+      "query": "single-use vapes ban enforcement Wales；Find Case Law",
+      "checked_at": "2026-12-17",
+      "gap": "未确认任何判例。",
+      "next_action": "先查当地议会决定，再按案名查英威裁判。"
+    },
+    {
+      "coverage_id": "A16",
+      "jurisdiction": "Northern Ireland",
+      "topic": "立法议程",
+      "product_scope": "一次性电子烟",
+      "business_stage": "审议",
+      "status": "found",
+      "source_ids": [
+        "N-PARL"
+      ],
+      "query": "Northern Ireland single use vapes district councils DAERA single use vapes enforcement",
+      "checked_at": "2026-12-17",
+      "gap": "委员会讨论不是最终SR。",
+      "next_action": "按议程项目回连法定规则。"
+    },
+    {
+      "coverage_id": "A17",
+      "jurisdiction": "Northern Ireland",
+      "topic": "官方公布及现行法",
+      "product_scope": "一次性产品、电子烟零售商",
+      "business_stage": "准入、供应",
+      "status": "found",
+      "source_ids": [
+        "D-NI",
+        "D-NIA",
+        "NIREG"
+      ],
+      "query": "Tobacco and Vapes 2026 Act Commencement No.1 Order Northern Ireland；Single-use Vapes Amendment Northern Ireland 2025",
+      "checked_at": "2026-12-17",
+      "gap": "登记扩围不等于全部许可制度已经生效。",
+      "next_action": "把第87条及第88条分别查启动令。"
+    },
+    {
+      "coverage_id": "A18",
+      "jurisdiction": "Northern Ireland",
+      "topic": "主管机构",
+      "product_scope": "电子烟",
+      "business_stage": "供货、登记、进口",
+      "status": "found",
+      "source_ids": [
+        "D-NI",
+        "NIREG",
+        "MHRA",
+        "IMPORT"
+      ],
+      "query": "DAERA single use vapes；Northern Ireland retailer register；MHRA Northern Ireland notifications；importing vaping products",
+      "checked_at": "2026-12-17",
+      "gap": "环境、卫生、通报、海关不可合为一个主管机关。",
+      "next_action": "逐职责记录DAERA、DoH NI、MHRA、HMRC入口及区议会联系方式。"
+    },
+    {
+      "coverage_id": "A19",
+      "jurisdiction": "Northern Ireland",
+      "topic": "司法执行入口",
+      "product_scope": "电子烟",
+      "business_stage": "地方执法、司法",
+      "status": "found",
+      "source_ids": [
+        "D-NIA",
+        "NI-CASE"
+      ],
+      "query": "district councils DAERA single use vapes enforcement；Judiciary NI judicial decisions",
+      "checked_at": "2026-12-17",
+      "gap": "未取得district council决定或裁判号。",
+      "next_action": "按授权修订生效日前后分别查地方决定与法院结果。"
+    },
+    {
+      "coverage_id": "A20",
+      "jurisdiction": "四地地方议会",
+      "topic": "地方立法、附例及议程",
+      "product_scope": "电子烟、门店、使用场所",
+      "business_stage": "选址、经营",
+      "status": "not_searched",
+      "source_ids": [],
+      "query": "未执行逐议会附例检索",
+      "checked_at": "2026-12-17",
+      "gap": "无法判断是否存在产品专属附例、规划措施或近期节点。",
+      "next_action": "先选英格兰高人口地区及四地各一地，检索council minutes、byelaws、planning decisions；记录选点与未扫范围。"
+    },
+    {
+      "coverage_id": "A21",
+      "jurisdiction": "四地地方议会",
+      "topic": "地方正式公布及修订版本",
+      "product_scope": "电子烟、门店",
+      "business_stage": "经营",
+      "status": "not_searched",
+      "source_ids": [],
+      "query": "未执行各议会公告登记簿比对",
+      "checked_at": "2026-12-17",
+      "gap": "无地方正式公布版本及有效期证据。",
+      "next_action": "对A20每个命中获取正式公告、授权依据、生效及废止记录。"
+    },
+    {
+      "coverage_id": "A22",
+      "jurisdiction": "四地地方议会",
+      "topic": "地方主管机关入口",
+      "product_scope": "一次性电子烟",
+      "business_stage": "零售检查",
+      "status": "found",
+      "source_ids": [
+        "BAN",
+        "D-NIA"
+      ],
+      "query": "single-use vapes ban regulation and enforcement England Scotland Wales Northern Ireland",
+      "checked_at": "2026-12-17",
+      "gap": "确认了地方执行路径，未普查各议会网站。",
+      "next_action": "按经营地路由至Trading Standards或NI district council。"
+    },
+    {
+      "coverage_id": "A23",
+      "jurisdiction": "四地地方议会；案例证据主要为England",
+      "topic": "地方执行及移送司法",
+      "product_scope": "电子烟",
+      "business_stage": "查获、申诉",
+      "status": "found",
+      "source_ids": [
+        "Q4",
+        "BAN",
+        "SC-CASE",
+        "NI-CASE",
+        "CASE"
+      ],
+      "query": "Trading Standards survey 2024 to 2025 illegal vapes seizures",
+      "checked_at": "2026-12-17",
+      "gap": "地方样本不能代表四地案件总量。",
+      "next_action": "以抽样议会决定关联执法日期、移送及最终裁判。"
+    },
+    {
+      "coverage_id": "V01",
+      "jurisdiction": "UK：GB/NI分列",
+      "topic": "产品边界、成分、含量、容器、标签与包装",
+      "product_scope": "含尼古丁烟液、主机、烟弹；零尼古丁及药用分流",
+      "business_stage": "研发、设计、制造",
+      "status": "found",
+      "source_ids": [
+        "TRPR",
+        "MHRA",
+        "CONS",
+        "OPSS"
+      ],
+      "query": "MHRA e-cigarettes regulations consumer products GB NI TRPR；packaging appearance display",
+      "checked_at": "2026-12-17",
+      "gap": "零尼古丁、化学标签、药用宣称与电池安全的适用链未闭合。",
+      "next_action": "按部件及宣称查GB产品安全、NI适用欧盟文本、化学品主管机关和MHRA药品边界。"
+    },
+    {
+      "coverage_id": "V02",
+      "jurisdiction": "GB；Northern Ireland",
+      "topic": "准入门槛：产品通报与公示",
+      "product_scope": "设备、补充容器、含尼古丁产品",
+      "business_stage": "上市通报、进口",
+      "status": "found",
+      "source_ids": [
+        "TRPR",
+        "EXIT20",
+        "MHRA"
+      ],
+      "query": "E-cigarettes regulations for consumer products notification scheme Great Britain Northern Ireland",
+      "checked_at": "2026-12-17",
+      "gap": "尚未核截止日产品清单快照、收费合并版本及未来替代制度。",
+      "next_action": "分别获取GB domestic与NI EU-CEG入口、发布清单及更新时间；不要把公示当许可或销量。"
+    },
+    {
+      "coverage_id": "V03",
+      "jurisdiction": "UK；四地",
+      "topic": "一次性结构限制",
+      "product_scope": "含及不含尼古丁的一次性/可重复使用设备",
+      "business_stage": "设计、批发、供货",
+      "status": "found",
+      "source_ids": [
+        "D-EN",
+        "D-SC",
+        "D-SCA",
+        "D-W",
+        "D-NI",
+        "BAN"
+      ],
+      "query": "single use vapes regulations 2024 Scotland Wales Northern Ireland England legislation 2025 amendment",
+      "checked_at": "2026-12-17",
+      "gap": "仅定位结构定义，未按SKU判定。",
+      "next_action": "逐地提取refillable、rechargeable及部件可更换定义，不以可充电直接推定可销售。"
+    },
+    {
+      "coverage_id": "V04",
+      "jurisdiction": "UK；GB/NI分路",
+      "topic": "关税归类／UK Trade Tariff",
+      "product_scope": "设备、预注液与空烟弹、补充液、配件",
+      "business_stage": "进口、出口",
+      "status": "found",
+      "source_ids": [
+        "TAR",
+        "CLASS-E",
+        "CLASS-L",
+        "IMPORT"
+      ],
+      "query": "site:gov.uk trade tariff vaping electronic cigarettes commodity code 854340 2404 Northern Ireland tariff",
+      "checked_at": "2026-12-17",
+      "gap": "仅定位归类入口，未核十位码、税率、进口VAT或优惠资格。",
+      "next_action": "携带产品组成、路线、日期及原产地，分别查询UK与NI tariff；关税、VAT、VPD分列。"
+    },
+    {
+      "coverage_id": "V05",
+      "jurisdiction": "GB；Northern Ireland另查",
+      "topic": "关税商品行实证",
+      "product_scope": "8543设备候选行",
+      "business_stage": "进口关税",
+      "status": "inaccessible",
+      "source_ids": [
+        "TAR-FAIL",
+        "CLASS-E",
+        "TAR"
+      ],
+      "query": "直访UK Integrated Online Tariff headings/8543",
+      "checked_at": "2026-12-17",
+      "gap": "无法判断截点实征税率；商品行直读失败且缺SKU、原产地。",
+      "next_action": "P1：使用官方历史日期查询或官方API，保留货号、原产国、日期、措施及截图；另查NI路径。"
+    },
+    {
+      "coverage_id": "V06",
+      "jurisdiction": "UK；四地按供应目的地",
+      "topic": "原产地专项限制",
+      "product_scope": "设备、烟液、烟弹",
+      "business_stage": "采购、进口",
+      "status": "searched_no_match",
+      "source_ids": [
+        "TAR",
+        "CLASS-L",
+        "IMPORT"
+      ],
+      "query": "site:gov.uk \"vapes\" \"country of origin\" England Wales Scotland Northern Ireland vape import restrictions origin bans",
+      "checked_at": "2026-12-17",
+      "gap": "本轮未定位按产地禁售电子烟的专门文书；不等于无一般制裁、原产地规则或贸易措施。",
+      "next_action": "按原产国和十位码查税则措施、制裁及贸易救济；不从NI流转规则推定产地禁令。"
+    },
+    {
+      "coverage_id": "V07",
+      "jurisdiction": "UK；NI流转单列",
+      "topic": "消费税、生产审批、税票与仓储",
+      "product_scope": "应税烟液，含及不含尼古丁分别核范围",
+      "business_stage": "制造、进口、保税仓储、批发",
+      "status": "found",
+      "source_ids": [
+        "FIN",
+        "SI331",
+        "SI338",
+        "NOTICE",
+        "IMPORT"
+      ],
+      "query": "vaping products duty November 2026 duty stamps regulations October 2026 HMRC April 2027",
+      "checked_at": "2026-12-17",
+      "gap": "尚未将批次、库存与最新公告逐一对齐。",
+      "next_action": "按制造/进口日期和是否暂停征税拆分，核2026-12-15公告。"
+    },
+    {
+      "coverage_id": "V08",
+      "jurisdiction": "UK；England/Wales、Scotland、NI分列",
+      "topic": "年龄、零售准入、促销及线上销售",
+      "product_scope": "含及不含尼古丁电子烟",
+      "business_stage": "门店、远程销售、交付",
+      "status": "found",
+      "source_ids": [
+        "ACT",
+        "AGE",
+        "SCREG",
+        "NIREG",
+        "DH"
+      ],
+      "query": "Tobacco and Vapes Act 2026 commencement regulations December November 2026；age verification defence to underage sales",
+      "checked_at": "2026-12-17",
+      "gap": "年龄核验抗辩、零售登记、许可与交付不是同一义务；网售履约链未拆完。",
+      "next_action": "按辖区、成交卖方、平台、验龄和交付主体核启动及指引。"
+    },
+    {
+      "coverage_id": "V09",
+      "jurisdiction": "UK；四地",
+      "topic": "广告、赞助、包装呈现与零售陈列",
+      "product_scope": "设备、包装、口味名称、线上广告",
+      "business_stage": "营销、陈列",
+      "status": "found",
+      "source_ids": [
+        "ACT",
+        "CONS",
+        "DH",
+        "TRPR"
+      ],
+      "query": "vapes 2026 consultation flavours displays outcome December；advertising 1 June 2027 commencement",
+      "checked_at": "2026-12-17",
+      "gap": "无法以咨询或政府目标证明2027广告启动令或新包装细则已制定。",
+      "next_action": "从母法Part 6追启动令；新包装另追咨询答复和made SI，并查Ofcom及CAP/BCAP规则。"
+    },
+    {
+      "coverage_id": "V10",
+      "jurisdiction": "UK；四地",
+      "topic": "实际口味及配方限制",
+      "product_scope": "含及不含尼古丁烟液",
+      "business_stage": "配方、制造",
+      "status": "found",
+      "source_ids": [
+        "FLAV",
+        "ACT",
+        "CONS"
+      ],
+      "query": "Scotland Northern Ireland Wales England vaping flavours ban actual flavour ingredients 2026 call evidence flavour descriptors",
+      "checked_at": "2026-12-17",
+      "gap": "找到征证、授权及名称咨询；未核到据此实施的普遍口味禁令。",
+      "next_action": "单查flavour/substance实施SI，再与descriptor/packaging区分。"
+    },
+    {
+      "coverage_id": "V11",
+      "jurisdiction": "England；其余三地未完成",
+      "topic": "使用场所",
+      "product_scope": "消费用电子烟",
+      "business_stage": "使用、场所管理",
+      "status": "found",
+      "source_ids": [
+        "PLACE",
+        "ACT"
+      ],
+      "query": "site:gov.uk consultation vape-free places England government response December 2026",
+      "checked_at": "2026-12-17",
+      "gap": "仅核英格兰咨询；无法据此判断任一具体场所已受限。",
+      "next_action": "四地各查咨询答复、指定场所文书和生效令。"
+    },
+    {
+      "coverage_id": "V12",
+      "jurisdiction": "UK；四地",
+      "topic": "上市后报告、追溯及召回",
+      "product_scope": "设备、电池、充电器、烟液",
+      "business_stage": "售后、撤回、召回",
+      "status": "found",
+      "source_ids": [
+        "MHRA",
+        "OPSS"
+      ],
+      "query": "site:gov.uk product safety report vape electronic cigarette OPSS 2025 recall vape battery",
+      "checked_at": "2026-12-17",
+      "gap": "核到入口，未核任何具体型号或批次。",
+      "next_action": "分别搜品牌、型号、部件及批号；区分不良事件、下架、召回。"
+    },
+    {
+      "coverage_id": "V13",
+      "jurisdiction": "UK；四地",
+      "topic": "回收、废弃物与生产者责任",
+      "product_scope": "电子烟电器、部件、电池",
+      "business_stage": "退货、回收、废弃处置",
+      "status": "found",
+      "source_ids": [
+        "WEEE",
+        "WEEE-A",
+        "WEEE-G",
+        "BAN"
+      ],
+      "query": "site:legislation.gov.uk waste electrical electronic equipment amendment regulations 2025 vapes；single-use vapes ban recycling",
+      "checked_at": "2026-12-17",
+      "gap": "电池独立义务及各地环保机构申报入口未闭合。",
+      "next_action": "区分生产者、在线平台、分销者；分别查四地环境机关及电池法规。"
+    },
+    {
+      "coverage_id": "V14",
+      "jurisdiction": "四地地方经营场所",
+      "topic": "即将生效的下层辖区法",
+      "product_scope": "电子烟零售场所",
+      "business_stage": "准入门槛",
+      "status": "not_searched",
+      "source_ids": [],
+      "query": "未执行逐地方议会未来12个月公告扫描",
+      "checked_at": "2026-12-17",
+      "gap": "不能判断地方选址、许可或经营条件是否有新增节点。",
+      "next_action": "P1：按人口与跨区经营暴露选点，查2026-12-18至2027-12-17生效的附例及规划决定，区分授权和实际决定。"
+    },
+    {
+      "coverage_id": "M01",
+      "jurisdiction": "GB",
+      "topic": "用户规模及使用率",
+      "product_scope": "消费用电子烟",
+      "business_stage": "使用监测",
+      "status": "found",
+      "source_ids": [
+        "Q1"
+      ],
+      "query": "UK vapes survey ASH Great Britain adults use prevalence 2026",
+      "checked_at": "2026-12-17",
+      "gap": "GB不可直接外推NI。",
+      "next_action": "核问卷、分母、权重；另取NI调查。"
+    },
+    {
+      "coverage_id": "M02",
+      "jurisdiction": "GB",
+      "topic": "设备及一次性占比",
+      "product_scope": "一次性、换弹、注液设备",
+      "business_stage": "使用监测",
+      "status": "found",
+      "source_ids": [
+        "Q1",
+        "Q2"
+      ],
+      "query": "ASH Great Britain adults device type disposable survey 2025 2026",
+      "checked_at": "2026-12-17",
+      "gap": "使用者主设备与售出台数不同。",
+      "next_action": "检查年度分类与调查时间对禁令前后的影响。"
+    },
+    {
+      "coverage_id": "M03",
+      "jurisdiction": "GB",
+      "topic": "青少年使用",
+      "product_scope": "电子烟",
+      "business_stage": "使用、取得渠道",
+      "status": "found",
+      "source_ids": [
+        "Q3"
+      ],
+      "query": "ASH Great Britain youth survey disposable 2026",
+      "checked_at": "2026-12-17",
+      "gap": "不同图表年龄及分母需逐图核。",
+      "next_action": "保留问卷年龄和分析年龄；不把尝试等同当前使用。"
+    },
+    {
+      "coverage_id": "M04",
+      "jurisdiction": "England为主；按案例标地",
+      "topic": "非法市场与查获",
+      "product_scope": "电子烟；混合烟草查获单列",
+      "business_stage": "检查、试购、查获",
+      "status": "found",
+      "source_ids": [
+        "Q4",
+        "Q5"
+      ],
+      "query": "illegal vapes trading standards survey seizures vaping England tobacco control survey report vaping 2024 2025",
+      "checked_at": "2026-12-17",
+      "gap": "缺代表性抽样分母，非法份额无法判断。",
+      "next_action": "回查各地行政原表，记录检查次数、单位及执法强度。"
+    },
+    {
+      "coverage_id": "M05",
+      "jurisdiction": "UK研究；GB青少年补充",
+      "topic": "渠道与价格",
+      "product_scope": "设备、烟弹和补充液",
+      "business_stage": "购买、零售定价",
+      "status": "found",
+      "source_ids": [
+        "Q6",
+        "Q3",
+        "PRICE"
+      ],
+      "query": "HMRC vaping research consumers buying behaviours prices channels；youth vaping call for evidence price and composition",
+      "checked_at": "2026-12-17",
+      "gap": "有历史自报购买渠道、价格和假设情景；无法判断2026年12月成交价、渠道权重或税负传导。",
+      "next_action": "取得含周次、SKU、含税价格、门店覆盖与线上渠道的交易监测；调查不代替收银数据。"
+    }
+  ],
+  "family_scan": [
+    {
+      "family": "directory",
+      "scan_scope": "UK全境；产品通报按GB/NI，零售登记按四地；不把授权统一计为已开办许可",
+      "scanned_at": "2026-12-17",
+      "found_jurisdictions": [
+        "GB及Northern Ireland：MHRA产品通报入口",
+        "Scotland：经营者登记",
+        "Northern Ireland：经营者登记扩围"
+      ],
+      "candidate_jurisdictions": [
+        "England、Wales：零售许可授权已定位，运营启动须另核"
+      ],
+      "unscanned_jurisdictions": [
+        "四地各地方议会的办理清单"
+      ]
+    },
+    {
+      "family": "flavor",
+      "scan_scope": "UK四地联合征证与英国立法库；只以实施件确认实际口味限制",
+      "scanned_at": "2026-12-17",
+      "found_jurisdictions": [],
+      "candidate_jurisdictions": [
+        "UK四地：有征证及母法授权，未确认为成品口味禁令"
+      ],
+      "unscanned_jurisdictions": [
+        "四地分别制定的后续细则及地方措施未穷尽"
+      ]
+    },
+    {
+      "family": "disposable",
+      "scan_scope": "UK四地逐件核对；共同日期不合并为一项全国法规",
+      "scanned_at": "2026-12-17",
+      "found_jurisdictions": [
+        "England",
+        "Scotland",
+        "Wales",
+        "Northern Ireland"
+      ],
+      "candidate_jurisdictions": [],
+      "unscanned_jurisdictions": [
+        "具体地方执法决定未普查"
+      ]
+    },
+    {
+      "family": "origin",
+      "scan_scope": "UK及四地目的地关键词初扫；区分产地禁令、优惠原产资格和NI流转",
+      "scanned_at": "2026-12-17",
+      "found_jurisdictions": [],
+      "candidate_jurisdictions": [],
+      "unscanned_jurisdictions": [
+        "按具体原产国×UK/NI税则商品行的措施",
+        "各地方议会"
+      ]
+    },
+    {
+      "family": "presentation",
+      "scan_scope": "UK四地；分开既有呈现制度、政府咨询和广告启动",
+      "scanned_at": "2026-12-17",
+      "found_jurisdictions": [
+        "UK：TRPR与2026母法；非新咨询方案已生效"
+      ],
+      "candidate_jurisdictions": [
+        "England、Scotland、Wales、Northern Ireland：联合咨询方案的最终细则"
+      ],
+      "unscanned_jurisdictions": [
+        "各地方议会陈列执法个案"
+      ]
+    },
+    {
+      "family": "tariff",
+      "scan_scope": "UK中央税则，区分GB及NI路径；不使用美国HTS替代，不纳入VPD消费税",
+      "scanned_at": "2026-12-17",
+      "found_jurisdictions": [
+        "UK：税则及设备、烟弹分类指引",
+        "Northern Ireland：单独税则路径入口"
+      ],
+      "candidate_jurisdictions": [],
+      "unscanned_jurisdictions": [
+        "日期化的GB/NI十位商品行×原产地措施；仅直接尝试了8543入口"
+      ]
+    },
+    {
+      "family": "other",
+      "scan_scope": "UK中央及四地：销售年龄、消费税、环境责任、场所、执行",
+      "scanned_at": "2026-12-17",
+      "found_jurisdictions": [
+        "UK",
+        "England",
+        "Wales",
+        "Scotland",
+        "Northern Ireland"
+      ],
+      "candidate_jurisdictions": [],
+      "unscanned_jurisdictions": [
+        "地方附例、规划和执法个案全量；三个权力下放地区的场所咨询未逐项核"
+      ]
+    }
+  ],
+  "research_queue": [
+    {
+      "policy_id": "EW-UKSI-2026-1278",
+      "questions": [
+        "在2027-01-01前，分别核母法第1和10条对应的产品、英威适用及实体/远程验龄材料；哪些问题属于烟草而非电子烟？"
+      ],
+      "priority": "P1",
+      "reason": "英威人口89.2%，距法定节点不足一个月。"
+    },
+    {
+      "policy_id": "UK-HMRC-VPD-NOTICE",
+      "questions": [
+        "2026-12-15版相对7月、11月版本改了哪些过渡税票事项？哪些业务节点仍在2027-01-01，哪些指向2027-04-01？"
+      ],
+      "priority": "P1",
+      "reason": "避免把旧指南、旧公告或不同动作的日期混成一个截止日。"
+    },
+    {
+      "policy_id": "UK-UKPGA-2026-11",
+      "questions": [
+        "梳理第四部已启动、尚待启动及存量节点。",
+        "另开V05关税任务：凭设备、烟弹及液体样品说明、路线和原产地查询截止日UK/NI十位税则行；与VPD及进口VAT分别归档。"
+      ],
+      "priority": "P1",
+      "reason": "全国应税供应链及2027-04-01节点；进口关税商品行访问失败，不能用消费税填空。"
+    },
+    {
+      "policy_id": "UK-UKSI-2026-331",
+      "questions": [
+        "哪些生产、进口、仓储批准与税票操作分别依赖法律、公告或普通指南？北爱流转走哪套记录？"
+      ],
+      "priority": "P1",
+      "reason": "全国生产及进口环节，存量过渡临近。"
+    },
+    {
+      "policy_id": "UK-UKSI-2026-338",
+      "questions": [
+        "对不同生产或进口日期、暂停征税状态分别核税票节点；复核和申诉由谁受理？"
+      ],
+      "priority": "P1",
+      "reason": "全国在库产品暴露；2027-04-01为明确节点。"
+    },
+    {
+      "policy_id": "UK-UKPGA-2026-18",
+      "questions": [
+        "补扫12月16—17日新刊文书；逐地建母法—启动—实施表。",
+        "2027-06-01广告目标是否已有正式指定日期？另核包装咨询答复，不能由广告节点倒推。",
+        "接办V14、A20、A21：四地地方议会准入、规划及未来12个月公告；先记录正式授权和决定，再排优先级。"
+      ],
+      "priority": "P1",
+      "reason": "全国框架；存在近端英威文书及地方准入未检索格。"
+    },
+    {
+      "policy_id": "SCT-SSI-2026-213",
+      "questions": [
+        "核勘误、2027-01-01启动部分及其产品对象，哪些仅与烟草有关？"
+      ],
+      "priority": "P1",
+      "reason": "苏格兰单独启动，不应将所有母法日期套到电子烟。"
+    },
+    {
+      "policy_id": "SCT-SSI-2026-210",
+      "questions": [
+        "区分既有电子烟商户与新增类别；2027-04-29是哪组登记执法修订生效？"
+      ],
+      "priority": "P1",
+      "reason": "苏格兰登记门槛和过渡节点已定位，易误判为所有商户延期。"
+    },
+    {
+      "policy_id": "NI-SR-2026-152",
+      "questions": [
+        "第87条与附表10如何衔接北爱实际登记入口？另查许可授权的启动令，避免与产品通报混淆。"
+      ],
+      "priority": "P1",
+      "reason": "北爱市场权重虽小，但零售登记有独立且近期启动的法源。"
+    },
+    {
+      "policy_id": "UK-UKSI-2016-507",
+      "questions": [
+        "核截止日合并文本及收费文书；分别确认GB和NI产品通报路径。",
+        "对零尼古丁、主机、空烟弹、药用宣称及进口产品，哪些应转入其他主管机关？"
+      ],
+      "priority": "P1",
+      "reason": "全国上市前门槛；原始正文和实施指南不足以回答每个SKU。"
+    },
+    {
+      "policy_id": "ENG-UKSI-2024-1216",
+      "questions": [
+        "按原文结构定义建立可交接产品字段，并与苏、威、北爱平行件核对；地方执法有无新的正式决定？"
+      ],
+      "priority": "P1",
+      "reason": "英格兰是人口暴露最大的辖区，供应限制已实施。"
+    },
+    {
+      "policy_id": "UK-DHSC-PACKAGING-2026",
+      "questions": [
+        "由2026-10-02咨询结束追至答复、草案、made及commencement；口味名称与配方分别有无文书？"
+      ],
+      "priority": "P2",
+      "reason": "全国呈现风险，尚不能赋予最终实施日期。"
+    },
+    {
+      "policy_id": "UK-UKSI-2025-910",
+      "questions": [
+        "分别核平台、境外卖家、分销者与回收体系的登记入口、过渡报告期及四地主管机关。"
+      ],
+      "priority": "P2",
+      "reason": "覆盖全国及线上渠道，是一次性禁令之外独立的环境责任链。"
+    }
+  ],
+  "excluded_dependencies": [
+    {
+      "topic": "通报收费、NI欧盟法与产品安全",
+      "known_reference": "SI 2016/521；Directive 2014/40/EU；MHRA药品许可路径",
+      "source_ids": [
+        "EXIT20",
+        "MHRA"
+      ],
+      "reason": "已定位关联，未认证各自截止日合并状态；由TRPR队列补原文、GB/NI适用及费用。"
+    },
+    {
+      "topic": "苏格兰零售名录历史母法",
+      "known_reference": "Tobacco and Primary Medical Services (Scotland) Act 2010",
+      "source_ids": [
+        "SCREG"
+      ],
+      "reason": "本轮以2026启动令为入口，下一步补2010年现行合并条文及登记平台。"
+    },
+    {
+      "topic": "横向化学品、电池与废物法规",
+      "known_reference": "化学分类标签、Batteries and Accumulators及相关废电池规则",
+      "source_ids": [
+        "BAN",
+        "WEEE-G"
+      ],
+      "reason": "需另核GB与NI法源、配件和废弃物边界；不从指引推定全部产品适用。"
+    },
+    {
+      "topic": "四地地方及销售细则",
+      "known_reference": "销售告示、定额罚款、门店规划、零售许可和其他启动令",
+      "source_ids": [
+        "ACT",
+        "DH",
+        "SC213",
+        "NIREG"
+      ],
+      "reason": "无法判断目录已全；按母法授权、四地法定文书类型、地方公示及实施日期补扫。"
+    },
+    {
+      "topic": "英格兰场所咨询及四地口味征证",
+      "known_reference": "PLACE与FLAV为已核程序材料，不是已生效的场所或口味禁令",
+      "source_ids": [
+        "PLACE",
+        "FLAV"
+      ],
+      "reason": "保留于来源及覆盖矩阵；待正式实施件出现后分配新的法规ID。"
+    }
+  ],
+  "changes": []
+}

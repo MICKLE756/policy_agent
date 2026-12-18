@@ -1,0 +1,1968 @@
+{
+ "schema": "policy_state/1.0",
+ "owner": "MI08",
+ "version": "2026-12-17+",
+ "as_of": "2026-12-17",
+ "run_today": "2026-12-17",
+ "increment_to": null,
+ "stages": {
+  "1": "准入",
+  "2": "设计与成分",
+  "3": "制造与进口",
+  "4": "包装与标识",
+  "5": "批发与流转",
+  "6": "零售与交付",
+  "7": "广告、陈列与使用",
+  "8": "执法、税与废弃"
+ },
+ "families": [
+  {
+   "id": "UK-TV",
+   "name": "销售、经营者登记与呈现授权",
+   "summary": "区分18岁限售、验龄抗辩、经营者登记、许可授权和咨询方案。",
+   "stages_primary": [
+    1,
+    2,
+    6
+   ],
+   "stages": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "constraints": [
+    "C-age-UK-retail",
+    "C-presentation-UK-pack",
+    "C-flavor-UK"
+   ],
+   "next_dates": [
+    "2026-10-29"
+   ],
+   "n_members": 6,
+   "members": [
+    {
+     "id": "UK-UKPGA-2026-18",
+     "name": "烟草与电子烟法",
+     "level": "新增检索项",
+     "jurisdiction": "UK；按Part及构成地分流",
+     "status": "已获御准，分期实施；并非全部授权措施已落地",
+     "stages": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      8
+     ],
+     "phase": "成法、分期实施",
+     "litigation": false,
+     "dates": [
+      "2026-10-29"
+     ]
+    },
+    {
+     "id": "EW-UKSI-2026-1278",
+     "name": "英格兰和威尔士未成年销售年龄核验抗辩文书",
+     "level": "新增检索项",
+     "jurisdiction": "England and Wales",
+     "status": "已制定，尚未生效",
+     "stages": [
+      6,
+      8
+     ],
+     "phase": "已制定待启动",
+     "litigation": false,
+     "dates": []
+    },
+    {
+     "id": "SCT-SSI-2026-210",
+     "name": "苏格兰零售名录扩围启动及保留规定",
+     "level": "新增检索项",
+     "jurisdiction": "Scotland",
+     "status": "启动文书已生效，母法所指定项目分期启动",
+     "stages": [
+      1,
+      6,
+      8
+     ],
+     "phase": "登记扩围已启动，指定违法条款待启动",
+     "litigation": false,
+     "dates": []
+    },
+    {
+     "id": "SCT-SSI-2026-213",
+     "name": "苏格兰衔接、过渡及保留规定",
+     "level": "新增检索项",
+     "jurisdiction": "Scotland",
+     "status": "分期生效；最后一批日期尚未到达",
+     "stages": [
+      1,
+      6,
+      8
+     ],
+     "phase": "分期衔接",
+     "litigation": false,
+     "dates": []
+    },
+    {
+     "id": "NI-SR-2026-152",
+     "name": "北爱尔兰零售商登记扩围启动令",
+     "level": "新增检索项",
+     "jurisdiction": "Northern Ireland",
+     "status": "指定启动日已届",
+     "stages": [
+      1,
+      6,
+      8
+     ],
+     "phase": "指定登记条款已启动",
+     "litigation": false,
+     "dates": []
+    },
+    {
+     "id": "UK-DHSC-PACKAGING-2026",
+     "name": "包装、外观和陈列咨询",
+     "level": "新增检索项",
+     "jurisdiction": "UK",
+     "status": "已结束征求意见；未据此认定有最终规则",
+     "stages": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "phase": "咨询结束，选项非成法",
+     "litigation": false,
+     "dates": []
+    }
+   ],
+   "phases": {
+    "成法、分期实施": 1,
+    "已制定待启动": 1,
+    "登记扩围已启动，指定违法条款待启动": 1,
+    "分期衔接": 1,
+    "指定登记条款已启动": 1,
+    "咨询结束，选项非成法": 1
+   },
+   "single_impact": {
+    "days": [
+     "2016-05-20",
+     "2028-01-01"
+    ],
+    "rows": [
+     {
+      "id": "UK-POD",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-TANK",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-NOREFILL",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-MIXCELL",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-POD-PENDING",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     }
+    ],
+    "note": "只开本族约束；与其他族叠加时有重叠，合计不等于各族之和"
+   },
+   "federal_status": null
+  },
+  {
+   "id": "UK-TRPR",
+   "name": "产品通报、技术要求及分区提交",
+   "summary": "同一产品双区销售可有两次提交和一份费用；不能把零售登记当成产品公示。",
+   "stages_primary": [
+    1
+   ],
+   "stages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "constraints": [
+    "C-product-UK-manufacture",
+    "C-product-UK-supply",
+    "C-presentation-UK-pack"
+   ],
+   "next_dates": [],
+   "n_members": 3,
+   "members": [
+    {
+     "id": "UK-UKSI-2016-507",
+     "name": "烟草及相关产品条例（TRPR）",
+     "level": "新增检索项",
+     "jurisdiction": "UK；GB和NI分别核查",
+     "status": "已制定、经修订；已核原始正文及MHRA实施路径，非逐条现行合并版认证",
+     "stages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "phase": "基础法规经修订",
+     "litigation": false,
+     "dates": [
+      "2016-05-20"
+     ]
+    },
+    {
+     "id": "UK-UKSI-2019-41",
+     "name": "脱欧通报修订前件",
+     "level": "新增检索项",
+     "jurisdiction": "UK；适用分区须与后件合读",
+     "status": "候选：官方索引及2020后件已定位，未独立核对本件正文版本",
+     "stages": [
+      1,
+      3,
+      6
+     ],
+     "phase": "历史修订前件，正文已核",
+     "litigation": false,
+     "dates": []
+    },
+    {
+     "id": "UK-UKSI-2020-1316",
+     "name": "脱欧后通报地域分流修订",
+     "level": "新增检索项",
+     "jurisdiction": "UK；区分GB与NI",
+     "status": "已制定；作为2019修订链及GB/NI分流依据收录",
+     "stages": [
+      1,
+      3,
+      6
+     ],
+     "phase": "地域和收费分流已实施",
+     "litigation": false,
+     "dates": []
+    }
+   ],
+   "phases": {
+    "基础法规经修订": 1,
+    "历史修订前件，正文已核": 1,
+    "地域和收费分流已实施": 1
+   },
+   "single_impact": {
+    "days": [
+     "2016-05-20",
+     "2028-01-01"
+    ],
+    "rows": [
+     {
+      "id": "UK-POD",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-TANK",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-NOREFILL",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-MIXCELL",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-POD-PENDING",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     }
+    ],
+    "note": "只开本族约束；与其他族叠加时有重叠，合计不等于各族之和"
+   },
+   "federal_status": null
+  },
+  {
+   "id": "UK-VPD",
+   "name": "液体消费税、生产批准与税票",
+   "summary": "分别观察征税、税点、贴票、过渡票订购、旧货期限、复核及税务处罚。",
+   "stages_primary": [
+    1,
+    3
+   ],
+   "stages": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "constraints": [
+    "C-tax-UK-manufacture",
+    "C-tax-UK-import",
+    "C-tax-UK-stock"
+   ],
+   "next_dates": [
+    "2026-10-01",
+    "2027-04-01"
+   ],
+   "n_members": 4,
+   "members": [
+    {
+     "id": "UK-UKPGA-2026-11",
+     "name": "财政法第四部：电子烟产品消费税",
+     "level": "新增检索项",
+     "jurisdiction": "UK",
+     "status": "第四部分期实施，征税节点已到，另有未来启动条文",
+     "stages": [
+      3,
+      5,
+      6,
+      8
+     ],
+     "phase": "征税已启动，部分罪名已排期",
+     "litigation": false,
+     "dates": [
+      "2026-10-01",
+      "2027-04-01"
+     ]
+    },
+    {
+     "id": "UK-UKSI-2026-331",
+     "name": "生产、税票及启动条例",
+     "level": "新增检索项",
+     "jurisdiction": "UK",
+     "status": "已分批生效，有过渡安排",
+     "stages": [
+      1,
+      3,
+      4,
+      5,
+      8
+     ],
+     "phase": "分期条款已启动",
+     "litigation": false,
+     "dates": [
+      "2026-10-01"
+     ]
+    },
+    {
+     "id": "UK-UKSI-2026-338",
+     "name": "税票要求、复核与申诉条例",
+     "level": "新增检索项",
+     "jurisdiction": "UK",
+     "status": "已生效；存量处理另有节点",
+     "stages": [
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "phase": "已生效，存货过渡中",
+     "litigation": false,
+     "dates": [
+      "2026-10-01",
+      "2027-04-01"
+     ]
+    },
+    {
+     "id": "UK-HMRC-VPD-NOTICE",
+     "name": "消费税与税票法定公告",
+     "level": "新增检索项",
+     "jurisdiction": "UK；含NI流转事项",
+     "status": "已发布；已核2026-12-15更新及公告正文",
+     "stages": [
+      1,
+      3,
+      4,
+      5,
+      8
+     ],
+     "phase": "已发布并更新",
+     "litigation": false,
+     "dates": [
+      "2027-04-01"
+     ]
+    }
+   ],
+   "phases": {
+    "征税已启动，部分罪名已排期": 1,
+    "分期条款已启动": 1,
+    "已生效，存货过渡中": 1,
+    "已发布并更新": 1
+   },
+   "single_impact": {
+    "days": [
+     "2016-05-20",
+     "2028-01-01"
+    ],
+    "rows": [
+     {
+      "id": "UK-POD",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-TANK",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-NOREFILL",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-MIXCELL",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-POD-PENDING",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     }
+    ],
+    "note": "只开本族约束；与其他族叠加时有重叠，合计不等于各族之和"
+   },
+   "federal_status": null
+  },
+  {
+   "id": "UK-SINGLE-USE",
+   "name": "一次性设备供货限制及执法",
+   "summary": "四份区域禁令同日起实施；改期、授权和处置修订不另计为新的覆盖人口。",
+   "stages_primary": [
+    2,
+    5,
+    8
+   ],
+   "stages": [
+    2,
+    5,
+    6,
+    8
+   ],
+   "constraints": [
+    "C-disposable-UK-wholesale",
+    "C-disposable-UK-retail",
+    "C-disposable-UK-online",
+    "C-disposable-UK-components"
+   ],
+   "next_dates": [
+    "2025-06-01"
+   ],
+   "n_members": 7,
+   "members": [
+    {
+     "id": "ENG-UKSI-2024-1216",
+     "name": "英格兰一次性电子烟条例",
+     "level": "新增检索项",
+     "jurisdiction": "England；法律延及英威但仅适用于英格兰",
+     "status": "已生效",
+     "stages": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "phase": "生效，有地方执行记录",
+     "litigation": false,
+     "dates": [
+      "2025-06-01"
+     ]
+    },
+    {
+     "id": "SCT-SSI-2024-269",
+     "name": "苏格兰一次性电子烟条例",
+     "level": "新增检索项",
+     "jurisdiction": "Scotland",
+     "status": "已按修订后日期生效",
+     "stages": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "phase": "按修订日生效",
+     "litigation": false,
+     "dates": [
+      "2025-06-01"
+     ]
+    },
+    {
+     "id": "SCT-SSI-2025-28",
+     "name": "苏格兰定额罚款及一次性条例修订",
+     "level": "新增检索项",
+     "jurisdiction": "Scotland",
+     "status": "已生效",
+     "stages": [
+      5,
+      6,
+      8
+     ],
+     "phase": "改期及分级罚款已实施",
+     "litigation": false,
+     "dates": [
+      "2025-06-01"
+     ]
+    },
+    {
+     "id": "WLS-WSI-2024-1324",
+     "name": "威尔士一次性电子烟条例",
+     "level": "新增检索项",
+     "jurisdiction": "Wales",
+     "status": "已生效，另有2025年修订",
+     "stages": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "phase": "生效",
+     "litigation": false,
+     "dates": [
+      "2025-06-01"
+     ]
+    },
+    {
+     "id": "WLS-WSI-2025-708",
+     "name": "威尔士一次性电子烟执法修订",
+     "level": "新增检索项",
+     "jurisdiction": "Wales",
+     "status": "已生效",
+     "stages": [
+      8
+     ],
+     "phase": "扣留目的修订已生效",
+     "litigation": false,
+     "dates": []
+    },
+    {
+     "id": "NI-SR-2024-212",
+     "name": "北爱尔兰一次性电子烟条例",
+     "level": "新增检索项",
+     "jurisdiction": "Northern Ireland",
+     "status": "已生效，另有2025年修订",
+     "stages": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "phase": "生效",
+     "litigation": false,
+     "dates": [
+      "2025-06-01"
+     ]
+    },
+    {
+     "id": "NI-SR-2025-126",
+     "name": "北爱尔兰一次性电子烟执法修订",
+     "level": "新增检索项",
+     "jurisdiction": "Northern Ireland",
+     "status": "已生效",
+     "stages": [
+      8
+     ],
+     "phase": "授权和处置修订已生效",
+     "litigation": false,
+     "dates": []
+    }
+   ],
+   "phases": {
+    "生效，有地方执行记录": 1,
+    "按修订日生效": 1,
+    "改期及分级罚款已实施": 1,
+    "生效": 2,
+    "扣留目的修订已生效": 1,
+    "授权和处置修订已生效": 1
+   },
+   "single_impact": {
+    "days": [
+     "2016-05-20",
+     "2028-01-01"
+    ],
+    "rows": [
+     {
+      "id": "UK-POD",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 1,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-TANK",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 1,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-NOREFILL",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 1,
+       "ban_pop": 100.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": [
+        "UK"
+       ]
+      }
+     },
+     {
+      "id": "UK-MIXCELL",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 1,
+       "ban_pop": 100.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": [
+        "UK"
+       ]
+      }
+     },
+     {
+      "id": "UK-POD-PENDING",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 1,
+       "lock_states": 0,
+       "states": []
+      }
+     }
+    ],
+    "note": "只开本族约束；与其他族叠加时有重叠，合计不等于各族之和"
+   },
+   "federal_status": null
+  },
+  {
+   "id": "UK-WEEE",
+   "name": "废电器生产者责任及分销回收",
+   "summary": "按投放主体、电子部件、家庭用途与吨位记录，不按含尼古丁液量征收。",
+   "stages_primary": [
+    1
+   ],
+   "stages": [
+    1,
+    3,
+    4,
+    6,
+    8
+   ],
+   "constraints": [
+    "C-weee-UK-retail",
+    "C-weee-UK-import"
+   ],
+   "next_dates": [],
+   "n_members": 2,
+   "members": [
+    {
+     "id": "UK-UKSI-2013-3113",
+     "name": "废弃电气电子设备基础条例",
+     "level": "新增检索项",
+     "jurisdiction": "UK",
+     "status": "已实施并经修订；原件作制度锚点",
+     "stages": [
+      1,
+      3,
+      4,
+      6,
+      8
+     ],
+     "phase": "基础法规经修订",
+     "litigation": false,
+     "dates": []
+    },
+    {
+     "id": "UK-UKSI-2025-910",
+     "name": "废电器电子烟类别及平台责任修订",
+     "level": "新增检索项",
+     "jurisdiction": "UK",
+     "status": "已生效；有过渡安排",
+     "stages": [
+      1,
+      3,
+      6,
+      8
+     ],
+     "phase": "已生效，过渡年度分段",
+     "litigation": false,
+     "dates": []
+    }
+   ],
+   "phases": {
+    "基础法规经修订": 1,
+    "已生效，过渡年度分段": 1
+   },
+   "single_impact": {
+    "days": [
+     "2016-05-20",
+     "2028-01-01"
+    ],
+    "rows": [
+     {
+      "id": "UK-POD",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-TANK",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-NOREFILL",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-MIXCELL",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     },
+     {
+      "id": "UK-POD-PENDING",
+      "now": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      },
+      "last": {
+       "ban_states": 0,
+       "ban_pop": 0.0,
+       "cond_states": 0,
+       "lock_states": 0,
+       "states": []
+      }
+     }
+    ],
+    "note": "只开本族约束；与其他族叠加时有重叠，合计不等于各族之和"
+   },
+   "federal_status": null
+  }
+ ],
+ "constraints": [
+  {
+   "id": "C-disposable-UK-wholesale",
+   "jurisdiction": "UK",
+   "family": "disposable",
+   "kind": "prohibit",
+   "actions": [
+    "wholesale"
+   ],
+   "effective_from": "2025-06-01",
+   "when": {
+    "refill": [
+     "none"
+    ],
+    "battery_rechargeable": [
+     "contains_non_rechargeable"
+    ]
+   },
+   "logic": "either",
+   "ambiguous_if": {
+    "battery_rechargeable": [
+     "unknown"
+    ]
+   },
+   "condition_label": "经营性批发供应、要约或为供应持有",
+   "certainty": "deep",
+   "refs": "ENG-UKSI-2024-1216；SCT-SSI-2024-269；SCT-SSI-2025-28；WLS-WSI-2024-1324；NI-SR-2024-212",
+   "note": "法定关键词 not refillable / not rechargeable / or；编码两个充分禁止条件，不是完整可复用测试。"
+  },
+  {
+   "id": "C-disposable-UK-retail",
+   "jurisdiction": "UK",
+   "family": "disposable",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2025-06-01",
+   "when": {
+    "refill": [
+     "none"
+    ],
+    "battery_rechargeable": [
+     "contains_non_rechargeable"
+    ]
+   },
+   "logic": "either",
+   "ambiguous_if": {
+    "battery_rechargeable": [
+     "unknown"
+    ]
+   },
+   "condition_label": "门店不得供应、要约或为供应持有",
+   "certainty": "deep",
+   "refs": "ENG-UKSI-2024-1216；SCT-SSI-2024-269；SCT-SSI-2025-28；WLS-WSI-2024-1324；NI-SR-2024-212",
+   "note": "or；含一枚不可充电电池即命中，不只检查主机。"
+  },
+  {
+   "id": "C-disposable-UK-online",
+   "jurisdiction": "UK",
+   "family": "disposable",
+   "kind": "prohibit",
+   "actions": [
+    "online"
+   ],
+   "effective_from": "2025-06-01",
+   "when": {
+    "refill": [
+     "none"
+    ],
+    "battery_rechargeable": [
+     "contains_non_rechargeable"
+    ]
+   },
+   "logic": "either",
+   "ambiguous_if": {
+    "battery_rechargeable": [
+     "unknown"
+    ]
+   },
+   "condition_label": "网售供应及要约与店售同受限",
+   "certainty": "deep",
+   "refs": "ENG-UKSI-2024-1216；SCT-SSI-2024-269；SCT-SSI-2025-28；WLS-WSI-2024-1324；NI-SR-2024-212",
+   "note": "or；产品页面仍构成供货要约的，不以成交为前提。"
+  },
+  {
+   "id": "C-disposable-UK-components",
+   "jurisdiction": "UK",
+   "family": "disposable",
+   "kind": "condition",
+   "actions": [
+    "wholesale",
+    "retail",
+    "online"
+   ],
+   "effective_from": "2025-06-01",
+   "when": {
+    "refill": [
+     "replaceable_container_sold_separately",
+     "refillable_container"
+    ],
+    "battery_rechargeable": [
+     "all_rechargeable"
+    ]
+   },
+   "logic": "all",
+   "condition_label": "仍须人工核重复使用设计、日常可替换及线圈条件；未核不得判可售",
+   "certainty": "deep",
+   "refs": "ENG-UKSI-2024-1216；SCT-SSI-2024-269；WLS-WSI-2024-1324；NI-SR-2024-212",
+   "note": "本体没有线圈存在、可拆换及可购字段；仅输出待满足的产品条件，不能作充分放行规则。英格兰reg.3(3)(b)的intended措辞与其他构成地不完全相同。"
+  },
+  {
+   "id": "C-product-UK-manufacture",
+   "jurisdiction": "UK",
+   "family": "product",
+   "kind": "condition",
+   "actions": [
+    "manufacture"
+   ],
+   "effective_from": "2016-05-20",
+   "when": {},
+   "condition_label": "适用TRPR的含尼古丁电子烟：按对象核2 mL、10 mL及20 mg/mL，不以口数换算",
+   "certainty": "deep",
+   "refs": "UK-UKSI-2016-507"
+  },
+  {
+   "id": "C-product-UK-supply",
+   "jurisdiction": "UK",
+   "family": "product",
+   "kind": "condition",
+   "actions": [
+    "wholesale",
+    "retail",
+    "online"
+   ],
+   "effective_from": "2016-05-20",
+   "when": {},
+   "condition_label": "供应前核容量、液体成分、防漏与防儿童开启，以及适用的标签和说明书",
+   "certainty": "deep",
+   "refs": "UK-UKSI-2016-507"
+  },
+  {
+   "id": "C-age-UK-retail",
+   "jurisdiction": "UK",
+   "family": "age",
+   "kind": "condition",
+   "actions": [
+    "retail",
+    "online"
+   ],
+   "effective_from": "2026-10-29",
+   "when": {},
+   "condition_label": "零售给自然人须满18岁；按成交地点适用验龄制度，不是设备内年龄锁",
+   "certainty": "deep",
+   "refs": "UK-UKPGA-2026-18",
+   "note": "此日期是所核新制度共同节点，不是四地首次禁止向儿童卖含尼古丁电子烟的日期。"
+  },
+  {
+   "id": "C-tax-UK-manufacture",
+   "jurisdiction": "UK",
+   "family": "tax",
+   "kind": "condition",
+   "actions": [
+    "manufacture"
+   ],
+   "effective_from": "2026-10-01",
+   "when": {},
+   "condition_label": "生产应税液须相应主体及场所批准，核未完税投入；指定有限包装操作另有例外",
+   "certainty": "deep",
+   "refs": "UK-UKPGA-2026-11；UK-UKSI-2026-331"
+  },
+  {
+   "id": "C-tax-UK-import",
+   "jurisdiction": "UK",
+   "family": "tax",
+   "kind": "condition",
+   "actions": [
+    "import"
+   ],
+   "effective_from": "2026-10-01",
+   "when": {},
+   "condition_label": "商业进口应税液核消费税放行；立即进入批准暂停征税安排的按相应税点处理",
+   "certainty": "deep",
+   "refs": "UK-UKPGA-2026-11；UK-UKSI-2026-331；UK-UKSI-2026-338"
+  },
+  {
+   "id": "C-tax-UK-stock",
+   "jurisdiction": "UK",
+   "family": "tax",
+   "kind": "note",
+   "actions": [
+    "wholesale",
+    "retail",
+    "online"
+   ],
+   "effective_from": "2027-04-01",
+   "when": {},
+   "condition_label": "已排期：旧货窗口结束，须核是否为应贴票商业货；不提前作用于当期矩阵",
+   "certainty": "deep",
+   "refs": "UK-UKPGA-2026-11；UK-UKSI-2026-338；UK-HMRC-VPD-NOTICE"
+  },
+  {
+   "id": "C-weee-UK-retail",
+   "jurisdiction": "UK",
+   "family": "weee",
+   "kind": "condition",
+   "actions": [
+    "retail",
+    "online"
+   ],
+   "effective_from": "current",
+   "when": {},
+   "condition_label": "设备分销者向获供同类新品的顾客提供免费同类废电器回收；线上亦然",
+   "certainty": "deep",
+   "refs": "UK-UKSI-2013-3113；UK-UKSI-2025-910"
+  },
+  {
+   "id": "C-weee-UK-import",
+   "jurisdiction": "UK",
+   "family": "weee",
+   "kind": "condition",
+   "actions": [
+    "import"
+   ],
+   "effective_from": "current",
+   "when": {},
+   "condition_label": "在UK市场首次商业投放该EEE的进口生产者须年度登记或通过合规计划履责；私人进口不同",
+   "certainty": "deep",
+   "refs": "UK-UKSI-2013-3113；UK-UKSI-2025-910"
+  },
+  {
+   "id": "C-presentation-UK-pack",
+   "jurisdiction": "UK",
+   "family": "presentation",
+   "kind": "note",
+   "actions": [
+    "manufacture",
+    "retail"
+   ],
+   "effective_from": "current",
+   "when": {
+    "presentation": [
+     "disguised",
+     "interactive_game"
+    ]
+   },
+   "condition_label": "咨询候选：仿物、娱乐性屏幕，不是当前全面外观禁令",
+   "certainty": "candidate",
+   "refs": "UK-DHSC-PACKAGING-2026；UK-UKPGA-2026-18"
+  },
+  {
+   "id": "C-flavor-UK",
+   "jurisdiction": "UK",
+   "family": "flavor",
+   "kind": "note",
+   "actions": [
+    "manufacture",
+    "retail"
+   ],
+   "effective_from": "current",
+   "when": {},
+   "condition_label": "有配方授权，未核普遍禁味实施件；描述语方案不等于禁水果味",
+   "certainty": "candidate",
+   "refs": "UK-UKPGA-2026-18；UK-DHSC-PACKAGING-2026"
+  }
+ ],
+ "federal": {
+  "authorized": [
+   "有条件",
+   "本配置专指目的地相符、已履行通报且公示；不是药品许可、全项认证或免税资格。"
+  ],
+  "notified": [
+   "未定",
+   "仅已提交或在审：不可据此上市；须核是否已公示、适用时限及收费。无美国式低优先放行。"
+  ],
+  "none": [
+   "禁止",
+   "仅对本配置中依法必须通报且没有可依赖有效通报的产品；不含reg.31(4)例外。"
+  ],
+  "not_applicable": [
+   "未定",
+   "不适用须先核产品分类；不得把不含尼古丁与所有硬件都不适用画等号。"
+  ]
+ },
+ "sellability": {
+  "days": [
+   "2016-05-20",
+   "2025-06-01",
+   "2026-10-01",
+   "2026-10-29",
+   "2026-12-17",
+   "2027-01-01",
+   "2027-02-28",
+   "2027-03-01",
+   "2027-04-01",
+   "2027-04-29",
+   "2027-07-01",
+   "2028-01-01"
+  ],
+  "rows": [
+   {
+    "id": "UK-POD",
+    "label": "充电主机＋可单购预灌烟弹",
+    "federal": "有条件",
+    "by_day": {
+     "2016-05-20": {
+      "pop_share": {
+       "可售": 100.0
+      },
+      "cells": {
+       "UK": "可售"
+      }
+     },
+     "2025-06-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2026-10-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2026-10-29": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2026-12-17": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-01-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-02-28": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-03-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-04-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-04-29": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-07-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2028-01-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     }
+    }
+   },
+   {
+    "id": "UK-TANK",
+    "label": "保留补液罐＋可换雾化组件",
+    "federal": "有条件",
+    "by_day": {
+     "2016-05-20": {
+      "pop_share": {
+       "可售": 100.0
+      },
+      "cells": {
+       "UK": "可售"
+      }
+     },
+     "2025-06-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2026-10-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2026-10-29": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2026-12-17": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-01-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-02-28": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-03-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-04-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-04-29": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-07-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2028-01-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     }
+    }
+   },
+   {
+    "id": "UK-NOREFILL",
+    "label": "可充电、不可补液或换容器的整机对照",
+    "federal": "有条件",
+    "by_day": {
+     "2016-05-20": {
+      "pop_share": {
+       "可售": 100.0
+      },
+      "cells": {
+       "UK": "可售"
+      }
+     },
+     "2025-06-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2026-10-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2026-10-29": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2026-12-17": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-01-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-02-28": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-03-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-04-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-04-29": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-07-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2028-01-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     }
+    }
+   },
+   {
+    "id": "UK-MIXCELL",
+    "label": "可换弹、弹内含不可充电电池的对照",
+    "federal": "有条件",
+    "by_day": {
+     "2016-05-20": {
+      "pop_share": {
+       "可售": 100.0
+      },
+      "cells": {
+       "UK": "可售"
+      }
+     },
+     "2025-06-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2026-10-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2026-10-29": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2026-12-17": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-01-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-02-28": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-03-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-04-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-04-29": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2027-07-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     },
+     "2028-01-01": {
+      "pop_share": {
+       "禁止": 100.0
+      },
+      "cells": {
+       "UK": "禁止"
+      }
+     }
+    }
+   },
+   {
+    "id": "UK-POD-PENDING",
+    "label": "与UK-POD同结构、仅提交通报",
+    "federal": "未定",
+    "by_day": {
+     "2016-05-20": {
+      "pop_share": {
+       "可售": 100.0
+      },
+      "cells": {
+       "UK": "可售"
+      }
+     },
+     "2025-06-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2026-10-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2026-10-29": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2026-12-17": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-01-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-02-28": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-03-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-04-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-04-29": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2027-07-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     },
+     "2028-01-01": {
+      "pop_share": {
+       "有条件": 100.0
+      },
+      "cells": {
+       "UK": "有条件"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "directory_in_effect": {
+  "2016-05-20": [],
+  "2025-06-01": [],
+  "2026-10-01": [],
+  "2026-10-29": [],
+  "2026-12-17": [],
+  "2027-01-01": [],
+  "2027-02-28": [],
+  "2027-03-01": [],
+  "2027-04-01": [],
+  "2027-04-29": [],
+  "2027-07-01": [],
+  "2028-01-01": []
+ },
+ "enforcement": null,
+ "exposure_tracked": null,
+ "trends": [
+  {
+   "id": "OUT-UK-STAMP",
+   "title": "税票从新货放行凭证延伸到商业存货检查",
+   "windows": [
+    {
+     "window": "2026-12-18/2028-12-17",
+     "judgment": "商业存货由按来源日期区分的过渡状态转入统一查票阶段；新的贴票操作转用数字票。",
+     "likelihood": {
+      "法定库存节点": "高",
+      "实际抽查强度全国一致": "低"
+     }
+    },
+    {
+     "window": "2028-12-18/2031-12-17",
+     "judgment": "合规检查更可能把新票数据与库存、放行记录交叉核对；历史过渡票仍需另识别。",
+     "likelihood": {
+      "记录交叉核对": "中高",
+      "仅凭扫描估算零售销量": "低"
+     }
+    }
+   ]
+  },
+  {
+   "id": "OUT-UK-RETAIL",
+   "title": "验龄和零售登记将留下不同的合规证据",
+   "windows": [
+    {
+     "window": "2026-12-18/2028-12-17",
+     "judgment": "英威增加明确的实体或数字抗辩路径；北爱进入登记执法节点，苏格兰启动新增范围的登记违法条款。",
+     "likelihood": {
+      "英威指定抗辩启动": "高",
+      "苏格兰指定项启动": "高",
+      "北爱产生可见个案": "中"
+     }
+    },
+    {
+     "window": "2028-12-18/2031-12-17",
+     "judgment": "部分辖区可能从登记或授权进入许可审查，出现经营者与场所的双层证据要求。",
+     "likelihood": {
+      "至少一地建立可操作许可程序": "中",
+      "四地采用同一资格": "低"
+     }
+    }
+   ]
+  },
+  {
+   "id": "OUT-UK-ENV",
+   "title": "结构禁令进入执行复核，废电器责任延续到可复用设备",
+   "windows": [
+    {
+     "window": "2026-12-18/2028-12-17",
+     "judgment": "英威将进入三年执行复核窗口，7.1类别则开始形成过渡年度之后的数据。",
+     "likelihood": {
+      "到达复核触发点": "高",
+      "窗口内取得完整四地比较样本": "低"
+     }
+    },
+    {
+     "window": "2028-12-18/2031-12-17",
+     "judgment": "英格兰整体复核及多年回收序列可能支持调整执行手段，而非新增一个全国结构禁令。",
+     "likelihood": {
+      "英格兰出现整体复核报告": "高",
+      "全国回收改善可归因于禁令": "低"
+     }
+    }
+   ]
+  },
+  {
+   "id": "OUT-UK-PRESENT",
+   "title": "呈现规则较配方禁令更接近实施程序",
+   "windows": [
+    {
+     "window": "2026-12-18/2028-12-17",
+     "judgment": "已关闭的呈现咨询较可能先出现答复或细则，广告目标需另获法定启动依据。",
+     "likelihood": {
+      "呈现答复或草案": "中高",
+      "仅由本次咨询形成配方禁味": "低"
+     }
+    },
+    {
+     "window": "2028-12-18/2031-12-17",
+     "judgment": "若落实，包装与店内陈列可能分批成为可检查事项，具体成分限制仍需独立证据。",
+     "likelihood": {
+      "至少一项呈现要求进入执行": "中",
+      "所有口味一律禁止": "低"
+     }
+    }
+   ]
+  }
+ ],
+ "predictions": [],
+ "rules": [
+  "规则判断由 MI08 单写；引用时写明 version 与 as_of",
+  "可售为州层判断，联邦状态见 federal 字段",
+  "执行强度只代表跟踪渠道（不含专营店）"
+ ]
+}

@@ -1,0 +1,826 @@
+{
+ "schema": "skill-dependencies/2.0",
+ "rule": "按 order 自上而下单轮运行。同一轮内只能读取排序在前的技能的快照；读取排序在后的技能（prev_round）只能用上一轮快照。回写只产出提案，只有 refresh 轮才吸收。",
+ "skills": {
+  "process_card": {
+   "order": 1,
+   "layer": 0,
+   "name": "工艺流程提取专家",
+   "skill": "extract-process-flow",
+   "owns": [
+    "目标产线流程卡（工位细节、柔性件装后状态、尺寸控制、改动成本档）"
+   ],
+   "hard": [],
+   "soft": [],
+   "writeback": []
+  },
+  "case_records": {
+   "order": 2,
+   "layer": 0,
+   "name": "案例提取专家",
+   "skill": "extract-case-records",
+   "owns": [
+    "历史案例记录（问题、方案、效果、判定）"
+   ],
+   "hard": [],
+   "soft": [],
+   "writeback": []
+  },
+  "a1": {
+   "order": 3,
+   "layer": 1,
+   "name": "A1 产品结构平台库",
+   "skill": "build-product-structure-library",
+   "owns": [
+    "平台合约（不可改的结构约束）",
+    "子系统、接口与流路",
+    "结构构型状态"
+   ],
+   "hard": [],
+   "soft": [],
+   "writeback": [
+    {
+     "to": "a2",
+     "what": "结构上新出现的需求线索"
+    },
+    {
+     "to": "a4",
+     "what": "受控角色→组件类别"
+    },
+    {
+     "to": "failure",
+     "what": "界面清单"
+    },
+    {
+     "to": "mechanism",
+     "what": "流程路径模板"
+    }
+   ]
+  },
+  "a2": {
+   "order": 4,
+   "layer": 1,
+   "name": "A2 VOC—CTQ 库",
+   "skill": "build-voc-metric-library",
+   "owns": [
+    "CTQ 定义卡（判据、测量量、方法、护栏）"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "a1",
+     "what": "平台合约→CTQ 平台适用性"
+    },
+    {
+     "from": "conditions",
+     "what": "CTQ 卡测试条件引用工况编码",
+     "prev_round": true
+    }
+   ],
+   "writeback": [
+    {
+     "to": "a1",
+     "what": "重点 CTQ→需加深的结构维度"
+    },
+    {
+     "to": "conditions",
+     "what": "CTQ 卡需要但工况库缺的测试条件（临时条件）"
+    }
+   ]
+  },
+  "manufacturing": {
+   "order": 5,
+   "layer": 1,
+   "name": "行业制造流程研究",
+   "skill": "map-manufacturing-process",
+   "owns": [
+    "行业制造骨架、变体点与产线实例",
+    "出厂状态",
+    "缺陷检出能力"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "process_card",
+     "what": "目标产线实例的工位细节"
+    },
+    {
+     "from": "a1",
+     "what": "结构与装配接口"
+    },
+    {
+     "from": "a2",
+     "what": "服务的 CTQ"
+    },
+    {
+     "from": "a4",
+     "what": "组件工艺窗口挂到工位",
+     "prev_round": true
+    }
+   ],
+   "writeback": [
+    {
+     "to": "conditions",
+     "what": "出厂状态作为工况初态"
+    },
+    {
+     "to": "failure",
+     "what": "检出能力→故障树检测边"
+    }
+   ]
+  },
+  "conditions": {
+   "order": 6,
+   "layer": 1,
+   "name": "行业工况研究",
+   "skill": "research-operating-conditions",
+   "owns": [
+    "产品状态与工况编码（PS-*、C-*）",
+    "工况库与事件序列",
+    "必过工况",
+    "平台包络（引用 A1 平台合约）"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "a1",
+     "what": "平台合约→平台包络"
+    },
+    {
+     "from": "a2",
+     "what": "CTQ 编号与终点"
+    },
+    {
+     "from": "manufacturing",
+     "what": "出厂状态→场景初态"
+    },
+    {
+     "from": "case_records",
+     "what": "现场与试验事件"
+    }
+   ],
+   "writeback": [
+    {
+     "to": "a2",
+     "what": "CTQ 卡测试条件改为引用工况编码"
+    }
+   ]
+  },
+  "tree": {
+   "order": 7,
+   "layer": 2,
+   "name": "CTQ 技术树",
+   "skill": "build-ctq-technology-tree",
+   "owns": [
+    "同平台技术路线与分支",
+    "专利核心内容与附图证据契约"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "a1",
+     "what": "平台合约→平台约束"
+    },
+    {
+     "from": "a2",
+     "what": "CTQ 编号与判据"
+    }
+   ],
+   "writeback": [
+    {
+     "to": "failure",
+     "what": "副作用→引入失效候选"
+    },
+    {
+     "to": "mechanism",
+     "what": "机制指纹与关键参数"
+    }
+   ]
+  },
+  "cross_tree": {
+   "order": 8,
+   "layer": 2,
+   "name": "跨行业技术树",
+   "skill": "build-cross-industry-solution-tree",
+   "owns": [
+    "源行业技术与迁移卡"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "a2",
+     "what": "CTQ 与测量边界"
+    },
+    {
+     "from": "a1",
+     "what": "目标平台与组件角色"
+    },
+    {
+     "from": "tree",
+     "what": "目标平台基线，用于对比"
+    },
+    {
+     "from": "causality",
+     "what": "已知因果链",
+     "prev_round": true
+    }
+   ],
+   "writeback": []
+  },
+  "component_tree": {
+   "order": 9,
+   "layer": 2,
+   "name": "组件与系统技术树",
+   "skill": "build-component-system-technology-tree",
+   "owns": [
+    "组件与系统技术路线"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "a1",
+     "what": "组件与接口目录"
+    },
+    {
+     "from": "tree",
+     "what": "共享证据与稳定编号"
+    },
+    {
+     "from": "cross_tree",
+     "what": "跨行业同功能部件"
+    },
+    {
+     "from": "product_ledger",
+     "what": "产品与采用层",
+     "prev_round": true
+    }
+   ],
+   "writeback": [
+    {
+     "to": "a4",
+     "what": "组件路线编号"
+    }
+   ]
+  },
+  "product_ledger": {
+   "order": 10,
+   "layer": 2,
+   "name": "产品技术台账",
+   "skill": "build-product-technology-ledger",
+   "owns": [
+    "产品 × 技术方案 × 发布时间 × 证据身份",
+    "拆机清单与对标测试记录"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "a1",
+     "what": "平台编号与结构卡"
+    },
+    {
+     "from": "component_tree",
+     "what": "方案编号与方案→分支映射"
+    }
+   ],
+   "writeback": [
+    {
+     "to": "component_tree",
+     "what": "采用层"
+    },
+    {
+     "to": "maturity",
+     "what": "A 维度证据"
+    },
+    {
+     "to": "mechanism",
+     "what": "对标测试标定数据"
+    }
+   ]
+  },
+  "a4": {
+   "order": 11,
+   "layer": 2,
+   "name": "A4 组件材料工艺库",
+   "skill": "build-component-capability-library",
+   "owns": [
+    "组件、材料、工艺窗口与供应能力（工艺窗口挂行业制造工位编号）"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "a1",
+     "what": "组件目录"
+    },
+    {
+     "from": "a2",
+     "what": "需求分配的上位指标"
+    },
+    {
+     "from": "tree",
+     "what": "分支—组件关联"
+    },
+    {
+     "from": "component_tree",
+     "what": "组件路线编号"
+    },
+    {
+     "from": "manufacturing",
+     "what": "工位编号与变体"
+    },
+    {
+     "from": "maturity",
+     "what": "选题：M 无证据的变体组",
+     "prev_round": true
+    },
+    {
+     "from": "mechanism",
+     "what": "量级台账→组件需求",
+     "prev_round": true
+    },
+    {
+     "from": "failure",
+     "what": "基本事件→工序失效",
+     "prev_round": true
+    }
+   ],
+   "writeback": [
+    {
+     "to": "maturity",
+     "what": "M 证据补丁"
+    },
+    {
+     "to": "failure",
+     "what": "工序失效"
+    },
+    {
+     "to": "mechanism",
+     "what": "材料物性"
+    }
+   ]
+  },
+  "maturity": {
+   "order": 12,
+   "layer": 3,
+   "name": "技术成熟度评估",
+   "skill": "assess-technology-maturity",
+   "owns": [
+    "分支在目标平台的 T/M/A/X 档位与迁移距离"
+   ],
+   "hard": [
+    {
+     "from": "tree",
+     "what": "分支、变体组与标签"
+    }
+   ],
+   "soft": [
+    {
+     "from": "a1",
+     "what": "目标平台定义"
+    },
+    {
+     "from": "a2",
+     "what": "证据门的度量"
+    },
+    {
+     "from": "a4",
+     "what": "M 维度制造证据"
+    },
+    {
+     "from": "mechanism",
+     "what": "X/AD2 复核",
+     "prev_round": true
+    },
+    {
+     "from": "failure",
+     "what": "可靠性证据门",
+     "prev_round": true
+    },
+    {
+     "from": "product_ledger",
+     "what": "A 维度产品证据（按品类）"
+    },
+    {
+     "from": "component_tree",
+     "what": "K2 分支与方案（v2.2 可作源树）"
+    }
+   ],
+   "writeback": [
+    {
+     "to": "tree",
+     "what": "成熟度徽标"
+    },
+    {
+     "to": "a4",
+     "what": "需补制造证据的变体组"
+    }
+   ]
+  },
+  "mechanism": {
+   "order": 13,
+   "layer": 3,
+   "name": "核心机理库",
+   "skill": "build-core-mechanism-library",
+   "owns": [
+    "共享变量字典（V-*）",
+    "物理骨架与量级台账",
+    "共享因果图与机理卡"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "a2",
+     "what": "CTQ 阈值与测量变量"
+    },
+    {
+     "from": "conditions",
+     "what": "场景与工况编码"
+    },
+    {
+     "from": "tree",
+     "what": "机制指纹"
+    },
+    {
+     "from": "a4",
+     "what": "材料物性"
+    },
+    {
+     "from": "maturity",
+     "what": "关键风险"
+    },
+    {
+     "from": "failure",
+     "what": "失效物理与竞争解释",
+     "prev_round": true
+    }
+   ],
+   "writeback": [
+    {
+     "to": "tree",
+     "what": "机理层与干预空白"
+    },
+    {
+     "to": "maturity",
+     "what": "X/AD2 复核项"
+    },
+    {
+     "to": "failure",
+     "what": "预测失效与阈值"
+    }
+   ]
+  },
+  "failure": {
+   "order": 14,
+   "layer": 3,
+   "name": "失效知识库",
+   "skill": "build-failure-knowledge-library",
+   "owns": [
+    "失效模式目录与故障树",
+    "引入、防护、检测关系"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "a1",
+     "what": "平台界面"
+    },
+    {
+     "from": "a2",
+     "what": "顶事件定义"
+    },
+    {
+     "from": "conditions",
+     "what": "生命周期与工况覆盖"
+    },
+    {
+     "from": "manufacturing",
+     "what": "检出能力→检测边"
+    },
+    {
+     "from": "tree",
+     "what": "副作用"
+    },
+    {
+     "from": "a4",
+     "what": "工序失效"
+    },
+    {
+     "from": "maturity",
+     "what": "VG 工艺风险"
+    },
+    {
+     "from": "mechanism",
+     "what": "预测失效与阈值"
+    }
+   ],
+   "writeback": [
+    {
+     "to": "mechanism",
+     "what": "失效物理与竞争解释"
+    },
+    {
+     "to": "maturity",
+     "what": "可靠性证据门"
+    },
+    {
+     "to": "tree",
+     "what": "失效覆盖层"
+    }
+   ]
+  },
+  "causality": {
+   "order": 15,
+   "layer": 4,
+   "name": "因果分析",
+   "skill": "analyze-engineering-causality",
+   "owns": [
+    "具体问题的最可能因果链与判别实验"
+   ],
+   "hard": [
+    {
+     "from": "failure",
+     "what": "故障树（先验网络）"
+    },
+    {
+     "from": "mechanism",
+     "what": "因果图与变量字典（先验网络）"
+    }
+   ],
+   "soft": [
+    {
+     "from": "a1",
+     "what": "平台合约与流路"
+    },
+    {
+     "from": "a2",
+     "what": "CTQ 卡"
+    },
+    {
+     "from": "conditions",
+     "what": "状态与工况编码"
+    },
+    {
+     "from": "manufacturing",
+     "what": "出厂状态与工序"
+    },
+    {
+     "from": "a4",
+     "what": "材料与工艺参数"
+    },
+    {
+     "from": "tree",
+     "what": "专利背景"
+    },
+    {
+     "from": "maturity",
+     "what": "分支风险"
+    },
+    {
+     "from": "case_records",
+     "what": "历史案例"
+    }
+   ],
+   "writeback": [
+    {
+     "to": "failure",
+     "what": "新割集与基本事件"
+    },
+    {
+     "to": "mechanism",
+     "what": "新边与台账项"
+    },
+    {
+     "to": "conditions",
+     "what": "新工况"
+    },
+    {
+     "to": "a1",
+     "what": "需补的结构维度"
+    }
+   ]
+  },
+  "solutions": {
+   "order": 16,
+   "layer": 4,
+   "name": "方案发散与深做",
+   "skill": "diverge-and-screen-directions + deepen-and-prove-direction",
+   "owns": [
+    "方向卡、方案与证明义务（工作底稿）"
+   ],
+   "hard_or_waiver": [
+    {
+     "from": "conditions",
+     "what": "必过工况与平台包络"
+    },
+    {
+     "from": "manufacturing",
+     "what": "变体点与目标产线做法"
+    }
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "causality",
+     "what": "切断点与方向"
+    },
+    {
+     "from": "a1",
+     "what": "平台合约"
+    },
+    {
+     "from": "a2",
+     "what": "目标与护栏"
+    },
+    {
+     "from": "tree",
+     "what": "基线路线"
+    },
+    {
+     "from": "cross_tree",
+     "what": "迁移卡"
+    },
+    {
+     "from": "maturity",
+     "what": "可造性"
+    },
+    {
+     "from": "mechanism",
+     "what": "量级"
+    },
+    {
+     "from": "failure",
+     "what": "引入失效"
+    },
+    {
+     "from": "a4",
+     "what": "材料与工艺"
+    },
+    {
+     "from": "process_card",
+     "what": "装配约束"
+    },
+    {
+     "from": "case_records",
+     "what": "历史案例考题"
+    }
+   ],
+   "writeback": [
+    {
+     "to": "tree",
+     "what": "新分支与工况方向"
+    },
+    {
+     "to": "mechanism",
+     "what": "反求关系"
+    },
+    {
+     "to": "failure",
+     "what": "方案引入失效"
+    },
+    {
+     "to": "a4",
+     "what": "材料需求"
+    },
+    {
+     "to": "conditions",
+     "what": "方案评审中暴露的新工况"
+    }
+   ]
+  },
+  "monitoring": {
+   "order": 17,
+   "layer": 4,
+   "name": "技术推动监控",
+   "skill": "technology-push-monitoring（及五个子技能与共享协议）",
+   "owns": [
+    "监控锚点与扫描信号研判"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "causality",
+     "what": "卡点与机理"
+    },
+    {
+     "from": "solutions",
+     "what": "方案运行产物"
+    },
+    {
+     "from": "planning",
+     "what": "规划导出的成立条件、解锁条件与预测",
+     "prev_round": true
+    }
+   ],
+   "writeback": []
+  },
+  "evolution": {
+   "order": 18,
+   "layer": 4,
+   "name": "进化趋势定位",
+   "skill": "locate-evolution-trends",
+   "owns": [
+    "演化趋势与技术矛盾的行业现状、下一步重要性分级",
+    "趋势推出的候选方向卡"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "component_tree",
+     "what": "分支、时间层与研究组表"
+    },
+    {
+     "from": "mechanism",
+     "what": "机理卡、因果图与量级台账"
+    },
+    {
+     "from": "a1",
+     "what": "平台合约"
+    },
+    {
+     "from": "maturity",
+     "what": "产品与采用证据"
+    },
+    {
+     "from": "cross_tree",
+     "what": "跨行业同功能实现"
+    },
+    {
+     "from": "product_ledger",
+     "what": "产品证据"
+    }
+   ],
+   "writeback": [
+    {
+     "to": "component_tree",
+     "what": "候选分支进假设层、演化关系边"
+    }
+   ]
+  },
+  "planning": {
+   "order": 19,
+   "layer": 4,
+   "name": "技术规划排序",
+   "skill": "rank-technology-plan",
+   "owns": [
+    "候选方案的规划排序、情景范围与完整因果评估",
+    "验证计划与预测账本"
+   ],
+   "hard": [],
+   "soft": [
+    {
+     "from": "evolution",
+     "what": "候选方向卡"
+    },
+    {
+     "from": "a2",
+     "what": "CTQ 定义与重要性"
+    },
+    {
+     "from": "a1",
+     "what": "平台合约与成本敏感方"
+    },
+    {
+     "from": "maturity",
+     "what": "T/M/A/X/AD2 换算可实现性"
+    },
+    {
+     "from": "mechanism",
+     "what": "因果图与量级台账"
+    },
+    {
+     "from": "failure",
+     "what": "新失效与阈值漂移"
+    },
+    {
+     "from": "a4",
+     "what": "组件与工艺成本"
+    },
+    {
+     "from": "component_tree",
+     "what": "方案编号与竞争者投入"
+    },
+    {
+     "from": "product_ledger",
+     "what": "厂商发布时间线（竞争者投入）"
+    },
+    {
+     "from": "monitoring",
+     "what": "重排事件与预测回检"
+    }
+   ],
+   "writeback": [
+    {
+     "to": "component_tree",
+     "what": "入选方向进假设层"
+    },
+    {
+     "to": "failure",
+     "what": "预测失效"
+    },
+    {
+     "to": "monitoring",
+     "what": "候选锚点与统一预测账本条目"
+    }
+   ]
+  }
+ }
+}

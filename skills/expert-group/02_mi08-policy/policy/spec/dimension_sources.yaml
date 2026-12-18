@@ -1,0 +1,284 @@
+expert: MI08
+updated: '2026-11-21'
+levels: L0 没有；L1 单一来源或个案；L2 两个独立来源同向，或规模化计算＋校验；L3 可复现的定期测量
+dimensions:
+- id: P01
+  dq: —
+  name: 政策目录与覆盖
+  info: 范围内辖区 × 价值链主题是否都有覆盖记录
+  need: 2
+  before: 2
+  after: 2
+  sources:
+  - type: 外部渠道
+    name: 不可访问的官方来源（3 格）
+    use: P01
+    status: 死路
+  - type: 外部渠道
+    name: 覆盖矩阵未检索格（385 格）
+    use: P01
+    status: 未接入
+  - type: 外部渠道
+    name: 市县层（地方口味禁令、许可）
+    use: P01
+    status: 未接入
+  - type: 内部数据
+    name: v15 清单·政策目录
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  - type: 外部渠道
+    name: v15 清单·覆盖与缺口
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  - type: 外部渠道
+    name: v15 清单·来源地图
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  gap: ''
+- id: P02
+  dq: —
+  name: 逐法条款与适用
+  info: 每条要求能否回到原文条款
+  need: 3
+  before: 3
+  after: 3
+  sources:
+  - type: 内部数据
+    name: 联邦一手（govinfo、Federal Register、FDA 页面）
+    use: P02、P03
+    status: 已接入
+  - type: 外部渠道
+    name: 州议会法案与法典（官方或镜像）
+    use: P02、P03
+    status: 已接入
+  - type: 外部渠道
+    name: 人工法律意见（L2）
+    use: P02、P12
+    status: 未接入
+  - type: 内部数据
+    name: USTR／CBP 关税与 98-07
+    use: P02、P05
+    status: 已接入
+  - type: 内部数据
+    name: constraints.json（T-REF 通过）
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  - type: 外部渠道
+    name: research.json
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  gap: ''
+- id: P03
+  dq: —
+  name: 六状态
+  info: 每部法的立法、生效、执行、诉讼等六项状态
+  need: 2
+  before: 2
+  after: 2
+  sources:
+  - type: 内部数据
+    name: 联邦一手（govinfo、Federal Register、FDA 页面）
+    use: P02、P03
+    status: 已接入
+  - type: 外部渠道
+    name: 州议会法案与法典（官方或镜像）
+    use: P02、P03
+    status: 已接入
+  - type: 外部渠道
+    name: 机构实施页（州税务、AG、卫生部门名录页）
+    use: P03、P09
+    status: 已接入
+  - type: 外部渠道
+    name: 世界快照·六状态
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  - type: 外部渠道
+    name: v15 清单·研究队列
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  gap: ''
+- id: P04
+  dq: —
+  name: 执行强度
+  info: 名录、口味等规则是不是真在执行（结果，不只是行动）
+  need: 2
+  before: 1
+  after: 2
+  sources:
+  - type: 外部渠道
+    name: 世界快照·事件
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  - type: 外部渠道
+    name: JAMA Netw Open（同行评审）
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  gap: ''
+- id: P05
+  dq: —
+  name: 近期变化
+  info: 政策截点之后发生了什么
+  need: 2
+  before: 1
+  after: 2
+  sources:
+  - type: 内部数据
+    name: （小脑未记录来源）
+    use: 待补
+    status: 未接入
+  gap: ''
+- id: P06
+  dq: —
+  name: 节点日历
+  info: 哪些日子会改变能不能卖
+  need: 3
+  before: 3
+  after: 3
+  sources:
+  - type: 内部数据
+    name: （小脑未记录来源）
+    use: 待补
+    status: 未接入
+  gap: ''
+- id: P07
+  dq: —
+  name: 可售矩阵
+  info: 原型产品 × 州 × 日期能不能卖
+  need: 3
+  before: 2
+  after: 2
+  sources:
+  - type: 外部渠道
+    name: 约束记录备注
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  - type: 外部渠道
+    name: render_map.py --check
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  - type: 外部渠道
+    name: render.py DIRCNT
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  gap: 属性待核 → 未定
+- id: P08
+  dq: —
+  name: 逐法趋势
+  info: 每部法下一步可能怎么走
+  need: 2
+  before: 2
+  after: 2
+  sources:
+  - type: 内部数据
+    name: 专业媒体（2Firsts、STAT、Vaping360 等）
+    use: P05、P08
+    status: 已接入
+  - type: 内部数据
+    name: 世界快照·forecasts
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  gap: ''
+- id: P09
+  dq: —
+  name: 工具扩散
+  info: 名录、口味、一次性、产地、外形五个工具家族扩散到哪
+  need: 2
+  before: 2
+  after: 2
+  sources:
+  - type: 外部渠道
+    name: 机构实施页（州税务、AG、卫生部门名录页）
+    use: P03、P09
+    status: 已接入
+  gap: ''
+- id: P10
+  dq: —
+  name: 综合趋势
+  info: 两个窗口的综合判断与证伪条件
+  need: 2
+  before: 2
+  after: 2
+  sources:
+  - type: 内部数据
+    name: forecasts.json
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  gap: ''
+- id: P11
+  dq: —
+  name: 政策暴露度
+  info: 各类产品有多少销量落在禁售州
+  need: 3
+  before: 1
+  after: 2
+  sources:
+  - type: 内部数据
+    name: FMCG 2026-07—09
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  gap: 只给受禁人口占比
+- id: P12
+  dq: —
+  name: 合规设计空间
+  info: 每个州组允许什么设计
+  need: 2
+  before: 2
+  after: 2
+  sources:
+  - type: 外部渠道
+    name: 人工法律意见（L2）
+    use: P02、P12
+    status: 未接入
+  - type: 外部渠道
+    name: implications.json
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  gap: ''
+- id: P13
+  dq: —
+  name: 市场结构变化
+  info: 政策会把份额推向哪些结构
+  need: 2
+  before: 2
+  after: 2
+  sources:
+  - type: 内部数据
+    name: （小脑未记录来源）
+    use: 待补
+    status: 未接入
+  gap: ''
+- id: P14
+  dq: —
+  name: 消费者需求
+  info: 政策引发了哪些用户行为（换购、跨州、戒断、囤货）
+  need: 2
+  before: 1
+  after: 1
+  sources:
+  - type: 外部渠道
+    name: 共享社媒语料 SC-US-2026Q4
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  - type: 外部渠道
+    name: 共享社媒语料
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  gap: 核心需求可以为零
+- id: P15
+  dq: —
+  name: 证据与缺口
+  info: 每个缺口有下一步与优先级
+  need: 2
+  before: 2
+  after: 2
+  sources:
+  - type: 内部数据
+    name: validate.py／route_test.py
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  - type: 外部渠道
+    name: 报告·覆盖与缺口
+    use: 证据来源（小脑证据记录）
+    status: 已接入
+  gap: ''
+note: 2026-11-21 补登：由小脑数据（dims、routes、证据）自动回填，类型按关键词归类；开放发现记录见 discovery_log.yaml。

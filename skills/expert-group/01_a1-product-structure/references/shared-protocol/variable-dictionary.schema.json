@@ -1,0 +1,18 @@
+{
+ "schema": "shared-variable-dictionary/1.0.0",
+ "description": "四个同级专家共享的变量字典。任何分支参数、机理参数、失效基本事件、试验测量项都必须引用variable_id；新增变量先在此登记。",
+ "id_rule": "V-<槽位>-<短名>；槽位∈D驱动力/H保持力/P通路/C容量/T时间/L载荷工况/S状态/Y结果/G护栏/MP物性",
+ "fields": {
+  "variable_id": "稳定ID，改名不改ID",
+  "name": "中文显示名",
+  "slot": "D|H|P|C|T|L|S|Y|G|MP",
+  "unit": "SI或行业单位；无量纲写1",
+  "definition": "测量对象、位置、时刻；绝压/表压等口径",
+  "roles_allowed": "该变量在各专家中可扮演的角色：X可控/M中间/C工况/Y结果/guardrail",
+  "measurement": {"method": "可用测量方法", "status": "standard|definable|research|unknown"},
+  "typical_range": {"low": null, "high": null, "range_type": "theory|example|claim_range|experiment|unknown", "source_ids": []},
+  "used_by": {"tree": "分支参数或分析轴", "maturity": "证据门/接口差异", "mechanism": "机理参数/因果节点", "failure": "基本事件/条件"},
+  "aliases": "其他专家原用名称，用于映射",
+  "status": "proposed|accepted|deprecated"
+ }
+}

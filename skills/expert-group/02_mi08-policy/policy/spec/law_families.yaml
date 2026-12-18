@@ -1,0 +1,150 @@
+# MI08 v17：法规族与全流程环节（第一层“法规地图”的唯一来源）
+# 环节：1 准入；2 制造与灌装；3 进口；4 批发与分销；5 零售、线上与邮寄；6 产品设计与营销；7 消费者与年龄；8 执法、税与废弃
+# 进程 phase：拟议／草案／已成法（施行日待核）／待生效／执行中／推迟／判决／候选；litigation＝有未决诉讼
+# 每部法规：id（政策目录 ID 或 NEW- 新增检索项）、stages（主作用在前）。约束家族（constraint_families）把可售矩阵的约束归到法规族，用于单法影响。
+stages:
+  1: 准入
+  2: 制造与灌装
+  3: 进口
+  4: 批发与分销
+  5: 零售、线上与邮寄
+  6: 产品设计与营销
+  7: 消费者与年龄
+  8: 执法、税与废弃
+families:
+  - id: F01
+    name: 联邦准入底座
+    summary: 电子烟按烟草产品监管，上市必须拿到 FDA 营销许可（MGO）；申报、记录与司法审查规则
+    constraint_families: []
+    federal: true
+    members:
+      - {id: US-FED-111-PL31, stages: [1, 2, 5, 8], phase: 执行中}
+      - {id: US-FED-2016-81FR28974, stages: [1, 6, 7], phase: 执行中}
+      - {id: US-FED-2021-86FR55300, stages: [1], phase: 执行中, litigation: true}
+      - {id: US-FED-117-PL103-111, stages: [1], phase: 执行中}
+      - {id: US-FED-SCOTUS-23-1038, stages: [1, 6], phase: 判决}
+      - {id: US-FED-SCOTUS-23-1187, stages: [1, 8], phase: 判决}
+      - {id: US-FED-CA5-2026-NICQUID, stages: [1, 8], phase: 判决}
+  - id: F02
+    name: 联邦执法优先与口味路径
+    summary: 未授权产品中哪些优先执法；口味产品的青年风险证据要求与个案授权
+    constraint_families: []
+    federal: true
+    members:
+      - {id: US-FED-2026-FDA-D5083, stages: [1, 8, 3, 5], phase: 执行中, litigation: true}
+      - {id: US-FED-2026-FDA-D1817, stages: [1, 6], phase: 草案}
+  - id: F03
+    name: 制造、进口与关税
+    summary: 企业登记、制造规范、进口警示与扣留、专利排除令、对华关税
+    constraint_families: []
+    members:
+      - {id: US-FED-IA98-07, stages: [3, 8], phase: 执行中}
+      - {id: US-FED-IA98-08, stages: [3], phase: 执行中}
+      - {id: US-FED-2026-91FR39168, stages: [2, 3], phase: 拟议}
+      - {id: US-FED-2023-88FR15174, stages: [2], phase: 拟议}
+      - {id: US-FED-ITC337-TA1368, stages: [3, 8], phase: 执行中}
+  - id: F04
+    name: 州名录法
+    summary: 只有列入州名录（多数州认 MGO 或在审，夏威夷只认 MGO）的产品才能在该州批发与零售
+    constraint_families: [directory]
+    members:
+      - {id: US-PA-2025-ACT57, stages: [4, 5, 8], phase: 执行中, litigation: true}
+      - {id: US-NC-2024-SL31, stages: [4, 5, 8], phase: 执行中}
+      - {id: US-VA-CODE-59-1-CH23-2, stages: [4, 5], phase: 执行中}
+      - {id: US-WI-STAT99515, stages: [4, 5], phase: 执行中}
+      - {id: US-AL-2021-ACT453, stages: [4, 5], phase: 执行中}
+      - {id: US-AL-2025-ACT403, stages: [4, 5, 8], phase: 执行中}
+      - {id: US-LA-2023-ACT414, stages: [4, 5], phase: 执行中}
+      - {id: US-MS-2025-HB916, stages: [4, 5], phase: 执行中}
+      - {id: US-TN-2025-PC324, stages: [4, 5], phase: 待生效}
+      - {id: US-SC-2026-ACT97, stages: [4, 5], phase: 待生效}
+      - {id: US-IA-90GA-HF2677, stages: [4, 5], phase: 推迟, litigation: true}
+      - {id: US-FED-CA8-2026-25-2087, stages: [8, 4], phase: 判决}
+      - {id: US-UT-CODE59-14-810, stages: [4, 5], phase: 执行中}
+      - {id: US-OK-CANDIDATE-VAPOR-DIRECTORY, stages: [4, 5], phase: 候选}
+      - {id: US-AR-CANDIDATE-VAPOR-DIRECTORY, stages: [4, 5], phase: 候选}
+      - {id: NEW-WV-HB5437, stages: [4, 5], phase: 执行中}
+      - {id: NEW-HI-ACT190, six: {立法/文件: 2026-07-07 州长签署（HB 1573）, 法律适用: 制造商须年度认证合规；只认 FDA 授权, 实施准备: 名录 2027-01-01 在总检察长网站发布, 过渡/例外: 未见, 实际执行: 未到适用日, 司法限制: 未见诉讼}, stages: [4, 5], phase: 待生效}
+  - id: F05
+    name: 州与地方口味禁令
+    summary: 非烟草口味（多数州含凉感）禁止零售；加州另有无味烟草名录（UTL）
+    constraint_families: [flavor]
+    members:
+      - {id: US-CA-20192020-SB793, stages: [5, 6], phase: 执行中}
+      - {id: US-CA-20232024-AB3218, stages: [5, 6, 4], phase: 执行中}
+      - {id: US-CA-2026-UTL-REGULATIONS, stages: [6, 5], phase: 执行中}
+      - {id: US-MA-2019-CH133, stages: [5, 6], phase: 执行中}
+      - {id: US-NY-PHL1399MM1, stages: [5, 6], phase: 执行中}
+      - {id: US-NJ-2019-CH425, stages: [5, 6], phase: 执行中}
+      - {id: US-RI-CH44-20-ENDS, stages: [5, 6, 8], phase: 执行中}
+      - {id: US-NYC-24RCNY28-02, stages: [5, 6], phase: 执行中}
+  - id: F06
+    name: 一次性结构限制
+    summary: 不可补液或含不可充电电池的电子烟限制制造、进口与销售（加州“或”、夏威夷“且”）
+    constraint_families: [disposable]
+    members:
+      - {id: US-CA-20252026-AB762, stages: [2, 3, 5, 6], phase: 待生效}
+      - {id: NEW-HI-ACT189, six: {立法/文件: 2026-07-07 州长签署（SB 2175）, 法律适用: 2027-01-01 起禁售不可补液且电池不可充的一次性；持 MGO 豁免, 实施准备: 总检察长 2026-07-13 致函持牌商户, 过渡/例外: MGO 产品（目前 NJOY DAILY）豁免, 实际执行: 未到适用日；Act 229 自 2026-09-01 授权检查与扣押, 司法限制: 未见诉讼}, stages: [5, 6], phase: 待生效}
+  - id: F07
+    name: 产地与成分
+    summary: 得州禁止在中国调配、灌装或包装的预灌产品
+    constraint_families: [origin]
+    members:
+      - {id: US-TX-89R-SB2024, stages: [2, 5, 6], phase: 执行中, litigation: true}
+  - id: F08
+    name: 外形、呈现与营销
+    summary: 伪装外形、互动游戏、吸引未成年人的包装与营销限制；门店标识
+    constraint_families: [presentation]
+    members:
+      - {id: US-CA-20252026-AB2667, stages: [6, 7], phase: 已成法}
+      - {id: US-TX-89R-SB1313, stages: [6], phase: 执行中}
+      - {id: US-TX-89R-SB1316, stages: [6], phase: 执行中}
+      - {id: US-FL-STAT569311, stages: [6, 5], phase: 执行中}
+  - id: F09
+    name: 年龄与销售核验
+    summary: 21 岁最低销售年龄、30 岁以下查证、电子身份验证
+    constraint_families: []
+    members:
+      - {id: US-FED-116-PL94-603, stages: [7, 5], phase: 执行中}
+      - {id: US-FED-2024-89FR70483, stages: [7, 5], phase: 执行中}
+      - {id: US-UT-2026-SB275, stages: [7], phase: 执行中}
+  - id: F10
+    name: 远程销售、邮寄与运输
+    summary: 线上销售须成人签收、登记并先缴州税；USPS 不可邮寄；锂电池运输
+    constraint_families: []
+    members:
+      - {id: US-FED-116-PL260-FFVI, stages: [5, 8], phase: 执行中}
+      - {id: US-FED-2021-86FR58398, stages: [5], phase: 执行中}
+      - {id: US-FED-49CFR173185, stages: [5, 3], phase: 执行中}
+  - id: F11
+    name: 包装、标签与儿童安全
+    summary: 液体容器儿童防护包装与流量限制
+    constraint_families: []
+    members:
+      - {id: US-FED-114-PL116, stages: [6], phase: 执行中}
+  - id: F12
+    name: 州执法与许可
+    summary: 零售与批发许可、查扣、罚则与执法资源
+    constraint_families: []
+    members:
+      - {id: US-CA-20232024-SB1230, stages: [8, 5], phase: 执行中}
+      - {id: US-CA-20252026-AB573, stages: [8], phase: 执行中}
+      - {id: US-KY-2024-HB11, stages: [5, 4, 8], phase: 执行中}
+      - {id: US-KY-2025-SB100, stages: [5, 8], phase: 执行中}
+      - {id: US-KY-2026-SB245, stages: [5, 8], phase: 执行中}
+      - {id: US-KY-2026-804KAR13-011E, stages: [5, 8], phase: 执行中}
+      - {id: US-UT-2026-SB210, stages: [8, 5], phase: 执行中}
+      - {id: US-UT-2026-HB385, stages: [5], phase: 执行中}
+      - {id: US-UT-2026-HB265, stages: [1, 5], phase: 待生效}
+  - id: F13
+    name: 税费
+    summary: 州电子烟消费税（按价或按毫升）与许可费
+    constraint_families: []
+    members:
+      - {id: US-CA-20212022-SB395, stages: [8], phase: 执行中}
+  - id: F14
+    name: 废弃与回收
+    summary: 含尼古丁废弃物与电池的危废规则
+    constraint_families: []
+    members:
+      - {id: US-FED-2019-84FR5816, stages: [8], phase: 执行中}

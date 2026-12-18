@@ -1,0 +1,37 @@
+{
+  "schema": "host-stage-state/1.0",
+  "stage": "policy-world",
+  "expert": "MI08",
+  "scope": {
+    "industry_id": "e-cigarette",
+    "region": "UK"
+  },
+  "as_of": "2026-12-17",
+  "outputs": {
+    "snapshot": {
+      "path": "snapshot.json",
+      "sha256": "bda1421ed9636d18f007b1a68d753c3ea97cac8e4958b1513cdf4381edf24dad"
+    },
+    "constraints": {
+      "path": "constraints.json",
+      "sha256": "ffd9e8690fea7b8f16a34ef700b3a78651f3b850be400663e417dfec5616aa9c"
+    },
+    "archetypes": {
+      "path": "archetypes.json",
+      "sha256": "27dea605c47c19f926936f0c619ca716505cdfe0ba8b923835039a1a78ccd304"
+    },
+    "forecasts": {
+      "path": "forecasts.json",
+      "sha256": "df1e466b494eef2e65ab91e62e51040bd8391d8c79b8e16c148bf0233b0b5007"
+    },
+    "law_families": {
+      "path": "law_families.yaml",
+      "sha256": "af176395cdc189712722242b025e53d0ce58347dab0c7ba27faf13cdaddafb08"
+    },
+    "law_dossiers": {
+      "path": "law_dossiers.json",
+      "sha256": "4efebe604a7e8a3f643e439b548b8f1a4aa1c0a712b498e837f38265ff30a307"
+    }
+  },
+  "status": "candidate_unapproved"
+}

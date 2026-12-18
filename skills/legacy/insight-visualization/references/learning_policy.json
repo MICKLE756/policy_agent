@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0-candidate",
+  "open_scan_days": 30,
+  "case_review_criteria": {
+    "reader_task": "是否解决具体阅读任务，而不是只追求美观？",
+    "source_fidelity": "原始来源、单位、分母、推断状态是否正确？",
+    "visual_clarity": "信息层级、比较关系、标签、可访问性是否清晰？",
+    "transferability": "可复用条件、禁用条件、失败模式是否明确？",
+    "validation": "是否有实际渲染、复算或读者检验；证据强度不夸大？"
+  },
+  "minimum_score": 3,
+  "feedback_classes": ["selection", "component_gap", "layout", "data_gap", "semantic", "accessibility", "research_learning"],
+  "open_discovery_queries": ["data journalism original interactive data visualizations explanatory design case studies", "official statistical agencies innovative visualization original chart report", "engineering scientific figures uncertainty process monitoring and systems diagrams", "long-form annual report financial and strategic data visualization original figures", "visualization accessibility failed charts redesign evidence original case"],
+  "guard": "每次报告运行可接收反馈；源目录按周期核验；开放发现不局限目录。所有语义判读由实际研究/独立读者执行。程序只校验记录，不认证判断真实性。正式版本必须有人工或独立批准，不自动覆盖生产。"
+}

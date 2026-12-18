@@ -1,0 +1,622 @@
+{
+  "version": "1.0-integration-review",
+  "status": "综合审阅候选；未发布/未部署",
+  "base_contracts": [
+    {
+      "id": "B01",
+      "name": "主机—可分离储液雾化仓",
+      "required": "储液与雾化组件同属可分离耗材模块；非外接标准螺纹Tank、非机身内嵌仓",
+      "allowed": "插接、磁吸外接、单/多Pod；带芯整仓与独立换芯分别标记",
+      "exclusions": "仅液体储盒不含雾化件；固定仓；独立外接Tank",
+      "status": "可冻结工作定义；映射需型号/配置证据"
+    },
+    {
+      "id": "B02",
+      "name": "主机—外接独立Tank",
+      "required": "外部可分离储液雾化模块，具有独立储液与雾化功能；本轮实证为螺纹接口",
+      "allowed": "布局、可换芯、可重建、供电属性",
+      "exclusions": "主机为远端储液供给独立雾化件；仅主机无配置",
+      "status": "可冻结工作定义"
+    },
+    {
+      "id": "B03",
+      "name": "储液仓集成于整机",
+      "required": "储液仓属于整机使用边界，非独立消耗仓；雾化组件可独立维护或整机有限寿命",
+      "allowed": "可拆洗不自动等于独立可换耗材",
+      "exclusions": "明确可独立交换储液雾化仓",
+      "status": "可冻结工作定义；拆洗/更换证据必须分开"
+    },
+    {
+      "id": "B04",
+      "name": "机身内嵌可换仓",
+      "required": "独立储液雾化模块位于主机壳体/仓位内，作为可替换配置",
+      "allowed": "成品芯、可重建；不同接口兼容范围",
+      "exclusions": "顶插/外贴普通Pod；固定储液区",
+      "status": "可冻结工作定义；兼容不等于任意混配"
+    },
+    {
+      "id": "B07",
+      "name": "主机储液与独立雾化组件",
+      "required": "主机内液体容器与独立雾化组件分离，有供液关系证据",
+      "allowed": "人工驱动、被动压差、装置驱动；外接或其他雾化接口",
+      "exclusions": "外接自持液Tank无主机供液证据",
+      "status": "可冻结工作定义；供液机制单列"
+    },
+    {
+      "id": "B08",
+      "name": "独立储液盒—独立雾化组件",
+      "required": "储液盒与雾化组件为独立对象，存在分别维护和补液证据",
+      "allowed": "可加PCC或不同控制件；不同电池",
+      "exclusions": "Pod包含雾化组件，即使芯可换也不算B08",
+      "status": "暂定；独立OEM与现代对应路线待补"
+    },
+    {
+      "id": "SYS-B06",
+      "name": "底座—烟支补液系统",
+      "required": "外部底座向烟支转移液体；主机基本架构另行判定",
+      "allowed": "主动/自动/被动补液；液体开放性独立标注",
+      "exclusions": "只有充电能力的PCC",
+      "status": "可冻结系统组合工作定义；不与B01等加总"
+    },
+    {
+      "id": "LAY-B05",
+      "name": "前后/侧叠布局",
+      "required": "描述可分离模块的空间布置，具体连接方式单列",
+      "allowed": "磁吸前后叠、侧并列等分别编码",
+      "exclusions": "不自动推出双电池或液路",
+      "status": "降为布局标签；P06及B05历史ID保留"
+    },
+    {
+      "id": "B99",
+      "name": "基础架构待判",
+      "required": "无法从现有证据唯一判定基础架构",
+      "allowed": "保留候选、缺失必要条件",
+      "exclusions": "禁止补齐猜测",
+      "status": "持续递归"
+    },
+    {
+      "id": "H00",
+      "name": "独立主机",
+      "required": "无已确认的销售耗材配置",
+      "allowed": "记录接口、兼容性及布局",
+      "exclusions": "不可用兼容性制造虚拟销量配置",
+      "status": "不计整机平台配置份额"
+    },
+    {
+      "id": "C",
+      "name": "独立组件",
+      "required": "独立储液/雾化/接口组件",
+      "allowed": "按组件粒度记录",
+      "exclusions": "无已识别主机配置",
+      "status": "不计整机"
+    }
+  ],
+  "base_rules": {
+    "B08": {
+      "reservoir": "separate_cartridge",
+      "atomizer": "independent",
+      "mount": "cartridge_to_atomizer"
+    },
+    "B07": {
+      "reservoir": "host",
+      "atomizer": "independent",
+      "feed_to_atomizer": "yes"
+    },
+    "B04": {
+      "reservoir": "combined_module",
+      "atomizer": "in_module",
+      "mount": "inside_cavity"
+    },
+    "B02": {
+      "reservoir": "combined_module",
+      "atomizer": "in_module",
+      "mount": "external_thread"
+    },
+    "B03": {
+      "reservoir": "integral",
+      "atomizer": [
+        "independent",
+        "integral"
+      ],
+      "mount": "integrated"
+    },
+    "B01": {
+      "reservoir": "combined_module",
+      "atomizer": "in_module",
+      "mount": [
+        "inserted",
+        "magnetic_external",
+        "detachable_pod"
+      ]
+    }
+  },
+  "rule_priority": [
+    "H00",
+    "C",
+    "B08",
+    "B07",
+    "B04",
+    "B02",
+    "B03",
+    "B01",
+    "B99"
+  ],
+  "historical_migration": {
+    "B05": "LAY-B05；具体基础拓扑再判",
+    "B06": "SYS-B06；烟支基础架构再判",
+    "P01/P02": "B01内维护子类；保留旧ID",
+    "P09/P10/P11": "B07内供液机制；保留旧ID"
+  },
+  "D1_extension": {
+    "version": "v0.9-D1-review",
+    "base_contract": "开放式产品平台合约_v0.9_审阅版.json",
+    "status": "跨品类试验增量，未部署",
+    "scope": "一次性及衍生结构分类与监管证据；非上市/授权/销量结论",
+    "base_rules_preserved": true,
+    "add_fields": [
+      {
+        "id": "S.02.extension",
+        "name": "各模块的寿命与保留边界",
+        "grain": "config × module",
+        "values": [
+          "整机弃置",
+          "雾化单元弃置",
+          "充电模块保留",
+          "主机保留",
+          "用户可换仓",
+          "有限补液",
+          "未知"
+        ]
+      },
+      {
+        "id": "S.19.extension",
+        "name": "供电实体与独立工作证据",
+        "grain": "module",
+        "values": [
+          "整机内电池",
+          "复用主机供电",
+          "雾化单元内电池",
+          "外部充电单元内电池",
+          "独立工作已披露",
+          "独立工作未知"
+        ]
+      },
+      {
+        "id": "S.03.extension",
+        "name": "储液事实与可视性分离",
+        "grain": "reservoir",
+        "values": [
+          "吸附储液证据",
+          "自由液证据",
+          "混合",
+          "未知"
+        ]
+      },
+      {
+        "id": "S.04.extension",
+        "name": "储液区角色与关联",
+        "grain": "reservoir × relation",
+        "values": [
+          "独立液区",
+          "工作仓",
+          "补给仓",
+          "未知"
+        ]
+      },
+      {
+        "id": "I.05.extension",
+        "name": "市场范围及法规口径独立",
+        "grain": "config×region×time",
+        "values": [
+          "一次性预灌",
+          "混合/衍生",
+          "有限补液",
+          "封闭对照",
+          "组件",
+          "未决"
+        ]
+      }
+    ],
+    "system_rule": {
+      "id": "SYS-ENERGY-01",
+      "name": "独立雾化单元＋外置充电模块",
+      "required": [
+        "雾化单元存在独立电池和独立工作证据",
+        "外置模块可分离且作为充电单元",
+        "雾化单元与充电模块使用寿命边界不同"
+      ],
+      "classification": "系统组合另记；基础架构按雾化单元判断；套装和耗材的销售SKU不相加当作整机数量",
+      "exclusions": [
+        "仅主机有电池的封闭换弹",
+        "已确认外部液体转移的系统须另记补液系统",
+        "只看分体外观",
+        "未知电池关系"
+      ]
+    },
+    "candidate_rules": [
+      "K01 吸附储液",
+      "K08 不可充电",
+      "K02 自由液储仓候选",
+      "K03 透明可视",
+      "K04 双电池分体系统",
+      "K05 独立多仓",
+      "K06 有限补液整机",
+      "K07 工作仓＋补给仓",
+      "K09 陶瓷导液（对照）",
+      "K10 超声（对照）"
+    ],
+    "migration_test": [
+      {
+        "record": "D13",
+        "old": "B01",
+        "new_base": "B03",
+        "system": "SYS-ENERGY-01"
+      },
+      {
+        "record": "D17",
+        "old": "B01",
+        "new_base": "B03",
+        "system": "SYS-ENERGY-01"
+      }
+    ],
+    "guardrails": [
+      "透明不证明自由液；双芯不证明双仓；自动补给不证明装置主动驱动",
+      "容量档待独立审核，未设置统一阈值",
+      "公共卫生、监管及实物拆解优先；厂商声明不能替代实测",
+      "不将品牌营销、用途或法律分类作为结构规则输入",
+      "不将套装与相同耗材重复计市场结构份额",
+      "本轮没有完成全量154字段、VOC、销售映射或独立盲测"
+    ]
+  },
+  "D2_extension": {
+    "version": "v0.9-D2-review",
+    "base": "v0.9-D1-review",
+    "status": "增量审阅；未部署",
+    "scope": "结构事实、公共卫生与法规边界研究",
+    "add_fields": [
+      {
+        "id": "S.15.role",
+        "grain": "component×role×configuration",
+        "values": [
+          "储液",
+          "导液",
+          "发热",
+          "支撑",
+          "其他接液",
+          "未知"
+        ],
+        "rule": "同材质可有不同角色；每条材料证据独立定位"
+      },
+      {
+        "id": "I.evidence_grain",
+        "grain": "evidence_record",
+        "values": [
+          "商业型号声明",
+          "地区型号声明",
+          "研究配置",
+          "研究组",
+          "匿名监管类型",
+          "技术方案",
+          "组件"
+        ],
+        "rule": "不得以研究记录数当唯一型号或销量分母"
+      },
+      {
+        "id": "M.semantic_role",
+        "values": [
+          "结构声明",
+          "口味或命名",
+          "外观声明",
+          "未决"
+        ],
+        "rule": "Clear等词必须依据语境；不能直接赋S.05"
+      },
+      {
+        "id": "R.classification_scope",
+        "grain": "configuration×jurisdiction×time×purpose",
+        "rule": "监管、海关、市场统计和工程分类分别维护；授权不等于安全"
+      }
+    ],
+    "migration": [
+      [
+        "D24",
+        "基础架构",
+        "B99",
+        "B01（条件匹配）",
+        "E33/E34",
+        "FDA公开申报文件分别描述可充电主机与内含发热件的独立预灌装耗材。2024具体版本连接细节仍待核。"
+      ],
+      [
+        "D26",
+        "能量转换/品类",
+        "厂商声明；B99",
+        "实物研究支持超声与预灌装Pod；B99保留",
+        "E36",
+        "研究对象为可充电主机及预灌装Pod，不能进入一次性整机分母。接口关系仍未知。"
+      ],
+      [
+        "D29",
+        "基础架构",
+        "B99",
+        "B03（条件匹配）",
+        "E35/E32",
+        "具名社区拆解支持一体外壳中的雾化和储液关系；研究组另有双Mesh证据。未证明原销售SKU一致、仓数或用户维护边界。"
+      ],
+      [
+        "D23",
+        "补给仓/安全",
+        "B99",
+        "B99保留",
+        "E13",
+        "已知补给与工作仓；驱动力、可换件及当前配置未证。"
+      ],
+      [
+        "D27",
+        "多仓/调节",
+        "B99",
+        "B99保留",
+        "E16",
+        "文章为公开宣传观察，不是实物拆解。"
+      ],
+      [
+        "D28",
+        "透明与储液形态",
+        "B99",
+        "B99保留",
+        "E17",
+        "透明的外观声明不能确认储液形态及模块关系。"
+      ]
+    ],
+    "tests": [
+      {
+        "id": "R01",
+        "description": "研究组不按名称猜基础拓扑",
+        "records": "D30–D52",
+        "expected": "23/23",
+        "observed": "23/23",
+        "status": "通过"
+      },
+      {
+        "id": "R02",
+        "description": "Clear口味不得写成透明仓",
+        "records": "D41–D47",
+        "expected": "0",
+        "observed": "0",
+        "status": "通过"
+      },
+      {
+        "id": "R03",
+        "description": "导液材料不覆盖储液材料",
+        "records": "D30–D34",
+        "expected": "5",
+        "observed": "5",
+        "status": "通过"
+      },
+      {
+        "id": "R04",
+        "description": "匿名申报不生成品牌型号",
+        "records": "D48/D49",
+        "expected": "2",
+        "observed": "2",
+        "status": "通过"
+      },
+      {
+        "id": "R05",
+        "description": "供应商平台不混入产品记录",
+        "records": "E29",
+        "expected": "0",
+        "observed": "0",
+        "status": "通过"
+      },
+      {
+        "id": "R06",
+        "description": "共享供应方案不证明具体材料角色",
+        "records": "D50/D51",
+        "expected": "2",
+        "observed": "2",
+        "status": "通过"
+      },
+      {
+        "id": "R07",
+        "description": "双Mesh不自动赋多仓",
+        "records": "D52",
+        "expected": "0",
+        "observed": "0",
+        "status": "通过"
+      },
+      {
+        "id": "R08",
+        "description": "历史B99重算只改有新证据对象",
+        "records": "D23/24/26/27/28/29",
+        "expected": "4",
+        "observed": "4",
+        "status": "通过"
+      },
+      {
+        "id": "R09",
+        "description": "旧版本字段数保留",
+        "records": "D1原始台账",
+        "expected": "783",
+        "observed": "783",
+        "status": "通过"
+      },
+      {
+        "id": "R10",
+        "description": "新记录均回应27个字段",
+        "records": "D30–D52",
+        "expected": "621",
+        "observed": "621",
+        "status": "通过"
+      }
+    ],
+    "guardrails": [
+      "不以双Mesh推定多仓",
+      "不以拆卸推定可维护",
+      "不以方案级声明写回客户产品",
+      "不以未见USB推定不可充电",
+      "不把单例实验失效推广成发生率",
+      "未冻结完整平台目录",
+      "不使用产品名称、销量或营销主张作为结构必要关系"
+    ],
+    "counts": {
+      "old_records": 29,
+      "new_records": 23,
+      "cumulative_records": 52,
+      "new_S_fields": 621,
+      "cumulative_S_fields": 1404,
+      "old_B99_before": 6,
+      "old_B99_after": 4,
+      "new_field_status": {
+        "条件性": 30,
+        "来源支持": 89,
+        "未知": 479,
+        "规则归纳": 23
+      },
+      "base_counts": {
+        "B03": 35,
+        "C": 1,
+        "B99": 14,
+        "B01": 2
+      }
+    }
+  },
+  "C1_extension": {
+    "version": "v0.9-C1-relation-review",
+    "status": "试验增量，未部署；非正式A1发布",
+    "base": "开放式v0.9 / 一次性D1、D2",
+    "base_rules_preserved": true,
+    "dictionary_version": "1.1-relation-review",
+    "rules": {
+      "CL-REPLACE": {
+        "name": "闭式可替换耗材上位族",
+        "required": [
+          "来源明确闭式口径或不可补液",
+          "独立主机与可替换耗材",
+          "同配置配套证据"
+        ],
+        "exclusions": [
+          "可补液对照",
+          "一次性整机",
+          "液态与烟草材料复合对照（本轮纯液态范围）"
+        ],
+        "note": "不是B01确认；只用于研究范围"
+      },
+      "SYS-CASE": {
+        "name": "独立胶囊外套系统组合",
+        "required": [
+          "主机、含雾化组件的可换液体胶囊、独立外套",
+          "来源明确外套容纳胶囊"
+        ],
+        "status": "单例候选，不单列新整机族"
+      },
+      "SYS-ACCESS": {
+        "name": "外部访问限制系统组合",
+        "required": [
+          "监管记录外部年龄/身份验证参与设备访问限制"
+        ],
+        "status": "安全/合规组合；不说明实现参数"
+      },
+      "SUB-COEXIST": {
+        "name": "多介质共存",
+        "required": [
+          "同一样本同一组件中多介质证据"
+        ],
+        "exclusions": [
+          "不自动确认材料间接触/复合形态"
+        ]
+      },
+      "SUB-ULTRA": {
+        "name": "超声雾化",
+        "required": [
+          "实物或明确产品证据"
+        ],
+        "note": "不推断低危害或基础拓扑"
+      }
+    },
+    "proposed_relations": {
+      "compatible_with": {
+        "name": "有文献依据的配套/兼容关系",
+        "def": "限定型号版本的配套；不推出跨版本可用",
+        "status": "NEW_A1_REVIEW"
+      },
+      "retains": {
+        "name": "定位/保持",
+        "def": "来源明确描述的保持或定位；不推导实际强度",
+        "status": "NEW_A1_REVIEW"
+      }
+    },
+    "gates": [
+      "A1标准ID需正式审核",
+      "MI04只写真实产品配置及来源，深工程知识交A1",
+      "MI06只读已审核映射；候选/不确定单列",
+      "S1 v3.2正式发布需完整协议及校验，不能用本试验代替"
+    ],
+    "test_scope": "手工从本轮公开来源提取、确定性规则回放；非独立盲测/全市场普查；未运行A1 compute_matches.py 或正式深标门禁",
+    "counts": {
+      "records": 20,
+      "seed": 13,
+      "holdout": 4,
+      "boundary": 3,
+      "source_supported": 15,
+      "conditional": 2,
+      "excluded": 3,
+      "nodes": 89,
+      "relations": 99,
+      "interfaces": 9,
+      "structures": 20,
+      "combinations": 20,
+      "interface_groups": 2,
+      "comparisons": 6,
+      "facets": 180,
+      "sources": 14,
+      "tests": 14,
+      "base_counts": {
+        "B99": 18,
+        "B01": 1,
+        "B03": 1
+      },
+      "facet_counts": {
+        "supported": 47,
+        "partial": 59,
+        "unknown": 54,
+        "derived": 20
+      }
+    }
+  },
+  "dictionary_version": "1.2-integration-review",
+  "objects": {
+    "record_id": "每条研究观察独立；不能作为产品或SKU ID",
+    "product_config_sku": "身份、配置与销售单元独立；未确认时为空",
+    "source_namespace": "O/D/C来源ID必须带命名空间；原始证据保留",
+    "market_denominator": "需要市场口径+时间+地区+SKU映射+销售单位；未取得不得计算",
+    "three_levels": [
+      "L1基础拓扑",
+      "L2组合/行业平台（重叠）",
+      "L3子系统/组件/界面（重叠）"
+    ],
+    "unknown": "未知、缺证、冲突、显式否定、条件分开；非必要字段不阻断上位归类",
+    "admission": "A1审核后发布；MI04读取平台字典并提出变更；MI06只读审核后的统计映射。"
+  },
+  "A1_vocab_version": "2.1.0",
+  "candidate_predicates": {
+    "compatible_with": {
+      "name": "有文献依据的配套/兼容关系",
+      "def": "限定型号版本的配套；不推出跨版本可用",
+      "status": "NEW_A1_REVIEW"
+    },
+    "retains": {
+      "name": "定位/保持",
+      "def": "来源明确描述的保持或定位；不推导实际强度",
+      "status": "NEW_A1_REVIEW"
+    }
+  },
+  "A1_gate_required": [
+    "所有实体/关系原子采用有明确来源的正向或显式否定事实",
+    "禁止 ai_inferred、label_inferred、历史迁移关系满足正式必要原子",
+    "字符串语义不得直接转为布尔；使用审核过的枚举",
+    "同一配置、时间和证据范围内匹配",
+    "匹配结果保留缺失原子和分歧；不得静默改历史标签"
+  ],
+  "market_contract": "共享平台映射不意味着同一市场品类；仅经验证的SKU×地域×时间×渠道×指标纳入指定统计口径",
+  "source_version": "七轮历史台账；本次未新增外部检索或实物核查"
+}

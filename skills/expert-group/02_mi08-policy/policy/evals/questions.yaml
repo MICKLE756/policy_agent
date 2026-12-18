@@ -1,0 +1,9 @@
+# 局部问答评测：回答必须包含的关键事实（来自本轮已核结论）
+- {id: Q1, must_contain: ['2026-10-19', '宾州']}
+- {id: Q2, must_contain: ['A4', '禁止', 'C-DSP-CA-retail', 'A5', '有条件']}
+- {id: Q3, must_contain: ['HI 2027-01-01', 'TN 2027-01-01', 'SC 2027-02-01']}
+- {id: Q4, must_contain: ['82.58', '33.3'], note: 'MI04 结构输入 2026-09（原 80.44 为 2026-07）'}
+- {id: Q5, must_contain: ['非中国', '灌装']}
+- {id: Q6, must_contain: ['NPRM', '2027-12-31']}
+- {id: Q7, must_contain: ['CA', 'MA']}
+- {id: Q8, must_contain: ['37.5%', '未核 USTR 原文']}

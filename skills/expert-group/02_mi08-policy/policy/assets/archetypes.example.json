@@ -1,0 +1,140 @@
+{
+ "checkpoints": [
+  "2026-10-27",
+  "2027-01-01",
+  "2027-07-01",
+  "2028-01-01"
+ ],
+ "archetypes": [
+  {
+   "id": "A1",
+   "label": "一体整机一次性｜水果｜未申请｜中国灌装",
+   "structure": "one_piece",
+   "refill": "none",
+   "battery_rechargeable": "all_rechargeable",
+   "flavor": "fruit_sweet",
+   "fda_status": "none",
+   "fill_origin": "CN",
+   "access_control": "none",
+   "presentation": "plain",
+   "note": "典型灰色一次性"
+  },
+  {
+   "id": "A2",
+   "label": "一体整机一次性｜水果｜在审｜中国灌装",
+   "structure": "one_piece",
+   "refill": "none",
+   "battery_rechargeable": "all_rechargeable",
+   "flavor": "fruit_sweet",
+   "fda_status": "pending_priority",
+   "fill_origin": "CN",
+   "access_control": "none",
+   "presentation": "plain",
+   "note": "已提交 PMTA 的一次性"
+  },
+  {
+   "id": "A3",
+   "label": "一体整机一次性｜烟草味｜在审｜非中国灌装",
+   "structure": "one_piece",
+   "refill": "none",
+   "battery_rechargeable": "all_rechargeable",
+   "flavor": "tobacco",
+   "fda_status": "pending_priority",
+   "fill_origin": "non_CN",
+   "access_control": "none",
+   "presentation": "plain",
+   "note": "把口味与灌装地都调整到最宽松后的一次性"
+  },
+  {
+   "id": "A4",
+   "label": "双电池分体｜烟弹含不可充电电池｜烟草味｜在审｜非中国灌装",
+   "structure": "dual_battery_pod",
+   "refill": "replaceable_container_sold_separately",
+   "battery_rechargeable": "contains_non_rechargeable",
+   "flavor": "tobacco",
+   "fda_status": "pending_priority",
+   "fill_origin": "non_CN",
+   "access_control": "none",
+   "presentation": "plain",
+   "note": "口味与灌装地取最宽松，只看结构"
+  },
+  {
+   "id": "A5",
+   "label": "双电池分体｜烟弹电池可由底座充电｜烟草味｜在审｜非中国灌装",
+   "structure": "dual_battery_pod",
+   "refill": "replaceable_container_sold_separately",
+   "battery_rechargeable": "all_rechargeable",
+   "flavor": "tobacco",
+   "fda_status": "pending_priority",
+   "fill_origin": "non_CN",
+   "access_control": "none",
+   "presentation": "plain",
+   "note": "与 A4 只差烟弹电池"
+  },
+  {
+   "id": "A6",
+   "label": "主机供电换弹｜烟草味｜在审｜非中国灌装",
+   "structure": "host_powered_pod",
+   "refill": "replaceable_container_sold_separately",
+   "battery_rechargeable": "all_rechargeable",
+   "flavor": "tobacco",
+   "fda_status": "pending_priority",
+   "fill_origin": "non_CN",
+   "access_control": "none",
+   "presentation": "plain",
+   "note": ""
+  },
+  {
+   "id": "A7",
+   "label": "预灌闭式换弹｜烟草味｜已获 MGO｜非中国灌装",
+   "structure": "closed_pod_system",
+   "refill": "replaceable_container_sold_separately",
+   "battery_rechargeable": "all_rechargeable",
+   "flavor": "tobacco",
+   "fda_status": "mgo",
+   "fill_origin": "non_CN",
+   "access_control": "none",
+   "presentation": "plain",
+   "note": "灌装地为假设，须按 SKU 核"
+  },
+  {
+   "id": "A8",
+   "label": "预灌闭式换弹＋设备年龄门控｜水果｜已获 MGO",
+   "structure": "closed_pod_system",
+   "refill": "replaceable_container_sold_separately",
+   "battery_rechargeable": "all_rechargeable",
+   "flavor": "fruit_sweet",
+   "fda_status": "mgo",
+   "fill_origin": "non_CN",
+   "access_control": "device_age_gate",
+   "presentation": "plain",
+   "note": "Glas 类个案路径；灌装地为假设"
+  },
+  {
+   "id": "A9",
+   "label": "一体整机＋屏幕互动游戏｜水果｜在审｜中国灌装",
+   "structure": "one_piece",
+   "refill": "none",
+   "battery_rechargeable": "all_rechargeable",
+   "flavor": "fruit_sweet",
+   "fda_status": "pending_priority",
+   "fill_origin": "CN",
+   "access_control": "none",
+   "presentation": "interactive_game",
+   "note": "屏幕交互趋势（MI04）与呈现限制的交叉"
+  },
+  {
+   "id": "A10",
+   "label": "开放式可补液＋瓶装烟液｜水果｜在审｜中国灌装",
+   "structure": "open_refillable",
+   "refill": "refillable_container",
+   "battery_rechargeable": "all_rechargeable",
+   "flavor": "fruit_sweet",
+   "fda_status": "pending_priority",
+   "fill_origin": "CN",
+   "access_control": "none",
+   "presentation": "plain",
+   "note": "补液瓶另受儿童防护包装要求"
+  }
+ ]
+}

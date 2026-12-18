@@ -1,0 +1,1054 @@
+{
+ "as_of": "2026-10-27",
+ "scope": {"country": "US"},
+ "extra_dates": [["2027-01-10", "美中“釜山休战”到期（已由 2026-11-10 延至 2027-01-10）", "R10"], ["2026-07-24", "Section 122 关税到期，新 Section 301（12.5% 档）生效", "R09、R10"]],
+ "constraints": [
+  {
+   "id": "C-DIR-AL",
+   "jurisdiction": "AL",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "2025-10-01",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "catalog",
+   "refs": "US-AL-2021-ACT453；US-AL-2025-ACT403",
+   "note": "2025 修法后执行"
+  },
+  {
+   "id": "C-DIR-LA",
+   "jurisdiction": "LA",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "2024-03-18",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "catalog",
+   "refs": "US-LA-2023-ACT414",
+   "note": "ATC 恢复执行信息"
+  },
+  {
+   "id": "C-DIR-NC",
+   "jurisdiction": "NC",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "2026-05-01",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "catalog",
+   "refs": "US-NC-2024-SL31；R05",
+   "note": "修法纳入执法政策下在审产品（R04）"
+  },
+  {
+   "id": "C-DIR-IA",
+   "jurisdiction": "IA",
+   "family": "directory",
+   "kind": "note",
+   "status": "enacted_not_in_effect",
+   "certainty": "deep",
+   "refs": "US-IA-90GA-HF2677；R18",
+   "note": "2026-10-15 再次推迟目录发布，未定新日期"
+  },
+  {
+   "id": "C-DIR-VA",
+   "jurisdiction": "VA",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "2026-04-01",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "catalog",
+   "refs": "US-VA-CODE-59-1-CH23-2",
+   "note": "R05 记为 2026-07-01 生效，与目录记录冲突，保留目录官方日期"
+  },
+  {
+   "id": "C-DIR-UT",
+   "jurisdiction": "UT",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "current",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "catalog",
+   "refs": "US-UT-CODE59-14-810",
+   "note": "生效日期待核，按目录“现行”处理"
+  },
+  {
+   "id": "C-DIR-OK",
+   "jurisdiction": "OK",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "current",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "candidate",
+   "refs": "US-OK-CANDIDATE-VAPOR-DIRECTORY",
+   "note": "法源未核定；机构实施页存在"
+  },
+  {
+   "id": "C-DIR-MS",
+   "jurisdiction": "MS",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "2025-10-01",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "catalog",
+   "refs": "US-MS-2025-HB916",
+   "note": ""
+  },
+  {
+   "id": "C-DIR-TN",
+   "jurisdiction": "TN",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "2027-01-01",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "catalog",
+   "refs": "US-TN-2025-PC324",
+   "note": "2026 目录阶段；2027-01-01 未列名零售禁令"
+  },
+  {
+   "id": "C-DIR-WI",
+   "jurisdiction": "WI",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "2026-07-01",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "catalog",
+   "refs": "US-WI-STAT99515；R14；R05",
+   "note": ""
+  },
+  {
+   "id": "C-DIR-AR",
+   "jurisdiction": "AR",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "current",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "candidate",
+   "refs": "US-AR-CANDIDATE-VAPOR-DIRECTORY；R15",
+   "note": "另含个人持有禁令（R15）；法源未核定"
+  },
+  {
+   "id": "C-DIR-PA",
+   "jurisdiction": "PA",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "2026-10-19",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "deep",
+   "refs": "US-PA-2025-ACT57",
+   "note": "诉讼进行中；2026-10-08 名录 159 款"
+  },
+  {
+   "id": "C-DIR-SC",
+   "jurisdiction": "SC",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "2027-02-01",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "catalog",
+   "refs": "US-SC-2026-ACT97",
+   "note": "或更晚发布并给 60 天库存期"
+  },
+  {
+   "id": "C-DIR-WV",
+   "jurisdiction": "WV",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "2026-09-01",
+   "allow_fda": [
+    "mgo",
+    "pending_priority"
+   ],
+   "condition_label": "须列入州名录（MGO 或在审）",
+   "certainty": "new",
+   "refs": "NEW-WV-HB5437",
+   "note": "本轮新增"
+  },
+  {
+   "id": "C-DIR-HI",
+   "jurisdiction": "HI",
+   "family": "directory",
+   "kind": "gate",
+   "actions": [
+    "retail",
+    "wholesale",
+    "online"
+   ],
+   "effective_from": "2027-01-01",
+   "allow_fda": [
+    "mgo"
+   ],
+   "condition_label": "须列入州名录（仅 MGO）",
+   "certainty": "new",
+   "refs": "NEW-HI-ACT190",
+   "note": "本轮新增；只认 MGO"
+  },
+  {
+   "id": "C-DIR-GA",
+   "jurisdiction": "GA",
+   "family": "directory",
+   "kind": "note",
+   "status": "candidate",
+   "certainty": "candidate",
+   "refs": "R05",
+   "note": "仅一处二手来源列名，未核法源；不进入可售矩阵"
+  },
+  {
+   "id": "C-DIR-IN",
+   "jurisdiction": "IN",
+   "family": "directory",
+   "kind": "note",
+   "status": "candidate",
+   "certainty": "candidate",
+   "refs": "R05",
+   "note": "仅一处二手来源列名；2026 SEA 144 未见名录条款；不进入可售矩阵"
+  },
+  {
+   "id": "C-DIR-KY",
+   "jurisdiction": "KY",
+   "family": "directory",
+   "kind": "note",
+   "status": "candidate",
+   "certainty": "catalog",
+   "refs": "US-KY-2024-HB11",
+   "note": "性质为“销售授权产品的零售商名单”与许可，是否为产品名录待核；不进入可售矩阵"
+  },
+  {
+   "id": "C-FLV-CA",
+   "jurisdiction": "CA",
+   "family": "flavor",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2022-12-21",
+   "when": {
+    "flavor": [
+     "fruit_sweet",
+     "menthol_cooling"
+    ]
+   },
+   "unless": null,
+   "certainty": "deep",
+   "refs": "US-CA-20192020-SB793",
+   "note": "含可辨识凉感；无 FDA 授权例外"
+  },
+  {
+   "id": "C-FLV-MA",
+   "jurisdiction": "MA",
+   "family": "flavor",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2020-06-01",
+   "when": {
+    "flavor": [
+     "fruit_sweet",
+     "menthol_cooling"
+    ]
+   },
+   "unless": null,
+   "certainty": "catalog",
+   "refs": "US-MA-2019-CH133",
+   "note": ""
+  },
+  {
+   "id": "C-FLV-NJ",
+   "jurisdiction": "NJ",
+   "family": "flavor",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2020-04-20",
+   "when": {
+    "flavor": [
+     "fruit_sweet"
+    ]
+   },
+   "unless": null,
+   "certainty": "catalog",
+   "refs": "US-NJ-2019-CH425",
+   "note": "薄荷是否包含待核"
+  },
+  {
+   "id": "C-FLV-NY",
+   "jurisdiction": "NY",
+   "family": "flavor",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2020-05-18",
+   "when": {
+    "flavor": [
+     "fruit_sweet",
+     "menthol_cooling"
+    ]
+   },
+   "unless": {
+    "fda_status": [
+     "mgo"
+    ]
+   },
+   "certainty": "catalog",
+   "refs": "US-NY-PHL1399MM1",
+   "note": "§4 对 FDA 授权产品例外"
+  },
+  {
+   "id": "C-FLV-RI",
+   "jurisdiction": "RI",
+   "family": "flavor",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2020-03-01",
+   "when": {
+    "flavor": [
+     "fruit_sweet",
+     "menthol_cooling"
+    ]
+   },
+   "unless": null,
+   "certainty": "catalog",
+   "refs": "US-RI-CH44-20-ENDS；R13",
+   "note": "薄荷例外 2025 年终止；具体月份待核"
+  },
+  {
+   "id": "C-FLV-UT",
+   "jurisdiction": "UT",
+   "family": "flavor",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2020-07-01",
+   "when": {
+    "flavor": [
+     "fruit_sweet",
+     "menthol_cooling"
+    ]
+   },
+   "unless": null,
+   "certainty": "catalog",
+   "refs": "R13",
+   "note": "薄荷／薄荷醇例外 2025-01-01 取消"
+  },
+  {
+   "id": "C-CA-UTL",
+   "jurisdiction": "CA",
+   "family": "flavor",
+   "kind": "condition",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2025-12-31",
+   "when": {
+    "flavor": [
+     "tobacco",
+     "unflavored"
+    ]
+   },
+   "condition_label": "须列入加州无味烟草名录（UTL）",
+   "certainty": "deep",
+   "refs": "US-CA-20232024-AB3218；US-CA-2026-UTL-REGULATIONS",
+   "note": "初始教育期不是合法宽限"
+  },
+  {
+   "id": "C-DSP-CA-manufacture",
+   "jurisdiction": "CA",
+   "family": "disposable",
+   "kind": "prohibit",
+   "actions": [
+    "manufacture"
+   ],
+   "effective_from": "2027-01-01",
+   "logic": "either",
+   "when": {
+    "refill": [
+     "none"
+    ],
+    "battery_rechargeable": [
+     "contains_non_rechargeable"
+    ]
+   },
+   "ambiguous_if": {
+    "battery_rechargeable": [
+     "unknown"
+    ]
+   },
+   "unless": null,
+   "certainty": "deep",
+   "refs": "US-CA-20252026-AB762；NEW-CA-AB762-OR",
+   "note": "不可补液 或 含不可充电电池 任一成立即受限（“either, or both”）；线圈判断项 (ic) 措辞存疑"
+  },
+  {
+   "id": "C-DSP-CA-import",
+   "jurisdiction": "CA",
+   "family": "disposable",
+   "kind": "prohibit",
+   "actions": [
+    "import"
+   ],
+   "effective_from": "2027-01-01",
+   "logic": "either",
+   "when": {
+    "refill": [
+     "none"
+    ],
+    "battery_rechargeable": [
+     "contains_non_rechargeable"
+    ]
+   },
+   "ambiguous_if": {
+    "battery_rechargeable": [
+     "unknown"
+    ]
+   },
+   "unless": null,
+   "certainty": "deep",
+   "refs": "US-CA-20252026-AB762；NEW-CA-AB762-OR",
+   "note": "不可补液 或 含不可充电电池 任一成立即受限（“either, or both”）；线圈判断项 (ic) 措辞存疑"
+  },
+  {
+   "id": "C-DSP-CA-retail",
+   "jurisdiction": "CA",
+   "family": "disposable",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2028-01-01",
+   "logic": "either",
+   "when": {
+    "refill": [
+     "none"
+    ],
+    "battery_rechargeable": [
+     "contains_non_rechargeable"
+    ]
+   },
+   "ambiguous_if": {
+    "battery_rechargeable": [
+     "unknown"
+    ]
+   },
+   "unless": null,
+   "certainty": "deep",
+   "refs": "US-CA-20252026-AB762；NEW-CA-AB762-OR",
+   "note": "不可补液 或 含不可充电电池 任一成立即受限（“either, or both”）；线圈判断项 (ic) 措辞存疑"
+  },
+  {
+   "id": "C-DSP-HI-retail",
+   "jurisdiction": "HI",
+   "family": "disposable",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2027-01-01",
+   "logic": "both",
+   "when": {
+    "refill": [
+     "none"
+    ],
+    "battery_rechargeable": [
+     "contains_non_rechargeable"
+    ]
+   },
+   "ambiguous_if": {
+    "battery_rechargeable": [
+     "unknown"
+    ]
+   },
+   "unless": {
+    "fda_status": [
+     "mgo"
+    ]
+   },
+   "certainty": "new",
+   "refs": "NEW-HI-ACT189",
+   "note": "不可补液 且 电池不可充电 才受限；MGO 豁免"
+  },
+  {
+   "id": "C-TX-ORIGIN",
+   "jurisdiction": "TX",
+   "family": "origin",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2025-09-01",
+   "when": {
+    "fill_origin": [
+     "CN"
+    ]
+   },
+   "ambiguous_if": {
+    "fill_origin": [
+     "unknown"
+    ]
+   },
+   "certainty": "deep",
+   "refs": "US-TX-89R-SB2024",
+   "note": "官方 FAQ 把调配、灌装、预灌容器包装算作制造；硬件产地本身不被本条一概禁止"
+  },
+  {
+   "id": "C-PRS-TX",
+   "jurisdiction": "TX",
+   "family": "presentation",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2025-09-01",
+   "when": {
+    "presentation": [
+     "disguised",
+     "interactive_game"
+    ]
+   },
+   "certainty": "deep",
+   "refs": "US-TX-89R-SB2024",
+   "note": "伪装外形与互动游戏功能"
+  },
+  {
+   "id": "C-PRS-CA",
+   "jurisdiction": "CA",
+   "family": "presentation",
+   "kind": "prohibit",
+   "actions": [
+    "retail"
+   ],
+   "effective_from": "2027-01-01",
+   "when": {
+    "presentation": [
+     "disguised",
+     "interactive_game"
+    ]
+   },
+   "certainty": "deep",
+   "refs": "US-CA-20252026-AB2667",
+   "note": "伪装外形与互动游戏功能；加州条文分 2027／2028 两阶段，此处按 2027 先期条文"
+  }
+ ],
+ "families": {
+  "directory": [
+   [
+    "AL",
+    "2021",
+    "2025-10-01",
+    "mgo_or_pending",
+    "in_effect",
+    "catalog",
+    "US-AL-2021-ACT453；US-AL-2025-ACT403",
+    "2025 修法后执行"
+   ],
+   [
+    "LA",
+    "2023",
+    "2024-03-18",
+    "mgo_or_pending",
+    "in_effect",
+    "catalog",
+    "US-LA-2023-ACT414",
+    "ATC 恢复执行信息"
+   ],
+   [
+    "NC",
+    "2024",
+    "2026-05-01",
+    "mgo_or_pending",
+    "in_effect",
+    "catalog",
+    "US-NC-2024-SL31；R05",
+    "修法纳入执法政策下在审产品（R04）"
+   ],
+   [
+    "IA",
+    "2024",
+    null,
+    "mgo_or_pending",
+    "enacted_not_in_effect",
+    "deep",
+    "US-IA-90GA-HF2677；R18",
+    "2026-10-15 再次推迟目录发布，未定新日期"
+   ],
+   [
+    "VA",
+    "2024",
+    "2026-04-01",
+    "mgo_or_pending",
+    "in_effect",
+    "catalog",
+    "US-VA-CODE-59-1-CH23-2",
+    "R05 记为 2026-07-01 生效，与目录记录冲突，保留目录官方日期"
+   ],
+   [
+    "UT",
+    "2024",
+    "current",
+    "mgo_or_pending",
+    "in_effect",
+    "catalog",
+    "US-UT-CODE59-14-810",
+    "生效日期待核，按目录“现行”处理"
+   ],
+   [
+    "OK",
+    "2024（待核）",
+    "current",
+    "mgo_or_pending",
+    "in_effect",
+    "candidate",
+    "US-OK-CANDIDATE-VAPOR-DIRECTORY",
+    "法源未核定；机构实施页存在"
+   ],
+   [
+    "MS",
+    "2025",
+    "2025-10-01",
+    "mgo_or_pending",
+    "in_effect",
+    "catalog",
+    "US-MS-2025-HB916",
+    ""
+   ],
+   [
+    "TN",
+    "2025",
+    "2027-01-01",
+    "mgo_or_pending",
+    "scheduled",
+    "catalog",
+    "US-TN-2025-PC324",
+    "2026 目录阶段；2027-01-01 未列名零售禁令"
+   ],
+   [
+    "WI",
+    "2025",
+    "2026-07-01",
+    "mgo_or_pending",
+    "in_effect",
+    "catalog",
+    "US-WI-STAT99515；R14；R05",
+    ""
+   ],
+   [
+    "AR",
+    "2025",
+    "current",
+    "mgo_or_pending",
+    "in_effect",
+    "candidate",
+    "US-AR-CANDIDATE-VAPOR-DIRECTORY；R15",
+    "另含个人持有禁令（R15）；法源未核定"
+   ],
+   [
+    "PA",
+    "2025",
+    "2026-10-19",
+    "mgo_or_pending",
+    "in_effect",
+    "deep",
+    "US-PA-2025-ACT57",
+    "诉讼进行中；2026-10-08 名录 159 款"
+   ],
+   [
+    "SC",
+    "2026",
+    "2027-02-01",
+    "mgo_or_pending",
+    "scheduled",
+    "catalog",
+    "US-SC-2026-ACT97",
+    "或更晚发布并给 60 天库存期"
+   ],
+   [
+    "WV",
+    "2026",
+    "2026-09-01",
+    "mgo_or_pending",
+    "in_effect",
+    "new",
+    "NEW-WV-HB5437",
+    "本轮新增"
+   ],
+   [
+    "HI",
+    "2026",
+    "2027-01-01",
+    "mgo_only",
+    "scheduled",
+    "new",
+    "NEW-HI-ACT190",
+    "本轮新增；只认 MGO"
+   ],
+   [
+    "GA",
+    "待核",
+    null,
+    "unknown",
+    "candidate",
+    "candidate",
+    "R05",
+    "仅一处二手来源列名，未核法源；不进入可售矩阵"
+   ],
+   [
+    "IN",
+    "待核",
+    null,
+    "unknown",
+    "candidate",
+    "candidate",
+    "R05",
+    "仅一处二手来源列名；2026 SEA 144 未见名录条款；不进入可售矩阵"
+   ],
+   [
+    "KY",
+    "2024",
+    null,
+    "unknown",
+    "candidate",
+    "catalog",
+    "US-KY-2024-HB11",
+    "性质为“销售授权产品的零售商名单”与许可，是否为产品名录待核；不进入可售矩阵"
+   ]
+  ],
+  "flavor": [
+   [
+    "CA",
+    "2020",
+    "2022-12-21",
+    [
+     "fruit_sweet",
+     "menthol_cooling"
+    ],
+    false,
+    "deep",
+    "US-CA-20192020-SB793",
+    "含可辨识凉感；无 FDA 授权例外"
+   ],
+   [
+    "MA",
+    "2019",
+    "2020-06-01",
+    [
+     "fruit_sweet",
+     "menthol_cooling"
+    ],
+    false,
+    "catalog",
+    "US-MA-2019-CH133",
+    ""
+   ],
+   [
+    "NJ",
+    "2019",
+    "2020-04-20",
+    [
+     "fruit_sweet"
+    ],
+    false,
+    "catalog",
+    "US-NJ-2019-CH425",
+    "薄荷是否包含待核"
+   ],
+   [
+    "NY",
+    "2019",
+    "2020-05-18",
+    [
+     "fruit_sweet",
+     "menthol_cooling"
+    ],
+    true,
+    "catalog",
+    "US-NY-PHL1399MM1",
+    "§4 对 FDA 授权产品例外"
+   ],
+   [
+    "RI",
+    "2020",
+    "2020-03-01",
+    [
+     "fruit_sweet",
+     "menthol_cooling"
+    ],
+    false,
+    "catalog",
+    "US-RI-CH44-20-ENDS；R13",
+    "薄荷例外 2025 年终止；具体月份待核"
+   ],
+   [
+    "UT",
+    "2020",
+    "2020-07-01",
+    [
+     "fruit_sweet",
+     "menthol_cooling"
+    ],
+    false,
+    "catalog",
+    "R13",
+    "薄荷／薄荷醇例外 2025-01-01 取消"
+   ]
+  ],
+  "disposable": [
+   [
+    "CA",
+    "2026",
+    {
+     "manufacture": "2027-01-01",
+     "import": "2027-01-01",
+     "retail": "2028-01-01"
+    },
+    "either",
+    false,
+    "deep",
+    "US-CA-20252026-AB762；NEW-CA-AB762-OR"
+   ],
+   [
+    "HI",
+    "2026",
+    {
+     "retail": "2027-01-01"
+    },
+    "both",
+    true,
+    "new",
+    "NEW-HI-ACT189"
+   ]
+  ],
+  "origin": [
+   [
+    "TX",
+    "2025",
+    "2025-09-01",
+    "deep",
+    "US-TX-89R-SB2024"
+   ]
+  ],
+  "presentation": [
+   [
+    "TX",
+    "2025",
+    "2025-09-01",
+    "deep",
+    "US-TX-89R-SB2024"
+   ],
+   [
+    "CA",
+    "2026",
+    "2027-01-01",
+    "deep",
+    "US-CA-20252026-AB2667"
+   ]
+  ]
+ },
+ "population": {
+  "CA": 39355309,
+  "TX": 31709821,
+  "FL": 23462518,
+  "NY": 20002427,
+  "PA": 13059432,
+  "IL": 12719141,
+  "OH": 11900510,
+  "GA": 11302748,
+  "NC": 11197968,
+  "MI": 10127884,
+  "NJ": 9548215,
+  "VA": 8880107,
+  "WA": 8001020,
+  "AZ": 7623818,
+  "TN": 7315076,
+  "MA": 7154084,
+  "IN": 6973333,
+  "MO": 6270541,
+  "MD": 6265347,
+  "CO": 6012561,
+  "WI": 5972787,
+  "MN": 5830405,
+  "SC": 5570274,
+  "AL": 5193088,
+  "LA": 4618789,
+  "KY": 4606864,
+  "OR": 4273586,
+  "OK": 4123288,
+  "CT": 3688496,
+  "UT": 3538904,
+  "NV": 3282188,
+  "IA": 3238387,
+  "AR": 3114791,
+  "MS": 2954160,
+  "KS": 2977220,
+  "NM": 2125498,
+  "NE": 2018006,
+  "ID": 2029733,
+  "WV": 1766147,
+  "HI": 1432820,
+  "NH": 1415342,
+  "ME": 1414874,
+  "RI": 1114521,
+  "MT": 1144694,
+  "DE": 1059952,
+  "SD": 935094,
+  "ND": 799358,
+  "AK": 737270,
+  "DC": 693645,
+  "VT": 644663,
+  "WY": 588753
+ },
+ "names": {
+  "CA": "加州",
+  "TX": "得州",
+  "FL": "佛州",
+  "NY": "纽约州",
+  "PA": "宾州",
+  "NC": "北卡",
+  "VA": "弗吉尼亚",
+  "TN": "田纳西",
+  "MA": "马萨诸塞",
+  "WI": "威斯康星",
+  "SC": "南卡",
+  "AL": "阿拉巴马",
+  "LA": "路易斯安那",
+  "KY": "肯塔基",
+  "OK": "俄克拉荷马",
+  "UT": "犹他",
+  "IA": "爱荷华",
+  "AR": "阿肯色",
+  "MS": "密西西比",
+  "WV": "西弗吉尼亚",
+  "HI": "夏威夷",
+  "RI": "罗德岛",
+  "NJ": "新泽西",
+  "GA": "佐治亚",
+  "IN": "印第安纳"
+ },
+ "federal": {
+  "mgo": [
+   "可售",
+   "已获营销许可"
+  ],
+  "pending_priority": [
+   "有条件",
+   "未授权；落入 2026 执法优先指南的低优先条件，不是合法许可；进口按 98-07 与优先级判断"
+  ],
+  "none": [
+   "禁止",
+   "未授权且不在低优先条件内：联邦执法与进口扣留对象"
+  ]
+ }
+}

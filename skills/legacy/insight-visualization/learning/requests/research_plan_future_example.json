@@ -1,0 +1,181 @@
+{
+  "schema": "vis-research-request/1.1",
+  "as_of": "2027-04-05",
+  "jobs": [
+    {
+      "trigger": "source_recheck",
+      "source_id": "C001",
+      "url": "https://github.com/Financial-Times/chart-doctor/blob/main/visual-vocabulary/README.md",
+      "purpose": [
+        "图表选型",
+        "信息关系",
+        "报告表达"
+      ],
+      "instruction": "检查是否有新的原始图例、方法变化或失效链接；保留原版。",
+      "job_id": "source_recheck-C001"
+    },
+    {
+      "trigger": "source_recheck",
+      "source_id": "C002",
+      "url": "https://www.gapminder.org/fw/world-health-chart/",
+      "purpose": [
+        "多维关联",
+        "时间演变",
+        "交互"
+      ],
+      "instruction": "检查是否有新的原始图例、方法变化或失效链接；保留原版。",
+      "job_id": "source_recheck-C002"
+    },
+    {
+      "trigger": "source_recheck",
+      "source_id": "C003",
+      "url": "https://ourworldindata.org/grapher/life-expectancy",
+      "purpose": [
+        "长期趋势",
+        "数据溯源",
+        "可复算"
+      ],
+      "instruction": "检查是否有新的原始图例、方法变化或失效链接；保留原版。",
+      "job_id": "source_recheck-C003"
+    },
+    {
+      "trigger": "source_recheck",
+      "source_id": "C004",
+      "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/showing-uncertainty-in-charts",
+      "purpose": [
+        "不确定性",
+        "证据强度",
+        "统计比较"
+      ],
+      "instruction": "检查是否有新的原始图例、方法变化或失效链接；保留原版。",
+      "job_id": "source_recheck-C004"
+    },
+    {
+      "trigger": "source_recheck",
+      "source_id": "C005",
+      "url": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/small-multiple-charts",
+      "purpose": [
+        "交叉比较",
+        "多对象趋势",
+        "共同基准"
+      ],
+      "instruction": "检查是否有新的原始图例、方法变化或失效链接；保留原版。",
+      "job_id": "source_recheck-C005"
+    },
+    {
+      "trigger": "source_recheck",
+      "source_id": "C006",
+      "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/annotations",
+      "purpose": [
+        "事件",
+        "转折",
+        "时间轴"
+      ],
+      "instruction": "检查是否有新的原始图例、方法变化或失效链接；保留原版。",
+      "job_id": "source_recheck-C006"
+    },
+    {
+      "trigger": "source_recheck",
+      "source_id": "C007",
+      "url": "https://star.llnl.gov/energy-homeland-security/energy-security/energy-flow-charts",
+      "purpose": [
+        "流向",
+        "守恒",
+        "系统关系"
+      ],
+      "instruction": "检查是否有新的原始图例、方法变化或失效链接；保留原版。",
+      "job_id": "source_recheck-C007"
+    },
+    {
+      "trigger": "source_recheck",
+      "source_id": "C008",
+      "url": "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc322.htm",
+      "purpose": [
+        "工程质量",
+        "过程监控",
+        "异常检测"
+      ],
+      "instruction": "检查是否有新的原始图例、方法变化或失效链接；保留原版。",
+      "job_id": "source_recheck-C008"
+    },
+    {
+      "trigger": "source_recheck",
+      "source_id": "C009",
+      "url": "https://public.wmo.int/site/science-action/warming-stripes",
+      "purpose": [
+        "长时序",
+        "模式识别",
+        "热力图"
+      ],
+      "instruction": "检查是否有新的原始图例、方法变化或失效链接；保留原版。",
+      "job_id": "source_recheck-C009"
+    },
+    {
+      "trigger": "source_recheck",
+      "source_id": "C010",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=65344",
+      "purpose": [
+        "口径差异",
+        "并列对照",
+        "数据审核"
+      ],
+      "instruction": "检查是否有新的原始图例、方法变化或失效链接；保留原版。",
+      "job_id": "source_recheck-C010"
+    },
+    {
+      "trigger": "feedback",
+      "id": "F-001",
+      "priority": "P1",
+      "problem": "只有已有组件和内部经验，缺少持续外部优秀案例学习闭环。",
+      "expected": "自动提出研究任务，保存来源、表达规律、适用边界和独立复审状态，逐轮积累。",
+      "classification": "research_learning",
+      "components": [],
+      "instruction": "主动寻找有原始出处的成功与失败案例；区分选型、组件、布局、数据问题；输出可检验改进。",
+      "job_id": "feedback-F-001"
+    },
+    {
+      "trigger": "feedback",
+      "id": "F-002",
+      "priority": "P1",
+      "problem": "多分面共享量纲，但缺少可重复的共同参考序列。",
+      "expected": "各分面显示相同参考序列，保持原接口，明确匹配时间与测量口径。",
+      "classification": "component_gap",
+      "components": [
+        "small_multiples"
+      ],
+      "instruction": "主动寻找有原始出处的成功与失败案例；区分选型、组件、布局、数据问题；输出可检验改进。",
+      "job_id": "feedback-F-002"
+    },
+    {
+      "trigger": "feedback",
+      "id": "F-003",
+      "priority": "P1",
+      "problem": "单一图型承载复杂趋势，信息关系被固定模板限制。",
+      "expected": "持续研究更适合趋势、数量差异、机制与边界的组件组合；比较实际阅读收益。",
+      "classification": "selection",
+      "components": [
+        "line",
+        "grouped_bar",
+        "pairs",
+        "timeline"
+      ],
+      "instruction": "主动寻找有原始出处的成功与失败案例；区分选型、组件、布局、数据问题；输出可检验改进。",
+      "job_id": "feedback-F-003"
+    },
+    {
+      "trigger": "open_discovery",
+      "priority": "P1",
+      "queries": [
+        "data journalism original interactive data visualizations explanatory design case studies",
+        "official statistical agencies innovative visualization original chart report",
+        "engineering scientific figures uncertainty process monitoring and systems diagrams",
+        "long-form annual report financial and strategic data visualization original figures",
+        "visualization accessibility failed charts redesign evidence original case"
+      ],
+      "instruction": "在已有组件之外主动发现知识表达方法，收集原始网页或有授权的原图/数据；至少寻找一个反例，不要求每次新增组件。",
+      "job_id": "open_discovery-periodic"
+    }
+  ],
+  "required_output": "案例记录数组；每条标明实际取得的来源、定位、阅读/视觉方式、原始事实与设计归纳、局限；未取得来源不能声称已研究。",
+  "status": "requires_research_runner"
+}

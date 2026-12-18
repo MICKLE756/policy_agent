@@ -1,0 +1,16 @@
+# MI08 共享输出的订阅表：谁读 policy_state.json 的哪些部分、政策变化时重跑什么（MV 按此通知）
+schema: consumers/1.0
+source: run/policy_state.json   # 单写者 MI08；引用时写明 version 与 as_of
+consumers:
+  MI06: {reads: [sellability, directory_in_effect, enforcement, families.single_impact], use: 情景驱动因子（drivers.yaml）、合法与非法市场拆分, rerun: [情景带, 地域格局]}
+  MI04: {reads: [constraints, families.single_impact, families.next_dates], use: 结构与功能的合规边界、换代判断, rerun: [结构份额解释, 供给冲击机理]}
+  MI07: {reads: [families(F04, F10, F12), constraints], use: 渠道可得性与替代路径, rerun: [GATE]}
+  MI05: {reads: [federal, families.single_impact, trends], use: 竞争者合规能力与风险, rerun: [N04O]}
+  MI01: {reads: [constraints(flavor, disposable), law_cards.c9], use: 用户换购与取舍的政策背景, rerun: [场景与转换]}
+  MI03: {reads: [constraints(flavor, disposable)], use: 取舍的政策边界, rerun: [取舍]}
+  MI09: {reads: [trends, law_cards.c7, law_cards.c8], use: 外部趋势的政策背景, rerun: [相关信号]}
+  MI10: {reads: [law_cards.c8, law_cards.c9], use: 品牌叙事与用户认知的政策背景, rerun: [相关信号]}
+  MI11: {reads: [sellability, families.single_impact], use: 细分机会的可行性边界, rerun: [定位可行性]}
+  DN: {reads: [constraints, law_cards.c9], use: 政策驱动的新需求, rerun: [lens]}
+  LN: {reads: [law_cards.c9], use: 潜在需求的政策触发, rerun: [政策路]}
+  MV: {reads: [predictions, families.next_dates], use: 到期判定与刷新节奏, rerun: []}

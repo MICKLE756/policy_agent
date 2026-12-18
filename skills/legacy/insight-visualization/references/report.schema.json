@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shared insight report v1.0",
+  "type": "object",
+  "required": [
+    "title",
+    "sources",
+    "groups"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "gallery": {
+      "type": "boolean"
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "label"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "groups": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "components"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "intro": {
+            "type": "string"
+          },
+          "components": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "kind",
+                "title",
+                "caption",
+                "status",
+                "refs",
+                "data"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_-]+$"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "bar",
+                    "grouped_bar",
+                    "lollipop",
+                    "dumbbell",
+                    "slope",
+                    "bullet",
+                    "pareto",
+                    "line",
+                    "area",
+                    "stacked_area",
+                    "indexed_line",
+                    "band_line",
+                    "timeline",
+                    "gantt",
+                    "stacked_bar",
+                    "percent_stacked",
+                    "donut",
+                    "treemap",
+                    "sunburst",
+                    "waterfall",
+                    "sankey",
+                    "funnel",
+                    "histogram",
+                    "box",
+                    "violin",
+                    "ecdf",
+                    "interval",
+                    "scatter",
+                    "bubble",
+                    "heatmap",
+                    "correlation",
+                    "quadrant",
+                    "flow",
+                    "causal_dag",
+                    "tree",
+                    "architecture",
+                    "fishbone",
+                    "kpi",
+                    "pairs",
+                    "evidence_chain",
+                    "demand_card",
+                    "trend_card",
+                    "case_compare",
+                    "checklist",
+                    "table",
+                    "roadmap",
+                    "maturity",
+                    "resource",
+                    "experiment_matrix",
+                    "decision_matrix",
+                    "small_multiples",
+                    "calendar_heatmap",
+                    "control_chart",
+                    "contour",
+                    "radar",
+                    "parallel_coordinates",
+                    "region_map",
+                    "network",
+                    "image_compare",
+                    "annotated_image"
+                  ]
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "caption": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "status": {
+                  "enum": [
+                    "observed",
+                    "synthetic",
+                    "hypothesis",
+                    "planned"
+                  ]
+                },
+                "refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "data": {
+                  "type": "object"
+                },
+                "wide": {
+                  "type": "boolean"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "observed"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "refs": {
+                        "minItems": 1
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "synthetic"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "refs": {
+                        "maxItems": 0
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "conclusion": {
+            "type": "string"
+          },
+          "boundary": {
+            "type": "string"
+          },
+          "details": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "label",
+                "detail"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

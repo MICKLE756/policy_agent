@@ -1,0 +1,2743 @@
+{
+  "version": "1.2-integration-review",
+  "date": "2026-12-02",
+  "scope": "液态电子雾化产品及边界配置；跨市场通用字典，美国测量需独立验证；与GPT S1 v3.2专利深打标签并行、共享ID不替代",
+  "state_values": [
+    "confirmed",
+    "explicit_no",
+    "unknown",
+    "conditional",
+    "conflict",
+    "not_applicable"
+  ],
+  "source_basis": [
+    "用户提供设计风格截图（20250508 AI设计能力分享）",
+    "开放式产品平台发现_20型号样本与产品全维度数据库_v0.1.xlsx",
+    "GPT技术创新专家群_S1深打v3.2_修订技能包.zip / A1 v2.1.1 / vocab.liquid-vaping.json / v21-structure-contract.md / liquid-vaping.md",
+    "A1 v2.1.1 references/contract.md、references/v21-structure-contract.md、references/tags-v31.md、references/tagging-v32/protocol.md；词表v2.1.0（实际核对）",
+    "一次性合约D1/D2审阅增量（保留，不自动批准）"
+  ],
+  "domains": [
+    {
+      "id": "I",
+      "name": "产品身份与版本",
+      "owner": "MI04 / MI05",
+      "description": "先确定产品、配置、SKU与实体边界。"
+    },
+    {
+      "id": "S",
+      "name": "工程结构与平台",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注",
+      "description": "继承A1 12项必查维度；整机与子系统分别编码，组件关系与属性独立。"
+    },
+    {
+      "id": "F",
+      "name": "产品功能与交互",
+      "owner": "MI04 / A1",
+      "description": "功能是对使用者或系统可观察行为的描述，不能替代结构。"
+    },
+    {
+      "id": "P",
+      "name": "参数、测量与性能",
+      "owner": "MI04 / A2 / 实验专家",
+      "description": "原始声明值、独立测量和推导指标分开。单位、试验条件、版本必随数值。"
+    },
+    {
+      "id": "DES",
+      "name": "工业设计、CMF与风格",
+      "owner": "MI04 / 工业设计专家",
+      "description": "新增独立设计域：客观视觉事实、材料工艺证据、风格语义分层。"
+    },
+    {
+      "id": "Q",
+      "name": "烟油、口味与感官评价",
+      "owner": "MI02 / A2 / MI04",
+      "description": "烟油是独立对象，口味名称与实际感官评价、化学成分不混淆。"
+    },
+    {
+      "id": "M",
+      "name": "行业认知与外部声明",
+      "owner": "MI04 / MI05",
+      "description": "描述行业如何命名、宣传和归类，不自动证明性能或市场成功。"
+    },
+    {
+      "id": "U",
+      "name": "用户体验与VOC",
+      "owner": "MI02 / MI01",
+      "description": "以逐条原声、评价片段为基础；仅分析合法成年使用者相关证据，保护隐私。"
+    },
+    {
+      "id": "H",
+      "name": "搜索、社媒与公开关注",
+      "owner": "MI01 / MI02 / MI06",
+      "description": "原始观测和时间序列；搜索热度、舆情与销量绝不等同。"
+    },
+    {
+      "id": "V",
+      "name": "市场销售与规模测量",
+      "owner": "MI06",
+      "description": "存原始时间序列与计算结果，不以产品宽表承载重复交易。"
+    },
+    {
+      "id": "C",
+      "name": "渠道、商业记录与门店观察",
+      "owner": "MI07 / 授权内部财务",
+      "description": "客观观测、权限管理及合规；不以公开标价推断真实渠道利润。"
+    },
+    {
+      "id": "R",
+      "name": "政策、授权与合规",
+      "owner": "MI08",
+      "description": "法规原文、适用条件、产品/交易实际状态与执行证据分离。"
+    },
+    {
+      "id": "L",
+      "name": "产品谱系与关联关系",
+      "owner": "MI04 / A1",
+      "description": "关系对象不是一个自由文本“相关型号”；允许多种关系、方向及不同证据状态。"
+    },
+    {
+      "id": "T",
+      "name": "技术、安全、成熟度与生命周期证据",
+      "owner": "A1 / K2 / A2 / A3 / A4 / 失效库",
+      "description": "共享技术世界模型，只引用对应证据及版本；不把相关专利认定为产品采用。"
+    },
+    {
+      "id": "E",
+      "name": "证据、标注治理与覆盖",
+      "owner": "共享知识层 / AU审核 / 小脑",
+      "description": "所有数据必须可追溯，区分事实、声明、推断、未知和冲突。"
+    }
+  ],
+  "field_definitions": [
+    {
+      "id": "I.01",
+      "name": "企业与品牌",
+      "grain": "brand",
+      "type": "关系",
+      "definition": "企业ID、品牌ID、母公司、地区别名、历史归属",
+      "rule": "品牌与企业分离；所有权随时间版本化",
+      "priority": "核心",
+      "domain": "I",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "I.02",
+      "name": "系列与型号",
+      "grain": "product",
+      "type": "文本/ID",
+      "definition": "product_id、series_id、官方型号、别名",
+      "rule": "同名跨品牌或不同版本不能直接合并",
+      "priority": "核心",
+      "domain": "I",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "I.03",
+      "name": "地区与版本",
+      "grain": "config",
+      "type": "关系/枚举",
+      "definition": "config_id、市场、地区版本、硬件/固件、修订号",
+      "rule": "同型号不同地区配置独立；全球披露不等于当地上市",
+      "priority": "核心",
+      "domain": "I",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "I.04",
+      "name": "销售单元",
+      "grain": "SKU",
+      "type": "枚举/ID",
+      "definition": "GTIN/UPC、SKU、主机、套装、Pod、芯、储液仓、烟油、配件、组合包",
+      "rule": "金额/销量分母必须对应购买单元",
+      "priority": "核心",
+      "domain": "I",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "I.05",
+      "name": "品类与边界",
+      "grain": "config",
+      "type": "多标签",
+      "definition": "一次性、封闭预灌、开放可补液、混合/跨品类、组件/配件、未知",
+      "rule": "不等同整机结构；记录原数据供应方分类",
+      "priority": "核心",
+      "domain": "I",
+      "owner": "MI04 / MI05",
+      "compatible_extensions": [
+        {
+          "id": "I.05.extension",
+          "name": "市场范围及法规口径独立",
+          "grain": "config×region×time",
+          "values": [
+            "一次性预灌",
+            "混合/衍生",
+            "有限补液",
+            "封闭对照",
+            "组件",
+            "未决"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I.06",
+      "name": "上市与观察时间",
+      "grain": "config×市场",
+      "type": "日期/状态",
+      "definition": "公布、确认上市、首次观测、停产、最后观测",
+      "rule": "未观测≠退出；保留时间区间、来源",
+      "priority": "核心",
+      "domain": "I",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "I.07",
+      "name": "产品状态",
+      "grain": "config×市场×时间",
+      "type": "枚举",
+      "definition": "概念、原型、样品、产品发布、商业供应证据、停止供应、未知",
+      "rule": "专利不是上市证明；上市不是获授权证明",
+      "priority": "核心",
+      "domain": "I",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "I.08",
+      "name": "配置与包件",
+      "grain": "config/SKU",
+      "type": "关系",
+      "definition": "默认配置、官方兼容配置、第三方兼容待证、套装包含关系",
+      "rule": "主机和耗材分别建立ID；兼容不等于同平台",
+      "priority": "核心",
+      "domain": "I",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "I.09",
+      "name": "纳入样本身份",
+      "grain": "config×run",
+      "type": "多标签",
+      "definition": "核心测量、新品、利基、历史、结构异常、留出、边界、对照",
+      "rule": "同一产品可有多个纳入理由；分析与测试集分离",
+      "priority": "核心",
+      "domain": "I",
+      "owner": "MI04 / MI05",
+      "compatible_extensions": [
+        {
+          "id": "I.evidence_grain",
+          "grain": "evidence_record",
+          "values": [
+            "商业型号声明",
+            "地区型号声明",
+            "研究配置",
+            "研究组",
+            "匿名监管类型",
+            "技术方案",
+            "组件"
+          ],
+          "rule": "不得以研究记录数当唯一型号或销量分母"
+        }
+      ]
+    },
+    {
+      "id": "I.10",
+      "name": "地域版本映射",
+      "grain": "config",
+      "type": "关系",
+      "definition": "相同、地区变体、重命名、疑似同款、未知",
+      "rule": "证据不足保留候选，不合并交易数据",
+      "priority": "条件",
+      "domain": "I",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "S.01",
+      "name": "整机模块边界",
+      "grain": "config",
+      "type": "枚举/图",
+      "definition": "一体、分体、插接Pod、侧叠、外接Tank、内嵌可换仓、底座/烟支、其他",
+      "rule": "以实际模块与连接证据为准，不用外观代替内部结构",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.02",
+      "name": "整机与耗材寿命",
+      "grain": "config/module",
+      "type": "多标签",
+      "definition": "整机弃置、主机复用、烟弹独立更换、芯独立更换、可重建、可修理、有限补液",
+      "rule": "与用户维护动作及官方允许边界关联",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注",
+      "compatible_extensions": [
+        {
+          "id": "S.02.extension",
+          "name": "各模块的寿命与保留边界",
+          "grain": "config × module",
+          "values": [
+            "整机弃置",
+            "雾化单元弃置",
+            "充电模块保留",
+            "主机保留",
+            "用户可换仓",
+            "有限补液",
+            "未知"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S.03",
+      "name": "储液形态",
+      "grain": "module",
+      "type": "枚举",
+      "definition": "自由液、吸附储液、混合、无长时储液、未知",
+      "rule": "储液棉与导液棉分角色；明油不能推出芯材",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注",
+      "compatible_extensions": [
+        {
+          "id": "S.03.extension",
+          "name": "储液事实与可视性分离",
+          "grain": "reservoir",
+          "values": [
+            "吸附储液证据",
+            "自由液证据",
+            "混合",
+            "未知"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S.04",
+      "name": "仓数与仓角色",
+      "grain": "module",
+      "type": "数值/关系",
+      "definition": "主仓、工作仓、补给仓、添加剂仓、废液/收集仓；容量与角色分别标注",
+      "rule": "独立液区与外壳分格区别；双仓≠双口味",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注",
+      "compatible_extensions": [
+        {
+          "id": "S.04.extension",
+          "name": "储液区角色与关联",
+          "grain": "reservoir × relation",
+          "values": [
+            "独立液区",
+            "工作仓",
+            "补给仓",
+            "未知"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S.05",
+      "name": "可视性",
+      "grain": "config/module",
+      "type": "枚举",
+      "definition": "不可视、液位窗口、透明、间接电子指示、未知",
+      "rule": "自由液可视与电子液位显示分开",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.06",
+      "name": "容量档",
+      "grain": "config/module",
+      "type": "引用",
+      "definition": "原始容量引用P01；档位与阈值来自平台合约版本",
+      "rule": "阈值未定义不自动归大容量；多仓容量分开",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.07",
+      "name": "出厂液体状态",
+      "grain": "config/module",
+      "type": "枚举",
+      "definition": "空仓、预灌装、混合包件、未知",
+      "rule": "与用户可补液能力独立",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.08",
+      "name": "外部补液拓扑",
+      "grain": "config",
+      "type": "关系/枚举",
+      "definition": "直接用户注液、外部容器转移、底座注液、模块更换、不支持、未知",
+      "rule": "记录供体/受体/界面；预灌装不排除补液",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.09",
+      "name": "外部补液驱动力",
+      "grain": "config/path",
+      "type": "枚举",
+      "definition": "用户手动倾倒/挤压、重力、被动压差、装置主动驱动、混合、未知",
+      "rule": "驱动证据必须关联具体路径；自动宣传不推断泵型",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.10",
+      "name": "补液控制与触发",
+      "grain": "config/path",
+      "type": "多标签",
+      "definition": "手动、按钮触发、对接触发、状态触发、终止/保护声明、未知",
+      "rule": "与驱动力分离；自动吸气启动不等于自动注液",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.11",
+      "name": "仓内供液拓扑",
+      "grain": "module/path",
+      "type": "关系/枚举",
+      "definition": "储液区至工作区/发热区；被动、阀控、主动输送、未知",
+      "rule": "与外部补液独立；阀不等于泵",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.12",
+      "name": "补液与维护接口",
+      "grain": "module/interface",
+      "type": "关系",
+      "definition": "注液口、配合口、密封、盖、对接件、耗材接口；连接对象、位置",
+      "rule": "实际结构与官方示意区分；可拆不等于可更换",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.13",
+      "name": "能量转换",
+      "grain": "module",
+      "type": "枚举",
+      "definition": "电阻热、超声、其他、混合、未知",
+      "rule": "只记实际能量转换证据",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.14",
+      "name": "发热元件",
+      "grain": "component",
+      "type": "多标签",
+      "definition": "丝、网片、膜、嵌入、其他；数量、分区、连接",
+      "rule": "mesh是发热元件形态，不等于棉或陶瓷",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.15",
+      "name": "导液/支撑介质",
+      "grain": "component",
+      "type": "多标签",
+      "definition": "纤维、陶瓷、多孔体、复合、其他、未知",
+      "rule": "介质材质与功能角色分开",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.16",
+      "name": "发热—导液耦合",
+      "grain": "relation",
+      "type": "关系",
+      "definition": "包覆、贴合、嵌入、表面膜、其他、未知",
+      "rule": "需要同一样本证据；不能由两个标签推关系",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.17",
+      "name": "气流与压力平衡",
+      "grain": "path/relation",
+      "type": "关系",
+      "definition": "进气、气道、出雾、补气、均压、气液隔离、冷凝收集",
+      "rule": "路径和连接端点分开，未披露标未知",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.18",
+      "name": "分支与多仓多芯关系",
+      "grain": "relation",
+      "type": "关系",
+      "definition": "独立/共用液路、雾化支路、控制支路、汇合关系",
+      "rule": "多芯与多仓分别计数；调冰不自动标双仓",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.19",
+      "name": "电源结构",
+      "grain": "config/module",
+      "type": "关系/枚举",
+      "definition": "电池数量、归属、内置/可换、主机单电池、双模块、外部供电",
+      "rule": "大小电池关系需证据；电池容量另记",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注",
+      "compatible_extensions": [
+        {
+          "id": "S.19.extension",
+          "name": "供电实体与独立工作证据",
+          "grain": "module",
+          "values": [
+            "整机内电池",
+            "复用主机供电",
+            "雾化单元内电池",
+            "外部充电单元内电池",
+            "独立工作已披露",
+            "独立工作未知"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S.20",
+      "name": "充电与能量接口",
+      "grain": "module/interface",
+      "type": "关系",
+      "definition": "充电端口、底座充电、外部电池、供电与充电关系",
+      "rule": "记录设备支持而非实际安全认证",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.21",
+      "name": "控制系统与检测",
+      "grain": "component/relation",
+      "type": "关系",
+      "definition": "控制板、传感器、被测对象、执行件、人机界面、信息路径",
+      "rule": "功能声明不推断传感原理或控制算法",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.22",
+      "name": "机械与密封接口",
+      "grain": "relation",
+      "type": "关系",
+      "definition": "包含、固定、定位、压紧、密封、电连接、液气连接",
+      "rule": "用A1受控角色/谓词；补词条须回查历史样本",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.23",
+      "name": "耗材及生态兼容",
+      "grain": "config/module",
+      "type": "关系",
+      "definition": "专用、系列兼容、标准接口、跨品类兼容、未核",
+      "rule": "区分官方支持、第三方宣称、实际验证",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.24",
+      "name": "用户任务与状态",
+      "grain": "config×task/state",
+      "type": "枚举/关系",
+      "definition": "开封、启用、使用、补液、充电、换耗材、对接、携带、闲置、弃置",
+      "rule": "继承A1任务/状态ID；每项适用/不适用/条件性",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.25",
+      "name": "组件与六流关系",
+      "grain": "config/component/relation",
+      "type": "图",
+      "definition": "液路、气路、压力、能量、热、信息；节点和端点",
+      "rule": "引用A1 role/predicate；路径未知不补绘为事实",
+      "priority": "条件",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.26",
+      "name": "平台与结构签名",
+      "grain": "config×platform_version",
+      "type": "关系",
+      "definition": "整机族、子系统族、行业组合平台、候选、确认/条件/反例",
+      "rule": "必要条件、允许变体、排除条件可计算；支持多重归属",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.27",
+      "name": "安全相关结构",
+      "grain": "component/relation",
+      "type": "关系",
+      "definition": "外壳防护、电气隔离、保护件、儿童防护结构、误触防护",
+      "rule": "只记存在证据；有效性由T/P/R验证",
+      "priority": "条件",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "F.01",
+      "name": "启停与操作",
+      "grain": "config",
+      "type": "多标签",
+      "definition": "吸气触发、按键、锁定、自动停止、其他",
+      "rule": "实际触发条件与适用配置",
+      "priority": "核心",
+      "domain": "F",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "F.02",
+      "name": "补液与维护功能",
+      "grain": "config",
+      "type": "多标签",
+      "definition": "可补液、自动补液、对接补液、维护提醒、可更换耗材",
+      "rule": "关联S08–S12，不同功能不推断实现",
+      "priority": "核心",
+      "domain": "F",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "F.03",
+      "name": "能源与状态功能",
+      "grain": "config",
+      "type": "多标签",
+      "definition": "可充电、自动充电、电量提示、液位提示、寿命提示",
+      "rule": "分别记录功能、结构与实测效果",
+      "priority": "核心",
+      "domain": "F",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "F.04",
+      "name": "信息显示与交互",
+      "grain": "config",
+      "type": "多标签",
+      "definition": "LED、屏幕、触控、声/振动提示、应用连接、无显示",
+      "rule": "屏显方式≠已实现状态感知",
+      "priority": "核心",
+      "domain": "F",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "F.05",
+      "name": "气流与输出调节",
+      "grain": "config",
+      "type": "多标签",
+      "definition": "固定、手动调节、分档、自动调节、其他",
+      "rule": "调节对象独立记录，不以宣传代替结构",
+      "priority": "核心",
+      "domain": "F",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "F.06",
+      "name": "感官调节",
+      "grain": "config",
+      "type": "多标签",
+      "definition": "调冰、口味切换、混合、其他、无/未知",
+      "rule": "调冰是功能；仅有明确仓结构证据才归多仓",
+      "priority": "核心",
+      "domain": "F",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "F.07",
+      "name": "防护及异常提示",
+      "grain": "config",
+      "type": "多标签",
+      "definition": "缺液/过热/短路/低电量/误触保护声明",
+      "rule": "适用配置、触发条件与验证状态",
+      "priority": "核心",
+      "domain": "F",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "F.08",
+      "name": "软件与智能功能",
+      "grain": "config×firmware",
+      "type": "多标签",
+      "definition": "状态监测、控制策略、数据记录、更新、互联",
+      "rule": "保存固件版本与声明/实测状态",
+      "priority": "条件",
+      "domain": "F",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "F.09",
+      "name": "用户配置能力",
+      "grain": "config",
+      "type": "多标签",
+      "definition": "可换外观件、可调界面、兼容组件、无/未知",
+      "rule": "与设计版本/兼容关系连接",
+      "priority": "条件",
+      "domain": "F",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "F.10",
+      "name": "功能条件关系",
+      "grain": "config×module×feature",
+      "type": "关系",
+      "definition": "需特定Pod/芯/底座/固件、默认或可选、条件性",
+      "rule": "不能仅在主机上写布尔值",
+      "priority": "核心",
+      "domain": "F",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "P.01",
+      "name": "储液容量",
+      "grain": "module/config",
+      "type": "数值/单位",
+      "definition": "标称容量、实际可用容量、工作仓/补给仓容量mL",
+      "rule": "不能从口数直接换算容量；多容器分别记录",
+      "priority": "核心",
+      "domain": "P",
+      "owner": "MI04 / A2 / 实验专家"
+    },
+    {
+      "id": "P.02",
+      "name": "几何与质量",
+      "grain": "config/module",
+      "type": "数值/单位",
+      "definition": "长宽高、直径、质量、测量部位、装配状态",
+      "rule": "声明与实测分开",
+      "priority": "核心",
+      "domain": "P",
+      "owner": "MI04 / A2 / 实验专家"
+    },
+    {
+      "id": "P.03",
+      "name": "电池与能量参数",
+      "grain": "module",
+      "type": "数值/单位",
+      "definition": "额定容量mAh、电压、能量Wh、充电规格",
+      "rule": "不把mAh直接当能量；多电池分列",
+      "priority": "核心",
+      "domain": "P",
+      "owner": "MI04 / A2 / 实验专家"
+    },
+    {
+      "id": "P.04",
+      "name": "电气声明与测试",
+      "grain": "config/module",
+      "type": "数值/单位",
+      "definition": "功率、电阻、电流、电压、范围、模式",
+      "rule": "区分额定、宣传和实际测量",
+      "priority": "核心",
+      "domain": "P",
+      "owner": "MI04 / A2 / 实验专家"
+    },
+    {
+      "id": "P.05",
+      "name": "标称口数及寿命",
+      "grain": "config/module",
+      "type": "数值/单位",
+      "definition": "标称口数、标称寿命、可补液次数、可维护次数",
+      "rule": "关联测试条件；不与独立实测混用",
+      "priority": "核心",
+      "domain": "P",
+      "owner": "MI04 / A2 / 实验专家"
+    },
+    {
+      "id": "P.06",
+      "name": "热与气流测量",
+      "grain": "test_run",
+      "type": "数值/时间序列",
+      "definition": "温度、气流、压力降、温场、流量、测试工况",
+      "rule": "引用A2 CTQ和原始实验，不补造未知",
+      "priority": "条件",
+      "domain": "P",
+      "owner": "MI04 / A2 / 实验专家"
+    },
+    {
+      "id": "P.07",
+      "name": "气溶胶及成分",
+      "grain": "test_run",
+      "type": "数值/单位",
+      "definition": "气溶胶质量、成分、排放、粒径、实验条件",
+      "rule": "方法、检测限、样本与不确定度必须记录",
+      "priority": "条件",
+      "domain": "P",
+      "owner": "MI04 / A2 / 实验专家"
+    },
+    {
+      "id": "P.08",
+      "name": "可靠性与失效指标",
+      "grain": "test_run",
+      "type": "数值/事件",
+      "definition": "漏液、耐久、跌落、温循、寿命、异常率",
+      "rule": "保留样本数、分母、批次、对照与工况",
+      "priority": "条件",
+      "domain": "P",
+      "owner": "MI04 / A2 / 实验专家"
+    },
+    {
+      "id": "P.09",
+      "name": "感官实验指标",
+      "grain": "test_run",
+      "type": "数值/有序",
+      "definition": "主观评价量表、轮廓、强度、一致性、盲测条件",
+      "rule": "不等同社媒正负反馈；关联烟油配置",
+      "priority": "条件",
+      "domain": "P",
+      "owner": "MI04 / A2 / 实验专家"
+    },
+    {
+      "id": "P.10",
+      "name": "标称与实测关系",
+      "grain": "metric_observation",
+      "type": "关系",
+      "definition": "来源、测法、单位、统计值、误差、n、时间",
+      "rule": "仅有可比条件才允许比较；无数据不评分",
+      "priority": "核心",
+      "domain": "P",
+      "owner": "MI04 / A2 / 实验专家"
+    },
+    {
+      "id": "DES.01",
+      "name": "产品形态与轮廓",
+      "grain": "config/image",
+      "type": "多标签",
+      "definition": "杆形、盒形、扁平、曲面、圆角、棱角、对称、其他",
+      "rule": "依据正/侧/背视图，不推断内部架构",
+      "priority": "核心",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "DES.02",
+      "name": "造型与比例",
+      "grain": "config/image",
+      "type": "数值/多标签",
+      "definition": "长宽比、厚薄、圆角、体块、线条、分割、视觉重心",
+      "rule": "可观察或标注推断；透视误差需说明",
+      "priority": "核心",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "DES.03",
+      "name": "颜色",
+      "grain": "color_variant/image",
+      "type": "多值/数值",
+      "definition": "官方色名、色系、主/辅/点缀、RGB/HEX近似、面积比例",
+      "rule": "图像估算须记录光照/背景、掩膜、置信度；不视为实体色号",
+      "priority": "核心",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "DES.04",
+      "name": "外观材料",
+      "grain": "surface/component",
+      "type": "多标签",
+      "definition": "金属、聚合物、玻璃、皮革/类皮、其他、未知",
+      "rule": "外观像金属不等于实际金属；与内部材料分开",
+      "priority": "核心",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "DES.05",
+      "name": "表面处理与触感",
+      "grain": "surface",
+      "type": "多标签",
+      "definition": "光泽、哑光、纹理、镀层、喷涂、拉丝、压纹、软触等",
+      "rule": "可见纹理与真实工艺分别记录；未披露标未知",
+      "priority": "核心",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "DES.06",
+      "name": "图案与纹理",
+      "grain": "surface/image",
+      "type": "多标签",
+      "definition": "纯色、几何、抽象、自然、重复纹理、文字/标志、其他",
+      "rule": "记区域、尺度、密度、可见证据",
+      "priority": "核心",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "DES.07",
+      "name": "品牌设计语言",
+      "grain": "config/image",
+      "type": "多标签",
+      "definition": "标志位置、视觉元素、识别性、家族语言",
+      "rule": "记录观察，不推断群体身份或偏好",
+      "priority": "条件",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "DES.08",
+      "name": "交互可见布局",
+      "grain": "config/image",
+      "type": "多标签",
+      "definition": "屏幕、按键、指示、开口、握持区域的位置与可见布局",
+      "rule": "与S/F的结构和功能关联；不由位置推安全",
+      "priority": "核心",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "DES.09",
+      "name": "整体设计风格",
+      "grain": "config/color_variant",
+      "type": "枚举/多标签",
+      "definition": "DES.STYLE.A1–F6；主风格、次风格、未定、其他",
+      "rule": "以图证、造型/CMF特征、分类理由、审核状态记录",
+      "priority": "核心",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "DES.10",
+      "name": "风格坐标及置信",
+      "grain": "style_observation",
+      "type": "有序/枚举",
+      "definition": "科技–自然行、安静–活泼列；高/中/低/未知",
+      "rule": "原图为六档分类，非校准连续分；不制造精准分数",
+      "priority": "条件",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "DES.11",
+      "name": "包装与附件设计",
+      "grain": "package/SKU",
+      "type": "多标签",
+      "definition": "包装形态、图案、信息与警示可见性、附件形态",
+      "rule": "包装单独对象；记录合规与儿童吸引风险待核",
+      "priority": "条件",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "DES.12",
+      "name": "图像证据与版本",
+      "grain": "image_asset",
+      "type": "关系/文本",
+      "definition": "正侧背/细节/包装图、来源、配置、拍摄条件、版权与日期",
+      "rule": "原图与分析图分开；不以AI生成图作为产品事实",
+      "priority": "核心",
+      "domain": "DES",
+      "owner": "MI04 / 工业设计专家"
+    },
+    {
+      "id": "Q.01",
+      "name": "烟油身份",
+      "grain": "liquid/SKU",
+      "type": "ID/关系",
+      "definition": "品牌、型号、地区、版本、容器、批次、与主机配置关联",
+      "rule": "开放式主机不固定绑定口味",
+      "priority": "核心",
+      "domain": "Q",
+      "owner": "MI02 / A2 / MI04"
+    },
+    {
+      "id": "Q.02",
+      "name": "口味声明",
+      "grain": "liquid/SKU",
+      "type": "多标签",
+      "definition": "原文名称、规范化风味族、混合描述、无香味/未知",
+      "rule": "原文保留；不得从名称推配方",
+      "priority": "核心",
+      "domain": "Q",
+      "owner": "MI02 / A2 / MI04"
+    },
+    {
+      "id": "Q.03",
+      "name": "尼古丁与成分声明",
+      "grain": "liquid/batch",
+      "type": "数值/多标签",
+      "definition": "声明浓度、形式、主要成分、添加剂披露",
+      "rule": "实际含量、标签与实验独立；地域版本区别",
+      "priority": "核心",
+      "domain": "Q",
+      "owner": "MI02 / A2 / MI04"
+    },
+    {
+      "id": "Q.04",
+      "name": "感官描述",
+      "grain": "VOC/test_run",
+      "type": "多标签",
+      "definition": "香气、甜感、凉感、苦/刺激、残留、顺滑、异味、稳定性",
+      "rule": "来源、评价条件、时间阶段、主观/实测区分",
+      "priority": "核心",
+      "domain": "Q",
+      "owner": "MI02 / A2 / MI04"
+    },
+    {
+      "id": "Q.05",
+      "name": "口味评价",
+      "grain": "VOC/test_run",
+      "type": "有序/数值",
+      "definition": "评价量表原值、正负/混合、样本量、评价维度",
+      "rule": "不同量表不直接平均；不推总体偏好",
+      "priority": "条件",
+      "domain": "Q",
+      "owner": "MI02 / A2 / MI04"
+    },
+    {
+      "id": "Q.06",
+      "name": "口味一致性",
+      "grain": "VOC/test_run",
+      "type": "时间序列",
+      "definition": "初期/中期/末期、不同批次与条件下的变化",
+      "rule": "关联具体液体、耗材、测试条件",
+      "priority": "条件",
+      "domain": "Q",
+      "owner": "MI02 / A2 / MI04"
+    },
+    {
+      "id": "Q.07",
+      "name": "口味与法规关联",
+      "grain": "liquid/SKU×jurisdiction",
+      "type": "关系",
+      "definition": "相关风味限制、成分限制、许可与生效期",
+      "rule": "引用R层；不由宣传名判断合规",
+      "priority": "核心",
+      "domain": "Q",
+      "owner": "MI02 / A2 / MI04"
+    },
+    {
+      "id": "M.01",
+      "name": "原始行业名称",
+      "grain": "claim",
+      "type": "文本",
+      "definition": "厂商/媒体/行业报告原文类别、语言、发布日期",
+      "rule": "保留原词与规范化类别映射",
+      "priority": "核心",
+      "domain": "M",
+      "owner": "MI04 / MI05",
+      "compatible_extensions": [
+        {
+          "id": "M.semantic_role",
+          "values": [
+            "结构声明",
+            "口味或命名",
+            "外观声明",
+            "未决"
+          ],
+          "rule": "Clear等词必须依据语境；不能直接赋S.05"
+        }
+      ]
+    },
+    {
+      "id": "M.02",
+      "name": "产品定位声明",
+      "grain": "claim",
+      "type": "多标签",
+      "definition": "功能、结构、使用/维护、设计、可靠性等声明主题",
+      "rule": "仅归纳已披露说法；不作促销建议",
+      "priority": "核心",
+      "domain": "M",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "M.03",
+      "name": "技术命名与声明",
+      "grain": "claim",
+      "type": "文本/关系",
+      "definition": "技术商标、技术描述、声称作用、适用配置",
+      "rule": "区分专有名称与结构/机理；引用S/T",
+      "priority": "核心",
+      "domain": "M",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "M.04",
+      "name": "来源角色及独立性",
+      "grain": "claim/source",
+      "type": "枚举",
+      "definition": "厂商、零售资料、评测、独立实验、行业媒体、展会/奖项",
+      "rule": "转载归原始来源簇；不能当多份独立证据",
+      "priority": "核心",
+      "domain": "M",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "M.05",
+      "name": "行业平台语义",
+      "grain": "platform×source",
+      "type": "关系",
+      "definition": "行业共用术语、同义词、不同含义、时间与地区",
+      "rule": "不得由单一营销名称新建平台",
+      "priority": "条件",
+      "domain": "M",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "M.06",
+      "name": "声明验证与争议",
+      "grain": "claim",
+      "type": "状态",
+      "definition": "已独立验证、部分验证、未验证、冲突、无法确认",
+      "rule": "保留反例；宣传不是实际用户体验",
+      "priority": "条件",
+      "domain": "M",
+      "owner": "MI04 / MI05"
+    },
+    {
+      "id": "U.01",
+      "name": "原声与来源",
+      "grain": "VOC_event",
+      "type": "文本/ID",
+      "definition": "原文、语言、帖子/评论/访谈ID、URL、时间、引用位置",
+      "rule": "原文与翻译/总结分开；去标识化",
+      "priority": "核心",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "U.02",
+      "name": "关联对象",
+      "grain": "VOC_event",
+      "type": "关系",
+      "definition": "型号/配置、SKU、耗材、液体、版本、匹配状态",
+      "rule": "模糊型号不强行归类",
+      "priority": "核心",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "U.03",
+      "name": "来源与证据性质",
+      "grain": "VOC_event",
+      "type": "枚举",
+      "definition": "个人自述、评测体验、访谈、调查、客服/维修、实验",
+      "rule": "来源类型分开；单个自述不代表发生率",
+      "priority": "核心",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "U.04",
+      "name": "用户任务",
+      "grain": "VOC_event",
+      "type": "多标签",
+      "definition": "启用、使用、查看状态、补液、换耗材、充电、携带、存储、处置",
+      "rule": "引用A1任务和状态字典",
+      "priority": "核心",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "U.05",
+      "name": "场景与工况",
+      "grain": "VOC_event",
+      "type": "多标签",
+      "definition": "温度、姿态、移动、使用阶段、环境、使用频次（明确披露时）",
+      "rule": "明确未知；不推断未披露个人属性",
+      "priority": "核心",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "U.06",
+      "name": "体验主题",
+      "grain": "VOC_event",
+      "type": "多标签",
+      "definition": "可靠性、安全、维护、交互、尺寸/携带、外观、感官、成本、售后",
+      "rule": "原话可多标签；分开对象和现象",
+      "priority": "核心",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "U.07",
+      "name": "问题与失效现象",
+      "grain": "VOC_event",
+      "type": "多标签",
+      "definition": "漏液、冷凝、缺液、异常温升、故障、寿命衰减等",
+      "rule": "现象不等于根因；关联A2/失效库仅为候选",
+      "priority": "核心",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "U.08",
+      "name": "态度与强度",
+      "grain": "VOC_event",
+      "type": "有序/枚举",
+      "definition": "正面、负面、中性、混合；原量表、语言强度",
+      "rule": "无清晰态度标未知；不能替代满意度抽样",
+      "priority": "核心",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "U.09",
+      "name": "行为与处理结果",
+      "grain": "VOC_event",
+      "type": "多标签",
+      "definition": "报告问题、寻求支持、退换、停用、维修、结果未知",
+      "rule": "只记已发生事实；不推测动机",
+      "priority": "条件",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "U.10",
+      "name": "使用者与样本身份",
+      "grain": "VOC_event/survey",
+      "type": "枚举",
+      "definition": "自述成年使用者、未确认、研究样本纳入条件",
+      "rule": "不推年龄/性别；未成年人信息仅限安全合规汇总",
+      "priority": "核心",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "U.11",
+      "name": "证据与复核",
+      "grain": "VOC_event",
+      "type": "关系/状态",
+      "definition": "来源簇、重复、广告嫌疑、标注者、反例、置信理由",
+      "rule": "个人身份最小化；同根帖子去重",
+      "priority": "核心",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "U.12",
+      "name": "VOC统计口径",
+      "grain": "aggregate",
+      "type": "数值/定义",
+      "definition": "样本数、标签数、覆盖、时间、正负比例、调查权重",
+      "rule": "评论占比不等于市场发生率；不以热度代替证据",
+      "priority": "条件",
+      "domain": "U",
+      "owner": "MI02 / MI01"
+    },
+    {
+      "id": "H.01",
+      "name": "搜索关键词",
+      "grain": "query",
+      "type": "文本/关系",
+      "definition": "原词、别名、拼写、型号/品类/问题主题、地区、语言",
+      "rule": "区分同名歧义；记录完整检索式",
+      "priority": "核心",
+      "domain": "H",
+      "owner": "MI01 / MI02 / MI06"
+    },
+    {
+      "id": "H.02",
+      "name": "关键词意图",
+      "grain": "query",
+      "type": "枚举",
+      "definition": "型号辨认、维护、可靠性、政策、安全、其他/不明",
+      "rule": "按文本证据归类，不推具体个人动机",
+      "priority": "条件",
+      "domain": "H",
+      "owner": "MI01 / MI02 / MI06"
+    },
+    {
+      "id": "H.03",
+      "name": "Google趋势序列",
+      "grain": "query×region×time",
+      "type": "时间序列",
+      "definition": "指数、查询批次、比较组、时间粒度、采样/归一化说明",
+      "rule": "0–100是相对指数；不可直接拼接不同批次",
+      "priority": "条件",
+      "domain": "H",
+      "owner": "MI01 / MI02 / MI06"
+    },
+    {
+      "id": "H.04",
+      "name": "搜索量测量",
+      "grain": "query×region×time",
+      "type": "时间序列",
+      "definition": "公开工具估算、实际查询计数（有权限时）、单位、区间",
+      "rule": "估计与绝对计数分离；无来源留空",
+      "priority": "条件",
+      "domain": "H",
+      "owner": "MI01 / MI02 / MI06"
+    },
+    {
+      "id": "H.05",
+      "name": "社媒讨论主题",
+      "grain": "post/comment",
+      "type": "文本/多标签",
+      "definition": "Reddit等平台、主题、原文、日期、关联型号与VOC",
+      "rule": "平台/版块与语言；不记录非必要个人信息",
+      "priority": "核心",
+      "domain": "H",
+      "owner": "MI01 / MI02 / MI06"
+    },
+    {
+      "id": "H.06",
+      "name": "社媒互动",
+      "grain": "post×time",
+      "type": "时间序列",
+      "definition": "帖/评论数、点赞/回复、观测时间、去重规则",
+      "rule": "互动量非认同、非真实销量；不跨平台直接加总",
+      "priority": "条件",
+      "domain": "H",
+      "owner": "MI01 / MI02 / MI06"
+    },
+    {
+      "id": "H.07",
+      "name": "媒体与新品事件",
+      "grain": "event",
+      "type": "关系/日期",
+      "definition": "发布、评测、奖项、召回、安全公告、政策事件",
+      "rule": "区分事件日期和发布日期；同源合并",
+      "priority": "条件",
+      "domain": "H",
+      "owner": "MI01 / MI02 / MI06"
+    },
+    {
+      "id": "H.08",
+      "name": "采集覆盖",
+      "grain": "source×window",
+      "type": "数值/状态",
+      "definition": "检索渠道、时间窗、样本数、缺失、抽样方式、授权范围",
+      "rule": "不得将未采到写成没有讨论",
+      "priority": "核心",
+      "domain": "H",
+      "owner": "MI01 / MI02 / MI06"
+    },
+    {
+      "id": "V.01",
+      "name": "销售额",
+      "grain": "SKU×市场×渠道×时期×来源",
+      "type": "时间序列",
+      "definition": "金额、币种、含税/未税、净额/毛额、实际/估算",
+      "rule": "销售层级sell-in/sell-through独立",
+      "priority": "条件",
+      "domain": "V",
+      "owner": "MI06"
+    },
+    {
+      "id": "V.02",
+      "name": "销售量",
+      "grain": "同上",
+      "type": "时间序列",
+      "definition": "数量、单位、购买单元、包件大小、统计范围",
+      "rule": "主机/耗材/套装不能混数量分母",
+      "priority": "条件",
+      "domain": "V",
+      "owner": "MI06"
+    },
+    {
+      "id": "V.03",
+      "name": "价格测量",
+      "grain": "同上",
+      "type": "时间序列",
+      "definition": "实际成交、标价、平均成交价、分布、税费",
+      "rule": "ASP=同范围金额/数量；原价和促销价分开",
+      "priority": "条件",
+      "domain": "V",
+      "owner": "MI06"
+    },
+    {
+      "id": "V.04",
+      "name": "市场份额",
+      "grain": "measurement_cell",
+      "type": "派生指标",
+      "definition": "份额、分母、未映射占比、全样本下界、已映射子集",
+      "rule": "分渠道/品类/版本；重叠平台不直接求和",
+      "priority": "条件",
+      "domain": "V",
+      "owner": "MI06"
+    },
+    {
+      "id": "V.05",
+      "name": "趋势与增长",
+      "grain": "measurement_cell×time",
+      "type": "派生指标",
+      "definition": "同比、环比、增量、结构迁移、价格/数量/组合分解",
+      "rule": "同源同窗可比；记录面板变化、缺失、真实零",
+      "priority": "条件",
+      "domain": "V",
+      "owner": "MI06"
+    },
+    {
+      "id": "V.06",
+      "name": "样本及覆盖",
+      "grain": "source×time",
+      "type": "数值/状态",
+      "definition": "渠道、州/地区、门店/站点数、固定面板、版本、排除",
+      "rule": "跟踪范围≠全国；缺失不当0",
+      "priority": "核心",
+      "domain": "V",
+      "owner": "MI06"
+    },
+    {
+      "id": "V.07",
+      "name": "产品映射与测量",
+      "grain": "transaction/SKU mapping",
+      "type": "关系",
+      "definition": "匹配ID、原始名称、映射规则、未决份额、平台版本",
+      "rule": "历史回算需冻结映射版本",
+      "priority": "核心",
+      "domain": "V",
+      "owner": "MI06"
+    },
+    {
+      "id": "V.08",
+      "name": "宏观市场独立测量",
+      "grain": "market×time",
+      "type": "数值/区间",
+      "definition": "总市场规模、人口调查、渠道基线、测算方法",
+      "rule": "不可强行分配给具体产品；金额/数量口径一致",
+      "priority": "条件",
+      "domain": "V",
+      "owner": "MI06"
+    },
+    {
+      "id": "C.01",
+      "name": "渠道与业态",
+      "grain": "channel/store",
+      "type": "枚举",
+      "definition": "专门店、便利店、商超、线上、批发、其他",
+      "rule": "销售渠道与法规状态独立",
+      "priority": "核心",
+      "domain": "C",
+      "owner": "MI07 / 授权内部财务"
+    },
+    {
+      "id": "C.02",
+      "name": "经营组织形式",
+      "grain": "store",
+      "type": "枚举",
+      "definition": "独立经营/夫妻店、连锁、加盟、其他、未知",
+      "rule": "与业态不同维度；有授权记录才确认",
+      "priority": "条件",
+      "domain": "C",
+      "owner": "MI07 / 授权内部财务"
+    },
+    {
+      "id": "C.03",
+      "name": "地区与流通角色",
+      "grain": "channel×market",
+      "type": "关系",
+      "definition": "地区、制造/品牌、进口、经销、批发、零售；时间",
+      "rule": "供给链角色与实际交易记录对应",
+      "priority": "条件",
+      "domain": "C",
+      "owner": "MI07 / 授权内部财务"
+    },
+    {
+      "id": "C.04",
+      "name": "在售及铺货观测",
+      "grain": "SKU×store/channel×time",
+      "type": "事件/数值",
+      "definition": "在售、缺货、覆盖、库存、观测来源",
+      "rule": "观察在售不代表授权或全国销售",
+      "priority": "条件",
+      "domain": "C",
+      "owner": "MI07 / 授权内部财务"
+    },
+    {
+      "id": "C.05",
+      "name": "各级价格",
+      "grain": "trade_observation",
+      "type": "数值/单位",
+      "definition": "出厂价、进口价、经销价、批发价、零售价；毛/净、税、单位",
+      "rule": "不同层级、实际/标价、币种、日期分开",
+      "priority": "条件",
+      "domain": "C",
+      "owner": "MI07 / 授权内部财务"
+    },
+    {
+      "id": "C.06",
+      "name": "各级成本与毛利",
+      "grain": "trade_observation",
+      "type": "数值/派生",
+      "definition": "采购成本、履约成本边界、收入、毛利额、毛利率",
+      "rule": "同交易口径计算；无合同或授权数据不猜测",
+      "priority": "条件",
+      "domain": "C",
+      "owner": "MI07 / 授权内部财务"
+    },
+    {
+      "id": "C.07",
+      "name": "返点与商业条款",
+      "grain": "contract_record",
+      "type": "数值/文本",
+      "definition": "返利、条件、期间、结算状态、币种、合同对象",
+      "rule": "仅授权来源，权限控制；不从报价反推",
+      "priority": "条件",
+      "domain": "C",
+      "owner": "MI07 / 授权内部财务"
+    },
+    {
+      "id": "C.08",
+      "name": "门店陈列事实",
+      "grain": "store_observation",
+      "type": "枚举/图证",
+      "definition": "实际位置、可见性、陈列类别、警示与年龄核验观察",
+      "rule": "仅客观记录及合规审核；不生成促销优化建议",
+      "priority": "条件",
+      "domain": "C",
+      "owner": "MI07 / 授权内部财务"
+    },
+    {
+      "id": "C.09",
+      "name": "店员反馈",
+      "grain": "interview_event",
+      "type": "文本/多标签",
+      "definition": "原话、主题、时间、门店类型、受访条件、样本量",
+      "rule": "与消费者VOC独立；匿名化并保留证据身份",
+      "priority": "条件",
+      "domain": "C",
+      "owner": "MI07 / 授权内部财务"
+    },
+    {
+      "id": "C.10",
+      "name": "渠道反馈与售后",
+      "grain": "service_event",
+      "type": "事件/数值",
+      "definition": "退换货、投诉、召回执行、保修、问题分类",
+      "rule": "分母、时间、产品批次、信息权限",
+      "priority": "条件",
+      "domain": "C",
+      "owner": "MI07 / 授权内部财务"
+    },
+    {
+      "id": "C.11",
+      "name": "渠道采样偏差",
+      "grain": "sample_frame",
+      "type": "元数据",
+      "definition": "覆盖、样本设计、访问日期、渠道/地区未知",
+      "rule": "门店观察不能外推全市场",
+      "priority": "核心",
+      "domain": "C",
+      "owner": "MI07 / 授权内部财务"
+    },
+    {
+      "id": "R.01",
+      "name": "司法辖区",
+      "grain": "rule",
+      "type": "关系",
+      "definition": "国家、州、地方、跨区域；主管机构",
+      "rule": "保留层级与冲突规则",
+      "priority": "核心",
+      "domain": "R",
+      "owner": "MI08",
+      "compatible_extensions": [
+        {
+          "id": "R.classification_scope",
+          "grain": "configuration×jurisdiction×time×purpose",
+          "rule": "监管、海关、市场统计和工程分类分别维护；授权不等于安全"
+        }
+      ]
+    },
+    {
+      "id": "R.02",
+      "name": "法规身份与状态",
+      "grain": "rule_version",
+      "type": "文本/枚举",
+      "definition": "名称、条款、正式文本、提案/生效/废止/诉讼、日期",
+      "rule": "不把提案当生效法规",
+      "priority": "核心",
+      "domain": "R",
+      "owner": "MI08"
+    },
+    {
+      "id": "R.03",
+      "name": "限制对象与条件",
+      "grain": "rule_version",
+      "type": "多标签",
+      "definition": "品类、容量、成分、口味、授权、年龄、包装、环保、线上/渠道",
+      "rule": "须记录适用范围、豁免、有效期",
+      "priority": "核心",
+      "domain": "R",
+      "owner": "MI08"
+    },
+    {
+      "id": "R.04",
+      "name": "授权/申报状态",
+      "grain": "SKU/config×jurisdiction×time",
+      "type": "状态/关系",
+      "definition": "许可、未确认、被拒、撤回、申报等原始状态",
+      "rule": "授权与申报、完税、在售不等同；避免全局合规布尔值",
+      "priority": "核心",
+      "domain": "R",
+      "owner": "MI08"
+    },
+    {
+      "id": "R.05",
+      "name": "产品适用性判断",
+      "grain": "config×rule_version",
+      "type": "关系",
+      "definition": "适用、不适用、条件适用、待核；理由、证据、审阅人",
+      "rule": "以具体地区配置和时间匹配",
+      "priority": "核心",
+      "domain": "R",
+      "owner": "MI08"
+    },
+    {
+      "id": "R.06",
+      "name": "执行与处罚证据",
+      "grain": "enforcement_event",
+      "type": "事件",
+      "definition": "公告、执法、召回、处罚、地区、对象及日期",
+      "rule": "个案不外推整个市场；指控与最终结果分开",
+      "priority": "条件",
+      "domain": "R",
+      "owner": "MI08"
+    },
+    {
+      "id": "R.07",
+      "name": "安全合规证据",
+      "grain": "config×standard/version",
+      "type": "关系",
+      "definition": "检测、认证、声明、机构、测试范围、有效期",
+      "rule": "标志或厂商声称不等同独立验证",
+      "priority": "条件",
+      "domain": "R",
+      "owner": "MI08"
+    },
+    {
+      "id": "R.08",
+      "name": "可持续与处置要求",
+      "grain": "rule_version/config",
+      "type": "关系",
+      "definition": "电池、废弃物、回收、可重复使用、包装限制",
+      "rule": "政策要求与实际产品设计证据分开",
+      "priority": "条件",
+      "domain": "R",
+      "owner": "MI08"
+    },
+    {
+      "id": "L.01",
+      "name": "同系列关系",
+      "grain": "product→series",
+      "type": "关系",
+      "definition": "同系列、子系列、未知",
+      "rule": "仅命名相似不确认同代",
+      "priority": "核心",
+      "domain": "L",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "L.02",
+      "name": "代际与演进",
+      "grain": "product→product",
+      "type": "关系",
+      "definition": "前代、后代、同代并行、分支、迁移、候选",
+      "rule": "记录时间、变化点、证据；避免销量变化直接当换代",
+      "priority": "核心",
+      "domain": "L",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "L.03",
+      "name": "配置变体",
+      "grain": "config→config",
+      "type": "关系",
+      "definition": "地区版、容量版、配色版、固件版、硬件修订、套装变体",
+      "rule": "同一型号不等于同一配置",
+      "priority": "核心",
+      "domain": "L",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "L.04",
+      "name": "共享平台/组件",
+      "grain": "product/config→platform/component",
+      "type": "关系",
+      "definition": "共用结构、共用接口、共用组件、共用工程平台待证",
+      "rule": "行业平台≠共享BOM；内部复用需独立证据",
+      "priority": "核心",
+      "domain": "L",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "L.05",
+      "name": "兼容关系",
+      "grain": "host→consumable",
+      "type": "关系",
+      "definition": "官方兼容、第三方声明、测试验证、不兼容、未知",
+      "rule": "带方向和版本；配套与可兼容独立",
+      "priority": "核心",
+      "domain": "L",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "L.06",
+      "name": "市场替代与退出",
+      "grain": "product→product/event",
+      "type": "关系",
+      "definition": "正式替代、并售、退出确认、观测消失",
+      "rule": "需官方或时间序列等证据；不强行归因",
+      "priority": "条件",
+      "domain": "L",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "L.07",
+      "name": "结构变化事件",
+      "grain": "config→config",
+      "type": "关系",
+      "definition": "架构、子系统、功能、参数、CMF、包装、法规适配变化",
+      "rule": "单独列已确认差异与未知；分类版本化",
+      "priority": "核心",
+      "domain": "L",
+      "owner": "MI04 / A1"
+    },
+    {
+      "id": "T.01",
+      "name": "结构原型与组件ID",
+      "grain": "config→prototype/component",
+      "type": "关系",
+      "definition": "A1整机/子系统/组件ID，必要关系、匹配状态",
+      "rule": "与S层连接；只引用同一配置证据",
+      "priority": "核心",
+      "domain": "T",
+      "owner": "A1 / K2 / A2 / A3 / A4 / 失效库"
+    },
+    {
+      "id": "T.02",
+      "name": "技术路线与专利",
+      "grain": "config/component→tech_route",
+      "type": "关系",
+      "definition": "路线ID、专利族、论文、采用关系、参考关系",
+      "rule": "参考专利≠产品采用；公开日、优先权日分开",
+      "priority": "条件",
+      "domain": "T",
+      "owner": "A1 / K2 / A2 / A3 / A4 / 失效库"
+    },
+    {
+      "id": "T.03",
+      "name": "CTQ与失效",
+      "grain": "config→CTQ/failure",
+      "type": "关系",
+      "definition": "CTQ、实测指标、失效模式、工况、证据",
+      "rule": "现象与根因区分；因果链引用v3.2",
+      "priority": "条件",
+      "domain": "T",
+      "owner": "A1 / K2 / A2 / A3 / A4 / 失效库"
+    },
+    {
+      "id": "T.04",
+      "name": "材料及制造信息",
+      "grain": "component/process",
+      "type": "关系",
+      "definition": "材料身份、工艺、来源、验证状态",
+      "rule": "外观推断不认作制造事实；供应链未知保留",
+      "priority": "条件",
+      "domain": "T",
+      "owner": "A1 / K2 / A2 / A3 / A4 / 失效库"
+    },
+    {
+      "id": "T.05",
+      "name": "技术与产业成熟度",
+      "grain": "route/config×time",
+      "type": "多维状态",
+      "definition": "技术、产品集成、制造、供应、经济性证据",
+      "rule": "分维度，不凭专利/单次样品给量产分",
+      "priority": "条件",
+      "domain": "T",
+      "owner": "A1 / K2 / A2 / A3 / A4 / 失效库"
+    },
+    {
+      "id": "T.06",
+      "name": "安全风险与事件",
+      "grain": "event/test_run",
+      "type": "多标签",
+      "definition": "电气、热、液体暴露、误用、材料及其他；事件时间与范围",
+      "rule": "事件/实验/推断分开；不由个例算总体风险",
+      "priority": "条件",
+      "domain": "T",
+      "owner": "A1 / K2 / A2 / A3 / A4 / 失效库"
+    },
+    {
+      "id": "T.07",
+      "name": "生命周期与环境",
+      "grain": "config/module/test",
+      "type": "多标签/数值",
+      "definition": "维修、替换、弃置、回收、耐用性、材料标识、环境测评",
+      "rule": "声明与实际生命周期结果分开",
+      "priority": "条件",
+      "domain": "T",
+      "owner": "A1 / K2 / A2 / A3 / A4 / 失效库"
+    },
+    {
+      "id": "T.08",
+      "name": "供应与工程约束",
+      "grain": "component/process×source",
+      "type": "状态/数值",
+      "definition": "可获得证据、规格、良率/成本/产能（授权且有证据）",
+      "rule": "未知不是不可行；不把目录当稳定量产",
+      "priority": "条件",
+      "domain": "T",
+      "owner": "A1 / K2 / A2 / A3 / A4 / 失效库"
+    },
+    {
+      "id": "E.01",
+      "name": "证据来源身份",
+      "grain": "source",
+      "type": "ID/文本",
+      "definition": "URL、文档ID、原始来源簇、页码/段落/图片区域、访问日期",
+      "rule": "转载同根不重复计强度",
+      "priority": "核心",
+      "domain": "E",
+      "owner": "共享知识层 / AU审核 / 小脑"
+    },
+    {
+      "id": "E.02",
+      "name": "标注对象与版本",
+      "grain": "assertion",
+      "type": "关系",
+      "definition": "对象ID、字段ID、词典版、配置、适用地域、时间范围",
+      "rule": "更新不覆盖历史；引用冻结版本",
+      "priority": "核心",
+      "domain": "E",
+      "owner": "共享知识层 / AU审核 / 小脑"
+    },
+    {
+      "id": "E.03",
+      "name": "值及信息状态",
+      "grain": "assertion",
+      "type": "枚举/值",
+      "definition": "确认、有明确否定、未知、条件性、冲突、不适用",
+      "rule": "未披露≠否；保留多值冲突",
+      "priority": "核心",
+      "domain": "E",
+      "owner": "共享知识层 / AU审核 / 小脑"
+    },
+    {
+      "id": "E.04",
+      "name": "证据类型",
+      "grain": "assertion",
+      "type": "枚举",
+      "definition": "官方披露、实物/检测、用户自述、统计观测、专利、推断",
+      "rule": "不得用证据类型跨域证明事实",
+      "priority": "核心",
+      "domain": "E",
+      "owner": "共享知识层 / AU审核 / 小脑"
+    },
+    {
+      "id": "E.05",
+      "name": "置信与理由",
+      "grain": "assertion",
+      "type": "枚举/文本",
+      "definition": "高/中/低/未知、原因、缺失项、反例",
+      "rule": "不造未经校准的小数概率；按字段评估",
+      "priority": "核心",
+      "domain": "E",
+      "owner": "共享知识层 / AU审核 / 小脑"
+    },
+    {
+      "id": "E.06",
+      "name": "原值与规范化",
+      "grain": "assertion",
+      "type": "文本/值",
+      "definition": "原文、原值、原单位、标准值、转换、语种",
+      "rule": "保留原值；规范化可复现",
+      "priority": "核心",
+      "domain": "E",
+      "owner": "共享知识层 / AU审核 / 小脑"
+    },
+    {
+      "id": "E.07",
+      "name": "采集与授权",
+      "grain": "source/access",
+      "type": "元数据",
+      "definition": "数据来源许可、访问范围、保密级别、数据主体最小化",
+      "rule": "内部渠道/研发记录按角色隔离；不对外共享敏感信息",
+      "priority": "核心",
+      "domain": "E",
+      "owner": "共享知识层 / AU审核 / 小脑"
+    },
+    {
+      "id": "E.08",
+      "name": "标注与审核",
+      "grain": "assertion/review",
+      "type": "状态",
+      "definition": "标注者/模型、版本、复核者、裁决、时间、待核任务",
+      "rule": "允许保留分歧；修正产生新版本",
+      "priority": "核心",
+      "domain": "E",
+      "owner": "共享知识层 / AU审核 / 小脑"
+    },
+    {
+      "id": "E.09",
+      "name": "覆盖与召回日志",
+      "grain": "run×query/cell",
+      "type": "元数据",
+      "definition": "搜索式、来源族、样本纳入/排除、未查类别、新平台、证据缺口",
+      "rule": "记录独立来源与结构覆盖；不按记录数宣称全量",
+      "priority": "核心",
+      "domain": "E",
+      "owner": "共享知识层 / AU审核 / 小脑"
+    },
+    {
+      "id": "E.10",
+      "name": "发布与影响分析",
+      "grain": "release",
+      "type": "关系/版本",
+      "definition": "数据快照、依赖版本、旧ID映射、变化清单、下游受影响字段",
+      "rule": "平台更改触发MI04/06重算，不覆盖历史口径",
+      "priority": "核心",
+      "domain": "E",
+      "owner": "共享知识层 / AU审核 / 小脑"
+    },
+    {
+      "id": "S.28",
+      "name": "组件实例",
+      "grain": "config×component_instance",
+      "type": "对象",
+      "definition": "实例ID、A1受控角色与CMP候选ID、所属模块、材料角色",
+      "rule": "实际观察对象与规范类型ID分开；没有证据不生成组件。",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注",
+      "compatible_extensions": [
+        {
+          "id": "S.15.role",
+          "grain": "component×role×configuration",
+          "values": [
+            "储液",
+            "导液",
+            "发热",
+            "支撑",
+            "其他接液",
+            "未知"
+          ],
+          "rule": "同材质可有不同角色；每条材料证据独立定位"
+        }
+      ]
+    },
+    {
+      "id": "S.29",
+      "name": "结构构型",
+      "grain": "config×structure_instance",
+      "type": "对象/图",
+      "definition": "STR实例、成员组件、归属、连接拓扑、状态及边界",
+      "rule": "不能由外观或标签共现直接得出构型；未核结构保留候选。",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.30",
+      "name": "界面实例",
+      "grain": "config×interface_instance",
+      "type": "对象",
+      "definition": "IF实例、两侧对象ID、界面类型、证据",
+      "rule": "同一配置内端点存在；仅共存不证明界面；多元组另用组合界面。",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.31",
+      "name": "界面属性与状态",
+      "grain": "interface_instance×state",
+      "type": "关系/属性",
+      "definition": "功能角色、形态、传递的流、工况、关键变量引用、原词与别名",
+      "rule": "沿用A1 sides/roles/flows/forms/key_vars/aliases；未披露变量保留未知。",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.32",
+      "name": "对象关系",
+      "grain": "config×relation",
+      "type": "有向边",
+      "definition": "REL实例、from、predicate、to、限定、条件、证据、support",
+      "rule": "复用A1谓词，新增进入NEW；label_inferred/ai_inferred不满足必要关系。",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.33",
+      "name": "组合结构",
+      "grain": "config×combination",
+      "type": "多元对象",
+      "definition": "COMB成员、关系集合、系统边界、参与界面、功能上下文",
+      "rule": "成员不等于已证接触；组合保留完整上下文，不用两两共现代替。",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.34",
+      "name": "组合界面",
+      "grain": "config×interface_group",
+      "type": "多元对象",
+      "definition": "界面集合、共同对象、共同系统边界、同时/分状态证据",
+      "rule": "多接口同组不等于同一物理接触面；证据不足标候选。",
+      "priority": "条件",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "S.35",
+      "name": "结构匹配规则",
+      "grain": "prototype×version",
+      "type": "规则",
+      "definition": "必要实体/关系/字段原子、允许/排除、证据缺口、匹配状态",
+      "rule": "必要原子必须有来源支持；不以字段缺失作否定；规则变更留历史。",
+      "priority": "核心",
+      "domain": "S",
+      "owner": "A1 主责规范 / MI04 主责上市产品标注"
+    },
+    {
+      "id": "L.08",
+      "name": "跨产品结构相似关系",
+      "grain": "config×config×subsystem",
+      "type": "关系",
+      "definition": "比较范围、相同/局部共性/差异、映射对象、覆盖与证据",
+      "rule": "相似不等于共用BOM、同代、兼容或相同性能。",
+      "priority": "条件",
+      "domain": "L",
+      "owner": "MI04 / A1"
+    }
+  ],
+  "design_style_vocabulary": [
+    {
+      "id": "DES.STYLE.A1",
+      "original_code": "A1",
+      "zh": "神秘黑洞",
+      "en": "Mysterious Blackhole",
+      "review_hint_proposed": "深暗、低明度、空间/光影语义",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.A2",
+      "original_code": "A2",
+      "zh": "星际旅行",
+      "en": "Space Travel",
+      "review_hint_proposed": "航天、轨道、星际语义",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.A3",
+      "original_code": "A3",
+      "zh": "科技疗愈",
+      "en": "Tech Cure",
+      "review_hint_proposed": "柔和科技、圆润/低刺激视觉",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.A4",
+      "original_code": "A4",
+      "zh": "未来主义",
+      "en": "Futuristic",
+      "review_hint_proposed": "前瞻形态、简化或实验性科技语义",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.A5",
+      "original_code": "A5",
+      "zh": "虚拟现实",
+      "en": "Phygital Immersive",
+      "review_hint_proposed": "虚实融合、沉浸感视觉",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.A6",
+      "original_code": "A6",
+      "zh": "超现实",
+      "en": "Hyper Real",
+      "review_hint_proposed": "超现实、夸张或虚实错置视觉",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.B1",
+      "original_code": "B1",
+      "zh": "现代工业",
+      "en": "Modern Industry",
+      "review_hint_proposed": "工业构件感、硬朗线条",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.B2",
+      "original_code": "B2",
+      "zh": "精密仪器",
+      "en": "Precise Engineering",
+      "review_hint_proposed": "精密分割、仪器感、秩序",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.B3",
+      "original_code": "B3",
+      "zh": "科技新锐",
+      "en": "Smart Edgy",
+      "review_hint_proposed": "锐利、科技新锐语义",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.B4",
+      "original_code": "B4",
+      "zh": "先锋机甲",
+      "en": "Pioneer Mecha",
+      "review_hint_proposed": "机甲、装甲、机械分层",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.B5",
+      "original_code": "B5",
+      "zh": "数字艺术",
+      "en": "Digital Art",
+      "review_hint_proposed": "数字图形、像素或生成式视觉语义",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.B6",
+      "original_code": "B6",
+      "zh": "赛博朋克",
+      "en": "Cyberpunk",
+      "review_hint_proposed": "赛博符号、强对比科技视觉",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.C1",
+      "original_code": "C1",
+      "zh": "功能极简",
+      "en": "Functional Simple",
+      "review_hint_proposed": "功能导向、低装饰",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.C2",
+      "original_code": "C2",
+      "zh": "品质舒心",
+      "en": "Trusted Pleasure",
+      "review_hint_proposed": "温和、舒适、秩序感",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.C3",
+      "original_code": "C3",
+      "zh": "精致简约",
+      "en": "Exquisite Minimalism",
+      "review_hint_proposed": "精致细节与低装饰",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.C4",
+      "original_code": "C4",
+      "zh": "都市轻奢",
+      "en": "Urban Luxe",
+      "review_hint_proposed": "都市、细腻表面与轻奢语义",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.C5",
+      "original_code": "C5",
+      "zh": "机能潮流",
+      "en": "Innovative Gear",
+      "review_hint_proposed": "机能、装备感、复合视觉",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.C6",
+      "original_code": "C6",
+      "zh": "张扬极繁",
+      "en": "Maximalism Expression",
+      "review_hint_proposed": "强视觉密度、多层装饰",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.D1",
+      "original_code": "D1",
+      "zh": "亚洲禅意",
+      "en": "Asian Zen",
+      "review_hint_proposed": "禅意、留白、克制",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.D2",
+      "original_code": "D2",
+      "zh": "北欧舒适",
+      "en": "Nordic Comfort",
+      "review_hint_proposed": "温和自然、简洁舒适",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.D3",
+      "original_code": "D3",
+      "zh": "现代优雅",
+      "en": "Modern Chic",
+      "review_hint_proposed": "现代线条与优雅比例",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.D4",
+      "original_code": "D4",
+      "zh": "运动休闲",
+      "en": "Athleisure",
+      "review_hint_proposed": "运动装备与休闲视觉",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.D5",
+      "original_code": "D5",
+      "zh": "街头时尚",
+      "en": "Streetwear",
+      "review_hint_proposed": "街头文化视觉语汇",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.D6",
+      "original_code": "D6",
+      "zh": "潮玩波普",
+      "en": "Playful Pop-Art",
+      "review_hint_proposed": "波普色块、图形语汇",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.E1",
+      "original_code": "E1",
+      "zh": "灵魂空间",
+      "en": "Soul Space",
+      "review_hint_proposed": "安静、内省空间语义",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.E2",
+      "original_code": "E2",
+      "zh": "手工匠心",
+      "en": "Handmade Artsy",
+      "review_hint_proposed": "手工纹理、工艺表达",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.E3",
+      "original_code": "E3",
+      "zh": "永恒经典",
+      "en": "Timeless Classic",
+      "review_hint_proposed": "经典比例、克制装饰",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.E4",
+      "original_code": "E4",
+      "zh": "复古怀旧",
+      "en": "Retro Nostalgics",
+      "review_hint_proposed": "历史时期、复古元素",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.E5",
+      "original_code": "E5",
+      "zh": "花季甜心",
+      "en": "Floral Sweety",
+      "review_hint_proposed": "花卉、柔和装饰语汇",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.E6",
+      "original_code": "E6",
+      "zh": "图腾文化",
+      "en": "Totem Culture",
+      "review_hint_proposed": "图腾、文化符号；来源核查",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.F1",
+      "original_code": "F1",
+      "zh": "自然空灵",
+      "en": "Natural Ethereal",
+      "review_hint_proposed": "轻盈、低密度自然语义",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.F2",
+      "original_code": "F2",
+      "zh": "原生自然",
+      "en": "Authentic Raw",
+      "review_hint_proposed": "原生材质、自然纹理",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.F3",
+      "original_code": "F3",
+      "zh": "田园清新",
+      "en": "Rustic Refresh",
+      "review_hint_proposed": "田园、清新自然符号",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.F4",
+      "original_code": "F4",
+      "zh": "户外探险",
+      "en": "Outdoor Adventure",
+      "review_hint_proposed": "户外、装备或自然环境语义",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.F5",
+      "original_code": "F5",
+      "zh": "海域风情",
+      "en": "Coastal Charming",
+      "review_hint_proposed": "海岸、海域视觉语汇",
+      "status": "原名继承；判据初稿待设计专家审核"
+    },
+    {
+      "id": "DES.STYLE.F6",
+      "original_code": "F6",
+      "zh": "热带奇幻",
+      "en": "Tropical Fantasy",
+      "review_hint_proposed": "热带、繁茂自然图形",
+      "status": "原名继承；判据初稿待设计专家审核"
+    }
+  ],
+  "supplementary_samples": [
+    {
+      "id": "R01",
+      "model": "VAPORESSO COSS",
+      "grain": "整机/底座与烟支",
+      "evidence": "独立底座与自动补液；厂商称主动机制",
+      "candidate": "主动注液底座结构族候选",
+      "scope": "全球产品披露；美国在售/授权未知",
+      "source_type": "厂商创新介绍",
+      "source_url": "https://www.vaporesso.com/activity/innovation-x"
+    },
+    {
+      "id": "R02",
+      "model": "Refilla（AYR）",
+      "grain": "整机/底座与设备",
+      "evidence": "厂商披露底座自动补液和充电；2025委托测试报告描述送检版本为主动驱动",
+      "candidate": "主动注液底座结构族候选",
+      "scope": "英国企业公开产品资料；美国在售/授权未知",
+      "source_type": "厂商技术介绍",
+      "source_url": "https://refillavape.com/our-technology",
+      "additional_source": {
+        "url": "https://refillavape.com/downloads/refilla-inter-scientific-report.pdf",
+        "locator": "SR24227 V2, 2025-02-10, p.3",
+        "scope": "委托测试报告送检版本的主动驱动描述，当前配置待核"
+      }
+    },
+    {
+      "id": "R03",
+      "model": "INNOKIN Ares RTA",
+      "grain": "独立雾化组件",
+      "evidence": "RTA及可补液储液仓；可重建类别",
+      "candidate": "可重建储液式组件候选",
+      "scope": "公开产品资料；地区交易待核",
+      "source_type": "厂商产品资料",
+      "source_url": "https://www.innokin.com/ares"
+    },
+    {
+      "id": "R04",
+      "model": "Wotofo Profile RDA",
+      "grain": "独立雾化组件",
+      "evidence": "可重建滴液式雾化组件",
+      "candidate": "滴液式可重建组件候选",
+      "scope": "公开产品资料；地区交易待核",
+      "source_type": "厂商技术介绍",
+      "source_url": "https://www.wotofo.com/pages/mesh-tank-profile-rda"
+    },
+    {
+      "id": "R05",
+      "model": "Wotofo Profile RDTA",
+      "grain": "独立雾化组件",
+      "evidence": "厂商披露可在RDTA与RDA配置间转换，并列BF供液兼容",
+      "candidate": "可重建复合配置；底部供液关系候选",
+      "scope": "公开产品资料；地区交易待核",
+      "source_type": "厂商产品资料",
+      "source_url": "https://www.wotofo.com/products/wotofo-profile-rdta"
+    }
+  ],
+  "previous_version": "1.1-relation-review",
+  "pending_compatible_extensions": {
+    "status": "九项扩展已归入原字段的嵌套定义；163个顶层ID不变；待A1及市场专家审核"
+  },
+  "relationship_protocol": {
+    "canonical_owner": "A1",
+    "namespace": "CMP-/STR-/IF-/PLT-为A1类型库；本试验实例使用CLS前缀，类型候选不冒充已审批A1 ID",
+    "instance_schema": {
+      "component": [
+        "id",
+        "sample_id",
+        "name",
+        "role",
+        "attributes",
+        "source_id",
+        "locator",
+        "status"
+      ],
+      "structure": [
+        "id",
+        "sample_id",
+        "member_ids",
+        "relation_ids",
+        "boundary",
+        "source_id",
+        "status"
+      ],
+      "interface": [
+        "id",
+        "sample_id",
+        "side_a",
+        "side_b",
+        "type",
+        "roles",
+        "flows",
+        "forms",
+        "key_vars",
+        "aliases",
+        "source_id",
+        "locator",
+        "condition",
+        "status"
+      ],
+      "relation": [
+        "id",
+        "sample_id",
+        "from_id",
+        "predicate",
+        "to_id",
+        "qualifier",
+        "condition",
+        "support",
+        "source_id",
+        "locator"
+      ],
+      "combination": [
+        "id",
+        "sample_id",
+        "member_ids",
+        "relation_ids",
+        "interface_ids",
+        "boundary",
+        "source_id",
+        "status"
+      ],
+      "interface_group": [
+        "id",
+        "sample_id",
+        "interface_ids",
+        "member_ids",
+        "boundary",
+        "condition",
+        "source_id",
+        "status"
+      ],
+      "similarity": [
+        "from_sample",
+        "to_sample",
+        "scope",
+        "shared",
+        "different",
+        "unknown",
+        "source_ids",
+        "status"
+      ]
+    },
+    "roles": {
+      "R-SYSTEM": {
+        "name": "整机/耗材模块",
+        "category": "housing",
+        "def": "承载其他组件的整机、耗材或模块边界"
+      },
+      "R-HOUSING": {
+        "name": "壳体",
+        "category": "housing",
+        "def": "外壳或结构件；含油仓外壁时同时标R-RES"
+      },
+      "R-RES": {
+        "name": "储液区（自由液）",
+        "category": "container",
+        "def": "以自由液体形态储存烟液的仓或腔"
+      },
+      "R-RES-SORB": {
+        "name": "吸附储液介质",
+        "category": "medium",
+        "def": "以纤维/多孔体吸附储液（储油棉等）"
+      },
+      "R-WICK": {
+        "name": "导液/支撑介质",
+        "category": "medium",
+        "def": "把液体输送到发热区的介质；材料用attributes.material（fiber/ceramic/composite/unknown）"
+      },
+      "R-HEATER": {
+        "name": "发热元件",
+        "category": "energy_converter",
+        "def": "电热元件；形态用attributes.form（wire/mesh/film/embedded/unknown）"
+      },
+      "R-ATOM": {
+        "name": "雾化组件/雾化支路",
+        "category": "energy_converter",
+        "def": "发热元件与导液介质的组合或一条雾化支路"
+      },
+      "R-ULTRA": {
+        "name": "超声雾化元件/支路",
+        "category": "energy_converter",
+        "def": "超声换能雾化"
+      },
+      "R-AIRIN": {
+        "name": "进气口",
+        "category": "flow_path",
+        "def": "外部空气进入"
+      },
+      "R-AIRWAY": {
+        "name": "气道/出雾通道",
+        "category": "flow_path",
+        "def": "气流与气溶胶通道"
+      },
+      "R-MOUTH": {
+        "name": "吸嘴",
+        "category": "flow_path",
+        "def": "口端出口"
+      },
+      "R-VENT": {
+        "name": "均压/补气口",
+        "category": "flow_path",
+        "def": "储液区与外部或气道之间的气体交换口"
+      },
+      "R-TRAP": {
+        "name": "捕液/冷凝收集件",
+        "category": "medium",
+        "def": "气道内截留液体的结构或吸液件"
+      },
+      "R-FILLPORT": {
+        "name": "注液口",
+        "category": "interface",
+        "def": "灌装或用户补液入口"
+      },
+      "R-SEAL": {
+        "name": "密封件/密封界面",
+        "category": "interface",
+        "def": "两组件之间阻液或阻气的接触界面"
+      },
+      "R-VALVE": {
+        "name": "阀/启闭件",
+        "category": "actuator",
+        "def": "改变液路或气路连通状态的部件"
+      },
+      "R-ACT": {
+        "name": "用户操作/启用机构",
+        "category": "actuator",
+        "def": "按压、拉拔、旋转等用户动作的执行件"
+      },
+      "R-SPRING": {
+        "name": "复位件",
+        "category": "actuator",
+        "def": "使机构回到初始位置"
+      },
+      "R-CTRL": {
+        "name": "控制器",
+        "category": "control",
+        "def": "MCU/控制板"
+      },
+      "R-SENSOR": {
+        "name": "传感器",
+        "category": "control",
+        "def": "抽吸、液位等检测"
+      },
+      "R-UI": {
+        "name": "人机界面",
+        "category": "control",
+        "def": "按钮、屏幕、指示灯"
+      },
+      "R-BATT": {
+        "name": "电池",
+        "category": "power",
+        "def": "储能"
+      },
+      "R-CHG": {
+        "name": "充电接口/充电仓",
+        "category": "power",
+        "def": "补能接口或复用充电模块"
+      },
+      "R-ELEC": {
+        "name": "电连接/引线",
+        "category": "power",
+        "def": "引线、触点、电极"
+      },
+      "R-MATERIAL": {
+        "name": "材料标签",
+        "category": "attribute",
+        "def": "仅作made_of的宾语（如“陶瓷”），不是组件"
+      }
+    },
+    "predicates": {
+      "contains": {
+        "name": "包含",
+        "def": "A在结构上包含B"
+      },
+      "houses": {
+        "name": "容纳/固定",
+        "def": "A容纳或固定B（含“配置”“固定内置”）"
+      },
+      "feeds_liquid_to": {
+        "name": "供液至",
+        "def": "液体由A流向B；条件写在condition（如按压时、阀开时）"
+      },
+      "gates_liquid": {
+        "name": "控制液路连通",
+        "def": "A改变某液路的连通状态"
+      },
+      "conducts_air_to": {
+        "name": "导气至",
+        "def": "气体由A流向B"
+      },
+      "vents_to": {
+        "name": "均压至",
+        "def": "A与B之间气体交换以平衡压力"
+      },
+      "couples_to": {
+        "name": "热—液耦合",
+        "def": "发热元件与导液介质的接触关系；子类写qualifier（wraps/surface_film/embedded/contact）"
+      },
+      "seals": {
+        "name": "密封",
+        "def": "A在B处形成阻液/阻气界面"
+      },
+      "actuates": {
+        "name": "驱动/启用",
+        "def": "A的动作改变B的状态"
+      },
+      "resets": {
+        "name": "复位",
+        "def": "A使B回到初始状态"
+      },
+      "controls": {
+        "name": "控制",
+        "def": "A的信号控制B"
+      },
+      "electrically_connects": {
+        "name": "电连接",
+        "def": "A与B之间导电连接"
+      },
+      "charges": {
+        "name": "充电",
+        "def": "A向B补能"
+      },
+      "corresponds_to": {
+        "name": "一一对应",
+        "def": "A与B成对工作（如油仓A对应芯A）"
+      },
+      "adjusts_output": {
+        "name": "调节输出",
+        "def": "A调节B的输出"
+      },
+      "made_of": {
+        "name": "材料为",
+        "def": "A的材料为B（B为R-MATERIAL或文本）"
+      },
+      "co_assembled": {
+        "name": "同属组件",
+        "def": "A与B属于同一组件，未说明接触关系"
+      }
+    },
+    "new_predicate_candidates": {
+      "compatible_with": {
+        "name": "有文献依据的配套/兼容关系",
+        "def": "限定型号版本的配套；不推出跨版本可用",
+        "status": "NEW_A1_REVIEW"
+      },
+      "retains": {
+        "name": "定位/保持",
+        "def": "来源明确描述的保持或定位；不推导实际强度",
+        "status": "NEW_A1_REVIEW"
+      }
+    },
+    "flows": {
+      "liquid": "液路",
+      "air": "气路",
+      "pressure_balance": "压力平衡",
+      "power": "电路",
+      "heat": "热路",
+      "information": "信息/控制"
+    },
+    "mechanical_boundary_note": "机械保持/载荷作为界面属性；不擅自修改A1六流枚举。",
+    "match_policy": "只用同一配置source_stated关系；A1词表NEW需审核，不计正式A1发布。",
+    "migration_policy": "历史观察只能生成候选实体、边和局部结构；不从平台标签反推界面或物理关系；分类规则不可升级原证据。"
+  },
+  "integrated_extensions": [
+    {
+      "historical_id": "S.02.extension",
+      "parent": "S.02",
+      "source": "D1"
+    },
+    {
+      "historical_id": "S.19.extension",
+      "parent": "S.19",
+      "source": "D1"
+    },
+    {
+      "historical_id": "S.03.extension",
+      "parent": "S.03",
+      "source": "D1"
+    },
+    {
+      "historical_id": "S.04.extension",
+      "parent": "S.04",
+      "source": "D1"
+    },
+    {
+      "historical_id": "I.05.extension",
+      "parent": "I.05",
+      "source": "D1"
+    },
+    {
+      "historical_id": "S.15.role",
+      "parent": "S.28",
+      "source": "D2"
+    },
+    {
+      "historical_id": "I.evidence_grain",
+      "parent": "I.09",
+      "source": "D2"
+    },
+    {
+      "historical_id": "M.semantic_role",
+      "parent": "M.01",
+      "source": "D2"
+    },
+    {
+      "historical_id": "R.classification_scope",
+      "parent": "R.01",
+      "source": "D2"
+    }
+  ],
+  "cross_category_protocol": {
+    "record_id": "每条研究观察独立；不能作为产品或SKU ID",
+    "product_config_sku": "身份、配置与销售单元独立；未确认时为空",
+    "source_namespace": "O/D/C来源ID必须带命名空间；原始证据保留",
+    "market_denominator": "需要市场口径+时间+地区+SKU映射+销售单位；未取得不得计算",
+    "three_levels": [
+      "L1基础拓扑",
+      "L2组合/行业平台（重叠）",
+      "L3子系统/组件/界面（重叠）"
+    ],
+    "unknown": "未知、缺证、冲突、显式否定、条件分开；非必要字段不阻断上位归类",
+    "admission": "A1审核后发布；MI04读取平台字典并提出变更；MI06只读审核后的统计映射。"
+  }
+}

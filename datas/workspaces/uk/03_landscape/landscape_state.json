@@ -1,0 +1,17 @@
+{
+  "schema": "host-stage-state/1.0",
+  "stage": "landscape",
+  "expert": "MI08",
+  "scope": {
+    "industry_id": "e-cigarette",
+    "region": "UK"
+  },
+  "as_of": "2026-12-17",
+  "outputs": {
+    "inventory": {
+      "path": "inventory.json",
+      "sha256": "097a7024728ac889fd92bb91d67ad3b0d76e3de015bf689a4c9bf7b01c9b1824"
+    }
+  },
+  "status": "candidate_unapproved"
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "feedback_id": "F-001",
+    "expert": "VIS",
+    "report_locator": "用户对共享可视化专家持续研究经典案例的要求，当前对话",
+    "problem": "只有已有组件和内部经验，缺少持续外部优秀案例学习闭环。",
+    "desired": "自动提出研究任务，保存来源、表达规律、适用边界和独立复审状态，逐轮积累。",
+    "source_kind": "user_feedback",
+    "classification": "research_learning",
+    "submitted_by": "research-host",
+    "priority": "P1",
+    "components": [],
+    "data_handling": "仅保留研究方法反馈，不保存身份或内部原始数据。"
+  },
+  {
+    "feedback_id": "F-002",
+    "expert": "VIS",
+    "report_locator": "C005 ONS Small multiple charts，Providing context；现有 small_multiples 组件",
+    "problem": "多分面共享量纲，但缺少可重复的共同参考序列。",
+    "desired": "各分面显示相同参考序列，保持原接口，明确匹配时间与测量口径。",
+    "source_kind": "external_case_study",
+    "classification": "component_gap",
+    "submitted_by": "VIS-seed-research",
+    "priority": "P1",
+    "components": [
+      "small_multiples"
+    ],
+    "data_handling": "仅公开指南的自主归纳。"
+  },
+  {
+    "feedback_id": "F-003",
+    "expert": "VIS",
+    "report_locator": "MI09 v2.6至v2.7显示反馈；共享组件迁移回执",
+    "problem": "单一图型承载复杂趋势，信息关系被固定模板限制。",
+    "desired": "持续研究更适合趋势、数量差异、机制与边界的组件组合；比较实际阅读收益。",
+    "source_kind": "historical_user_feedback",
+    "classification": "selection",
+    "submitted_by": "research-host",
+    "priority": "P1",
+    "components": [
+      "line",
+      "grouped_bar",
+      "pairs",
+      "timeline"
+    ],
+    "data_handling": "仅保存视觉表达问题，不复制原业务数据。"
+  }
+]

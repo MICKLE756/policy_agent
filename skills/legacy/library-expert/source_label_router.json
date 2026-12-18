@@ -1,0 +1,119 @@
+{
+  "schema": "library-source-router/1.1",
+  "routes": [
+    {
+      "source_type": "official_manual_or_spec",
+      "domains": [
+        "I",
+        "S",
+        "F",
+        "P",
+        "M"
+      ],
+      "adapter": "host_text_extraction",
+      "guard": "厂商声明与实测分离；版本及对象明确"
+    },
+    {
+      "source_type": "teardown_or_test",
+      "domains": [
+        "I",
+        "S",
+        "P",
+        "T",
+        "E"
+      ],
+      "adapter": "domain_host_review",
+      "guard": "只对送检配置、实际条件及组件角色负责"
+    },
+    {
+      "source_type": "product_image",
+      "domains": [
+        "I",
+        "DES"
+      ],
+      "adapter": "vision_host_required",
+      "guard": "保留图片及配置，不从图像猜内部结构；风格需设计专家审核"
+    },
+    {
+      "source_type": "coded_product_table",
+      "domains": [
+        "I",
+        "S",
+        "F",
+        "P",
+        "DES",
+        "M"
+      ],
+      "adapter": "table_projection_v1",
+      "guard": "历史二级来源，值保留原词和定位"
+    },
+    {
+      "source_type": "VOC",
+      "domains": [
+        "U",
+        "H"
+      ],
+      "adapter": "VOC_coding_host",
+      "guard": "隐私、地域和配置核查；个人自述不作为总体发生率"
+    },
+    {
+      "source_type": "sales_snapshot",
+      "domains": [
+        "V"
+      ],
+      "adapter": "seed_sales_adapter",
+      "guard": "单位、时间、渠道、购买单元与分母；不把原标签当正式SKU"
+    },
+    {
+      "source_type": "regulatory_document",
+      "domains": [
+        "R",
+        "I",
+        "S",
+        "E"
+      ],
+      "adapter": "domain_host_review",
+      "guard": "司法辖区、状态和有效日期；不从上市推导合规"
+    },
+    {
+      "source_type": "patent_or_paper",
+      "domains": [
+        "S",
+        "T",
+        "E"
+      ],
+      "adapter": "existing_A1_S1_protocol_host",
+      "guard": "实施例、作者主张、实测和推断分别标注；不把专利当作量产"
+    }
+  ],
+  "implemented": [
+    "local_asset_registry",
+    "historical_json_migration",
+    "table_projection",
+    "sales_snapshot_normalization",
+    "candidate_extraction_request_commit",
+    "scoped_query",
+    "receipts",
+    "source_version_review_queue",
+    "scoped_field_request_queue",
+    "field_task_merge",
+    "leased_dispatch",
+    "partial_delivery",
+    "local_notification_outbox",
+    "html_text_blocks",
+    "csv_rows",
+    "pdf_text_blocks_with_bbox",
+    "image_metadata_only"
+  ],
+  "not_implemented": [
+    "automated_external_acquisition",
+    "batch_vision",
+    "production_RBAC",
+    "semantic_approval",
+    "full_cross_source_identity_merge",
+    "production_scheduler",
+    "PDF_scanned_page_or_figure_semantic_review",
+    "automatic_host_model_dispatch",
+    "external_push_notifications"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "proposal_id": "VIS-CHG-001",
+  "title": "小多图共同参考序列",
+  "author": "VIS-seed-research",
+  "change": "增加可选 data.reference；重复相同参考值、共享尺度；拒绝长度错误/空口径/同名序列。",
+  "compatibility": "旧60类示例与MI09冻结迁移回归通过；旧数据无需增加字段。",
+  "rollback": "保留1.0渲染器和已冻结报告；关闭可选reference即可不启用新增能力。",
+  "version": "1.1.0-candidate",
+  "reader_evaluation": "待AU或独立读者比较有/无基准线，检查正确理解与读取时间；不将程序测试当成用户收益实证。",
+  "case_ids": [
+    "C005"
+  ],
+  "feedback_ids": [
+    "F-002"
+  ],
+  "files": {
+    "scripts/render.py": "e0ce5bc7fd14bfffbb9a6a4a3b5c25a269f776bfd41016938e5258e918f49c01",
+    "references/component_registry.json": "094458e45e7078732ae8384cd43c0556d16bdfa72c821cf989151e102ed1e70e",
+    "evals/learning_regression.json": "4c1f874b0b632c23b2d73f163262312f0b993cf2bbf726cc376c86966b4d4a57",
+    "evals/casebook_browser_checks.json": "b93ec3e7caf29271e095a608ddd576a89776ffa0ebba9ca9c7bacde843eb12a4"
+  },
+  "test_receipt": "evals/learning_regression.json + evals/casebook_browser_checks.json"
+}

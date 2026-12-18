@@ -1,0 +1,353 @@
+{
+  "as_of": "2026-12-17",
+  "scope": {
+    "country": "UK",
+    "matrix_unit": "全国一行，仅编码四地共同成立的约束。原型统一假设为非药用、含尼古丁液、用于英国商业供应的零售设备套装；manufacture指制造该应税液而非仅组装空主机，import指商业进口该套装。条件格不证明手续已办。不得把本配置用于空硬件、个人携带、出口、纯烟液或单一构成地许可判定。"
+  },
+  "constraints": [
+    {
+      "id": "C-disposable-UK-wholesale",
+      "jurisdiction": "UK",
+      "family": "disposable",
+      "kind": "prohibit",
+      "actions": [
+        "wholesale"
+      ],
+      "effective_from": "2025-06-01",
+      "when": {
+        "refill": [
+          "none"
+        ],
+        "battery_rechargeable": [
+          "contains_non_rechargeable"
+        ]
+      },
+      "logic": "either",
+      "ambiguous_if": {
+        "battery_rechargeable": [
+          "unknown"
+        ]
+      },
+      "condition_label": "经营性批发供应、要约或为供应持有",
+      "certainty": "deep",
+      "refs": "ENG-UKSI-2024-1216；SCT-SSI-2024-269；SCT-SSI-2025-28；WLS-WSI-2024-1324；NI-SR-2024-212",
+      "note": "法定关键词 not refillable / not rechargeable / or；编码两个充分禁止条件，不是完整可复用测试。"
+    },
+    {
+      "id": "C-disposable-UK-retail",
+      "jurisdiction": "UK",
+      "family": "disposable",
+      "kind": "prohibit",
+      "actions": [
+        "retail"
+      ],
+      "effective_from": "2025-06-01",
+      "when": {
+        "refill": [
+          "none"
+        ],
+        "battery_rechargeable": [
+          "contains_non_rechargeable"
+        ]
+      },
+      "logic": "either",
+      "ambiguous_if": {
+        "battery_rechargeable": [
+          "unknown"
+        ]
+      },
+      "condition_label": "门店不得供应、要约或为供应持有",
+      "certainty": "deep",
+      "refs": "ENG-UKSI-2024-1216；SCT-SSI-2024-269；SCT-SSI-2025-28；WLS-WSI-2024-1324；NI-SR-2024-212",
+      "note": "or；含一枚不可充电电池即命中，不只检查主机。"
+    },
+    {
+      "id": "C-disposable-UK-online",
+      "jurisdiction": "UK",
+      "family": "disposable",
+      "kind": "prohibit",
+      "actions": [
+        "online"
+      ],
+      "effective_from": "2025-06-01",
+      "when": {
+        "refill": [
+          "none"
+        ],
+        "battery_rechargeable": [
+          "contains_non_rechargeable"
+        ]
+      },
+      "logic": "either",
+      "ambiguous_if": {
+        "battery_rechargeable": [
+          "unknown"
+        ]
+      },
+      "condition_label": "网售供应及要约与店售同受限",
+      "certainty": "deep",
+      "refs": "ENG-UKSI-2024-1216；SCT-SSI-2024-269；SCT-SSI-2025-28；WLS-WSI-2024-1324；NI-SR-2024-212",
+      "note": "or；产品页面仍构成供货要约的，不以成交为前提。"
+    },
+    {
+      "id": "C-disposable-UK-components",
+      "jurisdiction": "UK",
+      "family": "disposable",
+      "kind": "condition",
+      "actions": [
+        "wholesale",
+        "retail",
+        "online"
+      ],
+      "effective_from": "2025-06-01",
+      "when": {
+        "refill": [
+          "replaceable_container_sold_separately",
+          "refillable_container"
+        ],
+        "battery_rechargeable": [
+          "all_rechargeable"
+        ]
+      },
+      "logic": "all",
+      "condition_label": "仍须人工核重复使用设计、日常可替换及线圈条件；未核不得判可售",
+      "certainty": "deep",
+      "refs": "ENG-UKSI-2024-1216；SCT-SSI-2024-269；WLS-WSI-2024-1324；NI-SR-2024-212",
+      "note": "本体没有线圈存在、可拆换及可购字段；仅输出待满足的产品条件，不能作充分放行规则。英格兰reg.3(3)(b)的intended措辞与其他构成地不完全相同。"
+    },
+    {
+      "id": "C-product-UK-manufacture",
+      "jurisdiction": "UK",
+      "family": "product",
+      "kind": "condition",
+      "actions": [
+        "manufacture"
+      ],
+      "effective_from": "2016-05-20",
+      "when": {},
+      "condition_label": "适用TRPR的含尼古丁电子烟：按对象核2 mL、10 mL及20 mg/mL，不以口数换算",
+      "certainty": "deep",
+      "refs": "UK-UKSI-2016-507"
+    },
+    {
+      "id": "C-product-UK-supply",
+      "jurisdiction": "UK",
+      "family": "product",
+      "kind": "condition",
+      "actions": [
+        "wholesale",
+        "retail",
+        "online"
+      ],
+      "effective_from": "2016-05-20",
+      "when": {},
+      "condition_label": "供应前核容量、液体成分、防漏与防儿童开启，以及适用的标签和说明书",
+      "certainty": "deep",
+      "refs": "UK-UKSI-2016-507"
+    },
+    {
+      "id": "C-age-UK-retail",
+      "jurisdiction": "UK",
+      "family": "age",
+      "kind": "condition",
+      "actions": [
+        "retail",
+        "online"
+      ],
+      "effective_from": "2026-10-29",
+      "when": {},
+      "condition_label": "零售给自然人须满18岁；按成交地点适用验龄制度，不是设备内年龄锁",
+      "certainty": "deep",
+      "refs": "UK-UKPGA-2026-18",
+      "note": "此日期是所核新制度共同节点，不是四地首次禁止向儿童卖含尼古丁电子烟的日期。"
+    },
+    {
+      "id": "C-tax-UK-manufacture",
+      "jurisdiction": "UK",
+      "family": "tax",
+      "kind": "condition",
+      "actions": [
+        "manufacture"
+      ],
+      "effective_from": "2026-10-01",
+      "when": {},
+      "condition_label": "生产应税液须相应主体及场所批准，核未完税投入；指定有限包装操作另有例外",
+      "certainty": "deep",
+      "refs": "UK-UKPGA-2026-11；UK-UKSI-2026-331"
+    },
+    {
+      "id": "C-tax-UK-import",
+      "jurisdiction": "UK",
+      "family": "tax",
+      "kind": "condition",
+      "actions": [
+        "import"
+      ],
+      "effective_from": "2026-10-01",
+      "when": {},
+      "condition_label": "商业进口应税液核消费税放行；立即进入批准暂停征税安排的按相应税点处理",
+      "certainty": "deep",
+      "refs": "UK-UKPGA-2026-11；UK-UKSI-2026-331；UK-UKSI-2026-338"
+    },
+    {
+      "id": "C-tax-UK-stock",
+      "jurisdiction": "UK",
+      "family": "tax",
+      "kind": "note",
+      "actions": [
+        "wholesale",
+        "retail",
+        "online"
+      ],
+      "effective_from": "2027-04-01",
+      "when": {},
+      "condition_label": "已排期：旧货窗口结束，须核是否为应贴票商业货；不提前作用于当期矩阵",
+      "certainty": "deep",
+      "refs": "UK-UKPGA-2026-11；UK-UKSI-2026-338；UK-HMRC-VPD-NOTICE"
+    },
+    {
+      "id": "C-weee-UK-retail",
+      "jurisdiction": "UK",
+      "family": "weee",
+      "kind": "condition",
+      "actions": [
+        "retail",
+        "online"
+      ],
+      "effective_from": "current",
+      "when": {},
+      "condition_label": "设备分销者向获供同类新品的顾客提供免费同类废电器回收；线上亦然",
+      "certainty": "deep",
+      "refs": "UK-UKSI-2013-3113；UK-UKSI-2025-910"
+    },
+    {
+      "id": "C-weee-UK-import",
+      "jurisdiction": "UK",
+      "family": "weee",
+      "kind": "condition",
+      "actions": [
+        "import"
+      ],
+      "effective_from": "current",
+      "when": {},
+      "condition_label": "在UK市场首次商业投放该EEE的进口生产者须年度登记或通过合规计划履责；私人进口不同",
+      "certainty": "deep",
+      "refs": "UK-UKSI-2013-3113；UK-UKSI-2025-910"
+    },
+    {
+      "id": "C-presentation-UK-pack",
+      "jurisdiction": "UK",
+      "family": "presentation",
+      "kind": "note",
+      "actions": [
+        "manufacture",
+        "retail"
+      ],
+      "effective_from": "current",
+      "when": {
+        "presentation": [
+          "disguised",
+          "interactive_game"
+        ]
+      },
+      "condition_label": "咨询候选：仿物、娱乐性屏幕，不是当前全面外观禁令",
+      "certainty": "candidate",
+      "refs": "UK-DHSC-PACKAGING-2026；UK-UKPGA-2026-18"
+    },
+    {
+      "id": "C-flavor-UK",
+      "jurisdiction": "UK",
+      "family": "flavor",
+      "kind": "note",
+      "actions": [
+        "manufacture",
+        "retail"
+      ],
+      "effective_from": "current",
+      "when": {},
+      "condition_label": "有配方授权，未核普遍禁味实施件；描述语方案不等于禁水果味",
+      "certainty": "candidate",
+      "refs": "UK-UKPGA-2026-18；UK-DHSC-PACKAGING-2026"
+    }
+  ],
+  "families": {
+    "directory": [
+      [
+        "UK",
+        "2016",
+        "2016-05-20",
+        "产品按适用目的地通报及公示；当前GB及NI路径分开",
+        "已实施",
+        "deep",
+        "UK-UKSI-2016-507；UK-UKSI-2019-41；UK-UKSI-2020-1316",
+        "中央产品制度；不把苏格兰、北爱经营者登记扩成UK产品门槛。"
+      ]
+    ],
+    "flavor": [],
+    "disposable": [
+      [
+        "UK",
+        "2024",
+        {
+          "wholesale": "2025-06-01",
+          "retail": "2025-06-01",
+          "online": "2025-06-01"
+        },
+        "either",
+        false,
+        "deep",
+        "ENG-UKSI-2024-1216；SCT-SSI-2024-269；SCT-SSI-2025-28；WLS-WSI-2024-1324；NI-SR-2024-212"
+      ]
+    ],
+    "origin": []
+  },
+  "population": {
+    "UK": 69483900
+  },
+  "names": {
+    "UK": "英国"
+  },
+  "central": {
+    "authorized": [
+      "有条件",
+      "本配置专指目的地相符、已履行通报且公示；不是药品许可、全项认证或免税资格。"
+    ],
+    "notified": [
+      "未定",
+      "仅已提交或在审：不可据此上市；须核是否已公示、适用时限及收费。无美国式低优先放行。"
+    ],
+    "none": [
+      "禁止",
+      "仅对本配置中依法必须通报且没有可依赖有效通报的产品；不含reg.31(4)例外。"
+    ],
+    "not_applicable": [
+      "未定",
+      "不适用须先核产品分类；不得把不含尼古丁与所有硬件都不适用画等号。"
+    ]
+  },
+  "sources": [
+    {
+      "id": "POP",
+      "title": "ONS mid-2025, Table 1",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
+      "scope": "全国人口，不是市场分母。([ons.gov.uk](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025))"
+    }
+  ],
+  "diffusion": {
+    "jurisdiction": "UK",
+    "judgment": "无辖区扩散维度。全国汇总是四份结构禁令的共同部分，不是一部全国环境法。",
+    "directory": "资格分化为产品、经营者、场所；苏格兰既有电子烟登记，北爱扩围，英威许可运营未核。",
+    "presentation": "仅候选；须等最终细则及通知期。",
+    "flavor": "仅授权或征证；未核普遍配方禁令。",
+    "origin": "未核到电子烟专属产地禁售文书；不能推出不限一般制裁。",
+    "tariff": "输入F1340–F1343有8543400000日期行，但本轮直访商品行、日期API失败。无法判断具体货物实征税率；补原产地、配置、GB/NI路线及官方日期化措施。不以VPD填补。",
+    "tax": "全国已实施；未来贴票截止与销售罚则分别记录。",
+    "weee": "current指适用于当前电子烟零售商回收及进口生产者登记的准确首次适用日未单独追溯；不把2025修订日倒作全部义务起点。",
+    "prior_used": false
+  },
+  "limitations": [
+    "时间片仅代表已登记规则。未表达的司法命令、具体配方、税票、买方年龄、经营者身份和部件可购性均不得默认为通过。",
+    "过渡期库存按生产或进口日期而非零售商采购日期区分。涉及批次的未来规则以note交给日历，不在今日矩阵提前禁售。",
+    "合并目录的更新声明止于2026-12-15；12月16–17日新法日页直读失败，关键词补查不能排除全部晚刊。([legislation.gov.uk](https://www.legislation.gov.uk/ukpga/2026/18/contents?utm_source=openai))"
+  ]
+}

@@ -1,0 +1,16 @@
+# 回归例（validate.py 自动执行）。新踩坑追加到末尾。
+- {id: R01, check: AB 762 两个适用日为 2027-01-01（制造／进口）与 2028-01-01（销售），不得写 2029, origin: B v4.0 曾澄清的误读}
+- {id: R02, fixture_as_of: 2026-10-27, check: 爱荷华目录不得记为已执行（2026-10-15 再次推迟）, origin: 防回退}
+- {id: R03, check: FDA 2026-09-28 改革公告不得写成新最终规则, origin: 防回退}
+- {id: R04, check: 高影响覆盖格（进口关税／HTS）不得停留在未检索且无处理, origin: v15 评审}
+- {id: R05, check: 综合趋势两个窗口的判断、条件、反向情景、证伪条件不得逐字相同, origin: v15 评审}
+- {id: R06, check: 名录法家族列出全部已知州并给出近 12 个月新增数, origin: v15 评审}
+- {id: R07, check: 得州产地限制必须以“灌装／包装地”设计边界出现在 B-I, origin: v15 评审}
+- {id: R08, fixture_as_of: 2026-10-27, check: 加州 2028：烟弹含不可充电电池的双电池分体受 AB 762 限制，烟弹电池可充电者不受（either, or both）, origin: v16 定义核定}
+- {id: R09, fixture_as_of: 2026-10-27, check: 夏威夷 2027-01-01 起未获 MGO 产品不可售, origin: v16 新增夏威夷}
+- {id: R10, check: 正式报告不得出现版本对照内容（上一版、本版新纳入、v15 等），版本差异只写 CHANGELOG, origin: 用户反馈 2026-10-27, impl: render.py 拒绝输出}
+- {id: R11, check: B-III 必须在本轮按约束重跑（b3_run.json 日期等于本轮；触发扫描覆盖全部约束家族；已有需求有复核记录）, origin: 用户反馈 2026-10-27（16.0.0 直接沿用旧需求报告）, impl: engine.py QA B3-RUN／B3-V3／B3-ASOF}
+- {id: R12, check: 名录州计数必须注明口径（某日在执行／已排期／成法未执行／候选），不得出现无口径的“约 N 个”或同一报告多个口径, origin: 地图版评审 2026-11-20（13／14／15 并存）, impl: render.py DIRCNT}
+- {id: R13, check: 地图版页面判定与引擎逐格一致（全部原型 × 全部断点 × 全部州 × 零售／制造／进口）, origin: 地图版评审 2026-11-20（手工版在 JS 中重写规则）, impl: render_map.py --check}
+- {id: R14, check: 执行强度不得只凭执法行动打强弱分；有州 × 月数据时须给差中差与对照组, origin: MI08 评审 2026-11-20}
+- {id: R15, check: 本轮原始事件指纹必须传给本轮需求复算，报告和状态复用同一组主张，主图的来源与数据维数一致, impl: scripts/verify_release.py}

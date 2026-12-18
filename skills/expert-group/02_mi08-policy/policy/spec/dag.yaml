@@ -1,0 +1,21 @@
+# 执行图：stage 越小越先；同 stage 可并行；single_writer 表示唯一写者。status: built / partial / planned
+nodes:
+  L0-L6:  {stage: 1, skill: mi08-0-landscape, desc: 国家目录、覆盖矩阵、工具家族、深研队列（排序加市场暴露与节点临近）, status: built}
+  A1-A4:  {stage: 2, skill: mi08-a-policy-world, deps: [L0-L6], parallel: 逐法并行, desc: 取证、拆条款／事件／主张、核验, status: built}
+  A4c:    {stage: 3, skill: mi08-a-policy-world, deps: [A1-A4], single_writer: true, desc: 条款 → 本体属性 → 约束记录（constraints.json）, status: built}
+  A5-A7:  {stage: 3, skill: mi08-a-policy-world, deps: [A1-A4], parallel: 逐法并行, desc: 方向、六状态、执行画像, status: built}
+  A5b:    {stage: 4, skill: mi08-a-policy-world, deps: [A5-A7], parallel: 逐法并行, desc: 逐法两窗口研判, status: built}
+  A5e:    {stage: 4, skill: mi08-a-policy-world, deps: [L0-L6, A4c], desc: 工具家族扩散研判, status: built}
+  T1:     {stage: 5, skill: mi08-policy-expert, deps: [A4c], desc: 可售矩阵（代码）, status: built}
+  T2:     {stage: 5, skill: mi08-policy-expert, deps: [A4c, A5-A7], desc: 节点日历与变化日志（代码）, status: built}
+  T3:     {stage: 5, skill: mi08-policy-expert, deps: [A5e], desc: 扩散表（代码）, status: built}
+  X1:     {stage: 6, skill: mi08-policy-expert, deps: [T1], agent_fallback: 无 MI04 指标层时只输出受禁人口占比, desc: 暴露度（读 MI04 结构层，L4）, status: built}
+  A5c-A5d: {stage: 6, skill: mi08-a-policy-world, deps: [A5b, T3], single_writer: true, desc: 跨法关系与综合趋势（outlook-v3）, status: built}
+  B-I:    {stage: 7, skill: mi08-b-product-implications, deps: [T1, A4c], desc: 合规设计空间, status: built}
+  B-II:   {stage: 7, skill: mi08-b-product-implications, deps: [T1, X1], desc: 市场结构变化, status: built}
+  B3a:    {stage: 7, skill: mi08-b-product-implications, deps: [A4c, T1], desc: 触发扫描：每个约束家族 → 受影响任务阶段 → 去向, status: built}
+  B-III:  {stage: 8, skill: mi08-b-product-implications, deps: [B3a, A5b, A5c-A5d], parallel: 按触发并行, desc: 消费者需求 N0—N5（用户原声全集统计＋原话＋竞争解释），已有需求逐条复核, status: built}
+  B3c:    {stage: 8, skill: mi08-b-product-implications, deps: [B3a, B-I], desc: 政策—体验矛盾（技术／物理／经营／法律边界）, status: built}
+  B-rank: {stage: 9, skill: mi08-b-product-implications, deps: [B-I, B-II, B-III, B3c], single_writer: true, desc: 三类同表排序, status: built}
+  QA:     {stage: 10, skill: mi08-policy-expert, deps: [B-rank], desc: 结构、追溯、outlook-v3、覆盖升级、B-III 2.2＋v3、回归例, status: built}
+  R:      {stage: 11, skill: mi08-policy-expert, deps: [QA], desc: 报告渲染（拒绝版本对照用语）与入库, status: built}
