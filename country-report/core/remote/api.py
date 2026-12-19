@@ -72,6 +72,14 @@ class Api:
         self.base = (os.environ.get("OPENAI_BASE_URL") or "https://api.openai.com/v1").rstrip("/")
         self.model = os.environ.get("OPENAI_MODEL") or "gpt-6.1-terra"
 
+        self.report_backend = os.environ.get("COUNTRY_REPORT_BACKEND", "container").strip().lower()
+        if self.report_backend not in ("direct", "container"):
+            raise SystemExit("COUNTRY_REPORT_BACKEND 仅支持 direct 或 container")
+        self.container_runner = None
+        if self.report_backend == "container":
+            from .container_runner import ContainerRunner
+            self.container_runner = ContainerRunner(self)
+
     def _redact(self, text: str) -> str:
         """抹掉错误信息里可能回显的 API key，并截断到 800 字符。
 

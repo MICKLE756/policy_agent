@@ -17,7 +17,6 @@ WS_ROOT = ROOT.parent / "datas" / "workspaces"
 
 SKILL_NAME = "draft-country-vaping-policy"
 SKILL_DIR = ROOT.parent / "skills" / "country-report" / SKILL_NAME
-CHECK_SCRIPT = SKILL_DIR / "scripts" / "check_report.py"
 ZIP_PATH = ROOT / "dist" / f"{SKILL_NAME}.zip"
 
 STATE_PATH = ROOT / "state.json"

@@ -6,6 +6,7 @@
 
 from __future__ import annotations
 
+import json
 import logging
 import time
 
@@ -14,23 +15,13 @@ from ..config import TERMINAL
 
 logger = logging.getLogger(__name__)
 
-CONTINUE_TEXT = (
-    "从上次停下的地方继续。产物只写 /mnt/data 里已有的 facts.*.json、"
-    "报告 HTML 与 facts.json，沿用原文件名就地覆盖。"
-)
-
-
-def start_response(api: Api, container_id: str, text: str, previous: str | None = None,
+def start_response(api: Api, container_id: str, text: str,
                    allow_search: bool = False) -> dict:
     """提交一次 responses 调用，返回初始响应对象。
 
     默认要求 ``background: true``（长任务必须后台跑）。若该模型/接口不支持，
     接口会回 400 并提到 background，此时去掉该字段重试一次。
 
-    :param allow_search: 是否挂 ``web_search``。实测该工具走 API 侧检索，
-        与容器网络无关（容器本身不能出网）。**只在外部取证阶段开启**：
-        模型在成稿阶段若能随手搜索，会把区域口径当成全球口径（实测 BAT
-        文件上 6/12 个字段因此出错），所以默认关闭。
     """
     tools: list[dict] = [{
         "type": "shell",
@@ -45,8 +36,7 @@ def start_response(api: Api, container_id: str, text: str, previous: str | None 
         "tools": tools,
         "input": text,
     }
-    if previous:
-        payload["previous_response_id"] = previous
+    payload["tool_choice"] = "required"
     try:
         return retry_network(lambda: api.request("POST", "/responses", payload, timeout=180),
                              label="发起响应")
@@ -115,7 +105,7 @@ def output_text(body: dict) -> str:
 
 
 def search_only(api: Api, text: str, background: bool = True) -> dict:
-    """容器外的检索。只挂 web_search，不挂容器，读不了 PDF 字节。
+    """主持阶段联网检索。PDF 正文由下载阶段另行提取。
 
     :param background: 默认 True（后台排队 + 轮询）。主持步骤（K0 交底稿、版图）
         传 False：同步提交、长超时等完成，避开后台队列长时间 `queued` 不调度。
@@ -147,29 +137,11 @@ def search_only(api: Api, text: str, background: bool = True) -> dict:
     return poll_response(api, response_id)
 
 
-def analyze(api: Api, container_id: str, text: str, allow_search: bool = False) -> dict:
-    """发起一次分析并等到完成。
-
-    若第一轮没到 ``completed``（模型超时或主动停），用 ``previous_response_id``
-    在同一容器里续跑一次——容器里的中间产物还在，能接着做完。
-    """
-    started = start_response(api, container_id, text, allow_search=allow_search)
-    response_id = str(started.get("id") or "")
-    if not response_id:
-        raise ApiError(0, "响应里没有 response id")
-    logger.info("response_id：%s", response_id)
-
-    body = poll_response(api, response_id)
-    if body.get("status") == "completed":
-        return body
-
-    logger.warning("这一轮未完成，用同一容器续跑一次。")
-    started = start_response(
-        api, container_id,
-        CONTINUE_TEXT,
-        previous=response_id,
-        allow_search=allow_search,
-    )
-    follow_id = str(started.get("id") or "")
-    logger.info("response_id：%s", follow_id)
-    return poll_response(api, follow_id)
+def research_text(api, stage, prompt):
+    """Host research can search. Evidence-only tasks never enable this tool."""
+    if getattr(api, "report_backend", "direct") == "container":
+        result = api.container_runner.execute(
+            "host/" + stage, "读取输入文件中的 prompt 字段，按其中的专家协议和输出契约进行联网研究。",
+            json.dumps({"prompt": prompt}, ensure_ascii=False), allow_search=True)
+        return json.dumps(result, ensure_ascii=False)
+    return output_text(search_only(api, prompt, background=False))

@@ -1,10 +1,10 @@
 """步6 MI08-A 逐法证据与政策趋势（主持层模型阶段，本机联网）。
 
-读工作区的版图 inventory.json、A1 合约与（如有）facts/ 取证，产引擎格式
+读工作区的版图 inventory.json、A1 合约与 05_facts 中的事实，产引擎格式
 snapshot/constraints/archetypes/forecasts/law_families/law_dossiers。
 
 用法：python country-report/drivers/mi08a.py
-      python country-report/drivers/mi08a.py UK
+      python country-report/drivers/mi08a.py ZX
 """
 
 from __future__ import annotations

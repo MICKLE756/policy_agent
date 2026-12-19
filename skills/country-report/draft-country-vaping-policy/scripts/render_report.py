@@ -93,8 +93,8 @@ def bar_chart(spec, facts, metrics, sources):
             + '</tbody></table></details></figure>')
 
 
-def assemble(folder):
-    ledger, facts, claims, metrics = run(folder, "review")
+def assemble(folder, selected=None, prepared=None):
+    ledger, facts, claims, metrics = prepared or run(folder, "review")
     sources = {s["source_id"]: s for s in ledger.values()}
     profile = read_json(folder / "country_profile.json")
     header = dict(profile["header"], AS_OF=profile["as_of"], COUNTRY_LABEL=profile["country"],
@@ -105,6 +105,8 @@ def assemble(folder):
 
     def section(match):
         sid, body = match[1], match[0]
+        if selected is not None and sid not in selected:
+            return ""
         chapter = read_json(folder / "chapters" / f"{sid}.json")
 
         if profile.get("workflow") == "staged":
@@ -204,8 +206,11 @@ def assemble(folder):
         return body
 
     html = re.sub(r'<section class="report-section" id="([^"]+)">.*?</section>', section, template, flags=re.S)
-    assigned = {(sid, cid) for cid, claim in claims.items() for sid in claim["chapters"]}
+    assigned = {(sid, cid) for cid, claim in claims.items() for sid in claim["chapters"]
+                if selected is None or sid in selected}
     require(used == assigned, f"未呈现的章节结论 {sorted(assigned - used)}")
+    if selected is not None:
+        return "\n".join(re.findall(r'<section class="report-section".*?</section>', html, re.S))
     return html
 
 

@@ -1,4 +1,4 @@
-"""三条命令的公共入口。"""
+"""全链与分步命令的公共入口。"""
 
 from __future__ import annotations
 

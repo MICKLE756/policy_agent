@@ -36,8 +36,7 @@ def build_multipart(name: str, payload: bytes) -> tuple[bytes, str]:
 def upload_texts(api: Api, container_id: str, items: list[tuple[str, str]]) -> list[str]:
     """把若干段文本上传到容器，返回容器内路径。
 
-    流水线用这个：一批原文切成带前缀的文件名（``b01-PMI-announcement.txt``），
-    方便在容器里按批次识别。
+    每项任务使用独立文件名，返回服务端实际路径。
     """
     paths: list[str] = []
     for name, text in items:
@@ -58,6 +57,7 @@ def upload_texts(api: Api, container_id: str, items: list[tuple[str, str]]) -> l
 def list_files(api: Api, container_id: str) -> list[dict]:
     """分页列出容器内全部文件（只拿元数据，不下载内容）。"""
     files: list[dict] = []
+    seen = set()
     after = ""
     while True:
         query = f"/containers/{container_id}/files?limit=100"
@@ -66,11 +66,12 @@ def list_files(api: Api, container_id: str) -> list[dict]:
         page = retry_network(lambda: api.request("GET", query), label="列举文件")
         batch = page.get("data") or []
         files.extend(batch)
-        if not page.get("has_more") or not batch:
+        if not page.get("has_more"):
             break
-        after = str(page.get("last_id") or batch[-1].get("id") or "")
-        if not after:
-            break
+        after = str(page.get("last_id") or (batch and batch[-1].get("id")) or "")
+        if not after or after in seen:
+            raise ValueError("容器文件分页游标缺失或重复")
+        seen.add(after)
     return files
 
 

@@ -7,7 +7,7 @@ import logging
 from pathlib import Path
 
 from ..config import RAW_ROOT, intake_dir
-from .addresses import load_addresses, norm_url
+from .addresses import load_addresses
 from .fetch import http_get, write_document
 
 logger = logging.getLogger(__name__)
@@ -27,28 +27,11 @@ def _existing_hash(folder: Path, url: str) -> str | None:
     return str(meta.get("sha256") or "")
 
 
-def _url_index(root: Path) -> dict[str, str]:
-    """全目录归一化 URL → 已抽出正文的目录名（P27：同 URL 不同代号不重复下载）。"""
-    index: dict[str, str] = {}
-    for manifest in sorted(root.glob("*/manifest.json")):
-        text = manifest.parent / "extracted.txt"
-        if not text.is_file():
-            continue
-        try:
-            meta = json.loads(manifest.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
-            continue
-        url = str(meta.get("url") or "")
-        if url and meta.get("read_status") == "extracted":
-            index.setdefault(norm_url(url), manifest.parent.name)
-    return index
-
-
 def _write_ledger(country: str, as_of: str, listing: dict, gaps: list[dict]) -> Path:
     """下载后预生成来源底账 ``04_intake/ledger_sources.json``。
 
     S 编号按地址清单顺序稳定分配，成稿阶段的引文编号与 URL 只能照抄它——
-    容器不能联网，模型自己编号会幻觉。status 记 downloaded/gap，gap 条目
+    status 记 downloaded/gap，gap 条目
     在报告底账里标注「未能取得正文」。not_searched 原样带入，供研究边界。
     """
     gap_ids = {str(gap["source_id"]) for gap in gaps}
@@ -89,7 +72,13 @@ def download_sources(country: str, as_of: str) -> dict:
     root.mkdir(parents=True, exist_ok=True)
     saved = skipped = 0
     gaps = []
-    url_index = _url_index(root)
+    if listing.get("country", country) != country or listing.get("as_of", as_of) != as_of:
+        raise SystemExit("地址清单国家或截止日不匹配，请重新投影地址")
+    ids = [str(row["source_id"]) for row in listing["sources"]]
+    if len(set(k.casefold() for k in ids)) != len(ids) or any(
+            not k or Path(k).name != k or k in (".", "..") or (root / k).resolve().parent != root.resolve()
+            for k in ids):
+        raise SystemExit("地址清单含重复或无效来源编号")
     for item in listing.get("sources") or []:
         source_id = str(item["source_id"])
         url = str(item["url"])
@@ -97,11 +86,6 @@ def download_sources(country: str, as_of: str) -> dict:
         if _existing_hash(folder, url):
             skipped += 1
             logger.info("已有且跳过 %s", source_id)
-            continue
-        origin = url_index.get(norm_url(url))
-        if origin and origin != source_id:
-            skipped += 1
-            logger.info("同 URL 已有正文（%s），跳过 %s", origin, source_id)
             continue
         data = http_get(url)
         if not data:
@@ -116,11 +100,14 @@ def download_sources(country: str, as_of: str) -> dict:
             gaps.append({"source_id": source_id, "url": url, "reason": "正文无法抽出"})
             continue
         saved += 1
-        url_index.setdefault(norm_url(url), source_id)
     gap_path = intake_dir(country) / "download_gaps.json"
     gap_path.parent.mkdir(parents=True, exist_ok=True)
     gap_path.write_text(json.dumps(gaps, ensure_ascii=False, indent=2), encoding="utf-8")
-    _write_ledger(country, as_of, listing, gaps)
+    ledger = _write_ledger(country, as_of, listing, gaps)
+    # Only the current listing belongs to this download, even on a same-day rerun.
+    pending = root / "ledger_sources.json.tmp"
+    pending.write_bytes(ledger.read_bytes())
+    pending.replace(root / "ledger_sources.json")
     logger.info("新下载 %s，跳过 %s，缺口 %s", saved, skipped, len(gaps))
     if saved == 0 and skipped == 0:
         raise SystemExit(f"没有可用原文：{root}")

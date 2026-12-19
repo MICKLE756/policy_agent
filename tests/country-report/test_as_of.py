@@ -21,22 +21,22 @@ _TODAY = dt.date.today().isoformat()
 
 def test_missing_falls_back_to_today(monkeypatch):
     monkeypatch.setattr(sources, "profile_value", lambda country, key: None)
-    assert sources.default_as_of("UK") == _TODAY
+    assert sources.default_as_of("ZX") == _TODAY
 
 
 def test_explicit_past_date_passes(monkeypatch):
-    monkeypatch.setattr(sources, "profile_value", lambda country, key: "2026-12-16")
-    assert sources.default_as_of("UK") == "2026-12-16"
+    monkeypatch.setattr(sources, "profile_value", lambda country, key: "2000-01-01")
+    assert sources.default_as_of("ZX") == "2000-01-01"
 
 
 def test_future_date_hard_fails(monkeypatch):
     future = (dt.date.today() + dt.timedelta(days=1)).isoformat()
     monkeypatch.setattr(sources, "profile_value", lambda country, key: future)
     with pytest.raises(SystemExit, match="未来日期"):
-        sources.default_as_of("UK")
+        sources.default_as_of("ZX")
 
 
 def test_bad_format_hard_fails(monkeypatch):
     monkeypatch.setattr(sources, "profile_value", lambda country, key: "2026/12/16")
     with pytest.raises(SystemExit, match="ISO 日期"):
-        sources.default_as_of("UK")
+        sources.default_as_of("ZX")

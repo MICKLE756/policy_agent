@@ -1,235 +1,214 @@
-# policy 开发契约（代码接口与实现口径）
+# 国家报告开发契约
 
-> 本文件是 `method.md`（白话方法文档）的代码层附件：接口签名、阶段注册表、机检阈值、路径字符串与历史迁移对照。**改代码以本文件与代码 docstring 为准；改方法口径先改 method.md 再同步这里。** 2026-12-17 自 method.md 拆出（用户拍板 B 方案：方法文档白话化，代码细节另立）。
+本文描述仓库中的 Python 生产入口。研究方法见 [method.md](method.md)，独立使用报告技能时的文件示例见 [workflow.md](skills/country-report/draft-country-vaping-policy/references/workflow.md)。所有命令从仓库根目录执行，代码示例中的 ZX 为虚构国家。
 
-## 1. 主持层接口
+## 入口与依赖
 
-代码在 `country-report/core/flow/host.py`（单一入口，不分散到各阶段）。
+使用 Python 3.10 或更高版本，执行 `python -m pip install -r requirements.txt`。下载器依赖 requests，PDF 提取依赖 pypdf，HTML 解析依赖 beautifulsoup4。PyYAML 用于专家脚本，pytest 用于测试。curl_cffi 是下载失败时的可选回退依赖。
 
-```text
-host.run_stage(country, stage, as_of, api, repair=None) -> {信封键: 产物路径}
-host.run_engine(country, as_of) -> run.json 路径
-```
+[cli.prepare](country-report/cli.py) 将国家代码转为大写，默认 US，校验字母和截止日期后加载环境并配置日志。包括本地引擎在内的驱动入口都会调用 prepare。帮助命令提前返回，无须密钥。配置和目录以 [core/config.py](country-report/core/config.py) 为准。
 
-- 阶段注册表 `host.STAGES`：每阶段声明 `expert`（A1/MI08）、`skill`（技能包路径）、`dir`（阶段目录）、`refs`/`extra_refs`（喂给模型的协议）、`inputs`（工作区相对路径；K0 提要是 `01_k0/core_brief.json`，不在工作区根，P29）、`outputs`（信封键→文件名）、`post`（落盘后回填脚本）、`validators`（校验门禁）、`state`（登记的状态文件）、`brief`/`contract`（阶段提示与输出契约）。
-- **模型阶段**（a1、landscape、policy-world、product-implications）：喂技能规则 → `search_only` 联网 → 解析 JSON 信封 → `_write_outputs` 落盘 → `_run_scripts` 先 post 后 validators → `group_entry.receipt`/`register_state` 登记。产物不过校验即失败，不进下一阶段。
-- **脚本阶段**（`run_engine`，第 8 步）：不调模型。集齐第 6、7 步五份 JSON＋snapshot＋版图＋需求包进 `08_engine/mi08_run/`，版图英键经 `inventory_zh()` 投影，依次跑 `engine.py` → `render.py`。
-- `repair` 参数：校验判出缺陷后的定向重跑，只修缺陷、保持其余 ID 稳定。
-- 模型上下文必须有该包 `SKILL.md`＋stage 指定的一两份协议（按包内 SKILL.md 的「哪个阶段读哪份 reference」），不是只调脚本让模型读代码里写死的提示。
+- 环境文件按 country-report/.env、根目录 .env 的顺序选择第一份存在的文件，不合并。两者均不存在时 prepare 退出。进程环境已有值优先。Api 需要 OPENAI_API_KEY，读取 OPENAI_MODEL 和 OPENAI_BASE_URL。不要提交真实密钥。
+- 下载器读取 HTTPS_PROXY、HTTP_PROXY 等代理配置，FETCH_SLEEP_MIN 和 FETCH_SLEEP_MAX 控制请求间隔。日志按本机日期追加到 logs。
+- [runtime.py](country-report/core/flow/runtime.py) 从 SKILL_DIR/scripts 加载 research、stages、render_report 和 check_report。refs 读取 references 下的 Markdown。正式目录只有 [skills/country-report/draft-country-vaping-policy](skills/country-report/draft-country-vaping-policy/)。报告技能的 stages.py 与负责 K0 的 core/flow/stages.py 职责不同。
 
-### 1.1 输入预算口径（P1 修复后）
-
-`_read_inputs` 全量口径：单文件预算 400K、目录逐件全读（总预算 800K，超限按件比例截断并逐件标注，不再首件吃满、余件整件丢弃）；目录内 `<32hex>-X` 副本有同名干净件时跳过。「分批读取再合并」的多调用架构属厚化轮子步拆分（注释留痕）。**禁止固定小预算只读首文件前 N 字符、其余标「余下截断」**（2026-12-16 实测 12K/36K 预算使步 6 只见 facts 的 2.2%）。
-
-### 1.2 门禁与缺口
-
-`expert-group/group_entry.py` 只做工作区门禁：`prepare`、`commit`、`context`、`receipt`、`register-state`。主持层和 `run.py` 调用这些函数，不另写一套。`context` 返回「输入已备好」（`input_prepared_not_expert_run`），研究由主持层做。
-
-- 不按 `active_order` 跑 MI04、MI06 等封存专家；需要它们的市场状态作输入时 `context` 显示 `unavailable`，主持 AI 写缺口，不用模型记忆补。
-- 美国电子烟有底稿种子时 `prepare` 走 `reuse`（成稿标明历史底稿）；英法德无同范围底稿停 `needs_host_ai`，第 1 步生成候选再 `commit`。不把美国底稿拷进别的国家。
-- **缺口落盘、链路不停**：输入未备时该阶段把缺口声明写进阶段产物（带缺口字段的结构化文件），链路继续；下游按缺口口径处理。只有校验器判失败或门禁拒绝才硬停。第 8 步 snapshot 缺位硬停（引擎无输入可跑）。
-
-### 1.3 MI08 入口包（第 8 步）输入契约
-
-`policy/scripts/engine.py` 输入：`--snapshot`（A 阶段冻结快照）、`--inventory`（第 3 步版图）、`--needs`（B 阶段需求包），外加运行目录下 `constraints`、`archetypes`、`forecasts`、`implications`、`research` 五个 JSON。`archetypes`/`forecasts` 由步 6 产出，`implications`/`research`/`b3_run.json` 由步 7 产出。缺哪份停在哪步报缺口。MI04 市场结构快照（`--mi04`）缺位时暴露度只给受禁人口占比，该维度写缺口。
-
-- **辖区轴**：按美国州层实现（`state_tiles`、`render_map`）；英国无「州」层，辖区维度留空写缺口，不硬套。
-- **法规族**：包内 `spec/law_families.yaml` 是美国族；步 6 按本国研究产出 `law_families.yaml`（含 `stages`/`families`，覆盖版图全部条目）落工作区；运行目录 `mi08_run/law_families.yaml` 存在时引擎优先于包内默认。归族覆盖是机械可算量：信封落盘后 post 钩子 `cover_law_families.py` 按版图 `policy_family_id`/`business_stages` 补漏项（只增不改，同 A1 `compute_matches`「模型不自证」口径）；未分类 ID 不猜，留给 Q-STAGE 门禁报出。
-- **snapshot 来源**：新国家首次跑由步 6 冻结产出 `snapshot.json`（`policies[]` 各带 `clauses/events/forecasts/states/lead`）。`migrate_v15.py` 只用于「已有 v15 旧报告 HTML、迁移不重研」，新国家不走迁移。
-
-### 1.4 引擎 QA 厚度门与 repair 回路（P3/P21/P22）
-
-- QA 除结构/追溯/回归检查外含规模感知厚度门：`policies ≥5` 时每部 ≥2 clauses（Q-CLAUSES）；`policies ≥8` 时 constraints ≥法规数一半（Q-CONS）。小输入集（测试 fixture、法栈小的国家）不触发。
-- **阶段契约必须写输出规模下限**（门负责拦截、契约负责告诉模型交多厚）：policy-world 每部 P1 法 clauses ≥3、其余 ≥2；constraints 按家族×辖区全覆盖且 ≥policies/2；dossiers 三段齐（hard_conditions/key_dates/penalties）、单部 ≥2KB。product-implications：design_space/market_structure/implications 结构化厚度。
-- **repair 回路**：`run_engine` 抛带失败明细的 `EngineQaFailed`（与缺输入 SystemExit 区分）；`run.py:run_engine_with_repair` 捕获后以明细为 repair 指令重跑 policy-world 一次＋product-implications 随动，再进引擎；二次拦截上抛硬停。`drivers/mi08run.py` 单跑时打印 `mi08a.py --repair` 出口提示。
-
-### 1.5 雏形轮与正式设计的三处偏差（厚化轮消除）
-
-① 步 6 雏形轮由主持模型直产引擎格式 snapshot，不建 v1.0 世界模型、不跑 `policy_world.py` 门禁——质量由步 8 引擎 QA 总闸兜底；厚化轮建世界模型、快照改 A9 冻结投影。② 雏形轮每个模型阶段一次 `search_only` 交一个 JSON 信封；A0–A9/B1–B6 子步拆分与增量续跑厚化轮再接。③ `render.py` 报告视图美国专用（要点、州分组、MI04 叙述、原声占比按美国 fixture 写死），非美国写 `mi08_run/report_gap.md` 不落 report.html；`run.json` 仍是步 8 正式产物与成稿输入，厚化轮泛化 render 后补回（problems.md P11）。
-
-## 2. 九步完成标志（机检口径）
-
-| 步 | 完成标志 |
-|---|---|
-| 1 K0 | `01_k0/preflight.json` 为 `reuse` 或 `provisional_ready`；`needs_host_ai` 时按 `bootstrap_prompt.md` 交 JSON 再 `commit` |
-| 2 A1 | 信封先经包内 `compute_matches.py` 回填 `matches.computed` 与 `coverage.match_disagreements`（证据门是确定算法，不让模型自报），再过 `validate_bundle.py`，`receipt("A1")` 已登记 |
-| 3 版图 | `03_landscape/inventory.json` 过 `policy-landscape/scripts/inventory.py seal`（冻结 content_hash）＋ `validate` |
-| 4 下载 | 原文进 `datas/raw-data/<国>/<运行日>/`；地址清单由版图投影＋档案 extra_sources 合并；底账 `04_intake/ledger_sources.json` 预生成 |
-| 5 取证 | `facts.NN.json` 带行号原句；`coverage.json` 记每源产出条数 |
-| 6 MI08-A | snapshot/constraints/archetypes/forecasts/law_families/law_dossiers 六键信封落盘；`cover_law_families.py` post 钩子补归族；雏形轮阶段 validators 为空，质量由步 8 引擎 QA 总闸兜底（method.md 1.3 偏差①） |
-| 7 MI08-B | implications/research/b3_run.json 过阶段校验（needs_v3.py argv 用 `{ws}/06_policy-world/constraints.json`——P24 教训：argv 模板硬编码路径不参与配置函数统管，重构时全文搜 `{ws}/`） |
-| 8 引擎 | `08_engine/mi08_run/run.json` 过 `validate.py` QA（14 检查含厚度门）；非美国 report_gap.md |
-| 9 成稿 | 13 板块 HTML 过 `check_report.py` 全门＋行号回查＋URL 抽查；`finalize` 落 coverage |
-
-## 3. 数据层实现口径
-
-### 3.1 地址投影与角色门（`core/local/addresses.py`）
-
-- `DEFAULT_ROLES = {statute, guidance, regulator, court}`；`EXTENDED_ROLES = {parliament_record, local_gov, enforcement, statistics, survey}`（档案 `source_map` 声明才开门）；`ROLE_ALIAS = {legislature→statute, code→guidance}`。
-- `norm_url()`：URL 归一化唯一实现——去尾斜杠与 `/data.xht|xml` 尾；查询参数全丢（view 变体不影响正文归属）；`/contents`、`/body` 入口归到法案根路径；日期版本段（/2026-10-29）保留（不同修订版是不同来源）。地址投影判重与下载幂等共用。
-- `extra_sources_for()`：读档案 `extra_sources: |` 块（`_profile_block()` 缩进续行拼回→JSON 数组）；JSON 损坏硬停。投影时补充源放版图之后（归一化判重时版图优先）。
-- 映射后仍不在门里的地址记 warning（含 URL 和原 role/family）后丢弃；版图结果不是合法 JSON 时打印原文前 500 字退出。
-
-### 3.2 下载幂等（`core/local/acquire.py`）
-
-- 快照目录＝**运行日**（方案 A）：`download_sources` 用 `date.today()` 建目录，as_of 只进底账。
-- `_existing_hash()` 按目录 manifest 跳过；`_url_index()` 全目录归一化扫描——同 URL 不同代号不重复下载。
-- `_write_ledger()`：S 编号按地址清单顺序稳定分配（容器不能联网，模型自己编号会幻觉）；status 记 downloaded/gap；not_searched 原样带入。
-
-### 3.3 快照解析与切批（`core/local/sources.py`）
-
-- `resolve_snapshot(country, as_of)`：精确同名优先；否则取 ≤ as_of 的最新 ISO 日期快照（未来快照/非日期目录不参与）；无可用硬停。改 default_as_of、跨天分步、补下载不需要改名或 junction。
-- `discover()`：扫快照 `*/extracted.txt` → `dedupe()` 内容 sha256 去重（同内容留体积大、目录名字典序靠前）→ `plan_batches()` 按 `BATCH_BYTES = 400KB` 装箱（大文件先摘要独占批）；plan 记 `snapshot` 字段。
-- `DIGEST_OVER = 600KB`：超阈值做条款结构摘要——条款号行（§/Section/Article/Chapter/(a)/(1)）＋义务关键词行（shall/must/prohibit/…）＋含数字行（后两类要求长度 >20 避页码噪声）＋上一行上下文；行号前缀 `2497| …` 让 locator 对应交付行号。`prepare_text()` 是「原文→上传内容」唯一实现（切批算字节与真正上传共用，曾分开实现导致字节数对不上）。
-- `ledger_for()`：优先读 `04_intake/ledger_sources.json`；缺失时从计划合成等量行（S 编号按首次出现顺序）。
-
-### 3.4 分析层（`core/flow/pipeline.py`）
-
-- 取证：逐批上传（`b{NN}-{source_id}.txt`），提示逐条给容器内路径与 family（底账缺失填 null 不猜）；每批回复一行「本批写入 N 条事实」供本机续号。
-- **上传清单必须等于只读清单**：`collect_draft_uploads()`＝facts 批次＋`08_engine/mi08_run/run.json`＋`06_policy-world/law_dossiers.json`＋`02_a1/a1_bundle.json`（存在即传）；run.py 尾段与 draft.py 共用此清单，只留一条路径。只读清单里有、上传清单里没有的项即断链缺陷（P7/P20）。
-- 成稿只读 facts、底账、core_brief、A1 摘录、constraints 摘录、law_dossiers（档案板块唯一数据源）＋5.5 允许的统计/调查/原声引文，不碰原文。
-- `_stage_facts()`：容器 facts 拷进 `05_facts/` 前清掉不在本批次的旧 `*.json`（P13 防 hash 前缀副本混入）；`draft.py` glob 收紧 `facts.*.json`。
-
-### 3.5 核对与修正（`core/local/locators.py`、`verify.py`、`core/flow/urlcheck.py`）
-
-- URL 核对：成稿下载后另发一次调用只开 web_search；只抽查 quote 与 sref 附近三类硬事实（法定日期、税额/费率、生效状态）；只写 `url_check.json` 不改稿不改底账（同请求会让模型拿搜索数字改台账，FR_CLI 实测 12 字段 6 个被改错）。value 不一致回送修正后再查一次，仍不一致退出码非零；口径类降级警告。
-- 行号回查：quote 在原文找不到计不符；过短 quote、页码 locator、来源缺失只留痕。修正提示只带失败项，回查清单最多 20 条。
-- 修正回路：失败项送回同一容器最多再修 2 次（`MAX_FIX_ATTEMPTS = 3`）；就地覆盖 `/mnt/data` 原路径，禁模型自建子目录交付（FR_CLI 实测 114 条修改因子目录交付全丢）。仍失败退出码非零转人工。
-- 容器 20 分钟空闲过期；中断用 `previous_response_id` 同容器续跑。
-
-## 4. 成稿机检阈值（`skills/country-report/draft-country-vaping-policy/scripts/check_report.py`）
-
-facts ≥200（`DENSITY_FACTS_FLOOR`）时触发密度/配图/结构门：
-
-- **密度门** `DENSITY_MIN`：01≥15｜基线≥8｜02≥12｜03≥20｜04≥15｜05≥10｜06≥8｜07≥10｜08≥15｜09≥15｜10≥max(30, 卡数×3)｜档案≥max(30, 卡数×2)。
-- **配图门**：全文 `<svg` ≥6（`SVG_MIN_TOTAL`）；02 章必有时间轴 SVG；`</svg>` 后 400 字符无 sref 报警。
-- **结构门** `STRUCTURE_MIN`：13 章 insight-bar（ib-row≥2）＋sec-pager/sec-page≥2；逐章特色组件下限（01 kpi-card≥4/pillar-box≥4/表≥1；基线 chart-box≥2/表≥1；02 tl-card≥5；03 filter-bar≥1/表≥2；04 mini-card≥3/drawer≥1/表≥1；05 chart-box≥1/drawer≥1/表≥1；06 mini-card≥3；07 chart-box≥1/drawer≥1；08 mini-card≥3/表≥1；10 filter-bar≥1）。
-- **厚度纪律**：10 章卡 ≥15（`DOSSIER_CARDS_MIN`）、面板 ≥卡数×4、纯文本 ≥20,000 字；档案章 ≤10,000 字（`LAW_WORDS_MAX`）；09 章 need-grid 靶心形态 ≥2,000 字／降级形态 ≥1,200 字＋「缺口」。字数口径＝章内去标签去空白（`plain_len()`）。
-- **主题词门** `CHAPTER_TOPICS`：01–09 章必答问题点关键词组，章内全不中判失败（防整章空覆盖，不逼字数注水；P25 用户拍板②）。
-- **徽章白名单**：b-ok/b-dead/b-warn/b-pend/b-navy/b-teal（五态对齐模板类名，P18）。
-- **零引用门**：底账 ≥10 时非缺口源零引用判失败（「未能取得正文」缺口行豁免，P16）。
-- 中英混杂报警（不判失败，P17）；禁语以 `country-report/CONTEXT.md` 术语表为准。
-- 测试：`tests/skills/country-report/draft-country-vaping-policy/selftest.py` 15 用例（样稿反验全绿、旧薄稿 43 违项全拦）。
-
-## 5. 目录与阶段文件清单
+## 实际调用关系
 
 ```text
-datas/workspaces/<国家>/
-├── 01_k0/            # scope/preflight/industry_base/core_brief.*/bootstrap_*、
-│                     # state_registry/claim_review_queue/*_context/*_receipt
-├── 02_a1/            # a1_bundle.json + a1_state.json
-├── 03_landscape/     # inventory.json + landscape_state.json
-├── 04_intake/        # addresses.json/sources.plan.json/download_gaps.json/
-│                     # ledger_sources.json/coverage.json/dedupe_plan.json
-├── 05_facts/         # facts.*.json（步6/7 读取面）
-├── 06_policy-world/  # snapshot/constraints/archetypes/forecasts/law_families.yaml/law_dossiers
-├── 07_implications/  # b3_run/implications/research
-└── 08_engine/mi08_run/  # run.json/report.html 或 report_gap.md
+run.py
+  prepare → Api → ensure_k0
+  run_stage(a1) → run_stage(landscape) → project_addresses → download_sources
+  prepare_evidence(fresh=True)
+  run_stage(policy-world) → run_stage(product-implications) → run_engine_with_repair
+  produce
+
+drivers/make_report.py → execute(fresh=True)  → run_pipeline → prepare_evidence → produce
+drivers/draft.py       → execute(fresh=False) → run_pipeline → prepare_evidence → produce
+
+produce
+  compact_context → plan_research → research_all
+  专题复审 → integrate → 生成章节包（均在 research_all 内）
+  各章执行 draft_entries → plan_figures → 写作及复审
+  assess → 按需重做指定章并复评 → 核对复审摘要
+  整稿执行 render_report.render → publish
+  指定章节直接 publish 已复审的片段
 ```
 
-跨阶段引用按「阶段目录/文件名」写全；同阶段产物进同目录不另开平行目录；`reports/<国家>/` 只放成品（HTML/facts.json/summary.txt/url_check.json/run.json），过程痕不进 reports。
+[run.py](country-report/run.py) 对第 5 步和第 9 步分别调用，便于在中间执行政策与引擎阶段。两个成稿驱动共用 [pipeline.run_pipeline](country-report/core/flow/pipeline.py)，不必提供 run.json，工作区已有的前序材料仍会作为线索读取。缺少当前事实时，draft 不会自动切换为下载或全量取证。
 
-运行目录 `datas/raw-data/`、`datas/workspaces/`、`country-report/dist/`、`logs/` 运行时生成。顶层用 `datas/`、`reports/` 命名避开 `data/`、`out/` 同名两物（policyAgent 病根之一）。
+### 分步驱动
 
-### 5.1 注册表活键（`expert-group/group_registry.json`）
+| 命令尾部，均以 python country-report/drivers/ 开始 | 前置材料及行为 |
+| --- | --- |
+| `prepare.py ZX` | 准备或复用 K0 |
+| `a1.py ZX` | 基于 K0 生成产品结构 |
+| `landscape.py ZX` | 基于 K0 生成版图并投影地址 |
+| `download.py ZX` | 读取已有 addresses.json，下载原文 |
+| `make_report.py ZX` | 从快照取证并成稿，会同时写入当前批次 |
+| `mi08a.py ZX` | 使用底稿、版图、产品包和已有事实，支持 --repair |
+| `mi08b.py ZX` | 使用 K0、产品包及第 6 步产物 |
+| `mi08run.py ZX` | 运行本地引擎，失败时打印处理建议 |
+| `draft.py ZX --chapters baseline,duty` | 从当前或旧版事实生成所选章节片段 |
 
-只留 20 个活键：`schema`、`bundle_status`、`preflight`、`preflight_sequence`、`scope_rule`、`integration_status`、`active_order`、`primary_skills`、`SX`、`base_seed`、`legacy_dependencies`、`state_paths`、`additional_inputs`、`editorial_protocol`、`publication_review`、`context_documents`、`shared_services`、`mi01_current`、`mi02_current`、`mi06_current`。22 个零引用历史键不带（判据是代码是否读取，已 grep 验证；完整历史留 policyAgent）。`MI05/MI07/MI09/MV` 四代号摘除（实体缺失），留 `inactive_experts` 注释键；`state_paths` 等里的四代号条目保留（代码按 active_order 过滤或判 unavailable）。
+目前没有只执行第 5 步的独立命令。需要按正式顺序跑全部阶段时使用 run.py。已有下载快照仅需取证时，程序接口为 prepare_evidence(api, country, as_of, fresh=True)。
 
-### 5.2 legacy 名单（`skills/legacy/` 平铺 8 包，封存不演进）
+## 主持阶段与引擎
 
-| 包 | 职责（历史） |
-|---|---|
-| `au` | AU 全局认知与成果质量审核 |
-| `insight-visualization` | 洞察可视化与报告生成 |
-| `library-expert` | 共享数据与知识工程 |
-| `discover-needs` | 需求发现（VOC/社媒→需求注册表） |
-| `discover-latent-needs` | 潜在需求发现（六条路） |
-| `mi04-product-supply` | MI04 产品平台与竞争特征 |
-| `mi06-market-structure` | MI06 市场规模与格局测算 |
-| `mi08-b-legacy` | MI08-B 历史版（无 SKILL.md，源物如此封存不修） |
+入口见 [host.py](country-report/core/flow/host.py) 的 STAGES。K0 由 [ensure_k0](country-report/core/flow/stages.py) 调用专家组 prepare。reuse 和 provisional_ready 可继续，needs_host_ai 读取 bootstrap_prompt.md、提交候选再检查。其余主持阶段读取技能、协议和输入，要求模型返回含全部输出键的 JSON 对象。落盘后依次执行配置的后处理、校验与注册。阶段状态含输出摘要，candidate_unapproved 表示候选状态。
 
-`discover-needs`/`discover-latent-needs`/`mi04`/`mi06` 四包源物自带嵌套（入口 `<包>/skills/<包名>/SKILL.md`），封存保留原样不拍平（嵌套禁令只对现役包）。包内指向 policyAgent 编号目录的路径字符串是历史原文不修；实际调用以注册表改写后的程序路径为准。AU 的 `snapshot_manifest.json` 是数据索引不带回；`references/review_policy.json` 是审核规则留包内。
+| 阶段 | 产物位置和文件 | 后处理或校验 |
+| --- | --- | --- |
+| a1 | 02_a1/a1_bundle.json | compute_matches、validate_bundle |
+| landscape | 03_landscape/inventory.json | inventory seal、validate |
+| policy-world | 06_policy-world 下的 snapshot.json、constraints.json、archetypes.json、forecasts.json、law_families.yaml、law_dossiers.json | cover_law_families 后处理。无独立阶段校验器，后续引擎仍会检查 |
+| product-implications | 07_implications 下的 b3_run.json、implications.json、research.json | product_needs validate、needs_v3 |
 
-### 5.3 methods 名单（`skills/expert-group/methods/` 平铺 7 包不占序号）
+run_engine 要求 inventory、snapshot，以及 _ENGINE_INPUTS 中的 constraints、archetypes、forecasts、implications、research、b3_run 共六份文件。它将六份输入复制到 08_engine/mi08_run，存在 law_families.yaml 时一并复制，投影 inventory_zh.json，调用 engine.py 并检查 run.json。若 run.json 未生成，或运行前后文件修改时间戳相同，拒绝将旧文件作为本轮结果。所有国家的正式 HTML 都在第 9 步生成。
 
-| 包 | 职责 |
-|---|---|
-| `discover-country-policy-landscape` | 政策版图发现 |
-| `build-policy-world-model` | 单法规深研与世界模型 |
-| `analyze-policy-market-evolution` | 政策驱动需求提炼（MI08-B） |
-| `analyze-people-contexts-product-choice` | MI01 人群场景（纲版） |
-| `analyze-value-tradeoffs-choice` | MI03 价值权衡（纲版） |
-| `analyze-segment-market-opportunities` | MI11 细分市场（纲版） |
-| `analyze-brand-perception-information` | MI10 品牌认知（纲版） |
+引擎脚本失败或缺少 run.json 时抛出 EngineQaFailed。全链捕获第一次异常，把错误交给 policy-world 的 repair 参数，随后重新生成 product-implications 并再次运行引擎。缺少前置输入的 SystemExit 不会进入该回路。单独运行 mi08run.py 不调用模型修复。
 
-**纲版**：MI01/MI03/MI10/MI11 只有 SKILL.md 方法纲（两个源仓库均无完整版实体）；纲内 references/scripts 是占位描述，本仓库无实体不可执行，补齐按扩展指南「加方法包」。MI08 三方法包是完整包。
+## 来源与取证
 
-## 6. 国家档案解析（`profiles/<国家>.yaml`）
+### 档案和下载
 
-简易行解析不引 yaml 依赖：标量键 `config.profile_value()`；列表键 `addresses._profile_list()`；`extra_sources` 块 `addresses._profile_block()`（JSON 数组）。
+[配置读取](country-report/core/config.py) 和 [地址投影](country-report/core/local/addresses.py) 采用简易逐行解析。标量写在顶层，列表使用缩进的短横线，extra_sources 使用块内 JSON 数组。不要依赖复杂 YAML 展开、行内列表或自动去除行尾注释。
 
-| 字段 | 消费方 |
-|---|---|
-| `country`/`region`/`industry_id` | 自描述，代码不读（以文件名与国家代码参数为准；行业由技能包锁定） |
-| `purpose` | `group_entry.prepare` 的 scope |
-| `product` | 发现与成稿提示词（`config.product_for()`，缺失回退「雾化产品」） |
-| `default_as_of` | `sources.default_as_of()`：不写=运行日；显式写=钉住截点；未来日期直接报错（P19） |
-| `source_map` | `addresses.roles_for()`（legislature→statute、code→guidance，扩展角色须声明） |
-| `families` | `addresses.families_for()`（缺失回退默认四家 federal/directory/flavor/tax） |
-| `extra_sources` | `addresses.project_addresses()`（JSON 数组：source_id/url/role/family/title/jurisdiction/date） |
+- 默认角色为 statute、guidance、regulator、court。扩展角色有 parliament_record、local_gov、enforcement、statistics、survey。未声明 source_map 时默认允许全部扩展角色，有声明时取声明与扩展集合的交集。角色别名 legislature 和 code 对应 statute 和 guidance。
+- families 未声明时不限制家族。已声明时保留清单内家族及 unclassified。额外来源与版图来源经过同一过滤，版图在前。
+- 地址判重保留文书及版本查询参数，移除片段和常见跟踪参数，对特定法规站点合并视图路径。文件夹用安全化后的 source_id，忽略大小写处理重名。下载前检查清单国家、截止日、来源编号唯一性和目录边界。只有同编号、同 URL、已有正文且 manifest 状态为 extracted 的材料可复用。换编号时重新下载。
+- [acquire.py](country-report/core/local/acquire.py) 按运行日写原件、extracted.txt 和 manifest.json。04_intake 包含 addresses.json、download_gaps.json、ledger_sources.json。底账记录顺序编号 s、稳定来源标识 source_id、URL、角色、家族、辖区、日期及 downloaded 或 gap。无任何可用下载时退出。下载结束后通过临时文件替换快照根目录的 ledger_sources.json。即使本轮全部失败，也会记录失败清单，防止旧正文重新入选。
+- discover 在去重前按快照底账的 downloaded 集合筛选，核对正文存在性、manifest 的 read_status 和 URL。ledger_for 优先读快照底账，原截止日记入 download_as_of，本轮按计划截止日重新判断版本。没有快照底账时回退到工作区底账或计划。
 
-## 7. 环境与密钥
+### 两种输入模式
 
-`country-report/.env` 优先，无则仓库根 `.env`；已存在环境变量不覆盖。`OPENAI_BASE_URL` 默认 `https://api.openai.com/v1`；技能上传只接受这个域。密钥只进 `.env`——`build_zip()` 只打 `skills/country-report/`，天然不含 `.env`。
+[prepare_evidence](country-report/core/flow/evidence.py) 在 09_report/<as_of> 建立本次目录。下载目录用大写国家代码，工作区和发布目录用小写。
 
-## 8. 验证命令
+| 分支 | 读取顺序与约束 |
+| --- | --- |
+| fresh=True | discover 选择不晚于截止日的最新日期目录。对 extracted.txt 按原始字节 SHA-256 去重，按文件大小降序装箱，计划写至 04_intake/sources.plan.json。逐块取证，成功后写 05_facts/current/facts.01.json 与 manifest.json |
+| fresh=False，存在 current | 读取 manifest 中的 plan、sources、not_searched，核对国家、日期和 facts_hash。当前批次损坏时拒绝回退到旧文件 |
+| fresh=False，无 current | 读取 05_facts/facts.*.json，找不到批次时尝试 facts.json。优先读取保存的计划，缺计划时尝试发现可用快照。按来源补齐不符合新结构的事实，原文件不覆盖 |
 
-| 层 | 命令 |
-|---|---|
-| 日常回归 | `python -m compileall`；`python -m pytest tests -q --ignore=tests/skills/legacy`（legacy 缺 jsonschema/plotly 依赖历史排除）；A1 包自带测试 |
-| 成稿内置 | `check_report.py`（`core/local/verify.py` 调用）＋行号回查＋URL 抽查；失败走修正回路 |
-| 发布前 | `group_entry.py review-policy` → `freeze-publication` → `review-publication`（独立复核，作者不能自批） |
+底账可为包含 sources 的对象或来源数组。缺文件时从计划合成。事实可为数组或包含 Facts 的对象。重复 fact_id、找不到来源、计划与底账 URL 冲突、快照摘要改变都会阻止继续。旧记录按编号集合核对，保留原始记录到 legacy。迁移需要可解析的来源和定位，无法自动修复失去出处的事实。
 
-## 9. 扩展操作
+### 事实和来源契约
 
-- **加国家**：复制 `profiles/us.yaml` 改 country/region/default_as_of，按需调 product/source_map/families；命令直接收新国家代码不改代码。survey 进基线须写入 source_map。
-- **加专家**：技能包放 `skills/expert-group/` 下一序号；注册表三处——active_order 加代号、primary_skills 加 SKILL.md 路径、`shared/tools/dependencies.yaml` 加上下游边。
-- **加方法包**：`skills/expert-group/methods/` 下扁平不占序号。
-- **改技能包**：跑该包测试＋compileall；上传技能不用手动重打 zip（make_report 自动重建）。
+每条事实含 fact_id、source_id、locator、quote、statement、jurisdiction、product、family、topics、chapters、kind。日期由取证提示要求，事件必须有日期。定位为 L12 或 L12-L15，按一开始计数。有快照时，合并空白后原句必须出现在指定行内。缺快照时只能做格式检查，版本标记为 uncertain。
 
-## 10. 迁移来源对照表（历史，2026-12-15 执行完毕）
+| kind | 附加字段 |
+| --- | --- |
+| rule | actor、action、legal_status、conditions、exceptions |
+| event | event_type、date、legal_status |
+| stat | period、population、denominator、value、unit、method |
+| definition | term |
+| observation | method |
 
-内容一律从 `policyAgent` 现行版复制，源目录不动；`policyAgent_old` 只作结构参照。
+新抽取的编号由来源摘要、块序号和块内位置构成。重新切块或改变输出顺序可改变编号。每块记录原始出处 origin_id、版本判断 version_status、依据 version_basis、可选 dataset_id 及空批原因。新提取时存在快照、可确定唯一已知出处、数据集不冲突且有事实的块均核定版本，才能标为 verified。可解析的来源日期晚于截止日时降为 uncertain。程序不能替代对原文法律效力的人工判断。
 
-| `policy/` 新位置 | `policyAgent` 现位置 | 说明 |
-|---|---|---|
-| `skills/expert-group/00_k0-industry-core/` | `skills/k0/` | SX 协议归位 references/，注册表 SX.entry 同步 |
-| `skills/expert-group/01_a1-product-structure/` | `skills/a1/build-product-structure-library/` | 实例数据不进包 |
-| `skills/expert-group/02_mi08-policy/policy-landscape/` | `skills/mi08/mi08-0-landscape/` | discovery.md 在此 |
-| `skills/expert-group/02_mi08-policy/policy-world/` | `skills/mi08/mi08-a-policy-world/` | |
-| `skills/expert-group/02_mi08-policy/product-implications/` | `skills/mi08/mi08-b-product-implications/` | |
-| `skills/expert-group/02_mi08-policy/policy/` | `skills/mi08/mi08-policy-expert/` | 入口包（spec/evals/CHANGELOG 豁免保留顶层） |
-| `skills/expert-group/methods/` | `skills/methods/` | 7 包 |
-| `skills/legacy/` | `skills/archive/` | 拍平 8 包 |
-| `skills/country-report/draft-country-vaping-policy/` | `country_policy/skills/draft-us-vaping-policy/` | 改名去美国绑定；SKILL_NAME 是云端实体标识，改名首次运行新建实体 |
-| `expert-group/` | group_entry/group_publication/group_registry/core/shared | 注册表只留 20 活键；requirements_group 并入顶层 requirements.txt |
-| `country-report/` | `country_policy/` 其余 | 内部结构不动 |
-| `reports/` | `out/` | out/a1/integration 随 research-data 撤销不带回 |
-| `datas/` | `data/`＋`workspaces/` | research-data 三维分层空壳撤销；workspaces 迁入 datas 并按阶段分目录 |
-| —（不迁移） | `docs/` 全部、根 CONTEXT.md、项目结构与步骤.html | 旧交接材料留 policyAgent |
+### 数据量与批次边界
 
-迁移只复制文件夹并改路径字符串：group_registry.json（primary_skills/state_paths/base_seed/shared_services.Library）、core/config.py（SKILL_DIR）、core/local/addresses.py、README。包内脚本按自身相对路径找文件，整包搬走即可。`state_paths` 不存在的旧路径条目保留（代码判 unavailable）；Library 数据路径写源仓库原文，重产时按阶段目录登记新路径并同步注册表。
+下表是代码使用的分组条件，字符数不等同于模型 token 数。普通记录按完整对象分组，超大单项可能单独超出目标容量。
 
-## 11. 风险与对策
+| 环节 | 当前行为 |
+| --- | --- |
+| 计划与取证 | 文件装箱目标 400 KiB。原文按行编号，约 16,000 字符一块，超长单行保留行号分段。旧事实补全每组最多 20 条 |
+| 通用 batches | 默认每组约 48,000 个紧凑 JSON 字符、最多 80 条 |
+| 第 6 步事实 | 紧凑 JSON 超过 100,000 字符时，按每组最多 45 条筛选。policy_map.json 存原始摘要和去向，policy_findings.json 供主持阶段使用。其余输入文件按全文读取 |
+| 前序线索 | 单文件达到 18,000 字符时按顶层元素归纳问题。统计资料超过 60,000 字符时分批提出候选计算 |
+| 专题 | 事实超过 70,000 字符先筛选。保留事实超过 95,000 字符时省去迁移副本和章节路由。按来源交错组批，目标 85,000 字符、最多 100 条。每批独立研究与复审 |
+| 章节 | 事实超过 70,000 字符时，请求只携带判断支持项、反证和计算输入。完整章节包仍保存在本机 |
 
-| 风险 | 对策 |
-|---|---|
-| 迁移后路径断 | 先改注册表/config/addresses 路径再复制；us 工作区 prepare/context/review-policy 验收 |
-| 上传技能改名云端实体不一致 | SKILL_NAME 与 SKILL.md frontmatter 同步改；首次运行确认新建实体 |
-| 容器内改成稿时再开原文 | 成稿提示只带事实文件；修正提示只带自检与回查意见 |
-| 版图缺失或非法 JSON | 打印原文前 500 字退出，不投影空清单 |
-| 超大法规被摘成只剩数字行 | 条款结构＋义务关键词＋含数字行三类保留 |
-| 长尾来源覆盖不足 | 候选固化进清单再下载；coverage.json 暴露零产出 |
-| 模型自建子目录交付修正 | 强制就地覆盖 /mnt/data 原路径；下载后复核再自检 |
-| sref 幻觉编号 | 底账本机预生成、容器只引用；机检无孤儿 |
-| 模型用记忆补市场数字/原声 | 没有引文写缺口；数字必须回指已下载原文或已登记原声库 |
+筛选输出 keep 与 excluded 必须互斥且覆盖全部输入编号。长摘要会分层归纳，最多六轮。完整事实仍在工作区，归纳结果可能损失语义。跨批证据不能直接拼成未核验的判断，需检查遗漏的关联、继受关系和反证。
+
+## 专题与跨来源判断
+
+[studies.py](country-report/core/flow/studies.py) 读取可用的 core_brief、a1_bundle、law_dossiers、implications 和 run.json。对象中声明的 scope.country 和顶层 as_of 如存在须匹配。前序材料只用于规划，不自动成为事实。缺少范围元数据时仍需人工检查是否混用旧材料。
+
+1. plan_research 生成 country_profile.json。workflow 固定为 staged。topics 包含 id、question、可选 related、leads 和 gap。header 包含 TITLE、COUNTRY_EN、H1_TITLE、HERO_LEAD、COVERAGE、EVIDENCE_BASE。metrics 可用 sum、difference、multiply、ratio、percent，按事实数值在本机计算。
+2. research.run 的 packets 阶段审计来源、建立索引、写 packets/index.json 和按专题标识摘要命名的材料包。包包含本专题及 related 事实、来源、适用范围、可计算指标和 revision。
+3. 独立研究返回 search、limitations、claims、excluded。判断含 id、topic、type、text、scope、reason、review、chapters、facts、counter。必须有本专题支持，支持和反证互斥。所有未用事实要有排除原因。没有判断的专题须披露 gap。
+4. 复审返回 verdict、challenge、finding。通过后保存 studies 和 reviews，绑定 study_hash。分批时仅合并已通过的批次，保留各批复审意见。research.run 的 review 阶段复核版本与证据覆盖，写 claims.json、research_review.json 和 chapter_inputs。整个任务没有可用判断时禁止发布。
+
+| 判断类型 | 特别要求 |
+| --- | --- |
+| direct | 直接陈述，支持来源须核定版本 |
+| synthesis | 核定版本，有 comparison，显式联系独立出处，证据关系覆盖支持项 |
+| estimate | 核定版本，引用指标且包含其全部输入事实 |
+| disputed | 必须有反证与处理意见，可以使用待核版本 |
+| scenario | 可以使用待核版本，明确假设和失效条件 |
+
+非直接判断和分配至 summary 的判断均须有 mechanism、alternative、decision、reversal。有反证时需 resolution。links 每项包含 pair、relation、place、time、object、basis、effect。反证关系只接受 limits、changes 或 conflicts。独立性检查会拒绝未知出处、相同去片段 URL、相同原始出处、相同数据集或相同规范化快照。详见 [stages.py](skills/country-report/draft-country-vaping-policy/scripts/stages.py)。
+
+### 跨来源综合与反查
+
+[studies.integrate](country-report/core/flow/studies.py) 使用 packets/index.json 和各专题研究摘要绑定 revision。规划器可见事实目录和各批判断，目录超过 80,000 字符时先按组归纳。groups 每项含 question、已知 topic 和至少两个有效事实编号，其中至少一项属于该专题。规划缺口会触发对完整事实库的一轮分批反查，按编号集合去重新组合。research_gaps.json 保留需核实的问题，不自动宣称缺口已关闭。新增外部来源须走本地抓取入口。
+
+每组用原始事实、出处和适用范围重新执行 reviewed_part，只允许 synthesis 或 disputed，无法形成判断时要求说明。integration.json 保存规划、独立研究、裁决与摘要。技能的 stages.collect 校验研究版本、任务数量、复审哈希、判断所属专题及依据边界，合并后由 research.review 统一检查。独立使用旧项目时没有该文件仍可复验已有研究。材料或规则变化后应从生产入口刷新。
+
+## 分章写作与发布
+
+章节顺序由 [模板](skills/country-report/draft-country-vaping-policy/assets/report_template.html) 的 section 标识提取。当前为 summary、industry-baseline、timeline、inventory、structure、duty、features、execution、outlook、needs、dossiers、important-laws、sources。baseline 是 industry-baseline 的命令别名和提示文件名。所选入口去重并保持顺序，空名称和未知标识报错。
+
+- 写作载入 chapter-briefs 对应文件以及 writing-style、components、chart-types、charts。输出包含 title、finding、action、figures 和有实质文字的正文，可使用 body、blocks、pages。自动流程只接受结构化图表。引用使用 `[[claim:编号]]`、`[[fact:编号]]`、`[[metric:编号]]`。
+- 本章有判断时必须在 finding 绑定判断，并呈现全部分配项。无判断的非来源章节须在 finding 写出 gap。程序检查 HTML 标签和属性、引用范围、章节 revision、图集和图注，再提交单章复审。通过后记录 chapter_hash，发布前重新比对。
+- 整稿先在工作目录生成临时文件。[check_report.py](skills/country-report/draft-country-vaping-policy/scripts/check_report.py) 检查章节顺序、模板脚本和样式、占位、引用、底账、图表、分页和重复 ID。通过后替换候选稿，再逐文件临时写入并替换发布目标。指定章节仅发布片段，不运行整页校验，不提供跨文件事务。
+- 发布目录只复制 HTML。独立复验完整报告应针对工作目录内同名 HTML，旁边须有 ledger_sources.json、facts.json 和引用的快照。对照评测和浏览器视觉检查须另行执行。
+
+### 档案、图表与总审
+
+[editorial.py](country-report/core/flow/editorial.py) 负责以下任务。
+
+- draft_entries 对 dossiers 使用全部计划专题，对 important-laws 使用 instrument_id、规则事实和分配至本章的法规来源。优先按文书标识聚合，缺失时依次用有效 origin_id 和 source_id。每项独立写作、复审，至少两个不同标签面板，有事实时必须引用本项编号。单项材料超过 80,000 字符先筛选。结果存入 entries/topics 或 entries/laws。分组数量取决于本地材料。
+- plan_figures 在每章写作前生成 figures 和 reason。候选目录超过 80,000 字符先筛选。对每个图表用本地渲染函数校验并要求事实引文。figure_plans 按章记录结果。程序将计划覆盖到章节 figures，加入独立档案，避免作者重复输出。
+- assess 对本次全部片段进行独立评分。引用原句摘要超过 60,000 字符时改用已审判断和编号。总审包超过 110,000 字符时用标题和章审意见代替长正文。保存六维原始分、调整分、理由、critical、repair 和片段摘要。分值上限依次为 25、20、20、15、10、10。整稿缺综合或争议判断时比较分至多 4，缺失效条件时洞察分至多 4，无图时图表分为零。整稿判断文本去重后不足两种或缺少议题档案，直接拦截。
+- 总分至少 85、无重大错误且 repair 为空时通过。重大错误停止，普通问题按指定章节重新执行 write_chapter 一次。程序限分后低于阈值且未指定章节时重做本次全部章节。复评仍失败不得发布。quality-0.json 和 quality-1.json 分别记录初评和复评，quality.json 记录最近裁决。以当次 production.json 的 quality_score 和 outputs 确认发布范围。单独调用 render_report.py 不会执行远程评分。
+
+## 远程容器与本地职责
+
+[配置示例](country-report/.env.example) 只列出参数，不含凭证。COUNTRY_REPORT_BACKEND 默认 container，显式设置 direct 才跳过容器。两个模式均使用 .env 的模型和服务地址。下载器、HTML 和 PDF 文本提取、证据对账、引擎计算、最终渲染和发布始终在本机执行。
+
+1. Api 创建 [ContainerRunner](country-report/core/remote/container_runner.py)。首次执行任务时从正式技能目录打包 SKILL.md、references、assets 和 scripts，上传技能或追加版本，等待就绪。dist 和 state.json 位于 country-report 下，后者记录服务地址、技能标识和版本。不同进程共享这些路径，避免并发发布。
+2. 按主持研究、取证、规划、专题研究、综合规划、档案、图表、章节写作、复审和总审分组按需创建容器。每个容器挂载同一明确版本，同组任务可复用文件系统。不同任务使用唯一输入和结果文件名。复审与写作分开，文件系统隔离粒度为任务组。
+3. 主持研究通过 research_text 使用 shell 和 web_search，其余模型任务通过 ask 使用 shell。输入文件包含当前任务的原文分块、结构化事实或提示。服务端须支持 /skills、/containers、容器文件接口及 /responses。只实现普通模型请求的代理无法执行容器流程。
+4. 默认后台提交并轮询，服务明确拒绝 background 参数时同步重试，仍绑定容器。任务必须完成并写出唯一指定的 JSON 文件。只下载该结果，普通文本回复不能代替它。列举结果文件时校验分页游标，缺失或重复时中止该次读取。每个任务开始前复核本机技能摘要，运行期间技能变更会中止任务，需重新启动。容器不可用时对 404、410 或 container_expired 重建并重传一次。其他失败不自动直连。
+5. 容器缓存键包含服务地址、模型和技能内容摘要。成功时 production.json 的 execution 记录后端、模型及本次容器绑定的技能标识、版本和内容摘要。复用已有事实不会自动重新取证。
+
+## 请求、复用与失败定位
+
+[remote/respond.py](country-report/core/remote/respond.py) 负责联网检索和必要的轮询。直连模式的主持阶段传 background=False。[report_model.ask](country-report/core/flow/report_model.py) 按后端分发独立任务，不串接上一任务的会话。任务校验要求 completed、可解析对象和本阶段契约。格式或校验失败时带反馈重新请求，最多三次。专题和章节的语义复审另允许一次修改。网络错误、429 和 5xx 由 retry_network 默认最多尝试四次，退避 5、10、20 秒。其他 4xx 直接上抛。
+
+| 工作目录文件 | 复用和诊断 |
+| --- | --- |
+| snapshots、extractions | 原文按内容保存。取证缓存键含模型、规则和输入，复用时再次验证。fresh=True 仍可命中缓存 |
+| country_profile.json | input_hash 覆盖规划规则、数据、模型和事实。已有上下文归纳可能在检查哈希前发生 |
+| packets、studies、reviews | 研究签名包含材料版本、研究及复审规则和模型。已有研究摘要匹配、裁决通过才复用 |
+| chapter_inputs、chapters、chapter_reviews | 所选章每次重新写作、复审。未选章节可能保留旧文件，以当次 outputs 为准 |
+| production.json | 取证开始写 intake，成稿开始写 running。produce 捕获异常后写 failed 和 error，成功写 passed、chapters、outputs、facts、cited_facts、cited_sources、figures、html_hash |
+
+取证、引擎或更早阶段的异常可能留下 intake 或上一次状态。先检查本次命令退出码和日志。html_hash 是对 HTML 字符串调用 stages.digest 的结果，片段模式先以换行连接，不是文件原始字节的 SHA-256。摘要用于一致性检查，不提供防篡改签名。
+
+## 验证命令
+
+```sh
+python -m pytest -q tests/country-report tests/skills/country-report
+python country-report/run.py --help
+python country-report/drivers/make_report.py --help
+python country-report/drivers/draft.py --help
+```
+
+这组测试覆盖临时快照、底账、事实批次、阶段注册、合成引擎输入、独立专题、复审失败、整稿和片段。模型、容器端点和下载使用替身或本地文件。联调用例 [test_remote_pipeline](tests/country-report/test_container_backend.py) 从地址投影和模拟 HTTP 响应开始，同日更新来源清单，实际解析网页和构造技能 ZIP，模拟技能发布、容器挂载、文件上传、轮询和 JSON 回传。整稿渲染后再跑 baseline，检查未重复研究且原整稿字节不变。另有独立测试覆盖跨批复读、缺口反查、逐法规成稿、低分返工、严重错误与单判断薄稿拦截，并运行合成政策引擎、拒绝旧结果、拒绝缺失的远程文件和重复分页游标。
+
+### 部署环境复核
+
+1. 确认目标服务支持技能版本、托管 shell、文件和搜索工具。使用获准发送的测试材料和独立国家工作区，核对下载日期目录、底账及原句行号。
+2. 运行所需入口并检查本次退出码。核对 production.json 的 status、outputs 和 execution，确认容器版本与 state.json 一致。检查 studies、reviews 和 chapter_reviews 对应最新材料。
+3. 用工作目录中的 HTML 和配套底账复验整页，再检查发布目录的完整报告。单章重写后核对片段内容和整稿是否保持不变。
+
+离线测试不验证实际端点权限、真实模型效果、联网可用性或真实国家政策准确性。
+
+## 扩展与变更
+
+- 新国家优先增加 profiles 档案、核实来源分类和截止日。不要在通用提示中嵌入示例国家的数值或判断。
+- 新专题在 references/research-briefs 添加 Markdown。运行时发现文件名并作为候选主题。规划结果决定实际研究清单，允许没有预设文件的本地主题。
+- 新章节同步修改模板、导航、章节提示、章节索引和结构测试。修改图表时同时检查图表规范、渲染器和校验器。
+- 修改上游输出时核对 STAGES、_ENGINE_INPUTS、context_files 和对应测试。研究规则或校验逻辑改变后确认旧缓存是否仍适用。样稿和历史问题记录不作为自动化测试输入。

@@ -11,6 +11,10 @@ def digest(value):
 
 
 def independent(a, b):
+    if any(s.get("origin_id") in (None, "", "unknown") for s in (a, b)):
+        return False
+    if a.get("url") and a["url"].split("#")[0] == (b.get("url") or "").split("#")[0]:
+        return False
     for key in ("origin_id", "dataset_id", "_snapshot_hash"):
         if a.get(key) and a[key] == b.get(key):
             return False
@@ -99,6 +103,21 @@ def collect(folder, profile, facts, sources, topics, save):
                 f"{tid} 请复审当前研究结果")
         require(review.get("challenge") and review.get("finding"), f"{tid} 缺审稿意见")
         results.extend(local.values())
+    path = folder / "integration.json"
+    if path.exists():
+        combined = read_json(path)
+        studies = {t: read_json(folder / "studies" / v["file"]) for t, v in manifest.items()}
+        require(combined["revision"] == digest([manifest, studies]), "综合研究依据已变化")
+        groups = combined["plan"]["groups"]
+        require(len(groups) == len(combined["results"]), "综合任务遗漏")
+        for group, result in zip(groups, combined["results"]):
+            study = result["study"]
+            require(result["study_hash"] == digest(study) and result["review"]["verdict"] == "pass",
+                    "综合研究需重新复审")
+            for claim in study["claims"]:
+                require(claim["topic"] == group["topic"] and
+                        set(claim["facts"] + claim["counter"]) <= set(group["facts"]), "综合证据越界")
+                results.append(claim)
     return results
 
 
@@ -109,6 +128,10 @@ def chapter_packets(folder, profile, chapters, claims, facts, metrics, sources, 
         selected = {key: claims[key] for key in ids}
         evidence = {key for row in selected.values() for key in row["facts"] + row["counter"]}
         evidence.update(fid for fid, f in facts.items() if chapter in f["chapters"])
+        if chapter == "dossiers":
+            evidence.update(facts)
+        if chapter == "important-laws":
+            evidence.update(k for k, f in facts.items() if f["kind"] == "rule" or f.get("instrument_id"))
         packet = {"chapter": chapter, "as_of": profile["as_of"], "country": profile["country"],
                   "scope": profile["scope"], "claims": selected,
                   "facts": {key: facts[key] for key in sorted(evidence)},

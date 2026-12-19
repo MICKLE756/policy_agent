@@ -1,7 +1,7 @@
 """只跑 K0 门禁，交底稿候选，不发现地址、不下载。
 
 用法：python country-report/drivers/prepare.py
-      python country-report/drivers/prepare.py UK
+      python country-report/drivers/prepare.py ZX
 """
 
 from __future__ import annotations

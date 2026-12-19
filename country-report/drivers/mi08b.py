@@ -4,7 +4,7 @@
 过 product_needs.py validate 与 needs_v3.py 双校验。
 
 用法：python country-report/drivers/mi08b.py
-      python country-report/drivers/mi08b.py UK
+      python country-report/drivers/mi08b.py ZX
 """
 
 from __future__ import annotations

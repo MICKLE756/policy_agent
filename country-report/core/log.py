@@ -1,4 +1,4 @@
-"""运行日志：按日追加到顶层 ``policy/logs/YYYY-MM-DD.log``，并同时打到终端。
+"""运行日志：按日追加到顶层 ``logs/YYYY-MM-DD.log``，并同时打到终端。
 
 入口在 ``main`` 里调用一次 :func:`setup_logging`。各模块用
 ``logging.getLogger(__name__)``，不要再写 ``print``。重复调用是空操作，

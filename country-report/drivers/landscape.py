@@ -1,7 +1,7 @@
 """生成轻量版图并投影成地址清单，不下载、不出报告。
 
 用法：python country-report/drivers/landscape.py
-      python country-report/drivers/landscape.py UK
+      python country-report/drivers/landscape.py ZX
 """
 
 from __future__ import annotations

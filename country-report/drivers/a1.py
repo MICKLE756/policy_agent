@@ -1,7 +1,7 @@
 """步2 A1 结构平台库（主持层模型阶段，本机联网）。K0 未就绪会被门禁拦下。
 
 用法：python country-report/drivers/a1.py
-      python country-report/drivers/a1.py UK
+      python country-report/drivers/a1.py ZX
 """
 
 from __future__ import annotations

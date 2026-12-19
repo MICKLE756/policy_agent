@@ -1,7 +1,7 @@
-"""把顶层 ``policy/expert-group/`` 加进 sys.path 再装载 ``group_entry``。
+"""把顶层 ``expert-group/`` 加进 sys.path 再装载 ``group_entry``。
 
 ``group_entry.py`` 只做 K0 门禁（prepare/commit/context），不替专家跑产出。
-容器外主持步骤（K0 交底稿、版图）由 ``core/flow/stages.py`` 驱动。
+K0 准备步骤由 ``core/flow/stages.py`` 驱动。
 """
 
 from __future__ import annotations

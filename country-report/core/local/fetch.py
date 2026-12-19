@@ -304,6 +304,8 @@ def write_document(folder: Path, *, doc_id: str, url: str, form: str, as_of: str
     """只写磁盘：原始文件、extracted.txt、manifest.json，不登记台账。"""
     digest = content_hash(data)
     name = Path(urlparse(url).path).name or "document"
+    if name.lower() in {"manifest.json", "extracted.txt", ".", ".."} or any(c in name for c in '<>:"|?*'):
+        name = "original"
     if "." not in name:
         name += ".html" if data[:4] != b"%PDF" else ".pdf"
     folder = Path(folder)
@@ -316,6 +318,7 @@ def write_document(folder: Path, *, doc_id: str, url: str, form: str, as_of: str
         text = ""
     if data[:4] == b"%PDF" and not text:
         logger.warning("PDF 未取出正文 %s", doc_id)
+    text = text.strip()
     status = "extracted" if text else "unreadable"
     if text:
         (folder / "extracted.txt").write_text(text, encoding="utf-8")

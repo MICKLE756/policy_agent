@@ -3,16 +3,14 @@
 两种阶段同层不同式：
 
 - 模型阶段 :func:`run_stage`——读技能包规则（``SKILL.md`` + 阶段 references）与上阶段
-  产物，用 ``search_only``（非后台同步，K0 已验证）让模型联网研究，交回一个 JSON
+  产物，用 research_text 让模型联网研究，交回一个 JSON
   信封；按阶段契约把信封各键落成 ``datas/workspaces/<国家>/<阶段目录>/`` 的产物文件
   （method.md 3.1），跑该包校验脚本，再经 ``group_entry.receipt`` / ``register_state`` 登记。
 - 脚本阶段 :func:`run_engine`（第 8 步）——不调模型。集齐第 6、7 步产物进
   ``datas/workspaces/<国家>/08_engine/mi08_run/``，把版图 ``inventory.json`` 英键转中键，
-  依次跑 ``engine.py`` → ``render.py``。snapshot 或五份输入缺位硬停（method.md 1.3）。
+  运行引擎，交第九步统一渲染。snapshot、inventory 或六份输入缺位硬停（method.md 1.3）。
 
-雏形轮口径（method.md 1.3 雏形策略）：第 6 步直产引擎格式 ``snapshot.json``，不建
-v1.0 世界模型、不跑 ``policy_world.py`` 门禁；每个模型阶段一次 ``search_only`` 交一个
-JSON 信封。状态登记按专家覆盖（``state_registry.json`` 一专家一条，后阶段覆盖前阶段，
+第 6 步直接产生引擎格式的政策快照。大批事实先按记录分组归纳。状态登记按专家覆盖（``state_registry.json`` 一专家一条，后阶段覆盖前阶段，
 各阶段清单仍落盘为 ``<stage>_state.json``）。
 """
 
@@ -214,7 +212,7 @@ seal 冻结 content_hash 再 validate 校验）：
         "outputs": {"snapshot": "snapshot.json", "constraints": "constraints.json",
                     "archetypes": "archetypes.json", "forecasts": "forecasts.json",
                     "law_families": "law_families.yaml", "law_dossiers": "law_dossiers.json"},
-        # 归族覆盖是机械可算量：模型只见截断版图必漏尾部，落盘后按版图 policy_family_id
+        # 归族覆盖是机械可算量：模型可能遗漏条目，落盘后按版图 policy_family_id
         # 补全（同 compute_matches「模型不自证」口径，method.md 第 6 步）
         "post": [("02_mi08-policy/policy", "scripts/cover_law_families.py", ["{ws}"])],
         "validators": [],
@@ -223,7 +221,7 @@ seal 冻结 content_hash 再 validate 校验）：
                  "消费的 A 阶段产物：冻结快照、约束记录、产品原型、双窗口趋势、法规族与逐法档案。",
         "contract": """输出一个 JSON 对象，顶层六键（雏形轮直产引擎格式，不建 v1.0 世界模型）：
 1. "snapshot"：{source_report, as_of(=本阶段输入的截止日期参数，逐字照抄), policies[]}；policies 每项：
-   policy_id(UK-… 体例)/name/lead(一句话 current_summary)/states{法律适用,实施准备,司法限制,过渡/例外}
+   policy_id(沿用本国版图编号)/name/lead(一句话 current_summary)/states{法律适用,实施准备,司法限制,过渡/例外}
    （值含 ISO 日期，引擎按日期提日历）/clauses[](每项 id,text,locator)/events[](每项 date,title)/
    forecasts[](每项 judgment,window)。至少覆盖版图 policies 里 priority=P1 的全部法规。
 2. "constraints"：{as_of, scope:{country}, constraints[], families, population, names, central}。
@@ -254,7 +252,7 @@ seal 冻结 content_hash 再 validate 校验）：
    families 每项 id/name/summary/constraint_families[]/members[]，members 每项 id(政策ID)/stages[1-8]/phase。
    覆盖自查（交付前必做）：从输入版图 policies 逐行抄出全部 policy_id，与 snapshot.policies 的全部
    policy_id 合成清单 N；members 的 id 集合必须覆盖 N 的每一个（逐字相等，不得以自造 ID 替代——
-   两套体例可能不同，如版图用 ENG-UKSI-…、snapshot 用 UK-… 前缀）；漏一个即步 8 Q-STAGE 硬停。
+   两套编号可能不同，需保留映射）；漏一个即步 8 Q-STAGE 硬停。
 6. "law_dossiers"：逐法档案数组（成稿『重点法规独立档案』数据源），每项
    policy_id/title/authority/jurisdiction/instrument_type/hard_conditions[]/key_dates[]/penalties/citations[]。
 规模下限（2026-12-16，与步8 引擎厚度门配套——格式对但薄即判采集失败）：
@@ -344,46 +342,25 @@ _ENGINE_INPUTS = ("06_policy-world/constraints.json", "06_policy-world/archetype
 _HASH_PREFIX_RE = re.compile(r"^[0-9a-f]{32}-(.+)$")
 
 
-def _read_inputs(ws: Path, names: list[str], budget: int = 400_000) -> str:
-    """读取阶段输入拼进提示。
-
-    口径（method.md 5.3，2026-12-16 修订）：输入以全量为准，不打固定小预算截断——
-    单文件不超过 ``budget`` 字符全读；目录（如 05_facts）逐件全读、总预算
-    ``budget * 2``，超限时按件比例截断并**逐件标注**，不再只读首件、其余整件
-    「（余下截断）」丢弃（problems.md P1）。目录内 ``<32位hex>-<同名>`` 文件是
-    容器去重产生的副本，有同名干净件时跳过。
-    真正超规模输入（国家级法栈全量超上下文）的「分批读取再合并」归厚化轮
-    子步拆分（method.md 1.3 偏差②），本函数只保雏形轮全量。
-    """
+def _read_inputs(ws: Path, names: list[str]) -> str:
+    """保留完整文件。大批事实在 run_stage 按记录分组。"""
     parts = []
     for name in names:
         folder = ws / name
-        if folder.is_dir():
+        if name == "05_facts":
+            from .evidence import fact_paths
+            files = fact_paths(folder)
+        elif folder.is_dir():
             files = sorted(folder.glob("*.json"))
             clean = {f.name for f in files if not _HASH_PREFIX_RE.match(f.name)}
             files = [f for f in files
                      if not (m := _HASH_PREFIX_RE.match(f.name)) or m.group(1) not in clean]
-            if not files:
-                parts.append(f"# 输入 {name}\n（缺位：按缺口处理，不编造）")
-                continue
-            texts = [(f, f.read_text(encoding="utf-8")) for f in files]
-            total = sum(len(text) for _, text in texts)
-            cap = budget * 2
-            chunks = []
-            for f, text in texts:
-                if total <= cap or len(text) <= (share := max(2000, cap * len(text) // total)):
-                    chunks.append(f"## {name}/{f.name}\n{text}")
-                else:
-                    chunks.append(f"## {name}/{f.name}\n{text[:share]}\n（该件随目录总预算按比例截断）")
-            parts.append("\n".join(chunks))
-            continue
-        path = ws / name
-        if path.is_file():
-            text = path.read_text(encoding="utf-8")
-            note = text[:budget] + ("\n（超出单文件预算截断）" if len(text) > budget else "")
-            parts.append(f"# 输入 {name}\n{note}")
         else:
+            files = [folder] if folder.is_file() else []
+        if not files:
             parts.append(f"# 输入 {name}\n（缺位：按缺口处理，不编造）")
+        for path in files:
+            parts.append(f"# 输入 {path.relative_to(ws)}\n{path.read_text(encoding='utf-8-sig')}")
     return "\n\n".join(parts)
 
 
@@ -472,15 +449,19 @@ def run_stage(country: str, stage: str, as_of: str, api, repair: str | None = No
     ``repair`` 非空时在提示尾部追加修复指令：校验判出缺陷后的定向重跑，
     只修缺陷、保持其余 ID 稳定，避免全量重跑时无关内容漂移。
     """
-    from ..remote.respond import output_text, search_only  # 延迟导入，避免无 API 时加载
+    from ..remote.respond import research_text  # 延迟导入，避免无 API 时加载
     if stage not in STAGES:
         raise SystemExit(f"未知阶段：{stage}（已注册：{sorted(STAGES)}）")
     spec = STAGES[stage]
     ws = workspace_for(country)
     ge = _load_group_entry()
     ctx = ge.context(ws, spec["expert"])  # K0 门禁；写 {expert}_context.json
+    if "05_facts" in spec["inputs"]:
+        from .pipeline import policy_input
+        name = policy_input(api, ws, country, as_of)
+        spec = dict(spec, inputs=[name if k == "05_facts" else k for k in spec["inputs"]])
     prompt = _prompt(country, stage, spec, ws, as_of, repair=repair)
-    envelope = host_json(output_text(search_only(api, prompt, background=False)),
+    envelope = host_json(research_text(api, stage, prompt),
                          f"{stage} 产物")
     paths = _write_outputs(ws, spec, envelope, as_of)
     _run_scripts(spec, ws, paths, "post")
@@ -509,7 +490,7 @@ def _key_dates_text(value) -> str:
 
 
 def inventory_zh(inventory: dict) -> dict:
-    """版图英键 → 引擎中键的单向投影（method.md 1.3 已知缺口的最小适配）。
+    """版图英键 → 引擎中键的单向投影（见 method-dev.md 主持阶段与引擎）。
 
     引擎读取面：``政策目录[].政策ID/名称/类型/辖区/当前状态/关键日期``、
     ``覆盖与缺口[].状态/业务环节/主题``。``关键日期`` 保持 ``date：(ISO) event：…``
@@ -554,7 +535,7 @@ def _run_script(argv: list[str], label: str) -> None:
 def run_engine(country: str, as_of: str) -> Path:
     """第 8 步入口合成（method.md 1.1 ``host.run_engine``）。返回 ``run.json`` 路径。
 
-    snapshot 或五份输入（含 b3_run）缺位硬停；``law_families.yaml`` 工作区有则
+    snapshot、inventory 或六份输入（含 b3_run）缺位硬停；``law_families.yaml`` 工作区有则
     进运行目录（引擎优先于包内美国族）；版图英键经 :func:`inventory_zh` 投影。
     """
     ws = workspace_for(country)
@@ -578,6 +559,8 @@ def run_engine(country: str, as_of: str) -> Path:
     (run_dir / "inventory_zh.json").write_text(
         json.dumps(inv_zh, ensure_ascii=False, indent=2), encoding="utf-8")
     scripts = _MI08_POLICY / "scripts"
+    result = run_dir / "run.json"
+    previous = result.stat().st_mtime_ns if result.exists() else None
     try:
         _run_script([sys.executable, str(scripts / "engine.py"),
                      "--run", str(run_dir), "--snapshot", str(snapshot),
@@ -586,19 +569,8 @@ def run_engine(country: str, as_of: str) -> Path:
                     "engine.py")
     except SystemExit as exc:
         raise EngineQaFailed(str(exc)) from exc
-    # render.py 是美国专用视图（method.md 1.3 雏形偏差③）：非美国写缺口、不落 report.html
-    scope = json.loads((run_dir / "constraints.json").read_text(encoding="utf-8")).get("scope") or {}
-    if str(scope.get("country") or "").upper() == "US":
-        _run_script([sys.executable, str(scripts / "render.py"),
-                     "--run", str(run_dir), "--snapshot", str(snapshot),
-                     "--out", str(run_dir / "report.html")],
-                    "render.py")
-    else:
-        (run_dir / "report_gap.md").write_text(
-            f"# 报告视图缺口\n\n`render.py` 目前是美国专用视图（要点/州分组/MI04 叙述写死），"
-            f"{scope.get('country') or country} 不渲染 report.html（method.md 1.3 雏形偏差③）。\n"
-            f"第 8 步正式产物是本目录 run.json；render.py 多国化后补回。\n",
-            encoding="utf-8")
-        logger.info("render.py 为美国专用视图，%s 写缺口 report_gap.md", scope.get("country") or country)
+    if not result.is_file() or result.stat().st_mtime_ns == previous:
+        raise EngineQaFailed("引擎未生成 run.json")
+    # 所有国家均由第九步的统一渲染器发布 HTML。
     logger.info("第 8 步完成：%s", run_dir / "run.json")
     return run_dir / "run.json"

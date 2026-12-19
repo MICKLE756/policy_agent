@@ -1,10 +1,10 @@
 """步8 MI08 入口合成（主持层脚本阶段，本机不联网）。
 
 集齐第 6、7 步产物进 datas/workspaces/<国家>/08_engine/mi08_run/，版图英键转中键，
-依次跑 engine.py → render.py。snapshot 或五份输入缺位硬停。
+执行 engine.py，HTML 由第九步生成。
 
 用法：python country-report/drivers/mi08run.py
-      python country-report/drivers/mi08run.py UK
+      python country-report/drivers/mi08run.py ZX
 """
 
 from __future__ import annotations
@@ -37,12 +37,6 @@ def main(argv: list[str]) -> int:
         print("  再跑 mi08b.py 与 mi08run.py；全链 run.py 此回路已自动化（method.md 1.3 ①）。")
         return 1
     print(f"run.json：{run_json}")
-    report = run_json.parent / "report.html"
-    gap = run_json.parent / "report_gap.md"
-    if report.is_file():
-        print(f"report.html：{report}")
-    elif gap.is_file():
-        print(f"报告视图缺口（render.py 美国专用）：{gap}")
     return 0
 
 

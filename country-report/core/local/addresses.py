@@ -10,23 +10,15 @@ import json
 import logging
 import re
 from pathlib import Path
-from urllib.parse import parse_qs, urlencode, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from ..config import PROFILES, intake_dir
 
 logger = logging.getLogger(__name__)
 
-# 与 policy-landscape 对齐：role 默认收官方入口四类（立法/公报法典→statute、
-# 主管机构→regulator、司法执行→court）。档案 source_map 声明后另开扩展门
-# （parliament_record/local_gov/enforcement/statistics/survey，与 source_map
-# 扩展入口同词），不进默认门。survey 是调查与行业监测（5.5）：只进基线与
-# 07 对照，不能单独支撑「现行规定」。family 由档案 families 声明，四国
-# 现为 federal/directory/flavor/tax；合同 instrument_family 全量七家族见
-# skills/expert-group/02_mi08-policy/policy-landscape/references/contract.md，
-# 扩范围另行评审，不在此处混入。
+# 有档案时遵循声明。无档案时保留各层级的原始资料，交给专题判定适用范围。
 DEFAULT_ROLES = {"statute", "guidance", "regulator", "court"}
 EXTENDED_ROLES = {"parliament_record", "local_gov", "enforcement", "statistics", "survey"}
-DEFAULT_FAMILIES = {"federal", "directory", "flavor", "tax"}
 ROLE_ALIAS = {"legislature": "statute", "code": "guidance"}
 
 
@@ -36,22 +28,15 @@ def canonical_role(role: str) -> str:
 
 
 def norm_url(url: str) -> str:
-    """URL 归一化（method.md 5.2，P27）：视图变体视为同一来源。
-
-    去掉尾斜杠与 ``/data.xht|xml`` 尾；查询只留 ``view``（plain/wrap/snippet
-    等视图参数不影响正文归属，统一丢弃）；``/contents`` 与 ``/body`` 入口
-    归到法案根路径。下载幂等与地址判重共用这一个口径。
-    """
+    """保留文书、语言和版本查询参数，仅去掉跟踪参数及已知视图别名。"""
     parts = urlsplit(url.strip())
     path = parts.path.rstrip("/")
-    if path.endswith(("/data.xht", "/data.xml")):
-        path = path[: path.rfind("/")]
-    for suffix in ("/contents", "/body"):
-        if path.endswith(suffix):
-            path = path[: -len(suffix)]
-            break
-    # 日期版本段（/2026-10-29）保留：不同修订版是不同来源
-    return urlunsplit((parts.scheme, parts.netloc.lower(), path, "", ""))
+    if parts.hostname in ("legislation.gov.uk", "www.legislation.gov.uk"):
+        for suffix in ("/data.xht", "/data.xml", "/contents", "/body"):
+            path = path.removesuffix(suffix)
+    params = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+              if not k.lower().startswith("utm_") and k.lower() not in {"gclid", "fbclid"}]
+    return urlunsplit((parts.scheme, parts.netloc.lower(), path, urlencode(params), ""))
 
 
 def _profile_list(country: str, key: str) -> list[str]:
@@ -112,15 +97,15 @@ def extra_sources_for(country: str) -> list[dict]:
 
 
 def roles_for(country: str) -> set[str]:
-    """地址角色门：默认四类 ∪ 档案 source_map 声明过的扩展四类。"""
+    """地址角色门：默认四类加声明的扩展角色；未声明时允许全部扩展角色。"""
     declared = {canonical_role(item) for item in _profile_list(country, "source_map")}
-    return DEFAULT_ROLES | (EXTENDED_ROLES & declared)
+    return DEFAULT_ROLES | (EXTENDED_ROLES & declared if declared else EXTENDED_ROLES)
 
 
 def families_for(country: str) -> set[str]:
-    """工具家族门：档案 families 声明；档案缺失时回退默认四家。"""
+    """工具家族门：档案 families 声明；未声明时允许本地家族。"""
     declared = set(_profile_list(country, "families"))
-    return declared or DEFAULT_FAMILIES
+    return declared
 
 
 def addresses_path(country: str) -> Path:
@@ -145,15 +130,22 @@ def _clean(raw: dict, country: str, as_of: str) -> dict:
         raw_role = str(item.get("role") or "")
         role = canonical_role(raw_role)
         family = str(item.get("family") or "")
-        if role not in roles or family not in families:
+        if role not in roles or (families and family not in families and family != "unclassified"):
             logger.warning("丢弃地址 %s：role=%s family=%s", url, raw_role or "空", family or "空")
             continue
         seen.add(key)
         file_type = "pdf" if url.lower().split("?", 1)[0].endswith(".pdf") else str(item.get("file_type") or "html")
         if file_type not in {"html", "pdf"}:
             file_type = "html"
+        base = str(item.get("source_id") or f"S{len(sources) + 1:03d}")
+        if not re.fullmatch(r"[\w-][\w.-]{0,119}", base) or base.endswith("."):
+            base = f"S{len(sources) + 1:03d}"
+        sid, suffix = base, 1
+        while any(s["source_id"].casefold() == sid.casefold() for s in sources):
+            suffix += 1
+            sid = f"{base}-{suffix}"
         sources.append({
-            "source_id": str(item.get("source_id") or f"S{len(sources) + 1:03d}"),
+            "source_id": sid,
             "url": url,
             "file_type": file_type,
             "date": item.get("date") or None,
@@ -216,7 +208,8 @@ def project_addresses(country: str, inventory_path: Path, as_of: str) -> dict:
             "source_id": sid,
             "url": item.get("url"),
             "role": _role_for(item),
-            "family": family_by_source.get(sid) or "federal",
+            "family": item.get("family") or family_by_source.get(sid) or "unclassified",
+            "date": item.get("date"),
             "title": item.get("title") or "",
             "jurisdiction": item.get("jurisdiction") or country,
         })

@@ -1,2 +1,10 @@
 .env
 datas/raw-data/
+
+# Local runs and Python caches
+/datas/workspaces/
+/logs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/

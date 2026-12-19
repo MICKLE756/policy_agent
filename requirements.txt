@@ -1,4 +1,6 @@
 # 运行时（expert-group 与 country-report 硬依赖）
+requests>=2
+# 下载失败时可选安装 curl_cffi
 PyYAML>=6
 pypdf>=4
 beautifulsoup4>=4

@@ -1,8 +1,8 @@
 """主持层 host.py 契约测试（method.md 1.1）。
 
-不联网：run_stage 的真实模型调用不在此测（UK 分步验收走 drivers）。
+不联网：run_stage 的真实模型调用不在此测（ZX 分步验收走 drivers）。
 这里锁五件事：阶段注册表完整、host_json 解析、版图英中键适配、
-run_engine 缺输入硬停、UK 最小输入集真跑 engine.py + render.py 全链。
+run_engine 缺输入硬停、ZX 最小输入集真跑 engine.py 全链。
 """
 from __future__ import annotations
 
@@ -54,7 +54,7 @@ def test_read_inputs_finds_k0_brief(tmp_path):
 
 
 def test_stages_outputs_cover_engine_inputs():
-    """步6/7 产物（阶段目录限定路径）合起来必须覆盖引擎五份输入 + b3 + law_families（method.md 1.3/3.1）。"""
+    """步6/7 产物（阶段目录限定路径）合起来必须覆盖引擎六份输入与 law_families（method.md 1.3/3.1）。"""
     produced = {f"{host.STAGES[s]['dir']}/{name}"
                 for s in ("policy-world", "product-implications")
                 for name in host.STAGES[s]["outputs"].values()}
@@ -81,26 +81,26 @@ def test_host_json_rejects_garbage():
 
 def test_inventory_zh_mapping():
     inv = {
-        "policies": [{"policy_id": "UK-2025-DSP", "name": "一次性禁令",
-                      "instrument_type": "legislation", "jurisdiction": "UK",
+        "policies": [{"policy_id": "ZX-2025-DSP", "name": "一次性禁令",
+                      "instrument_type": "legislation", "jurisdiction": "ZX",
                       "status": "in_effect", "policy_family_id": "disposable",
-                      "business_stages": "retail", "key_dates": "date：2025-06-01 event：生效"}],
+                      "business_stages": "retail", "key_dates": "date：2025-03-12 event：生效"}],
         "sources": [],
         "coverage": [{"status": "found", "business_stage": "retail", "topic": "一次性",
-                      "jurisdiction": "UK"}],
+                      "jurisdiction": "ZX"}],
     }
     zh = host.inventory_zh(inv)
     row = zh["政策目录"][0]
-    assert row["政策ID"] == "UK-2025-DSP" and row["名称"] == "一次性禁令"
-    assert row["辖区"] == "UK" and row["当前状态"] == "in_effect"
-    assert "date：2025-06-01" in row["关键日期"]
+    assert row["政策ID"] == "ZX-2025-DSP" and row["名称"] == "一次性禁令"
+    assert row["辖区"] == "ZX" and row["当前状态"] == "in_effect"
+    assert "date：2025-03-12" in row["关键日期"]
     cell = zh["覆盖与缺口"][0]
     assert cell["状态"] == "found" and cell["业务环节"] == "retail" and cell["主题"] == "一次性"
 
 
 def test_inventory_zh_key_dates_list():
     """版图 key_dates 给结构化列表时，压成引擎日历可提的 date/event 片段。"""
-    inv = {"policies": [{"policy_id": "UK-UKPGA-2026-18", "name": "烟控大法",
+    inv = {"policies": [{"policy_id": "ZX-ZXPGA-2026-18", "name": "烟控大法",
                          "key_dates": [{"date": "2026-04-29", "type": "御准"},
                                        {"date": "2027-01-01", "type": "一次性禁售"}, "旧文本"]}],
            "sources": [], "coverage": []}
@@ -115,7 +115,7 @@ def test_inventory_zh_key_dates_list():
 def test_run_engine_missing_snapshot_hard_stop(tmp_path, monkeypatch):
     monkeypatch.setattr(host, "workspace_for", lambda country: tmp_path)
     with pytest.raises(SystemExit, match="snapshot"):
-        host.run_engine("UK", "2026-12-16")
+        host.run_engine("ZX", "2026-12-16")
 
 
 def test_run_engine_missing_engine_inputs_hard_stop(tmp_path, monkeypatch):
@@ -124,42 +124,42 @@ def test_run_engine_missing_engine_inputs_hard_stop(tmp_path, monkeypatch):
     (snap_dir / "snapshot.json").write_text("{}", encoding="utf-8")
     monkeypatch.setattr(host, "workspace_for", lambda country: tmp_path)
     with pytest.raises(SystemExit, match="constraints"):
-        host.run_engine("UK", "2026-12-16")
+        host.run_engine("ZX", "2026-12-16")
 
 
-# --- UK 最小输入集：真跑 engine.py + render.py 全链 ---
+# --- ZX 最小输入集：真跑 engine.py 全链 ---
 
 _AS_OF = "2026-12-16"
 
 _SNAPSHOT = {
-    "source_report": "UK 逐法研究（测试快照）", "as_of": _AS_OF,
+    "source_report": "ZX 逐法研究（测试快照）", "as_of": _AS_OF,
     "policies": [{
-        "policy_id": "UK-2025-DSP", "name": "英国一次性电子烟禁售令",
-        "lead": "2025-06-01 起禁售一次性电子烟",
-        "states": {"法律适用": "2025-06-01 起适用于英国全国", "实施准备": "已执行",
+        "policy_id": "ZX-2025-DSP", "name": "虚构国一次性电子烟禁售令",
+        "lead": "2025-03-12 起禁售一次性电子烟",
+        "states": {"法律适用": "2025-03-12 起适用于虚构国全国", "实施准备": "已执行",
                    "司法限制": "无", "过渡/例外": ""},
         "clauses": [{"id": "CL1", "text": "禁售一次性电子烟", "locator": "reg 2"}],
-        "events": [{"date": "2025-06-01", "title": "禁售令生效"}],
+        "events": [{"date": "2025-03-12", "title": "禁售令生效"}],
         "forecasts": [{"judgment": "执行趋严", "window": "短期"}],
     }],
 }
 
 _CONSTRAINTS = {
-    "as_of": _AS_OF, "scope": {"country": "UK"},
+    "as_of": _AS_OF, "scope": {"country": "ZX"},
     "constraints": [{
-        "id": "C-UK-DSP", "jurisdiction": "UK", "family": "disposable", "kind": "prohibit",
-        "actions": ["retail"], "effective_from": "2025-06-01", "logic": "either",
+        "id": "C-ZX-DSP", "jurisdiction": "ZX", "family": "disposable", "kind": "prohibit",
+        "actions": ["retail"], "effective_from": "2025-03-12", "logic": "either",
         "when": {"refill": ["none"], "battery_rechargeable": ["contains_non_rechargeable"]},
-        "certainty": "deep", "refs": "UK-2025-DSP", "note": "一次性禁令"}],
+        "certainty": "deep", "refs": "ZX-2025-DSP", "note": "一次性禁令"}],
     "families": {"directory": [], "flavor": [],
-                 "disposable": [["UK", "2024", "2025-06-01", "either", "none", "deep", "UK-2025-DSP"]],
+                 "disposable": [["ZX", "2024", "2025-03-12", "either", "none", "deep", "ZX-2025-DSP"]],
                  "origin": []},
-    "population": {"UK": 68000000}, "names": {"UK": "英国"},
+    "population": {"ZX": 68000000}, "names": {"ZX": "虚构国"},
     "central": {"notified": ["可售", "已通告"], "none": ["禁止", "未通告"]},
 }
 
 _ARCHETYPES = {
-    "scope": {"country": "UK"}, "checkpoints": [_AS_OF],
+    "scope": {"country": "ZX"}, "checkpoints": [_AS_OF],
     "archetypes": [
         {"id": "U1", "label": "一次性｜水果", "structure": "one_piece", "refill": "none",
          "battery_rechargeable": "contains_non_rechargeable", "flavor": "fruit_sweet",
@@ -175,7 +175,7 @@ _FORECASTS = {
     "as_of": _AS_OF, "format": "outlook-v3",
     "themes": [{
         "id": "TH1", "title": "一次性禁令执行趋严", "direction": "执法加码",
-        "basis": ["UK-2025-DSP"], "business": "一次性渠道收缩，换弹与开放式受益",
+        "basis": ["ZX-2025-DSP"], "business": "一次性渠道收缩，换弹与开放式受益",
         "windows": [
             {"window": "短期 2026-12-16—2027-12-15", "judgment": "零售端执法抽查加密",
              "likelihood": {"执法加密": "中高"}, "earliest": "2027 年上半年",
@@ -190,8 +190,8 @@ _FORECASTS = {
 }
 
 _DESIGN_SPACE = [{
-    "id": "DS1", "title": "留在英国市场的结构条件", "jurisdictions": ["UK"],
-    "constraints": ["C-UK-DSP"], "allowed": "可换容器且全部电池可充电",
+    "id": "DS1", "title": "留在虚构国市场的结构条件", "jurisdictions": ["ZX"],
+    "constraints": ["C-ZX-DSP"], "allowed": "可换容器且全部电池可充电",
     "excluded": "一次性整机", "open": "无", "design_moves": ["转向可充电换弹"],
 }]
 _MARKET_STRUCTURE = [{
@@ -204,42 +204,42 @@ _IMPLICATIONS = {"as_of": _AS_OF, "design_space": _DESIGN_SPACE,
                  "b3_carried": {"from": "本轮 b3_run", "note": "同步产出"}}
 
 _RESEARCH = {"as_of": _AS_OF,
-             "sources": {"R01": {"title": "GOV.UK 指引", "url": "https://www.gov.uk/",
+             "sources": {"R01": {"title": "示例机构 指引", "url": "https://example.invalid/",
                                   "level": "L3a", "accessed": _AS_OF}},
              "new_items": []}
 
 _B3_RUN = {
-    "schema_version": "policy-product-needs/2.2", "run_id": "UK-B3-TEST", "as_of": _AS_OF,
-    "scope": {"coverage_boundary": "英国电子烟政策与产品", "stop_at": "需求层，不做方案",
+    "schema_version": "policy-product-needs/2.2", "run_id": "ZX-B3-TEST", "as_of": _AS_OF,
+    "scope": {"coverage_boundary": "虚构国电子烟政策与产品", "stop_at": "需求层，不做方案",
               "future_horizon": "2027-12-16"},
     "executed_nodes": ["B3a", "N0"], "policy_snapshot": "constraints.json 本轮",
     "plan_ref": "host 步7", "public_goals": ["减烟害"], "coverage": {"note": "单一政策"},
     "model_uses": [],
     "validation": {"policy_attribution_review": [], "specificity_review": [],
                    "completed": ["结构校验"], "gaps": []},
-    "input_policy_ids": ["UK-2025-DSP"],
+    "input_policy_ids": ["ZX-2025-DSP"],
     "policy_coverage": [{
-        "policy_id": "UK-2025-DSP", "title": "一次性电子烟禁售令", "status": "in_effect",
-        "change": "2025-06-01 起禁售", "disposition": "baseline_only", "baseline_ids": ["BR1"],
+        "policy_id": "ZX-2025-DSP", "title": "一次性电子烟禁售令", "status": "in_effect",
+        "change": "2025-03-12 起禁售", "disposition": "baseline_only", "baseline_ids": ["BR1"],
         "reason": "合规基本要求，未形成政策增量核心需求", "source_ids": ["S1"]}],
     "baseline_requirements": [{
-        "id": "BR1", "policy_ids": ["UK-2025-DSP"], "requirement": "不得销售一次性电子烟",
+        "id": "BR1", "policy_ids": ["ZX-2025-DSP"], "requirement": "不得销售一次性电子烟",
         "product_object": "整机", "why_not_core": "合规底线而非增量需求", "source_ids": ["S1"]}],
     "exclusions": [], "future_scenarios": [], "needs": [], "held_signals": [],
-    "sources": [{"id": "S1", "title": "GOV.UK 一次性禁令指引", "type": "official",
-                 "url_or_locator": "https://www.gov.uk/", "read_scope": "全文",
+    "sources": [{"id": "S1", "title": "示例机构 一次性禁令指引", "type": "official",
+                 "url_or_locator": "https://example.invalid/", "read_scope": "全文",
                  "as_of": _AS_OF, "limits": "测试合成"}],
     "design_space": _DESIGN_SPACE, "market_structure": _MARKET_STRUCTURE, "ranking": [],
-    "v3": {"trigger_sweep": [{"family": "disposable", "constraints": ["C-UK-DSP"],
+    "v3": {"trigger_sweep": [{"family": "disposable", "constraints": ["C-ZX-DSP"],
                               "result": "baseline_only：合规基本要求"}],
            "contradictions": [], "n1_scan": {"n_total": 1, "note": "合成测试样本"}},
 }
 
 _INVENTORY = {
-    "policies": [{"policy_id": "UK-2025-DSP", "name": "一次性电子烟禁售令",
-                  "instrument_type": "legislation", "jurisdiction": "UK",
+    "policies": [{"policy_id": "ZX-2025-DSP", "name": "一次性电子烟禁售令",
+                  "instrument_type": "legislation", "jurisdiction": "ZX",
                   "status": "in_effect", "policy_family_id": "disposable",
-                  "business_stages": "retail", "key_dates": "date：2025-06-01 event：禁售生效"}],
+                  "business_stages": "retail", "key_dates": "date：2025-03-12 event：禁售生效"}],
     "sources": [],
     "coverage": [{"status": "found", "business_stage": "retail", "topic": "一次性"}],
 }
@@ -250,7 +250,7 @@ _LAW_FAMILIES = {
                "8": "执法、税与废弃"},
     "families": [{"id": "F01", "name": "一次性禁令", "summary": "禁售一次性电子烟",
                   "constraint_families": ["disposable"],
-                  "members": [{"id": "UK-2025-DSP", "stages": [5, 8], "phase": "执行中"}]}],
+                  "members": [{"id": "ZX-2025-DSP", "stages": [5, 8], "phase": "执行中"}]}],
 }
 
 
@@ -273,23 +273,21 @@ def _seed_workspace(ws: Path) -> None:
         path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
 
 
-def test_run_engine_uk_minimal_full_chain(tmp_path, monkeypatch):
-    """UK 最小输入集真跑：引擎 QA 全过、run.json 落盘、一次性格判禁止、
-    render.py 美国专用 → UK 写 report_gap.md 不落 report.html（method.md 1.3 偏差③）。"""
+def test_run_engine_synthetic_workspace(tmp_path, monkeypatch):
     monkeypatch.setattr(host, "workspace_for", lambda country: tmp_path)
     _seed_workspace(tmp_path)
-    run_json = host.run_engine("UK", _AS_OF)
+    run_json = host.run_engine("ZX", _AS_OF)
     assert run_json.is_file()
     run = json.loads(run_json.read_text(encoding="utf-8"))
     bad = [q for q in run["qa"] if not q["ok"]]
     assert not bad, f"引擎 QA 有失败项：{[q['id'] for q in bad]}"
-    cell = run["sellability"]["rows"][0]["by_day"][_AS_OF]["cells"]["UK"]
+    cell = run["sellability"]["rows"][0]["by_day"][_AS_OF]["cells"]["ZX"]
     assert cell["s"] == "禁止"
     assert not (run_json.parent / "report.html").exists()
-    assert (run_json.parent / "report_gap.md").is_file()
-    # law_families 按国供给生效：法规族是 UK 的 F01 而非美国默认
+    assert not (run_json.parent / "report_gap.md").exists()
+    # law_families 按国供给生效：法规族是 ZX 的 F01 而非美国默认
     assert run["law"]["families"][0]["id"] == "F01"
-    assert run["law"]["families"][0]["members"][0]["jurisdiction"] == "UK"
+    assert run["law"]["families"][0]["members"][0]["jurisdiction"] == "ZX"
 
 
 # --- P22：步8 QA 拦截 → EngineQaFailed → 全链 repair 回送一次 ---
@@ -302,7 +300,7 @@ def test_run_engine_engine_failure_raises_qa_failed(tmp_path, monkeypatch):
         raise SystemExit("engine.py 失败（退出码 1）：\n  FAIL Q-CONS 约束过薄")
     monkeypatch.setattr(host, "_run_script", boom)
     with pytest.raises(host.EngineQaFailed, match="Q-CONS"):
-        host.run_engine("UK", _AS_OF)
+        host.run_engine("ZX", _AS_OF)
 
 
 def test_run_engine_with_repair_retries_once(tmp_path, monkeypatch):
@@ -321,7 +319,7 @@ def test_run_engine_with_repair_retries_once(tmp_path, monkeypatch):
 
     monkeypatch.setattr(full_chain, "run_engine", fake_engine)
     monkeypatch.setattr(full_chain, "run_stage", fake_stage)
-    out = full_chain.run_engine_with_repair("UK", _AS_OF, api=None)
+    out = full_chain.run_engine_with_repair("ZX", _AS_OF, api=None)
     assert out == tmp_path / "run.json"
     assert len(engines) == 2
     assert stages == [("policy-world", "FAIL Q-CONS 约束过薄"),
@@ -338,4 +336,15 @@ def test_run_engine_with_repair_second_failure_propagates(tmp_path, monkeypatch)
     monkeypatch.setattr(full_chain, "run_engine", fake_engine)
     monkeypatch.setattr(full_chain, "run_stage", lambda *a, **k: None)
     with pytest.raises(host.EngineQaFailed, match="FAIL again"):
-        full_chain.run_engine_with_repair("UK", _AS_OF, api=None)
+        full_chain.run_engine_with_repair("ZX", _AS_OF, api=None)
+
+
+def test_engine_cannot_reuse_old_result(tmp_path, monkeypatch):
+    monkeypatch.setattr(host, "workspace_for", lambda country: tmp_path)
+    _seed_workspace(tmp_path)
+    run = tmp_path / "08_engine/mi08_run"
+    run.mkdir(parents=True)
+    (run / "run.json").write_text("{}", encoding="utf8")
+    monkeypatch.setattr(host, "_run_script", lambda *args: None)
+    with pytest.raises(host.EngineQaFailed, match="run.json"):
+        host.run_engine("ZX", _AS_OF)

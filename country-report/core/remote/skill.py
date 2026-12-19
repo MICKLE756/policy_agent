@@ -1,16 +1,7 @@
-"""把 skill 打包并发布到云端。
-
-云端的 skill 是可追加版本的实体：首次运行在账号下新建，之后每次往同一个
-``skill_id`` 追加新版本并设为默认。``skill_id`` 记在 ``state.json``。
-
-为什么每次重新打包
-------------------
-``skills/`` 下的 markdown 在迭代中频繁改动。复用旧 zip 会让报告仍按旧规则
-生成。所以 :func:`build_zip` 每次运行都重建。
-"""
-
+"""发布正式报告技能并为运行绑定明确版本。"""
 from __future__ import annotations
 
+import hashlib
 import logging
 import time
 import zipfile
@@ -22,25 +13,31 @@ from ..config import SKILL_DIR, SKILL_NAME, ZIP_PATH, load_state, save_state
 logger = logging.getLogger(__name__)
 
 
-def build_zip() -> Path:
-    """把 ``skills/country-report/draft-country-vaping-policy`` 打成 zip。
-
-    zip 内部顶层目录名必须是 ``SKILL_NAME``，路径用正斜杠——云端按这个约定
-    定位 ``SKILL.md``，反斜杠会认不到。
-    """
+def skill_files():
     if not (SKILL_DIR / "SKILL.md").is_file():
-        raise SystemExit(f"找不到 skill：{SKILL_DIR / 'SKILL.md'}")
+        raise SystemExit(f"找不到技能 {SKILL_DIR}")
+    for path in sorted(SKILL_DIR.rglob("*")):
+        rel = path.relative_to(SKILL_DIR)
+        if path.is_symlink() or not path.is_file() or path.suffix not in {".md", ".py", ".html"}:
+            continue
+        if any(part.startswith(".") or part == "__pycache__" for part in rel.parts):
+            continue
+        if rel.as_posix() == "SKILL.md" or rel.parts[0] in {"assets", "scripts", "references"}:
+            yield path, f"{SKILL_NAME}/{rel.as_posix()}"
+
+
+def skill_digest():
+    digest = hashlib.sha256()
+    for path, name in skill_files():
+        digest.update(name.encode("utf8") + b"\0" + hashlib.sha256(path.read_bytes()).digest())
+    return digest.hexdigest()
+
+
+def build_zip() -> Path:
     ZIP_PATH.parent.mkdir(parents=True, exist_ok=True)
-    if ZIP_PATH.exists():
-        ZIP_PATH.unlink()
     with zipfile.ZipFile(ZIP_PATH, "w", compression=zipfile.ZIP_DEFLATED) as archive:
-        for path in sorted(SKILL_DIR.rglob("*")):
-            if not path.is_file():
-                continue
-            rel = path.relative_to(SKILL_DIR)
-            if "__pycache__" in rel.parts or path.suffix == ".pyc":
-                continue
-            archive.write(path, f"{SKILL_NAME}/{rel.as_posix()}")
+        for path, name in skill_files():
+            archive.write(path, name)
     return ZIP_PATH
 
 
@@ -107,7 +104,7 @@ def publish(api: Api, zip_path: Path) -> tuple[str, str]:
     或换了账号），改为新建。两种情况都把 id 写回 ``state.json``。
     """
     state = load_state()
-    skill_id = state.get("skill_id")
+    skill_id = state.get("skill_id") if state.get("base", "https://api.openai.com/v1") == api.base else None
     created: dict
 
     if skill_id:
@@ -136,7 +133,8 @@ def publish(api: Api, zip_path: Path) -> tuple[str, str]:
 
     logger.info("等待版本可读：%s %s", skill_id, version)
     wait_ready(api, skill_id, version)
-    api.request("POST", f"/skills/{skill_id}", {"default_version": version})
+    state["base"] = api.base
+    state["version"] = version
 
     state["skill_id"] = skill_id
     save_state(state)
