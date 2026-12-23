@@ -9,12 +9,14 @@ from pathlib import Path
 
 from ..config import product_for, report_work_dir, workspace_for
 from ..local.sources import coverage_from_facts, discover, ledger_for, save_plan, resolve_snapshot
+from .batch_runner import BatchRunner, in_batch_worker
 from .report_model import ask, batches, cache_model
 from .runtime import (CHAPTERS, TOPICS, check_report, digest, index, read, refs,
                       require, research, save)
 
 logger = logging.getLogger(__name__)
 EXTRACT_WORKERS = 4
+EXTRACTION_INDEX_LOCK = threading.Lock()
 
 
 def fact_paths(folder):
@@ -75,8 +77,12 @@ origin_id 用原始发布机构和文书标识，同源转载统一，无法辨�
 每条须有 statement,jurisdiction,product,family,topics(数组),chapters(数组),kind,locator,quote,date。
 涉及正式法规时补 instrument_id（辖区、文书正式编号与版本组合，同文书跨来源保持一致），其他材料省略。rule 补 actor,action,legal_status,conditions,exceptions；event 补 event_type,date,legal_status；
 stat 补 period,population,denominator,value,unit,method；definition 补 term；observation 补 method。
-无依据的限定注明未知。日期未知用 null。章节只用给定 id。专题优先用给定 id，允许本地新增短标识。
-逐条提取，不设条数上限。quote 连续原文，不含行号前缀，locator 用 L1 或 L1-L3。
+无依据的限定注明未知。日期未知用 null。章节只用给定 id。专题优先用给定 id，允许本地新增小写英文短标识，
+仅允许小写字母、数字及单个连字符分隔的单词，例如 use-places。禁止把法规名称、句子或翻译尾句填进 topics。
+statement 必须是完整命题，英文括号内的词组也须写完整，禁止把后续词语拆进 topics。
+按独立证据提取，不设条数上限。同一主体、行为、辖区、版本、时点和限定条件下的重复表述合并一次。
+完整保留否定、例外、过渡期、执法差异、独立数值和统计口径，勿逐字拆解背景解释。
+quote 连续原文，不含行号前缀，locator 用 L1 或 L1-L3。
 若输入 legacy，按 fact_id 逐项补全，不增删、不重编号，保留原句与定位。无事实必须解释 gap。"""
 
 
@@ -245,13 +251,21 @@ def validate_rows(rows, source):
         research.items(row, "topics")
 
 
+def validate_topic_tags(row):
+    """Reject malformed new labels before an extraction enters the current batch."""
+    topics = research.items(row, "topics")
+    require(all(re.fullmatch(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*", topic) for topic in topics),
+            f"{row['fact_id']} 专题须为小写英文短标识，不得含句子片段")
+    require(report_fact(row)["topics"] == topics,
+            f"{row['fact_id']} 陈述与专题发生错位，请补全 statement 并修复 topics")
+
+
 def extract(api, context, source, folder, text=None, legacy=None):
     sid = source["source_id"]
     chunks = list(batches(legacy, count=20) if legacy is not None else numbered(text))
     output, decisions = [], []
     rules = instructions()
     logger.info("取证 %s 共 %s 块", sid, len(chunks))
-    index_lock = threading.Lock()
 
     def run_chunk(seq, chunk):
         payload = {**context, "source": source, "legacy" if legacy is not None else "lines": chunk}
@@ -270,6 +284,9 @@ def extract(api, context, source, folder, text=None, legacy=None):
             else:
                 rows = [dict(row, source_id=sid, fact_id=f"F{digest(sid)[:12]}-{seq}-{i}")
                         for i, row in enumerate(rows, 1)]
+            if legacy is None:
+                for row in rows:
+                    validate_topic_tags(row)
             validate_rows(rows, dict(source, origin_id=obj["origin_id"], version_status=obj["version_status"]))
             check_stat_numbers(rows)
             check_report.read_evidence(folder, {source["s"]: source}, rows)
@@ -288,13 +305,13 @@ def extract(api, context, source, folder, text=None, legacy=None):
                 return result
             result, detail = ask(api, f"extract/{sid}/{seq}", rules, payload, checked)
         index_path = folder / "extractions" / "index.jsonl"
-        with index_lock:
+        with EXTRACTION_INDEX_LOCK:
             with index_path.open("a", encoding="utf-8") as handle:
                 handle.write(json.dumps({"source_id": sid, "seq": seq, "cache": cache.name},
                                         ensure_ascii=False) + "\n")
         return result, dict(detail, count=len(result))
 
-    workers = 1 if legacy is not None else max(1, EXTRACT_WORKERS)
+    workers = 1 if legacy is not None or in_batch_worker() else max(1, EXTRACT_WORKERS)
     jobs = list(enumerate(chunks, 1))
     if workers == 1 or len(jobs) == 1:
         pairs = [run_chunk(seq, chunk) for seq, chunk in jobs]
@@ -305,14 +322,19 @@ def extract(api, context, source, folder, text=None, legacy=None):
         output.extend(result)
         decisions.append(detail)
     if legacy is None:
-        seen, unique = set(), []
+        unique = {}
         for row in output:
-            key = (row.get("locator"), " ".join(str(row.get("quote") or "").split()))
-            if key in seen:
-                continue
-            seen.add(key)
-            unique.append(row)
-        output = unique
+            # A line can support several distinct numerical or legal claims.
+            content = {k: v for k, v in row.items() if k not in ("fact_id", "topics", "chapters")}
+            content["quote"] = " ".join(row["quote"].split())
+            key = digest(content)
+            if key in unique:
+                previous = unique[key]
+                for field in ("topics", "chapters"):
+                    previous[field] = list(dict.fromkeys(previous[field] + row[field]))
+            else:
+                unique[key] = row
+        output = list(unique.values())
     origins = {d["origin_id"] for d in decisions}
     known = origins - {"unknown"}
     source["origin_id"] = next(iter(known)) if len(known) == 1 else "unknown"
@@ -329,6 +351,36 @@ def extract(api, context, source, folder, text=None, legacy=None):
         source["version_status"] = "uncertain"
     source["audit"] = decisions
     return output
+
+
+def report_fact(row):
+    """Quarantine sentence fragments split into topic IDs in older extractions."""
+    topics = row["topics"]
+    tail = re.search(r"([A-Za-z]+)。$", row.get("statement", ""))
+    if not tail or not any(topic in TOPICS for topic in topics):
+        return row
+    quote = " ".join(row["quote"].split())
+    phrase = tail[1]
+    pending, kept = [], []
+    for topic in topics:
+        prefix = re.match(r"[A-Za-z0-9()]+", topic)
+        if topic in TOPICS or not prefix or phrase + " " + prefix[0] not in quote:
+            kept.extend(pending)
+            pending = []
+            kept.append(topic)
+            continue
+        phrase += " " + prefix[0]
+        pending.append(topic)
+        if prefix[0] != topic:
+            # A matching quote plus prose attached to the last token confirms the split.
+            pending = []
+            continuation = re.search(r"([A-Za-z]+)$", topic)
+            phrase = continuation[1] if continuation else ""
+    kept.extend(pending)
+    if kept == topics:
+        return row
+    logger.warning("事实 %s 的专题含句子片段，原标签保留在 original_topics", row["fact_id"])
+    return dict(row, topics=kept, original_topics=topics)
 
 
 def prepare_evidence(api, country, as_of, fresh):
@@ -387,6 +439,7 @@ def prepare_evidence(api, country, as_of, fresh):
     context = dict(country=country, as_of=as_of, product=product_for(country),
                    chapters=CHAPTERS, topics=TOPICS)
     all_rows = []
+    fresh_jobs = {}
     if fresh:
         logger.info("取证来源 %s 份", len(items))
     reserved = {s.get("s") for s in sources.values()}
@@ -419,11 +472,7 @@ def prepare_evidence(api, country, as_of, fresh):
             source["version_status"] = "uncertain"
         if fresh and sid in items:
             logger.info("取证来源 %s/%s %s", i, len(sources), sid)
-            rows = extract(api, context, source, folder, text=text)
-            partial = dest / "partial"
-            partial.mkdir(parents=True, exist_ok=True)
-            save(partial / f"{sid}.json", {"Facts": rows})
-            all_rows.extend(rows)
+            fresh_jobs[sid] = folder / source["text_path"]
         elif sid in legacy:
             rows = legacy[sid]
             try:
@@ -431,12 +480,31 @@ def prepare_evidence(api, country, as_of, fresh):
             except (ValueError, KeyError):
                 rows = extract(api, context, source, folder, legacy=rows)
             all_rows.extend(rows)
+    if fresh_jobs:
+        partial = dest / "partial"
+        partial.mkdir(parents=True, exist_ok=True)
+
+        def extract_source(sid):
+            text = fresh_jobs[sid].read_text(encoding="utf-8-sig")
+            rows = extract(api, context, sources[sid], folder, text=text)
+            save(partial / f"{sid}.json", {"Facts": rows})
+            return rows
+
+        runner = BatchRunner(api, folder / "extractions", context, "EXTRACTION_WORKERS", EXTRACT_WORKERS)
+        # Keep all workers busy across short documents, and across chunks of very long ones.
+        small = [sid for sid, path in fresh_jobs.items() if path.stat().st_size <= 48000]
+        results = dict(zip(small, runner.dispatch(extract_source, small)))
+        for sid in fresh_jobs:
+            if sid not in results:
+                results[sid] = extract_source(sid)
+            all_rows.extend(results[sid])
     require(all_rows, "没有可用事实")
     ledger = list(sources.values())
     check_report.read_evidence(folder, index(ledger, "s"), all_rows)
     save(folder / "ledger_sources.json", ledger)
-    save(folder / "facts.json", {"Facts": all_rows})
-    require(digest(rows_from([folder / "facts.json"])) == digest(all_rows), "落盘事实与已核事实不一致")
+    report_rows = [report_fact(row) for row in all_rows]
+    save(folder / "facts.json", {"Facts": report_rows})
+    require(digest(rows_from([folder / "facts.json"])) == digest(report_rows), "落盘事实与已核事实不一致")
     save(folder / "coverage.json", coverage_from_facts(plan, [folder / "facts.json"], sources))
     if fresh:
         current.mkdir(parents=True, exist_ok=True)

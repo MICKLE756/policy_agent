@@ -8,35 +8,18 @@ from bs4 import BeautifulSoup
 from ..config import report_dir, workspace_for
 from . import prompts
 from .editorial import assess, draft_entries, plan_figures
-from .evidence import fact_paths, prepare_evidence, rows_from
-from .report_model import ask, packed
+from .evidence import prepare_evidence
+from .policy import policy_input
+from .report_model import ask, cache_model, packed
 from .runtime import (CHAPTERS, chapter_id, check_report, digest, read, refs,
                       render_report, require, save)
-from .studies import (challenge, compact_context, compact_sources, plan_research, reduce_notes,
-                      research_all, screening)
+from .studies import challenge, compact_context, compact_sources, plan_research, report_runner, research_all
 
 
 def load_chapter_brief(name):
     sid = chapter_id(name)
     file = "baseline" if sid == "industry-baseline" else sid
     return refs("chapter-briefs/" + file)
-
-
-def policy_input(api, ws, country, as_of):
-    folder = ws / "05_facts"
-    if (folder / "current").exists():
-        meta = read(folder / "current/manifest.json")
-        require(meta["country"] == country and meta["as_of"] == as_of, "取证批次与政策阶段不匹配")
-    rows = rows_from(fact_paths(folder))
-    if len(packed(rows)) <= 100000:
-        return "05_facts"
-    context = dict(country=country, as_of=as_of, task="政策约束、例外、法律档案及相反证据")
-    summaries, excluded, retained = screening(api, rows, context, "policy-world")
-    folder = ws / "04_intake"
-    folder.mkdir(exist_ok=True)
-    save(folder / "policy_map.json", dict(excluded=excluded, retained=retained, input_hash=digest(rows), summaries=summaries))
-    save(folder / "policy_findings.json", dict(context=context, findings=reduce_notes(api, summaries, "policy-world")))
-    return "04_intake/policy_findings.json"
 
 
 def validate_chapter(chapter, packet):
@@ -63,19 +46,41 @@ def validate_chapter(chapter, packet):
         require(key in packet[kind + "s"], f"章外引用 {key}")
 
 
-def write_chapter(api, folder, prepared, sid, feedback=""):
+def write_chapter(api, folder, prepared, sid, feedback="", *, resume=False):
     packet = read(folder / "chapter_inputs" / f"{sid}.json")
     rules = (load_chapter_brief(sid) + refs("writing-style", "components", "chart-types", "charts")
              + prompts.CHAPTER)
     path = folder / "chapters" / f"{sid}.json"
     audit = folder / "chapter_reviews" / f"{sid}.json"
     audit.parent.mkdir(exist_ok=True)
+    gaps = read(folder / "integration.json")["plan"]["gaps"]
+    missing = read(folder / "coverage_gaps.json") if (folder / "coverage_gaps.json").exists() else []
+    signature = digest([packet, rules, cache_model(api), getattr(api, "base", None), gaps, missing,
+                        prompts.REVIEW, refs("quality-review", "figure-planning", "independent-entry"),
+                        read(folder / "country_profile.json"), prepared[2] if sid == "dossiers" else None])
+
+    def render_checked():
+        html = render_report.assemble(folder, selected={sid}, prepared=prepared)
+        section = BeautifulSoup(html, "html.parser").select_one("section.report-section")
+        require(section and section["id"] == sid, "章片段缺失")
+        check_report.check_figures(section, prepared[0])
+        return html
+
+    if resume and not feedback and path.exists() and audit.exists():
+        try:
+            old, review = read(path), read(audit)
+            if (review.get("signature") == signature and review.get("verdict") == "pass"
+                    and review.get("chapter_hash") == digest(old)):
+                validate_chapter(old, packet)
+                return render_checked()
+        except (ValueError, KeyError, TypeError, AttributeError):
+            pass
     entries = draft_entries(api, folder, packet, feedback)
     plan = plan_figures(api, folder, packet, feedback)
     rules += "\n只写章首、主体与比较分析。独立档案和图表由程序追加，勿重复写，figures 返回 []。"
     data = dict(packet, sources=compact_sources(packet["sources"]), chart_plan=plan,
                 independent_entries=[dict(title=e["title"], answer=e["answer"]) for e in entries],
-                editorial_feedback=feedback, research_gaps=read(folder / "integration.json")["plan"]["gaps"])
+                editorial_feedback=feedback, research_gaps=gaps)
     if len(packed(packet["facts"])) > 70000:
         keys = {fid for c in packet["claims"].values() for fid in c["facts"] + c["counter"]}
         keys.update(fid for m in packet["metrics"].values() for fid in m["facts"])
@@ -84,7 +89,7 @@ def write_chapter(api, folder, prepared, sid, feedback=""):
         keys.update(k for k in packet["facts"] if '"' + k + '"' in chart_json)
         data["facts"] = {k: f for k, f in packet["facts"].items() if k in keys}
     if sid == "sources":
-        data["not_searched"] = read(folder / "coverage_gaps.json") if (folder / "coverage_gaps.json").exists() else []
+        data["not_searched"] = missing
 
     def validate(obj):
         obj["figures"] = plan["figures"]
@@ -97,17 +102,13 @@ def write_chapter(api, folder, prepared, sid, feedback=""):
         validate_chapter(obj, packet)
         obj["revision"] = packet["revision"]
         save(path, obj)
-        html = render_report.assemble(folder, selected={sid}, prepared=prepared)
-        section = BeautifulSoup(html, "html.parser").select_one("section.report-section")
-        require(section and section["id"] == sid, "章片段缺失")
-        check_report.check_figures(section, prepared[0])
-        return obj, html
+        return obj, render_checked()
 
     for attempt in range(2):
         chapter, html = ask(api, f"chapter/{sid}", rules, data, validate)
         review = challenge(api, "chapter/" + sid, {"chapter": chapter, "evidence": packet_for_review(data)})
         if review["verdict"] == "pass":
-            save(audit, dict(review, chapter_hash=digest(chapter)))
+            save(audit, dict(review, chapter_hash=digest(chapter), signature=signature))
             return html
         data["feedback"] = {"previous": chapter, "review": review}
     raise ValueError(f"{sid} 章节复审未通过 {review['finding']}")
@@ -128,15 +129,15 @@ def publish(path, html):
         candidate.unlink(missing_ok=True)
 
 
-def produce(api, country, as_of, folder, chapters=None):
+def produce(api, country, as_of, folder, chapters=None, *, resume=False):
     try:
-        return _produce(api, country, as_of, folder, chapters)
+        return _produce(api, country, as_of, folder, chapters, resume)
     except (Exception, SystemExit) as exc:
         save(folder / "production.json", dict(status="failed", error=str(exc), chapters=chapters or CHAPTERS))
         raise
 
 
-def _produce(api, country, as_of, folder, chapters):
+def _produce(api, country, as_of, folder, chapters, resume):
     selected = list(dict.fromkeys(chapter_id(k) for k in (chapters or CHAPTERS)))
     ws = workspace_for(country)
     state = folder / "production.json"
@@ -145,7 +146,22 @@ def _produce(api, country, as_of, folder, chapters):
     plan_research(api, folder, country, as_of, context)
     prepared = research_all(api, folder)
     require(prepared[2], "全部专题缺少可用判断，不能发布")
-    fragments = {sid: write_chapter(api, folder, prepared, sid) for sid in selected}
+    runner = report_runner(api, folder, dict(country=country, as_of=as_of))
+
+    def write_selected(requests):
+        def write(item):
+            sid, feedback = item
+            return sid, write_chapter(api, folder, prepared, sid, feedback, resume=resume and not feedback)
+
+        # Give each large dossier chapter the full pool for its independent entries.
+        regular = [(sid, note) for sid, note in requests.items() if sid not in ("dossiers", "important-laws")]
+        results = dict(runner.dispatch(write, regular))
+        for sid in requests:
+            if sid not in results:
+                results[sid] = write((sid, requests[sid]))[1]
+        return {sid: results[sid] for sid in requests}
+
+    fragments = write_selected(dict.fromkeys(selected, ""))
     for attempt in range(2):
         quality = assess(api, folder, prepared, fragments, attempt)
         if quality["critical"]:
@@ -154,8 +170,7 @@ def _produce(api, country, as_of, folder, chapters):
             break
         if attempt:
             raise ValueError(f"总审返工后未通过 {quality['total']}")
-        for sid, feedback in quality["repair"].items():
-            fragments[sid] = write_chapter(api, folder, prepared, sid, feedback)
+        fragments.update(write_selected(quality["repair"]))
     out = report_dir(country)
     for sid in selected:
         audit = read(folder / "chapter_reviews" / f"{sid}.json")

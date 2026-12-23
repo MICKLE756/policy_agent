@@ -116,12 +116,12 @@ run_engine 要求 inventory、snapshot，以及 _ENGINE_INPUTS 中的 constraint
 | --- | --- |
 | 计划与取证 | 文件装箱目标 400 KiB。原文按行编号，约 16,000 字符一块，超长单行保留行号分段。旧事实补全每组最多 20 条 |
 | 通用 batches | 默认每组约 48,000 个紧凑 JSON 字符、最多 80 条 |
-| 第 6 步事实 | 紧凑 JSON 超过 100,000 字符时，按每组最多 45 条筛选。policy_map.json 存原始摘要和去向，policy_findings.json 供主持阶段使用。其余输入文件按全文读取 |
+| 第 6 步事实 | 紧凑 JSON 超过 100,000 字符时，去除写作路由字段并合并完全重复的政策记录，保留原文与编号映射。按 48,000 字符、最多 80 条分批，超长单条独立处理。policy_map.json 存摘要和去向，policy_findings.json 供主持阶段使用。其余输入文件按全文读取 |
 | 前序线索 | 单文件达到 18,000 字符时按顶层元素归纳问题。统计资料超过 60,000 字符时分批提出候选计算 |
 | 专题 | 事实超过 70,000 字符先筛选。保留事实超过 95,000 字符时省去迁移副本和章节路由。按来源交错组批，目标 85,000 字符、最多 100 条。每批独立研究与复审 |
 | 章节 | 事实超过 70,000 字符时，请求只携带判断支持项、反证和计算输入。完整章节包仍保存在本机 |
 
-筛选输出 keep 与 excluded 必须互斥且覆盖全部输入编号。长摘要会分层归纳，最多六轮。完整事实仍在工作区，归纳结果可能损失语义。跨批证据不能直接拼成未核验的判断，需检查遗漏的关联、继受关系和反证。
+筛选输出 keep 与 excluded 必须互斥且覆盖全部输入编号。长摘要按 30,000 字符分层归纳，每批设置输出预算，每轮检查实际长度及收缩进度。第 6 步目标为 55,000 字符以内，同轮有序并发，逐批校验后原子写入 04_intake/policy_cache。完整事实仍在工作区，归纳结果可能损失语义。跨批证据不能直接拼成未核验的判断，需检查遗漏的关联、继受关系和反证。
 
 ## 专题与跨来源判断
 
@@ -142,9 +142,15 @@ run_engine 要求 inventory、snapshot，以及 _ENGINE_INPUTS 中的 constraint
 
 非直接判断和分配至 summary 的判断均须有 mechanism、alternative、decision、reversal。有反证时需 resolution。links 每项包含 pair、relation、place、time、object、basis、effect。反证关系只接受 limits、changes 或 conflicts。独立性检查会拒绝未知出处、相同去片段 URL、相同原始出处、相同数据集或相同规范化快照。详见 [stages.py](skills/country-report/draft-country-vaping-policy/scripts/stages.py)。
 
+第 9 步的专题工作副本保留完整引文。若陈述末尾的英文与后续专题词能在引文中连续匹配，且末词夹带解释文字并有已知专题，程序将错位词从路由中移除，原标签留在 original_topics。05_facts/current 仍保存原记录。
+
+同一轮的筛选、归纳、分批研究、反查和综合复读按 REPORT_WORKERS 限流，输出按输入顺序合并。09_report/batch_cache 记录模型、国家、日期、提示和输入绑定的校验结果，研究分批仅在复审通过后复用。显式续跑还会核对章节依据、章审及内容哈希，重新渲染检查，最终执行总审。
+
+大专题有交集时，按专题组合分批共享原句，每批目标上限为 60,000 字符、100 条事实、6 个专题、180 个事实与专题配对。每个专题分别输出摘要、保留编号和排除理由，逐题验证其完整性。综合规划优先采用已复审判断，按专题、问题和证据集合去重，保留依据相同而问题不同的复读任务。
+
 ### 跨来源综合与反查
 
-[studies.integrate](country-report/core/flow/studies.py) 使用 packets/index.json 和各专题研究摘要绑定 revision。规划器可见事实目录和各批判断，目录超过 80,000 字符时先按组归纳。groups 每项含 question、已知 topic 和至少两个有效事实编号，其中至少一项属于该专题。规划缺口会触发对完整事实库的一轮分批反查，按编号集合去重新组合。research_gaps.json 保留需核实的问题，不自动宣称缺口已关闭。新增外部来源须走本地抓取入口。
+[studies.integrate](country-report/core/flow/studies.py) 使用 packets/index.json 和各专题研究摘要绑定 revision。目录超过 80,000 字符时，已用事实通过判断及支持、反证编号提供，剩余目录仍超限才分组归纳。groups 每项含 question、已知 topic 和至少两个有效事实编号，其中至少一项属于该专题。规划缺口会触发对完整事实库的一轮分批反查，按编号集合去重新组合。research_gaps.json 保留需核实的问题，不自动宣称缺口已关闭。新增外部来源须走本地抓取入口。
 
 每组用原始事实、出处和适用范围重新执行 reviewed_part，只允许 synthesis 或 disputed，无法形成判断时要求说明。integration.json 保存规划、独立研究、裁决与摘要。技能的 stages.collect 校验研究版本、任务数量、复审哈希、判断所属专题及依据边界，合并后由 research.review 统一检查。独立使用旧项目时没有该文件仍可复验已有研究。材料或规则变化后应从生产入口刷新。
 
@@ -162,7 +168,7 @@ run_engine 要求 inventory、snapshot，以及 _ENGINE_INPUTS 中的 constraint
 [editorial.py](country-report/core/flow/editorial.py) 负责以下任务。
 
 - draft_entries 对 dossiers 使用全部计划专题，对 important-laws 使用 instrument_id、规则事实和分配至本章的法规来源。优先按文书标识聚合，缺失时依次用有效 origin_id 和 source_id。每项独立写作、复审，至少两个不同标签面板，有事实时必须引用本项编号。单项材料超过 80,000 字符先筛选。结果存入 entries/topics 或 entries/laws。分组数量取决于本地材料。
-- plan_figures 在每章写作前生成 figures 和 reason。候选目录超过 80,000 字符先筛选。对每个图表用本地渲染函数校验并要求事实引文。figure_plans 按章记录结果。程序将计划覆盖到章节 figures，加入独立档案，避免作者重复输出。
+- plan_figures 在每章写作前生成 figures 和 reason。候选目录超过 80,000 字符时按可比序列分批提图，跨批判断、反证和计算依据另行合组。逐图本地渲染并检查引文，合并相同候选后按编号选图。figure_plans 按章记录结果。程序将计划覆盖到章节 figures，加入独立档案，避免作者重复输出。
 - assess 对本次全部片段进行独立评分。引用原句摘要超过 60,000 字符时，按条截取原句并保留全部引用编号，不整批丢弃。总审包超过 110,000 字符时，截取各章正文并保留标题、章审意见和截取后的正文。保存六维原始分、调整分、理由、critical、repair 和片段摘要。分值上限依次为 25、20、20、15、10、10。整稿缺综合或争议判断时比较分至多 4，缺失效条件时洞察分至多 4，无图时图表分为零。整稿判断文本去重后不足两种或缺少议题档案，直接拦截。
 - 总分至少 85、无重大错误且 repair 为空时通过。重大错误停止，普通问题按指定章节重新执行 write_chapter 一次。程序限分后低于阈值且未指定章节时重做本次全部章节。复评仍失败不得发布。quality-0.json 和 quality-1.json 分别记录初评和复评，quality.json 记录最近裁决。以当次 production.json 的 quality_score 和 outputs 确认发布范围。单独调用 render_report.py 不会执行远程评分。
 

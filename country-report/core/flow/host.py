@@ -455,7 +455,7 @@ def _run_scripts(spec: dict, ws: Path, paths: dict[str, Path], key: str) -> None
 
 
 def _register(ge, ws: Path, country: str, stage: str, spec: dict,
-              paths: dict[str, Path], as_of: str, core_sha256: str) -> None:
+              paths: dict[str, Path], as_of: str, core_sha256: str, signature=None) -> None:
     ge.receipt(ws, spec["expert"], {
         "expert": spec["expert"], "core_sha256": core_sha256, "uses": []})
     manifest = {
@@ -465,12 +465,16 @@ def _register(ge, ws: Path, country: str, stage: str, spec: dict,
                           "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
                     for key, path in paths.items()},
         "status": "candidate_unapproved"}
+    if signature:
+        manifest["input_hash"] = signature
     state_path = ws / spec["dir"] / f"{stage}_state.json"
-    state_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    from .runtime import save
+    save(state_path, manifest)
     ge.register_state(ws, spec["expert"], state_path, as_of, round_id=f"{stage}-{as_of}")
 
 
-def run_stage(country: str, stage: str, as_of: str, api, repair: str | None = None) -> dict[str, Path]:
+def run_stage(country: str, stage: str, as_of: str, api, repair: str | None = None,
+              *, resume_policy: bool = False) -> dict[str, Path]:
     """跑一个模型阶段（method.md 1.1 ``host.run_stage``），返回 {信封键: 产物路径}。
 
     ``repair`` 非空时在提示尾部追加修复指令：校验判出缺陷后的定向重跑，
@@ -484,14 +488,33 @@ def run_stage(country: str, stage: str, as_of: str, api, repair: str | None = No
     ctx = ge.context(ws, spec["expert"])  # K0 门禁；写 {expert}_context.json
     if "05_facts" in spec["inputs"]:
         from .pipeline import policy_input
-        name = policy_input(api, ws, country, as_of)
+        name = policy_input(api, ws, country, as_of, resume=resume_policy)
         spec = dict(spec, inputs=[name if k == "05_facts" else k for k in spec["inputs"]])
     prompt = _prompt(country, stage, spec, ws, as_of, repair=repair)
-    envelope = host_research_json(api, stage, prompt, f"{stage} 产物")
-    paths = _write_outputs(ws, spec, envelope, as_of)
-    _run_scripts(spec, ws, paths, "post")
+    signature = None
+    reuse = False
+    if stage in ("policy-world", "product-implications"):
+        from .report_model import cache_model
+        from .runtime import digest, read
+        signature = digest([prompt, cache_model(api), getattr(api, "base", None), ctx["core_sha256"]])
+        state = ws / spec["dir"] / f"{stage}_state.json"
+        if resume_policy and not repair and state.is_file():
+            paths = {key: state.parent / name for key, name in spec["outputs"].items()}
+            try:
+                old = read(state)
+                reuse = old.get("input_hash") == signature and all(
+                    path.is_file() and old["outputs"][key]["sha256"] == hashlib.sha256(path.read_bytes()).hexdigest()
+                    for key, path in paths.items())
+            except (ValueError, KeyError, TypeError, AttributeError):
+                logger.warning("%s 旧状态无效，重新生成", stage)
+    if reuse:
+        logger.info("续跑复用 %s，重新执行校验", stage)
+    else:
+        envelope = host_research_json(api, stage, prompt, f"{stage} 产物")
+        paths = _write_outputs(ws, spec, envelope, as_of)
+        _run_scripts(spec, ws, paths, "post")
     _run_scripts(spec, ws, paths, "validators")
-    _register(ge, ws, country, stage, spec, paths, as_of, ctx["core_sha256"])
+    _register(ge, ws, country, stage, spec, paths, as_of, ctx["core_sha256"], signature)
     logger.info("主持阶段 %s 完成：%s", stage, "、".join(p.name for p in paths.values()))
     return paths
 
