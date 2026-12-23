@@ -1,0 +1,1454 @@
+{
+  "Facts": [
+    {
+      "fact_id": "UKIA-2-001",
+      "source_id": "UKIA",
+      "locator": "L248-L250",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 1",
+      "quote": "1. Vapes (e-cigarettes) have increased in popularity in recent years, becoming more \nmainstream products. Research suggests that the proportion of vape users in the population \nhas grown by over 400% from 2012 to 2023, with 9.1% of the population now users.1 The",
+      "statement": "评估引述的研究显示，2012至2023年，大不列颠成年人中使用电子烟者所占比例相对增长超过400%，不是增加400个百分点。",
+      "jurisdiction": "大不列颠（Great Britain），非全英国",
+      "product": "电子烟（vapes）",
+      "family": "市场与使用",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2012–2023",
+      "population": "大不列颠成年人",
+      "denominator": "2012年的使用者比例",
+      "value": 400,
+      "unit": "%（相对增幅下界，不含）",
+      "method": "评估转引 ASH (2023)，脚注1（L285-L286）将调查对象限定为大不列颠成年人；样本量、加权方式未载。"
+    },
+    {
+      "fact_id": "UKIA-2-002",
+      "source_id": "UKIA",
+      "locator": "L249-L250",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 1",
+      "quote": "mainstream products. Research suggests that the proportion of vape users in the population \nhas grown by over 400% from 2012 to 2023, with 9.1% of the population now users.1 The",
+      "statement": "据该研究，2023年大不列颠成年人电子烟使用率为9.1%。",
+      "jurisdiction": "大不列颠（Great Britain），非全英国",
+      "product": "电子烟（vapes）",
+      "family": "市场与使用",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023",
+      "population": "大不列颠成年人",
+      "denominator": "调查口径内的成年人",
+      "value": 9.1,
+      "unit": "%",
+      "method": "评估转引 ASH (2023)，脚注1（L285-L286）将调查对象限定为大不列颠成年人；样本量、加权方式未载。"
+    },
+    {
+      "fact_id": "UKIA-2-003",
+      "source_id": "UKIA",
+      "locator": "L250-L252",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 1",
+      "quote": "has grown by over 400% from 2012 to 2023, with 9.1% of the population now users.1 The \nmarket has grown rapidly, with the UK vaping industry estimated to be responsible for a \nturnover of £1.325 billion in 2021 2, and having grown even further since. Vapes can be an",
+      "statement": "英国电子烟行业2021年营业额估计为13.25亿英镑。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场与使用",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2021",
+      "population": "英国电子烟行业",
+      "denominator": "不适用：行业营业额总量",
+      "value": 1325000000,
+      "unit": "GBP",
+      "method": "评估转引 UKVIA (2022)，脚注2；£1.325 billion 乘以10亿，非零售销量。"
+    },
+    {
+      "fact_id": "UKIA-2-004",
+      "source_id": "UKIA",
+      "locator": "L251-L252",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 1",
+      "quote": "market has grown rapidly, with the UK vaping industry estimated to be responsible for a \nturnover of £1.325 billion in 2021 2, and having grown even further since. Vapes can be an",
+      "statement": "评估称，英国电子烟行业营业额在2021年后继续增长，未给出增幅。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场与使用",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-005",
+      "source_id": "UKIA",
+      "locator": "L252-L254",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 1",
+      "quote": "turnover of £1.325 billion in 2021 2, and having grown even further since. Vapes can be an \neffective tool to support smokers to quit, with the NHS actively encouraging current smokers \nto switch to vaping. 3 They are considered less harmful than cigarettes due to not containing",
+      "statement": "评估称，电子烟可帮助吸烟者戒烟。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "健康",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-006",
+      "source_id": "UKIA",
+      "locator": "L252-L254",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 1",
+      "quote": "turnover of £1.325 billion in 2021 2, and having grown even further since. Vapes can be an \neffective tool to support smokers to quit, with the NHS actively encouraging current smokers \nto switch to vaping. 3 They are considered less harmful than cigarettes due to not containing",
+      "statement": "据评估，英国国民医疗服务体系（NHS）鼓励目前吸烟的人转用电子烟。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "健康",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "评估转述NHS戒烟建议，脚注3；非对从未吸烟者的建议。"
+    },
+    {
+      "fact_id": "UKIA-2-007",
+      "source_id": "UKIA",
+      "locator": "L254-L255",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 1",
+      "quote": "to switch to vaping. 3 They are considered less harmful than cigarettes due to not containing \ntobacco but they usually still contain nicotine.4 However, they have also increased in",
+      "statement": "评估称，电子烟因不含烟草而被认为比卷烟危害小。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "健康",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-008",
+      "source_id": "UKIA",
+      "locator": "L254-L255",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 1",
+      "quote": "to switch to vaping. 3 They are considered less harmful than cigarettes due to not containing \ntobacco but they usually still contain nicotine.4 However, they have also increased in",
+      "statement": "评估指出，电子烟通常仍含尼古丁。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-009",
+      "source_id": "UKIA",
+      "locator": "L255-L257",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 1",
+      "quote": "tobacco but they usually still contain nicotine.4 However, they have also increased in \nprevalence amongst children under the age of 18 (i.e. youth vaping) and people who haven’t \ntraditionally smoked cigarettes.",
+      "statement": "评估称，电子烟使用在未满18岁者中变得更普遍；未给出该群体的增幅。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场与使用",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-010",
+      "source_id": "UKIA",
+      "locator": "L255-L257",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 1",
+      "quote": "tobacco but they usually still contain nicotine.4 However, they have also increased in \nprevalence amongst children under the age of 18 (i.e. youth vaping) and people who haven’t \ntraditionally smoked cigarettes.",
+      "statement": "评估称，电子烟使用在原先没有吸卷烟习惯的人中变得更普遍；未给出该群体的增幅。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场与使用",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-011",
+      "source_id": "UKIA",
+      "locator": "L259-L260",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 2",
+      "quote": "2. There has been a sharp increase in the use of disposable vapes (sometimes referred to as \nsingle-use vapes) in particular. Disposable vapes are defined as products that are not",
+      "statement": "评估称一次性电子烟的使用明显增加。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "市场与使用",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-012",
+      "source_id": "UKIA",
+      "locator": "L259-L263",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 2",
+      "quote": "2. There has been a sharp increase in the use of disposable vapes (sometimes referred to as \nsingle-use vapes) in particular. Disposable vapes are defined as products that are not \nrechargeable (they use a lithium battery which cannot be recharged), that are not refillable \n(once empty, the cartridge or pod cannot be refilled) or that are neither rechargeable nor \nrefillable. 5 In contrast, a reusable vape can be recharged and fully refilled multiple times by",
+      "statement": "本评估所称一次性电子烟，包括不能充电、不能补液或两者均不能的产品。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "产品分类",
+      "topics": [
+        "classification",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "disposable vapes (single-use vapes)"
+    },
+    {
+      "fact_id": "UKIA-2-013",
+      "source_id": "UKIA",
+      "locator": "L263-L264",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 2",
+      "quote": "refillable. 5 In contrast, a reusable vape can be recharged and fully refilled multiple times by \nthe user/vaper and will last much longer.",
+      "statement": "本评估以使用者能多次充电且能多次完全补液来区分可重复使用电子烟。",
+      "jurisdiction": "英国（UK）",
+      "product": "可重复使用电子烟（reusable vape）",
+      "family": "产品分类",
+      "topics": [
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "reusable vape"
+    },
+    {
+      "fact_id": "UKIA-2-014",
+      "source_id": "UKIA",
+      "locator": "L292-L293",
+      "pinpoint": "Evidence Base, para. 2, footnote 5",
+      "quote": "5 Vapes that are rechargeable and not refillable or that are refillable and not rechargeable, are still considered disposable or ‘single-use’ even \nthough the lifetime of the vape can be extended through refilling or recharging it.",
+      "statement": "按脚注5，仅可充电或仅可补液的产品即使因此延长使用寿命，仍属一次性产品。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "产品分类",
+      "topics": [
+        "classification",
+        "single-use"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "disposable or ‘single-use’"
+    },
+    {
+      "fact_id": "UKIA-2-015",
+      "source_id": "UKIA",
+      "locator": "L266-L268",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 3",
+      "quote": "3. The rise in the use of disposable vapes has led to an increase in the disposal of these \nproducts. There has been growing concern over the environmental impact of them, as they \nare typically discarded to general waste in a bin or littered, rather than recycled. In 2023, it",
+      "statement": "评估称，一次性电子烟通常混入一般废物或被随处丢弃，而不是回收。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-016",
+      "source_id": "UKIA",
+      "locator": "L268-L270",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 3",
+      "quote": "are typically discarded to general waste in a bin or littered, rather than recycled. In 2023, it \nwas estimated that almost 5 million disposable vapes were either littered or thrown away in \ngeneral waste every week in the UK, almost four times as much as the previous year.6",
+      "statement": "据估算，2023年英国每周有近500万支一次性电子烟被随处丢弃或混入一般废物。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023",
+      "population": "上述两种去向的一次性电子烟",
+      "denominator": "每周",
+      "value": 5000000,
+      "unit": "支/周（近似参照数，原文 almost）",
+      "method": "评估转引 Material Focus (2023)，脚注6；未列估算样本或加权方法。"
+    },
+    {
+      "fact_id": "UKIA-2-017",
+      "source_id": "UKIA",
+      "locator": "L268-L270",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 3",
+      "quote": "are typically discarded to general waste in a bin or littered, rather than recycled. In 2023, it \nwas estimated that almost 5 million disposable vapes were either littered or thrown away in \ngeneral waste every week in the UK, almost four times as much as the previous year.6",
+      "statement": "2023年英国每周以上述两种方式丢弃的一次性电子烟数量接近上一年的四倍。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023与上一年相比",
+      "population": "随处丢弃或混入一般废物的一次性电子烟",
+      "denominator": "上一年同口径每周数量",
+      "value": 4,
+      "unit": "倍（接近）",
+      "method": "评估转引 Material Focus (2023)，脚注6；未列估算样本或加权方法。"
+    },
+    {
+      "fact_id": "UKIA-2-018",
+      "source_id": "UKIA",
+      "locator": "L272-L273",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 4",
+      "quote": "4. Disposable vapes which are thrown in a bin with general waste end up in landfill or being \nincinerated, and they also pose a fire risk due to their lithium-ion batteries. Battery-related",
+      "statement": "与一般废物一起投放的一次性电子烟最终进入填埋或焚烧环节。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-019",
+      "source_id": "UKIA",
+      "locator": "L273-L278",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 4",
+      "quote": "incinerated, and they also pose a fire risk due to their lithium-ion batteries. Battery-related \nwaste fires that can be caused by the lithium-ion battery in electricals are a risk that waste \ncollection vehicles and waste transfer sites face. If a disposable vape ends up inside a bin or \nhousehold recycling lorry with other materials, they can be crushed in the waste and \nrecycling process. This increases the chances that they could be punctured and self-\ncombust, setting fire to dry and flammable waste or household recycling around them. This",
+      "statement": "评估指出，废物收运或处理中电池被挤压、刺破后可能起火，危及收运车辆和废物转运场所。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-020",
+      "source_id": "UKIA",
+      "locator": "L278-L281",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 4",
+      "quote": "combust, setting fire to dry and flammable waste or household recycling around them. This \nendangers the public and staff working on lorries and waste plants if fires are caused on the \nstreets and waste centres across the UK, creating damage which can end up costing local \ncouncils millions to repair. These waste fires also contribute to a high level of greenhouse",
+      "statement": "评估称，这类火灾会危及公众以及收运车辆和废物处理厂的工作人员。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-021",
+      "source_id": "UKIA",
+      "locator": "L280-L281",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 4",
+      "quote": "streets and waste centres across the UK, creating damage which can end up costing local \ncouncils millions to repair. These waste fires also contribute to a high level of greenhouse",
+      "statement": "评估称，相关火灾造成的损坏可能使地方议会承担数百万的修复费用；未给出具体个案。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-022",
+      "source_id": "UKIA",
+      "locator": "L281-L283",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 4",
+      "quote": "councils millions to repair. These waste fires also contribute to a high level of greenhouse \ngas emissions. It is estimated that lithium-ion batteries (not limited to those from vapes) are \nresponsible for approximately 48% (over 200) of all waste fires occurring in the UK each",
+      "statement": "评估指出，废物火灾也会造成较高的温室气体排放。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-023",
+      "source_id": "UKIA",
+      "locator": "L282-L283",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 4",
+      "quote": "gas emissions. It is estimated that lithium-ion batteries (not limited to those from vapes) are \nresponsible for approximately 48% (over 200) of all waste fires occurring in the UK each",
+      "statement": "英国每年发生的废物火灾中，约48%被归因于锂离子电池。",
+      "jurisdiction": "英国（UK）",
+      "product": "锂离子电池（不限于电子烟电池）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每年，具体统计年份未载",
+      "population": "英国锂离子电池相关废物火灾",
+      "denominator": "英国每年全部废物火灾",
+      "value": 48,
+      "unit": "%（约）",
+      "method": "正文跨页（L282-L283续L301-L302），归于Environmental Services Association；脚注7指向Material Focus (2023)，并非电子烟专属火灾调查。",
+      "support": [
+        {
+          "locator": "L301-L302",
+          "quote": "year according to the Environmental Services Association, costing around £158 million \nannually to waste operators, fire services and the environment.7"
+        }
+      ]
+    },
+    {
+      "fact_id": "UKIA-2-024",
+      "source_id": "UKIA",
+      "locator": "L282-L283",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 4",
+      "quote": "gas emissions. It is estimated that lithium-ion batteries (not limited to those from vapes) are \nresponsible for approximately 48% (over 200) of all waste fires occurring in the UK each",
+      "statement": "评估估计，英国每年超过200起废物火灾归因于锂离子电池。",
+      "jurisdiction": "英国（UK）",
+      "product": "锂离子电池（不限于电子烟电池）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每年，具体统计年份未载",
+      "population": "英国锂离子电池相关废物火灾",
+      "denominator": "每年",
+      "value": 200,
+      "unit": "起/年（超过）",
+      "method": "正文跨页（L282-L283续L301-L302），归于Environmental Services Association；脚注7指向Material Focus (2023)，并非电子烟专属火灾调查。",
+      "support": [
+        {
+          "locator": "L301-L302",
+          "quote": "year according to the Environmental Services Association, costing around £158 million \nannually to waste operators, fire services and the environment.7"
+        }
+      ]
+    },
+    {
+      "fact_id": "UKIA-2-025",
+      "source_id": "UKIA",
+      "locator": "L301-L302",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 4",
+      "quote": "year according to the Environmental Services Association, costing around £158 million \nannually to waste operators, fire services and the environment.7",
+      "statement": "评估估计，上述锂离子电池相关废物火灾对废物运营商、消防部门及环境造成的合计成本约为每年1.58亿英镑。",
+      "jurisdiction": "英国（UK）",
+      "product": "锂离子电池（不限于电子烟电池）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每年，具体统计年份未载",
+      "population": "英国电池相关废物火灾成本",
+      "denominator": "每年",
+      "value": 158000000,
+      "unit": "GBP/年（约）",
+      "method": "正文跨页（L282-L283续L301-L302），归于Environmental Services Association；脚注7指向Material Focus (2023)，并非电子烟专属火灾调查。 £158 million乘以100万。"
+    },
+    {
+      "fact_id": "UKIA-2-026",
+      "source_id": "UKIA",
+      "locator": "L304-L305",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 5",
+      "quote": "5. When disposable vapes are littered, they introduce plastic, nicotine salts, heavy metals, lead, \nmercury and flammable lithium-ion batteries into the natural environment.8 The chemicals",
+      "statement": "被随处丢弃的一次性电子烟可将塑料、尼古丁盐、包括铅和汞在内的重金属以及易燃锂离子电池带入自然环境。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-027",
+      "source_id": "UKIA",
+      "locator": "L305-L307",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 5",
+      "quote": "mercury and flammable lithium-ion batteries into the natural environment.8 The chemicals \ncan end up contaminating waterways and soil and can also be toxic and damaging to \nwildlife. When disposable vapes which have a plastic casing are littered, the plastic can",
+      "statement": "随处丢弃的一次性电子烟中的化学物质可能污染水道和土壤。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-028",
+      "source_id": "UKIA",
+      "locator": "L305-L307",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 5",
+      "quote": "mercury and flammable lithium-ion batteries into the natural environment.8 The chemicals \ncan end up contaminating waterways and soil and can also be toxic and damaging to \nwildlife. When disposable vapes which have a plastic casing are littered, the plastic can",
+      "statement": "随处丢弃的一次性电子烟中的化学物质可能对野生生物有毒并造成伤害。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-029",
+      "source_id": "UKIA",
+      "locator": "L307-L308",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 5",
+      "quote": "wildlife. When disposable vapes which have a plastic casing are littered, the plastic can \ngrind down into harmful microplastics. Disposable vapes are primarily littered in public",
+      "statement": "随处丢弃的一次性电子烟若有塑料外壳，外壳可能磨损成有害的微塑料。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-030",
+      "source_id": "UKIA",
+      "locator": "L308-L309",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 5",
+      "quote": "grind down into harmful microplastics. Disposable vapes are primarily littered in public \nspaces and this generates clean-up costs to local authorities (LAs).9",
+      "statement": "评估称，随处丢弃一次性电子烟的地点主要是公共空间。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-031",
+      "source_id": "UKIA",
+      "locator": "L308-L309",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 5",
+      "quote": "grind down into harmful microplastics. Disposable vapes are primarily littered in public \nspaces and this generates clean-up costs to local authorities (LAs).9",
+      "statement": "随处丢弃的一次性电子烟给地方当局（LAs）带来清理成本。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-032",
+      "source_id": "UKIA",
+      "locator": "L311-L312",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 6",
+      "quote": "6. Vapes, like other electricals, should not be placed in a general waste bin or littered, and \nshould be recycled through specialist routes and facilities instead. Current estimates indicate",
+      "statement": "评估建议电子烟应通过专门设施回收，而不应放入一般垃圾桶或随处丢弃。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "execution",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-033",
+      "source_id": "UKIA",
+      "locator": "L313-L315",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 6",
+      "quote": "that only 17% of vapers correctly recycle their disposable vapes upon disposal. 10  To be \nrecycled, they must be taken to a vape shop or electronic shop using disposable bins, or to a \nlocal Household Waste and Recycling Centre (HWRC) using designated bins. Of the",
+      "statement": "评估列出的交回途径为电子烟店或电子产品店的收集箱，或者当地家庭废物与回收中心（HWRC）的指定箱。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-034",
+      "source_id": "UKIA",
+      "locator": "L312-L313",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 6",
+      "quote": "should be recycled through specialist routes and facilities instead. Current estimates indicate \nthat only 17% of vapers correctly recycle their disposable vapes upon disposal. 10  To be",
+      "statement": "据评估引述的估算，处置一次性电子烟时正确回收的使用者仅占17%；这是人员比例。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估所引2023年资料；调查期未载",
+      "population": "处置一次性电子烟的使用者",
+      "denominator": "使用者（vapers），样本量未载",
+      "value": 17,
+      "unit": "%",
+      "method": "转引Material Focus (2023)，脚注10；非实际回收支数比例。"
+    },
+    {
+      "fact_id": "UKIA-2-035",
+      "source_id": "UKIA",
+      "locator": "L315-L317",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 6",
+      "quote": "local Household Waste and Recycling Centre (HWRC) using designated bins. Of the \ndisposable vapes returned to a shop or HWRC, it is estimated that only 1% end up actually \nbeing recycled due to limited recycling capacity and difficulty recycling these items.11  The",
+      "statement": "据估算，已交回商店或HWRC的一次性电子烟中，仅1%最终得到实际回收。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估所引2023年资料；统计期未载",
+      "population": "已交回的一次性电子烟",
+      "denominator": "交回商店或HWRC的支数，而非全部弃置量",
+      "value": 1,
+      "unit": "%",
+      "method": "转引Eunomia (2023)，脚注11；评估将此归因于回收能力有限及处理困难。"
+    },
+    {
+      "fact_id": "UKIA-2-036",
+      "source_id": "UKIA",
+      "locator": "L317-L319",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 6",
+      "quote": "being recycled due to limited recycling capacity and difficulty recycling these items.11  The \nremainder of vapes through this end-of-life route likely end up being sent to landfill given the \nEnvironment Agency’s guidance that disposable vapes should not be incinerated. 12",
+      "statement": "评估判断，沿商店或HWRC途径交回但未实际回收的其余电子烟很可能被填埋；不是已测得的填埋比例。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-037",
+      "source_id": "UKIA",
+      "locator": "L318-L319",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 6",
+      "quote": "remainder of vapes through this end-of-life route likely end up being sent to landfill given the \nEnvironment Agency’s guidance that disposable vapes should not be incinerated. 12",
+      "statement": "评估转述英格兰环境署（Environment Agency）的指引：一次性电子烟不应焚烧。",
+      "jurisdiction": "英国；该指引的具体适用地域本段未载",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "评估经Wastepack (2023)转述（脚注12）；非焚烧禁令条文。"
+    },
+    {
+      "fact_id": "UKIA-2-038",
+      "source_id": "UKIA",
+      "locator": "L321-L323",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 7",
+      "quote": "7. Disposable vapes are difficult and expensive to recycle.13  The only recycling process \navailable in the UK is manual dismantling  which is costly and time consuming since most \ndisposable vapes are not designed to be taken apart easily. 14  They are designed as one",
+      "statement": "评估称，当时英国唯一可用的一次性电子烟回收工艺是手工拆解。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-039",
+      "source_id": "UKIA",
+      "locator": "L321-L323",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 7",
+      "quote": "7. Disposable vapes are difficult and expensive to recycle.13  The only recycling process \navailable in the UK is manual dismantling  which is costly and time consuming since most \ndisposable vapes are not designed to be taken apart easily. 14  They are designed as one",
+      "statement": "评估称，多数一次性电子烟的设计不便拆开，使手工拆解费时且成本高。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-040",
+      "source_id": "UKIA",
+      "locator": "L323-L325",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 7",
+      "quote": "disposable vapes are not designed to be taken apart easily. 14  They are designed as one \nunit, requiring specific tools to remove the lithium-ion battery for recycling and careful \nhandling of components to avoid operator exposure to the remaining e-liquid.",
+      "statement": "一次性电子烟采用一体式设计，回收时需专门工具取出锂离子电池。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-041",
+      "source_id": "UKIA",
+      "locator": "L324-L325",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 7",
+      "quote": "unit, requiring specific tools to remove the lithium-ion battery for recycling and careful \nhandling of components to avoid operator exposure to the remaining e-liquid.",
+      "statement": "拆解时需谨慎处理零部件，以避免操作人员接触残余烟液。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-042",
+      "source_id": "UKIA",
+      "locator": "L331-L334",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 8",
+      "quote": "pay for collection and disposal schemes for WEEE. This means that all producers who place \nEEE on the UK market, including producers of disposable vapes, are responsible for \nfinancing the costs of the collection, treatment, recovery and environmentally sound disposal \nof WEEE.",
+      "statement": "据评估，在英国市场投放电气电子设备（EEE）的所有生产者，包括一次性电子烟生产者，均负责为WEEE的收集、处理、回收利用及环境无害处置提供资金。",
+      "jurisdiction": "英国（UK）",
+      "product": "废弃电气电子设备（WEEE），含废弃电子烟",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "EEE生产者",
+      "action": "负担WEEE收集、处理、回收利用及环境无害处置费用",
+      "conditions": "将EEE投放英国市场",
+      "exceptions": "本段未列；未核法规正文及修订。",
+      "legal_status": "影响评估描述的当时规则；未核截至研究截点的版本。",
+      "instrument_id": "UK-SI-2013-3113-version-unconfirmed"
+    },
+    {
+      "fact_id": "UKIA-2-043",
+      "source_id": "UKIA",
+      "locator": "L328-L331",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 8",
+      "quote": "disposable vapes. The Waste Electrical and Electronic Equipment (WEEE) Regulations \n2013 15  aim to encourage the reuse and recycling of these items by placing financial \nresponsibilities on producers and distributors of electrical and electronic equipment (EEE) to \npay for collection and disposal schemes for WEEE. This means that all producers who place",
+      "statement": "据评估，2013年WEEE法规也要求电气电子设备分销商为WEEE收集和处置计划承担财务责任。",
+      "jurisdiction": "英国（UK）",
+      "product": "废弃电气电子设备（WEEE），含废弃电子烟",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "EEE分销商",
+      "action": "为收集、处置计划承担财务责任",
+      "conditions": "具体适用条件本段未载",
+      "exceptions": "本段未列；未核法规正文及修订。",
+      "legal_status": "影响评估描述的当时规则；未核截至研究截点的版本。",
+      "instrument_id": "UK-SI-2013-3113-version-unconfirmed"
+    },
+    {
+      "fact_id": "UKIA-2-044",
+      "source_id": "UKIA",
+      "locator": "L359-L360",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 9",
+      "quote": "9. Under the WEEE regulations, EEE products are grouped into 14 categories. 16  Vapes fall \nwithin category 7, which covers toys, leisure and sports equipment. This creates a high",
+      "statement": "评估称，WEEE法规将电气电子设备分为14类。",
+      "jurisdiction": "英国（UK）",
+      "product": "废弃电气电子设备（WEEE），含废弃电子烟",
+      "family": "产品分类",
+      "topics": [
+        "classification",
+        "environment"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "EEE categories",
+      "instrument_id": "UK-SI-2013-3113-version-unconfirmed"
+    },
+    {
+      "fact_id": "UKIA-2-045",
+      "source_id": "UKIA",
+      "locator": "L359-L360",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 9",
+      "quote": "9. Under the WEEE regulations, EEE products are grouped into 14 categories. 16  Vapes fall \nwithin category 7, which covers toys, leisure and sports equipment. This creates a high",
+      "statement": "据评估，电子烟归入WEEE第7类，即玩具、休闲和运动设备（toys, leisure and sports equipment）。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "产品分类",
+      "topics": [
+        "classification",
+        "environment"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "category 7",
+      "instrument_id": "UK-SI-2013-3113-version-unconfirmed"
+    },
+    {
+      "fact_id": "UKIA-2-046",
+      "source_id": "UKIA",
+      "locator": "L360-L362",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 9",
+      "quote": "within category 7, which covers toys, leisure and sports equipment. This creates a high \nprobability that all producers within that category (whether vapes or otherwise) share in the \ncost of recycling vapes. However, the costs of recycling vapes are significantly higher than",
+      "statement": "评估判断，第7类的全部生产者很可能共同承担电子烟回收成本，包括不生产电子烟的企业；这不是实际分摊账目。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-047",
+      "source_id": "UKIA",
+      "locator": "L362-L364",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 9",
+      "quote": "cost of recycling vapes. However, the costs of recycling vapes are significantly higher than \nother category 7 products, with estimates of the cost of recycling a single vape to be £0.40-\n£1, and with costs by weight to be £5-£10 per kilogram.17  This categorisation means that it is",
+      "statement": "评估称，电子烟回收成本明显高于其他第7类产品。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-048",
+      "source_id": "UKIA",
+      "locator": "L362-L364",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 9",
+      "quote": "cost of recycling vapes. However, the costs of recycling vapes are significantly higher than \nother category 7 products, with estimates of the cost of recycling a single vape to be £0.40-\n£1, and with costs by weight to be £5-£10 per kilogram.17  This categorisation means that it is",
+      "statement": "每支电子烟的回收成本估计为0.40至1英镑。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "电子烟回收成本",
+      "denominator": "每支电子烟",
+      "value": 0.4,
+      "unit": "GBP/支",
+      "value_max": 1,
+      "method": "评估列出的区间估值；value为下界，value_max为上界。脚注17正文未随本批提供。"
+    },
+    {
+      "fact_id": "UKIA-2-049",
+      "source_id": "UKIA",
+      "locator": "L362-L364",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 9",
+      "quote": "cost of recycling vapes. However, the costs of recycling vapes are significantly higher than \nother category 7 products, with estimates of the cost of recycling a single vape to be £0.40-\n£1, and with costs by weight to be £5-£10 per kilogram.17  This categorisation means that it is",
+      "statement": "每千克电子烟的回收成本估计为5至10英镑。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "电子烟回收成本",
+      "denominator": "每千克电子烟",
+      "value": 5,
+      "unit": "GBP/kg",
+      "value_max": 10,
+      "method": "评估列出的区间估值；value为下界，value_max为上界。脚注17正文未随本批提供。"
+    },
+    {
+      "fact_id": "UKIA-2-050",
+      "source_id": "UKIA",
+      "locator": "L364-L366",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 9",
+      "quote": "£1, and with costs by weight to be £5-£10 per kilogram.17  This categorisation means that it is \nlikely that vapes producers will not cover the full cost of vapes collected for recycling, \nreducing the incentive for them to ensure that their products are easily recyclable. Capacity",
+      "statement": "评估判断，按第7类分摊成本，电子烟生产者可能不承担所收集电子烟的全部回收成本。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "structure",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-051",
+      "source_id": "UKIA",
+      "locator": "L364-L366",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 9",
+      "quote": "£1, and with costs by weight to be £5-£10 per kilogram.17  This categorisation means that it is \nlikely that vapes producers will not cover the full cost of vapes collected for recycling, \nreducing the incentive for them to ensure that their products are easily recyclable. Capacity",
+      "statement": "评估判断，这种成本分摊削弱了生产者把电子烟设计得易于回收的激励。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "technical"
+      ],
+      "chapters": [
+        "structure",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-052",
+      "source_id": "UKIA",
+      "locator": "L366-L369",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 9",
+      "quote": "reducing the incentive for them to ensure that their products are easily recyclable. Capacity \nis likely to be significantly lower than for other WEEE, with SWEEEP Kuusakoski, a large \nelectronics recycler, noting that they were able to process eight to ten tonnes of category 7 \nWEEE per hour, whereas processing a tonne of vapes would require operatives to manually",
+      "statement": "评估判断，电子烟处理能力很可能明显低于其他WEEE的处理能力。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-053",
+      "source_id": "UKIA",
+      "locator": "L367-L369",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 9",
+      "quote": "is likely to be significantly lower than for other WEEE, with SWEEEP Kuusakoski, a large \nelectronics recycler, noting that they were able to process eight to ten tonnes of category 7 \nWEEE per hour, whereas processing a tonne of vapes would require operatives to manually",
+      "statement": "回收商SWEEEP Kuusakoski称，该公司每小时能处理8至10吨第7类WEEE；这不是电子烟专线的处理速度。",
+      "jurisdiction": "英国（UK）",
+      "product": "第7类WEEE",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "SWEEEP Kuusakoski处理的第7类WEEE",
+      "denominator": "每小时",
+      "value": 8,
+      "unit": "吨/小时",
+      "value_max": 10,
+      "method": "单一回收商自报，脚注18未核。value与value_max分别为范围下界和上界。"
+    },
+    {
+      "fact_id": "UKIA-2-054",
+      "source_id": "UKIA",
+      "locator": "L368-L370",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 9",
+      "quote": "electronics recycler, noting that they were able to process eight to ten tonnes of category 7 \nWEEE per hour, whereas processing a tonne of vapes would require operatives to manually \ndisassemble approximately 37,000 vapes.18",
+      "statement": "据同一回收商说明，处理一吨电子烟需要操作人员手工拆解约37,000支电子烟。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "SWEEEP Kuusakoski所述电子烟处理作业",
+      "denominator": "每吨电子烟",
+      "value": 37000,
+      "unit": "支/吨（约）",
+      "method": "单一回收商说明，脚注18未核；不是每小时拆解量。"
+    },
+    {
+      "fact_id": "UKIA-2-055",
+      "source_id": "UKIA",
+      "locator": "L372-L373",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 10",
+      "quote": "10. Furthermore, compliance with the WEEE regulations by vape producers is estimated to be \nlow, particularly among producers and convenience stores. Until recently, retailers that sold",
+      "statement": "评估认为，电子烟生产者对WEEE要求的合规程度低，并特别提到生产者及便利店；未给出合规率。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "environment"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-056",
+      "source_id": "UKIA",
+      "locator": "L373-L375",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 10",
+      "quote": "low, particularly among producers and convenience stores. Until recently, retailers that sold \nover £100,000 worth of vapes were obliged to offer take-back services for recycling (i.e. they \nmust provide a vape disposal bin in store). There are low levels of awareness amongst store",
+      "statement": "评估称，2024年1月改变门槛前，电子烟销售额超过£100,000的零售商须提供回收服务，即在店内设置电子烟弃置箱。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "零售回收",
+      "topics": [
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售电子烟的零售商",
+      "action": "提供回收服务（店内设箱）",
+      "conditions": "电子烟销售额严格超过£100,000；计算期间未载",
+      "exceptions": "本段未列；未核法规正文及修订。",
+      "legal_status": "评估描述的历史门槛，非截点现行规则。",
+      "instrument_id": "UK-SI-2013-3113-version-unconfirmed",
+      "value": 100000,
+      "unit": "GBP（严格超过）"
+    },
+    {
+      "fact_id": "UKIA-2-057",
+      "source_id": "UKIA",
+      "locator": "L375-L377",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 10",
+      "quote": "must provide a vape disposal bin in store). There are low levels of awareness amongst store \nowners and distributors for takeback schemes, as well as low levels of customer \nparticipation reported.19  In January 2024, these thresholds changed with it now being a",
+      "statement": "评估称，店主与分销商对回收计划的知晓程度低。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-058",
+      "source_id": "UKIA",
+      "locator": "L376-L377",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 10",
+      "quote": "owners and distributors for takeback schemes, as well as low levels of customer \nparticipation reported.19  In January 2024, these thresholds changed with it now being a",
+      "statement": "评估称，据报告消费者参与回收计划的程度低；未给出参与率。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    },
+    {
+      "fact_id": "UKIA-2-059",
+      "source_id": "UKIA",
+      "locator": "L377-L379",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 10",
+      "quote": "participation reported.19  In January 2024, these thresholds changed with it now being a \nrequirement for all retailers of vape products to provide take-back for recycling of used vape \nproducts on a one-for-one, like-for-like basis.",
+      "statement": "据评估，电子烟零售商回收义务的销售额门槛于2024年1月改变。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "零售回收",
+      "topics": [
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2024-01",
+      "event_type": "零售回收义务门槛变更",
+      "legal_status": "评估记载已变更；具体修订文本未核。",
+      "instrument_id": "UK-SI-2013-3113-version-unconfirmed"
+    },
+    {
+      "fact_id": "UKIA-2-060",
+      "source_id": "UKIA",
+      "locator": "L377-L379",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 10",
+      "quote": "participation reported.19  In January 2024, these thresholds changed with it now being a \nrequirement for all retailers of vape products to provide take-back for recycling of used vape \nproducts on a one-for-one, like-for-like basis.",
+      "statement": "据评估，自2024年1月起，所有电子烟产品零售商均须按一换一、同类换同类的条件接收用过的电子烟产品以供回收。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "零售回收",
+      "topics": [
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2024-01",
+      "actor": "所有电子烟产品零售商",
+      "action": "接收用过的电子烟产品供回收",
+      "conditions": "one-for-one, like-for-like（一换一、同类换同类）",
+      "exceptions": "本段未列；未核法规正文及修订。",
+      "legal_status": "影响评估描述的当时规则；未核截至研究截点的版本。",
+      "instrument_id": "UK-SI-2013-3113-version-unconfirmed"
+    },
+    {
+      "fact_id": "UKIA-2-061",
+      "source_id": "UKIA",
+      "locator": "L381-L382",
+      "pinpoint": "Evidence Base — Problem under consideration, para. 11",
+      "quote": "11. It is also important to note that the WEEE regulations are currently being reviewed with one \nof the proposed changes within these regulations being for vapes to become their own",
+      "statement": "评估撰写时，WEEE法规正在审查中；本段末句不完整，不能据此认定拟议分类已经实施。",
+      "jurisdiction": "英国（UK）",
+      "product": "废弃电气电子设备（WEEE），含废弃电子烟",
+      "family": "政策动向",
+      "topics": [
+        "outlook",
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "instrument_id": "UK-SI-2013-3113-version-unconfirmed",
+      "method": "影响评估正文的定性说明；未核原始研究。"
+    }
+  ],
+  "origin_id": "Defra-UKIA-2024-176",
+  "version_status": "uncertain",
+  "version_basis": "来源S64标为UKIA 2024/176（2024年），URL对应编号一致。L246起是影响评估的Evidence Base，而非法规正文；L352-L353仅指向SI 2013/3113的made版本。未提供修订或截至2026-12-22的效力记录。",
+  "dataset_id": null,
+  "gap": "已读L208-L382；L208-L239仅为目录，未将标题当作实测结果。已提取第1至10段及第11段可确认的审查状态。第11段末句在L382截断；未见脚注16至19全文、目录所列附件A/B、表40或对应关税口径，未抽取关税。L282-L283与L301-L302为同一跨页句，火灾口径不限于电子烟。评估引用多项不同来源，其中脚注6与10同引Material Focus (2023)，非独立数据；原始调查的样本、估算方法未核。WEEE条款、门槛调整的具体文书、例外及截点效力待核。"
+}

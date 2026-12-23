@@ -1,0 +1,1567 @@
+{
+  "Facts": [
+    {
+      "fact_id": "RETADV-F001",
+      "source_id": "RETADV",
+      "locator": "L142",
+      "pinpoint": "E-cigarette and vape advice for retailers and producers",
+      "quote": "In the following information we provide you with advice on how to identify if you are a retailer or producer of e-cigarette and vaping products in accordance with Part 6  of the  Tobacco and Related Products Regulations (TRPR) 2016 which sets out the requirements for e-cigarettes and refill containers.",
+      "statement": "MHRA 以 Tobacco and Related Products Regulations (TRPR) 2016 的 Part 6 为区分零售商和生产者的依据；该部分涉及电子烟和补充容器。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "法源范围",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "features",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F002",
+      "source_id": "RETADV",
+      "locator": "L144",
+      "pinpoint": "E-cigarette and vape advice for retailers and producers",
+      "quote": "Producers must submit information about their products to the MHRA through the MHRA Submission Portal and European Common Entry Gate (EU-CEG) notification portal for UK wide supply.",
+      "statement": "为在全英国供货，生产者必须通过 MHRA Submission Portal 和 European Common Entry Gate (EU-CEG) 两个门户向 MHRA 提交产品信息。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "通过两个门户提交产品信息",
+      "conditions": "UK wide supply，不等同于仅面向一个地区",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F003",
+      "source_id": "RETADV",
+      "locator": "L148-L150",
+      "pinpoint": "Electronic cigarette",
+      "quote": "Electronic cigarette:\n\n A product that delivers nicotine-containing vapour via a mouthpiece, including components such as cartridges, tanks, and the device itself.",
+      "statement": "指南开头将电子烟界定为经吸嘴输送含尼古丁蒸气的产品，包括烟弹、储液罐和设备本体等组件。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟（Electronic cigarette）",
+      "family": "指南定义",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Electronic cigarette"
+    },
+    {
+      "fact_id": "RETADV-F004",
+      "source_id": "RETADV",
+      "locator": "L152-L154",
+      "pinpoint": "Refill container",
+      "quote": "Refill container:\n\n A receptacle for holding nicotine-containing liquid, commonly known as e-liquids.",
+      "statement": "指南开头将补充容器界定为盛放含尼古丁液体的容器。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "含尼古丁补充容器",
+      "family": "指南定义",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Refill container"
+    },
+    {
+      "fact_id": "RETADV-F005",
+      "source_id": "RETADV",
+      "locator": "L160",
+      "pinpoint": "Differences between a retailer and a producer",
+      "quote": "If you are only a retailer of e-cigarette or vape products, you do not need to notify any products you sell unless you are also a ‘producer’ of the product.",
+      "statement": "只零售电子烟或雾化产品者，无须就所售产品自行通报。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及雾化产品",
+      "family": "产品通报",
+      "topics": [
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "无须自行通报",
+      "conditions": "仅为零售商",
+      "exceptions": "同时是该产品生产者的不适用。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F006",
+      "source_id": "RETADV",
+      "locator": "L162",
+      "pinpoint": "Differences between a retailer and a producer",
+      "quote": "A producer is anyone who manufactures or imports e-cigarette or refill container products and anyone who re-brands them as their own. If you qualify as a producer, please see the Advice for Producers of e-Cigarette and vape Products for putting a new products onto the UK market.",
+      "statement": "就电子烟或补充容器而言，制造、进口或改用自有品牌三者满足其一，即属于生产者。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "指南定义",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "producer"
+    },
+    {
+      "fact_id": "RETADV-F007",
+      "source_id": "RETADV",
+      "locator": "L164",
+      "pinpoint": "Differences between a retailer and a producer",
+      "quote": "If you import or re-brand products, check with your supplier whether they have already made a UK notification for the specific product you sell. If they have done so, you do not need to submit a duplicate notification.",
+      "statement": "进口或改用自有品牌者，应向供应商核实所售具体产品是否已在英国通报。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口或换牌者",
+      "action": "向供应商核实",
+      "conditions": "进口或改用自有品牌",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南建议，非独立法定义务",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F008",
+      "source_id": "RETADV",
+      "locator": "L164",
+      "pinpoint": "Differences between a retailer and a producer",
+      "quote": "If you import or re-brand products, check with your supplier whether they have already made a UK notification for the specific product you sell. If they have done so, you do not need to submit a duplicate notification.",
+      "statement": "供应商已在英国通报同一具体产品时，进口或换牌者无须重复通报。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口或换牌者",
+      "action": "免重复通报",
+      "conditions": "供应商已就所售具体产品作英国通报",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F009",
+      "source_id": "RETADV",
+      "locator": "L166",
+      "pinpoint": "Differences between a retailer and a producer",
+      "quote": "Products which have been successfully notified as compliant via MHRA Submissions will be published directly on the MHRA  publication home page . Selecting the “ECIG” tile will provide direct access to the GB notified products list, published since 1 January 2021. Our publication home page also includes links for products successfully notified for Northern Ireland since 1 January 2021 and historic UK publications notified up to 31 December 2020.",
+      "statement": "经 MHRA Submissions 成功按合规产品通报的产品会直接公布在 MHRA publication home page。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F010",
+      "source_id": "RETADV",
+      "locator": "L166",
+      "pinpoint": "Differences between a retailer and a producer",
+      "quote": "Products which have been successfully notified as compliant via MHRA Submissions will be published directly on the MHRA  publication home page . Selecting the “ECIG” tile will provide direct access to the GB notified products list, published since 1 January 2021. Our publication home page also includes links for products successfully notified for Northern Ireland since 1 January 2021 and historic UK publications notified up to 31 December 2020.",
+      "statement": "MHRA 发布主页的“ECIG”入口可查自 1 January 2021 起公布的大不列颠通报名单。",
+      "jurisdiction": "Great Britain",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F011",
+      "source_id": "RETADV",
+      "locator": "L166",
+      "pinpoint": "Differences between a retailer and a producer",
+      "quote": "Products which have been successfully notified as compliant via MHRA Submissions will be published directly on the MHRA  publication home page . Selecting the “ECIG” tile will provide direct access to the GB notified products list, published since 1 January 2021. Our publication home page also includes links for products successfully notified for Northern Ireland since 1 January 2021 and historic UK publications notified up to 31 December 2020.",
+      "statement": "MHRA 发布主页链接至自 1 January 2021 起成功通报的北爱尔兰产品记录。",
+      "jurisdiction": "Northern Ireland",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F012",
+      "source_id": "RETADV",
+      "locator": "L166",
+      "pinpoint": "Differences between a retailer and a producer",
+      "quote": "Products which have been successfully notified as compliant via MHRA Submissions will be published directly on the MHRA  publication home page . Selecting the “ECIG” tile will provide direct access to the GB notified products list, published since 1 January 2021. Our publication home page also includes links for products successfully notified for Northern Ireland since 1 January 2021 and historic UK publications notified up to 31 December 2020.",
+      "statement": "MHRA 发布主页链接至截至 31 December 2020 的英国历史通报记录。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F013",
+      "source_id": "RETADV",
+      "locator": "L168",
+      "pinpoint": "Differences between a retailer and a producer",
+      "quote": "Products may not legally be supplied until the notification has been published on the relevant list for Great Britain and/or Northern Ireland. Historic notifications published by the MHRA continue to be legal for supply in Great Britain and Northern Ireland.",
+      "statement": "在 Great Britain 和／或 Northern Ireland 相应名单公布通报前，不得合法供应产品。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "供应者",
+      "action": "公布前不得供应",
+      "conditions": "按拟供货地区查看相应名单",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F014",
+      "source_id": "RETADV",
+      "locator": "L168",
+      "pinpoint": "Differences between a retailer and a producer",
+      "quote": "Products may not legally be supplied until the notification has been published on the relevant list for Great Britain and/or Northern Ireland. Historic notifications published by the MHRA continue to be legal for supply in Great Britain and Northern Ireland.",
+      "statement": "MHRA 已公布的历史通报在 Great Britain 和 Northern Ireland 均继续有效，可用作供货的通报依据。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "供应者",
+      "action": "可继续依据历史通报供货",
+      "conditions": "MHRA 已公布历史通报",
+      "exceptions": "不代表免于其他合规要求（见 L176、L218）。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F015",
+      "source_id": "RETADV",
+      "locator": "L174",
+      "pinpoint": "Advice for retailers",
+      "quote": "Retailers must adhere to the Tobacco and Related Products Regulations (TRPR) regarding nicotine concentration (maximum 20mg/ml) and presentation size (maximum 10ml for refill containers and 2ml for e-cigarettes) for products sold to end consumers, regardless of whether the end consumer intends to modify the product.",
+      "statement": "零售商向最终消费者销售时，尼古丁浓度不得超过 20mg/ml，即使消费者打算改装产品也不例外。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "技术规格",
+      "topics": [
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "遵守尼古丁浓度上限",
+      "conditions": "向最终消费者销售，不论消费者是否打算改装产品",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）",
+      "value": 20,
+      "unit": "mg/ml"
+    },
+    {
+      "fact_id": "RETADV-F016",
+      "source_id": "RETADV",
+      "locator": "L174",
+      "pinpoint": "Advice for retailers",
+      "quote": "Retailers must adhere to the Tobacco and Related Products Regulations (TRPR) regarding nicotine concentration (maximum 20mg/ml) and presentation size (maximum 10ml for refill containers and 2ml for e-cigarettes) for products sold to end consumers, regardless of whether the end consumer intends to modify the product.",
+      "statement": "零售商向最终消费者销售时，补充容器容量不得超过 10ml，即使消费者打算改装产品也不例外。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "含尼古丁补充容器",
+      "family": "技术规格",
+      "topics": [
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "遵守补充容器容量上限",
+      "conditions": "向最终消费者销售，不论消费者是否打算改装产品",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）",
+      "value": 10,
+      "unit": "ml"
+    },
+    {
+      "fact_id": "RETADV-F017",
+      "source_id": "RETADV",
+      "locator": "L174",
+      "pinpoint": "Advice for retailers",
+      "quote": "Retailers must adhere to the Tobacco and Related Products Regulations (TRPR) regarding nicotine concentration (maximum 20mg/ml) and presentation size (maximum 10ml for refill containers and 2ml for e-cigarettes) for products sold to end consumers, regardless of whether the end consumer intends to modify the product.",
+      "statement": "零售商向最终消费者销售时，电子烟容量不得超过 2ml，即使消费者打算改装产品也不例外。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟（Electronic cigarette）",
+      "family": "技术规格",
+      "topics": [
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "遵守电子烟容量上限",
+      "conditions": "向最终消费者销售，不论消费者是否打算改装产品",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）",
+      "value": 2,
+      "unit": "ml"
+    },
+    {
+      "fact_id": "RETADV-F018",
+      "source_id": "RETADV",
+      "locator": "L176",
+      "pinpoint": "Advice for retailers",
+      "quote": "When procuring new supplies of e-cigarette or e-liquid products, always ensure that a notification has been published in one of the Notified Product lists provided above. If you cannot locate the product on the MHRA’s website, request your supplier to confirm proper notification and publication and provide the necessary details to verify the product’s status. If a product notification is not yet published, it should not be supplied to you. Please be aware that the publication of a notified product does not guarantee its compliance with UK labelling requirements. It is the retailer’s responsibility to ensure that all supplied products comply with the UK’s regulations. For further requirements, view the E-Cigarette/vape products Regulator Profiles.",
+      "statement": "采购新货时，零售商应确认产品通报已登上相应名单。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟或烟液",
+      "family": "产品通报",
+      "topics": [
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "核实名单公布状态",
+      "conditions": "采购电子烟或烟液新货",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南建议，非独立法定义务",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F019",
+      "source_id": "RETADV",
+      "locator": "L176",
+      "pinpoint": "Advice for retailers",
+      "quote": "When procuring new supplies of e-cigarette or e-liquid products, always ensure that a notification has been published in one of the Notified Product lists provided above. If you cannot locate the product on the MHRA’s website, request your supplier to confirm proper notification and publication and provide the necessary details to verify the product’s status. If a product notification is not yet published, it should not be supplied to you. Please be aware that the publication of a notified product does not guarantee its compliance with UK labelling requirements. It is the retailer’s responsibility to ensure that all supplied products comply with the UK’s regulations. For further requirements, view the E-Cigarette/vape products Regulator Profiles.",
+      "statement": "零售商在 MHRA 网站找不到产品时，应要求供应商确认已通报并公布，并提供可核实的详情。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟或烟液",
+      "family": "产品通报",
+      "topics": [
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "向供应商索取核实资料",
+      "conditions": "采购时在网站上找不到产品",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南建议，非独立法定义务",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F020",
+      "source_id": "RETADV",
+      "locator": "L176",
+      "pinpoint": "Advice for retailers",
+      "quote": "When procuring new supplies of e-cigarette or e-liquid products, always ensure that a notification has been published in one of the Notified Product lists provided above. If you cannot locate the product on the MHRA’s website, request your supplier to confirm proper notification and publication and provide the necessary details to verify the product’s status. If a product notification is not yet published, it should not be supplied to you. Please be aware that the publication of a notified product does not guarantee its compliance with UK labelling requirements. It is the retailer’s responsibility to ensure that all supplied products comply with the UK’s regulations. For further requirements, view the E-Cigarette/vape products Regulator Profiles.",
+      "statement": "产品通报尚未公布时，不应向采购的零售商供货。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟或烟液",
+      "family": "产品通报",
+      "topics": [
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "供应者",
+      "action": "不应供货",
+      "conditions": "通报尚未公布",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F021",
+      "source_id": "RETADV",
+      "locator": "L176",
+      "pinpoint": "Advice for retailers",
+      "quote": "When procuring new supplies of e-cigarette or e-liquid products, always ensure that a notification has been published in one of the Notified Product lists provided above. If you cannot locate the product on the MHRA’s website, request your supplier to confirm proper notification and publication and provide the necessary details to verify the product’s status. If a product notification is not yet published, it should not be supplied to you. Please be aware that the publication of a notified product does not guarantee its compliance with UK labelling requirements. It is the retailer’s responsibility to ensure that all supplied products comply with the UK’s regulations. For further requirements, view the E-Cigarette/vape products Regulator Profiles.",
+      "statement": "MHRA 明示，公布通报并不保证产品符合英国标签要求。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟或烟液",
+      "family": "标签",
+      "topics": [
+        "packaging",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "features",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F022",
+      "source_id": "RETADV",
+      "locator": "L176",
+      "pinpoint": "Advice for retailers",
+      "quote": "When procuring new supplies of e-cigarette or e-liquid products, always ensure that a notification has been published in one of the Notified Product lists provided above. If you cannot locate the product on the MHRA’s website, request your supplier to confirm proper notification and publication and provide the necessary details to verify the product’s status. If a product notification is not yet published, it should not be supplied to you. Please be aware that the publication of a notified product does not guarantee its compliance with UK labelling requirements. It is the retailer’s responsibility to ensure that all supplied products comply with the UK’s regulations. For further requirements, view the E-Cigarette/vape products Regulator Profiles.",
+      "statement": "零售商负有确保所供应产品符合英国规定的责任。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟或烟液",
+      "family": "合规责任",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "确保所供产品合规",
+      "conditions": "包括通报已经公布的产品",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F023",
+      "source_id": "RETADV",
+      "locator": "L180",
+      "pinpoint": "Underage Sales",
+      "quote": "Retailers are also required to operate suitable Age Verification Policies when selling vaping products, ensuring they do not sell to those aged under 18 years old. Nicotine containing vaping products are age restricted under The Nicotine Inhaling Products (Age of Sale and Proxy Purchasing) Regulations 2015 . This regulation is enforced by regional Trading Standards services. The Chartered Trading Standards Institute has produced guidance to assist retailers in meeting their obligations which is available on their Business Companion website. Additional retail guidance and downloadable materials are also available from the Association of Convenience Stores (ACS) as part of their Responsible Retail Campaign for vaping products in order to:",
+      "statement": "销售雾化产品时，零售商须实施适当的年龄核验政策（Age Verification Policies）。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及雾化产品",
+      "family": "年龄核验",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "实施年龄核验政策",
+      "conditions": "零售销售雾化产品；本段明确援引的年龄法规针对含尼古丁产品",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F024",
+      "source_id": "RETADV",
+      "locator": "L180",
+      "pinpoint": "Underage Sales",
+      "quote": "Retailers are also required to operate suitable Age Verification Policies when selling vaping products, ensuring they do not sell to those aged under 18 years old. Nicotine containing vaping products are age restricted under The Nicotine Inhaling Products (Age of Sale and Proxy Purchasing) Regulations 2015 . This regulation is enforced by regional Trading Standards services. The Chartered Trading Standards Institute has produced guidance to assist retailers in meeting their obligations which is available on their Business Companion website. Additional retail guidance and downloadable materials are also available from the Association of Convenience Stores (ACS) as part of their Responsible Retail Campaign for vaping products in order to:",
+      "statement": "指南要求零售商不得向未满18岁者销售雾化产品；其所引 2015 年法规明确针对含尼古丁产品。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及雾化产品",
+      "family": "年龄门槛",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "不得向未满18岁者销售",
+      "conditions": "零售销售；不据此推定该法规对无尼古丁产品的适用",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）",
+      "value": 18,
+      "unit": "岁"
+    },
+    {
+      "fact_id": "RETADV-F025",
+      "source_id": "RETADV",
+      "locator": "L180",
+      "pinpoint": "Underage Sales",
+      "quote": "Retailers are also required to operate suitable Age Verification Policies when selling vaping products, ensuring they do not sell to those aged under 18 years old. Nicotine containing vaping products are age restricted under The Nicotine Inhaling Products (Age of Sale and Proxy Purchasing) Regulations 2015 . This regulation is enforced by regional Trading Standards services. The Chartered Trading Standards Institute has produced guidance to assist retailers in meeting their obligations which is available on their Business Companion website. Additional retail guidance and downloadable materials are also available from the Association of Convenience Stores (ACS) as part of their Responsible Retail Campaign for vaping products in order to:",
+      "statement": "据指南，The Nicotine Inhaling Products (Age of Sale and Proxy Purchasing) Regulations 2015 的执法由地区 Trading Standards services 承担。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "含尼古丁雾化产品",
+      "family": "执法分工",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F026",
+      "source_id": "RETADV",
+      "locator": "L180",
+      "pinpoint": "Underage Sales",
+      "quote": "Retailers are also required to operate suitable Age Verification Policies when selling vaping products, ensuring they do not sell to those aged under 18 years old. Nicotine containing vaping products are age restricted under The Nicotine Inhaling Products (Age of Sale and Proxy Purchasing) Regulations 2015 . This regulation is enforced by regional Trading Standards services. The Chartered Trading Standards Institute has produced guidance to assist retailers in meeting their obligations which is available on their Business Companion website. Additional retail guidance and downloadable materials are also available from the Association of Convenience Stores (ACS) as part of their Responsible Retail Campaign for vaping products in order to:",
+      "statement": "Chartered Trading Standards Institute 在 Business Companion 网站提供帮助零售商履责的指南。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及雾化产品",
+      "family": "零售指导",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F027",
+      "source_id": "RETADV",
+      "locator": "L180-L182",
+      "pinpoint": "Underage Sales",
+      "quote": "Retailers are also required to operate suitable Age Verification Policies when selling vaping products, ensuring they do not sell to those aged under 18 years old. Nicotine containing vaping products are age restricted under The Nicotine Inhaling Products (Age of Sale and Proxy Purchasing) Regulations 2015 . This regulation is enforced by regional Trading Standards services. The Chartered Trading Standards Institute has produced guidance to assist retailers in meeting their obligations which is available on their Business Companion website. Additional retail guidance and downloadable materials are also available from the Association of Convenience Stores (ACS) as part of their Responsible Retail Campaign for vaping products in order to:\n\n Support retailers in communicating their robust age restricted sales policies on vapes to customers",
+      "statement": "Association of Convenience Stores (ACS) 的 Responsible Retail Campaign 提供零售材料，其目标之一是向顾客说明雾化产品的限龄销售政策。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及雾化产品",
+      "family": "零售指导",
+      "topics": [
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F028",
+      "source_id": "RETADV",
+      "locator": "L180-L184",
+      "pinpoint": "Underage Sales",
+      "quote": "Retailers are also required to operate suitable Age Verification Policies when selling vaping products, ensuring they do not sell to those aged under 18 years old. Nicotine containing vaping products are age restricted under The Nicotine Inhaling Products (Age of Sale and Proxy Purchasing) Regulations 2015 . This regulation is enforced by regional Trading Standards services. The Chartered Trading Standards Institute has produced guidance to assist retailers in meeting their obligations which is available on their Business Companion website. Additional retail guidance and downloadable materials are also available from the Association of Convenience Stores (ACS) as part of their Responsible Retail Campaign for vaping products in order to:\n\n Support retailers in communicating their robust age restricted sales policies on vapes to customers\n\n Educate retailers and consumers on what to look for when identifying illicit or fake vapes",
+      "statement": "Association of Convenience Stores (ACS) 的 Responsible Retail Campaign 提供零售材料，其目标之一是帮助零售商和消费者识别非法或假冒产品。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及雾化产品",
+      "family": "零售指导",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F029",
+      "source_id": "RETADV",
+      "locator": "L180-L186",
+      "pinpoint": "Underage Sales",
+      "quote": "Retailers are also required to operate suitable Age Verification Policies when selling vaping products, ensuring they do not sell to those aged under 18 years old. Nicotine containing vaping products are age restricted under The Nicotine Inhaling Products (Age of Sale and Proxy Purchasing) Regulations 2015 . This regulation is enforced by regional Trading Standards services. The Chartered Trading Standards Institute has produced guidance to assist retailers in meeting their obligations which is available on their Business Companion website. Additional retail guidance and downloadable materials are also available from the Association of Convenience Stores (ACS) as part of their Responsible Retail Campaign for vaping products in order to:\n\n Support retailers in communicating their robust age restricted sales policies on vapes to customers\n\n Educate retailers and consumers on what to look for when identifying illicit or fake vapes\n\n Encourage retailers to report illegal activity by other businesses when they see it.",
+      "statement": "Association of Convenience Stores (ACS) 的 Responsible Retail Campaign 提供零售材料，其目标之一是鼓励零售商发现其他商家的违法活动时举报。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及雾化产品",
+      "family": "零售指导",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F030",
+      "source_id": "RETADV",
+      "locator": "L194-L196",
+      "pinpoint": "Electronic Cigarette",
+      "quote": "Electronic Cigarette:\n\n A product capable of delivering nicotine-containing vapor through a mouthpiece or any of its components, including cartridges, tanks, and the device itself (excluding cartridges or tanks).",
+      "statement": "在 Electronic Cigarette 小节，指南用“能够”经吸嘴输送含尼古丁蒸气界定产品，并涵盖组件；烟弹、储液罐单列，设备本体带有“excluding cartridges or tanks”限定。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟（Electronic cigarette）",
+      "family": "指南定义",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Electronic Cigarette"
+    },
+    {
+      "fact_id": "RETADV-F031",
+      "source_id": "RETADV",
+      "locator": "L198",
+      "pinpoint": "Electronic Cigarette",
+      "quote": "E-cigarette products and component elements sold separately containing or potentially containing nicotine require notification. However, items like mouthpieces, batteries, and similar components do not need notification.",
+      "statement": "电子烟产品及单独出售、含或可能含尼古丁的组件须通报。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及组件",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "须通报",
+      "conditions": "组件单独销售，且含或可能含尼古丁",
+      "exceptions": "吸嘴、电池及类似组件不需通报。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F032",
+      "source_id": "RETADV",
+      "locator": "L198",
+      "pinpoint": "Electronic Cigarette",
+      "quote": "E-cigarette products and component elements sold separately containing or potentially containing nicotine require notification. However, items like mouthpieces, batteries, and similar components do not need notification.",
+      "statement": "吸嘴、电池及类似组件无须通报。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "吸嘴、电池及类似组件",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "无须通报",
+      "conditions": "按本段所举组件类别",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F033",
+      "source_id": "RETADV",
+      "locator": "L202",
+      "pinpoint": "Scope of Regulation",
+      "quote": "Products not meeting the above definition (for example: e-cigarettes without nicotine or 0% nicotine e-liquids) fall outside the scope of TRPR and are regulated under General Product Safety Regulations. Please note that the regulation include all forms of Nicotine, including synthetic.",
+      "statement": "指南将不符合上述定义的产品（例如无尼古丁电子烟或 0% 尼古丁烟液）列在 TRPR 范围之外。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "不符合指南电子烟定义的产品",
+      "family": "适用范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "features",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F034",
+      "source_id": "RETADV",
+      "locator": "L202",
+      "pinpoint": "Scope of Regulation",
+      "quote": "Products not meeting the above definition (for example: e-cigarettes without nicotine or 0% nicotine e-liquids) fall outside the scope of TRPR and are regulated under General Product Safety Regulations. Please note that the regulation include all forms of Nicotine, including synthetic.",
+      "statement": "指南称，不符合上述定义的产品受 General Product Safety Regulations 监管。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "不符合指南电子烟定义的产品",
+      "family": "适用范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "features",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F035",
+      "source_id": "RETADV",
+      "locator": "L202",
+      "pinpoint": "Scope of Regulation",
+      "quote": "Products not meeting the above definition (for example: e-cigarettes without nicotine or 0% nicotine e-liquids) fall outside the scope of TRPR and are regulated under General Product Safety Regulations. Please note that the regulation include all forms of Nicotine, including synthetic.",
+      "statement": "指南称有关规定涵盖所有形式的尼古丁，包括合成尼古丁。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "含尼古丁产品",
+      "family": "适用范围",
+      "topics": [
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "features",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F036",
+      "source_id": "RETADV",
+      "locator": "L206",
+      "pinpoint": "Extender and Replacement Tanks",
+      "quote": "Tanks exceeding 2ml capacity are non-compliant with regulations and cannot be supplied in the UK, even as part of a notified product/kit for sale.",
+      "statement": "超过 2ml 的储液罐不得在英国供应，即使属于已通报的产品或套装。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "扩容或替换储液罐",
+      "family": "技术规格",
+      "topics": [
+        "technical",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "供应者",
+      "action": "不得供应",
+      "conditions": "储液罐容量超过 2ml",
+      "exceptions": "已通报的产品或套装不构成例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）",
+      "value": 2,
+      "unit": "ml"
+    },
+    {
+      "fact_id": "RETADV-F037",
+      "source_id": "RETADV",
+      "locator": "L208",
+      "pinpoint": "Extender and Replacement Tanks",
+      "quote": "Products with non-essential components modifying tank size, like plastic plugs, are considered non-compliant.",
+      "statement": "使用非必要组件（如塑料塞）改变储液罐大小的产品被指南认定为不合规。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "配非必要调容组件的产品",
+      "family": "技术规格",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "features",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 MHRA 指南网页快照；记录页面说明，不是独立执法或市场调查。"
+    },
+    {
+      "fact_id": "RETADV-F038",
+      "source_id": "RETADV",
+      "locator": "L212",
+      "pinpoint": "Novel Vaping Products (Refill docking, squonkers and similar products)",
+      "quote": "Novel Vaping Products with a reservoir or tank exceeding 2ml capacity do not meet regulations and cannot be supplied in the UK.",
+      "statement": "新型雾化产品的储液器或储液罐超过 2ml 时，不得在英国供应。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "新型雾化产品（Novel Vaping Products）",
+      "family": "技术规格",
+      "topics": [
+        "technical",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "供应者",
+      "action": "不得供应",
+      "conditions": "reservoir 或 tank 容量超过 2ml；包括 refill docking、squonkers 及类似产品",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）",
+      "value": 2,
+      "unit": "ml"
+    },
+    {
+      "fact_id": "RETADV-F039",
+      "source_id": "RETADV",
+      "locator": "L214",
+      "pinpoint": "Novel Vaping Products (Refill docking, squonkers and similar products)",
+      "quote": "Refill containers for Novel Vaping Products must also comply with the regulations.",
+      "statement": "新型雾化产品的补充容器也必须符合相关规定。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "新型雾化产品（Novel Vaping Products）的补充容器",
+      "family": "技术规格",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "原句未指明责任主体",
+      "action": "补充容器须符合规定",
+      "conditions": "用于新型雾化产品；本句未列具体条款",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F040",
+      "source_id": "RETADV",
+      "locator": "L218",
+      "pinpoint": "Notified Compliant Products",
+      "quote": "Nicotine-containing vapes and e-liquids that have been notified to and are published by the MHRA are legal for sale in the UK, unless they are found to violate the Tobacco and Related Products Regulations 2016 (as amended) by Trading Standards or through intelligence.",
+      "statement": "指南称，已向 MHRA 通报且已由其公布的含尼古丁雾化产品及烟液可以在英国销售，但发现其违反经修订的 TRPR 2016 时除外。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "含尼古丁的雾化产品及烟液",
+      "family": "产品通报",
+      "topics": [
+        "access",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "符合所述条件可销售",
+      "conditions": "已通报且已由 MHRA 公布",
+      "exceptions": "Trading Standards 或透过情报发现违反 Tobacco and Related Products Regulations 2016 (as amended) 时除外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F041",
+      "source_id": "RETADV",
+      "locator": "L220",
+      "pinpoint": "Notified Compliant Products",
+      "quote": "Compliant products cannot be packaged with non-compliant accessories for sale in the UK market.",
+      "statement": "不得将合规产品与不合规配件装在一起在英国市场出售。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "雾化产品及配件",
+      "family": "组合包装",
+      "topics": [
+        "packaging",
+        "retail"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "包装销售者",
+      "action": "不得搭配包装出售",
+      "conditions": "合规产品搭配不合规配件，在英国市场出售",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F042",
+      "source_id": "RETADV",
+      "locator": "L222-L224",
+      "pinpoint": "Refill Container",
+      "quote": "Refill Container:\n\n Definition: A container holding nicotine-containing liquid used to refill electronic cigarettes, commonly known as e-liquids.",
+      "statement": "Refill Container 小节将补充容器定义为盛放含尼古丁液体、用于补充电子烟的容器。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "含尼古丁补充容器",
+      "family": "指南定义",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Refill Container"
+    },
+    {
+      "fact_id": "RETADV-F043",
+      "source_id": "RETADV",
+      "locator": "L228",
+      "pinpoint": "Replacement E-Cigarette Parts",
+      "quote": "Notification is required for parts containing nicotine if they haven’t been previously notified as part of a device or e-cigarette kit.",
+      "statement": "含尼古丁替换部件此前未作为设备或电子烟套装的一部分通报时，须通报。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "替换部件（Replacement E-Cigarette Parts）",
+      "family": "产品通报",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "须通报",
+      "conditions": "含尼古丁，且未随设备或套装通报",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F044",
+      "source_id": "RETADV",
+      "locator": "L230",
+      "pinpoint": "Replacement E-Cigarette Parts",
+      "quote": "Identical replacement parts already notified for another e-cigarette product do not require separate notification if it’s clear on the labelling which notified product the part is for.",
+      "statement": "相同替换部件已为另一电子烟产品通报，且标签清楚指明适配哪款已通报产品时，无须单独通报。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "替换部件（Replacement E-Cigarette Parts）",
+      "family": "产品通报",
+      "topics": [
+        "access",
+        "technical",
+        "packaging"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "免单独通报",
+      "conditions": "部件相同、已为另一款产品通报，且标签清楚标明适配的已通报产品",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F045",
+      "source_id": "RETADV",
+      "locator": "L232",
+      "pinpoint": "Replacement E-Cigarette Parts",
+      "quote": "Non-identical replacement parts, especially those affecting consumer safety (for example, changing refill capacity), need separate notification.",
+      "statement": "非相同替换部件须单独通报，特别是会影响消费者安全的部件，例如会改变补充容量的部件。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "替换部件（Replacement E-Cigarette Parts）",
+      "family": "产品通报",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "须单独通报",
+      "conditions": "非相同部件；影响安全是强调的情形，并非唯一条件",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F046",
+      "source_id": "RETADV",
+      "locator": "L236",
+      "pinpoint": "Rebuildable Devices",
+      "quote": "These devices fall under the above definition and require notification. Refer to the product type guidance pages for more advice:",
+      "statement": "指南将可重建设备（Rebuildable Devices）纳入上述定义，并要求通报。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "Rebuildable Devices",
+      "family": "产品通报",
+      "topics": [
+        "access",
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "须通报",
+      "conditions": "属于该小节所指可重建设备",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F047",
+      "source_id": "RETADV",
+      "locator": "L244",
+      "pinpoint": "Cannabidiol (CBD) in Nicotine-Containing Refill Containers",
+      "quote": "The presence of CBD in nicotine-containing refill containers implies health benefits and is prohibited under regulations 16(1)(a).",
+      "statement": "指南将含尼古丁补充容器中的大麻二酚（CBD）视为暗示健康益处，并据 regulations 16(1)(a) 判定其被禁止。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "含尼古丁补充容器",
+      "family": "添加物",
+      "topics": [
+        "technical",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "原句未指明责任主体",
+      "action": "不得含 CBD",
+      "conditions": "含尼古丁补充容器",
+      "exceptions": "不能据此判断其他消费品中的 CBD 安全性（L246）。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F048",
+      "source_id": "RETADV",
+      "locator": "L246",
+      "pinpoint": "Cannabidiol (CBD) in Nicotine-Containing Refill Containers",
+      "quote": "Regulation 16(1)(a) bans the use of “vitamins or other additives suggesting a health benefit” in tobacco products. This doesn’t address CBD’s safety in consumer products.",
+      "statement": "据指南转述，Regulation 16(1)(a) 禁止在烟草产品中使用“vitamins or other additives suggesting a health benefit”。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "烟草产品（tobacco products）",
+      "family": "添加物",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "原句未指明责任主体",
+      "action": "不得使用所列添加物",
+      "conditions": "限本句所指烟草产品",
+      "exceptions": "本条表述不涉及消费品中的 CBD 安全性。",
+      "legal_status": "MHRA 指南所述要求；未独立核验法规版本",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F049",
+      "source_id": "RETADV",
+      "locator": "L248",
+      "pinpoint": "Further information / corrective measures",
+      "quote": "Retailers and producers dealing with the listed products should review their inventory and take immediate corrective measures where necessary.",
+      "statement": "处理上述所列产品的零售商及生产者应检查库存。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "指南所列产品",
+      "family": "合规整改",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商及生产者",
+      "action": "检查库存",
+      "conditions": "经营指南所列产品",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南建议，非独立法定义务",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F050",
+      "source_id": "RETADV",
+      "locator": "L248",
+      "pinpoint": "Further information / corrective measures",
+      "quote": "Retailers and producers dealing with the listed products should review their inventory and take immediate corrective measures where necessary.",
+      "statement": "经营所列产品的零售商及生产者应在有必要时立即采取纠正措施。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "指南所列产品",
+      "family": "合规整改",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商及生产者",
+      "action": "立即纠正",
+      "conditions": "经营所列产品，且有纠正必要",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南建议，非独立法定义务",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F051",
+      "source_id": "RETADV",
+      "locator": "L252",
+      "pinpoint": "Further information / corrective measures",
+      "quote": "Ensuring products are available in compliant formats or packaging for supply in Great Britain and Northern Ireland.",
+      "statement": "上述纠正措施包括确保供应 Great Britain 和 Northern Ireland 的产品具有合规的形式或包装。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "指南所列产品",
+      "family": "合规整改",
+      "topics": [
+        "retail",
+        "enforcement",
+        "packaging"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "features",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商及生产者",
+      "action": "确保形式或包装合规",
+      "conditions": "经营所列产品并向上述地区供货",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南建议，非独立法定义务",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F052",
+      "source_id": "RETADV",
+      "locator": "L254",
+      "pinpoint": "Further information / corrective measures",
+      "quote": "Providing evidence of corrective actions taken to make products compliant with UK market requirements.",
+      "statement": "上述纠正措施包括提供已采取措施使产品符合英国市场要求的证据。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "指南所列产品",
+      "family": "合规整改",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商及生产者",
+      "action": "提供整改证据",
+      "conditions": "经营所列产品并采取整改措施",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "MHRA 指南建议，非独立法定义务",
+      "event_type": "不适用（非变更事件）"
+    },
+    {
+      "fact_id": "RETADV-F053",
+      "source_id": "RETADV",
+      "locator": "L279-L280",
+      "pinpoint": "Updates to this page",
+      "quote": "23 March 2022 \n First published.",
+      "statement": "该 MHRA 指南首次发布。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及雾化产品",
+      "family": "首次发布",
+      "topics": [
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "timeline",
+        "execution",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2022-03-23",
+      "event_type": "首次发布",
+      "legal_status": "网页更新记录"
+    },
+    {
+      "fact_id": "RETADV-F054",
+      "source_id": "RETADV",
+      "locator": "L276-L277",
+      "pinpoint": "Updates to this page",
+      "quote": "16 August 2024 \n Updated page as part of wider content update project.",
+      "statement": "该页作为较大范围内容更新项目的一部分进行了更新；记录未说明具体规则变动。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及雾化产品",
+      "family": "内容更新",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "dossiers",
+        "timeline",
+        "execution",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2024-08-16",
+      "event_type": "内容更新",
+      "legal_status": "网页更新记录"
+    },
+    {
+      "fact_id": "RETADV-F055",
+      "source_id": "RETADV",
+      "locator": "L274",
+      "pinpoint": "Updates to this page",
+      "quote": "Removed disposable electronic cigarettes from guidance in alignment with Single use vape ban on 1 June 2025.",
+      "statement": "指南的更新记录将 1 June 2025 记为 Single use vape ban 的日期。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "单一用途雾化产品",
+      "family": "禁令日期",
+      "topics": [
+        "single-use"
+      ],
+      "chapters": [
+        "dossiers",
+        "timeline",
+        "features",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2025-06-01",
+      "event_type": "禁令日期",
+      "legal_status": "指南更新记录所述禁令；未核正式文书"
+    },
+    {
+      "fact_id": "RETADV-F056",
+      "source_id": "RETADV",
+      "locator": "L273-L274",
+      "pinpoint": "Updates to this page",
+      "quote": "1 June 2025 \n Removed disposable electronic cigarettes from guidance in alignment with Single use vape ban on 1 June 2025.",
+      "statement": "为与 Single use vape ban 一致，MHRA 从指南中删除了一次性电子烟内容。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "一次性电子烟",
+      "family": "指南删改",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "dossiers",
+        "timeline",
+        "features",
+        "execution",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2025-06-01",
+      "event_type": "指南删改",
+      "legal_status": "网页更新记录"
+    },
+    {
+      "fact_id": "RETADV-F057",
+      "source_id": "RETADV",
+      "locator": "L270-L271",
+      "pinpoint": "Updates to this page",
+      "quote": "11 December 2026 \n Updated information on &quot;Notified Compliant Products&quot;. Renamed the &quot;Squonkers&quot; section &quot;Novel Vaping Products&quot;.",
+      "statement": "MHRA 更新了 Notified Compliant Products 小节的信息。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "电子烟及雾化产品",
+      "family": "内容更新",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "dossiers",
+        "timeline",
+        "execution",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-12-11",
+      "event_type": "内容更新",
+      "legal_status": "网页更新记录"
+    },
+    {
+      "fact_id": "RETADV-F058",
+      "source_id": "RETADV",
+      "locator": "L270-L271",
+      "pinpoint": "Updates to this page",
+      "quote": "11 December 2026 \n Updated information on &quot;Notified Compliant Products&quot;. Renamed the &quot;Squonkers&quot; section &quot;Novel Vaping Products&quot;.",
+      "statement": "指南将 Squonkers 小节改名为 Novel Vaping Products。",
+      "jurisdiction": "UK（指南口径）",
+      "product": "新型雾化产品（Novel Vaping Products）",
+      "family": "小节更名",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "timeline",
+        "features",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-12-11",
+      "event_type": "小节更名",
+      "legal_status": "网页更新记录"
+    }
+  ],
+  "origin_id": "MHRA:advice-for-retailers-and-producers",
+  "version_status": "uncertain",
+  "version_basis": "GOV.UK 快照 L103–117 标明 Medicines and Healthcare products Regulatory Agency、首次发布日期及最近更新日；L262–280 列明截至 11 December 2026 的更新。可识别该页版本，但未提供 2026-12-22 当日存档或其间版本沿革的独立佐证；指南也不是其转述法规的合并文本。",
+  "dataset_id": null,
+  "gap": "已读 L1–403，提取指南正文 L140–254 和更新记录 L262–280。L172 与 L174 的同一零售上限不重复计数。目录、联系方式、通用导航、反馈和页脚不作政策证据。L124–136 所列零售建议 Word、生产者判别 PDF、监管机关简介 HTML 及 L238–240 分地区通报指南均未随附；未核 TRPR Part 6、regulation 16(1)(a)、限龄法规及一般产品安全法规的正式编号、修订和地域适用。单一用途禁令仅有更新记录，无法据此确定禁令完整定义、辖区差异、豁免、过渡或处罚；本页不是实际执法样本。"
+}

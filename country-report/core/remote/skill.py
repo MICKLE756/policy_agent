@@ -7,7 +7,7 @@ import time
 import zipfile
 from pathlib import Path
 
-from .api import Api, ApiError
+from .api import Api, ApiError, retry_network
 from ..config import SKILL_DIR, SKILL_NAME, ZIP_PATH, load_state, save_state
 
 logger = logging.getLogger(__name__)
@@ -153,7 +153,7 @@ def create_container(api: Api, country: str, skill_id: str, version: str) -> str
       organization policy disables container network access``）。所以这里不设
       网络策略，原文改为逐个文件上传。
     """
-    body = api.request("POST", "/containers", {
+    body = retry_network(lambda: api.request("POST", "/containers", {
         "name": f"policy-{country.lower()}",
         "memory_limit": "4g",
         "expires_after": {"anchor": "last_active_at", "minutes": 20},
@@ -162,7 +162,7 @@ def create_container(api: Api, country: str, skill_id: str, version: str) -> str
             "skill_id": skill_id,
             "version": version,
         }],
-    })
+    }), label="创建容器")
     container_id = str(body.get("id") or "")
     if not container_id.startswith("cntr_"):
         raise ApiError(0, f"容器 id 异常：{container_id or body}")

@@ -1,0 +1,4519 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F7c095a84f3d8-1-1",
+      "source_id": "Y26",
+      "locator": "L163",
+      "quote": "The youth survey 2026 had an unusual distribution of respondents compared with previous years. At older ages, those in lower social grades were over-represented and at younger ages they were under-represented. Two new analyses have been run weighted by age x social grade, one by YouGov and the other by Sarah Jackson at University College London. Both yielded results very similar to the original ones reported here.",
+      "pinpoint": "Note · L163",
+      "statement": "ASH指出，2026年低社会等级受访者在较高年龄组占比偏高，在较低年龄组占比偏低。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "调查方法",
+      "topics": [
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH网页调查说明，与往年比较，未列偏差幅度。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-4",
+      "source_id": "Y26",
+      "locator": "L235",
+      "quote": "This factsheet analyses how behaviour and attitudes to vapes (e-cigarettes) among young people have changed over time. The Youth Smokefree GB analysis conducted by ASH is based on data concerning young people collected by YouGov for ASH and is carried out in the Spring each year. The survey began in 2013, and this update includes the results of the 2026 survey (n=2,926) carried out in March and April 2026. The 2026 survey was of 11-17 year olds. Before 2026, the survey covered 11-18 year olds, but only the 11-17 portions of these surveys are used in this fact sheet.",
+      "pinpoint": "Introduction · L235",
+      "statement": "ASH的青少年调查始于2013年，数据由YouGov每年春季为ASH采集。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "调查方法",
+      "topics": [
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": "2013",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-7",
+      "source_id": "Y26",
+      "locator": "L258",
+      "quote": "In 2026, most 11-17 year olds (children) have never tried vapes (82%). The proportion who have never vaped is similar to the previous two years (2024: 81%, 2025: 79%). The proportion of 11-17 year olds who currently vape (6%, Figure 1) is similar to last year (7%). Only 3% of children say they are not aware of vapes (e-cigarettes) in 2026, compared to 36% in 2013 when the survey started. This group is assumed to have never vaped.",
+      "pinpoint": "1.1 Vaping prevalence over time · L258",
+      "statement": "ASH将未听说过电子烟者归为从未使用者。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-8",
+      "source_id": "Y26",
+      "locator": "L243",
+      "quote": "Regular vaping (more than once a week) plateaued at 4% in 2026 (200k children), after rising from 1% in 2021 to 4% in 2023.",
+      "pinpoint": "1. Trends in behaviour（摘要） · L243",
+      "statement": "本简报中Regular vaping指每周使用超过一次。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": "2026",
+      "term": "Regular vaping"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-9",
+      "source_id": "Y26",
+      "locator": "L245",
+      "quote": "Experimentation (tried once or twice) is the most common form of vape use at 10% (an estimated 590k children).",
+      "pinpoint": "1. Trends in behaviour（摘要） · L245",
+      "statement": "本简报中Experimentation指仅尝试一两次。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": "2026",
+      "term": "Experimentation"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-10",
+      "source_id": "Y26",
+      "locator": "L282",
+      "quote": "One in 40 11-17 year olds (2.5%) currently use both cigarettes and vapes (dual use), which was similar to 2024 and 2025 (2.8%) but an increase from 0.6% in 2013. (Figure 9)",
+      "pinpoint": "1.3 Vaping by smoking status · L282",
+      "statement": "本简报中dual use指当前同时使用卷烟与电子烟。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟与卷烟",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": "2026",
+      "term": "dual use"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-11",
+      "source_id": "Y26",
+      "locator": "L168",
+      "quote": "19% of 11–17-year-olds have tried vaping, an estimated 1.1 million. This has been at a similar level since 2023.",
+      "pinpoint": "Executive Summary · L168",
+      "statement": "ASH估计大不列颠11–17岁曾使用电子烟者约110万人。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 1100000,
+      "unit": "人",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。原文1.1 million，million按百万换算。未以取整比例反推。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "不适用：总体人数估计，推算人口基数未载"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-12",
+      "source_id": "Y26",
+      "locator": "L169",
+      "quote": "6% currently vape, an estimated 370k, with 2% vaping daily, an estimated 140k.",
+      "pinpoint": "Executive Summary · L169",
+      "statement": "ASH估计大不列颠11–17岁当前使用电子烟者约37万人。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 370000,
+      "unit": "人",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。原文370k，k按千换算。未以取整比例反推。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "不适用：总体人数估计，推算人口基数未载"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-16",
+      "source_id": "Y26",
+      "locator": "L241",
+      "quote": "Current vaping is 6% in 2026, (370k children) following a doubling from 3% in 2021 to 7% in 2022.",
+      "pinpoint": "1. Trends in behaviour（摘要） · L241",
+      "statement": "2021年全部11–17岁受访者中，当前使用电子烟的比例为3%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "value": 3,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2021",
+      "population": "11–17岁青少年",
+      "denominator": "全部11–17岁受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-20",
+      "source_id": "Y26",
+      "locator": "L260",
+      "quote": "In 2026, 19% of 11-17 year olds have tried vaping. Ever vaping rates had increased significantly each year from 2021 (11%) to 2023 (20%), but this trend appears to have plateaued in 2024 (18%), 2025 (20%) and 2026 (19%).",
+      "pinpoint": "1.1 Vaping prevalence over time · L260",
+      "statement": "2021年全部11–17岁受访者中，曾使用电子烟的比例为11%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "value": 11,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2021",
+      "population": "11–17岁青少年",
+      "denominator": "全部11–17岁受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-28",
+      "source_id": "Y26",
+      "locator": "L264",
+      "quote": "Current vaping doubled between 2021 (3%) and 2022 (7%) and has remained fairly static since (7% in 2025). Regular use has increased since 2021 (1%), with 4% of 11-17 year olds vaping more than weekly since 2023.",
+      "pinpoint": "1.1 Vaping prevalence over time · L264",
+      "statement": "ASH称自2023年以来，11–17岁人群每周使用电子烟超过一次的比例维持在4%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-29",
+      "source_id": "Y26",
+      "locator": "L244",
+      "quote": "38% of current vapers vape daily, equivalent to 2% of all 11-17 year olds (140k children)",
+      "pinpoint": "1. Trends in behaviour（摘要） · L244",
+      "statement": "2026年11–17岁当前使用电子烟者中，每日使用电子烟的比例为38%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 38,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "当前使用电子烟者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-31",
+      "source_id": "Y26",
+      "locator": "L261",
+      "quote": "The 19% who have tried vaping is equivalent to about 1.1 million young people in GB. Most of these have only ever vaped once or twice (58%, equivalent to 590 thousand young people, Figure 2). About one in 8 young people who have ever vaped currently do so daily (13%, equivalent to 140 thousand young people).",
+      "pinpoint": "1.1 Vaping prevalence over time · L261",
+      "statement": "2026年11–17岁曾使用电子烟者中，每日使用电子烟的比例为13%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 13,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "曾使用电子烟者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-32",
+      "source_id": "Y26",
+      "locator": "L263",
+      "quote": "Experimentation with vapes (trying once or twice) grew significantly from 8% in 2022 to 12% in 2023 (Figure 3). This increase plateaued in 2024 (10%), 2025 (11%) and 2026 (10%). Most (78%) of those who have never smoked but have vaped have only tried vaping once or twice.",
+      "pinpoint": "1.1 Vaping prevalence over time · L263",
+      "statement": "2022年全部11–17岁受访者中，仅试用电子烟一两次的比例为8%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "value": 8,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2022",
+      "population": "11–17岁青少年",
+      "denominator": "全部11–17岁受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-46",
+      "source_id": "Y26",
+      "locator": "L266",
+      "quote": "Another measure of current vaping is whether people have vaped in the last month. The levels of vaping in the last month appear similar to the levels of current vaping and also show a plateau (Figure 4).",
+      "pinpoint": "1.1 Vaping prevalence over time · L266",
+      "statement": "ASH称过去一个月使用率与当前使用率相近，也呈平台趋势；两者为不同指标。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。仅据作者比较，图表及检验细节未附。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-47",
+      "source_id": "Y26",
+      "locator": "L270",
+      "quote": "The prevalence of regular use and experimentation increases with age. Ever use is lower in younger children, with 13% of 11-15 year olds ever having vaped compared with 32% of 16-17 year olds (Figure 5).",
+      "pinpoint": "1.2 Vaping by age · L270",
+      "statement": "ASH称经常使用与仅试用一两次的比例均随年龄升高。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。仅据作者比较，图表及检验细节未附。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-48",
+      "source_id": "Y26",
+      "locator": "L247",
+      "quote": "Prevalence increases with age: 11–15-year-olds: 13% ever vaped; 4% currently vape.",
+      "pinpoint": "1. Trends in behaviour（摘要） · L247",
+      "statement": "2026年11–15岁受访者中，曾使用电子烟的比例为13%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 13,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "11–15岁受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-50",
+      "source_id": "Y26",
+      "locator": "L248",
+      "quote": "16–17-year-olds: 32% ever vaped; 13% currently vape.",
+      "pinpoint": "1. Trends in behaviour（摘要） · L248",
+      "statement": "2026年16–17岁受访者中，曾使用电子烟的比例为32%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "雾化使用率",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 32,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "16–17岁受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-52",
+      "source_id": "Y26",
+      "locator": "L280",
+      "quote": "Ever having tried smoking had increased from 14% in 2023 to 21% in 2025 (Figure 8). This increase followed a period of increase in ever having tried vaping between 2021 and 2023. However in 2026 ever smoking has decreased from 21% to 18%.",
+      "pinpoint": "1.3 Vaping by smoking status · L280",
+      "statement": "2023年全部11–17岁受访者中，曾尝试吸烟的比例为14%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "value": 14,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2023",
+      "population": "11–17岁青少年",
+      "denominator": "全部11–17岁受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-55",
+      "source_id": "Y26",
+      "locator": "L170",
+      "quote": "Ever smoking among youth increased from 14% in 2023 to 21% in 2025, raising concerns. However, ever smoking has fallen to 18% in 2026. One in 20 young people currently smoke (4.8%).",
+      "pinpoint": "Executive Summary · L170",
+      "statement": "2026年全部11–17岁受访者中，当前吸烟的比例为4.8%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 4.8,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "全部11–17岁受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-56",
+      "source_id": "Y26",
+      "locator": "L277",
+      "quote": "In total, 74% of current smokers and 47% of ex-smokers have ever used vapes. Around one in ten never smokers have ever tried vaping (9%). However, never smokers account for nearly four in ten (39%) children who have ever tried vaping, as the majority of children (81%) have never smoked a cigarette.",
+      "pinpoint": "1.3 Vaping by smoking status · L277",
+      "statement": "2026年全部11–17岁受访者中，从未吸过卷烟的比例为81%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 81,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "全部11–17岁受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-58",
+      "source_id": "Y26",
+      "locator": "L278",
+      "quote": "Current use of vapes among 11-17 year olds is considerably higher among current smokers (52%) than former smokers (19%) or never smokers (1%).",
+      "pinpoint": "1.3 Vaping by smoking status · L278",
+      "statement": "2026年11–17岁当前吸烟者中，当前使用电子烟的比例为52%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟与卷烟",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 52,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "当前吸烟者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-63",
+      "source_id": "Y26",
+      "locator": "L276",
+      "quote": "Use of vapes remains much more common among current or former smokers with 91% of never smokers never having vaped, including those saying they are unaware of vapes. (Figure 7).",
+      "pinpoint": "1.3 Vaping by smoking status · L276",
+      "statement": "2026年11–17岁从未吸烟者中，从未使用电子烟的比例（含未听说者）为91%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟与卷烟",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 91,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "从未吸烟者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-69",
+      "source_id": "Y26",
+      "locator": "L283",
+      "quote": "In 2013, it was very unusual for 11-17 year olds who don’t smoke to vape (0.1%). The proportion has risen to 3.9% of 11-17 year olds in 2026. At the same time, it has become less common for 11-17 year olds to smoke but not vape (2.3%, down from 5.3% in 2013).",
+      "pinpoint": "1.3 Vaping by smoking status · L283",
+      "statement": "2013年全部11–17岁受访者中，使用电子烟但不吸烟的比例为0.1%。按互斥使用状态理解；2013年原句分母措辞有歧义，待核图表。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟与卷烟",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2013",
+      "value": 0.1,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2013",
+      "population": "11–17岁青少年",
+      "denominator": "全部11–17岁受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-73",
+      "source_id": "Y26",
+      "locator": "L285",
+      "quote": "In 2023 a significantly higher proportion of youth never smokers vaped (2.3%) than adult never smokers (1.1%, Figure 10). Vaping among young never smokers is now at a more similar level to adults (1.4% in 11-17 year olds and 1.5% in adults in 2026). However, vaping among underage never smokers remains higher than in 2020. For more information on vaping among adults see  Use of vapes (e-cigarettes) among adults in Great Britain .",
+      "pinpoint": "1.3 Vaping by smoking status · L285",
+      "statement": "2023年11–17岁从未吸烟者中，使用电子烟的比例（图10比较口径）为2.3%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟与卷烟",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "value": 2.3,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2023",
+      "population": "11–17岁青少年",
+      "denominator": "从未吸烟者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-79",
+      "source_id": "Y26",
+      "locator": "L287",
+      "quote": "A concerning trend last year was a significant increase in those reporting that they intend to smoke in the future, from 0.9% in 2024 to 2.0% in 2025. However, the proportion of young never smokers saying they intended to try cigarettes soon has dropped back to 0.9% in 2026.",
+      "pinpoint": "1.3 Vaping by smoking status · L287",
+      "statement": "2024年11–17岁受访者（前两年是否仅限从未吸烟者未明示）中，报告未来打算吸烟的比例为0.9%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "value": 0.9,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2024",
+      "population": "11–17岁青少年",
+      "denominator": "受访者（前两年是否仅限从未吸烟者未明示）"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-82",
+      "source_id": "Y26",
+      "locator": "L288",
+      "quote": "The proportion of 11-17 year olds who report they first tried vaping and then tried smoking has increased from 21% in 2025 to 30% in 2026 (Figure 11).",
+      "pinpoint": "1.3 Vaping by smoking status · L288",
+      "statement": "2025年11–17岁受访者（图11有效分母未载，是否限定两者均尝试者待核）中，报告先试电子烟再试吸烟的比例为21%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟与卷烟",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "value": 21,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2025",
+      "population": "11–17岁青少年",
+      "denominator": "受访者（图11有效分母未载，是否限定两者均尝试者待核）"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-84",
+      "source_id": "Y26",
+      "locator": "L290",
+      "quote": "Figure 12 shows the order of use of cigarettes and vapes by different degrees of vaping. Half of those who said ‘I have only tried vapes (e-cigarettes) once or twice’ had never tried cigarettes (50%). They were equally likely to have tried a cigarette before vaping (22%) as trying a vape before smoking (22%).",
+      "pinpoint": "1.3 Vaping by smoking status · L290",
+      "statement": "2026年11–17岁仅试用电子烟一两次者中，从未试过卷烟的比例为50%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟与卷烟",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 50,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "仅试用电子烟一两次者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-87",
+      "source_id": "Y26",
+      "locator": "L291",
+      "quote": "The more frequently people vaped the more likely they were to have smoked. Only 21% of occasional vapers had never tried smoking and 16% of regular vapers.",
+      "pinpoint": "1.3 Vaping by smoking status · L291",
+      "statement": "2026年11–17岁偶尔使用电子烟者（occasional vapers）中，从未尝试吸烟的比例为21%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟与卷烟",
+      "family": "吸烟与雾化使用",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 21,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "偶尔使用电子烟者（occasional vapers）"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-89",
+      "source_id": "Y26",
+      "locator": "L305",
+      "quote": "Respondents who had ever used a vape (including current, ex-users and those who had tried them at least once) were asked what reason best described why they vape or had vaped. Overall, the most common reason was ‘Just to give it a try’ (45%), followed by ‘Other people use them so I join in’ (15%), ‘I like the flavours’ (11%), and as an alternative to smoking (8%). These are similar results to 2025.",
+      "pinpoint": "2.1 Reasons for use · L305",
+      "statement": "使用动机题向所有曾使用电子烟者提问，包括当前使用者、已停用者和仅尝试过的人，要求选出最符合的理由。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "使用动机与选择",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-94",
+      "source_id": "Y26",
+      "locator": "L297",
+      "quote": "Other reasons: Peer influence (15%), flavours (8%), enjoyment (6%).",
+      "pinpoint": "2. Reasons for use（摘要） · L297",
+      "statement": "2026年11–17岁曾使用电子烟者中，章节摘要报告以「喜欢口味」为主要使用理由的比例为8%。摘要与正文口味占比不一致。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "使用动机与选择",
+      "topics": [
+        "age",
+        "feedback",
+        "market",
+        "flavour"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 8,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "曾使用电子烟者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-96",
+      "source_id": "Y26",
+      "locator": "L306",
+      "quote": "The most frequent reason chosen by never smokers was ‘Just to give it a try’ (63%, Figure 13). The next most common reason was ‘Other people use them, so I join in’ (15%).",
+      "pinpoint": "2.1 Reasons for use · L306",
+      "statement": "2026年11–17岁曾使用电子烟者中的从未吸烟者中，正文报告以「只是想试试」为主要使用理由的比例为63%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "使用动机与选择",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 63,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "曾使用电子烟者中的从未吸烟者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-98",
+      "source_id": "Y26",
+      "locator": "L307",
+      "quote": "Ever smokers were also most likely to say they vape ‘Just to give it a try’ (34%) or to join in with others (14%). Using vapes as an alternative to cigarettes was the main reason given for vaping by a higher proportion of ever smokers (12%) than never smokers (1%), as were liking the flavours (11% of ever smokers, 4% of never smokers) and enjoying the experience (9% of ever smokers, 2% of never smokers).",
+      "pinpoint": "2.1 Reasons for use · L307",
+      "statement": "2026年11–17岁曾使用电子烟者中的曾吸烟者中，正文报告以「只是想试试」为主要使用理由的比例为34%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "使用动机与选择",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 34,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "曾使用电子烟者中的曾吸烟者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-106",
+      "source_id": "Y26",
+      "locator": "L309",
+      "quote": "Young people who have only tried vaping once or twice mostly say they do so ‘just to give it a try’ (65%), a reason given less often by ex-vapers (23%) and current vapers (19%). Young people who currently vape are more likely to report vaping because they enjoy the experience (15%) than ex-vapers (4%). The most common answer given by ex-vapers is ‘other people use them so I join in’ (31%), which is given less often by current vapers (14%).",
+      "pinpoint": "2.1 Reasons for use · L309",
+      "statement": "2026年11–17岁仅试用电子烟一两次者中，正文报告以「只是想试试」为主要使用理由的比例为65%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "使用动机与选择",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 65,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "仅试用电子烟一两次者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-113",
+      "source_id": "Y26",
+      "locator": "L310",
+      "quote": "Using vapes as an aid to stop smoking appears to be more common among adults than 11-17 year olds. Among those who are now ex-smokers 23% of 11-17 year olds reported they used a vape in their last quit attempt compared to 58% of adults who have stopped smoking in the last 5 years.",
+      "pinpoint": "2.1 Reasons for use · L310",
+      "statement": "2026年11–17岁已戒烟者中，最近一次戒烟尝试中使用电子烟的比例为23%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟与卷烟",
+      "family": "使用动机与选择",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 23,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "已戒烟者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-115",
+      "source_id": "Y26",
+      "locator": "L311",
+      "quote": "Young people who vape are most likely to cite how a vape tastes as their reason for choosing the products they vape (42%, Figure 14). Access and price are also popular reasons.",
+      "pinpoint": "2.1 Reasons for use · L311",
+      "statement": "2026年11–17岁使用电子烟者（图14具体筛选条件未载）中，因味道选择所用电子烟产品的比例为42%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟（vapes）",
+      "family": "使用动机与选择",
+      "topics": [
+        "age",
+        "feedback",
+        "market",
+        "flavour"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "value": 42,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2026",
+      "population": "11–17岁青少年",
+      "denominator": "使用电子烟者（图14具体筛选条件未载）"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-117",
+      "source_id": "Y26",
+      "locator": "L300",
+      "quote": "62% believe vaping is equally or more harmful than smoking (up from 41% in 2022). This includes 51% of those who have tried vaping.",
+      "pinpoint": "2. Perceptions of harm（摘要） · L300",
+      "statement": "2022年全部11–17岁受访者中，认为电子烟危害等于或超过吸烟的比例为41%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟与卷烟",
+      "family": "危害认知",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary",
+        "features"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "value": 41,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2022",
+      "population": "11–17岁青少年",
+      "denominator": "全部11–17岁受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-120",
+      "source_id": "Y26",
+      "locator": "L301",
+      "quote": "Misperceptions mirror trends among adults, where 54% believe vaping is as/more harmful than smoking.",
+      "pinpoint": "2. Perceptions of harm（摘要） · L301",
+      "statement": "调查期未载，成人受访者中，认为电子烟危害等于或超过吸烟的比例为54%。",
+      "jurisdiction": "英国（成人比较组地域范围未在本段单列）",
+      "product": "电子烟与卷烟",
+      "family": "危害认知",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 54,
+      "unit": "%",
+      "method": "ASH网页引用的成人对照数据，成人样本量、年龄界限、调查期及加权方法未载。",
+      "period": "原文未载",
+      "population": "成人（年龄界限未载）",
+      "denominator": "成人受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-1-121",
+      "source_id": "Y26",
+      "locator": "L315",
+      "quote": "Since 2013 there has been a steady fall in the number of young people who correctly identify vaping as being relatively less harmful than tobacco smoking. In 2013, 73% of young people correctly said that vaping is less harmful than smoking, falling to just over a quarter (26%) in 2026 (Figure 15).",
+      "pinpoint": "2.2 Perceptions of harm · L315",
+      "statement": "2013年全部11–17岁受访者中，认为电子烟危害低于吸烟的比例为73%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟与卷烟",
+      "family": "危害认知",
+      "topics": [
+        "age",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": "2013",
+      "value": 73,
+      "unit": "%",
+      "method": "ASH Smokefree GB Youth Survey；YouGov每年春季采集、ASH分析；2026年3–4月总n=2,926，往年仅取11–17岁。网页未载各题有效基数及原始权重细节。",
+      "period": "2013",
+      "population": "11–17岁青少年",
+      "denominator": "全部11–17岁受访者"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-7",
+      "source_id": "Y26",
+      "locator": "L316",
+      "pinpoint": "2.2 Perceptions of harm · L316",
+      "quote": "The proportion of young people incorrectly saying that vapes are more or equally harmful as tobacco cigarettes has grown from 13% in 2013 to nearly two-thirds (62%) in 2026. This includes over half (51%) of those who have tried vaping (Figure 16), so believing vaping is at least as harmful as smoking does not appear to be putting children off trying vaping. There are similar misconceptions among adults, with over half (54%) of GB adults believing that vaping is equally, more or much more harmful than smoking.",
+      "statement": "2013年，青少年中，认为雾化危害等于或大于吸烟的比例为13%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "相对危害认知",
+      "topics": [
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "stat",
+      "date": "2013",
+      "period": "2013",
+      "population": "青少年",
+      "denominator": "青少年（人数原文未载）",
+      "value": 13,
+      "unit": "%",
+      "raw_value": "13%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-11",
+      "source_id": "Y26",
+      "locator": "L331",
+      "pinpoint": "3.1 Device types · Figure 17 · L331",
+      "quote": "The most frequently used device has changed significantly over time. In 2026, 13% of young people aged 11-17 chose the disposable type (Figure 17). This is a decrease since 2025 (42%) and even more since the peak in 2023 (69%). Before 2021, disposable vapes were much less popular. There was more than a 7-fold increase between 2020 and 2022.",
+      "statement": "2023年，11–17岁当前雾化产品使用者中，最常使用一次性设备的比例（报告所述峰值）为69%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "一次性雾化产品",
+      "family": "设备类型",
+      "topics": [
+        "single-use",
+        "market",
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "timeline",
+        "features",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "11–17岁当前雾化产品使用者",
+      "denominator": "11–17岁当前雾化产品使用者（人数原文未载）",
+      "value": 69,
+      "unit": "%",
+      "raw_value": "69%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。结合L321确定使用者口径；2025年调查在禁令前（L332）。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-15",
+      "source_id": "Y26",
+      "locator": "L321",
+      "pinpoint": "3. Devices, flavours and dependence · L321",
+      "quote": "13% of youth who vape primarily use disposables (down from 69% in 2023 and 42% in 2025). The disposable vapes ban came into force on 1st June 2025, shortly after the 2025 survey fieldwork was conducted. ",
+      "statement": "据调查报告，一次性雾化产品禁令于2025年6月1日生效。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "一次性雾化产品",
+      "family": "设备类型",
+      "topics": [
+        "single-use",
+        "market",
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "timeline",
+        "features",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2025-06-01",
+      "event_type": "禁令生效（调查报告转述）",
+      "legal_status": "报告称已生效；未核各辖区法源及截点效力"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-16",
+      "source_id": "Y26",
+      "locator": "L332",
+      "pinpoint": "3.1 Device types · L332",
+      "quote": "A disposable vape ban come into force on 1st June 2025. The fieldwork for the 2025 survey was therefore conducted prior to the ban coming into force.",
+      "statement": "2025年调查的实地访问在一次性雾化产品禁令生效前完成。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "一次性雾化产品",
+      "family": "设备类型",
+      "topics": [
+        "single-use",
+        "market",
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "timeline",
+        "features",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-17",
+      "source_id": "Y26",
+      "locator": "L333",
+      "pinpoint": "3.1 Device types · L333",
+      "quote": "Following the ban, cartridge devices have increased in relative popularity and are now the majority choice of young people who currently vape (51%). Tank type devices are the main choice of 21% of young people who currently vape and 15% don’t know or don’t want to say what their most often used type of device is.",
+      "statement": "青少年当前雾化产品使用者中，最常用烟弹式（cartridge）设备的比例为51%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "设备类型",
+      "topics": [
+        "single-use",
+        "market",
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "timeline",
+        "features",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "青少年当前雾化产品使用者",
+      "denominator": "青少年当前雾化产品使用者（人数原文未载）",
+      "value": 51,
+      "unit": "%",
+      "raw_value": "51%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。禁令后调查；不能据此认定因果。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-21",
+      "source_id": "Y26",
+      "locator": "L337",
+      "pinpoint": "3.2 Brand preferences · L337",
+      "quote": "Among youth aged 11-17 who currently vape and had ever used disposable vapes the most popular disposable brand to have tried is Lost Mary (56%), followed by Elf bar (52%) and Crystal Bar (46%).  It is possible that young people are confused about whether the brand they are purchasing is disposable or reusable. All the ‘disposable’ brands reported as popular have very widely available reusable products that resemble previous disposable products.",
+      "statement": "11–17岁当前使用雾化产品且曾用一次性设备者中，尝试过一次性品牌Lost Mary的比例为56%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "一次性雾化产品",
+      "family": "品牌使用",
+      "topics": [
+        "market",
+        "single-use",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "11–17岁当前使用雾化产品且曾用一次性设备者",
+      "denominator": "11–17岁当前使用雾化产品且曾用一次性设备者（人数原文未载）",
+      "value": 56,
+      "unit": "%",
+      "raw_value": "56%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。非独占份额；受访者可能误认设备类型。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-26",
+      "source_id": "Y26",
+      "locator": "L338",
+      "pinpoint": "3.2 Brand preferences · Figure 18 · L338",
+      "quote": "Among current vapers who mainly use cartridge type devices, the most common brand types in 2026 were Lost Mary (41%), Elf Bar (23%) and Vuse (16%, Figure 18). Other brands that had been used by more than 10% were Crystal (15%), IVG (15%), Vaporesso (14%), Blu (13%), Voopoo (11%) and Juul (11%).",
+      "statement": "主要用烟弹式设备的青少年当前雾化产品使用者中，报告使用Lost Mary的比例为41%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "烟弹式雾化产品",
+      "family": "品牌使用",
+      "topics": [
+        "market",
+        "single-use",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "主要用烟弹式设备的青少年当前雾化产品使用者",
+      "denominator": "主要用烟弹式设备的青少年当前雾化产品使用者（人数原文未载）",
+      "value": 41,
+      "unit": "%",
+      "raw_value": "41%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。品牌使用比例，不代表市场份额。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-35",
+      "source_id": "Y26",
+      "locator": "L340",
+      "pinpoint": "3.2 Brand preferences · L340",
+      "quote": "Not enough young people mainly used tank type devices to collect information on the brands.",
+      "statement": "主要使用储液罐式设备的青少年人数不足，调查未能收集品牌信息。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "储液罐式雾化产品",
+      "family": "品牌使用",
+      "topics": [
+        "market",
+        "single-use",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-36",
+      "source_id": "Y26",
+      "locator": "L345",
+      "pinpoint": "3.3 Predicted vs actual behaviour change following disposables ban · L345",
+      "quote": "In 2026, we asked young people who had ever vaped what type of device (if applicable) they had mainly used at the time of the 2025 survey. Those who reported that they had mainly used disposables were asked how their smoking and vaping behaviour had changed in the three months following the ban. They were most likely to say they had either stopped (43%) or not changed (32%) their level of vaping. It was less common to report a decrease in vaping without stopping (12%). Only 6% reported an increase in vaping and 6% didn’t know (Figure 19).",
+      "statement": "2026年调查先询问曾雾化青少年在2025年调查时的主要设备，再向主要用一次性设备者询问禁令后三个月的吸烟及雾化变化。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "一次性雾化产品",
+      "family": "一次性禁令后自报行为",
+      "topics": [
+        "single-use",
+        "feedback",
+        "age",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "execution",
+        "outlook",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。2026年回忆2025年调查时主要设备和禁令后三个月的变化（L345），不是追踪验证。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-42",
+      "source_id": "Y26",
+      "locator": "L345-L346",
+      "pinpoint": "3.3 Predicted vs actual behaviour change following disposables ban · L345-L346",
+      "quote": "In 2026, we asked young people who had ever vaped what type of device (if applicable) they had mainly used at the time of the 2025 survey. Those who reported that they had mainly used disposables were asked how their smoking and vaping behaviour had changed in the three months following the ban. They were most likely to say they had either stopped (43%) or not changed (32%) their level of vaping. It was less common to report a decrease in vaping without stopping (12%). Only 6% reported an increase in vaping and 6% didn’t know (Figure 19).\nThe survey also asked how, if at all, their smoking behaviours had changed following the disposables ban. A majority reported that their smoking had not changed (53%), with most of the rest being unsure (40%).",
+      "statement": "2026年回忆在2025年调查时主要使用一次性设备的曾雾化青少年中，报告吸烟量不变的比例为53%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟",
+      "family": "一次性禁令后自报行为",
+      "topics": [
+        "single-use",
+        "feedback",
+        "age",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "execution",
+        "outlook",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年回顾2025年禁令后3个月",
+      "population": "2026年回忆在2025年调查时主要使用一次性设备的曾雾化青少年",
+      "denominator": "2026年回忆在2025年调查时主要使用一次性设备的曾雾化青少年（人数原文未载）",
+      "value": 53,
+      "unit": "%",
+      "raw_value": "53%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。2026年回忆2025年调查时主要设备和禁令后三个月的变化（L345），不是追踪验证。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-44",
+      "source_id": "Y26",
+      "locator": "L348-L349",
+      "pinpoint": "3.3 Predicted vs actual behaviour change following disposables ban · L348-L349",
+      "quote": "Nearly half of those who were using disposable vapes before the ban and continued vaping in the three months after it reported that they continued to get and use disposable devices (47%). It is possible that some young people regard devices that could be reused as ‘disposable’ given that many popular brands had reusable products available that resembled disposable devices.\nOne in three had switched to using a reusable type of device (35%), and 13% said that they used disposable vapes that they had stockpiled prior to the ban.",
+      "statement": "禁令前用一次性设备且禁令后三个月仍雾化的青少年中，继续获得并使用一次性设备的比例为47%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "一次性雾化产品",
+      "family": "一次性禁令后自报行为",
+      "topics": [
+        "single-use",
+        "feedback",
+        "age",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "execution",
+        "outlook",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年回顾2025年禁令后3个月",
+      "population": "禁令前用一次性设备且禁令后三个月仍雾化的青少年",
+      "denominator": "禁令前用一次性设备且禁令后三个月仍雾化的青少年（人数原文未载）",
+      "value": 47,
+      "unit": "%",
+      "raw_value": "47%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。2026年回忆2025年调查时主要设备和禁令后三个月的变化（L345），不是追踪验证。可能将可重复使用产品误认为一次性；非违法交易认定。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-47",
+      "source_id": "Y26",
+      "locator": "L350",
+      "pinpoint": "3.3 Predicted vs actual behaviour change following disposables ban · L350",
+      "quote": "The previous year, in 2025 we asked the equivalent group of vapers how they expected to respond to the disposables ban. Most predicted that they would switch to a reusable type of vape (68%) with 44% saying they would still try to get disposable vapes. The option to stockpile vapes ahead of the ban was not suggested in 2025.",
+      "statement": "2025年禁令前主要用一次性设备的对应青少年组中，预计转用可重复使用设备的比例为68%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "一次性雾化产品",
+      "family": "一次性禁令前预期",
+      "topics": [
+        "single-use",
+        "feedback",
+        "age",
+        "outlook"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "outlook",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "2025年禁令前主要用一次性设备的对应青少年组",
+      "denominator": "2025年禁令前主要用一次性设备的对应青少年组（人数原文未载）",
+      "value": 68,
+      "unit": "%",
+      "raw_value": "68%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。2025年禁令前预期，非实际行为；与2026年回顾组不能视为同一批个体。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-50",
+      "source_id": "Y26",
+      "locator": "L350-L351",
+      "pinpoint": "3.3 Predicted vs actual behaviour change following disposables ban · Figure 20–21 · L350-L351",
+      "quote": "The previous year, in 2025 we asked the equivalent group of vapers how they expected to respond to the disposables ban. Most predicted that they would switch to a reusable type of vape (68%) with 44% saying they would still try to get disposable vapes. The option to stockpile vapes ahead of the ban was not suggested in 2025.\nFigures 20 and 21 below show the predicted and actual reported behaviour change in people who vaped using mainly disposables ahead of the disposables ban. The disposable vapes ban appears to have had less of an impact on smoking than young people expected, with 53% reporting no change in smoking levels after the ban compared with the 33% predicted.",
+      "statement": "2025年禁令前主要用一次性设备的对应青少年组中，预计吸烟量不变的比例为33%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟",
+      "family": "一次性禁令前预期",
+      "topics": [
+        "single-use",
+        "feedback",
+        "age",
+        "outlook"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "outlook",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "2025年禁令前主要用一次性设备的对应青少年组",
+      "denominator": "2025年禁令前主要用一次性设备的对应青少年组（人数原文未载）",
+      "value": 33,
+      "unit": "%",
+      "raw_value": "33%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。2025年禁令前预期，非实际行为；与2026年回顾组不能视为同一批个体。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-51",
+      "source_id": "Y26",
+      "locator": "L355",
+      "pinpoint": "3.4 Flavour preferences and nicotine strength · L355",
+      "quote": "In 2026, 5% of current vapers said they usually use nicotine-free vapes. A further quarter (23%) used vapes below the maximum legal nicotine strength for adults (20mg/ml or 2%), another quarter (24%) used vapes at that limit and 5% report using vapes above the limit. The remaining 42% didn’t know or didn’t want to say their usual vape strength.",
+      "statement": "报告以20mg/ml或2%作为成年人雾化产品法定尼古丁浓度上限的分组基准，未列法源。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "尼古丁浓度",
+      "topics": [
+        "technical",
+        "market",
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "execution",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-57",
+      "source_id": "Y26",
+      "locator": "L356",
+      "pinpoint": "3.4 Flavour preferences and nicotine strength · Figure 22 · L356",
+      "quote": "The most frequently used vape flavouring for young people is ‘fruit flavour’ chosen by 61% of current vapers. The next most popular are sweet flavours, including chocolate, candy, coffee, vanilla, energy drink and soft drink flavours, chosen by 16%. Menthol or mint is preferred by 8% of young people who vape. Tobacco (2%) and tobacco menthol (1%) are unpopular choices. (Figure 22).",
+      "statement": "青少年当前雾化产品使用者中，选择水果味的比例为61%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "口味偏好",
+      "topics": [
+        "flavour",
+        "market",
+        "age",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "青少年当前雾化产品使用者",
+      "denominator": "青少年当前雾化产品使用者（人数原文未载）",
+      "value": 61,
+      "unit": "%",
+      "raw_value": "61%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-62",
+      "source_id": "Y26",
+      "locator": "L357",
+      "pinpoint": "3.4 Flavour preferences and nicotine strength · L357",
+      "quote": "Fruit is also the most popular flavour among adults (60%), but children are more likely than adults to choose sweet flavours (16% children, 6% adults) and less likely to choose tobacco (2% children, 9% adults) or mint/menthol flavours (8% children, 15% adults).",
+      "statement": "成年人当前雾化产品使用者中，选择水果味的比例为60%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "口味偏好",
+      "topics": [
+        "flavour",
+        "market",
+        "age",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载年份",
+      "population": "成年人当前雾化产品使用者",
+      "denominator": "成年人当前雾化产品使用者（人数原文未载）",
+      "value": 60,
+      "unit": "%",
+      "raw_value": "60%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。成人比较组具体基数未单列。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-66",
+      "source_id": "Y26",
+      "locator": "L359",
+      "pinpoint": "3.4 Flavour preferences and nicotine strength · L359",
+      "quote": "‘Ice’ flavours are products with ingredients designed to give a cooling sensation when used. They are usually added to another flavour (e.g. fruit, menthol). These flavourings have been shown to increase the appeal of products.[2] Among all current 11-17 year old vapers, 47% use ice flavours sometimes (39%) or always (8%). This is similar to the proportion of 43% adult vapers who sometimes (34%) or always (9%) use ice flavours.",
+      "statement": "本调查所称冰感口味是含有旨在使用时产生清凉感的成分的产品。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "口味偏好",
+      "topics": [
+        "flavour",
+        "market",
+        "age",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "‘Ice’ flavours"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-75",
+      "source_id": "Y26",
+      "locator": "L327",
+      "pinpoint": "3. Devices, flavours and dependence · L327",
+      "quote": "47% of 11-17 year olds report they use ice flavours, not significantly different to the 43% of adult vapers.",
+      "statement": "报告称11–17岁与成年雾化使用者使用冰感口味的比例差异不显著。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "口味偏好",
+      "topics": [
+        "flavour",
+        "market",
+        "age",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-76",
+      "source_id": "Y26",
+      "locator": "L363",
+      "pinpoint": "3.5 Response to a hypothetical ban on vape flavours · L363",
+      "quote": "Young vapers were asked how they would respond to a hypothetical ban on flavours that limited the options to tobacco, menthol and mint. A third said it wouldn’t change their vaping behaviour and 25% said they would decrease their vaping but not stop (Figure 23). Over a third of those who smoked said it would not change their smoking behaviour (37%) but 14% said it would increase their smoking (14% said it would decrease or stop their smoking). Among those who said they would continue to vape half said they would use the flavours available and 38% said they would try to access illegal flavours.",
+      "statement": "问卷假设口味仅限烟草、薄荷醇和薄荷三类。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "假设限制口味的行为意向",
+      "topics": [
+        "flavour",
+        "feedback",
+        "outlook",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。假设仅保留烟草、薄荷醇和薄荷口味；非现行规则或实际行为。L363与L364对非法口味的表述和数值不同，分别保留。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-84",
+      "source_id": "Y26",
+      "locator": "L364",
+      "pinpoint": "3.5 Response to a hypothetical ban on vape flavours · L364",
+      "quote": "Among those who report they would continue to vape about half report they would use legal flavours (48%). However, others also report that they would stockpile other flavours before the ban is implemented (35%), access illegal flavours (18%) or that they would make their own liquids (7%), the last two of which could expose users to greater risks. Only 6% said that they would use unflavoured vapes.",
+      "statement": "假设仅余烟草、薄荷醇和薄荷味时，表示仍会雾化的青少年中，预计使用合法口味的比例为48%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "假设限制口味的行为意向",
+      "topics": [
+        "flavour",
+        "feedback",
+        "outlook",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "表示仍会雾化的青少年",
+      "denominator": "表示仍会雾化的青少年（人数原文未载）",
+      "value": 48,
+      "unit": "%",
+      "raw_value": "48%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。假设仅保留烟草、薄荷醇和薄荷口味；非现行规则或实际行为。L363与L364对非法口味的表述和数值不同，分别保留。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-89",
+      "source_id": "Y26",
+      "locator": "L368",
+      "pinpoint": "3.5 Indicators of dependence · Figure 24 · L368",
+      "quote": "As the number of young smokers and vapers are quite small, it is quite difficult to draw many conclusions about patterns in their behaviour. However, there is reason to think vapers are becoming more dependent on vapes than they have reported a few years ago. A quarter of vapers (26%) reported strong, very strong or extremely strong urges to vape in 2020, compared with nearly half (47%) in 2025 (Figure 24). The increase is significant.",
+      "statement": "2020年，青少年雾化使用者中，报告强烈、非常强烈或极强雾化冲动的比例为26%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "依赖指标",
+      "topics": [
+        "feedback",
+        "age",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "青少年雾化使用者",
+      "denominator": "青少年雾化使用者（人数原文未载）",
+      "value": 26,
+      "unit": "%",
+      "raw_value": "26%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。报告提示青少年吸烟或雾化样本量小。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-92",
+      "source_id": "Y26",
+      "locator": "L369",
+      "pinpoint": "3.5 Indicators of dependence · Figure 24 · L369",
+      "quote": "In 2020, vapers were significantly more likely to report no urges to vape (34%) than smokers were to report no urges to smoke (17%) (Figure 24). However, in 2025, the distribution of vapers’ urges to vape is more similar to smokers’ urges to smoke.",
+      "statement": "青少年雾化使用者中，没有雾化冲动的比例为34%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "依赖指标",
+      "topics": [
+        "feedback",
+        "age",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "青少年雾化使用者",
+      "denominator": "青少年雾化使用者（人数原文未载）",
+      "value": 34,
+      "unit": "%",
+      "raw_value": "34%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。报告提示青少年吸烟或雾化样本量小。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-96",
+      "source_id": "Y26",
+      "locator": "L373",
+      "pinpoint": "3.6 Use of drugs other than nicotine in vapes · L373",
+      "quote": "Current vapers aged 16-17 were asked about whether they had used any drug other than nicotine in a vape in the last 12 months. More than one in five reported using THC (22%). An additional 7% reported using CBD and another 7% synthetic cannabinoids (eg spice). Less than one percent reported using a non-nicotine drug in a vape other than THC/CBD/a cannabinoid, caffeine or alcohol.",
+      "statement": "16–17岁当前雾化产品使用者中，过去12个月通过雾化设备使用THC的比例为22%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "非尼古丁物质",
+      "topics": [
+        "technical",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "调查前12个月，调查年未单列",
+      "population": "16–17岁当前雾化产品使用者",
+      "denominator": "16–17岁当前雾化产品使用者（人数原文未载）",
+      "value": 22,
+      "unit": "%",
+      "raw_value": "22%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-100",
+      "source_id": "Y26",
+      "locator": "L374",
+      "pinpoint": "3.6 Use of drugs other than nicotine in vapes · L374",
+      "quote": "Among 16-17 year olds who currently vape and who said they had used non-nicotine drugs in vapes in the past year, 41% said they knew the vape contained the drug before using it every time, 20% sometimes and 23% never.",
+      "statement": "过去一年通过雾化设备使用非尼古丁药物的16–17岁当前雾化产品使用者中，每次都在使用前知道产品含该药物的比例为41%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "非尼古丁物质",
+      "topics": [
+        "technical",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "调查前一年，调查年未单列",
+      "population": "过去一年通过雾化设备使用非尼古丁药物的16–17岁当前雾化产品使用者",
+      "denominator": "过去一年通过雾化设备使用非尼古丁药物的16–17岁当前雾化产品使用者（人数原文未载）",
+      "value": 41,
+      "unit": "%",
+      "raw_value": "41%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-103",
+      "source_id": "Y26",
+      "locator": "L379",
+      "pinpoint": "4. Access and promotion（摘要） · L379",
+      "quote": "Most common sources: Most vapers (72%) were given their first vape",
+      "statement": "按摘要，摘要所称青少年雾化使用者中，第一件雾化产品由他人赠予的比例为72%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "获取渠道摘要",
+      "topics": [
+        "retail",
+        "online",
+        "age",
+        "advertising",
+        "access"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "摘要所称青少年雾化使用者",
+      "denominator": "摘要所称青少年雾化使用者（人数原文未载）",
+      "value": 72,
+      "unit": "%",
+      "raw_value": "72%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。第4节摘要，具体筛选条件未列，不能与正文合并。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-104",
+      "source_id": "Y26",
+      "locator": "L380",
+      "pinpoint": "4. Access and promotion（摘要） · L380",
+      "quote": "Buying vapes from shops (47%) and informal sources (20%) are common despite age restrictions",
+      "statement": "按摘要，摘要所称青少年雾化使用者中，从非正式渠道购买的比例为20%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "获取渠道摘要",
+      "topics": [
+        "retail",
+        "online",
+        "age",
+        "advertising",
+        "access"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "摘要所称青少年雾化使用者",
+      "denominator": "摘要所称青少年雾化使用者（人数原文未载）",
+      "value": 20,
+      "unit": "%",
+      "raw_value": "20%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。第4节摘要，具体筛选条件未列，不能与正文合并。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-105",
+      "source_id": "Y26",
+      "locator": "L381",
+      "pinpoint": "4. Access and promotion（摘要） · L381",
+      "quote": "About one in ten (9%) say that they usually get their vapes online",
+      "statement": "按摘要，摘要所称青少年雾化使用者中，通常在线获取的比例为9%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "获取渠道摘要",
+      "topics": [
+        "retail",
+        "online",
+        "age",
+        "advertising",
+        "access"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "摘要所称青少年雾化使用者",
+      "denominator": "摘要所称青少年雾化使用者（人数原文未载）",
+      "value": 9,
+      "unit": "%",
+      "raw_value": "9%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。第4节摘要，具体筛选条件未列，不能与正文合并。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-106",
+      "source_id": "Y26",
+      "locator": "L383",
+      "pinpoint": "4. Access and promotion（摘要） · L383",
+      "quote": "1.4% of vapers say they were given their first vape by a company promoting the product",
+      "statement": "按摘要，摘要所称青少年雾化使用者中，第一件雾化产品由推广产品的公司赠予的比例为1.4%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "获取渠道摘要",
+      "topics": [
+        "retail",
+        "online",
+        "age",
+        "advertising",
+        "access"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "摘要所称青少年雾化使用者",
+      "denominator": "摘要所称青少年雾化使用者（人数原文未载）",
+      "value": 1.4,
+      "unit": "%",
+      "raw_value": "1.4%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。第4节摘要，具体筛选条件未列，不能与正文合并。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-107",
+      "source_id": "Y26",
+      "locator": "L387",
+      "pinpoint": "4. Access and promotion（摘要） · L387",
+      "quote": "75% reported seeing vape promotion. 55% in shops.",
+      "statement": "按摘要，摘要涉及的青少年中，在商店见到推广的比例为55%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "推广接触摘要",
+      "topics": [
+        "advertising",
+        "retail",
+        "online",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "摘要涉及的青少年",
+      "denominator": "摘要涉及的青少年（人数原文未载）",
+      "value": 55,
+      "unit": "%",
+      "raw_value": "55%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。摘要未明确基数；与L405、L407正文不一致。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-108",
+      "source_id": "Y26",
+      "locator": "L388",
+      "pinpoint": "4. Access and promotion（摘要） · L388",
+      "quote": "29% online, mainly on TikTok (42%), YouTube (33%), and Instagram (30%).",
+      "statement": "按摘要，摘要的线上推广相关受访者（分母待核）中，提及TikTok的比例为42%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "推广接触摘要",
+      "topics": [
+        "advertising",
+        "retail",
+        "online",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "摘要的线上推广相关受访者（分母待核）",
+      "denominator": "摘要的线上推广相关受访者（分母待核）（人数原文未载）",
+      "value": 42,
+      "unit": "%",
+      "raw_value": "42%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。摘要未明确基数；与L405、L407正文不一致。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-111",
+      "source_id": "Y26",
+      "locator": "L392",
+      "pinpoint": "4.1 Sources of products · L392",
+      "quote": "The sale of tobacco and vapes to people under the age of 18 is an offence, however purchase from shops is common with 47% of 11-17 year olds who currently vape purchasing from shops, and 41% of smokers (Figure 25). A substantial proportion of current vapers buy from an informal source (19% for vapes and 26% for cigarettes) even though proxy purchase, buying on behalf of someone else, is also illegal. ",
+      "statement": "报告称向未满18岁者出售雾化产品构成违法行为。仅属调查报告转述，法源及例外未核。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "获取渠道",
+      "topics": [
+        "retail",
+        "age",
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "execution",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-116",
+      "source_id": "Y26",
+      "locator": "L393",
+      "pinpoint": "4.1 Sources of products · L393",
+      "quote": "Online purchases are much less frequent, with 9% of current vapers citing this as a source and 4% of smokers.",
+      "statement": "11–17岁当前雾化产品使用者中，将网购列为雾化产品来源的比例为9%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "获取渠道",
+      "topics": [
+        "retail",
+        "online",
+        "age",
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "11–17岁当前雾化产品使用者",
+      "denominator": "11–17岁当前雾化产品使用者（人数原文未载）",
+      "value": 9,
+      "unit": "%",
+      "raw_value": "9%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-120",
+      "source_id": "Y26",
+      "locator": "L395",
+      "pinpoint": "4.1 Sources of products · Figure 26 · L395",
+      "quote": "Children are most likely to be given their first cigarette (68%) and vape (74%), primarily by friends (Figure 26). Around one in 70 (1.4%) ever vapers say they were given their first vape by an e-cigarette company. At the current time, unlike selling vapes to children, giving them vapes is not illegal whatever their age.",
+      "statement": "曾用雾化产品的儿童中，首次获得的雾化产品由他人赠予的比例为74%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "首次获取与赠予",
+      "topics": [
+        "age",
+        "advertising",
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "曾用雾化产品的儿童",
+      "denominator": "曾用雾化产品的儿童（人数原文未载）",
+      "value": 74,
+      "unit": "%",
+      "raw_value": "74%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。按首次获取问题界定，具体基数待核。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-126",
+      "source_id": "Y26",
+      "locator": "L399",
+      "pinpoint": "4.2 Ease of access · L399",
+      "quote": "In 2026, for the first time in the youth survey, young people were asked about how easy they found it to obtain vapes and cigarettes. Over three quarters (77%) of young vapers found it ‘very easy’ (44%) or ‘quite easy’ (33%) to access vapes (Figure 27). A similar proportion (73%) of young smokers found it easy to access cigarettes, although they were less likely to find it ‘very easy’ (24%) and more likely to say it was ‘quite easy’ (49%).",
+      "statement": "2026年青少年调查首次询问获取雾化产品及卷烟的难易程度。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品及卷烟",
+      "family": "获取难易",
+      "topics": [
+        "age",
+        "access",
+        "retail",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "execution",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-133",
+      "source_id": "Y26",
+      "locator": "L405",
+      "pinpoint": "4.3 Exposure to promotion · Figure 28 · L405",
+      "quote": "Figure 28 shows how the awareness of vaping promotion has grown among 11-17 year olds between 2022 and 2026. There has been a significant increase in awareness of promotion of vapes over these years, particularly in shops (37% in 2022, 50% in 2026) and a decline in those saying they don’t see vapes being advertised. In 2022, 56% of 11-17 year olds who were aware of vapes reported they were exposed to some form of vape promotion. In 2026, 75% reported having seen vape promotion, the most common type being in shops (50%) and online (29%). ",
+      "statement": "2022年，知晓雾化产品的11–17岁青少年中，见过任一形式推广的比例为56%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "推广接触",
+      "topics": [
+        "advertising",
+        "age",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "知晓雾化产品的11–17岁青少年",
+      "denominator": "知晓雾化产品的11–17岁青少年（人数原文未载）",
+      "value": 56,
+      "unit": "%",
+      "raw_value": "56%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。知晓产品的限定在2022年总体项明示，其余依图28比较语境，待核图基数。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-139",
+      "source_id": "Y26",
+      "locator": "L407",
+      "pinpoint": "4.3 Exposure to promotion · Figure 29 · L407",
+      "quote": "Of those who reported seeing vapes promoted online the most common place was on TikTok (45%), followed by YouTube (29%) and Instagram (26%) (Figure 29).",
+      "statement": "报告见过线上雾化产品推广的青少年中，在TikTok见过推广的比例为45%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "推广接触",
+      "topics": [
+        "advertising",
+        "age",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "报告见过线上雾化产品推广的青少年",
+      "denominator": "报告见过线上雾化产品推广的青少年（人数原文未载）",
+      "value": 45,
+      "unit": "%",
+      "raw_value": "45%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。第4节摘要平台数字不同。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-142",
+      "source_id": "Y26",
+      "locator": "L409",
+      "pinpoint": "4.3 Exposure to promotion · L409",
+      "quote": "There are differences in awareness of vape promotion between those who have and haven’t vaped. While all 11-17 year olds are equally likely to report in-store promotion, those who have tried vaping are more likely to report awareness of online promotion (never vaped 27%, ever vaped 40%).",
+      "statement": "从未使用过雾化产品的11–17岁青少年中，知晓线上推广的比例为27%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "推广接触",
+      "topics": [
+        "advertising",
+        "age",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2026年调查语境，所在句未单列年份",
+      "population": "从未使用过雾化产品的11–17岁青少年",
+      "denominator": "从未使用过雾化产品的11–17岁青少年（人数原文未载）",
+      "value": 27,
+      "unit": "%",
+      "raw_value": "27%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-145",
+      "source_id": "Y26",
+      "locator": "L410",
+      "pinpoint": "4.3 Exposure to promotion · L410",
+      "quote": "In a new question in 2026, 32% of young people said that they had seen an image or footage of a celebrity or influencer smoking in the past 12 months. Similarly, 32% had seen a celebrity or influencer vaping.",
+      "statement": "青少年中，过去12个月看过名人或网红吸烟图像或视频的比例为32%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟",
+      "family": "推广接触",
+      "topics": [
+        "advertising",
+        "age",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "青少年",
+      "denominator": "青少年（人数原文未载）",
+      "value": 32,
+      "unit": "%",
+      "raw_value": "32%",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。2026年新增问题；不等于付费推广。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-147",
+      "source_id": "Y26",
+      "locator": "L411",
+      "pinpoint": "4.3 Exposure to promotion · Figure 30 · L411",
+      "quote": "The increase in awareness of vape promotion in shops is most pronounced in supermarkets. Between 2022 and 2026 there has been a 20 percentage point drop in young people who report they never see vapes displayed in supermarkets and increase in those who sometimes or often do (Figure 30). ",
+      "statement": "青少年中，从不在超市看到雾化产品陈列的比例在2022至2026年下降20个百分点。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "family": "推广接触",
+      "topics": [
+        "advertising",
+        "age",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "summary",
+        "execution",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2022–2026",
+      "population": "青少年",
+      "denominator": "青少年（人数原文未载）",
+      "value": 20,
+      "unit": "个百分点",
+      "raw_value": "20 percentage point",
+      "method": "ASH调查自报；本段未载各组样本数、加权及缺失处理。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-150",
+      "source_id": "Y26",
+      "locator": "L415",
+      "pinpoint": "5. Experiment to evaluate the impact of standardising vape packaging · L415",
+      "quote": "In the 2021 survey[3], images of different e-cigarette starter packs were shown to 11-18 year old respondents to our survey who were asked to tell us which packs they would be interested in trying. Respondents were randomly allocated either to packs with their usual brand imagery or packs with the brand imagery removed, but the brand name retained. The experiment sought to assess if young people were more likely to be interested in packs with brand imagery than those without.",
+      "statement": "2021年调查将11–18岁受访者随机分至常规品牌图像组或去除品牌图像但保留品牌名组，询问愿尝试哪款套装。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟入门套装（e-cigarette starter packs）",
+      "family": "包装实验",
+      "topics": [
+        "packaging",
+        "advertising",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2021",
+      "method": "ASH调查内包装图片实验，结局为表达尝试兴趣或偏好，非购买。青少年随机分配见L415；成人分配方法未单列；样本数、权重未载。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-151",
+      "source_id": "Y26",
+      "locator": "L415-L416",
+      "pinpoint": "5. Experiment to evaluate the impact of standardising vape packaging · L415-L416",
+      "quote": "In the 2021 survey[3], images of different e-cigarette starter packs were shown to 11-18 year old respondents to our survey who were asked to tell us which packs they would be interested in trying. Respondents were randomly allocated either to packs with their usual brand imagery or packs with the brand imagery removed, but the brand name retained. The experiment sought to assess if young people were more likely to be interested in packs with brand imagery than those without.\nAmong those shown the branded packs 40% expressed a preference for one of the brands. Among those shown packs without brand imagery 32% expressed a preference – a statistically significant difference. Among the children who had never tried an e-cigarette the difference was slightly larger with 37% expressing a preference when shown the fully branded packs and 27% expressing a preference when shown the packs without brand imagery.",
+      "statement": "11–18岁受访者（有品牌图像组）中，表达品牌偏好的比例为40%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟入门套装（e-cigarette starter packs）",
+      "family": "包装实验",
+      "topics": [
+        "packaging",
+        "advertising",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "11–18岁受访者（有品牌图像组）",
+      "denominator": "11–18岁受访者（有品牌图像组）（人数原文未载）",
+      "value": 40,
+      "unit": "%",
+      "raw_value": "40%",
+      "method": "ASH调查内包装图片实验，结局为表达尝试兴趣或偏好，非购买。青少年随机分配见L415；成人分配方法未单列；样本数、权重未载。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-155",
+      "source_id": "Y26",
+      "locator": "L416",
+      "pinpoint": "5. Experiment to evaluate the impact of standardising vape packaging · L416",
+      "quote": "Among those shown the branded packs 40% expressed a preference for one of the brands. Among those shown packs without brand imagery 32% expressed a preference – a statistically significant difference. Among the children who had never tried an e-cigarette the difference was slightly larger with 37% expressing a preference when shown the fully branded packs and 27% expressing a preference when shown the packs without brand imagery.",
+      "statement": "青少年总体两组表达品牌偏好的比例差异有统计显著性。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟入门套装（e-cigarette starter packs）",
+      "family": "包装实验",
+      "topics": [
+        "packaging",
+        "advertising",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2021",
+      "method": "ASH调查内包装图片实验，结局为表达尝试兴趣或偏好，非购买。青少年随机分配见L415；成人分配方法未单列；样本数、权重未载。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-2-156",
+      "source_id": "Y26",
+      "locator": "L417",
+      "pinpoint": "5. Experiment to evaluate the impact of standardising vape packaging · L417",
+      "quote": "We showed the same packs to respondents in our survey of adult (18+ years). Among current smokers there was no statistically significant difference in trying an e-cigarette starter pack whether it had brand imagery (31%) or not (27%). Smokers who had never vaped were less likely to express a preference for packs with brand imagery removed than smokers who had tried vaping (13% compared to 36%). However, again there was no statistically significant difference between packs with brand imagery (14%) and those without (12%).",
+      "statement": "18岁及以上当前吸烟者（有品牌图像组）中，表示愿尝试套装的比例为31%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟入门套装（e-cigarette starter packs）",
+      "family": "包装实验",
+      "topics": [
+        "packaging",
+        "advertising",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "成人调查（18岁及以上），与2021年青少年实验并述，年份未单列",
+      "population": "18岁及以上当前吸烟者（有品牌图像组）",
+      "denominator": "18岁及以上当前吸烟者（有品牌图像组）（人数原文未载）",
+      "value": 31,
+      "unit": "%",
+      "raw_value": "31%",
+      "method": "ASH调查内包装图片实验，结局为表达尝试兴趣或偏好，非购买。青少年随机分配见L415；成人分配方法未单列；样本数、权重未载。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-14",
+      "source_id": "Y26",
+      "locator": "L436",
+      "quote": "About one in a hundred young people aged 11-17 currently use nicotine pouches (1.1%). This is equivalent to around 63,000 young people. A further 2.1% of young people have tried them in the past but no longer use them. Nearly half of young people surveyed were aware of nicotine pouches (48%).",
+      "pinpoint": "6.1",
+      "statement": "11–17岁青少年对尼古丁袋（nicotine pouches）的调查结果：目前使用占1.1%。",
+      "kind": "stat",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "尼古丁袋（nicotine pouches）",
+      "family": "青少年产品使用与认知",
+      "topics": [
+        "market",
+        "age",
+        "feedback",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "needs",
+        "sources"
+      ],
+      "period": "2026年简报（表1当年调查4月3日至5月6日）",
+      "population": "11–17岁青少年",
+      "denominator": "11–17岁青少年，有效人数未载",
+      "value": 1.1,
+      "unit": "%",
+      "method": "ASH 2026年简报，YouGov 在线横断面调查，加权代表GB 11–17岁；表1该年龄样本2,926人，不等于各题有效基数。具体题目年份未单列。",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-Youth"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-18",
+      "source_id": "Y26",
+      "locator": "L437",
+      "quote": "Boys are twice as likely as girls to have ever tried nicotine pouches (4.1% of boys, 2.2% of girls).",
+      "pinpoint": "6.1",
+      "statement": "11–17岁青少年中的男孩对尼古丁袋（nicotine pouches）的调查结果：曾尝试占4.1%。",
+      "kind": "stat",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "尼古丁袋（nicotine pouches）",
+      "family": "青少年产品使用与认知",
+      "topics": [
+        "market",
+        "age",
+        "feedback",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "needs",
+        "sources"
+      ],
+      "period": "2026年简报（表1当年调查4月3日至5月6日）",
+      "population": "11–17岁青少年中的男孩",
+      "denominator": "11–17岁青少年中的男孩，有效人数未载",
+      "value": 4.1,
+      "unit": "%",
+      "method": "ASH 2026年简报，YouGov 在线横断面调查，加权代表GB 11–17岁；表1该年龄样本2,926人，不等于各题有效基数。具体题目年份未单列。",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-Youth"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-20",
+      "source_id": "Y26",
+      "locator": "L438",
+      "quote": "The use of nicotine pouches is much higher among current smokers (8%) and current vapers (10%) than those who have never smoked or vaped (0.1%, Figure 31).",
+      "pinpoint": "6.1 / Figure 31",
+      "statement": "11–17岁青少年中的当前吸烟者对尼古丁袋（nicotine pouches）的调查结果：使用占8%。",
+      "kind": "stat",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "尼古丁袋（nicotine pouches）",
+      "family": "青少年产品使用与认知",
+      "topics": [
+        "market",
+        "age",
+        "feedback",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "needs",
+        "sources"
+      ],
+      "period": "2026年简报（表1当年调查4月3日至5月6日）",
+      "population": "11–17岁青少年中的当前吸烟者",
+      "denominator": "11–17岁青少年中的当前吸烟者，有效人数未载",
+      "value": 8,
+      "unit": "%",
+      "method": "ASH 2026年简报，YouGov 在线横断面调查，加权代表GB 11–17岁；表1该年龄样本2,926人，不等于各题有效基数。具体题目年份未单列。",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-Youth"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-23",
+      "source_id": "Y26",
+      "locator": "L444",
+      "quote": "About one in two hundred young people (0.5%) currently use heated tobacco products (sometimes called heat not burn products), and a further 1.0% have used them in the past (Figure 32). One in five young people are aware of heated tobacco products (19%, Figure 33). ",
+      "pinpoint": "6.2 / Figures 32–33",
+      "statement": "11–17岁青少年对加热烟草产品（heated tobacco products / heat not burn）的调查结果：目前使用占0.5%。",
+      "kind": "stat",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "加热烟草产品（heated tobacco products / heat not burn）",
+      "family": "青少年产品使用与认知",
+      "topics": [
+        "market",
+        "age",
+        "feedback",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "needs",
+        "sources"
+      ],
+      "period": "2026年简报（表1当年调查4月3日至5月6日）",
+      "population": "11–17岁青少年",
+      "denominator": "11–17岁青少年，有效人数未载",
+      "value": 0.5,
+      "unit": "%",
+      "method": "ASH 2026年简报，YouGov 在线横断面调查，加权代表GB 11–17岁；表1该年龄样本2,926人，不等于各题有效基数。具体题目年份未单列。",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-Youth"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-26",
+      "source_id": "Y26",
+      "locator": "L430",
+      "quote": "Current use is 5%",
+      "pinpoint": "6. Other nicotine/tobacco products / Shisha",
+      "statement": "11–17岁青少年对水烟（shisha）的调查结果：目前使用（摘要口径，与L450不一致）占5%。",
+      "kind": "stat",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "水烟（shisha）",
+      "family": "青少年产品使用与认知",
+      "topics": [
+        "market",
+        "age",
+        "feedback",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "needs",
+        "sources"
+      ],
+      "period": "2026年简报（表1当年调查4月3日至5月6日）",
+      "population": "11–17岁青少年",
+      "denominator": "11–17岁青少年，有效人数未载",
+      "value": 5,
+      "unit": "%",
+      "method": "ASH 2026年简报，YouGov 在线横断面调查，加权代表GB 11–17岁；表1该年龄样本2,926人，不等于各题有效基数。具体题目年份未单列。",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-Youth"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-27",
+      "source_id": "Y26",
+      "locator": "L450",
+      "quote": "About one in twenty young people report having tried shisha (5%), most of whom have tried it only once or twice (3.4%). Only 0.3% of young people use shisha more than once a month. Less than half of young people (45%) have heard of shisha.",
+      "pinpoint": "6.3 Shisha",
+      "statement": "11–17岁青少年对水烟（shisha）的调查结果：曾尝试（正文口径，与L430不一致）占5%。",
+      "kind": "stat",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "水烟（shisha）",
+      "family": "青少年产品使用与认知",
+      "topics": [
+        "market",
+        "age",
+        "feedback",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "needs",
+        "sources"
+      ],
+      "period": "2026年简报（表1当年调查4月3日至5月6日）",
+      "population": "11–17岁青少年",
+      "denominator": "11–17岁青少年，有效人数未载",
+      "value": 5,
+      "unit": "%",
+      "method": "ASH 2026年简报，YouGov 在线横断面调查，加权代表GB 11–17岁；表1该年龄样本2,926人，不等于各题有效基数。具体题目年份未单列。",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-Youth"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-31",
+      "source_id": "Y26",
+      "locator": "L456",
+      "quote": "The ASH Smokefree GB Youth Survey is an annual survey of young people in Great Britain ages 11-18 which has been running since 2013. The survey is carried out online by YouGov and is commissioned by Action on Smoking and Health (ASH). ASH receives core funding from the British Heart Foundation and Cancer Research UK.",
+      "pinpoint": "Appendix 1: ASH Smokefree GB Youth Survey methodology",
+      "statement": "ASH Smokefree GB Youth Survey 自2013年每年开展，原调查年龄为11–18岁。",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ASH 简报方法附录自述，未核原始数据。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-34",
+      "source_id": "Y26",
+      "locator": "L457",
+      "quote": "Since 2021, the analysis in the factsheet focuses on 11-17 year olds as it enables a clear picture to be presented of underage use (since 2015 it has been illegal to sell e-cigarettes to anyone under the age of 18). With no legal distinctions in tobacco or e-cigarette usage within this age bracket, the relative group homogeneity allows greater analysis power. From 2026 onwards, the sample is restricted to only 11-17 year olds.",
+      "pinpoint": "Appendix 1: ASH Smokefree GB Youth Survey methodology",
+      "statement": "自2021年起，简报重点分析11–17岁人群。",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ASH 简报方法附录自述，未核原始数据。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-36",
+      "source_id": "Y26",
+      "locator": "L458",
+      "quote": "Results have been weighted and are representative of GB children aged 11 to 17. As the survey is cross sectional, it does not prove causality in any direction. Calculations of the total number of children who vape are by ASH. In each of the years we applied the proportions of current and ever vapers in the YouGov survey to the most recent available ONS mid-year GB population estimates for 11-17 year olds at the time the YouGov data was gathered.[4] In 2025 and 2026 the 2024 population estimate was used. Percentages in this report are given to the nearest whole number, or to one decimal place if under 10%. As a result, some sums may appear out by ±0.1 percentage points due to rounding error.",
+      "pinpoint": "Appendix 1: ASH Smokefree GB Youth Survey methodology",
+      "statement": "加权结果代表大不列颠11–17岁儿童。",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ASH 简报方法附录自述，未核原始数据。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-41",
+      "source_id": "Y26",
+      "locator": "L460",
+      "quote": "Where 95% confidence intervals overlap, the differences could be due to chance. Not reaching significance means that differences are uncertain, not that the difference is proven not to be real.",
+      "pinpoint": "Appendix 1: ASH Smokefree GB Youth Survey methodology",
+      "statement": "ASH 提示95%置信区间重叠时差异可能出于偶然；未达显著性不等于证明无差异。",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ASH 简报方法附录自述，未核原始数据。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-42",
+      "source_id": "Y26",
+      "locator": "L461-L470",
+      "quote": "Table 1.  ASH Smokefree GB Youth Survey Participant Counts\nYear \n| Age   11- 15 \n| Age   16- 17 \n| Age 18 \n| Age   11- 17 \n| Ages 11- 18 \n(full sample) \n| Dates \n| ",
+      "pinpoint": "Appendix 1 / Table 1. ASH Smokefree GB Youth Survey Participant Counts",
+      "statement": "表1按年份列示11–15岁、16–17岁、18岁、11–17岁、11–18岁全样本人数及调查日期。",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ASH 简报方法附录自述，未核原始数据。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-43",
+      "source_id": "Y26",
+      "locator": "L471-L477",
+      "quote": "2026 \n| 1,749 \n| 1,177 \n| 0 \n| 2,926 \n| 2,926 \n| 3 rd April – 6 th May ",
+      "pinpoint": "Appendix 1 / Table 1 / 2026 / 11–15岁",
+      "statement": "2026年表1所列11–15岁人数为1,749人。",
+      "kind": "stat",
+      "date": "2026",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2026 3 rd April – 6 th May",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,926人",
+      "value": 1749,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-48",
+      "source_id": "Y26",
+      "locator": "L479-L485",
+      "quote": "2025 \n| 1,778 \n| 968 \n| 298 \n| 2,746 \n| 3,044 \n| 14 th March – 24 th April ",
+      "pinpoint": "Appendix 1 / Table 1 / 2025 / 11–15岁",
+      "statement": "2025年表1所列11–15岁人数为1,778人。",
+      "kind": "stat",
+      "date": "2025",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025 14 th March – 24 th April",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本3,044人",
+      "value": 1778,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-53",
+      "source_id": "Y26",
+      "locator": "L487-L493",
+      "quote": "2024 \n| 1,644 \n| 930 \n| 298 \n| 2,574 \n| 2,872 \n| 21 st March – 18 th April ",
+      "pinpoint": "Appendix 1 / Table 1 / 2024 / 11–15岁",
+      "statement": "2024年表1所列11–15岁人数为1,644人。",
+      "kind": "stat",
+      "date": "2024",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024 21 st March – 18 th April",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,872人",
+      "value": 1644,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-58",
+      "source_id": "Y26",
+      "locator": "L495-L501",
+      "quote": "2023 \n| 1,280 \n| 748 \n| 628 \n| 2,028 \n| 2,656 \n| 21 st March - 18 th April ",
+      "pinpoint": "Appendix 1 / Table 1 / 2023 / 11–15岁",
+      "statement": "2023年表1所列11–15岁人数为1,280人。",
+      "kind": "stat",
+      "date": "2023",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2023 21 st March - 18 th April",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,656人",
+      "value": 1280,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-63",
+      "source_id": "Y26",
+      "locator": "L503-L509",
+      "quote": "2022 \n| 1,335 \n| 776 \n| 502 \n| 2,111 \n| 2,613 \n| 1st   –   29 th   March ",
+      "pinpoint": "Appendix 1 / Table 1 / 2022 / 11–15岁",
+      "statement": "2022年表1所列11–15岁人数为1,335人。",
+      "kind": "stat",
+      "date": "2022",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2022 1st   –   29 th   March",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,613人",
+      "value": 1335,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-68",
+      "source_id": "Y26",
+      "locator": "L511-L517",
+      "quote": "2021 \n| 1,347 \n| 762 \n| 404 \n| 2,109 \n| 2,513 \n| 25 th March   –   16 th   April ",
+      "pinpoint": "Appendix 1 / Table 1 / 2021 / 11–15岁",
+      "statement": "2021年表1所列11–15岁人数为1,347人。",
+      "kind": "stat",
+      "date": "2021",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2021 25 th March   –   16 th   April",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,513人",
+      "value": 1347,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-73",
+      "source_id": "Y26",
+      "locator": "L519-L525",
+      "quote": "2020 \n| 1,295 \n| 734 \n| 476 \n| 2,029 \n| 2,505 \n| 11 th –   31 st   March ",
+      "pinpoint": "Appendix 1 / Table 1 / 2020 / 11–15岁",
+      "statement": "2020年表1所列11–15岁人数为1,295人。",
+      "kind": "stat",
+      "date": "2020",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2020 11 th –   31 st   March",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,505人",
+      "value": 1295,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-78",
+      "source_id": "Y26",
+      "locator": "L527-L533",
+      "quote": "2019 \n| 1,243 \n| 739 \n| 541 \n| 1,982 \n| 2,523 \n| 12 th March   –   3 rd   April ",
+      "pinpoint": "Appendix 1 / Table 1 / 2019 / 11–15岁",
+      "statement": "2019年表1所列11–15岁人数为1,243人。",
+      "kind": "stat",
+      "date": "2019",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2019 12 th March   –   3 rd   April",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,523人",
+      "value": 1243,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-83",
+      "source_id": "Y26",
+      "locator": "L535-L541",
+      "quote": "2018 \n| 1,288 \n| 519 \n| 484 \n| 1,807 \n| 2,291 \n| 28 th February   –   17 th March ",
+      "pinpoint": "Appendix 1 / Table 1 / 2018 / 11–15岁",
+      "statement": "2018年表1所列11–15岁人数为1,288人。",
+      "kind": "stat",
+      "date": "2018",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2018 28 th February   –   17 th March",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,291人",
+      "value": 1288,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-88",
+      "source_id": "Y26",
+      "locator": "L543-L549",
+      "quote": "2017 \n| 1,538 \n| 613 \n| 472 \n| 2,151 \n| 2,623 \n| 10 th March   –   5 th   April ",
+      "pinpoint": "Appendix 1 / Table 1 / 2017 / 11–15岁",
+      "statement": "2017年表1所列11–15岁人数为1,538人。",
+      "kind": "stat",
+      "date": "2017",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2017 10 th March   –   5 th   April",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,623人",
+      "value": 1538,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-93",
+      "source_id": "Y26",
+      "locator": "L551-L557",
+      "quote": "2016 \n| 1,326 \n| 409 \n| 596 \n| 1,735 \n| 2,331 \n| 11 th March   –   10 th   April ",
+      "pinpoint": "Appendix 1 / Table 1 / 2016 / 11–15岁",
+      "statement": "2016年表1所列11–15岁人数为1,326人。",
+      "kind": "stat",
+      "date": "2016",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2016 11 th March   –   10 th   April",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,331人",
+      "value": 1326,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-98",
+      "source_id": "Y26",
+      "locator": "L559-L565",
+      "quote": "2015 \n| 1,291 \n| 543 \n| 457 \n| 1,834 \n| 2,291 \n| 6 th   -22 nd   March ",
+      "pinpoint": "Appendix 1 / Table 1 / 2015 / 11–15岁",
+      "statement": "2015年表1所列11–15岁人数为1,291人。",
+      "kind": "stat",
+      "date": "2015",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2015 6 th   -22 nd   March",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,291人",
+      "value": 1291,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-103",
+      "source_id": "Y26",
+      "locator": "L567-L573",
+      "quote": "2014 \n| 1,348 \n| 469 \n| 251 \n| 1,817 \n| 2,068 \n| 21 st March   -   1 st   April ",
+      "pinpoint": "Appendix 1 / Table 1 / 2014 / 11–15岁",
+      "statement": "2014年表1所列11–15岁人数为1,348人。",
+      "kind": "stat",
+      "date": "2014",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2014 21 st March   -   1 st   April",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,068人",
+      "value": 1348,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-108",
+      "source_id": "Y26",
+      "locator": "L575-L581",
+      "quote": "2013 \n| 1,422 \n| 473 \n| 283 \n| 1,895 \n| 2,178 \n| 21 st - 28 th March ",
+      "pinpoint": "Appendix 1 / Table 1 / 2013 / 11–15岁",
+      "statement": "2013年表1所列11–15岁人数为1,422人。",
+      "kind": "stat",
+      "date": "2013",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2013 21 st - 28 th March",
+      "population": "11–15岁",
+      "denominator": "不适用（样本人数而非比例）；全样本2,178人",
+      "value": 1422,
+      "unit": "人",
+      "method": "表头L461-L470，逐列读取，去千位逗号；YouGov 在线调查参与人数，非加权人口估计。",
+      "header_locator": "L461-L470"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-113",
+      "source_id": "Y26",
+      "locator": "L584-L587",
+      "quote": "Table 2.  Counts for Figure 10\n  | Youth never smokers | Adult  \nnever smokers \n| ",
+      "pinpoint": "Appendix 1 / Table 2. Counts for Figure 10",
+      "statement": "表2按年份列示从未吸烟青少年（Youth never smokers）、从未吸烟成人（Adult never smokers）人数，为图10的分组计数。",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ASH 简报方法附录自述，未核原始数据。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-114",
+      "source_id": "Y26",
+      "locator": "L588-L590",
+      "quote": "2013 \n|      1,552  \n|     5,973  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2013 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2013年表2所列从未吸烟青少年（Youth never smokers）人数为1,552人。",
+      "kind": "stat",
+      "date": "2013",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2013年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 1552,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-116",
+      "source_id": "Y26",
+      "locator": "L592-L594",
+      "quote": "2014 \n|      1,496  \n|     5,995  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2014 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2014年表2所列从未吸烟青少年（Youth never smokers）人数为1,496人。",
+      "kind": "stat",
+      "date": "2014",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2014年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 1496,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-118",
+      "source_id": "Y26",
+      "locator": "L596-L598",
+      "quote": "2015 \n|      1,478  \n|      6,129  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2015 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2015年表2所列从未吸烟青少年（Youth never smokers）人数为1,478人。",
+      "kind": "stat",
+      "date": "2015",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2015年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 1478,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-120",
+      "source_id": "Y26",
+      "locator": "L600-L602",
+      "quote": "2016 \n|      1,466  \n|     6,099  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2016 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2016年表2所列从未吸烟青少年（Youth never smokers）人数为1,466人。",
+      "kind": "stat",
+      "date": "2016",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2016年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 1466,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-122",
+      "source_id": "Y26",
+      "locator": "L604-L606",
+      "quote": "2017 \n|      1,764  \n|     6,626  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2017 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2017年表2所列从未吸烟青少年（Youth never smokers）人数为1,764人。",
+      "kind": "stat",
+      "date": "2017",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2017年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 1764,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-124",
+      "source_id": "Y26",
+      "locator": "L608-L610",
+      "quote": "2018 \n|      1,486  \n|     6,746  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2018 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2018年表2所列从未吸烟青少年（Youth never smokers）人数为1,486人。",
+      "kind": "stat",
+      "date": "2018",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2018年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 1486,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-126",
+      "source_id": "Y26",
+      "locator": "L612-L614",
+      "quote": "2019 \n|      1,600  \n|     6,466  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2019 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2019年表2所列从未吸烟青少年（Youth never smokers）人数为1,600人。",
+      "kind": "stat",
+      "date": "2019",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2019年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 1600,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-128",
+      "source_id": "Y26",
+      "locator": "L616-L618",
+      "quote": "2020 \n|      1,640  \n|     6,832  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2020 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2020年表2所列从未吸烟青少年（Youth never smokers）人数为1,640人。",
+      "kind": "stat",
+      "date": "2020",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2020年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 1640,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-130",
+      "source_id": "Y26",
+      "locator": "L620-L622",
+      "quote": "2021 \n|      1,785  \n|     6,507  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2021 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2021年表2所列从未吸烟青少年（Youth never smokers）人数为1,785人。",
+      "kind": "stat",
+      "date": "2021",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2021年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 1785,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-132",
+      "source_id": "Y26",
+      "locator": "L624-L626",
+      "quote": "2022 \n|      1,723  \n|      7,130  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2022 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2022年表2所列从未吸烟青少年（Youth never smokers）人数为1,723人。",
+      "kind": "stat",
+      "date": "2022",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2022年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 1723,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-134",
+      "source_id": "Y26",
+      "locator": "L628-L630",
+      "quote": "2023 \n|      1,673  \n|     6,649  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2023 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2023年表2所列从未吸烟青少年（Youth never smokers）人数为1,673人。",
+      "kind": "stat",
+      "date": "2023",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2023年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 1673,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-136",
+      "source_id": "Y26",
+      "locator": "L632-L634",
+      "quote": "2024 \n|     2,043  \n|     7,339  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2024 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2024年表2所列从未吸烟青少年（Youth never smokers）人数为2,043人。",
+      "kind": "stat",
+      "date": "2024",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 2043,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-138",
+      "source_id": "Y26",
+      "locator": "L636-L638",
+      "quote": "2025 \n|      2,070  \n|     7,490  ",
+      "pinpoint": "Appendix 1 / Table 2 / 2025 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2025年表2所列从未吸烟青少年（Youth never smokers）人数为2,070人。",
+      "kind": "stat",
+      "date": "2025",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 2070,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-140",
+      "source_id": "Y26",
+      "locator": "L640-L642",
+      "quote": "2026 \n| 2,324 \n| 7,699 ",
+      "pinpoint": "Appendix 1 / Table 2 / 2026 / 从未吸烟青少年（Youth never smokers）",
+      "statement": "2026年表2所列从未吸烟青少年（Youth never smokers）人数为2,324人。",
+      "kind": "stat",
+      "date": "2026",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2026年",
+      "population": "从未吸烟青少年（Youth never smokers）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 10，完整图及筛选基数未载",
+      "value": 2324,
+      "unit": "人",
+      "method": "表头L584-L587，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L584-L587"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-142",
+      "source_id": "Y26",
+      "locator": "L645-L646",
+      "quote": "Table 3.  Counts for Figure 16\n  | Ever vaper | Never vaper | ",
+      "pinpoint": "Appendix 1 / Table 3. Counts for Figure 16",
+      "statement": "表3按年份列示曾使用电子烟者（Ever vaper）、从未使用电子烟者（Never vaper）人数，为图16的分组计数。",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ASH 简报方法附录自述，未核原始数据。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-143",
+      "source_id": "Y26",
+      "locator": "L647-L649",
+      "quote": "2013 \n| 72 \n| 1,113 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2013 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2013年表3所列曾使用电子烟者（Ever vaper）人数为72人。",
+      "kind": "stat",
+      "date": "2013",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2013年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 72,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-145",
+      "source_id": "Y26",
+      "locator": "L651-L653",
+      "quote": "2014 \n| 118 \n| 1,361 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2014 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2014年表3所列曾使用电子烟者（Ever vaper）人数为118人。",
+      "kind": "stat",
+      "date": "2014",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2014年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 118,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-147",
+      "source_id": "Y26",
+      "locator": "L655-L657",
+      "quote": "2015 \n| 210 \n| 1,478 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2015 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2015年表3所列曾使用电子烟者（Ever vaper）人数为210人。",
+      "kind": "stat",
+      "date": "2015",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2015年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 210,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-149",
+      "source_id": "Y26",
+      "locator": "L659-L661",
+      "quote": "2016 \n| 168 \n| 1,434 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2016 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2016年表3所列曾使用电子烟者（Ever vaper）人数为168人。",
+      "kind": "stat",
+      "date": "2016",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2016年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 168,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-151",
+      "source_id": "Y26",
+      "locator": "L663-L665",
+      "quote": "2017 \n| 279 \n| 1,677 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2017 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2017年表3所列曾使用电子烟者（Ever vaper）人数为279人。",
+      "kind": "stat",
+      "date": "2017",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2017年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 279,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-153",
+      "source_id": "Y26",
+      "locator": "L667-L669",
+      "quote": "2018 \n| 254 \n| 1,423 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2018 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2018年表3所列曾使用电子烟者（Ever vaper）人数为254人。",
+      "kind": "stat",
+      "date": "2018",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2018年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 254,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-155",
+      "source_id": "Y26",
+      "locator": "L671-L673",
+      "quote": "2019 \n| 301 \n| 1,543 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2019 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2019年表3所列曾使用电子烟者（Ever vaper）人数为301人。",
+      "kind": "stat",
+      "date": "2019",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2019年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 301,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-157",
+      "source_id": "Y26",
+      "locator": "L675-L677",
+      "quote": "2020 \n| 327 \n| 1,567 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2020 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2020年表3所列曾使用电子烟者（Ever vaper）人数为327人。",
+      "kind": "stat",
+      "date": "2020",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2020年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 327,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-159",
+      "source_id": "Y26",
+      "locator": "L679-L681",
+      "quote": "2021 \n| 266 \n| 1,626 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2021 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2021年表3所列曾使用电子烟者（Ever vaper）人数为266人。",
+      "kind": "stat",
+      "date": "2021",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2021年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 266,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-161",
+      "source_id": "Y26",
+      "locator": "L683-L685",
+      "quote": "2022 \n| 390 \n| 1,514 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2022 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2022年表3所列曾使用电子烟者（Ever vaper）人数为390人。",
+      "kind": "stat",
+      "date": "2022",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2022年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 390,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-163",
+      "source_id": "Y26",
+      "locator": "L687-L689",
+      "quote": "2023 \n| 472 \n| 1,427 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2023 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2023年表3所列曾使用电子烟者（Ever vaper）人数为472人。",
+      "kind": "stat",
+      "date": "2023",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2023年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 472,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-165",
+      "source_id": "Y26",
+      "locator": "L691-L693",
+      "quote": "2024 \n| 528 \n| 1,788 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2024 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2024年表3所列曾使用电子烟者（Ever vaper）人数为528人。",
+      "kind": "stat",
+      "date": "2024",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 528,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-167",
+      "source_id": "Y26",
+      "locator": "L695-L697",
+      "quote": "2025 \n| 623 \n| 1,881 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2025 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2025年表3所列曾使用电子烟者（Ever vaper）人数为623人。",
+      "kind": "stat",
+      "date": "2025",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 623,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-169",
+      "source_id": "Y26",
+      "locator": "L699-L701",
+      "quote": "2026 \n| 640 \n| 2,168 ",
+      "pinpoint": "Appendix 1 / Table 3 / 2026 / 曾使用电子烟者（Ever vaper）",
+      "statement": "2026年表3所列曾使用电子烟者（Ever vaper）人数为640人。",
+      "kind": "stat",
+      "date": "2026",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2026年",
+      "population": "曾使用电子烟者（Ever vaper）",
+      "denominator": "不适用（样本人数而非比例）；Counts for Figure 16，完整图及筛选基数未载",
+      "value": 640,
+      "unit": "人",
+      "method": "表头L645-L646，逐列读取，去千位逗号；图用计数，未说明是否加权，不据此计算率。",
+      "header_locator": "L645-L646"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-171",
+      "source_id": "Y26",
+      "locator": "L781",
+      "quote": "[1] 2026 ASH Smokefree GB Adult Survey. Total sample size was 13,259 respondents. The online survey was undertaken between 18th February – 19th March 2026. The figures have been weighted and are representative of all GB adults.",
+      "pinpoint": "References [1]",
+      "statement": "2026年 ASH Smokefree GB Adult Survey 总样本为13,259人。",
+      "kind": "stat",
+      "date": "2026",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟及相关烟草和尼古丁产品",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2026-02-18至2026-03-19",
+      "population": "GB成年人",
+      "denominator": "不适用，总样本数",
+      "value": 13259,
+      "unit": "人",
+      "method": "在线调查，结果经加权代表GB全体成年人；去千位逗号。",
+      "dataset_id": "ASH-Smokefree-GB-Adult-2026"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-172",
+      "source_id": "Y26",
+      "locator": "L706",
+      "quote": "From October 2015 a minimum age of sale for e-cigarettes of 18 was introduced in England and Wales, making it illegal to sell e-cigarettes containing nicotine to under 18s or to purchase them on behalf of under 18s.[5] However, a loophole in the law does not make it illegal to give free samples of e-cigarettes to under 18s. Scotland implemented their own age of sale and proxy purchasing regulations in April 2017,[6] and Northern Ireland in February 2022.[7]",
+      "pinpoint": "Appendix 2: Evolution of the regulatory framework",
+      "statement": "ASH 记载英格兰及威尔士自2015年10月引入18岁销售年龄下限。",
+      "kind": "event",
+      "date": "2015-10",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "含尼古丁电子烟",
+      "family": "监管沿革",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "event_type": "引入销售年龄限制",
+      "legal_status": "报告记载的历史节点；ASH 二手概述，未核原法、修订或截至2026-12-22的效力"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-178",
+      "source_id": "Y26",
+      "locator": "L708",
+      "quote": "From 20th May 2016, a regulatory framework for e-cigarettes was introduced in the UK under the EU Tobacco Products Directive (TPD).[8] From that date, the advertising or promotion, directly or indirectly, of electronic cigarettes and re-fill containers on a number of media platforms, including on television, radio, newspapers and magazines, was prohibited. The only advertising still allowed is at point of sale and other local advertising such as billboards. Scotland is currently in the process of consulting on whether to tighten its regulations to further limit the way vape products can be advertised and promoted.[9]",
+      "pinpoint": "Appendix 2: Evolution of the regulatory framework",
+      "statement": "英国于2016年5月20日在欧盟 Tobacco Products Directive（TPD）下引入电子烟监管框架。",
+      "kind": "event",
+      "date": "2016-05-20",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器（re-fill containers）",
+      "family": "监管沿革",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "event_type": "引入框架",
+      "legal_status": "报告记载的历史节点；ASH 二手概述，未核原法、修订或截至2026-12-22的效力"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-182",
+      "source_id": "Y26",
+      "locator": "L709",
+      "quote": "The new product rules under the TPD for e-cigarettes introduced a notification process for manufacturers and importers in May 2016.[10] Non-compliant stock was allowed on sale for a further year until 20th May 2017.",
+      "pinpoint": "Appendix 2: Evolution of the regulatory framework",
+      "statement": "TPD 下电子烟产品规则于2016年5月引入面向制造商和进口商的通报程序。",
+      "kind": "event",
+      "date": "2016-05",
+      "jurisdiction": "UK",
+      "product": "电子烟（e-cigarettes）",
+      "family": "监管沿革",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "event_type": "引入通报",
+      "legal_status": "报告记载的历史节点；ASH 二手概述，未核原法、修订或截至2026-12-22的效力"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-186",
+      "source_id": "Y26",
+      "locator": "L710",
+      "quote": "Following the passage of the Tobacco and Vapes Act in April 2026 the regulation of vapes is set to change in the coming years. No changes were in place at the time of the fieldwork.  See below for a summary of the key product standards as at date of publication of this fact sheet:",
+      "pinpoint": "Appendix 2: Evolution of the regulatory framework",
+      "statement": "ASH 记载 Tobacco and Vapes Act 于2026年4月通过。",
+      "kind": "event",
+      "date": "2026-04",
+      "jurisdiction": "UK",
+      "product": "电子烟（e-cigarettes）",
+      "family": "监管沿革",
+      "topics": [
+        "outlook",
+        "access"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "event_type": "通过，非全面生效",
+      "legal_status": "报告记载的历史节点；ASH 二手概述，未核原法、修订或截至2026-12-22的效力"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-188",
+      "source_id": "Y26",
+      "locator": "L712",
+      "quote": "Electronic cigarettes which contain up to 20 mg per ml of nicotine are regulated as consumer products.",
+      "pinpoint": "Appendix 2 / Nicotine strength of e-liquid",
+      "statement": "据ASH概述，尼古丁浓度不超过20 mg/ml的电子烟按消费品监管。",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟（e-cigarettes）",
+      "family": "产品标准",
+      "topics": [
+        "classification",
+        "technical",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "actor": "监管机构（本句未指名）",
+      "action": "按消费品监管",
+      "conditions": "简报发布时产品标准摘要；零尼古丁产品另述，未核正式适用范围；浓度≤20 mg/ml",
+      "exceptions": "零尼古丁产品见L714",
+      "legal_status": "ASH 二手概述，未核原法、修订或截至2026-12-22的效力",
+      "event_type": "二手规则概述",
+      "value": 20,
+      "unit": "mg/ml"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-189",
+      "source_id": "Y26",
+      "locator": "L713",
+      "quote": "Products containing over 20mg per ml of nicotine are not legal unless they have a medicinal licence.[11]",
+      "pinpoint": "Appendix 2 / Nicotine strength of e-liquid",
+      "statement": "据ASH概述，尼古丁浓度超过20 mg/ml的产品除非有药品许可，否则不合法。",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟（e-cigarettes）",
+      "family": "产品标准",
+      "topics": [
+        "classification",
+        "technical",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "actor": "相关产品经营者（具体主体未载）",
+      "action": "产品不合法",
+      "conditions": "简报发布时产品标准摘要；零尼古丁产品另述，未核正式适用范围；浓度>20 mg/ml",
+      "exceptions": "具有 medicinal licence",
+      "legal_status": "ASH 二手概述，未核原法、修订或截至2026-12-22的效力",
+      "event_type": "二手规则概述",
+      "value": 20,
+      "unit": "mg/ml"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-190",
+      "source_id": "Y26",
+      "locator": "L714",
+      "quote": "Zero nicotine products are not covered by the TPD and do not require a medicinal licence. They are covered by general product safety rules.",
+      "pinpoint": "Appendix 2 / Nicotine strength of e-liquid",
+      "statement": "据ASH概述，零尼古丁产品不在TPD覆盖范围内。",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "零尼古丁电子烟产品",
+      "family": "产品标准",
+      "topics": [
+        "classification",
+        "technical",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "actor": "零尼古丁产品经营者（具体主体未载）",
+      "action": "零尼古丁产品不在TPD覆盖范围内",
+      "conditions": "简报发布时；零尼古丁产品",
+      "exceptions": "本段未载",
+      "legal_status": "ASH 二手概述，未核原法、修订或截至2026-12-22的效力",
+      "event_type": "二手规则概述"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-193",
+      "source_id": "Y26",
+      "locator": "L716",
+      "quote": "Disposable electronic cigarettes, cartridges and tanks can contain a maximum of 2ml of e-liquid, while dedicated refill containers can contain up to 10ml.",
+      "pinpoint": "Appendix 2 / Quantity of e-liquid",
+      "statement": "据ASH概述，一次性电子烟（Disposable electronic cigarettes）的烟液容量上限为2 ml。",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "一次性电子烟（Disposable electronic cigarettes）",
+      "family": "产品标准",
+      "topics": [
+        "technical",
+        "single-use"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "actor": "合规责任主体本段未载",
+      "action": "烟液不得超过2 ml",
+      "conditions": "简报发布时产品标准摘要；零尼古丁产品另述，未核正式适用范围；仅指容量，不能证明准售",
+      "exceptions": "本段未载",
+      "legal_status": "ASH 二手概述，未核原法、修订或截至2026-12-22的效力",
+      "event_type": "二手规则概述",
+      "value": 2,
+      "unit": "ml"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-197",
+      "source_id": "Y26",
+      "locator": "L718",
+      "quote": "Products must be child-resistant and tamper evident.",
+      "pinpoint": "Appendix 2 / Safety",
+      "statement": "据ASH概述，产品须防儿童开启（child-resistant）。",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟相关产品（本句未细分）",
+      "family": "产品标准",
+      "topics": [
+        "technical",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "actor": "合规责任主体本段未载",
+      "action": "须防儿童开启（child-resistant）",
+      "conditions": "简报发布时产品标准摘要；零尼古丁产品另述，未核正式适用范围",
+      "exceptions": "本段未载",
+      "legal_status": "ASH 二手概述，未核原法、修订或截至2026-12-22的效力",
+      "event_type": "二手规则概述"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-199",
+      "source_id": "Y26",
+      "locator": "L720",
+      "quote": "The pack must carry a health warning covering 30% of the surfaces of the unit packet and any outside packaging stating ‘This product contains nicotine which is a highly addictive substance.’",
+      "pinpoint": "Appendix 2 / Health warnings",
+      "statement": "据ASH概述，健康警示须覆盖单件包装和任何外包装表面的30%。",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟相关产品（本句未细分）",
+      "family": "产品标准",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "actor": "合规责任主体本段未载",
+      "action": "标示覆盖30%表面的健康警示",
+      "conditions": "简报发布时产品标准摘要；零尼古丁产品另述，未核正式适用范围；单件包装和任何外包装",
+      "exceptions": "本段未载",
+      "legal_status": "ASH 二手概述，未核原法、修订或截至2026-12-22的效力",
+      "event_type": "二手规则概述",
+      "value": 30,
+      "unit": "%"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-201",
+      "source_id": "Y26",
+      "locator": "L722",
+      "quote": "The Medicines and Healthcare products Regulatory Agency (MHRA) is the competent authority for the notification scheme for e-cigarettes and refill containers in the UK. Consumers and healthcare professionals can report side effects and safety concerns with e-cigarettes or refill containers to the MHRA through the Yellow Card reporting system.[12] They can also report products suspected to be defective or non-compliant to their local Trading Standards service or to  TPDsafety@mhra.gov.uk. ",
+      "pinpoint": "Appendix 2 / MHRA",
+      "statement": "Medicines and Healthcare products Regulatory Agency（MHRA）是英国电子烟及补充容器通报制度主管机关。",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器",
+      "family": "监管与报告渠道",
+      "topics": [
+        "access",
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "method": "ASH 附录2描述的职责或渠道，未核实际执行量或截点可用性。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-204",
+      "source_id": "Y26",
+      "locator": "L723",
+      "quote": "The MHRA assesses all reports received in associated with nicotine-containing e-cigarettes and works with local Trading Standards teams to investigate as needed. ",
+      "pinpoint": "Appendix 2 / MHRA",
+      "statement": "MHRA 评估收到的所有含尼古丁电子烟相关报告。",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "含尼古丁电子烟",
+      "family": "监管与报告渠道",
+      "topics": [
+        "access",
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "method": "ASH 附录2描述的职责或渠道，未核实际执行量或截点可用性。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-206",
+      "source_id": "Y26",
+      "locator": "L724",
+      "quote": "ASH uses its annual online survey to ask vapers questions about the type of product they use to inform our understanding of the impact of the current regulations and how the market for e-cigarettes is evolving.",
+      "pinpoint": "Appendix 2 / MHRA",
+      "statement": "ASH 每年在线询问使用者的电子烟产品类型，以了解监管影响和市场变化。",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ASH 自述调查用途，不证明因果。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-207",
+      "source_id": "Y26",
+      "locator": "L729-L736",
+      "quote": "Vaping is assessed in two parts:\nPart 1:\nHave you heard of vapes, also called electronic cigarettes or e-cigarettes?\nYes, I have\nNo, I haven't\nDon't know\nThose who answer, “Yes I have’ are then asked Part 2:\nWhich ONE of the following is closest to describing your experience of vapes (e-cigarettes)?",
+      "pinpoint": "Appendix 3 / Vaping",
+      "statement": "调查先问是否听说过电子烟，仅肯定回答者进入第二部分，单选最接近自身使用经历的选项。",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查定义",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "附录3问卷跳转说明。"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-208",
+      "source_id": "Y26",
+      "locator": "L736-L744",
+      "quote": "Which ONE of the following is closest to describing your experience of vapes (e-cigarettes)?\nI have never used a vape (e-cigarettes)\nI have only tried a vape (e-cigarettes) once or twice\nI used vapes (e-cigarettes) in the past but no longer do\nI use vapes (e-cigarettes) sometimes, but no more than once a month\nI use vapes (e-cigarettes) more than once a month, but less than once a week\nI use vapes (e-cigarettes) more than once a week but not every day\nI use vapes (e-cigarettes) every day\nDon't want to say",
+      "pinpoint": "Appendix 3 / Vaping Part 2",
+      "statement": "ASH 调查中，第2部分依次为从未使用、仅试过一两次、过去使用现已停用、偶尔使用但每月不超过一次、每月超过一次但每周不到一次、每周超过一次但非每天、每天、不愿回答。",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查定义",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Vaping Part 2"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-209",
+      "source_id": "Y26",
+      "locator": "L746-L747",
+      "quote": "Current vaping\n4), 5), 6) or 7)",
+      "pinpoint": "Appendix 3 / Current vaping",
+      "statement": "ASH 调查中，当前使用为第2部分选4)、5)、6)或7)，包括偶尔使用但每月不超过一次。",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查定义",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Current vaping"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-210",
+      "source_id": "Y26",
+      "locator": "L748-L749",
+      "quote": "Ever vaping\n2), 3), 4), 5), 6) or 7)",
+      "pinpoint": "Appendix 3 / Ever vaping",
+      "statement": "ASH 调查中，曾用为第2部分选2)、3)、4)、5)、6)或7)，包括仅试过一两次者。",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查定义",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Ever vaping"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-211",
+      "source_id": "Y26",
+      "locator": "L750-L751",
+      "quote": "Never vaping\nAnswered ‘No I haven’t’ or ‘Don’t know’ to part 1, or 1) to part 2 (although for some questions, such as the comparative harms of vaping and smoking, it is necessarily limited to only those answering 1) to part 2).",
+      "pinpoint": "Appendix 3 / Never vaping",
+      "statement": "ASH 调查中，从未使用指第1部分答没听过或不知道，或第2部分选1)；比较吸烟与电子烟危害等问题仅限第2部分选1)者。",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查定义",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Never vaping"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-212",
+      "source_id": "Y26",
+      "locator": "L754-L761",
+      "quote": "Which ONE of the following BEST applies to you?\nI have never smoked cigarettes, not even a puff or two\nI have only ever tried smoking cigarettes once\nI used to smoke sometimes but I never smoke cigarettes now\nI sometimes smoke cigarettes now but less than one a week\nI usually smoke between one and six cigarettes a week\nI usually smoke more than six cigarettes a week\nDon't want to say",
+      "pinpoint": "Appendix 3 / Smoking",
+      "statement": "ASH 调查中，吸烟单选依次为一两口也未吸过、只试过一次、过去吸现已停、偶尔吸但每周不足一支、通常每周一至六支、通常每周超过六支、不愿回答。",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查定义",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Smoking"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-213",
+      "source_id": "Y26",
+      "locator": "L763-L764",
+      "quote": "Current smoking\n4), 5), or 6)",
+      "pinpoint": "Appendix 3 / Current smoking",
+      "statement": "ASH 调查中，当前吸烟为选4)、5)或6)，包括每周不足一支的偶尔吸烟者。",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查定义",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Current smoking"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-214",
+      "source_id": "Y26",
+      "locator": "L765-L766",
+      "quote": "Ever smoking\n2), 3), 4), 5) or 6)",
+      "pinpoint": "Appendix 3 / Ever smoking",
+      "statement": "ASH 调查中，曾吸烟为选2)、3)、4)、5)或6)，包括只试过一次者。",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查定义",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Ever smoking"
+    },
+    {
+      "fact_id": "F7c095a84f3d8-3-215",
+      "source_id": "Y26",
+      "locator": "L767-L768",
+      "quote": "Never smoking\n1)",
+      "pinpoint": "Appendix 3 / Never smoking",
+      "statement": "ASH 调查中，从未吸烟为选1)，即连一两口也没吸过。",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查定义",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Never smoking"
+    }
+  ]
+}

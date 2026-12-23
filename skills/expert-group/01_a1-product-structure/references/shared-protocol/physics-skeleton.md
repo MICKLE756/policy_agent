@@ -21,7 +21,7 @@
 
 ## 漏液实例：压差台账（量级，非设计值）
 
-正值 = 推动液体离开储液区。下列为本协议首个实例的量级，来源与公式见仓库根 `data/a1/instances/leak.ledger.json`（数据实例已移出本包，见 docs/method.md P1），可由 `scripts/driver_ledger.py` 重算。
+正值 = 推动液体离开储液区。下列量级只说明骨架写法。历史实例 `data/a1/instances/leak.ledger.json` 不在本仓库，国家报告不重算该账本。
 
 | 项 | 公式 | 典型条件 | 量级 |
 |---|---|---|---|

@@ -52,6 +52,8 @@ MI08 由四个 Skill 组成：本入口负责路由、维度树、确定性政�
 SK=<本 Skill 目录>
 # 全量：读冻结快照 + 目录 + 需求报告数据 + 本轮输入（constraints/archetypes/forecasts/implications/research.json 位于 RUN_DIR）
 python3 $SK/scripts/engine.py --run $RUN_DIR --snapshot snapshot.json --inventory inventory.json --needs needs.json --mi04 <MI04 run.json> --today YYYY-MM-DD
+# --needs 必须是本轮 B-III 需求包。引擎读取该文件，不再改读运行目录里的另一份 b3_run.json。
+# 国家报告 HTML 由第 9 步成稿。下面的 render.py / render_map.py 是美国州视图，不用于国家报告。
 python3 $SK/scripts/render.py --run $RUN_DIR --snapshot snapshot.json --out $RUN_DIR/report.html
 # 地图版（按州读的第二视图；--check 用 node 逐格比对引擎）
 python3 $SK/scripts/render_map.py --run $RUN_DIR --tiles $SK/references/shared/state_tiles.json --out $RUN_DIR/map.html --check
@@ -71,7 +73,7 @@ python3 $SK/scripts/migrate_v15.py --html <v15 A 报告.html> --out snapshot.jso
 ## 共享行业认知前置协议（专家群集成候选）
 - 主持智能体必须先运行包根 `python group_entry.py prepare --workspace <行业工作区> --industry-id <行业ID> --region <地区> --purpose <研究目标>`。新行业缺底稿时按生成的 `bootstrap_request.json` 与 `bootstrap_prompt.md` 完成AI初始概要，再执行 `commit`；现有行业直接复用。
 - 本专家开跑前执行 `python group_entry.py context --workspace <行业工作区> --expert MI08`，实际读取共同 `core_brief.json/md` 和 `MI08_context.json`，按需读取主责证据；仅读取不等于使用。缺失、跨行业、过期或未审批的证据不得充当确认事实。
-- 输出主张必须有业务意义、证据/先验区分及证伪条件，报告证伪默认折叠，完整结构化字段保留。以 `receipt` 登记实际引用；主责状态变化由MV提交受影响主张复审，SX审核后更新唯一 industry_base。
+- 输出主张必须有业务意义、证据/先验区分及证伪条件，报告证伪默认折叠，完整结构化字段保留。以 `receipt` 登记实际引用。MV 调度未安装。SX 只保留主持协议，不自动改写 industry_base。国家报告不跑 group_publication 批准流。
 - K0 通用前置工具与本专家原执行器分离；旧脚本直接调用不代表已执行K0，当前包只完成主持层接入规范与本地预检，未安装线上调度。原研究方法、版本及历史证据保留。
 
 
@@ -104,7 +106,7 @@ python3 $SK/scripts/migrate_v15.py --html <v15 A 报告.html> --out snapshot.jso
 
 专家主动追问适用对象与交易环节、真正的管制起点、实施与处罚差距、司法对产品状态的影响、制度跨州扩散、临界产品结构、名录与具体商品身份、商品广度与销售量分化、合规选择与实际使用者行动、未来分岔与证伪条件。研究问题根据行业、产品、资料与决策调整。每条公开判断附其可核事实及业务含义。
 
-对实况版，先运行原生目录、A 和 B 的结构校验；再在同一发布目录运行 `python scripts/verify_release.py RELEASE`。将这版两份报告、图表底数、逐条证据、状态文件和独立读者处置交给群入口的冻结及发布复审命令。历史 `engine.py` 的单法快照与 `render_map.py --check` 可供复算旧情景；重算现行可售矩阵时先补齐商品和辖区输入、过渡与冲突，不将历史结果自动改成新日期。全国覆盖、当次定点复核、实际市场数据覆盖各留独立日期。
+国家报告 HTML 由第 9 步成稿，不走本技能的 `render.py`。引擎目录运行 `python scripts/verify_release.py 08_engine/mi08_run`，检查 `policy_state.json` 的 schema 为 `policy_state/1.0`，且 `as_of` 与 `run.json` 的截点一致。旧发布包仍对同一目录运行 `python scripts/verify_release.py RELEASE`，核 snapshot 指纹、主张和图。历史 `engine.py` 的单法快照与 `render_map.py --check` 可供复算旧情景；重算现行可售矩阵时先补齐商品和辖区输入、过渡与冲突，不将历史结果自动改成新日期。全国覆盖、当次定点复核、实际市场数据覆盖各留独立日期。
 
 
 ## 精简交接：专题综合为必做

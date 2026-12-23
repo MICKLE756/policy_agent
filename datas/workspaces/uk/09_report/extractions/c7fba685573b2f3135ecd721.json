@@ -1,0 +1,2405 @@
+{
+  "Facts": [
+    {
+      "fact_id": "SFPL-F001",
+      "source_id": "SFPL",
+      "locator": "L113",
+      "pinpoint": "网页题头",
+      "quote": "Closed consultation",
+      "statement": "所给页面将此次咨询标为已关闭，未注明关闭日期。",
+      "jurisdiction": "英格兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F002",
+      "source_id": "SFPL",
+      "locator": "L117",
+      "pinpoint": "网页题头",
+      "quote": "Published 13 February 2026",
+      "statement": "英格兰场所政策咨询文件于2026年2月13日发布。",
+      "jurisdiction": "英格兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-02-13",
+      "event_type": "咨询文件发布",
+      "legal_status": "咨询程序事件，不是法规生效日"
+    },
+    {
+      "fact_id": "SFPL-F003",
+      "source_id": "SFPL",
+      "locator": "L293",
+      "pinpoint": "Territorial extent",
+      "quote": "This consultation applies to England only. This is because the specific policies currently in place in each of the 4 nations differ in line with devolved decision-making.",
+      "statement": "此次场所政策咨询仅适用于英格兰，四地现行政策因分权决策而异。",
+      "jurisdiction": "英格兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F004",
+      "source_id": "SFPL",
+      "locator": "L165-L167",
+      "pinpoint": "Introduction / The case for change",
+      "quote": "As part of this, we are committed to creating a smoke-free UK and protecting future generations from the harms of tobacco and risks of nicotine addiction. This includes through:\n\n reducing smoking prevalence and supporting people to stop smoking",
+      "statement": "政府将降低吸烟率并支持戒烟列为政策目标。",
+      "jurisdiction": "英国",
+      "product": "烟草制品（吸烟）",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F005",
+      "source_id": "SFPL",
+      "locator": "L165-L169",
+      "pinpoint": "Introduction / The case for change",
+      "quote": "As part of this, we are committed to creating a smoke-free UK and protecting future generations from the harms of tobacco and risks of nicotine addiction. This includes through:\n\n reducing smoking prevalence and supporting people to stop smoking\n\n improving the long-term health outcomes associated with smoking, including reducing deaths from cancer, cardiovascular disease and stroke",
+      "statement": "政府将改善吸烟相关长期健康结局，包括减少癌症、心血管疾病和卒中死亡列为政策目标。",
+      "jurisdiction": "英国",
+      "product": "烟草制品（吸烟）",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F006",
+      "source_id": "SFPL",
+      "locator": "L165-L171",
+      "pinpoint": "Introduction / The case for change",
+      "quote": "As part of this, we are committed to creating a smoke-free UK and protecting future generations from the harms of tobacco and risks of nicotine addiction. This includes through:\n\n reducing smoking prevalence and supporting people to stop smoking\n\n improving the long-term health outcomes associated with smoking, including reducing deaths from cancer, cardiovascular disease and stroke\n\n stopping young people vaping",
+      "statement": "政府将阻止青少年使用雾化产品列为政策目标。",
+      "jurisdiction": "英国",
+      "product": "雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F007",
+      "source_id": "SFPL",
+      "locator": "L175",
+      "pinpoint": "Introduction / The case for change",
+      "quote": "Scotland’s Population Health Framework  and  Tobacco and vaping framework: roadmap to 2034",
+      "statement": "咨询文件将 Scotland’s Population Health Framework 及 Tobacco and vaping framework: roadmap to 2034 列为该地政府推进相关政策的文件。",
+      "jurisdiction": "苏格兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "structure",
+        "outlook",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F008",
+      "source_id": "SFPL",
+      "locator": "L177",
+      "pinpoint": "Introduction / The case for change",
+      "quote": "the Tobacco control strategy for Wales",
+      "statement": "咨询文件将 Tobacco control strategy for Wales 列为该地政府推进相关政策的文件。",
+      "jurisdiction": "威尔士",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "structure",
+        "outlook",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F009",
+      "source_id": "SFPL",
+      "locator": "L179",
+      "pinpoint": "Introduction / The case for change",
+      "quote": "the Ten year tobacco control strategy for Northern Ireland",
+      "statement": "咨询文件将 Ten year tobacco control strategy for Northern Ireland 列为该地政府推进相关政策的文件。",
+      "jurisdiction": "北爱尔兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "structure",
+        "outlook",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F010",
+      "source_id": "SFPL",
+      "locator": "L185",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking remains a significant public health concern. While adult smoking prevalence continues to decrease across the UK, the Office for National Statistics ( ONS ) Adult smoking habits in the UK: 2024 reported that 5.3 million people aged 18 years or over were current smokers. This was 10.6% of adults across the UK, including 10.4% of adults in England (4.4 million people aged 18 years or over).",
+      "statement": "英国18岁及以上人群中，当前吸烟者人数为530万。",
+      "jurisdiction": "英国",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2024",
+      "population": "18岁及以上人群",
+      "denominator": "不适用：人数估计",
+      "value": 5300000,
+      "unit": "人",
+      "method": "ONS, Adult smoking habits in the UK: 2024；据咨询文件转述，未提供完整估计方法、样本量或权重。",
+      "dataset_id": "ONS-Adult-smoking-habits-2024"
+    },
+    {
+      "fact_id": "SFPL-F011",
+      "source_id": "SFPL",
+      "locator": "L185",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking remains a significant public health concern. While adult smoking prevalence continues to decrease across the UK, the Office for National Statistics ( ONS ) Adult smoking habits in the UK: 2024 reported that 5.3 million people aged 18 years or over were current smokers. This was 10.6% of adults across the UK, including 10.4% of adults in England (4.4 million people aged 18 years or over).",
+      "statement": "英国18岁及以上人群中，当前吸烟者比例为10.6%。",
+      "jurisdiction": "英国",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2024",
+      "population": "18岁及以上人群",
+      "denominator": "英国全部18岁及以上人群",
+      "value": 10.6,
+      "unit": "%",
+      "method": "ONS, Adult smoking habits in the UK: 2024；据咨询文件转述，未提供完整估计方法、样本量或权重。",
+      "dataset_id": "ONS-Adult-smoking-habits-2024"
+    },
+    {
+      "fact_id": "SFPL-F012",
+      "source_id": "SFPL",
+      "locator": "L185",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking remains a significant public health concern. While adult smoking prevalence continues to decrease across the UK, the Office for National Statistics ( ONS ) Adult smoking habits in the UK: 2024 reported that 5.3 million people aged 18 years or over were current smokers. This was 10.6% of adults across the UK, including 10.4% of adults in England (4.4 million people aged 18 years or over).",
+      "statement": "英格兰18岁及以上人群中，当前吸烟者人数为440万。",
+      "jurisdiction": "英格兰",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2024",
+      "population": "18岁及以上人群",
+      "denominator": "不适用：人数估计",
+      "value": 4400000,
+      "unit": "人",
+      "method": "ONS, Adult smoking habits in the UK: 2024；据咨询文件转述，未提供完整估计方法、样本量或权重。",
+      "dataset_id": "ONS-Adult-smoking-habits-2024"
+    },
+    {
+      "fact_id": "SFPL-F013",
+      "source_id": "SFPL",
+      "locator": "L185",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking remains a significant public health concern. While adult smoking prevalence continues to decrease across the UK, the Office for National Statistics ( ONS ) Adult smoking habits in the UK: 2024 reported that 5.3 million people aged 18 years or over were current smokers. This was 10.6% of adults across the UK, including 10.4% of adults in England (4.4 million people aged 18 years or over).",
+      "statement": "英格兰18岁及以上人群中，当前吸烟者比例为10.4%。",
+      "jurisdiction": "英格兰",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2024",
+      "population": "18岁及以上人群",
+      "denominator": "英格兰全部18岁及以上人群",
+      "value": 10.4,
+      "unit": "%",
+      "method": "ONS, Adult smoking habits in the UK: 2024；据咨询文件转述，未提供完整估计方法、样本量或权重。",
+      "dataset_id": "ONS-Adult-smoking-habits-2024"
+    },
+    {
+      "fact_id": "SFPL-F014",
+      "source_id": "SFPL",
+      "locator": "L187",
+      "pinpoint": "The impact of smoking",
+      "quote": "Tobacco is a uniquely harmful product and smoking is the leading preventable cause of death, disability and ill health in the UK. It is responsible for 64,000 deaths per year (based on mortality data in the Smoking Profile ).",
+      "statement": "文件估计吸烟每年造成64,000人死亡。",
+      "jurisdiction": "英国",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每年，基准年未载",
+      "population": "吸烟归因死亡",
+      "denominator": "不适用：数量估计",
+      "value": 64000,
+      "unit": "人/年",
+      "method": "Smoking Profile 死亡数据；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F015",
+      "source_id": "SFPL",
+      "locator": "L189",
+      "pinpoint": "The impact of smoking",
+      "quote": "Up to two-thirds of deaths in current smokers can be attributed to smoking and smoking causes harm throughout people’s lives, not only for the smoker but for people around them (Banks and others, 2015). It is a major risk factor for poor maternal and infant outcomes, significantly increasing the chance of stillbirth and asthma in children (Marufu and others, 2015; He and others, 2020).",
+      "statement": "文件援引研究称，当前吸烟者死亡中至多三分之二可归因于吸烟。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "当前吸烟者",
+      "denominator": "当前吸烟者全部死亡",
+      "value": 0.6666666666666666,
+      "unit": "比例（上限；two-thirds 约为0.667）",
+      "method": "Banks and others, 2015；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F016",
+      "source_id": "SFPL",
+      "locator": "L191",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking causes around 1 in 4 of all cancer deaths in England (NHS England, 2023) and the NHS page on lung cancer reports that smoking is responsible for the majority of lung cancer cases. It is also a major cause of premature heart disease, stroke and heart failure and increases the risk of dementia (Livingston and others, 2020; Royal College of Physicians, 2018). Smokers who start smoking at around the start of adult life lose an average of 10 years of life expectancy, or around 1 year for every 4 smoking years after the age of 30 (Royal College of Physicians, 2018).",
+      "statement": "英格兰约四分之一癌症死亡可归因于吸烟。",
+      "jurisdiction": "英格兰",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "癌症死亡者",
+      "denominator": "全部癌症死亡",
+      "value": 0.25,
+      "unit": "比例（约）",
+      "method": "NHS England, 2023；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F017",
+      "source_id": "SFPL",
+      "locator": "L191",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking causes around 1 in 4 of all cancer deaths in England (NHS England, 2023) and the NHS page on lung cancer reports that smoking is responsible for the majority of lung cancer cases. It is also a major cause of premature heart disease, stroke and heart failure and increases the risk of dementia (Livingston and others, 2020; Royal College of Physicians, 2018). Smokers who start smoking at around the start of adult life lose an average of 10 years of life expectancy, or around 1 year for every 4 smoking years after the age of 30 (Royal College of Physicians, 2018).",
+      "statement": "成年初期开始吸烟者平均损失约10年预期寿命。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "成年初期开始吸烟者",
+      "denominator": "每名该类吸烟者（平均）",
+      "value": 10,
+      "unit": "年",
+      "method": "Royal College of Physicians, 2018；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F018",
+      "source_id": "SFPL",
+      "locator": "L191",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking causes around 1 in 4 of all cancer deaths in England (NHS England, 2023) and the NHS page on lung cancer reports that smoking is responsible for the majority of lung cancer cases. It is also a major cause of premature heart disease, stroke and heart failure and increases the risk of dementia (Livingston and others, 2020; Royal College of Physicians, 2018). Smokers who start smoking at around the start of adult life lose an average of 10 years of life expectancy, or around 1 year for every 4 smoking years after the age of 30 (Royal College of Physicians, 2018).",
+      "statement": "该估计相当于30岁后每吸烟4年约损失1年寿命。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "成年初期开始吸烟者",
+      "denominator": "30岁后每4个吸烟年",
+      "value": 1,
+      "unit": "年（约）",
+      "method": "Royal College of Physicians, 2018；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F019",
+      "source_id": "SFPL",
+      "locator": "L187",
+      "pinpoint": "The impact of smoking",
+      "quote": "Tobacco is a uniquely harmful product and smoking is the leading preventable cause of death, disability and ill health in the UK. It is responsible for 64,000 deaths per year (based on mortality data in the Smoking Profile ).",
+      "statement": "文件将吸烟列为英国死亡、残疾和健康不良的首要可预防原因。",
+      "jurisdiction": "英国",
+      "product": "烟草制品（吸烟）",
+      "family": "健康背景",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F020",
+      "source_id": "SFPL",
+      "locator": "L189",
+      "pinpoint": "The impact of smoking",
+      "quote": "Up to two-thirds of deaths in current smokers can be attributed to smoking and smoking causes harm throughout people’s lives, not only for the smoker but for people around them (Banks and others, 2015). It is a major risk factor for poor maternal and infant outcomes, significantly increasing the chance of stillbirth and asthma in children (Marufu and others, 2015; He and others, 2020).",
+      "statement": "文件所引研究把吸烟与死产风险增加联系起来。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "健康背景",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F021",
+      "source_id": "SFPL",
+      "locator": "L189",
+      "pinpoint": "The impact of smoking",
+      "quote": "Up to two-thirds of deaths in current smokers can be attributed to smoking and smoking causes harm throughout people’s lives, not only for the smoker but for people around them (Banks and others, 2015). It is a major risk factor for poor maternal and infant outcomes, significantly increasing the chance of stillbirth and asthma in children (Marufu and others, 2015; He and others, 2020).",
+      "statement": "文件所引研究把吸烟与儿童哮喘风险增加联系起来。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "健康背景",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F022",
+      "source_id": "SFPL",
+      "locator": "L191",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking causes around 1 in 4 of all cancer deaths in England (NHS England, 2023) and the NHS page on lung cancer reports that smoking is responsible for the majority of lung cancer cases. It is also a major cause of premature heart disease, stroke and heart failure and increases the risk of dementia (Livingston and others, 2020; Royal College of Physicians, 2018). Smokers who start smoking at around the start of adult life lose an average of 10 years of life expectancy, or around 1 year for every 4 smoking years after the age of 30 (Royal College of Physicians, 2018).",
+      "statement": "NHS肺癌页面将多数肺癌病例归因于吸烟。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "健康背景",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F023",
+      "source_id": "SFPL",
+      "locator": "L191",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking causes around 1 in 4 of all cancer deaths in England (NHS England, 2023) and the NHS page on lung cancer reports that smoking is responsible for the majority of lung cancer cases. It is also a major cause of premature heart disease, stroke and heart failure and increases the risk of dementia (Livingston and others, 2020; Royal College of Physicians, 2018). Smokers who start smoking at around the start of adult life lose an average of 10 years of life expectancy, or around 1 year for every 4 smoking years after the age of 30 (Royal College of Physicians, 2018).",
+      "statement": "文件将吸烟列为早发心脏病、卒中和心衰的重要病因。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "健康背景",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F024",
+      "source_id": "SFPL",
+      "locator": "L191",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking causes around 1 in 4 of all cancer deaths in England (NHS England, 2023) and the NHS page on lung cancer reports that smoking is responsible for the majority of lung cancer cases. It is also a major cause of premature heart disease, stroke and heart failure and increases the risk of dementia (Livingston and others, 2020; Royal College of Physicians, 2018). Smokers who start smoking at around the start of adult life lose an average of 10 years of life expectancy, or around 1 year for every 4 smoking years after the age of 30 (Royal College of Physicians, 2018).",
+      "statement": "文件所引研究认为吸烟会增加痴呆风险。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "健康背景",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F025",
+      "source_id": "SFPL",
+      "locator": "L193",
+      "pinpoint": "The impact of smoking",
+      "quote": "As a result, smoking puts significant pressure on the NHS. Almost every minute of every day someone is admitted to hospital because of smoking. Analysis by Cancer Research UK has shown that up to 75,000 GP appointments could be attributed to smoking each month, which is equivalent to over 100 appointments every hour.",
+      "statement": "文件称几乎每分钟都有人因吸烟入院。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "健康背景",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F026",
+      "source_id": "SFPL",
+      "locator": "L197",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking also causes socioeconomic and geographic inequality in health outcomes. An additional 500,000 households are considered to be living in poverty in the UK when tobacco expenditure is accounted for (Reed, 2021).",
+      "statement": "文件指出吸烟造成健康结局的社会经济和地域差异。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "健康背景",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F027",
+      "source_id": "SFPL",
+      "locator": "L193",
+      "pinpoint": "The impact of smoking",
+      "quote": "As a result, smoking puts significant pressure on the NHS. Almost every minute of every day someone is admitted to hospital because of smoking. Analysis by Cancer Research UK has shown that up to 75,000 GP appointments could be attributed to smoking each month, which is equivalent to over 100 appointments every hour.",
+      "statement": "Cancer Research UK 估计，吸烟可归因的全科医生预约量为每月最多75,000次。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文为频率，未列估计年份",
+      "population": "全科医生预约",
+      "denominator": "不适用：数量估计",
+      "value": 75000,
+      "unit": "次/月（最多）",
+      "method": "Cancer Research UK；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F028",
+      "source_id": "SFPL",
+      "locator": "L193",
+      "pinpoint": "The impact of smoking",
+      "quote": "As a result, smoking puts significant pressure on the NHS. Almost every minute of every day someone is admitted to hospital because of smoking. Analysis by Cancer Research UK has shown that up to 75,000 GP appointments could be attributed to smoking each month, which is equivalent to over 100 appointments every hour.",
+      "statement": "Cancer Research UK 估计，吸烟可归因的全科医生预约量为折合每小时超过100次。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文为频率，未列估计年份",
+      "population": "全科医生预约",
+      "denominator": "不适用：数量估计",
+      "value": 100,
+      "unit": "次/小时（超过）",
+      "method": "Cancer Research UK；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F029",
+      "source_id": "SFPL",
+      "locator": "L195",
+      "pinpoint": "The impact of smoking",
+      "quote": "In total, smoking costs the country £21.3 billion per year - including through lost productivity and health and care costs - far outweighing tax receipts (Action on Smoking and Health, 2025). This includes costs to the NHS and social care of £3 billion. This is equivalent to the annual salaries of 500,000 nurses, 387,000 GPs, or over 380 million GP appointments.",
+      "statement": "吸烟每年总成本估计为213亿英镑，包括生产力损失及医疗照护成本。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "年度估计，成本基年未载",
+      "population": "吸烟相关社会成本",
+      "denominator": "不适用：数量估计",
+      "value": 21300000000,
+      "unit": "英镑/年",
+      "method": "Action on Smoking and Health, 2025；折算沿用原文；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F030",
+      "source_id": "SFPL",
+      "locator": "L195",
+      "pinpoint": "The impact of smoking",
+      "quote": "In total, smoking costs the country £21.3 billion per year - including through lost productivity and health and care costs - far outweighing tax receipts (Action on Smoking and Health, 2025). This includes costs to the NHS and social care of £3 billion. This is equivalent to the annual salaries of 500,000 nurses, 387,000 GPs, or over 380 million GP appointments.",
+      "statement": "其中NHS及社会照护成本为30亿英镑。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "年度估计，成本基年未载",
+      "population": "吸烟相关社会成本",
+      "denominator": "不适用：数量估计",
+      "value": 3000000000,
+      "unit": "英镑/年",
+      "method": "Action on Smoking and Health, 2025；折算沿用原文；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F031",
+      "source_id": "SFPL",
+      "locator": "L195",
+      "pinpoint": "The impact of smoking",
+      "quote": "In total, smoking costs the country £21.3 billion per year - including through lost productivity and health and care costs - far outweighing tax receipts (Action on Smoking and Health, 2025). This includes costs to the NHS and social care of £3 billion. This is equivalent to the annual salaries of 500,000 nurses, 387,000 GPs, or over 380 million GP appointments.",
+      "statement": "文件将该项医疗照护成本折算为50万名护士的年薪。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "年度估计，成本基年未载",
+      "population": "吸烟相关社会成本",
+      "denominator": "不适用：数量估计",
+      "value": 500000,
+      "unit": "名护士的年薪",
+      "method": "Action on Smoking and Health, 2025；折算沿用原文；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F032",
+      "source_id": "SFPL",
+      "locator": "L195",
+      "pinpoint": "The impact of smoking",
+      "quote": "In total, smoking costs the country £21.3 billion per year - including through lost productivity and health and care costs - far outweighing tax receipts (Action on Smoking and Health, 2025). This includes costs to the NHS and social care of £3 billion. This is equivalent to the annual salaries of 500,000 nurses, 387,000 GPs, or over 380 million GP appointments.",
+      "statement": "文件将该项成本折算为38.7万名全科医生的年薪。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "年度估计，成本基年未载",
+      "population": "吸烟相关社会成本",
+      "denominator": "不适用：数量估计",
+      "value": 387000,
+      "unit": "名全科医生的年薪",
+      "method": "Action on Smoking and Health, 2025；折算沿用原文；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F033",
+      "source_id": "SFPL",
+      "locator": "L195",
+      "pinpoint": "The impact of smoking",
+      "quote": "In total, smoking costs the country £21.3 billion per year - including through lost productivity and health and care costs - far outweighing tax receipts (Action on Smoking and Health, 2025). This includes costs to the NHS and social care of £3 billion. This is equivalent to the annual salaries of 500,000 nurses, 387,000 GPs, or over 380 million GP appointments.",
+      "statement": "文件将该项成本折算为超过3.8亿次全科预约，而非实际预约量。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "年度估计，成本基年未载",
+      "population": "吸烟相关社会成本",
+      "denominator": "不适用：数量估计",
+      "value": 380000000,
+      "unit": "次全科预约（超过）",
+      "method": "Action on Smoking and Health, 2025；折算沿用原文；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F034",
+      "source_id": "SFPL",
+      "locator": "L197",
+      "pinpoint": "The impact of smoking",
+      "quote": "Smoking also causes socioeconomic and geographic inequality in health outcomes. An additional 500,000 households are considered to be living in poverty in the UK when tobacco expenditure is accounted for (Reed, 2021).",
+      "statement": "计入烟草支出时，英国被认定处于贫困的家庭增加50万户。",
+      "jurisdiction": "英国",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "英国家庭",
+      "denominator": "不适用：数量估计",
+      "value": 500000,
+      "unit": "户",
+      "method": "Reed, 2021；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F035",
+      "source_id": "SFPL",
+      "locator": "L199",
+      "pinpoint": "The impact of smoking",
+      "quote": "Addiction is not a choice. The ONS ‘Adult smoking habits in the UK: 2024’ report showed that three-quarters of smokers wish they had never started smoking and the majority of smokers want to quit.",
+      "statement": "四分之三的吸烟者希望自己从未开始吸烟。",
+      "jurisdiction": "英国",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2024",
+      "population": "吸烟者",
+      "denominator": "受调查吸烟者",
+      "value": 0.75,
+      "unit": "比例",
+      "method": "ONS, Adult smoking habits in the UK: 2024；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F036",
+      "source_id": "SFPL",
+      "locator": "L199",
+      "pinpoint": "The impact of smoking",
+      "quote": "Addiction is not a choice. The ONS ‘Adult smoking habits in the UK: 2024’ report showed that three-quarters of smokers wish they had never started smoking and the majority of smokers want to quit.",
+      "statement": "ONS报告称多数吸烟者希望戒烟。",
+      "jurisdiction": "英国",
+      "product": "烟草制品（吸烟）",
+      "family": "政策进程",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F037",
+      "source_id": "SFPL",
+      "locator": "L203",
+      "pinpoint": "The impact of heated tobacco",
+      "quote": "Heated tobacco is inserted into a heated tobacco device and heated to temperatures less than conventional cigarettes, releasing an aerosol. There is no safe level of tobacco consumption and all tobacco products are harmful (World Health Organization, 2025).",
+      "statement": "文件描述的加热烟草放入专用设备后，在低于传统卷烟的温度下受热并释放气溶胶。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "加热烟草",
+      "family": "产品特征",
+      "topics": [
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Heated tobacco（咨询文件中的描述，非法定定义）"
+    },
+    {
+      "fact_id": "SFPL-F038",
+      "source_id": "SFPL",
+      "locator": "L203",
+      "pinpoint": "The impact of heated tobacco",
+      "quote": "Heated tobacco is inserted into a heated tobacco device and heated to temperatures less than conventional cigarettes, releasing an aerosol. There is no safe level of tobacco consumption and all tobacco products are harmful (World Health Organization, 2025).",
+      "statement": "文件引述世界卫生组织称不存在安全的烟草消费水平。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "所有烟草制品",
+      "family": "政策进程",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F039",
+      "source_id": "SFPL",
+      "locator": "L205",
+      "pinpoint": "The impact of heated tobacco",
+      "quote": "Although heated tobacco use is currently low in the UK, with University College London’s Smoking Toolkit Study in October 2025 reporting its use by around 0.3% of people aged 16 years and over, awareness is rising. The Action on Smoking and Health ( ASH ) page on heated tobacco reported that 28% of adults were aware of heated tobacco compared with 9% in 2017 and 19% in 2024.",
+      "statement": "2025年10月的 Smoking Toolkit Study 报告称约0.3%的16岁及以上人群使用加热烟草。",
+      "jurisdiction": "英国",
+      "product": "加热烟草",
+      "family": "咨询所引数据",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025年10月报告，调查时段未载",
+      "population": "16岁及以上人群",
+      "denominator": "16岁及以上人群",
+      "value": 0.3,
+      "unit": "%（约）",
+      "method": "University College London, Smoking Toolkit Study；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F040",
+      "source_id": "SFPL",
+      "locator": "L205",
+      "pinpoint": "The impact of heated tobacco",
+      "quote": "Although heated tobacco use is currently low in the UK, with University College London’s Smoking Toolkit Study in October 2025 reporting its use by around 0.3% of people aged 16 years and over, awareness is rising. The Action on Smoking and Health ( ASH ) page on heated tobacco reported that 28% of adults were aware of heated tobacco compared with 9% in 2017 and 19% in 2024.",
+      "statement": "ASH报告的成年人加热烟草知晓率为28%（调查年份未载）。",
+      "jurisdiction": "英国背景；调查覆盖地域未单列",
+      "product": "加热烟草",
+      "family": "咨询所引数据",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "成年人",
+      "denominator": "调查成年人",
+      "value": 28,
+      "unit": "%",
+      "method": "Action on Smoking and Health (ASH) page on heated tobacco；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F041",
+      "source_id": "SFPL",
+      "locator": "L205",
+      "pinpoint": "The impact of heated tobacco",
+      "quote": "Although heated tobacco use is currently low in the UK, with University College London’s Smoking Toolkit Study in October 2025 reporting its use by around 0.3% of people aged 16 years and over, awareness is rising. The Action on Smoking and Health ( ASH ) page on heated tobacco reported that 28% of adults were aware of heated tobacco compared with 9% in 2017 and 19% in 2024.",
+      "statement": "ASH报告的成年人加热烟草知晓率为9%（2017年）。",
+      "jurisdiction": "英国背景；调查覆盖地域未单列",
+      "product": "加热烟草",
+      "family": "咨询所引数据",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2017",
+      "population": "成年人",
+      "denominator": "调查成年人",
+      "value": 9,
+      "unit": "%",
+      "method": "Action on Smoking and Health (ASH) page on heated tobacco；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F042",
+      "source_id": "SFPL",
+      "locator": "L205",
+      "pinpoint": "The impact of heated tobacco",
+      "quote": "Although heated tobacco use is currently low in the UK, with University College London’s Smoking Toolkit Study in October 2025 reporting its use by around 0.3% of people aged 16 years and over, awareness is rising. The Action on Smoking and Health ( ASH ) page on heated tobacco reported that 28% of adults were aware of heated tobacco compared with 9% in 2017 and 19% in 2024.",
+      "statement": "ASH报告的成年人加热烟草知晓率为19%（2024年）。",
+      "jurisdiction": "英国背景；调查覆盖地域未单列",
+      "product": "加热烟草",
+      "family": "咨询所引数据",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2024",
+      "population": "成年人",
+      "denominator": "调查成年人",
+      "value": 19,
+      "unit": "%",
+      "method": "Action on Smoking and Health (ASH) page on heated tobacco；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F043",
+      "source_id": "SFPL",
+      "locator": "L209",
+      "pinpoint": "The impact of vaping",
+      "quote": "Evidence shows that vaping is less harmful than smoking and can be effective in helping adult smokers to quit (Lindson and others, 2025; Office for Health Improvement and Disparities, 2022). However, vapes are not harm free and data on the longer-term harms of vaping are still emerging.",
+      "statement": "文件所引证据认为雾化产品的危害低于吸烟。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "雾化产品",
+      "family": "健康背景",
+      "topics": [
+        "health",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F044",
+      "source_id": "SFPL",
+      "locator": "L209",
+      "pinpoint": "The impact of vaping",
+      "quote": "Evidence shows that vaping is less harmful than smoking and can be effective in helping adult smokers to quit (Lindson and others, 2025; Office for Health Improvement and Disparities, 2022). However, vapes are not harm free and data on the longer-term harms of vaping are still emerging.",
+      "statement": "文件所引证据认为雾化产品可帮助成年吸烟者戒烟。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "雾化产品",
+      "family": "健康背景",
+      "topics": [
+        "health",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F045",
+      "source_id": "SFPL",
+      "locator": "L209",
+      "pinpoint": "The impact of vaping",
+      "quote": "Evidence shows that vaping is less harmful than smoking and can be effective in helping adult smokers to quit (Lindson and others, 2025; Office for Health Improvement and Disparities, 2022). However, vapes are not harm free and data on the longer-term harms of vaping are still emerging.",
+      "statement": "文件指出雾化产品并非无害。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "雾化产品",
+      "family": "健康背景",
+      "topics": [
+        "health",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F046",
+      "source_id": "SFPL",
+      "locator": "L209",
+      "pinpoint": "The impact of vaping",
+      "quote": "Evidence shows that vaping is less harmful than smoking and can be effective in helping adult smokers to quit (Lindson and others, 2025; Office for Health Improvement and Disparities, 2022). However, vapes are not harm free and data on the longer-term harms of vaping are still emerging.",
+      "statement": "文件指出雾化产品长期危害的数据仍在积累。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "雾化产品",
+      "family": "健康背景",
+      "topics": [
+        "health",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F047",
+      "source_id": "SFPL",
+      "locator": "L211",
+      "pinpoint": "The impact of vaping",
+      "quote": "The leading health risk from vaping is nicotine addiction (Office for Health Improvement and Disparities, 2022). Evidence suggests that children and young people may be more susceptible to the risks of nicotine use (Colyer-Patel and others, 2023).",
+      "statement": "文件将尼古丁成瘾列为使用雾化产品的首要健康风险。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "雾化产品",
+      "family": "健康背景",
+      "topics": [
+        "health",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F048",
+      "source_id": "SFPL",
+      "locator": "L211",
+      "pinpoint": "The impact of vaping",
+      "quote": "The leading health risk from vaping is nicotine addiction (Office for Health Improvement and Disparities, 2022). Evidence suggests that children and young people may be more susceptible to the risks of nicotine use (Colyer-Patel and others, 2023).",
+      "statement": "所引研究提示儿童和年轻人可能更易受尼古丁使用风险影响。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "雾化产品",
+      "family": "健康背景",
+      "topics": [
+        "health",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F049",
+      "source_id": "SFPL",
+      "locator": "L213",
+      "pinpoint": "The impact of vaping",
+      "quote": "Nicotine vapes should only be sold to people aged 18 and over. Despite this, youth vaping has more than doubled in the last 5 years. In 2023, 1 in 4 young people aged 11 to 15 had tried vaping (NHS England, 2024).",
+      "statement": "文件称过去五年青少年使用雾化产品的指标增至两倍以上，但未列基期数值或指标定义。",
+      "jurisdiction": "原文未单列调查地区",
+      "product": "雾化产品",
+      "family": "健康背景",
+      "topics": [
+        "health",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F050",
+      "source_id": "SFPL",
+      "locator": "L213",
+      "pinpoint": "The impact of vaping",
+      "quote": "Nicotine vapes should only be sold to people aged 18 and over. Despite this, youth vaping has more than doubled in the last 5 years. In 2023, 1 in 4 young people aged 11 to 15 had tried vaping (NHS England, 2024).",
+      "statement": "文件称含尼古丁雾化产品只应售予年满18岁者。",
+      "jurisdiction": "英格兰",
+      "product": "含尼古丁雾化产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "只应向年满18岁者销售",
+      "conditions": "销售含尼古丁雾化产品",
+      "exceptions": "原文未列",
+      "legal_status": "咨询文件对销售年龄的表述，未提供法条及截点版本"
+    },
+    {
+      "fact_id": "SFPL-F051",
+      "source_id": "SFPL",
+      "locator": "L213",
+      "pinpoint": "The impact of vaping",
+      "quote": "Nicotine vapes should only be sold to people aged 18 and over. Despite this, youth vaping has more than doubled in the last 5 years. In 2023, 1 in 4 young people aged 11 to 15 had tried vaping (NHS England, 2024).",
+      "statement": "2023年11至15岁青少年中四分之一曾尝试使用雾化产品，并非当前使用率。",
+      "jurisdiction": "英格兰背景；调查地域未在引文中列明",
+      "product": "雾化产品",
+      "family": "咨询所引数据",
+      "topics": [
+        "age",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023",
+      "population": "11至15岁青少年",
+      "denominator": "11至15岁调查人群",
+      "value": 0.25,
+      "unit": "比例（1 in 4）",
+      "method": "NHS England, 2024；据咨询文件转述，未提供完整估计方法、样本量或权重。"
+    },
+    {
+      "fact_id": "SFPL-F052",
+      "source_id": "SFPL",
+      "locator": "L219",
+      "pinpoint": "From a call for evidence to legislation / Public support for change",
+      "quote": "In November 2023, the government, working with the devolved governments, launched a UK-wide consultation on creating a smokefree generation and tackling youth vaping . In part, this built on a call for evidence on youth vaping that was launched in April 2023. The response to this consultation was clear, with many respondents:",
+      "statement": "青少年雾化产品证据征集启动。",
+      "jurisdiction": "地域未单列",
+      "product": "雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2023-04",
+      "event_type": "证据征集启动",
+      "legal_status": "咨询程序事件，不是法规生效日"
+    },
+    {
+      "fact_id": "SFPL-F053",
+      "source_id": "SFPL",
+      "locator": "L219",
+      "pinpoint": "From a call for evidence to legislation / Public support for change",
+      "quote": "In November 2023, the government, working with the devolved governments, launched a UK-wide consultation on creating a smokefree generation and tackling youth vaping . In part, this built on a call for evidence on youth vaping that was launched in April 2023. The response to this consultation was clear, with many respondents:",
+      "statement": "英国政府与分权政府启动关于无烟世代及青少年雾化产品的全英咨询。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2023-11",
+      "event_type": "前次咨询启动",
+      "legal_status": "咨询程序事件，不是法规生效日"
+    },
+    {
+      "fact_id": "SFPL-F054",
+      "source_id": "SFPL",
+      "locator": "L219-L221",
+      "pinpoint": "From a call for evidence to legislation / Public support for change",
+      "quote": "In November 2023, the government, working with the devolved governments, launched a UK-wide consultation on creating a smokefree generation and tackling youth vaping . In part, this built on a call for evidence on youth vaping that was launched in April 2023. The response to this consultation was clear, with many respondents:\n\n backing the proposal to create a smoke-free generation",
+      "statement": "政府总结称，前次咨询中有许多答复者支持无烟世代提案；这不是全体公众的支持率。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "outlook",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F055",
+      "source_id": "SFPL",
+      "locator": "L219-L223",
+      "pinpoint": "From a call for evidence to legislation / Public support for change",
+      "quote": "In November 2023, the government, working with the devolved governments, launched a UK-wide consultation on creating a smokefree generation and tackling youth vaping . In part, this built on a call for evidence on youth vaping that was launched in April 2023. The response to this consultation was clear, with many respondents:\n\n backing the proposal to create a smoke-free generation\n\n supporting measures to curb youth vaping",
+      "statement": "政府总结称，前次咨询中有许多答复者支持遏制青少年使用雾化产品的措施；这不是全体公众的支持率。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "outlook",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F056",
+      "source_id": "SFPL",
+      "locator": "L219-L225",
+      "pinpoint": "From a call for evidence to legislation / Public support for change",
+      "quote": "In November 2023, the government, working with the devolved governments, launched a UK-wide consultation on creating a smokefree generation and tackling youth vaping . In part, this built on a call for evidence on youth vaping that was launched in April 2023. The response to this consultation was clear, with many respondents:\n\n backing the proposal to create a smoke-free generation\n\n supporting measures to curb youth vaping\n\n calling for tougher enforcement so that retailers and manufacturers could be held accountable",
+      "statement": "政府总结称，前次咨询中有许多答复者要求加强执法以追究零售商和制造商责任；这不是全体公众的支持率。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "outlook",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F057",
+      "source_id": "SFPL",
+      "locator": "L227",
+      "pinpoint": "From a call for evidence to legislation / Public support for change",
+      "quote": "Separate polling found that the vast majority of the public in England supported ending the sale of tobacco to future generations. A 2024 YouGov poll for ASH reported that 71% of adults supported the goal to make Britain a country where no-one smokes. There is strong public support to extend smoke-free legislation outdoors.  A 2025 YouGov poll for ASH shows that 91% of the public support making all children’s playgrounds and school grounds smoke-free and 79% support the ban of smoking in hospital grounds.",
+      "statement": "文件称另一次民调发现英格兰绝大多数公众支持停止向未来世代出售烟草。",
+      "jurisdiction": "英格兰",
+      "product": "烟草制品（吸烟）",
+      "family": "政策进程",
+      "topics": [
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F058",
+      "source_id": "SFPL",
+      "locator": "L227",
+      "pinpoint": "From a call for evidence to legislation / Public support for change",
+      "quote": "Separate polling found that the vast majority of the public in England supported ending the sale of tobacco to future generations. A 2024 YouGov poll for ASH reported that 71% of adults supported the goal to make Britain a country where no-one smokes. There is strong public support to extend smoke-free legislation outdoors.  A 2025 YouGov poll for ASH shows that 91% of the public support making all children’s playgrounds and school grounds smoke-free and 79% support the ban of smoking in hospital grounds.",
+      "statement": "2024年民调中，71%的成年人支持让英国成为无人吸烟的国家。",
+      "jurisdiction": "英格兰背景；该项民调地域未单列",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2024",
+      "population": "成年人",
+      "denominator": "该项民调受访者",
+      "value": 71,
+      "unit": "%",
+      "method": "YouGov poll for ASH；据咨询文件转述，未提供完整估计方法、样本量或权重。",
+      "dataset_id": "ASH-YouGov-2024"
+    },
+    {
+      "fact_id": "SFPL-F059",
+      "source_id": "SFPL",
+      "locator": "L227",
+      "pinpoint": "From a call for evidence to legislation / Public support for change",
+      "quote": "Separate polling found that the vast majority of the public in England supported ending the sale of tobacco to future generations. A 2024 YouGov poll for ASH reported that 71% of adults supported the goal to make Britain a country where no-one smokes. There is strong public support to extend smoke-free legislation outdoors.  A 2025 YouGov poll for ASH shows that 91% of the public support making all children’s playgrounds and school grounds smoke-free and 79% support the ban of smoking in hospital grounds.",
+      "statement": "2025年民调中，91%的公众支持将所有儿童游乐场及学校场地设为无烟场所。",
+      "jurisdiction": "英格兰背景；该项民调地域未单列",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025",
+      "population": "公众",
+      "denominator": "该项民调受访者",
+      "value": 91,
+      "unit": "%",
+      "method": "YouGov poll for ASH；据咨询文件转述，未提供完整估计方法、样本量或权重。",
+      "dataset_id": "ASH-YouGov-2025"
+    },
+    {
+      "fact_id": "SFPL-F060",
+      "source_id": "SFPL",
+      "locator": "L227",
+      "pinpoint": "From a call for evidence to legislation / Public support for change",
+      "quote": "Separate polling found that the vast majority of the public in England supported ending the sale of tobacco to future generations. A 2024 YouGov poll for ASH reported that 71% of adults supported the goal to make Britain a country where no-one smokes. There is strong public support to extend smoke-free legislation outdoors.  A 2025 YouGov poll for ASH shows that 91% of the public support making all children’s playgrounds and school grounds smoke-free and 79% support the ban of smoking in hospital grounds.",
+      "statement": "2025年民调中，79%的公众支持禁止在医院场地吸烟。",
+      "jurisdiction": "英格兰背景；该项民调地域未单列",
+      "product": "烟草制品（吸烟）",
+      "family": "咨询所引数据",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025",
+      "population": "公众",
+      "denominator": "该项民调受访者",
+      "value": 79,
+      "unit": "%",
+      "method": "YouGov poll for ASH；据咨询文件转述，未提供完整估计方法、样本量或权重。",
+      "dataset_id": "ASH-YouGov-2025"
+    },
+    {
+      "fact_id": "SFPL-F061",
+      "source_id": "SFPL",
+      "locator": "L233",
+      "pinpoint": "Legislation",
+      "quote": "The Tobacco and Vapes Bill is currently being considered by Parliament. The provisions in the bill, together with the new regulation making powers it will provide, will help us achieve our ambition for a smoke-free UK and protect future generations from the risks of nicotine addiction. The bill will, among other measures, enable us to do the following.",
+      "statement": "咨询文件发布时，《烟草与雾化产品法案》（Tobacco and Vapes Bill）仍在议会审议。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "法案状态",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "structure",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F062",
+      "source_id": "SFPL",
+      "locator": "L235",
+      "pinpoint": "Legislation",
+      "quote": "Create a smoke-free generation, by making it illegal for tobacco products to be sold to anyone born after 2008. In practice, this means the age of sale for tobacco products will gradually rise over time, breaking the cycle of addiction and disadvantage.",
+      "statement": "法案拟禁止向2008年之后出生者出售烟草制品。",
+      "jurisdiction": "英国",
+      "product": "烟草制品",
+      "family": "拟议监管",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "duty",
+        "outlook",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "拟不得出售烟草制品",
+      "conditions": "购买者出生于2008年之后；不等于针对雾化产品",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "咨询发布时对审议中法案的措施或拟议授权的说明，不证明规则已制定或生效"
+    },
+    {
+      "fact_id": "SFPL-F063",
+      "source_id": "SFPL",
+      "locator": "L237",
+      "pinpoint": "Legislation",
+      "quote": "Strengthen the existing ban on smoking in public places to reduce the harms of second-hand smoke in certain outdoor settings. This will particularly help children and medically vulnerable people.",
+      "statement": "法案拟使政府能够将公共场所禁烟限制扩展至某些室外环境。",
+      "jurisdiction": "英国",
+      "product": "烟草制品（吸烟）",
+      "family": "拟议监管",
+      "topics": [
+        "places",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟扩大禁烟范围",
+      "conditions": "仅某些室外环境",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "咨询发布时对审议中法案的措施或拟议授权的说明，不证明规则已制定或生效"
+    },
+    {
+      "fact_id": "SFPL-F064",
+      "source_id": "SFPL",
+      "locator": "L239",
+      "pinpoint": "Legislation",
+      "quote": "Introduce heated tobacco-free and vape-free places in indoor and certain outdoor locations to support a healthier environment.",
+      "statement": "法案拟使政府能够在室内和某些室外地点设置禁止使用加热烟草的场所。",
+      "jurisdiction": "英国",
+      "product": "加热烟草",
+      "family": "拟议监管",
+      "topics": [
+        "places",
+        "outlook"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "duty",
+        "outlook",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟设置禁止使用加热烟草的场所",
+      "conditions": "室内及某些室外地点；具体范围未载",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "咨询发布时对审议中法案的措施或拟议授权的说明，不证明规则已制定或生效"
+    },
+    {
+      "fact_id": "SFPL-F065",
+      "source_id": "SFPL",
+      "locator": "L239",
+      "pinpoint": "Legislation",
+      "quote": "Introduce heated tobacco-free and vape-free places in indoor and certain outdoor locations to support a healthier environment.",
+      "statement": "法案拟使政府能够在室内和某些室外地点设置禁止使用雾化产品的场所。",
+      "jurisdiction": "英国",
+      "product": "雾化产品",
+      "family": "拟议监管",
+      "topics": [
+        "places",
+        "outlook"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "duty",
+        "outlook",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟设置禁止使用雾化产品的场所",
+      "conditions": "室内及某些室外地点；具体范围未载",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "咨询发布时对审议中法案的措施或拟议授权的说明，不证明规则已制定或生效"
+    },
+    {
+      "fact_id": "SFPL-F066",
+      "source_id": "SFPL",
+      "locator": "L241",
+      "pinpoint": "Legislation",
+      "quote": "Stop vaping and nicotine products from being deliberately promoted and advertised to appeal to children. This will stop the next generation from becoming addicted to nicotine through introducing restrictions on packaging, flavours and display in shops, among other things.",
+      "statement": "法案措施包括拟限制刻意吸引儿童的推广和广告，以防止雾化及尼古丁产品刻意面向儿童推广。",
+      "jurisdiction": "英国",
+      "product": "雾化及尼古丁产品",
+      "family": "拟议监管",
+      "topics": [
+        "advertising",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "outlook",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟限制刻意吸引儿童的推广和广告",
+      "conditions": "针对吸引儿童的推广；具体标准未载",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "咨询发布时对审议中法案的措施或拟议授权的说明，不证明规则已制定或生效"
+    },
+    {
+      "fact_id": "SFPL-F067",
+      "source_id": "SFPL",
+      "locator": "L241",
+      "pinpoint": "Legislation",
+      "quote": "Stop vaping and nicotine products from being deliberately promoted and advertised to appeal to children. This will stop the next generation from becoming addicted to nicotine through introducing restrictions on packaging, flavours and display in shops, among other things.",
+      "statement": "法案措施包括拟限制包装，以防止雾化及尼古丁产品刻意面向儿童推广。",
+      "jurisdiction": "英国",
+      "product": "雾化及尼古丁产品",
+      "family": "拟议监管",
+      "topics": [
+        "packaging",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "outlook",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟限制包装",
+      "conditions": "针对吸引儿童的推广；具体标准未载",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "咨询发布时对审议中法案的措施或拟议授权的说明，不证明规则已制定或生效"
+    },
+    {
+      "fact_id": "SFPL-F068",
+      "source_id": "SFPL",
+      "locator": "L241",
+      "pinpoint": "Legislation",
+      "quote": "Stop vaping and nicotine products from being deliberately promoted and advertised to appeal to children. This will stop the next generation from becoming addicted to nicotine through introducing restrictions on packaging, flavours and display in shops, among other things.",
+      "statement": "法案措施包括拟限制口味，以防止雾化及尼古丁产品刻意面向儿童推广。",
+      "jurisdiction": "英国",
+      "product": "雾化及尼古丁产品",
+      "family": "拟议监管",
+      "topics": [
+        "flavour",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "outlook",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟限制口味",
+      "conditions": "针对吸引儿童的推广；具体标准未载",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "咨询发布时对审议中法案的措施或拟议授权的说明，不证明规则已制定或生效"
+    },
+    {
+      "fact_id": "SFPL-F069",
+      "source_id": "SFPL",
+      "locator": "L241",
+      "pinpoint": "Legislation",
+      "quote": "Stop vaping and nicotine products from being deliberately promoted and advertised to appeal to children. This will stop the next generation from becoming addicted to nicotine through introducing restrictions on packaging, flavours and display in shops, among other things.",
+      "statement": "法案措施包括拟限制店内陈列，以防止雾化及尼古丁产品刻意面向儿童推广。",
+      "jurisdiction": "英国",
+      "product": "雾化及尼古丁产品",
+      "family": "拟议监管",
+      "topics": [
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "outlook",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟限制店内陈列",
+      "conditions": "针对吸引儿童的推广；具体标准未载",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "咨询发布时对审议中法案的措施或拟议授权的说明，不证明规则已制定或生效"
+    },
+    {
+      "fact_id": "SFPL-F070",
+      "source_id": "SFPL",
+      "locator": "L243",
+      "pinpoint": "Legislation",
+      "quote": "Introduce a licensing scheme for the retail sale of tobacco, vapes and nicotine products in England, Wales and Northern Ireland. The Scottish Government has an existing tobacco and vape register for retailers of these products which will be expanded to include all nicotine products and herbal smoking products.",
+      "statement": "法案拟在英格兰、威尔士及北爱尔兰引入烟草、雾化和尼古丁产品零售许可制度。",
+      "jurisdiction": "英格兰、威尔士、北爱尔兰",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "拟议监管",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "execution",
+        "outlook",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟设零售许可",
+      "conditions": "零售上述产品",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "咨询发布时对审议中法案的措施或拟议授权的说明，不证明规则已制定或生效"
+    },
+    {
+      "fact_id": "SFPL-F071",
+      "source_id": "SFPL",
+      "locator": "L243",
+      "pinpoint": "Legislation",
+      "quote": "Introduce a licensing scheme for the retail sale of tobacco, vapes and nicotine products in England, Wales and Northern Ireland. The Scottish Government has an existing tobacco and vape register for retailers of these products which will be expanded to include all nicotine products and herbal smoking products.",
+      "statement": "咨询文件称苏格兰已设烟草和雾化产品零售商名册。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草及雾化产品",
+      "family": "零售登记",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F072",
+      "source_id": "SFPL",
+      "locator": "L243",
+      "pinpoint": "Legislation",
+      "quote": "Introduce a licensing scheme for the retail sale of tobacco, vapes and nicotine products in England, Wales and Northern Ireland. The Scottish Government has an existing tobacco and vape register for retailers of these products which will be expanded to include all nicotine products and herbal smoking products.",
+      "statement": "文件预计苏格兰将把现有零售商登记范围扩大至所有尼古丁产品和草本吸用产品。",
+      "jurisdiction": "苏格兰",
+      "product": "所有尼古丁产品及草本吸用产品",
+      "family": "拟议监管",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "苏格兰政府",
+      "action": "拟扩展现有零售商名册",
+      "conditions": "上述产品的零售商",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "咨询发布时对审议中法案的措施或拟议授权的说明，不证明规则已制定或生效"
+    },
+    {
+      "fact_id": "SFPL-F073",
+      "source_id": "SFPL",
+      "locator": "L245",
+      "pinpoint": "Legislation",
+      "quote": "Strengthen enforcement activity to support the implementation of the above, including through introducing a new product registration scheme in the UK.",
+      "statement": "文件将全英新产品登记制度列为拟加强执法的措施。",
+      "jurisdiction": "英国",
+      "product": "相关产品（本句未列清单）",
+      "family": "拟议监管",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟引入新的产品登记制度",
+      "conditions": "为实施前述措施；具体登记条件未列",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "咨询发布时对审议中法案的措施或拟议授权的说明，不证明规则已制定或生效"
+    },
+    {
+      "fact_id": "SFPL-F074",
+      "source_id": "SFPL",
+      "locator": "L249",
+      "pinpoint": "Consultation overview",
+      "quote": "The Tobacco and Vapes Bill includes a range of new regulation-making powers. The government, working with the devolved governments, plans to make use of these new powers as soon as reasonably practicable after the bill receives royal assent, so as to deliver maximum public health benefit.",
+      "statement": "政府计划在法案获得御准后，于合理可行的最早时间与分权政府合作使用新的规章制定权；文件没有给出确定起始日。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "structure",
+        "outlook",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F075",
+      "source_id": "SFPL",
+      "locator": "L251",
+      "pinpoint": "Consultation overview",
+      "quote": "This consultation focuses on smoke-free, heated tobacco-free and vape-free places in England. The devolved governments will carry out separate consultations on these areas in due course.",
+      "statement": "分权政府将就这些场所议题另行开展咨询；本次英格兰咨询并不代替这些咨询。",
+      "jurisdiction": "苏格兰、威尔士、北爱尔兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "structure",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F076",
+      "source_id": "SFPL",
+      "locator": "L253",
+      "pinpoint": "Consultation overview",
+      "quote": "In England, we are proposing to expand current indoor smoking restrictions to certain outdoor public places. These include children’s playgrounds and outdoor areas of health and social care and education settings. We also propose introducing heated tobacco-free and vape-free places. This will protect children and medically vulnerable people who may otherwise be exposed to prolonged contact, through no choice of their own, with:",
+      "statement": "文件以英格兰已有室内吸烟限制为扩大管制的起点。",
+      "jurisdiction": "英格兰",
+      "product": "烟草制品（吸烟）",
+      "family": "场所限制",
+      "topics": [
+        "places"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F077",
+      "source_id": "SFPL",
+      "locator": "L253",
+      "pinpoint": "Consultation overview",
+      "quote": "In England, we are proposing to expand current indoor smoking restrictions to certain outdoor public places. These include children’s playgrounds and outdoor areas of health and social care and education settings. We also propose introducing heated tobacco-free and vape-free places. This will protect children and medically vulnerable people who may otherwise be exposed to prolonged contact, through no choice of their own, with:",
+      "statement": "英格兰咨询将儿童游乐场列为拟扩展禁烟限制的室外场所。",
+      "jurisdiction": "英格兰",
+      "product": "烟草制品（吸烟）",
+      "family": "拟议监管",
+      "topics": [
+        "places"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "duty",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟将室内禁烟限制延伸至儿童游乐场",
+      "conditions": "室外公共场所；所列地点为例示，不能直接作为禁雾化场所清单",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "英格兰咨询提案，非已实施禁令"
+    },
+    {
+      "fact_id": "SFPL-F078",
+      "source_id": "SFPL",
+      "locator": "L253",
+      "pinpoint": "Consultation overview",
+      "quote": "In England, we are proposing to expand current indoor smoking restrictions to certain outdoor public places. These include children’s playgrounds and outdoor areas of health and social care and education settings. We also propose introducing heated tobacco-free and vape-free places. This will protect children and medically vulnerable people who may otherwise be exposed to prolonged contact, through no choice of their own, with:",
+      "statement": "英格兰咨询将卫生与社会照护机构的室外区域列为拟扩展禁烟限制的室外场所。",
+      "jurisdiction": "英格兰",
+      "product": "烟草制品（吸烟）",
+      "family": "拟议监管",
+      "topics": [
+        "places"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "duty",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟将室内禁烟限制延伸至卫生与社会照护机构的室外区域",
+      "conditions": "室外公共场所；所列地点为例示，不能直接作为禁雾化场所清单",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "英格兰咨询提案，非已实施禁令"
+    },
+    {
+      "fact_id": "SFPL-F079",
+      "source_id": "SFPL",
+      "locator": "L253",
+      "pinpoint": "Consultation overview",
+      "quote": "In England, we are proposing to expand current indoor smoking restrictions to certain outdoor public places. These include children’s playgrounds and outdoor areas of health and social care and education settings. We also propose introducing heated tobacco-free and vape-free places. This will protect children and medically vulnerable people who may otherwise be exposed to prolonged contact, through no choice of their own, with:",
+      "statement": "英格兰咨询将教育机构的室外区域列为拟扩展禁烟限制的室外场所。",
+      "jurisdiction": "英格兰",
+      "product": "烟草制品（吸烟）",
+      "family": "拟议监管",
+      "topics": [
+        "places"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "duty",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟将室内禁烟限制延伸至教育机构的室外区域",
+      "conditions": "室外公共场所；所列地点为例示，不能直接作为禁雾化场所清单",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "英格兰咨询提案，非已实施禁令"
+    },
+    {
+      "fact_id": "SFPL-F080",
+      "source_id": "SFPL",
+      "locator": "L253",
+      "pinpoint": "Consultation overview",
+      "quote": "In England, we are proposing to expand current indoor smoking restrictions to certain outdoor public places. These include children’s playgrounds and outdoor areas of health and social care and education settings. We also propose introducing heated tobacco-free and vape-free places. This will protect children and medically vulnerable people who may otherwise be exposed to prolonged contact, through no choice of their own, with:",
+      "statement": "英格兰政府提议设置无加热烟草场所；该段未逐项列明其范围。",
+      "jurisdiction": "英格兰",
+      "product": "加热烟草",
+      "family": "拟议监管",
+      "topics": [
+        "places"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "duty",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟设置无加热烟草场所",
+      "conditions": "具体地点及例外需查后续提案章节",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "英格兰咨询提案，非已实施禁令"
+    },
+    {
+      "fact_id": "SFPL-F081",
+      "source_id": "SFPL",
+      "locator": "L253",
+      "pinpoint": "Consultation overview",
+      "quote": "In England, we are proposing to expand current indoor smoking restrictions to certain outdoor public places. These include children’s playgrounds and outdoor areas of health and social care and education settings. We also propose introducing heated tobacco-free and vape-free places. This will protect children and medically vulnerable people who may otherwise be exposed to prolonged contact, through no choice of their own, with:",
+      "statement": "英格兰政府提议设置无雾化场所；该段未逐项列明其范围。",
+      "jurisdiction": "英格兰",
+      "product": "雾化产品",
+      "family": "拟议监管",
+      "topics": [
+        "places"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "duty",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "拟设置无雾化场所",
+      "conditions": "具体地点及例外需查后续提案章节",
+      "exceptions": "所给段落未列例外，完整范围待核",
+      "legal_status": "英格兰咨询提案，非已实施禁令"
+    },
+    {
+      "fact_id": "SFPL-F082",
+      "source_id": "SFPL",
+      "locator": "L253-L255",
+      "pinpoint": "Consultation overview",
+      "quote": "In England, we are proposing to expand current indoor smoking restrictions to certain outdoor public places. These include children’s playgrounds and outdoor areas of health and social care and education settings. We also propose introducing heated tobacco-free and vape-free places. This will protect children and medically vulnerable people who may otherwise be exposed to prolonged contact, through no choice of their own, with:\n\n secondhand smoke",
+      "statement": "提案的保护目标包括避免儿童和医学上易受伤害者在别无选择时长时间接触二手烟。",
+      "jurisdiction": "英格兰",
+      "product": "烟草制品（吸烟）",
+      "family": "提案理由",
+      "topics": [
+        "places",
+        "health"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F083",
+      "source_id": "SFPL",
+      "locator": "L253-L257",
+      "pinpoint": "Consultation overview",
+      "quote": "In England, we are proposing to expand current indoor smoking restrictions to certain outdoor public places. These include children’s playgrounds and outdoor areas of health and social care and education settings. We also propose introducing heated tobacco-free and vape-free places. This will protect children and medically vulnerable people who may otherwise be exposed to prolonged contact, through no choice of their own, with:\n\n secondhand smoke\n\n secondhand emissions from heated tobacco",
+      "statement": "提案的保护目标包括避免儿童和医学上易受伤害者在别无选择时长时间接触加热烟草二手排放物。",
+      "jurisdiction": "英格兰",
+      "product": "加热烟草",
+      "family": "提案理由",
+      "topics": [
+        "places",
+        "health"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F084",
+      "source_id": "SFPL",
+      "locator": "L253-L259",
+      "pinpoint": "Consultation overview",
+      "quote": "In England, we are proposing to expand current indoor smoking restrictions to certain outdoor public places. These include children’s playgrounds and outdoor areas of health and social care and education settings. We also propose introducing heated tobacco-free and vape-free places. This will protect children and medically vulnerable people who may otherwise be exposed to prolonged contact, through no choice of their own, with:\n\n secondhand smoke\n\n secondhand emissions from heated tobacco\n\n secondhand vapours from vaping",
+      "statement": "提案的保护目标包括避免儿童和医学上易受伤害者在别无选择时长时间接触二手雾化气溶胶。",
+      "jurisdiction": "英格兰",
+      "product": "雾化产品",
+      "family": "提案理由",
+      "topics": [
+        "places",
+        "health"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F085",
+      "source_id": "SFPL",
+      "locator": "L261-L263",
+      "pinpoint": "Consultation overview",
+      "quote": "As part of this consultation, we would like your views on our smoke-free, heated tobacco-free and vape-free places proposals. This includes considering any potential impacts on:\n\n people and businesses",
+      "statement": "咨询征询这些场所提案对个人和企业可能造成何种影响。",
+      "jurisdiction": "英格兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F086",
+      "source_id": "SFPL",
+      "locator": "L261-L265",
+      "pinpoint": "Consultation overview",
+      "quote": "As part of this consultation, we would like your views on our smoke-free, heated tobacco-free and vape-free places proposals. This includes considering any potential impacts on:\n\n people and businesses\n\n groups with protected characteristics",
+      "statement": "咨询征询这些场所提案对具有受保护特征的群体可能造成何种影响。",
+      "jurisdiction": "英格兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F087",
+      "source_id": "SFPL",
+      "locator": "L269",
+      "pinpoint": "Consultation overview",
+      "quote": "We would like to gather as much detail as possible. There will be the option to provide additional information and evidence to support your answer on specific multiple-choice questions through subsequent free text boxes. You can also upload a document to support your submission.",
+      "statement": "特定选择题后设自由文本框，答复者可补充信息与证据。",
+      "jurisdiction": "英格兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F088",
+      "source_id": "SFPL",
+      "locator": "L269",
+      "pinpoint": "Consultation overview",
+      "quote": "We would like to gather as much detail as possible. There will be the option to provide additional information and evidence to support your answer on specific multiple-choice questions through subsequent free text boxes. You can also upload a document to support your submission.",
+      "statement": "答复者可上传文件支持其咨询意见。",
+      "jurisdiction": "英格兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F089",
+      "source_id": "SFPL",
+      "locator": "L273",
+      "pinpoint": "Call for evidence and future consultations",
+      "quote": "The government, working with the devolved governments, is considering other areas of potential future regulation. This includes gathering evidence through a UK-wide call for evidence to support legislation , which launched on 8 October 2025 and closed on 3 December 2025.",
+      "statement": "旨在支持立法的全英证据征集启动。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-10-08",
+      "event_type": "证据征集启动",
+      "legal_status": "咨询程序事件，不是法规生效日"
+    },
+    {
+      "fact_id": "SFPL-F090",
+      "source_id": "SFPL",
+      "locator": "L273",
+      "pinpoint": "Call for evidence and future consultations",
+      "quote": "The government, working with the devolved governments, is considering other areas of potential future regulation. This includes gathering evidence through a UK-wide call for evidence to support legislation , which launched on 8 October 2025 and closed on 3 December 2025.",
+      "statement": "旨在支持立法的全英证据征集结束。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-12-03",
+      "event_type": "证据征集结束",
+      "legal_status": "咨询程序事件，不是法规生效日"
+    },
+    {
+      "fact_id": "SFPL-F091",
+      "source_id": "SFPL",
+      "locator": "L275",
+      "pinpoint": "Call for evidence and future consultations",
+      "quote": "We expect to consult on further proposed measures later this year. For more information, see ‘Next steps’.",
+      "statement": "政府在发布时预计于当年稍后就其他拟议措施开展咨询；并非已经举行。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F092",
+      "source_id": "SFPL",
+      "locator": "L279",
+      "pinpoint": "Territorial extent",
+      "quote": "Health policy is a devolved matter in Scotland, Wales and Northern Ireland.",
+      "statement": "苏格兰、威尔士和北爱尔兰的卫生政策属于分权事项。",
+      "jurisdiction": "苏格兰、威尔士、北爱尔兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "governance"
+      ],
+      "chapters": [
+        "structure",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F093",
+      "source_id": "SFPL",
+      "locator": "L281-L283",
+      "pinpoint": "Territorial extent",
+      "quote": "The following organisations are responsible for improving public health in their nations, including reducing tobacco use and tackling the health risks of youth vaping:\n\n Department of Health and Social Care ( DHSC ) in England",
+      "statement": "Department of Health and Social Care (DHSC) 负责改善英格兰公共卫生，职责包括减少烟草使用和应对青少年雾化的健康风险。",
+      "jurisdiction": "英格兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "governance",
+        "age"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F094",
+      "source_id": "SFPL",
+      "locator": "L281-L285",
+      "pinpoint": "Territorial extent",
+      "quote": "The following organisations are responsible for improving public health in their nations, including reducing tobacco use and tackling the health risks of youth vaping:\n\n Department of Health and Social Care ( DHSC ) in England\n\n Directorate for Population Health in Scotland",
+      "statement": "Directorate for Population Health 负责改善苏格兰公共卫生，职责包括减少烟草使用和应对青少年雾化的健康风险。",
+      "jurisdiction": "苏格兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "governance",
+        "age"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F095",
+      "source_id": "SFPL",
+      "locator": "L281-L287",
+      "pinpoint": "Territorial extent",
+      "quote": "The following organisations are responsible for improving public health in their nations, including reducing tobacco use and tackling the health risks of youth vaping:\n\n Department of Health and Social Care ( DHSC ) in England\n\n Directorate for Population Health in Scotland\n\n Health and Social Services Group in Wales",
+      "statement": "Health and Social Services Group 负责改善威尔士公共卫生，职责包括减少烟草使用和应对青少年雾化的健康风险。",
+      "jurisdiction": "威尔士",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "governance",
+        "age"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F096",
+      "source_id": "SFPL",
+      "locator": "L281-L289",
+      "pinpoint": "Territorial extent",
+      "quote": "The following organisations are responsible for improving public health in their nations, including reducing tobacco use and tackling the health risks of youth vaping:\n\n Department of Health and Social Care ( DHSC ) in England\n\n Directorate for Population Health in Scotland\n\n Health and Social Services Group in Wales\n\n Department of Health in Northern Ireland",
+      "statement": "Department of Health 负责改善北爱尔兰公共卫生，职责包括减少烟草使用和应对青少年雾化的健康风险。",
+      "jurisdiction": "北爱尔兰",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "governance",
+        "age"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F097",
+      "source_id": "SFPL",
+      "locator": "L291",
+      "pinpoint": "Territorial extent",
+      "quote": "The UK government and the devolved governments continue to work together on the Tobacco and Vapes Bill, which applies across the UK, and on subsequent regulation.",
+      "statement": "咨询文件将法案的地域范围表述为全英国，而非仅英格兰。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "governance"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F098",
+      "source_id": "SFPL",
+      "locator": "L291",
+      "pinpoint": "Territorial extent",
+      "quote": "The UK government and the devolved governments continue to work together on the Tobacco and Vapes Bill, which applies across the UK, and on subsequent regulation.",
+      "statement": "英国政府和分权政府就法案及后续规章合作。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "governance"
+      ],
+      "chapters": [
+        "structure",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    },
+    {
+      "fact_id": "SFPL-F099",
+      "source_id": "SFPL",
+      "locator": "L295",
+      "pinpoint": "Territorial extent",
+      "quote": "The UK government and devolved governments will continue to work together to develop wider policy proposals across all 4 nations where appropriate.",
+      "statement": "各政府计划在适宜时共同制定面向英国四地的更广泛政策提案。",
+      "jurisdiction": "英国",
+      "product": "吸烟、加热烟草及雾化产品",
+      "family": "政策进程",
+      "topics": [
+        "governance",
+        "outlook"
+      ],
+      "chapters": [
+        "structure",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "卫生与社会保健部（DHSC）咨询文本的陈述；未独立核验其所引材料。"
+    }
+  ],
+  "origin_id": "GB-DHSC-Smoke-free-heated-tobacco-free-and-vape-free-places-in-England",
+  "version_status": "uncertain",
+  "version_basis": "GOV.UK 快照 L109–L117 标识发布部门、咨询题名、Closed consultation 及发布日期，L123、L293 限定英格兰。可核实2026年2月13日发布的提案内容，但未见关闭日、修订记录、政府答复或截至2026年12月22日的法案及规章状态；页面已关闭不等于措施已实施。",
+  "dataset_id": null,
+  "gap": "已读 L1–L298。L1–L156 的站点导航、目录、许可声明不作为政策规则；已抽取题头和 L157–L295 的背景、转引数据、立法与咨询进度、属地权限。快照在 Tobacco industry declaration 标题后截断。目录列出的具体场所提案、拟实施期、影响评估、后续步骤、问卷和参考资料均未见相应正文；未核附件。未取得法案原文、御准及授权规章、豁免、实施和处罚条款，不能把室外禁烟示例外推至全部雾化产品，也不能认定截点已实施。统计与民调系咨询文件转引，原报告的地域、调查时段、分母、权重或样本量未明者不得补推。"
+}

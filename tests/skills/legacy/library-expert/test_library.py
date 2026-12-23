@@ -2,12 +2,18 @@ import unittest,tempfile,sqlite3,copy,sys,json,math
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[4]/'skills'/'legacy'/'library-expert'))
 from library_cli import *
+HIST = Path(__file__).resolve().parents[4]/'13_MI04_产品服务与供给演进'/'1_Skill'/'input'/'review_db.json'
+
 class TestLibrary(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        if not HIST.is_file():
+            raise unittest.SkipTest('历史 Library 种子不在本仓库')
         cls.tmp=tempfile.TemporaryDirectory();cls.dir=Path(cls.tmp.name);cls.c=connect(cls.dir/'test.sqlite',True);cls.first=seed(cls.c)
     @classmethod
-    def tearDownClass(cls):cls.c.close();cls.tmp.cleanup()
+    def tearDownClass(cls):
+        if getattr(cls, 'c', None) is not None:
+            cls.c.close();cls.tmp.cleanup()
     def test_dictionary(self):self.assertEqual(status(self.c)['counts']['field_definitions'],163)
     def test_structure_migration(self):self.assertEqual(status(self.c)['record_kinds']['research_observation'],154)
     def test_historical_fields(self):self.assertEqual(status(self.c)['assertion_origins']['historical_migration'],5004)
@@ -29,7 +35,7 @@ class TestLibrary(unittest.TestCase):
     def test_corpus_restriction(self):
         with self.assertRaises(ValueError):retrieve(self.c,'MI02',INDUSTRY,'US','social_coded_row',include_context=True)
     def test_path_boundary(self):
-        with self.assertRaises(ValueError):register(self.c,'path-bad',ROOT/'group_registry.json','test','US','text','owner',ASOF,root=self.dir)
+        with self.assertRaises(ValueError):register(self.c,'path-bad',REGISTRY,'test','US','text','owner',ASOF,root=self.dir)
     def test_unsupported_asset_scope(self):
         with self.assertRaises(ValueError):asset_query(self.c,'MI04','coffee','US','PLATFORM-CANDIDATES',True)
     def test_new_source_update_and_receipt(self):

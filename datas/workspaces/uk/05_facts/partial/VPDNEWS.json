@@ -1,0 +1,763 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F7b852d30bcca-1-1",
+      "source_id": "VPDNEWS",
+      "locator": "L107",
+      "quote": "New Vaping Products Duty comes into force from 1 October 2026.",
+      "pinpoint": "要点，L107",
+      "kind": "event",
+      "statement": "英国雾化产品消费税（Vaping Products Duty，VPD）自2026年10月1日起施行。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "duty",
+        "timeline"
+      ],
+      "family": "税收",
+      "date": "2026-10-01",
+      "event_type": "开征",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-2",
+      "source_id": "VPDNEWS",
+      "locator": "L116",
+      "quote": "New Vaping Products Duty and Vaping Duty Stamps Scheme come into effect from 1 October 2026.",
+      "pinpoint": "要点，L116",
+      "kind": "event",
+      "statement": "英国雾化税票计划（Vaping Duty Stamps Scheme，VDS）与VPD同日启动。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "tax",
+        "packaging"
+      ],
+      "chapters": [
+        "dossiers",
+        "duty",
+        "features",
+        "timeline"
+      ],
+      "family": "税收",
+      "date": "2026-10-01",
+      "event_type": "计划启动",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-3",
+      "source_id": "VPDNEWS",
+      "locator": "L122",
+      "quote": "A new excise duty on vaping products has come into force in the UK today (1 October 2026) to reduce the affordability and appeal of vaping, especially to young people and non-smokers.",
+      "pinpoint": "新闻正文，L122",
+      "kind": "observation",
+      "statement": "政府称开征VPD旨在降低雾化产品的可负担性和吸引力，尤其针对年轻人和不吸烟者。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "tax",
+        "age"
+      ],
+      "chapters": [
+        "dossiers",
+        "duty",
+        "features"
+      ],
+      "family": "税收",
+      "date": "2026-10-01",
+      "method": "主管部门新闻稿的表述，不是独立效果评估。"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-4",
+      "source_id": "VPDNEWS",
+      "locator": "L154",
+      "quote": "Vaping Products Duty applies to all vaping liquids manufactured in or imported into the UK from 1 October 2026, whether they contain nicotine or not, unless they are stored in ‘duty suspension’ such as an authorised customs or excise warehouse.",
+      "pinpoint": "Background — Information for manufacturers, warehousekeepers and importers，L154",
+      "kind": "rule",
+      "statement": "2026年10月1日起在英国制造或进口至英国的雾化液，无论是否含尼古丁均属征税范围，缓税储存者除外。",
+      "jurisdiction": "UK",
+      "product": "雾化液（含或不含尼古丁）",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "duty",
+        "inventory"
+      ],
+      "family": "税收",
+      "date": "2026-10-01",
+      "actor": "获HM Revenue and Customs（HMRC）批准的制造商、进口商及仓库经营者",
+      "action": "按VPD征税范围处理雾化液",
+      "conditions": "2026年10月1日起在英国制造或进口至英国的雾化液，无论是否含尼古丁",
+      "exceptions": "处于 duty suspension（缓税储存）者除外，如存于获准的海关或消费税仓库。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-5",
+      "source_id": "VPDNEWS",
+      "locator": "L124",
+      "quote": "Vaping Products Duty is charged at £2.20 per 10ml of vaping liquid and will be paid by manufacturers, importers and warehousekeepers approved by HM Revenue and Customs ( HMRC ). It is a commercial decision whether the duty cost is passed on to retailers and consumers.",
+      "pinpoint": "新闻正文，L124",
+      "kind": "rule",
+      "statement": "应税雾化液的VPD税率为每10毫升2.20英镑。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "duty",
+        "inventory"
+      ],
+      "family": "税收",
+      "date": "2026-10-01",
+      "actor": "获HM Revenue and Customs（HMRC）批准的制造商、进口商及仓库经营者",
+      "action": "按体积计缴",
+      "conditions": "2026年10月1日起在英国制造或进口至英国的雾化液，无论是否含尼古丁",
+      "exceptions": "处于 duty suspension（缓税储存）者除外，如存于获准的海关或消费税仓库。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核",
+      "value": 2.2,
+      "unit": "GBP/10 ml"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-8",
+      "source_id": "VPDNEWS",
+      "locator": "L126",
+      "quote": "HMRC has also launched the Vaping Duty Stamps Scheme. Once fully rolled out, vaping duty stamps will provide digital traceability throughout the supply chain, enhancing consumer protection, and helping the high street by strengthening the fight against illicit trade. This will also support the government’s commitment to back legitimate businesses, crack down on rogue operators and create fairer, safer high streets.",
+      "pinpoint": "新闻正文，L126",
+      "kind": "observation",
+      "statement": "HMRC预计，VDS全面推行后，税票将支持全供应链数字追溯。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "packaging",
+        "technical",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "features",
+        "outlook"
+      ],
+      "family": "包装",
+      "date": "2026-10-01",
+      "method": "主管部门新闻稿的表述，不是独立效果评估。"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-10",
+      "source_id": "VPDNEWS",
+      "locator": "L128",
+      "quote": "To support businesses, HMRC has introduced a six-month grace period meaning wholesalers and retailers can sell any existing eligible unstamped, non-duty liable, stock until 31 March 2027.",
+      "pinpoint": "新闻正文，L128",
+      "kind": "rule",
+      "statement": "六个月宽限期内，批发商和零售商可销售符合条件、未贴票且无纳税义务的既有库存，直至2027年3月31日。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "retail",
+        "tax",
+        "packaging"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "duty",
+        "features",
+        "inventory"
+      ],
+      "family": "流通",
+      "date": "2026-10-01",
+      "actor": "批发商和零售商",
+      "action": "可销售存货",
+      "conditions": "仅限符合条件的既有未贴票且无纳税义务库存，至2027-03-31",
+      "exceptions": "本稿未列其他例外；未核法条。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-11",
+      "source_id": "VPDNEWS",
+      "locator": "L130",
+      "quote": "But from 1 April 2027, all vaping products sold in the UK must carry a valid vaping duty stamp and consumers should only buy duty-stamped vaping products. Anyone who suspects a vaping product may be illicit can report it to HMRC .",
+      "pinpoint": "新闻正文，L130",
+      "kind": "rule",
+      "statement": "从2027年4月1日起，在英国销售的所有雾化产品均须带有效税票。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "packaging",
+        "retail",
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "features",
+        "execution",
+        "duty",
+        "inventory"
+      ],
+      "family": "包装",
+      "date": "2027-04-01",
+      "actor": "在英国销售雾化产品者",
+      "action": "确保产品带有效税票",
+      "conditions": "在英国销售，自2027-04-01起",
+      "exceptions": "本稿未列其他例外；未核法条。",
+      "legal_status": "新闻稿列明的未来要求，截点尚未到实施日"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-14",
+      "source_id": "VPDNEWS",
+      "locator": "L132",
+      "quote": "Tobacco duty rates have increased today to maintain the financial incentive for current tobacco smokers to switch to vaping. This is a one-off (pro-rata) increase of £2.20 per 100 cigarettes or per 50 grams of tobacco, in addition to the standard tobacco duty escalator.",
+      "pinpoint": "新闻正文，L132",
+      "kind": "observation",
+      "statement": "政府称提高烟草税旨在保留促使现有吸烟者改用雾化产品的经济激励。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "duty",
+        "industry-baseline"
+      ],
+      "family": "税收",
+      "date": "2026-10-01",
+      "method": "主管部门新闻稿的表述，不是独立效果评估。"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-15",
+      "source_id": "VPDNEWS",
+      "locator": "L195",
+      "quote": "Tobacco duty will be uprated on 1 October 2026 in line with the tobacco duty escalator (RPI+2 percentage points) plus an additional one-off increase of £2.20 per 100 cigarettes / 50g of other tobacco products.",
+      "pinpoint": "Further Information，L195",
+      "kind": "rule",
+      "statement": "2026年10月1日烟草税按常规递增机制上调，递增幅度为RPI加2个百分点。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "duty",
+        "inventory"
+      ],
+      "family": "税收",
+      "date": "2026-10-01",
+      "actor": "烟草税纳税主体（稿件未细分）",
+      "action": "适用递增后的税率",
+      "conditions": "烟草税此次调整",
+      "exceptions": "本稿未列其他例外；未核法条。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-18",
+      "source_id": "VPDNEWS",
+      "locator": "L136",
+      "quote": "Our new measures will help get illicit vapes off high streets across the country. We’re backing all those retailers who play by the rules by making it easier for law enforcement agencies to take action against those who don’t.",
+      "pinpoint": "新闻正文，L136",
+      "kind": "observation",
+      "statement": "财政部的James Murray称，新措施意在让执法机构更容易处理不守规则的零售商。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution"
+      ],
+      "family": "执法",
+      "date": "2026-10-01",
+      "method": "主管部门新闻稿的表述，不是独立效果评估。"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-19",
+      "source_id": "VPDNEWS",
+      "locator": "L140",
+      "quote": "Our public heath advice is clear: while vaping is less harmful than smoking and can help adult smokers to quit, children and non-smokers should never vape.",
+      "pinpoint": "新闻正文，L140",
+      "kind": "observation",
+      "statement": "卫生国务部长Karin Smyth重申，公共卫生建议是儿童和不吸烟者不应使用雾化产品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "dossiers",
+        "features"
+      ],
+      "family": "公共卫生",
+      "date": "2026-10-01",
+      "method": "主管部门新闻稿的表述，不是独立效果评估。"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-21",
+      "source_id": "VPDNEWS",
+      "locator": "L144-L148",
+      "quote": "Further changes to vaping and tobacco-related products that come into effect today are:\n\n vaping duty stamps will start to appear on retail packaging\n\n new personal allowance rules for travellers bringing vaping products into the UK",
+      "pinpoint": "新闻正文，L144",
+      "kind": "event",
+      "statement": "旅客携雾化产品入境的新个人额度规则自新闻稿所称“今日”（2026年10月1日；另见L164）起实施。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "duty",
+        "timeline"
+      ],
+      "family": "旅客入境",
+      "date": "2026-10-01",
+      "event_type": "入境额度实施",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-22",
+      "source_id": "VPDNEWS",
+      "locator": "L156",
+      "quote": "Vaping products manufactured in, or imported into, the UK from 1 October 2026 will need to have a duty stamp on the retail packaging. Transitional stamps without digital elements can be affixed to products until 31 December 2026.",
+      "pinpoint": "Background — Information for manufacturers, warehousekeepers and importers，L156",
+      "kind": "rule",
+      "statement": "2026年10月1日起在英国制造或进口至英国的雾化产品，零售包装须带税票。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "packaging",
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "features",
+        "duty",
+        "inventory"
+      ],
+      "family": "包装",
+      "date": "2026-10-01",
+      "actor": "制造商或进口商",
+      "action": "确保零售包装带税票",
+      "conditions": "自2026-10-01在英国制造或进口",
+      "exceptions": "至2026-12-31可贴无数字元素的过渡税票。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-24",
+      "source_id": "VPDNEWS",
+      "locator": "L158",
+      "quote": "Vaping duty stamps that incorporate digital functionality will become mandatory for new products manufactured in, or imported into, the UK from 1 January 2027.",
+      "pinpoint": "Background — Information for manufacturers, warehousekeepers and importers，L158",
+      "kind": "rule",
+      "statement": "自2027年1月1日起，在英国新制造或新进口的产品须使用具备数字功能的税票。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "packaging",
+        "technical",
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "features",
+        "duty",
+        "inventory"
+      ],
+      "family": "包装",
+      "date": "2027-01-01",
+      "actor": "制造商或进口商",
+      "action": "使用具数字功能的税票",
+      "conditions": "自2027-01-01在英国制造或进口的新产品",
+      "exceptions": "本稿未列其他例外；未核法条。",
+      "legal_status": "新闻稿列明的未来要求，截点尚未到实施日"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-25",
+      "source_id": "VPDNEWS",
+      "locator": "L160",
+      "quote": "Approved manufacturers, importers and warehousekeepers will need to report the movement of vaping products through the supply chain. In due course, retailers and customers will be able to scan digital stamps on vaping products to check their authenticity.",
+      "pinpoint": "Background — Information for manufacturers, warehousekeepers and importers，L160",
+      "kind": "rule",
+      "statement": "获批准的制造商、进口商及仓库经营者须报告雾化产品在供应链中的流动。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "enforcement",
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "duty",
+        "inventory"
+      ],
+      "family": "执法",
+      "date": null,
+      "actor": "获HM Revenue and Customs（HMRC）批准的制造商、进口商及仓库经营者",
+      "action": "报告产品流动",
+      "conditions": "产品在供应链中流动；报告程序未载",
+      "exceptions": "本稿未列其他例外；未核法条。",
+      "legal_status": "新闻稿称将须报告，未单列首次申报日"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-27",
+      "source_id": "VPDNEWS",
+      "locator": "L162",
+      "quote": "Manufacturers, warehousekeepers and importers must have the approvals and processes in place to meet their obligations. Businesses liable for the new excise duty must account for and pay it when products reach the relevant duty point.",
+      "pinpoint": "Background — Information for manufacturers, warehousekeepers and importers，L162",
+      "kind": "rule",
+      "statement": "制造商、仓库经营者和进口商须取得履行义务所需的批准。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "access",
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "duty"
+      ],
+      "family": "准入",
+      "date": "2026-10-01",
+      "actor": "制造商、进口商及仓库经营者",
+      "action": "取得所需批准",
+      "conditions": "履行本稿所述税务义务",
+      "exceptions": "本稿未列其他例外；未核法条。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-31",
+      "source_id": "VPDNEWS",
+      "locator": "L166",
+      "quote": "Travellers arriving in Great Britain can bring up to 50ml of vaping liquid for personal use without paying duty and tax. Amounts above this must be declared and duty paid on the full quantity.",
+      "pinpoint": "New travellers’ allowances from 1 October 2026，L166",
+      "kind": "rule",
+      "statement": "抵达大不列颠的旅客为自用可免税携入不超过50毫升的雾化液。",
+      "jurisdiction": "英国·大不列颠（Great Britain）",
+      "product": "雾化产品",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "duty",
+        "inventory"
+      ],
+      "family": "旅客入境",
+      "date": "2026-10-01",
+      "actor": "抵达大不列颠的旅客",
+      "action": "可免税携入",
+      "conditions": "自用且不超过50毫升",
+      "exceptions": "本稿未列其他例外；未核法条。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核",
+      "value": 50,
+      "unit": "ml"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-34",
+      "source_id": "VPDNEWS",
+      "locator": "L168",
+      "quote": "Travellers arriving in Northern Ireland from a non-EU country: Vaping products count towards the existing £390 duty-free allowance for ‘other goods’. Those travelling by private plane or private boat have an allowance of £270.",
+      "pinpoint": "New travellers’ allowances from 1 October 2026，L168",
+      "kind": "rule",
+      "statement": "从非欧盟国家抵达北爱尔兰时，雾化产品计入“其他货物”合计390英镑的既有免税额度。",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "雾化产品",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "duty",
+        "inventory"
+      ],
+      "family": "旅客入境",
+      "date": "2026-10-01",
+      "actor": "从非欧盟国家入境的旅客",
+      "action": "计入其他货物额度",
+      "conditions": "抵达北爱尔兰",
+      "exceptions": "乘私人飞机或私人船只者适用270英镑额度。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核",
+      "value": 390,
+      "unit": "GBP"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-36",
+      "source_id": "VPDNEWS",
+      "locator": "L170",
+      "quote": "Travellers arriving in Northern Ireland from an EU country: Vaping products must be for personal use. Additional checks may apply to anyone bringing in more than 200ml of vaping liquid from the EU.",
+      "pinpoint": "New travellers’ allowances from 1 October 2026，L170",
+      "kind": "rule",
+      "statement": "从欧盟国家抵达北爱尔兰的旅客，按旅客规则携带的雾化产品须为自用。",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "雾化产品",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "duty",
+        "inventory"
+      ],
+      "family": "旅客入境",
+      "date": "2026-10-01",
+      "actor": "从欧盟国家入境的旅客",
+      "action": "限于自用",
+      "conditions": "抵达北爱尔兰",
+      "exceptions": "本稿未列其他例外；未核法条。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-38",
+      "source_id": "VPDNEWS",
+      "locator": "L172",
+      "quote": "Personal allowances cannot be combined and any vaping products imported for business or commercial purposes must be declared.",
+      "pinpoint": "New travellers’ allowances from 1 October 2026，L172",
+      "kind": "rule",
+      "statement": "雾化产品旅客个人额度不能合并。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "duty",
+        "inventory"
+      ],
+      "family": "旅客入境",
+      "date": "2026-10-01",
+      "actor": "入境旅客",
+      "action": "不得合并个人额度",
+      "conditions": "按旅客个人额度入境",
+      "exceptions": "本稿未列其他例外；未核法条。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-40",
+      "source_id": "VPDNEWS",
+      "locator": "L178",
+      "quote": "Introducing a new excise duty on vaping products was announced at Spring Budget 2024, consulted on and then confirmed at Autumn Budget 2024, along with the duty rates.",
+      "pinpoint": "Further Information，L178",
+      "kind": "event",
+      "statement": "2024年春季预算（Spring Budget 2024）宣布拟开征雾化产品消费税。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "duty",
+        "timeline"
+      ],
+      "family": "税收",
+      "date": "Spring Budget 2024",
+      "event_type": "宣布拟开征",
+      "legal_status": "当时为政策宣布"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-43",
+      "source_id": "VPDNEWS",
+      "locator": "L180",
+      "quote": "A separate consultation closed in December 2024 and gathered views on proposals for a VDS Scheme. Respondents supported introducing a vaping duty stamp. The VDS Scheme was confirmed by the government in May 2025.",
+      "pinpoint": "Further Information，L180",
+      "kind": "event",
+      "statement": "关于VDS方案的单独咨询于2024年12月结束。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "feedback",
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "outlook",
+        "duty",
+        "timeline"
+      ],
+      "family": "咨询",
+      "date": "2024-12",
+      "event_type": "咨询结束",
+      "legal_status": "咨询已结束"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-46",
+      "source_id": "VPDNEWS",
+      "locator": "L188",
+      "quote": "Vaping duty stamps are yellow or red, tamper-evident, rectangular stamps on the product packaging.",
+      "pinpoint": "Further Information，L188",
+      "kind": "observation",
+      "statement": "新闻稿描述雾化税票为贴在产品包装上的黄色或红色、防拆显痕的矩形票。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "features"
+      ],
+      "family": "包装",
+      "date": "2026-10-01",
+      "method": "主管部门新闻稿的表述，不是独立效果评估。"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-47",
+      "source_id": "VPDNEWS",
+      "locator": "L190",
+      "quote": "Office for Budget Responsibility forecasts show that VPD is expected to raise more than £550 million a year by 2030-31.",
+      "pinpoint": "Further Information，L190",
+      "kind": "stat",
+      "statement": "预算责任办公室（Office for Budget Responsibility）预计，到2030–31年度，VPD年收入将超过5.5亿英镑。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "tax",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "duty",
+        "outlook"
+      ],
+      "family": "税收",
+      "date": "2026-10-01",
+      "period": "by 2030-31",
+      "population": "英国VPD年度财政收入预测",
+      "denominator": "每年（年度总额；非人均或样本比例）",
+      "value": 550000000,
+      "unit": "GBP/年（严格大于该值）",
+      "method": "新闻稿转述OBR预测；£550 million换算为550000000英镑，为下界，不是实收额；模型未载。"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-48",
+      "source_id": "VPDNEWS",
+      "locator": "L192",
+      "quote": "Businesses manufacturing vaping products in the UK must have the necessary HMRC approval by 1 October 2026. Manufacturing without approval is unlawful and may result in civil penalties, seizure of goods and equipment, or criminal prosecution.",
+      "pinpoint": "Further Information，L192",
+      "kind": "rule",
+      "statement": "在英国制造雾化产品的企业最迟须于2026年10月1日取得所需的HMRC批准。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "dossiers",
+        "inventory",
+        "execution"
+      ],
+      "family": "准入",
+      "date": "2026-10-01",
+      "actor": "在英国制造雾化产品的企业",
+      "action": "取得必要的HMRC批准",
+      "conditions": "在英国制造；期限为2026-10-01",
+      "exceptions": "本稿未列其他例外；未核法条。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-51",
+      "source_id": "VPDNEWS",
+      "locator": "L193",
+      "quote": "VAT continues to apply to vaping products.",
+      "pinpoint": "Further Information，L193",
+      "kind": "rule",
+      "statement": "雾化产品继续适用增值税（VAT），新闻稿未给出VAT税率。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "duty",
+        "inventory"
+      ],
+      "family": "税收",
+      "date": "2026-10-01",
+      "actor": "VAT纳税主体（稿件未细分）",
+      "action": "继续适用VAT",
+      "conditions": "涉及雾化产品；具体计税条件未载",
+      "exceptions": "本稿未列其他例外；未核法条。",
+      "legal_status": "新闻稿报告已实施；截点未独立复核"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-52",
+      "source_id": "VPDNEWS",
+      "locator": "L197",
+      "quote": "The Department of Health and Social Care ( DHSC ) is currently consulting on reducing the appeal of vapes to children and young people with measures including plain packaging, limiting flavour descriptors and removing them from display in shops. The consultation closes on 2 October 2026.",
+      "pinpoint": "Further Information，L197",
+      "kind": "observation",
+      "statement": "截至发稿，卫生和社会保障部（DHSC）就降低雾化产品对儿童和年轻人吸引力的措施进行咨询，选项包括素面包装（plain packaging）。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "topics": [
+        "feedback",
+        "age",
+        "packaging"
+      ],
+      "chapters": [
+        "dossiers",
+        "outlook",
+        "features"
+      ],
+      "family": "咨询",
+      "date": "2026-10-01",
+      "method": "新闻稿所列咨询议题，不是已经通过的义务。"
+    },
+    {
+      "fact_id": "F7b852d30bcca-1-56",
+      "source_id": "VPDNEWS",
+      "locator": "L199",
+      "quote": "Alongside strengthening the law, the government is investing £30 million of new funding each year until 2028-29 for Trading Standards, Border Force and HMRC to tackle illicit and underage sales of tobacco and vapes.",
+      "pinpoint": "Further Information，L199",
+      "kind": "stat",
+      "statement": "政府称，每年投入3000万英镑新增资金，直至2028–29年度，供Trading Standards、Border Force及HMRC打击烟草和雾化产品非法销售及向未达年龄者销售。",
+      "jurisdiction": "UK",
+      "product": "烟草和雾化产品",
+      "topics": [
+        "enforcement",
+        "age",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution",
+        "features",
+        "outlook"
+      ],
+      "family": "执法",
+      "date": "2026-10-01",
+      "period": "每年，直至2028-29；起始年度未明示",
+      "population": "三类执法机构合计的年度新增资金",
+      "denominator": "每年（年度总额；非人均或样本比例）",
+      "value": 30000000,
+      "unit": "GBP/年",
+      "method": "新闻稿列示资金安排，£30 million换算为30000000英镑；未给出分机构拨款或实际支出。"
+    }
+  ]
+}

@@ -1,0 +1,2175 @@
+{
+  "Facts": [
+    {
+      "fact_id": "TR8_001",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1512-L1515",
+      "pinpoint": "Caching 前残段 (a)–(b)",
+      "quote": "and the transmission of information in a communication network include the automatic, \nintermediate and transient storage of the information transmitted if— \n(a)  the storage is solely for the purpose of carrying out the transmission in the network; and \n(b)  the information is not stored for longer than is reasonably necessary for the transmission.",
+      "statement": "可见的网络传输范围包括对所传信息自动、中间且短暂的存储，限于专为完成网络传输且存储不超过传输合理所需时间；句首缺失。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）广告相关网络信息（前文未给）",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "transmission of information in a communication network（残句）"
+    },
+    {
+      "fact_id": "TR8_002",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1517-L1533",
+      "pinpoint": "Caching 2(1)",
+      "quote": "2. —(1) A service provider does not contravene regulation 43 only by storing information \nprovided by a recipient of the service for transmission in a communication network if the first and \nsecond conditions are met. \n(2)  The first condition is that the storage of the information— \n(a)  is automatic, intermediate and temporary; and \n(b)  is solely for the purpose of making more efficient the onward transmission of the \ninformation to other recipients of the service at their request. \n(3)  The second condition is that the service provider— \n(a)  does not modify the information; \n(b)  complies with any conditions attached to having access to the information; and \n(c)  in a case to which sub-paragraph (4) applies, promptly removes the information or \ndisables access to it. \n(4)  This sub-paragraph applies if the service provider obtains actual knowledge that— \n(a)  the information at the initial source of the transmission has been removed from the \nnetwork or access to it has been disabled; or \n(b)  a court or administrative authority has required the removal from the network of, or the \ndisablement of access to, the information.",
+      "statement": "两组条件均满足时，服务提供者不因单纯缓存服务接受者为网络传输提供的信息而违反第43条。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）广告相关信息（regulation 43）",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "服务提供者（service provider）",
+      "action": "两组条件均满足时，服务提供者不因单纯缓存服务接受者为网络传输提供的信息而违反第43条。",
+      "conditions": "服务接受者提供信息供通信网络传输；存储自动、居中且临时，唯一目的是提高应其他服务接受者请求向其继续传输的效率；提供者不修改信息、遵守全部访问条件，并在实际知悉源端信息已从网络移除或被禁访，或法院或行政机关已要求移除或禁访时，迅速移除信息或禁止访问。",
+      "exceptions": "仅限单纯存储；不推及其他行为。",
+      "legal_status": "所给法规文本，截点效力未核"
+    },
+    {
+      "fact_id": "TR8_003",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1517-L1533",
+      "pinpoint": "Caching 2(2)(a)–(b)",
+      "quote": "2. —(1) A service provider does not contravene regulation 43 only by storing information \nprovided by a recipient of the service for transmission in a communication network if the first and \nsecond conditions are met. \n(2)  The first condition is that the storage of the information— \n(a)  is automatic, intermediate and temporary; and \n(b)  is solely for the purpose of making more efficient the onward transmission of the \ninformation to other recipients of the service at their request. \n(3)  The second condition is that the service provider— \n(a)  does not modify the information; \n(b)  complies with any conditions attached to having access to the information; and \n(c)  in a case to which sub-paragraph (4) applies, promptly removes the information or \ndisables access to it. \n(4)  This sub-paragraph applies if the service provider obtains actual knowledge that— \n(a)  the information at the initial source of the transmission has been removed from the \nnetwork or access to it has been disabled; or \n(b)  a court or administrative authority has required the removal from the network of, or the \ndisablement of access to, the information.",
+      "statement": "第43条缓存例外的第一组条件要求自动、中间且临时存储，且唯一目的是提高按其他服务接受者请求继续向其传输的效率。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）广告相关信息（regulation 43）",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "服务提供者（service provider）",
+      "action": "第43条缓存例外的第一组条件要求自动、中间且临时存储，且唯一目的是提高按其他服务接受者请求继续向其传输的效率。",
+      "conditions": "服务接受者提供信息供通信网络传输；存储自动、居中且临时，唯一目的是提高应其他服务接受者请求向其继续传输的效率；提供者不修改信息、遵守全部访问条件，并在实际知悉源端信息已从网络移除或被禁访，或法院或行政机关已要求移除或禁访时，迅速移除信息或禁止访问。",
+      "exceptions": "仅限单纯存储；不推及其他行为。",
+      "legal_status": "所给法规文本，截点效力未核"
+    },
+    {
+      "fact_id": "TR8_004",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1517-L1533",
+      "pinpoint": "Caching 2(3)(a)",
+      "quote": "2. —(1) A service provider does not contravene regulation 43 only by storing information \nprovided by a recipient of the service for transmission in a communication network if the first and \nsecond conditions are met. \n(2)  The first condition is that the storage of the information— \n(a)  is automatic, intermediate and temporary; and \n(b)  is solely for the purpose of making more efficient the onward transmission of the \ninformation to other recipients of the service at their request. \n(3)  The second condition is that the service provider— \n(a)  does not modify the information; \n(b)  complies with any conditions attached to having access to the information; and \n(c)  in a case to which sub-paragraph (4) applies, promptly removes the information or \ndisables access to it. \n(4)  This sub-paragraph applies if the service provider obtains actual knowledge that— \n(a)  the information at the initial source of the transmission has been removed from the \nnetwork or access to it has been disabled; or \n(b)  a court or administrative authority has required the removal from the network of, or the \ndisablement of access to, the information.",
+      "statement": "适用缓存例外要求服务提供者不修改信息。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）广告相关信息（regulation 43）",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "服务提供者（service provider）",
+      "action": "适用缓存例外要求服务提供者不修改信息。",
+      "conditions": "服务接受者提供信息供通信网络传输；存储自动、居中且临时，唯一目的是提高应其他服务接受者请求向其继续传输的效率；提供者不修改信息、遵守全部访问条件，并在实际知悉源端信息已从网络移除或被禁访，或法院或行政机关已要求移除或禁访时，迅速移除信息或禁止访问。",
+      "exceptions": "仅限单纯存储；不推及其他行为。",
+      "legal_status": "所给法规文本，截点效力未核"
+    },
+    {
+      "fact_id": "TR8_005",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1517-L1533",
+      "pinpoint": "Caching 2(3)(b)",
+      "quote": "2. —(1) A service provider does not contravene regulation 43 only by storing information \nprovided by a recipient of the service for transmission in a communication network if the first and \nsecond conditions are met. \n(2)  The first condition is that the storage of the information— \n(a)  is automatic, intermediate and temporary; and \n(b)  is solely for the purpose of making more efficient the onward transmission of the \ninformation to other recipients of the service at their request. \n(3)  The second condition is that the service provider— \n(a)  does not modify the information; \n(b)  complies with any conditions attached to having access to the information; and \n(c)  in a case to which sub-paragraph (4) applies, promptly removes the information or \ndisables access to it. \n(4)  This sub-paragraph applies if the service provider obtains actual knowledge that— \n(a)  the information at the initial source of the transmission has been removed from the \nnetwork or access to it has been disabled; or \n(b)  a court or administrative authority has required the removal from the network of, or the \ndisablement of access to, the information.",
+      "statement": "适用缓存例外要求服务提供者遵守访问信息所附的全部条件。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）广告相关信息（regulation 43）",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "服务提供者（service provider）",
+      "action": "适用缓存例外要求服务提供者遵守访问信息所附的全部条件。",
+      "conditions": "服务接受者提供信息供通信网络传输；存储自动、居中且临时，唯一目的是提高应其他服务接受者请求向其继续传输的效率；提供者不修改信息、遵守全部访问条件，并在实际知悉源端信息已从网络移除或被禁访，或法院或行政机关已要求移除或禁访时，迅速移除信息或禁止访问。",
+      "exceptions": "仅限单纯存储；不推及其他行为。",
+      "legal_status": "所给法规文本，截点效力未核"
+    },
+    {
+      "fact_id": "TR8_006",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1517-L1533",
+      "pinpoint": "Caching 2(3)(c)、(4)(a)–(b)",
+      "quote": "2. —(1) A service provider does not contravene regulation 43 only by storing information \nprovided by a recipient of the service for transmission in a communication network if the first and \nsecond conditions are met. \n(2)  The first condition is that the storage of the information— \n(a)  is automatic, intermediate and temporary; and \n(b)  is solely for the purpose of making more efficient the onward transmission of the \ninformation to other recipients of the service at their request. \n(3)  The second condition is that the service provider— \n(a)  does not modify the information; \n(b)  complies with any conditions attached to having access to the information; and \n(c)  in a case to which sub-paragraph (4) applies, promptly removes the information or \ndisables access to it. \n(4)  This sub-paragraph applies if the service provider obtains actual knowledge that— \n(a)  the information at the initial source of the transmission has been removed from the \nnetwork or access to it has been disabled; or \n(b)  a court or administrative authority has required the removal from the network of, or the \ndisablement of access to, the information.",
+      "statement": "适用缓存例外时，提供者一旦实际知悉源端信息已从网络移除或被禁止访问，或法院或行政机关已要求移除或禁访，须迅速移除信息或禁止访问。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）广告相关信息（regulation 43）",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "服务提供者（service provider）",
+      "action": "适用缓存例外时，提供者一旦实际知悉源端信息已从网络移除或被禁止访问，或法院或行政机关已要求移除或禁访，须迅速移除信息或禁止访问。",
+      "conditions": "服务接受者提供信息供通信网络传输；存储自动、居中且临时，唯一目的是提高应其他服务接受者请求向其继续传输的效率；提供者不修改信息、遵守全部访问条件，并在实际知悉源端信息已从网络移除或被禁访，或法院或行政机关已要求移除或禁访时，迅速移除信息或禁止访问。",
+      "exceptions": "仅限单纯存储；不推及其他行为。",
+      "legal_status": "所给法规文本，截点效力未核"
+    },
+    {
+      "fact_id": "TR8_007",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1535-L1542",
+      "pinpoint": "Hosting 3(1)(a)",
+      "quote": "3. —(1) A service provider does not contravene regulation 43 only by storing information \nprovided by a recipient of the service, if— \n(a)  when the information was provided, the service provider had no actual knowledge that it \nwas, or contained, an electronic cigarette advertisement; and  \n(b)  where the service provider subsequently obtained such actual knowledge, the service \nprovider promptly removed the information or disabled access to it. \n(2)  Sub-paragraph (1) does not apply if the recipient of the service is acting under the authority \nor control of the service provider.",
+      "statement": "寄存信息时，若提供者在收到信息时并不实际知悉信息本身是或含电子烟广告，且满足后续处置等条件，则不因单纯存储而违反第43条。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）广告",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "服务提供者（service provider）",
+      "action": "寄存信息时，若提供者在收到信息时并不实际知悉信息本身是或含电子烟广告，且满足后续处置等条件，则不因单纯存储而违反第43条。",
+      "conditions": "存储服务接受者提供的信息；提供时不实际知悉其为或含电子烟广告，后实际知悉则迅速移除或禁止访问。",
+      "exceptions": "服务接受者在提供者授权或控制下行事时不适用。",
+      "legal_status": "所给法规文本，截点效力未核"
+    },
+    {
+      "fact_id": "TR8_008",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1535-L1542",
+      "pinpoint": "Hosting 3(1)(b)",
+      "quote": "3. —(1) A service provider does not contravene regulation 43 only by storing information \nprovided by a recipient of the service, if— \n(a)  when the information was provided, the service provider had no actual knowledge that it \nwas, or contained, an electronic cigarette advertisement; and  \n(b)  where the service provider subsequently obtained such actual knowledge, the service \nprovider promptly removed the information or disabled access to it. \n(2)  Sub-paragraph (1) does not apply if the recipient of the service is acting under the authority \nor control of the service provider.",
+      "statement": "提供者后来实际知悉寄存信息是或含电子烟广告时，须迅速移除信息或禁止访问才能适用寄存例外。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）广告",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "服务提供者（service provider）",
+      "action": "提供者后来实际知悉寄存信息是或含电子烟广告时，须迅速移除信息或禁止访问才能适用寄存例外。",
+      "conditions": "存储服务接受者提供的信息；提供时不实际知悉其为或含电子烟广告，后实际知悉则迅速移除或禁止访问。",
+      "exceptions": "服务接受者在提供者授权或控制下行事时不适用。",
+      "legal_status": "所给法规文本，截点效力未核"
+    },
+    {
+      "fact_id": "TR8_009",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1535-L1542",
+      "pinpoint": "Hosting 3(2)",
+      "quote": "3. —(1) A service provider does not contravene regulation 43 only by storing information \nprovided by a recipient of the service, if— \n(a)  when the information was provided, the service provider had no actual knowledge that it \nwas, or contained, an electronic cigarette advertisement; and  \n(b)  where the service provider subsequently obtained such actual knowledge, the service \nprovider promptly removed the information or disabled access to it. \n(2)  Sub-paragraph (1) does not apply if the recipient of the service is acting under the authority \nor control of the service provider.",
+      "statement": "服务接受者在提供者授权或控制下行事时，提供者不能援引第3段第(1)款的寄存例外。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）广告",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "服务提供者（service provider）",
+      "action": "服务接受者在提供者授权或控制下行事时，提供者不能援引第3段第(1)款的寄存例外。",
+      "conditions": "存储服务接受者提供的信息；提供时不实际知悉其为或含电子烟广告，后实际知悉则迅速移除或禁止访问。",
+      "exceptions": "服务接受者在提供者授权或控制下行事时不适用。",
+      "legal_status": "所给法规文本，截点效力未核"
+    },
+    {
+      "fact_id": "TR8_010",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1546-L1547",
+      "pinpoint": "EXPLANATORY NOTE · 标题下声明",
+      "quote": "EXPLANATORY NOTE \n(This note is not part of the Regulations)",
+      "statement": "EXPLANATORY NOTE 明示其不属于本条例。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_011",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1548-L1553",
+      "pinpoint": "EXPLANATORY NOTE · 首段 · Directive 2014/40/EU",
+      "quote": "These Regulations implement Directive 2014/40/EU of the European Parliament and the Council \non the approximation of the laws, regulations and administrative provisions of the Member States \nconcerning the manufacture, presentation and sale of tobacco and related products (“the Tobacco \nProducts Directive”), other than articles 6, 13 to 16, one element of article 9.3, and certain aspects \nof article 20.5. Articles 13, 14 and the element of article 9.3 are implemented by S.I 2015/829; \ncertain aspects of article 20.5 are implemented by statutory code.",
+      "statement": "说明称，本条例实施 Directive 2014/40/EU（Tobacco Products Directive），但不包括第6、13至16条、第9.3条的一个要素及第20.5条的某些方面。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "classification",
+        "packaging",
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_012",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1548-L1553",
+      "pinpoint": "EXPLANATORY NOTE · 首段 · Directive 2014/40/EU",
+      "quote": "These Regulations implement Directive 2014/40/EU of the European Parliament and the Council \non the approximation of the laws, regulations and administrative provisions of the Member States \nconcerning the manufacture, presentation and sale of tobacco and related products (“the Tobacco \nProducts Directive”), other than articles 6, 13 to 16, one element of article 9.3, and certain aspects \nof article 20.5. Articles 13, 14 and the element of article 9.3 are implemented by S.I 2015/829; \ncertain aspects of article 20.5 are implemented by statutory code.",
+      "statement": "说明称，Directive 2014/40/EU 第13、14条及第9.3条的该要素由 S.I 2015/829 实施。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "classification",
+        "packaging",
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_013",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1548-L1553",
+      "pinpoint": "EXPLANATORY NOTE · 首段 · Directive 2014/40/EU",
+      "quote": "These Regulations implement Directive 2014/40/EU of the European Parliament and the Council \non the approximation of the laws, regulations and administrative provisions of the Member States \nconcerning the manufacture, presentation and sale of tobacco and related products (“the Tobacco \nProducts Directive”), other than articles 6, 13 to 16, one element of article 9.3, and certain aspects \nof article 20.5. Articles 13, 14 and the element of article 9.3 are implemented by S.I 2015/829; \ncertain aspects of article 20.5 are implemented by statutory code.",
+      "statement": "说明称，Directive 2014/40/EU 第20.5条的某些方面由法定守则（statutory code）实施，未指明具体守则。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "classification",
+        "packaging",
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_014",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1555-L1557",
+      "pinpoint": "EXPLANATORY NOTE · These Regulations also implement · 2014/109/EU",
+      "quote": "• Commission Delegated Directive 2014/109/EU of 10 October 2014 amending Annex II to \nDirective 2014/40/EU of the European Parliament and of the Council by establishing the \nlibrary of picture warnings to be used on tobacco products;",
+      "statement": "说明称，本条例亦实施 Commission Delegated Directive 2014/109/EU，该文书修改 Directive 2014/40/EU 附件II，建立烟草制品图片警示库。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "referenced_instrument_date": "2014-10-10",
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_015",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1558-L1560",
+      "pinpoint": "EXPLANATORY NOTE · These Regulations also implement · (EU) 2015/1735",
+      "quote": "• Commission Implementing Decision (EU) 2015/1735 of 24 September 2015 on the \nprecise position of the general warning and the information message on roll-your-own \ntobacco marketed in pouches;",
+      "statement": "说明称，本条例亦实施 Commission Implementing Decision (EU) 2015/1735，该文书规定一般警告和信息提示的具体位置。",
+      "jurisdiction": "UK",
+      "product": "袋装手卷烟草（roll-your-own tobacco marketed in pouches）",
+      "family": "presentation",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "referenced_instrument_date": "2015-09-24",
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_016",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1561-L1563",
+      "pinpoint": "EXPLANATORY NOTE · These Regulations also implement · (EU) 2015/1842",
+      "quote": "• Commission Implementing Decision (EU) 2015/1842 of 9 October 2015 on the technical \nspecifications for the layout, design and shape of the combined health warnings for \ntobacco products for smoking;",
+      "statement": "说明称，本条例亦实施 Commission Implementing Decision (EU) 2015/1842，该文书规定组合健康警示布局、设计和形状的技术规格。",
+      "jurisdiction": "UK",
+      "product": "吸用烟草制品（tobacco products for smoking）",
+      "family": "presentation",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "referenced_instrument_date": "2015-10-09",
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_017",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1564-L1565",
+      "pinpoint": "EXPLANATORY NOTE · These Regulations also implement · (EU) 2015/2183",
+      "quote": "• Commission Implementing Decision (EU) 2015/2183 of 24 November 2015 establishing \na common format for the notification of electronic cigarettes and refill containers;",
+      "statement": "说明称，本条例亦实施 Commission Implementing Decision (EU) 2015/2183，该文书确立电子烟及补充容器通报的统一格式。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）及补充容器（refill containers）",
+      "family": "presentation",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "referenced_instrument_date": "2015-11-24",
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_018",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1566-L1567",
+      "pinpoint": "EXPLANATORY NOTE · These Regulations also implement · (EU) 2015/2186",
+      "quote": "• Commission Implementing Decision (EU) 2015/2186 of 25 November 2015 establishing \na format for the submission and making available of information on tobacco products;",
+      "statement": "说明称，本条例亦实施 Commission Implementing Decision (EU) 2015/2186，该文书确立烟草制品信息提交及提供的格式。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "referenced_instrument_date": "2015-11-25",
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_019",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1568-L1569",
+      "pinpoint": "EXPLANATORY NOTE · These Regulations also implement · (EU) 2016/586",
+      "quote": "• Commission Implementing Decision (EU) 2016/586 of 14 April 2016 on technical \nstandards for the refill mechanism of electronic cigarettes; and",
+      "statement": "说明称，本条例亦实施 Commission Implementing Decision (EU) 2016/586，该文书规定电子烟补充机制的技术标准。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "referenced_instrument_date": "2016-04-14",
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_020",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1570-L1573",
+      "pinpoint": "EXPLANATORY NOTE · These Regulations also implement · 2001/31/EC",
+      "quote": "• Directive 2001/31/EC of the European Parliament and Council of 8 June 2000 on certain \nlegal aspects of information society service, in particular electronic commerce, in the \nInternal Market (“the e-commerce directive”) in relation to electronic cigarette \nadvertising.",
+      "statement": "说明称，本条例亦实施 Directive 2001/31/EC，该文书涉及信息社会服务尤其是内部市场电子商务的部分法律问题；本条例仅就电子烟广告实施该指令。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "referenced_instrument_date": "2000-06-08",
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_021",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1574-L1579",
+      "pinpoint": "EXPLANATORY NOTE · revoke and replace",
+      "quote": "These regulations revoke and replace the Tobacco for Oral Use (Safety) Regulations 1992 (SI \n1992/3134) and the Tobacco Products (Manufacture, Presentation and Sale) (Safety) Regulations \n2002 (SI 2002/3041) as amended by SI 2007/2473, which implemented Directive 2001/37/EC of \nthe European Parliament and of the Council of 5 June 2001 on the approximation of the laws, \nregulations and administrative provisions of the Member States concerning the manufacture, \npresentation and sale of tobacco products, the precursor to the Tobacco Products Directive.",
+      "statement": "说明称，本条例废止并替代 Tobacco for Oral Use (Safety) Regulations 1992 (SI 1992/3134)，本段未列生效日。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_022",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1574-L1579",
+      "pinpoint": "EXPLANATORY NOTE · revoke and replace",
+      "quote": "These regulations revoke and replace the Tobacco for Oral Use (Safety) Regulations 1992 (SI \n1992/3134) and the Tobacco Products (Manufacture, Presentation and Sale) (Safety) Regulations \n2002 (SI 2002/3041) as amended by SI 2007/2473, which implemented Directive 2001/37/EC of \nthe European Parliament and of the Council of 5 June 2001 on the approximation of the laws, \nregulations and administrative provisions of the Member States concerning the manufacture, \npresentation and sale of tobacco products, the precursor to the Tobacco Products Directive.",
+      "statement": "说明称，本条例废止并替代 经 SI 2007/2473 修订的 Tobacco Products (Manufacture, Presentation and Sale) (Safety) Regulations 2002 (SI 2002/3041)，本段未列生效日。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_023",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1574-L1579",
+      "pinpoint": "EXPLANATORY NOTE · precursor",
+      "quote": "These regulations revoke and replace the Tobacco for Oral Use (Safety) Regulations 1992 (SI \n1992/3134) and the Tobacco Products (Manufacture, Presentation and Sale) (Safety) Regulations \n2002 (SI 2002/3041) as amended by SI 2007/2473, which implemented Directive 2001/37/EC of \nthe European Parliament and of the Council of 5 June 2001 on the approximation of the laws, \nregulations and administrative provisions of the Member States concerning the manufacture, \npresentation and sale of tobacco products, the precursor to the Tobacco Products Directive.",
+      "statement": "说明称，Directive 2001/37/EC（2001年6月5日）是 Tobacco Products Directive 的前身。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_024",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1580-L1582",
+      "pinpoint": "EXPLANATORY NOTE · Part 2, reg. 5",
+      "quote": "Part 2 deals with the labelling of tobacco products. Regulation 5 requires tobacco products for \nsmoking to carry a health warning label including a colour photograph on the front and back \nsurfaces and regulations 7 and 8 require a general warning and information message on other",
+      "statement": "说明称，吸用烟草制品正反面须有含彩色照片的健康警示标签。",
+      "jurisdiction": "UK",
+      "product": "吸用烟草制品（tobacco products for smoking）",
+      "family": "presentation",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "吸用烟草制品正反面须有含彩色照片的健康警示标签。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "第9条另有雪茄特别规定，具体范围未载。",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_025",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1582-L1583",
+      "pinpoint": "EXPLANATORY NOTE · Part 2, regs. 7–8",
+      "quote": "surfaces and regulations 7 and 8 require a general warning and information message on other \nsurfaces. Regulation 9 makes special provision for the labelling of large cigars and individually",
+      "statement": "说明称，吸用烟草制品其他表面须有一般警告和信息提示。",
+      "jurisdiction": "UK",
+      "product": "吸用烟草制品（tobacco products for smoking）",
+      "family": "presentation",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "吸用烟草制品其他表面须有一般警告和信息提示。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "第9条另有雪茄特别规定，具体范围未载。",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_026",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1583-L1584",
+      "pinpoint": "EXPLANATORY NOTE · Part 2, reg. 9",
+      "quote": "surfaces. Regulation 9 makes special provision for the labelling of large cigars and individually \nwrapped cigars and regulation 10 for the labelling of smokeless tobacco products. Images of",
+      "statement": "说明称，第9条专门规定大型雪茄及单独包装雪茄的标签。",
+      "jurisdiction": "UK",
+      "product": "大型及单独包装雪茄（large cigars and individually wrapped cigars）",
+      "family": "presentation",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_027",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1584",
+      "pinpoint": "EXPLANATORY NOTE · Part 2, reg. 10",
+      "quote": "wrapped cigars and regulation 10 for the labelling of smokeless tobacco products. Images of",
+      "statement": "说明称，第10条涉及无烟烟草制品标签。",
+      "jurisdiction": "UK",
+      "product": "无烟烟草制品（smokeless tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_028",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1584-L1585",
+      "pinpoint": "EXPLANATORY NOTE · Part 2, reg. 12",
+      "quote": "wrapped cigars and regulation 10 for the labelling of smokeless tobacco products. Images of \ntobacco products targeted at consumers must comply with regulation 12.",
+      "statement": "说明称，面向消费者的烟草制品图像须符合第12条。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "面向消费者的烟草制品图像须符合第12条。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_029",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1586-L1587",
+      "pinpoint": "EXPLANATORY NOTE · Part 3, reg. 13",
+      "quote": "Part 3 deals with emissions and additives. Regulation 13 sets maximum tar, nicotine and carbon \ndioxide levels for cigarettes. Regulation 15 prohibits cigarettes and hand rolling tobacco with a",
+      "statement": "说明称，第13条设定卷烟焦油（tar）上限，说明未列数值。",
+      "jurisdiction": "UK",
+      "product": "卷烟（cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第13条设定卷烟焦油（tar）上限，说明未列数值。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_030",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1586-L1587",
+      "pinpoint": "EXPLANATORY NOTE · Part 3, reg. 13",
+      "quote": "Part 3 deals with emissions and additives. Regulation 13 sets maximum tar, nicotine and carbon \ndioxide levels for cigarettes. Regulation 15 prohibits cigarettes and hand rolling tobacco with a",
+      "statement": "说明称，第13条设定卷烟尼古丁（nicotine）上限，说明未列数值。",
+      "jurisdiction": "UK",
+      "product": "卷烟（cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第13条设定卷烟尼古丁（nicotine）上限，说明未列数值。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_031",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1586-L1587",
+      "pinpoint": "EXPLANATORY NOTE · Part 3, reg. 13",
+      "quote": "Part 3 deals with emissions and additives. Regulation 13 sets maximum tar, nicotine and carbon \ndioxide levels for cigarettes. Regulation 15 prohibits cigarettes and hand rolling tobacco with a",
+      "statement": "说明称，第13条设定卷烟二氧化碳（原文 carbon dioxide，未核正文）上限，说明未列数值。",
+      "jurisdiction": "UK",
+      "product": "卷烟（cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第13条设定卷烟二氧化碳（原文 carbon dioxide，未核正文）上限，说明未列数值。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_032",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1587-L1589",
+      "pinpoint": "EXPLANATORY NOTE · Part 3, regs. 15, 56(3)",
+      "quote": "dioxide levels for cigarettes. Regulation 15 prohibits cigarettes and hand rolling tobacco with a \ncharacterising flavour, although it does not apply to menthol cigarettes until 20th May 2020 (see \nregulation 56(3)). Regulation 16 prohibits the use of certain additives and regulation 17 prohibits",
+      "statement": "说明称，第15条禁止具有特征性风味（characterising flavour）的卷烟及手卷烟草。",
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "family": "presentation",
+      "topics": [
+        "flavour"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第15条禁止具有特征性风味（characterising flavour）的卷烟及手卷烟草。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "薄荷醇卷烟在2020年5月20日前不适用。",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_033",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1587-L1589",
+      "pinpoint": "EXPLANATORY NOTE · Part 3, regs. 15, 56(3)",
+      "quote": "dioxide levels for cigarettes. Regulation 15 prohibits cigarettes and hand rolling tobacco with a \ncharacterising flavour, although it does not apply to menthol cigarettes until 20th May 2020 (see \nregulation 56(3)). Regulation 16 prohibits the use of certain additives and regulation 17 prohibits",
+      "statement": "说明称，第15条特征性风味禁令对薄荷醇卷烟延至2020年5月20日适用。",
+      "jurisdiction": "UK",
+      "product": "薄荷醇卷烟（menthol cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "flavour"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2020-05-20",
+      "event_type": "延后适用",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_034",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1589",
+      "pinpoint": "EXPLANATORY NOTE · Part 3, reg. 16",
+      "quote": "regulation 56(3)). Regulation 16 prohibits the use of certain additives and regulation 17 prohibits",
+      "statement": "说明称，第16条禁止使用某些添加剂，说明未列种类。",
+      "jurisdiction": "UK",
+      "product": "Part 3 所涉产品，具体范围未载",
+      "family": "presentation",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第16条禁止使用某些添加剂，说明未列种类。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_035",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1589-L1590",
+      "pinpoint": "EXPLANATORY NOTE · Part 3, reg. 17",
+      "quote": "regulation 56(3)). Regulation 16 prohibits the use of certain additives and regulation 17 prohibits \ntobacco for oral use.",
+      "statement": "说明称，第17条禁止口用烟草，具体受禁行为未载。",
+      "jurisdiction": "UK",
+      "product": "口用烟草（tobacco for oral use）",
+      "family": "presentation",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第17条禁止口用烟草，具体受禁行为未载。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_036",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1591-L1593",
+      "pinpoint": "EXPLANATORY NOTE · Part 4, reg. 19",
+      "quote": "Part 4 deals with reporting of information about tobacco products. Producers of tobacco products \nare required to submit ingredients information (regulation 19), emissions information (regulation \n20), sales data and market research information (regulation 21) to the Secretary of State. Novel",
+      "statement": "说明称，烟草制品生产者须向国务大臣（Secretary of State）提交成分信息。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "烟草制品生产者（producers）",
+      "action": "烟草制品生产者须向国务大臣（Secretary of State）提交成分信息。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_037",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1591-L1593",
+      "pinpoint": "EXPLANATORY NOTE · Part 4, reg. 20",
+      "quote": "Part 4 deals with reporting of information about tobacco products. Producers of tobacco products \nare required to submit ingredients information (regulation 19), emissions information (regulation \n20), sales data and market research information (regulation 21) to the Secretary of State. Novel",
+      "statement": "说明称，烟草制品生产者须向国务大臣（Secretary of State）提交排放信息。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "烟草制品生产者（producers）",
+      "action": "烟草制品生产者须向国务大臣（Secretary of State）提交排放信息。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_038",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1591-L1593",
+      "pinpoint": "EXPLANATORY NOTE · Part 4, reg. 21",
+      "quote": "Part 4 deals with reporting of information about tobacco products. Producers of tobacco products \nare required to submit ingredients information (regulation 19), emissions information (regulation \n20), sales data and market research information (regulation 21) to the Secretary of State. Novel",
+      "statement": "说明称，烟草制品生产者须向国务大臣（Secretary of State）提交销售数据。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "access",
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "烟草制品生产者（producers）",
+      "action": "烟草制品生产者须向国务大臣（Secretary of State）提交销售数据。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_039",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1591-L1593",
+      "pinpoint": "EXPLANATORY NOTE · Part 4, reg. 21",
+      "quote": "Part 4 deals with reporting of information about tobacco products. Producers of tobacco products \nare required to submit ingredients information (regulation 19), emissions information (regulation \n20), sales data and market research information (regulation 21) to the Secretary of State. Novel",
+      "statement": "说明称，烟草制品生产者须向国务大臣（Secretary of State）提交市场研究信息。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "access",
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "烟草制品生产者（producers）",
+      "action": "烟草制品生产者须向国务大臣（Secretary of State）提交市场研究信息。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_040",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1593-L1599",
+      "pinpoint": "EXPLANATORY NOTE · Part 4, regs. 22–24",
+      "quote": "20), sales data and market research information (regulation 21) to the Secretary of State. Novel \ntobacco products are to be notified to the Secretary of State in accordance with regulation 22 to \n 36\n \nUK201604212   04/2016   19585 \nhttp://www.legislation.gov.uk/id/uksi/2016/507 \n24. Regulation 27 prohibits a producer who has failed to comply with reporting obligations from",
+      "statement": "说明称，新型烟草制品须按第22至24条向国务大臣（Secretary of State）通报。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "access",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "新型烟草制品须按第22至24条向国务大臣（Secretary of State）通报。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_041",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1599-L1600",
+      "pinpoint": "EXPLANATORY NOTE · Part 4, reg. 27",
+      "quote": "24. Regulation 27 prohibits a producer who has failed to comply with reporting obligations from \nsupplying the product concerned.",
+      "statement": "说明称，未履行报告义务的生产者不得供应相关产品。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者（producer）",
+      "action": "未履行报告义务的生产者不得供应相关产品。",
+      "conditions": "未履行报告义务，限有关产品",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_042",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1601-L1602",
+      "pinpoint": "EXPLANATORY NOTE · Part 5, reg. 28",
+      "quote": "Part 5 deals with herbal products for smoking. Regulation 28 requires herbal products for smoking \nto carry a health warning label and regulation 29 requires producers to report ingredients",
+      "statement": "说明称，吸用草本产品须附健康警示标签。",
+      "jurisdiction": "UK",
+      "product": "吸用草本产品（herbal products for smoking）",
+      "family": "presentation",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "吸用草本产品须附健康警示标签。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_043",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1602-L1603",
+      "pinpoint": "EXPLANATORY NOTE · Part 5, reg. 29",
+      "quote": "to carry a health warning label and regulation 29 requires producers to report ingredients \ninformation.",
+      "statement": "说明称，吸用草本产品生产者须报告成分信息。",
+      "jurisdiction": "UK",
+      "product": "吸用草本产品（herbal products for smoking）",
+      "family": "presentation",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者（producers）",
+      "action": "吸用草本产品生产者须报告成分信息。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_044",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1604-L1606",
+      "pinpoint": "EXPLANATORY NOTE · Part 6, regs. 31–32",
+      "quote": "Part 6 deals with electronic cigarettes. Producers of electronic cigarettes and refill containers are \nrequired by regulations 31 and 32 to submit product information, sales and other data to the \nSecretary of State. Regulation 36 sets out product requirements for electronic cigarettes and refill",
+      "statement": "说明称，电子烟及补充容器生产者须向国务大臣（Secretary of State）提交产品信息。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）及补充容器（refill containers）",
+      "family": "presentation",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "电子烟及补充容器生产者（producers）",
+      "action": "电子烟及补充容器生产者须向国务大臣（Secretary of State）提交产品信息。",
+      "conditions": "说明合述第31、32条，未分列各条对应数据或期限。",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_045",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1604-L1606",
+      "pinpoint": "EXPLANATORY NOTE · Part 6, regs. 31–32",
+      "quote": "Part 6 deals with electronic cigarettes. Producers of electronic cigarettes and refill containers are \nrequired by regulations 31 and 32 to submit product information, sales and other data to the \nSecretary of State. Regulation 36 sets out product requirements for electronic cigarettes and refill",
+      "statement": "说明称，电子烟及补充容器生产者须向国务大臣（Secretary of State）提交销售数据。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）及补充容器（refill containers）",
+      "family": "presentation",
+      "topics": [
+        "market",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "电子烟及补充容器生产者（producers）",
+      "action": "电子烟及补充容器生产者须向国务大臣（Secretary of State）提交销售数据。",
+      "conditions": "说明合述第31、32条，未分列各条对应数据或期限。",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_046",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1604-L1606",
+      "pinpoint": "EXPLANATORY NOTE · Part 6, regs. 31–32",
+      "quote": "Part 6 deals with electronic cigarettes. Producers of electronic cigarettes and refill containers are \nrequired by regulations 31 and 32 to submit product information, sales and other data to the \nSecretary of State. Regulation 36 sets out product requirements for electronic cigarettes and refill",
+      "statement": "说明称，电子烟及补充容器生产者须向国务大臣（Secretary of State）提交其他数据（说明未细列）。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）及补充容器（refill containers）",
+      "family": "presentation",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "电子烟及补充容器生产者（producers）",
+      "action": "电子烟及补充容器生产者须向国务大臣（Secretary of State）提交其他数据（说明未细列）。",
+      "conditions": "说明合述第31、32条，未分列各条对应数据或期限。",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_047",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1606-L1607",
+      "pinpoint": "EXPLANATORY NOTE · Part 6, reg. 36",
+      "quote": "Secretary of State. Regulation 36 sets out product requirements for electronic cigarettes and refill \ncontainers including maximum nicotine concentration. Electronic cigarettes are required to be",
+      "statement": "说明称，第36条产品要求包括最高尼古丁浓度，说明未列数值或单位。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）及补充容器（refill containers）",
+      "family": "presentation",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第36条产品要求包括最高尼古丁浓度，说明未列数值或单位。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_048",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1607-L1608",
+      "pinpoint": "EXPLANATORY NOTE · Part 6, regs. 37–38",
+      "quote": "containers including maximum nicotine concentration. Electronic cigarettes are required to be \nlabelled and presented in accordance with regulations 37 and 38. Regulation 39 sets out vigilance",
+      "statement": "说明称，电子烟的标签（labelled）须符合第37和38条。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "电子烟的标签（labelled）须符合第37和38条。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_049",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1607-L1608",
+      "pinpoint": "EXPLANATORY NOTE · Part 6, regs. 37–38",
+      "quote": "containers including maximum nicotine concentration. Electronic cigarettes are required to be \nlabelled and presented in accordance with regulations 37 and 38. Regulation 39 sets out vigilance",
+      "statement": "说明称，电子烟的呈现方式（presented）须符合第37和38条。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "电子烟的呈现方式（presented）须符合第37和38条。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_050",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1608-L1610",
+      "pinpoint": "EXPLANATORY NOTE · Part 6, reg. 39",
+      "quote": "labelled and presented in accordance with regulations 37 and 38. Regulation 39 sets out vigilance \nrequirements including actions to be taken where an electronic cigarette or refill container is \nbelieved to be unsafe and the Secretary of State may take appropriate provisional measures under",
+      "statement": "说明称，第39条警戒要求包括在认为电子烟或补充容器不安全时采取行动。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）及补充容器（refill containers）",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第39条警戒要求包括在认为电子烟或补充容器不安全时采取行动。",
+      "conditions": "认为产品不安全；判断者与具体措施未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_051",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1610-L1611",
+      "pinpoint": "EXPLANATORY NOTE · Part 6, reg. 40",
+      "quote": "believed to be unsafe and the Secretary of State may take appropriate provisional measures under \nregulation 40 to address serious risks to human health.",
+      "statement": "说明称，国务大臣可采取适当临时措施应对严重人体健康风险。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）及补充容器（refill containers）",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "国务大臣（Secretary of State）",
+      "action": "国务大臣可采取适当临时措施应对严重人体健康风险。",
+      "conditions": "应对严重人体健康风险；程序未载",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_052",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1612-L1614",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, regs. 42–43",
+      "quote": "Part 7 deals with electronic cigarette advertising. Regulations 42 and 43 prohibit electronic \ncigarette advertising in the press and information society services (“ISS”) subject to limited \nexceptions. ISS are regulated on a “country of origin” basis in accordance with the e-commerce",
+      "statement": "说明称，第42、43条所述禁令涵盖报刊（press）中的电子烟广告。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第42、43条所述禁令涵盖报刊（press）中的电子烟广告。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "有有限例外，说明未列全；第43条相关缓存、寄存条件见L1517-L1542。",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_053",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1612-L1614",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, regs. 42–43",
+      "quote": "Part 7 deals with electronic cigarette advertising. Regulations 42 and 43 prohibit electronic \ncigarette advertising in the press and information society services (“ISS”) subject to limited \nexceptions. ISS are regulated on a “country of origin” basis in accordance with the e-commerce",
+      "statement": "说明称，第42、43条所述禁令涵盖信息社会服务（information society services，ISS）中的电子烟广告。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第42、43条所述禁令涵盖信息社会服务（information society services，ISS）中的电子烟广告。",
+      "conditions": "限所列产品和行为；具体适用条件未载",
+      "exceptions": "有有限例外，说明未列全；第43条相关缓存、寄存条件见L1517-L1542。",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_054",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1614-L1615",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, ISS",
+      "quote": "exceptions. ISS are regulated on a “country of origin” basis in accordance with the e-commerce \ndirective. Regulation 44 prohibits electronic cigarette sponsorship of cross-border events.",
+      "statement": "说明称，信息社会服务依电子商务指令按来源国（country of origin）原则监管。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "监管主体未载",
+      "action": "信息社会服务依电子商务指令按来源国（country of origin）原则监管。",
+      "conditions": "电子烟广告涉及信息社会服务",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_055",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1615",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, reg. 44",
+      "quote": "directive. Regulation 44 prohibits electronic cigarette sponsorship of cross-border events.",
+      "statement": "说明称，第44条禁止电子烟对跨境活动的赞助。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "features",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第44条禁止电子烟对跨境活动的赞助。",
+      "conditions": "跨境活动（cross-border events）",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_056",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1616-L1618",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, regs. 45–46",
+      "quote": "Regulations 45 and 46 amend the Communications Act 2003 to prohibit electronic cigarette \nadvertising, sponsorship and product placement on-demand television and electronic cigarette \nproduct placement on broadcast television. (Electronic cigarette advertising and sponsorship on",
+      "statement": "说明称，第45和46条修改 Communications Act 2003，禁止在点播电视（on-demand television）中进行电子烟广告。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第45和46条修改 Communications Act 2003，禁止在点播电视（on-demand television）中进行电子烟广告。",
+      "conditions": "点播电视（on-demand television）",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_057",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1616-L1618",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, regs. 45–46",
+      "quote": "Regulations 45 and 46 amend the Communications Act 2003 to prohibit electronic cigarette \nadvertising, sponsorship and product placement on-demand television and electronic cigarette \nproduct placement on broadcast television. (Electronic cigarette advertising and sponsorship on",
+      "statement": "说明称，第45和46条修改 Communications Act 2003，禁止在点播电视（on-demand television）中进行电子烟赞助。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第45和46条修改 Communications Act 2003，禁止在点播电视（on-demand television）中进行电子烟赞助。",
+      "conditions": "点播电视（on-demand television）",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_058",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1616-L1618",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, regs. 45–46",
+      "quote": "Regulations 45 and 46 amend the Communications Act 2003 to prohibit electronic cigarette \nadvertising, sponsorship and product placement on-demand television and electronic cigarette \nproduct placement on broadcast television. (Electronic cigarette advertising and sponsorship on",
+      "statement": "说明称，第45和46条修改 Communications Act 2003，禁止在点播电视（on-demand television）中进行电子烟产品植入。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第45和46条修改 Communications Act 2003，禁止在点播电视（on-demand television）中进行电子烟产品植入。",
+      "conditions": "点播电视（on-demand television）",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_059",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1616-L1618",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, regs. 45–46",
+      "quote": "Regulations 45 and 46 amend the Communications Act 2003 to prohibit electronic cigarette \nadvertising, sponsorship and product placement on-demand television and electronic cigarette \nproduct placement on broadcast television. (Electronic cigarette advertising and sponsorship on",
+      "statement": "说明称，第45和46条修改 Communications Act 2003，禁止在广播电视（broadcast television）中进行电子烟产品植入。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "第45和46条修改 Communications Act 2003，禁止在广播电视（broadcast television）中进行电子烟产品植入。",
+      "conditions": "广播电视（broadcast television）",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_060",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1618-L1620",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, 括注",
+      "quote": "product placement on broadcast television. (Electronic cigarette advertising and sponsorship on \nbroadcast television and radio is prohibited by means of amendments to the OFCOM Broadcasting \nCode and the UK Code of Broadcast Advertising.)",
+      "statement": "说明称，广播电视（broadcast television）的电子烟广告禁令通过修改 OFCOM Broadcasting Code 和 UK Code of Broadcast Advertising 实现。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_061",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1618-L1620",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, 括注",
+      "quote": "product placement on broadcast television. (Electronic cigarette advertising and sponsorship on \nbroadcast television and radio is prohibited by means of amendments to the OFCOM Broadcasting \nCode and the UK Code of Broadcast Advertising.)",
+      "statement": "说明称，广播电视（broadcast television）的电子烟赞助禁令通过修改 OFCOM Broadcasting Code 和 UK Code of Broadcast Advertising 实现。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_062",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1618-L1620",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, 括注",
+      "quote": "product placement on broadcast television. (Electronic cigarette advertising and sponsorship on \nbroadcast television and radio is prohibited by means of amendments to the OFCOM Broadcasting \nCode and the UK Code of Broadcast Advertising.)",
+      "statement": "说明称，广播电台（radio）的电子烟广告禁令通过修改 OFCOM Broadcasting Code 和 UK Code of Broadcast Advertising 实现。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_063",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1618-L1620",
+      "pinpoint": "EXPLANATORY NOTE · Part 7, 括注",
+      "quote": "product placement on broadcast television. (Electronic cigarette advertising and sponsorship on \nbroadcast television and radio is prohibited by means of amendments to the OFCOM Broadcasting \nCode and the UK Code of Broadcast Advertising.)",
+      "statement": "说明称，广播电台（radio）的电子烟赞助禁令通过修改 OFCOM Broadcasting Code 和 UK Code of Broadcast Advertising 实现。",
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_064",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1621-L1622",
+      "pinpoint": "EXPLANATORY NOTE · Part 8, reg. 47",
+      "quote": "Part 8 (regulation 47) places requirements on retailers engaging in cross-border distance sales to \nconsumers.",
+      "statement": "说明称，第47条对面向消费者开展跨境远程销售的零售商设有要求，具体内容未载。",
+      "jurisdiction": "UK",
+      "product": "第47条所涉产品，说明未列范围",
+      "family": "presentation",
+      "topics": [
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商（retailers）",
+      "action": "第47条对面向消费者开展跨境远程销售的零售商设有要求，具体内容未载。",
+      "conditions": "面向消费者的跨境远程销售（cross-border distance sales）",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_065",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1623",
+      "pinpoint": "EXPLANATORY NOTE · Part 9",
+      "quote": "Part 9 deals with penalties, enforcement and defences. Part 10 contains transitional provisions,",
+      "statement": "说明称，第9部分涉及处罚、执法和抗辩。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_066",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1623-L1624",
+      "pinpoint": "EXPLANATORY NOTE · Part 10",
+      "quote": "Part 9 deals with penalties, enforcement and defences. Part 10 contains transitional provisions, \nsavings provisions and revocations.",
+      "statement": "说明称，第10部分涉及过渡、保留及废止规定。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "classification",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "outlook",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_067",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1625-L1627",
+      "pinpoint": "EXPLANATORY NOTE · reg. 58",
+      "quote": "Regulation 58 requires the Secretary of State to review the operation and effect of these \nRegulations and publish a report within five years after they come into force and within every five \nyears after that. Following a review it will fall to the Secretary of State to consider whether the",
+      "statement": "说明称，国务大臣须在本条例生效后五年内及其后每个五年期内审查本条例的运行和效果。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "outlook"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "国务大臣（Secretary of State）",
+      "action": "国务大臣须在本条例生效后五年内及其后每个五年期内审查本条例的运行和效果。",
+      "conditions": "从条例生效起算，实际生效日未载。",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_068",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1625-L1627",
+      "pinpoint": "EXPLANATORY NOTE · reg. 58",
+      "quote": "Regulation 58 requires the Secretary of State to review the operation and effect of these \nRegulations and publish a report within five years after they come into force and within every five \nyears after that. Following a review it will fall to the Secretary of State to consider whether the",
+      "statement": "说明称，国务大臣须在本条例生效后五年内及其后每个五年期内公布审查报告。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "outlook"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "国务大臣（Secretary of State）",
+      "action": "国务大臣须在本条例生效后五年内及其后每个五年期内公布审查报告。",
+      "conditions": "从条例生效起算，实际生效日未载。",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_069",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1627-L1628",
+      "pinpoint": "EXPLANATORY NOTE · reg. 58",
+      "quote": "years after that. Following a review it will fall to the Secretary of State to consider whether the \nRegulations should remain as they are, or be revoked or be amended. A further instrument would",
+      "statement": "说明称，国务大臣须在审查后考虑维持、废止或修改本条例。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "国务大臣（Secretary of State）",
+      "action": "国务大臣须在审查后考虑维持、废止或修改本条例。",
+      "conditions": "完成审查后",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_070",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1628-L1629",
+      "pinpoint": "EXPLANATORY NOTE · reg. 58 后说明",
+      "quote": "Regulations should remain as they are, or be revoked or be amended. A further instrument would \nbe needed to revoke the Regulations or to amend them.",
+      "statement": "说明称，废止或修改本条例需另立文书。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "义务主体未在说明中指明",
+      "action": "废止或修改本条例需另立文书。",
+      "conditions": "拟废止或修改本条例",
+      "exceptions": "本段未载，未核相关正文",
+      "legal_status": "仅据非条文说明（EXPLANATORY NOTE），截点效力未核"
+    },
+    {
+      "fact_id": "TR8_071",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1630-L1631",
+      "pinpoint": "EXPLANATORY NOTE · 末段",
+      "quote": "An impact assessment of the effect that these Regulations will have on the costs of business and \nthe voluntary sector has been prepared. As these Regulations transpose a Directive, a transposition",
+      "statement": "说明称，已编制评估条例对企业和志愿部门成本影响的影响评估（impact assessment）。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_072",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1631-L1632",
+      "pinpoint": "EXPLANATORY NOTE · 末段",
+      "quote": "the voluntary sector has been prepared. As these Regulations transpose a Directive, a transposition \nnote setting out how the Government has transposed the Directive into UK law has been prepared.",
+      "statement": "说明称，已编制说明政府如何将指令转化为英国法的转化说明（transposition note）。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_073",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1633-L1635",
+      "pinpoint": "EXPLANATORY NOTE · 末段",
+      "quote": "Copies of the impact assessment and the transposition note have been placed in the libraries of \nboth Houses of Parliament and are also annexed to the Explanatory Memorandum which is \navailable alongside the instrument on the www.legislation.gov.uk website. Copies of the",
+      "statement": "说明称，影响评估及转化说明副本存于议会两院图书馆，亦附于 legislation.gov.uk 上与条例一同提供的 Explanatory Memorandum。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    },
+    {
+      "fact_id": "TR8_074",
+      "source_id": "TR",
+      "instrument_id": "UK-UKSI-2016-507-as-made",
+      "locator": "L1635-L1638",
+      "pinpoint": "EXPLANATORY NOTE · 末段",
+      "quote": "available alongside the instrument on the www.legislation.gov.uk website. Copies of the \nInternational Standards referred to in this instrument are available for purchase on line from \nbsigroup.com or by post from BSI Customer Services, 389 Chiswick High Road, London W4 \n4AL.",
+      "statement": "说明称，条例引用的国际标准可经 bsigroup.com 在线购买或向 BSI Customer Services 邮购。",
+      "jurisdiction": "UK",
+      "product": "本条例涵盖的烟草及相关产品",
+      "family": "presentation",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对所给说明及其交叉引用；说明自述不属法规（L1546-L1547），不独立证明所引文书内容或执行情况。"
+    }
+  ],
+  "origin_id": "UK-HMSO-UKSI-2016-507",
+  "version_status": "uncertain",
+  "version_basis": "所给 The Tobacco and Related Products Regulations 2016 的 legislation.gov.uk 原始 PDF 路径 /uksi/2016/507/pdfs/uksi_20160507_en.pdf 与 L1597–1598 印记和文书标识、L1641–1643 Crown copyright 2016 及 The Stationery Office Limited 受权出版说明吻合，按2016年原刊本标识。所给片段无截至2026-12-22的修订链、地域适用及生效状态证明。",
+  "dataset_id": null,
+  "gap": "已读 L1512–L1643；抽取传输残段、Caching 2、Hosting 3 和说明所述规则与文书线索。页码、印刷及版权行仅作定位和版本依据。L1512 前句首、附表编号、正文及其余附件未提供；待核第43条禁令和完整例外、第31–40条技术及通报细节、第47条产品范围、第9、10部分处罚和过渡、第58条起算日及后续修订。L1547 明示说明非条文，不将其中其他烟草规则外推至电子烟。L1570 的 Directive 2001/31/EC 与 8 June 2000 并列、L1587 的 carbon dioxide 均照录待核；欧盟文书日期不作英国生效日。未核所引守则、欧盟文书、影响评估、转化说明及国际标准。"
+}

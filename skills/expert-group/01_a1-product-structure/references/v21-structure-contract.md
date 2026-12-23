@@ -15,12 +15,12 @@ v2.0提出“用关系而非部件名形成平台”，但实体角色全部写�
 `prototypes[].required_patterns` 是原子条件列表，每个原子三选一：
 - `{"type":"relation","from":{"role":..,"attrs":{..}},"predicate":..,"to":{"role":..,"attrs":{..}},"either_direction":false}`
 - `{"type":"entity","role":..,"attrs":{..},"min_count":1}`
-- `{"type":"facet","dimension":..,"contains_any":[..],"negate":false}`
+- `{"type":"facet","dimension":..,"value_in":[..],"negate":false}`。旧写法 `contains_any` 只作为精确值别名，不做子串匹配。
 
 `scripts/compute_matches.py BUNDLE.json` 对每个样本×平台计算：全部原子满足→confirmed；部分满足→conditional；均不满足→evidence_missing。结果写入 `matches[].computed`，与人工 `status` 不一致时列入 `coverage.match_disagreements`，由B5逐条裁决（改标注、改模式或改结论），不得静默覆盖。自然语言 `required_relations` 保留用于阅读。
 
 三条防误判规则（来自v2.1首轮演示的分歧）：
-- **沉默否定封顶**：`negate:true` 的字段原子只由“资料未提及”满足时，结果最高为conditional；只有原子标 `explicit:true` 且来源明确写出否定（如“不可补液”）才允许confirmed。
+- **沉默否定封顶**：`negate:true` 的字段原子只由“资料未提及”满足时，结果最高为conditional。确认否定要求样本字段 `assertion=explicit_absence`，并且 `absent_targets` 覆盖规则目标。规则上的 `explicit:true` 不能单独证明否定。
 - **标签推出的关系不计**：关系标 `support: source_stated | label_inferred | ai_inferred`。由产品标签推出的关系（如“薄膜陶瓷芯”→膜与陶瓷耦合）不满足必要关系原子。
 - **优先实体/关系原子**：字段文本匹配会被否定句误触发（“不能据此确认网片”含“网片”）。字段原子只用于生命周期、容量等本身就是字段的条件；形态与拓扑用实体/关系原子。字段已核读但未建实体时，B5补标实体而不是放宽模式。
 

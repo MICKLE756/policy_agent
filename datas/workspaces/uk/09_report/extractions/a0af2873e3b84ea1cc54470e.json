@@ -1,0 +1,903 @@
+{
+  "Facts": [
+    {
+      "fact_id": "MHRAPROF-F001",
+      "source_id": "MHRAPROF",
+      "locator": "L116",
+      "pinpoint": "页面题名与说明 / 档案字段",
+      "quote": "Updated 20 March 2026",
+      "statement": "MHRA 的电子烟与雾化产品监管者档案标注于2026年3月20日更新。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "来源版本",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "sources",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2026-03-20",
+      "event_type": "网页更新",
+      "legal_status": "机构档案更新，非法规生效"
+    },
+    {
+      "fact_id": "MHRAPROF-F002",
+      "source_id": "MHRAPROF",
+      "locator": "L149",
+      "pinpoint": "Office for Health Improvement and Disparities / Responsibilities",
+      "quote": "Cross-border distance sales responsibilities - manages retail registrations to undertake cross-border distance sale of e-cigarette liquids, devices and components and tobacco products into and out of Northern Ireland.",
+      "statement": "健康改善与差异办公室（Office for Health Improvement and Disparities，OHID）管理向北爱尔兰销售或从当地销往境外的跨境远程零售登记。",
+      "jurisdiction": "北爱尔兰（Northern Ireland）：跨境销售的目的地或发货地",
+      "product": "电子烟液、设备、组件及烟草制品",
+      "family": "跨境登记",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F003",
+      "source_id": "MHRAPROF",
+      "locator": "L149",
+      "pinpoint": "Office for Health Improvement and Disparities / Responsibilities",
+      "quote": "Cross-border distance sales responsibilities - manages retail registrations to undertake cross-border distance sale of e-cigarette liquids, devices and components and tobacco products into and out of Northern Ireland. Retailers based in Great Britain, Northern Ireland, the European Union, and other countries must register with the Office for Health Improvement and Disparities at CBS.Tobacco@dhsc.gov.uk to make these types of sales into and out of Northern Ireland.",
+      "statement": "位于大不列颠、北爱尔兰、欧盟或其他国家的零售商，如向北爱尔兰或从北爱尔兰进行所列产品的跨境远程销售，须向 OHID 登记；档案给出的登记邮箱是 CBS.Tobacco@dhsc.gov.uk。",
+      "jurisdiction": "北爱尔兰（Northern Ireland）：跨境销售的目的地或发货地",
+      "product": "电子烟液、设备、组件及烟草制品",
+      "family": "跨境登记",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "上述地区的零售商",
+      "action": "向 OHID 登记",
+      "conditions": "跨境远程销售所列产品进入或离开北爱尔兰",
+      "exceptions": "档案未列例外；未核法规正文。",
+      "legal_status": "档案列为义务；截点效力未核实。"
+    },
+    {
+      "fact_id": "MHRAPROF-F004",
+      "source_id": "MHRAPROF",
+      "locator": "L152-L155",
+      "pinpoint": "Office for Product Safety and Standards / 档案字段",
+      "quote": "Department for Business and Trade (DBT) | \n\n Department | \n Office for Product Safety and Standards (OPSS)",
+      "statement": "档案将产品安全与标准办公室（Office for Product Safety and Standards，OPSS）列在商业和贸易部（Department for Business and Trade，DBT）名下。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F005",
+      "source_id": "MHRAPROF",
+      "locator": "L170",
+      "pinpoint": "Office for Product Safety and Standards / Responsibilities",
+      "quote": "The Office for Product Safety and Standards (OPSS) provides enforcement services for a range of goods-based and standards-based regulations.",
+      "statement": "OPSS 为一系列以商品或标准为监管对象的法规提供执法服务。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "商品与标准监管（不限于雾化产品）",
+      "family": "监管分工",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F006",
+      "source_id": "MHRAPROF",
+      "locator": "L170",
+      "pinpoint": "Office for Product Safety and Standards / Responsibilities",
+      "quote": "OPSS is the policy owner for some of these regulations",
+      "statement": "OPSS 负责其中一部分法规的政策工作。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "商品与标准监管（不限于雾化产品）",
+      "family": "监管分工",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F007",
+      "source_id": "MHRAPROF",
+      "locator": "L170",
+      "pinpoint": "Office for Product Safety and Standards / Responsibilities",
+      "quote": "OPSS is the policy owner for some of these regulations but also provides services on behalf of government departments including DBT, Defra, and DfT.",
+      "statement": "OPSS 也代表其他政府部门提供服务，所列部门包括 DBT、Defra 和 DfT。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "商品与标准监管（不限于雾化产品）",
+      "family": "监管分工",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F008",
+      "source_id": "MHRAPROF",
+      "locator": "L170",
+      "pinpoint": "Office for Product Safety and Standards / Responsibilities",
+      "quote": "OPSS enforces the Distributor Obligations in accordance with the Waste Electrical and Electronic Regulations &amp; The Waste Batteries and Accumulators Regulations.",
+      "statement": "OPSS 负责执行废弃电气电子设备法规所设的分销商义务（Distributor Obligations）。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "废弃电气电子设备",
+      "family": "监管分工",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。",
+      "instrument_id": "UK:Waste Electrical and Electronic Equipment (WEEE) Regulations 2013:版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F009",
+      "source_id": "MHRAPROF",
+      "locator": "L170",
+      "pinpoint": "Office for Product Safety and Standards / Responsibilities",
+      "quote": "OPSS enforces the Distributor Obligations in accordance with the Waste Electrical and Electronic Regulations &amp; The Waste Batteries and Accumulators Regulations.",
+      "statement": "OPSS 负责执行废电池及蓄电池法规所设的分销商义务（Distributor Obligations）。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "废电池及蓄电池",
+      "family": "监管分工",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。",
+      "instrument_id": "UK:Waste Batteries and Accumulators Regulations 2009:版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F010",
+      "source_id": "MHRAPROF",
+      "locator": "L191",
+      "pinpoint": "Environment Agency / Responsibilities",
+      "quote": "Companies that place e-cigarettes/vapes on the market in the UK need to register as an electrical and electronic equipment (EEE) producer and a batteries producer. These requirements come from the Waste Electrical and Electronic Equipment (WEEE) Regulations 2013 and the Waste Batteries and Accumulators Regulations 2009, respectively.",
+      "statement": "在英国市场投放电子烟或雾化产品的公司须登记为电气电子设备（EEE）生产者。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟及雾化产品",
+      "family": "生产者责任",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "在英国市场投放产品的公司",
+      "action": "登记为电气电子设备（EEE）生产者",
+      "conditions": "将电子烟或雾化产品投放英国市场",
+      "exceptions": "档案未列例外；未核法规正文。",
+      "legal_status": "档案列为义务；截点效力未核实。",
+      "instrument_id": "UK:Waste Electrical and Electronic Equipment (WEEE) Regulations 2013:版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F011",
+      "source_id": "MHRAPROF",
+      "locator": "L191",
+      "pinpoint": "Environment Agency / Responsibilities",
+      "quote": "Companies that place e-cigarettes/vapes on the market in the UK need to register as an electrical and electronic equipment (EEE) producer and a batteries producer. These requirements come from the Waste Electrical and Electronic Equipment (WEEE) Regulations 2013 and the Waste Batteries and Accumulators Regulations 2009, respectively.",
+      "statement": "在英国市场投放电子烟或雾化产品的公司须登记为电池生产者。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟及雾化产品",
+      "family": "生产者责任",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "在英国市场投放产品的公司",
+      "action": "登记为电池生产者",
+      "conditions": "将电子烟或雾化产品投放英国市场",
+      "exceptions": "档案未列例外；未核法规正文。",
+      "legal_status": "档案列为义务；截点效力未核实。",
+      "instrument_id": "UK:Waste Batteries and Accumulators Regulations 2009:版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F012",
+      "source_id": "MHRAPROF",
+      "locator": "L191",
+      "pinpoint": "Environment Agency / Responsibilities",
+      "quote": "These companies may also need to register as packaging producers under the Producer Responsibility Obligations (Packaging Waste) Regulations 2007 and the Packaging Waste (Data Reporting) Regulations 2023 (note: there are separate data reporting regulations for England, Wales, Northern Ireland and Scotland).",
+      "statement": "在英国投放电子烟或雾化产品的公司还可能需要登记为包装生产者；档案未给出触发门槛。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "生产者责任",
+      "topics": [
+        "environment",
+        "packaging",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "在英国投放产品的公司",
+      "action": "符合条件时登记为包装生产者",
+      "conditions": "另须满足包装生产者条件，具体标准未载",
+      "exceptions": "档案未列例外；未核法规正文。",
+      "legal_status": "档案列为义务；截点效力未核实。",
+      "instrument_id": "UK:Producer Responsibility Obligations (Packaging Waste) Regulations 2007:版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F013",
+      "source_id": "MHRAPROF",
+      "locator": "L191",
+      "pinpoint": "Environment Agency / Responsibilities",
+      "quote": "These companies may also need to register as packaging producers under the Producer Responsibility Obligations (Packaging Waste) Regulations 2007 and the Packaging Waste (Data Reporting) Regulations 2023 (note: there are separate data reporting regulations for England, Wales, Northern Ireland and Scotland).",
+      "statement": "档案指出，包装废弃物数据报告在英格兰、威尔士、北爱尔兰和苏格兰各有独立规定。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "生产者责任",
+      "topics": [
+        "environment",
+        "packaging"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。",
+      "instrument_id": "UK各地区:Packaging Waste (Data Reporting) Regulations 2023:各文书编号与版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F014",
+      "source_id": "MHRAPROF",
+      "locator": "L191",
+      "pinpoint": "Environment Agency / Responsibilities",
+      "quote": "Producers must register so that they can fulfil their legal obligations to finance collection and treatment of these products once they become waste.",
+      "statement": "档案说明，生产者须为相关产品成为废物后的收集与处理提供资金；登记是为履行这一义务。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "生产者责任",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "承担相应责任的生产者",
+      "action": "为收集与处理提供资金",
+      "conditions": "产品成为废物后",
+      "exceptions": "档案未列例外；未核法规正文。",
+      "legal_status": "档案列为义务；截点效力未核实。"
+    },
+    {
+      "fact_id": "MHRAPROF-F015",
+      "source_id": "MHRAPROF",
+      "locator": "L191",
+      "pinpoint": "Environment Agency / Responsibilities",
+      "quote": "The definitions of EEE, battery, and packaging producers are available in the following guidance links, along with information about how to register.",
+      "statement": "环境署（Environment Agency）条目指向三类生产者的定义和登记指南，而未在档案中列出定义本身。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "生产者责任",
+      "topics": [
+        "environment",
+        "access",
+        "classification"
+      ],
+      "chapters": [
+        "structure",
+        "needs",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F016",
+      "source_id": "MHRAPROF",
+      "locator": "L195-L198",
+      "pinpoint": "Natural Resources Wales – Cyfoeth Naturiol Cymru / 档案字段",
+      "quote": "Natural Resources Wales – Cyfoeth Naturiol Cymru | \n\n Department | \n Producer Responsibility - WEEE",
+      "statement": "威尔士自然资源机构（Natural Resources Wales – Cyfoeth Naturiol Cymru）列出的部门为 Producer Responsibility - WEEE。",
+      "jurisdiction": "威尔士",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F017",
+      "source_id": "MHRAPROF",
+      "locator": "L255-L267",
+      "pinpoint": "Northern Ireland Environment Agency / 档案字段",
+      "quote": "Northern Ireland Environment Agency (NIEA) | \n\n Department | \n Producer Responsibility | \n\n Email | \n weee@daera-ni.gov.uk | \n\n Website | \n https://www.daera-ni.gov.uk/ | \n\n Contact | \n Producer Responsibility Unit - WEEE",
+      "statement": "北爱尔兰环境署（Northern Ireland Environment Agency，NIEA）列出的 WEEE 联系单位为 Producer Responsibility Unit - WEEE。",
+      "jurisdiction": "北爱尔兰",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F018",
+      "source_id": "MHRAPROF",
+      "locator": "L273-L285",
+      "pinpoint": "Scottish Environment Protection Agency / 档案字段",
+      "quote": "Scottish Environment Protection Agency (SEPA) | \n\n Department | \n Producer Responsibility | \n\n Email | \n Producer.Responsibility@sepa.org.uk | \n\n Website | \n Scottish Environment Protection Agency (SEPA) | \n\n Contact | \n Producer Compliance and Waste Shipment Unit",
+      "statement": "苏格兰环境保护署（Scottish Environment Protection Agency，SEPA）列出的生产者责任联系单位为 Producer Compliance and Waste Shipment Unit。",
+      "jurisdiction": "苏格兰",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F019",
+      "source_id": "MHRAPROF",
+      "locator": "L213-L216",
+      "pinpoint": "Health and Safety Executive / 档案字段",
+      "quote": "Health and Safety Executive | \n\n Department | \n Chemicals Regulation Division",
+      "statement": "健康与安全执行局（Health and Safety Executive，HSE）在档案中列出的部门是化学品监管司（Chemicals Regulation Division）。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F020",
+      "source_id": "MHRAPROF",
+      "locator": "L231",
+      "pinpoint": "Health and Safety Executive / Responsibilities",
+      "quote": "CLP - European Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures. This regulation was replicated in the UK with the changes needed to make it operable in a domestic context and is now known as GB CLP.",
+      "statement": "档案将 GB CLP 的来源说明为对欧盟物质和混合物分类、标签及包装条例（EC）No 1272/2008 的国内化调整。",
+      "jurisdiction": "大不列颠（GB CLP）",
+      "product": "化学物质或混合物",
+      "family": "监管分工",
+      "topics": [
+        "classification",
+        "technical",
+        "packaging"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。",
+      "instrument_id": "EU:Regulation (EC) No 1272/2008:版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F021",
+      "source_id": "MHRAPROF",
+      "locator": "L231",
+      "pinpoint": "Health and Safety Executive / Responsibilities",
+      "quote": "Anyone who supplies chemical substances or mixtures which are classified as hazardous needs to classify and label those products appropriately.",
+      "statement": "据 GB CLP 条目，供应被归为危险品的化学物质或混合物的人须对产品适当分类。",
+      "jurisdiction": "大不列颠（GB CLP）",
+      "product": "被归为危险品的化学物质或混合物",
+      "family": "化学品管理",
+      "topics": [
+        "classification",
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "化学物质或混合物供应者",
+      "action": "适当分类",
+      "conditions": "所供应的化学物质或混合物被归为危险品",
+      "exceptions": "档案未列例外；未核法规正文。",
+      "legal_status": "档案列为义务；截点效力未核实。",
+      "instrument_id": "GB:GB CLP (assimilated Regulation (EC) No 1272/2008):版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F022",
+      "source_id": "MHRAPROF",
+      "locator": "L231",
+      "pinpoint": "Health and Safety Executive / Responsibilities",
+      "quote": "Anyone who supplies chemical substances or mixtures which are classified as hazardous needs to classify and label those products appropriately.",
+      "statement": "据 GB CLP 条目，供应被归为危险品的化学物质或混合物的人须对产品适当标示标签。",
+      "jurisdiction": "大不列颠（GB CLP）",
+      "product": "被归为危险品的化学物质或混合物",
+      "family": "化学品管理",
+      "topics": [
+        "classification",
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "化学物质或混合物供应者",
+      "action": "适当标示标签",
+      "conditions": "所供应的化学物质或混合物被归为危险品",
+      "exceptions": "档案未列例外；未核法规正文。",
+      "legal_status": "档案列为义务；截点效力未核实。",
+      "instrument_id": "GB:GB CLP (assimilated Regulation (EC) No 1272/2008):版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F023",
+      "source_id": "MHRAPROF",
+      "locator": "L231",
+      "pinpoint": "Health and Safety Executive / Responsibilities",
+      "quote": "REACH – European Regulation (EC) No 1907/2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals. This regulation was replicated in the UK with the changes needed to make it operable in a domestic context and is now known as UK REACH.",
+      "statement": "档案将 UK REACH 的来源说明为对欧盟化学品注册、评估、授权和限制条例（EC）No 1907/2006 的国内化调整。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "化学品",
+      "family": "监管分工",
+      "topics": [
+        "technical",
+        "classification"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。",
+      "instrument_id": "EU:Regulation (EC) No 1907/2006:版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F024",
+      "source_id": "MHRAPROF",
+      "locator": "L243",
+      "pinpoint": "Trading Standards / 档案字段",
+      "quote": "The Chartered Trading Standards Institute publishes e-cigarette advice for producers and retailers .",
+      "statement": "特许交易标准协会（Chartered Trading Standards Institute）向电子烟生产者和零售商发布指导。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F025",
+      "source_id": "MHRAPROF",
+      "locator": "L246",
+      "pinpoint": "Trading Standards / 档案字段",
+      "quote": "To report an issue to the appropriate local Trading Standards service, you can make a direct approach to your local authority or the local authority where the subject of concern is based. Use the Chartered Trading Standards Institute postcode search .",
+      "statement": "向地方交易标准部门（Trading Standards）报告问题时，可直接联系本人所在地或问题所涉对象所在地的地方当局；档案指向特许交易标准协会的邮编查询服务。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F026",
+      "source_id": "MHRAPROF",
+      "locator": "L249",
+      "pinpoint": "Trading Standards / 档案字段",
+      "quote": "See Reporting to Trading Standards - Citizens Advice .",
+      "statement": "档案的地方交易标准举报联系栏指向 Citizens Advice 的 Reporting to Trading Standards，而非列出直接邮箱。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F027",
+      "source_id": "MHRAPROF",
+      "locator": "L252",
+      "pinpoint": "Trading Standards / Responsibilities",
+      "quote": "Tobacco and Related Product Regulations 2016 - The Tobacco and Related Products Regulations 2016 (legislation.gov.uk) .",
+      "statement": "地方交易标准部门的职责栏列有2016年烟草及相关产品条例。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。",
+      "instrument_id": "UK:The Tobacco and Related Products Regulations 2016:版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F028",
+      "source_id": "MHRAPROF",
+      "locator": "L252",
+      "pinpoint": "Trading Standards / Responsibilities",
+      "quote": "Nicotine Inhaling Products (Age of Sale and Proxy Purchasing) Regulations 2015 - The Nicotine Inhaling Products (Age of Sale and Proxy Purchasing) Regulations 2015 (legislation.gov.uk) .",
+      "statement": "地方交易标准部门的职责栏列有2015年尼古丁吸入产品销售年龄与代购条例。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。",
+      "instrument_id": "UK:The Nicotine Inhaling Products (Age of Sale and Proxy Purchasing) Regulations 2015:版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F029",
+      "source_id": "MHRAPROF",
+      "locator": "L252",
+      "pinpoint": "Trading Standards / Responsibilities",
+      "quote": "Some parts of the classification, labelling and packaging of chemicals regulations where they relate to retail sales - The Classification, Labelling and Packaging of Chemicals (Amendments to Secondary Legislation) Regulations 2015 .",
+      "statement": "地方交易标准部门的职责栏列有2015年化学品分类、标签和包装配套法规修订条例中与零售有关的部分规定。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "packaging",
+        "classification",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。",
+      "instrument_id": "UK:The Classification, Labelling and Packaging of Chemicals (Amendments to Secondary Legislation) Regulations 2015:版本未核"
+    },
+    {
+      "fact_id": "MHRAPROF-F030",
+      "source_id": "MHRAPROF",
+      "locator": "L291-L306",
+      "pinpoint": "Department for Environment, Food & Rural Affairs / 档案字段",
+      "quote": "Department for Environment, Food &amp; Rural Affairs (Defra) | \n\n Department | \n Resources and Waste | \n\n Email | \n disposablevapes@defra.gov.uk | \n\n Website | \n Department for Environment, Food &amp; Rural Affairs - GOV.UK (www.gov.uk) | \n\n Contact | \n Defra disposable vapes policy team | \n\n Contact Email | \n disposablevapes@defra.gov.uk",
+      "statement": "环境、食品与农村事务部（Defra）的一次性雾化产品政策团队联系邮箱为 disposablevapes@defra.gov.uk。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "电子烟及雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F031",
+      "source_id": "MHRAPROF",
+      "locator": "L309",
+      "pinpoint": "Department for Environment, Food & Rural Affairs / Responsibilities",
+      "quote": "Defra is responsible for the delivery of the waste prevention programme Maximising Resources, Minimising Waste , which includes waste electrical and electronic equipment (WEEE) and disposable vapes.",
+      "statement": "Defra 负责实施废物预防计划 Maximising Resources, Minimising Waste，其范围包括废弃电气电子设备（WEEE）和一次性雾化产品。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "WEEE 和一次性雾化产品",
+      "family": "监管分工",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    },
+    {
+      "fact_id": "MHRAPROF-F032",
+      "source_id": "MHRAPROF",
+      "locator": "L309",
+      "pinpoint": "Department for Environment, Food & Rural Affairs / Responsibilities",
+      "quote": "The sale and supply of disposable vapes are to be banned in England, Scotland and Wales.",
+      "statement": "档案以将来时描述在英格兰、苏格兰和威尔士禁止销售一次性雾化产品，未说明启动日期。",
+      "jurisdiction": "英格兰、苏格兰和威尔士（England, Scotland and Wales）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "一次性产品",
+      "topics": [
+        "single-use",
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "从事销售者（具体法定主体未列）",
+      "action": "拟禁止销售",
+      "conditions": "在所列三地销售一次性雾化产品",
+      "exceptions": "档案未列例外；未核法规正文。",
+      "legal_status": "档案称拟禁止，不能据此确定截点法律状态。"
+    },
+    {
+      "fact_id": "MHRAPROF-F033",
+      "source_id": "MHRAPROF",
+      "locator": "L309",
+      "pinpoint": "Department for Environment, Food & Rural Affairs / Responsibilities",
+      "quote": "The sale and supply of disposable vapes are to be banned in England, Scotland and Wales.",
+      "statement": "档案以将来时描述在英格兰、苏格兰和威尔士禁止供应一次性雾化产品，未说明启动日期。",
+      "jurisdiction": "英格兰、苏格兰和威尔士（England, Scotland and Wales）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "一次性产品",
+      "topics": [
+        "single-use",
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "从事供应者（具体法定主体未列）",
+      "action": "拟禁止供应",
+      "conditions": "在所列三地供应一次性雾化产品",
+      "exceptions": "档案未列例外；未核法规正文。",
+      "legal_status": "档案称拟禁止，不能据此确定截点法律状态。"
+    },
+    {
+      "fact_id": "MHRAPROF-F034",
+      "source_id": "MHRAPROF",
+      "locator": "L309",
+      "pinpoint": "Department for Environment, Food & Rural Affairs / Responsibilities",
+      "quote": "The proposed ban follows a UK Government consultation on  Creating a smokefree generation and tackling youth vaping published in October 2023.",
+      "statement": "英国政府于2023年10月发布 Creating a smokefree generation and tackling youth vaping 咨询；档案将其列为拟议一次性产品禁令的前序咨询。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "一次性产品",
+      "topics": [
+        "single-use",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2023-10",
+      "event_type": "发布咨询",
+      "legal_status": "咨询程序事件，非禁令生效"
+    },
+    {
+      "fact_id": "MHRAPROF-F035",
+      "source_id": "MHRAPROF",
+      "locator": "L309",
+      "pinpoint": "Department for Environment, Food & Rural Affairs / Responsibilities",
+      "quote": "The  government response to the consultation was published in January 2024.",
+      "statement": "政府于2024年1月发布对上述咨询的回应。",
+      "jurisdiction": "英国（UK；具体地域范围未细分）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "一次性产品",
+      "topics": [
+        "single-use",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2024-01",
+      "event_type": "发布咨询回应",
+      "legal_status": "咨询程序事件，非禁令生效"
+    },
+    {
+      "fact_id": "MHRAPROF-F036",
+      "source_id": "MHRAPROF",
+      "locator": "L309",
+      "pinpoint": "Department for Environment, Food & Rural Affairs / Responsibilities",
+      "quote": "Enforcement of the disposables ban will be carried out through Trading Standards officers using civil and criminal sanctions.",
+      "statement": "按档案所述安排，一次性产品禁令将由交易标准执法人员（Trading Standards officers）通过民事和刑事制裁执行；这不是对实际处罚的记录。",
+      "jurisdiction": "英格兰、苏格兰和威尔士（England, Scotland and Wales）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "监管分工",
+      "topics": [
+        "single-use",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据 MHRA 监管机构档案所列信息；非独立执法记录或法规原文。"
+    }
+  ],
+  "origin_id": "MHRA:mhra-e-cigarette-and-vape-products-regulator-profile",
+  "version_status": "uncertain",
+  "version_basis": "L109–116 标为 MHRA 的 Correspondence，更新日为 2026-03-20，L126 给出 GOV.UK 发布地址。更新日不是法规生效日；未提供截至 2026-12-22 的修订记录，且 L309 仍以将来时描述禁令。",
+  "dataset_id": null,
+  "gap": "已核 L1–418，提取 L109–309 中的版本、机构职责、登记、化学品、举报、废物管理及咨询事项。站点导航、版权、反馈表单、空白栏和个人联系资料不作政策事实。仅有机构档案，未核所链法规、登记及定义指南、咨询与回应正文；不能确认登记豁免或门槛、年龄数值、各法域正式文书编号及适用版本、一次性产品禁令的生效日、北爱尔兰禁令状态、实际执法或处罚量。"
+}

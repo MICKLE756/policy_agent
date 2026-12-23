@@ -1,0 +1,2235 @@
+{
+  "Facts": [
+    {
+      "fact_id": "WE_2_312",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L312-L313",
+      "pinpoint": "定义段 · 收集设施机构对应项 (ii)（词头缺失） ",
+      "quote": "(ii)  where the operator of a the collection facility’s registered office or principal place of \nbusiness is in Wales, the Natural Resources Body for Wales;",
+      "statement": "收集设施运营者的注册办事处或主要营业地位于威尔士时，本分项列明的机构为Natural Resources Body for Wales；定义主句未提供。",
+      "term": "收集设施机构对应项 (ii)（词头缺失）",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK / Wales",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_314",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L314-L315",
+      "pinpoint": "定义段 · 收集设施机构对应项 (iii)（词头缺失） ",
+      "quote": "(iii)  where the operator of the collection facility’s registered office or principal place of \nbusiness is in Scotland, SEPA; and",
+      "statement": "收集设施运营者的注册办事处或主要营业地位于苏格兰时，本分项列明的机构为SEPA；定义主句未提供。",
+      "term": "收集设施机构对应项 (iii)（词头缺失）",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK / Scotland",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_316",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L316-L317",
+      "pinpoint": "定义段 · 收集设施机构对应项 (iv)（词头缺失） ",
+      "quote": "(iv)  where the operator of the collection facility’s registered office or principal place of \nbusiness is in Northern Ireland, the Department of the Environment;",
+      "statement": "收集设施运营者的注册办事处或主要营业地位于北爱尔兰时，本分项列明的机构为Department of the Environment；定义主句未提供。",
+      "term": "收集设施机构对应项 (iv)（词头缺失）",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK / Northern Ireland",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_318",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L318",
+      "pinpoint": "定义段 · ATF ",
+      "quote": "“ATF” means an authorised treatment facility;",
+      "statement": "ATF是获许可处理设施（authorised。",
+      "term": "ATF",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "treatment",
+        "facility）的简称"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_319",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L319-L320",
+      "pinpoint": "定义段 · authorised representative ",
+      "quote": "“authorised representative” means any person who is established in the United Kingdom and \nwho has been appointed by a producer under regulation 14(2);",
+      "statement": "授权代表是在英国设立并由生产者依第14(2)条指定的人。",
+      "term": "authorised representative",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_321",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L321-L324",
+      "pinpoint": "定义段 · authorised treatment facility ",
+      "quote": "“authorised treatment facility” means any facility operated by an establishment or undertaking \ncarrying out treatment and which is licensed or otherwise permitted under or by virtue of any \nlegislation made in the United Kingdom, or in any part of the United Kingdom, which \nimplements Article 9 of the Directive;",
+      "statement": "获许可处理设施须由开展处理的机构或企业运营，并依据英国或其任何组成地区为实施该指令第9条制定的立法取得许可或其他准许。",
+      "term": "authorised treatment facility",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_325",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L325",
+      "pinpoint": "定义段 · collection ",
+      "quote": "“collection” has the meaning given by Article 3 the Waste Directive;",
+      "statement": "收集的含义援引《废物指令》（Waste。",
+      "term": "collection",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "Directive）第3条"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_326",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L326-L327",
+      "pinpoint": "定义段 · code of practice ",
+      "quote": "“code of practice” means the code of practice issued by the Secretary of State under regulation \n72;",
+      "statement": "实务守则指国务大臣（Secretary。",
+      "term": "code of practice",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "of",
+        "State）根据第72条发布的守则",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_328",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L328-L329",
+      "pinpoint": "定义段 · compliance fee ",
+      "quote": "“compliance fee” means a fee calculated in accordance with the methodology approved by the \nSecretary of State under regulation 76;",
+      "statement": "合规费指按国务大臣依第76条批准的方法计算的费用。",
+      "term": "compliance fee",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_330",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L330-L333",
+      "pinpoint": "定义段 · compliance period ",
+      "quote": "“compliance period” means— \n(a)  the first compliance period; or \n 8 \n(b)  any year following the first compliance period;",
+      "statement": "合规期指首个合规期或其后的任何一年。",
+      "term": "compliance period",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_334mix",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L334-L338",
+      "pinpoint": "定义段 · dangerous substance or mixture mix",
+      "quote": "“dangerous substance or mixture” means any mixture which has to be considered dangerous \nunder Directive 1999/45/EC( a) of the European Parliament and of the Council of 31st May \n1999 concerning the approximation of laws, regulations and administrative provisions of the \nMember States relating to the classification, packaging and labelling of dangerous \npreparations or any substance which fulfils the criteria for any of the following hazard classes",
+      "statement": "危险物质或混合物包括按指令1999/45/EC须视为危险的混合物。",
+      "term": "dangerous substance or mixture",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_334substance",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L334-L347",
+      "pinpoint": "定义段 · dangerous substance or mixture substance",
+      "quote": "“dangerous substance or mixture” means any mixture which has to be considered dangerous \nunder Directive 1999/45/EC( a) of the European Parliament and of the Council of 31st May \n1999 concerning the approximation of laws, regulations and administrative provisions of the \nMember States relating to the classification, packaging and labelling of dangerous \npreparations or any substance which fulfils the criteria for any of the following hazard classes \nor categories set out in Annex I of Regulation (EC) No 1272/2008( b) of the European \nParliament and of the Council of 16th December 2008 on classification, labelling and \npackaging of substances and mixtures: \n(i)  hazard classes 2.1 to 2.4, 2.6 and 2.7, 2.8 types A and B, 2.9, 2.10, 2.12, 2.13 \ncategories 1 and 2, 2.14 categories 1 and 2, 2.15 types A to F, \n(ii)  hazard classes 3.1 to 3.6, 3.7 adverse effects on sexual function and fertility or on \ndevelopment, 3.8 effects other than narcotic effects, 3.9 and 3.10, \n(iii)  hazard class 4.1, and \n(iv)  hazard class 5.1;",
+      "statement": "物质符合条例(EC)第1272/2008号附件I所列以下任一危险类别或分级标准即落入危险物质或混合物定义：2.1至2.4、2.6、2.7、2.8的A和B型、2.9、2.10、2.12、2.13及2.14各自的第1和2级、2.15的A至F型、3.1至3.6、3.7中对性功能和生育能力或发育的不良影响、3.8中麻醉作用以外的影响、3.9、3.10、4.1或5.1。",
+      "term": "dangerous substance or mixture",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_348",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L348-L349",
+      "pinpoint": "定义段 · declaration of compliance ",
+      "quote": "“declaration of compliance” means the declaration of compliance referred to in regulation \n19(1) or 39(1);",
+      "statement": "合规声明指第19(1)条或第39(1)条所述声明。",
+      "term": "declaration of compliance",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_350",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L350-L351",
+      "pinpoint": "定义段 · Department of the Environment ",
+      "quote": "“Department of the Environment” means the Department of the Environment in Northern \nIreland;",
+      "statement": "环境部特指北爱尔兰环境部。",
+      "term": "Department of the Environment",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_352",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L352-L353",
+      "pinpoint": "定义段 · designated collection facility ",
+      "quote": "“designated collection facility” means any establishment or undertaking carrying out \ncollection operations and which is approved by the Secretary of State under regulation 70;",
+      "statement": "指定收集设施指开展收集作业且经国务大臣依第70条批准的机构或企业。",
+      "term": "designated collection facility",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_354",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L354-L356",
+      "pinpoint": "定义段 · display equipment ",
+      "quote": "“display equipment” means— \n(a)  personal computer screens that fall within category 3 of Schedule 1, and \n(b)  television sets that fall within category 4 of Schedule 1;",
+      "statement": "显示设备涵盖附表1第3类个人电脑屏幕和第4类电视机。",
+      "term": "display equipment",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_357",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L357",
+      "pinpoint": "定义段 · disposal ",
+      "quote": "“disposal” has the meaning given by Article 3 the Waste Directive;",
+      "statement": "处置的含义援引《废物指令》第3条。",
+      "term": "disposal",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_358",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L358-L359",
+      "pinpoint": "定义段 · distributor ",
+      "quote": "“distributor” means any person in the supply chain who makes an item of EEE available on \nthe market but a distributor may also be a producer;",
+      "statement": "分销商指供应链上在市场提供EEE的任何人，同一人也可能是生产者。",
+      "term": "distributor",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_360",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L360-L361",
+      "pinpoint": "定义段 · distributor take back scheme ",
+      "quote": "“distributor take back scheme” means a distributor take back scheme approved by the \nSecretary of State under regulation 68;",
+      "statement": "分销商回收计划特指经国务大臣依第68条批准的分销商回收计划。",
+      "term": "distributor take back scheme",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_362",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L362",
+      "pinpoint": "定义段 · EEE ",
+      "quote": "“EEE” means electrical and electronic equipment;",
+      "statement": "EEE是电气电子设备（electrical。",
+      "term": "EEE",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "and",
+        "electronic",
+        "equipment）的简称",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_363",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L363-L364",
+      "pinpoint": "定义段 · EEE producer registration number ",
+      "quote": "“EEE producer registration number” means the registration number issued to a producer or \ntheir authorised representative by the appropriate authority under regulation 26;",
+      "statement": "EEE生产者注册号指相应主管机关依第26条向生产者或其授权代表签发的编号。",
+      "term": "EEE producer registration number",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_365",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L365-L368",
+      "pinpoint": "定义段 · electrical and electronic equipment ",
+      "quote": "“electrical and electronic equipment” means equipment which is dependent on electric \ncurrents or electromagnetic fields in order to work properly and equipment for the generation, \ntransfer and measurement of such currents and fields and designed for use with a voltage \nrating not exceeding 1,000 volts for alternating current and 1,500 volts for direct current;",
+      "statement": "电气电子设备包括依赖电流或电磁场才能正常工作的设备及用于产生、传输和测量这些电流和场的设备，设计使用的额定电压上限为交流1,000伏、直流1,500伏。",
+      "term": "electrical and electronic equipment",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_369",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L369",
+      "pinpoint": "定义段 · end-user ",
+      "quote": "“end-user” means any person who uses a piece of EEE;",
+      "statement": "最终用户指使用某件EEE的任何人。",
+      "term": "end-user",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_370",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L370",
+      "pinpoint": "定义段 · enforcement authority ",
+      "quote": "“enforcement authority” has the meaning given in regulation 87(5);",
+      "statement": "执法机关的含义援引第87(5)条。",
+      "term": "enforcement authority",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_371",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L371",
+      "pinpoint": "定义段 · enforcement notice ",
+      "quote": "“enforcement notice” means a notice in writing served in accordance with regulation 88;",
+      "statement": "执法通知指依第88条送达的书面通知。",
+      "term": "enforcement notice",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_372",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L372",
+      "pinpoint": "定义段 · enforcement officer ",
+      "quote": "“enforcement officer” has the meaning given in regulation 89(15)(b);",
+      "statement": "执法人员的含义援引第89(15)(b)条。",
+      "term": "enforcement officer",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_373",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L373-L374",
+      "pinpoint": "定义段 · Environment Agency ",
+      "quote": "“Environment Agency” means the body established under section 1(1) of the Environment Act \n1995( c);",
+      "statement": "环境署指依据《1995年环境法》（Environment。",
+      "term": "Environment Agency",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "Act",
+        "1995）第1(1)条设立的机构",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_375i-ii",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L375-L385",
+      "pinpoint": "定义段 · evidence note i-ii",
+      "quote": "“evidence note” means an evidence note issued, in the format approved by the Secretary of \nState under regulation 73, by— \n                                                                                                                                            \n(a) OJ No L 200, 30.7.1999, p.1. \n(b) OJ No L 353, 31.12.2008, p.1. \n(c) 1995 c. 25. \n 9 \n(a)  an operator of an AATF, as evidence of the receipt of tonnage of WEEE specified in the \nnote for \n(i)  reuse as a whole appliance, or \n(ii)  treatment at an ATF, or",
+      "statement": "证明单可由AATF运营者按国务大臣依第73条批准的格式签发，证明收到单上所列吨数的WEEE用于整机再使用或在ATF处理。",
+      "term": "evidence note",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_375iii-iv",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L375-L389",
+      "pinpoint": "定义段 · evidence note iii-iv",
+      "quote": "“evidence note” means an evidence note issued, in the format approved by the Secretary of \nState under regulation 73, by— \n                                                                                                                                            \n(a) OJ No L 200, 30.7.1999, p.1. \n(b) OJ No L 353, 31.12.2008, p.1. \n(c) 1995 c. 25. \n 9 \n(a)  an operator of an AATF, as evidence of the receipt of tonnage of WEEE specified in the \nnote for \n(i)  reuse as a whole appliance, or \n(ii)  treatment at an ATF, or \nan approved exporter, as evidence of the receipt for export of tonnage specified in the \nnote for: \n(iii)  WEEE for reuse as a whole appliance outside the United Kingdom, or \n(iv)  used EEE for reuse as a whole appliance outside the United Kingdom;",
+      "statement": "证明单可由获批出口商按国务大臣依第73条批准的格式签发，证明收到单上所列吨数的WEEE或用过的EEE供出口至英国境外整机再使用。",
+      "term": "evidence note",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "enforcement",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_390",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L390-L393",
+      "pinpoint": "定义段 · exporter ",
+      "quote": "“exporter” means a person who, in the ordinary course of conduct of a trade, occupation or \nprofession, exports— \n(a)  used EEE for reuse as a whole appliance outside the United Kingdom; or \n(b)  WEEE for treatment, recovery or recycling outside the United Kingdom;",
+      "statement": "出口商指在通常商业、职业或专业活动中出口用过的EEE供英国境外整机再使用，或出口WEEE供英国境外处理、回收利用或再循环的人。",
+      "term": "exporter",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_394a",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L394-L397",
+      "pinpoint": "定义段 · financial year a",
+      "quote": "“financial year” in relation to a scheme member— \n(a)  where that scheme member is a company is determined as provided in— \n(i)  section 390(1) to (3) of the Companies Act 2006( a), or \n(ii)  article 231(1) to (3) of the Companies (Northern Ireland) Order 1986( b); and",
+      "statement": "计划成员为公司时，财政年度按《Companies Act 2006》第390(1)至(3)款或《Companies (Northern Ireland) Order 1986》第231(1)至(3)款确定。",
+      "term": "financial year",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_394b",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L394-L401",
+      "pinpoint": "定义段 · financial year b",
+      "quote": "“financial year” in relation to a scheme member— \n(a)  where that scheme member is a company is determined as provided in— \n(i)  section 390(1) to (3) of the Companies Act 2006( a), or \n(ii)  article 231(1) to (3) of the Companies (Northern Ireland) Order 1986( b); and \n(b)  in any other case has the meaning given in— \n(i)  section 390(4) of the Companies Act 2006, or \n(ii)  article 231(4) of the Companies (Northern Ireland) Order 1986, \nbut as if the reference there to an undertaking were a reference to that scheme member;",
+      "statement": "其他计划成员的财政年度按《Companies Act 2006》第390(4)款或《Companies (Northern Ireland) Order 1986》第231(4)款确定，其中企业视为该计划成员。",
+      "term": "financial year",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_402",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L402-L403",
+      "pinpoint": "定义段 · first compliance period ",
+      "quote": "“first compliance period” means the period commencing on 1st January 2014 and ending with \n31st December 2014;",
+      "statement": "首个合规期为2014年1月1日至2014年12月31日。",
+      "term": "first compliance period",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2014-01-01/2014-12-31"
+    },
+    {
+      "fact_id": "WE_2_404",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L404",
+      "pinpoint": "定义段 · first quarter period ",
+      "quote": "“first quarter period” means a period commencing on 1st January and ending with 31st March;",
+      "statement": "第一季度期间为1月1日至3月31日。",
+      "term": "first quarter period",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_405",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L405-L406",
+      "pinpoint": "定义段 · fourth quarter period ",
+      "quote": "“fourth quarter period” means a period commencing on 1st October and ending with 31st \nDecember;",
+      "statement": "第四季度期间为10月1日至12月31日。",
+      "term": "fourth quarter period",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_407",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L407",
+      "pinpoint": "定义段 · gas discharge lamp ",
+      "quote": "“gas discharge lamp” means a gas discharge lamp that falls within category 5 of Schedule 1;",
+      "statement": "气体放电灯限定为附表1第5类中的气体放电灯。",
+      "term": "gas discharge lamp",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_408",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L408",
+      "pinpoint": "定义段 · hazardous waste ",
+      "quote": "“hazardous waste” has the meaning given by Article 3 of the Waste Directive;",
+      "statement": "危险废物的含义援引《废物指令》第3条。",
+      "term": "hazardous waste",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_409",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L409-L412",
+      "pinpoint": "定义段 · in vitro diagnostic medical device ",
+      "quote": "“in vitro diagnostic medical device” means an in vitro diagnostic device or accessory within \nthe meaning of respectively, point (b) or (c) of Article 1(2) of Directive 98/79/EC( c) of the \nEuropean Parliament and of the Council of 27 October 1998 on in vitro diagnostic medical \ndevices which are EEE;",
+      "statement": "体外诊断医疗器械指分别符合指令98/79/EC第1(2)(b)或(c)点的体外诊断器械或附件，且须属于EEE。",
+      "term": "in vitro diagnostic medical device",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_413",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L413",
+      "pinpoint": "定义段 · issue ",
+      "quote": "“issue” in relation to an evidence note means to sell or otherwise supply to any person;",
+      "statement": "就证明单（evidence。",
+      "term": "issue",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "note）而言，签发指向任何人出售或以其他方式供应证明单",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_414",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L414-L417",
+      "pinpoint": "定义段 · large-scale stationary industrial tools ",
+      "quote": "“large-scale stationary industrial tools” means a large-scale assembly of machines, equipment, \nand/or components, functioning together for a specific application, permanently installed and \nde-installed by professionals at a given place, and used and maintained by professionals in an \nindustrial manufacturing facility or research and development facility;",
+      "statement": "大型固定工业工具指为特定用途共同运作的机器、设备或组件的大型组合，由专业人员在指定地点永久性安装并由专业人员拆卸，在工业制造或研发设施中由专业人员使用和维护。",
+      "term": "large-scale stationary industrial tools",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_418",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L418-L423",
+      "pinpoint": "定义段 · large scale fixed installations ",
+      "quote": "“large scale fixed installations” means a large–size combination of several types of apparatus \nand, where applicable, other devices which: \n(a)  are assembled, installed and de-installed by professionals \n(b)  are intended to be used permanently as part of a building or a structure at a pre-defined \nand dedicated location; and \n(c)  can only be replaced by the same specifically designed equipment;",
+      "statement": "大型固定装置指多类器具及适用时其他设备的大型组合，须由专业人员组装、安装和拆卸，拟在预先指定的专用地点永久作为建筑物或构筑物的一部分使用，且只能由相同的专门设计设备替换。",
+      "term": "large scale fixed installations",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_429",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L429-L430",
+      "pinpoint": "定义段 · LED light source ",
+      "quote": "“LED light source” means a product that falls within category 5 of Schedule 1 and which uses \nan integrated light emitting diode as its light source;",
+      "statement": "LED光源指属于附表1第5类且以集成发光二极管为光源的产品。",
+      "term": "LED light source",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_431",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L431-L433",
+      "pinpoint": "定义段 · making available on the market ",
+      "quote": "“making available on the market” means any supply of a product for distribution, consumption \nor use on the market of a Member State in the course of a commercial activity, whether in \nreturn for payment or free of charge;",
+      "statement": "在市场提供指在商业活动中为成员国市场的分销、消费或使用而供应产品，无论有偿还是免费。",
+      "term": "making available on the market",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_434",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L434-L436",
+      "pinpoint": "定义段 · medical device ",
+      "quote": "“medical device” means a medical device or accessory within the meaning of, respectively, \npoint (a) or (b) of Article 1(2) of Council Directive 93/42/EEC( a) of 14 June 1993 concerning \nmedical devices which are WEEE;",
+      "statement": "医疗器械在此指分别符合指令93/42/EEC第1(2)(a)或(b)点且属于WEEE的医疗器械或附件。",
+      "term": "medical device",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_437",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L437",
+      "pinpoint": "定义段 · Member State ",
+      "quote": "“Member State” includes Norway, Iceland and Lichtenstein( b) ;",
+      "statement": "成员国范围包括挪威、冰岛和列支敦士登（原文Lichtenstein）。",
+      "term": "Member State",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_438",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L438-L439",
+      "pinpoint": "定义段 · Natural Resources Body for Wales ",
+      "quote": "“Natural Resources Body for Wales” means the body established by article 3 of the Natural \nResources Body for Wales (Establishment) Order 2012( c);",
+      "statement": "威尔士自然资源机构指依《Natural。",
+      "term": "Natural Resources Body for Wales",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "Resources",
+        "Body",
+        "for",
+        "Wales",
+        "(Establishment)",
+        "Order",
+        "2012》第3条设立的机构",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_440",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L440",
+      "pinpoint": "定义段 · new scheme ",
+      "quote": "“new scheme” has the meaning given in regulation 14(9)(a);",
+      "statement": "新计划的含义援引第14(9)(a)条。",
+      "term": "new scheme",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_441",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L441-L442",
+      "pinpoint": "定义段 · non-obligated WEEE ",
+      "quote": "“non-obligated WEEE” means WEEE received by an AATF or approved exporter other than \nfrom or on behalf of a scheme;",
+      "statement": "非义务类WEEE指AATF或获批出口商收到的、既非来自计划也非由他人代表计划交付的WEEE。",
+      "term": "non-obligated WEEE",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_443",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L443-L445",
+      "pinpoint": "定义段 · non-road mobile machinery ",
+      "quote": "“non-road mobile machinery” means machinery, with an on-board power source, the operation \nof which requires either mobility or continuous or semi-continuous movement between a \nsuccession of fixed working locations while working;",
+      "statement": "非道路移动机械指带机载动力源、作业时须具备移动能力或须在一系列固定作业地点间连续或半连续移动的机械。",
+      "term": "non-road mobile machinery",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_446",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L446",
+      "pinpoint": "定义段 · old scheme ",
+      "quote": "“old scheme” has the meaning given in regulation 14(9);",
+      "statement": "旧计划的含义援引第14(9)条。",
+      "term": "old scheme",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_447",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L447-L448",
+      "pinpoint": "定义段 · operator of an AATF ",
+      "quote": "“operator of an AATF” means the operator of a treatment facility that has been approved \nunder regulation 61;",
+      "statement": "AATF运营者指依第61条获批的处理设施的运营者。",
+      "term": "operator of an AATF",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_449",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L449-L450",
+      "pinpoint": "定义段 · operator of a collection facility ",
+      "quote": "“operator of a collection facility” means the operator of an establishment or undertaking \ncarrying out collection operations;",
+      "statement": "收集设施运营者指开展收集作业的机构或企业的运营者。",
+      "term": "operator of a collection facility",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_451",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L451-L452",
+      "pinpoint": "定义段 · operator of a scheme ",
+      "quote": "“operator of a scheme” means the operator of a scheme that has been approved under \nregulation 55;",
+      "statement": "计划运营者指依第55条获批的计划的运营者。",
+      "term": "operator of a scheme",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_453",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L453-L454",
+      "pinpoint": "定义段 · operator of a proposed scheme ",
+      "quote": "“operator of a proposed scheme” means the operator of a proposed scheme that is the subject \nof an application for approval made under regulation 55;",
+      "statement": "拟议计划运营者指已依第55条提出批准申请的拟议计划的运营者。",
+      "term": "operator of a proposed scheme",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_455",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L455-L456",
+      "pinpoint": "定义段 · placing on the market ",
+      "quote": "“placing on the market” means the first making available of a product on the market within the \nterritory of a Member State on a professional basis;",
+      "statement": "投放市场指以职业经营方式首次在某成员国境内市场提供产品。",
+      "term": "placing on the market",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "market",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_457",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L457-L458",
+      "pinpoint": "定义段 · Planning Appeals Commission ",
+      "quote": "“Planning Appeals Commission” means the Planning Appeals Commission constituted under \nArticle 110 of the Planning (Northern Ireland) Order 1991( d);",
+      "statement": "规划上诉委员会指依据《Planning。",
+      "term": "Planning Appeals Commission",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "(Northern",
+        "Ireland)",
+        "Order",
+        "1991》第110条组成的委员会",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_459",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L459",
+      "pinpoint": "定义段 · premises ",
+      "quote": "“premises” includes any land or means of transport;",
+      "statement": "场所包括任何土地或运输工具。",
+      "term": "premises",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_460",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L460-L461",
+      "pinpoint": "定义段 · preparing for re-use ",
+      "quote": "“preparing for re-use” has the meaning given by Article 3 of, and Annex I of the Waste \nDirective;",
+      "statement": "再使用准备的含义援引《废物指令》第3条及附件I。",
+      "term": "preparing for re-use",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_462",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L462",
+      "pinpoint": "定义段 · prevention ",
+      "quote": "“prevention” has the meaning given by Article 3 of, and Annex I of the Waste Directive;",
+      "statement": "预防的含义援引《废物指令》第3条及附件I。",
+      "term": "prevention",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_463a",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L463-L469",
+      "pinpoint": "定义段 · producer a",
+      "quote": "“producer” means any natural or legal person who, irrespective of the selling technique used, \nincluding by means of distance communication in accordance with Directive 97/7/EC( e) of the \nEuropean Parliament and of the Council of 20 May 1997 on the protection of consumers in \nrespect of distance contracts— \n(a)  is established in a Member State and manufactures EEE under his own name or \ntrademark, or has EEE designed or manufactured and markets it under his own name or \ntrademark within the territory of that Member State;",
+      "statement": "生产者定义的独立路径(a)适用于自然人或法人，销售技术包括指令97/7/EC所述远程通信：在某成员国设立，以自有名称或商标制造EEE，或委托设计或制造EEE并以自有名称或商标在该国境内营销。",
+      "term": "producer",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "online",
+        "access",
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_463b",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L463-L481",
+      "pinpoint": "定义段 · producer b",
+      "quote": "“producer” means any natural or legal person who, irrespective of the selling technique used, \nincluding by means of distance communication in accordance with Directive 97/7/EC( e) of the \nEuropean Parliament and of the Council of 20 May 1997 on the protection of consumers in \nrespect of distance contracts— \n(a)  is established in a Member State and manufactures EEE under his own name or \ntrademark, or has EEE designed or manufactured and markets it under his own name or \ntrademark within the territory of that Member State; \n(b)  is established in a Member State and resells within the territory of that Member State, \nunder his own name or trademark, equipment produced by other suppliers, a reseller not \n                                                                                                                                            \n(a) OJ No. L169, 12.7.1993, p.1. \n(b) The Directive applies to Norway, Iceland and Lichtenstein by Decision 82/2004 of the European Economic Area Joint \nCommittee of 8th June 2004. OJ No. L349, 25.11.2004, p.39. \n(c) S.I. 2012/1903 (W.230) to which there are amendments not relevant to these Regulations. \n(d) S.I. 1991/1220 (N.I. 19) as amended by S.I. 1999/663 and S.I. 2003/430 (N.I.8). \n(e) OJ No. L144, 4.6.1997, p. 19. \n 11  \nbeing regarded as the “producer” if the brand of the producer appears on the equipment, \nas provided for in sub-paragraph (a);",
+      "statement": "生产者定义的独立路径(b)适用于自然人或法人，销售技术包括指令97/7/EC所述远程通信：在某成员国设立并在该国境内以自有名称或商标转售其他供应商生产的设备，但设备标有(a)项生产者品牌时转售者不依本项视为生产者。",
+      "term": "producer",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "online",
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_463c",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L463-L483",
+      "pinpoint": "定义段 · producer c",
+      "quote": "“producer” means any natural or legal person who, irrespective of the selling technique used, \nincluding by means of distance communication in accordance with Directive 97/7/EC( e) of the \nEuropean Parliament and of the Council of 20 May 1997 on the protection of consumers in \nrespect of distance contracts— \n(a)  is established in a Member State and manufactures EEE under his own name or \ntrademark, or has EEE designed or manufactured and markets it under his own name or \ntrademark within the territory of that Member State; \n(b)  is established in a Member State and resells within the territory of that Member State, \nunder his own name or trademark, equipment produced by other suppliers, a reseller not \n                                                                                                                                            \n(a) OJ No. L169, 12.7.1993, p.1. \n(b) The Directive applies to Norway, Iceland and Lichtenstein by Decision 82/2004 of the European Economic Area Joint \nCommittee of 8th June 2004. OJ No. L349, 25.11.2004, p.39. \n(c) S.I. 2012/1903 (W.230) to which there are amendments not relevant to these Regulations. \n(d) S.I. 1991/1220 (N.I. 19) as amended by S.I. 1999/663 and S.I. 2003/430 (N.I.8). \n(e) OJ No. L144, 4.6.1997, p. 19. \n 11  \nbeing regarded as the “producer” if the brand of the producer appears on the equipment, \nas provided for in sub-paragraph (a); \n(c)  is established in a Member State and places on the market of that Member State, on a \nprofessional basis, EEE from a third country or from another Member State; or",
+      "statement": "生产者定义的独立路径(c)适用于自然人或法人，销售技术包括指令97/7/EC所述远程通信：在某成员国设立，并以职业经营方式将第三国或另一成员国的EEE投放该成员国市场。",
+      "term": "producer",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "online",
+        "access",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_463d",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L463-L486",
+      "pinpoint": "定义段 · producer d",
+      "quote": "“producer” means any natural or legal person who, irrespective of the selling technique used, \nincluding by means of distance communication in accordance with Directive 97/7/EC( e) of the \nEuropean Parliament and of the Council of 20 May 1997 on the protection of consumers in \nrespect of distance contracts— \n(a)  is established in a Member State and manufactures EEE under his own name or \ntrademark, or has EEE designed or manufactured and markets it under his own name or \ntrademark within the territory of that Member State; \n(b)  is established in a Member State and resells within the territory of that Member State, \nunder his own name or trademark, equipment produced by other suppliers, a reseller not \n                                                                                                                                            \n(a) OJ No. L169, 12.7.1993, p.1. \n(b) The Directive applies to Norway, Iceland and Lichtenstein by Decision 82/2004 of the European Economic Area Joint \nCommittee of 8th June 2004. OJ No. L349, 25.11.2004, p.39. \n(c) S.I. 2012/1903 (W.230) to which there are amendments not relevant to these Regulations. \n(d) S.I. 1991/1220 (N.I. 19) as amended by S.I. 1999/663 and S.I. 2003/430 (N.I.8). \n(e) OJ No. L144, 4.6.1997, p. 19. \n 11  \nbeing regarded as the “producer” if the brand of the producer appears on the equipment, \nas provided for in sub-paragraph (a); \n(c)  is established in a Member State and places on the market of that Member State, on a \nprofessional basis, EEE from a third country or from another Member State; or \n(d)  sells EEE by means of distance communication directly to private households or to users \nother than private households in a Member State, and is established in another Member \nState or in a third country.",
+      "statement": "生产者定义的独立路径(d)适用于自然人或法人，销售技术包括指令97/7/EC所述远程通信：在另一成员国或第三国设立，通过远程通信直接向某成员国的私人家庭或非私人家庭用户销售EEE。",
+      "term": "producer",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "online",
+        "access",
+        "customs",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_474footnote",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L474-L475",
+      "pinpoint": "定义段 · Member State（脚注b） footnote",
+      "quote": "(b) The Directive applies to Norway, Iceland and Lichtenstein by Decision 82/2004 of the European Economic Area Joint \nCommittee of 8th June 2004. OJ No. L349, 25.11.2004, p.39.",
+      "statement": "脚注说明，根据欧洲经济区联合委员会（European Economic Area Joint Committee）第82/2004号决定，该指令适用于挪威、冰岛和列支敦士登。",
+      "term": "Member State（脚注b）",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_487",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L487-L488",
+      "pinpoint": "定义段 · proposed scheme ",
+      "quote": "“proposed scheme” means a proposed scheme that is the subject of an application for approval \nmade under regulation 55;",
+      "statement": "拟议计划指已根据第55条提出批准申请的拟议计划。",
+      "term": "proposed scheme",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_489",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L489-L493",
+      "pinpoint": "定义段 · quarter period ",
+      "quote": "“quarter period” means— \n(a)  the first quarter period; \n(b)  the second quarter period; \n(c)  the third quarter period; \n(d)  the fourth quarter period;",
+      "statement": "季度期间可指第一、第二、第三或第四季度期间。",
+      "term": "quarter period",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_494",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L494-L495",
+      "pinpoint": "定义段 · recovery ",
+      "quote": "“recovery” has the meaning given by Article 3 of and Annex II of the Waste Directive, and \n“recover”, “recovered” and “recovery operation” shall be construed accordingly;",
+      "statement": "回收利用（recovery）的含义援引《废物指令》第3条及附件II，recover、recovered及recovery。",
+      "term": "recovery",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "operation相应解释"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_496",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L496-L497",
+      "pinpoint": "定义段 · recycling ",
+      "quote": "“recycling” has the meaning given by Article 3 of the Waste Directive and “recycled” and \n“recycling operation” shall be construed accordingly;",
+      "statement": "再循环（recycling）的含义援引《废物指令》第3条，recycled及recycling。",
+      "term": "recycling",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "operation相应解释"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_498",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L498-L499",
+      "pinpoint": "定义段 · register of producers ",
+      "quote": "“register of producers” means the register of producers maintained by the appropriate \nauthority under regulation 77;",
+      "statement": "生产者登记册指相应主管机关根据第77条维护的生产者登记册。",
+      "term": "register of producers",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_500",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L500-L504",
+      "pinpoint": "定义段 · registered in the United Kingdom ",
+      "quote": "“registered in the United Kingdom” means— \n(a)  registered under the Companies Act 2006 or under the former Companies Acts (as \ndefined in that Act); or \n(b)  registered, or deemed to be registered, under the Companies (Northern Ireland) Order \n1986 or under the former Companies Acts (as defined in that Order);",
+      "statement": "在英国注册包括依《Companies。",
+      "term": "registered in the United Kingdom",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "Act",
+        "2006》或其界定的旧公司法注册，或依《Companies",
+        "(Northern",
+        "Ireland)",
+        "Order",
+        "1986》或该令界定的旧公司法注册或视为注册",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_505",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L505",
+      "pinpoint": "定义段 · relevant approval period ",
+      "quote": "“relevant approval period” has the meaning given in regulation 61(7);",
+      "statement": "相关批准期的含义援引第61(7)条。",
+      "term": "relevant approval period",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_506a",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L506-L509",
+      "pinpoint": "定义段 · relevant authorisation a",
+      "quote": "“relevant authorisation” means— \n(a)  a permit granted under regulation 13(1) of the Environmental Permitting (England and \nWales) Regulations 2010( a) or regulation 11 of the Pollution Prevention and Control \n(Scotland) Regulations 2012( b);",
+      "statement": "相关授权的备选形式(a)为依据英格兰和威尔士2010年环境许可条例第13(1)条或苏格兰2012年污染防治条例第11条授予的许可。",
+      "term": "relevant authorisation",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_506b",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L506-L512",
+      "pinpoint": "定义段 · relevant authorisation b",
+      "quote": "“relevant authorisation” means— \n(a)  a permit granted under regulation 13(1) of the Environmental Permitting (England and \nWales) Regulations 2010( a) or regulation 11 of the Pollution Prevention and Control \n(Scotland) Regulations 2012( b); \n(b)  an exempt waste operation under the Environmental Permitting (England and Wales) \nRegulations 2010 or any other operation exempt from the requirements of section \n33(1)(a) and (b) of the Environmental Protection Act 1990 under those Regulations;",
+      "statement": "相关授权的备选形式(b)为英格兰和威尔士2010年环境许可条例下的豁免废物作业，或据该条例免于遵守1990年环境保护法第33(1)(a)及(b)项要求的其他作业。",
+      "term": "relevant authorisation",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_506c",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L506-L514",
+      "pinpoint": "定义段 · relevant authorisation c",
+      "quote": "“relevant authorisation” means— \n(a)  a permit granted under regulation 13(1) of the Environmental Permitting (England and \nWales) Regulations 2010( a) or regulation 11 of the Pollution Prevention and Control \n(Scotland) Regulations 2012( b); \n(b)  an exempt waste operation under the Environmental Permitting (England and Wales) \nRegulations 2010 or any other operation exempt from the requirements of section \n33(1)(a) and (b) of the Environmental Protection Act 1990 under those Regulations; \n(c)  an exemption registered or otherwise permitted under regulations 17 and 19 of the Waste \nManagement Licensing (Scotland) Regulations 2011( c);",
+      "statement": "相关授权的备选形式(c)为依苏格兰2011年废物管理许可条例第17及19条登记或以其他方式准许的豁免。",
+      "term": "relevant authorisation",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_506d",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L506-L516",
+      "pinpoint": "定义段 · relevant authorisation d",
+      "quote": "“relevant authorisation” means— \n(a)  a permit granted under regulation 13(1) of the Environmental Permitting (England and \nWales) Regulations 2010( a) or regulation 11 of the Pollution Prevention and Control \n(Scotland) Regulations 2012( b); \n(b)  an exempt waste operation under the Environmental Permitting (England and Wales) \nRegulations 2010 or any other operation exempt from the requirements of section \n33(1)(a) and (b) of the Environmental Protection Act 1990 under those Regulations; \n(c)  an exemption registered or otherwise permitted under regulations 17 and 19 of the Waste \nManagement Licensing (Scotland) Regulations 2011( c); \n(d)  a permit granted under regulation 10 of the Pollution Prevention and Control (Industrial \nEmissions) Regulations (Northern Ireland) 2013(d);",
+      "statement": "相关授权的备选形式(d)为根据北爱尔兰2013年污染防治（工业排放）条例第10条授予的许可。",
+      "term": "relevant authorisation",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_506e",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L506-L518",
+      "pinpoint": "定义段 · relevant authorisation e",
+      "quote": "“relevant authorisation” means— \n(a)  a permit granted under regulation 13(1) of the Environmental Permitting (England and \nWales) Regulations 2010( a) or regulation 11 of the Pollution Prevention and Control \n(Scotland) Regulations 2012( b); \n(b)  an exempt waste operation under the Environmental Permitting (England and Wales) \nRegulations 2010 or any other operation exempt from the requirements of section \n33(1)(a) and (b) of the Environmental Protection Act 1990 under those Regulations; \n(c)  an exemption registered or otherwise permitted under regulations 17 and 19 of the Waste \nManagement Licensing (Scotland) Regulations 2011( c); \n(d)  a permit granted under regulation 10 of the Pollution Prevention and Control (Industrial \nEmissions) Regulations (Northern Ireland) 2013(d); \n(e)  an exemption registered under regulation 18 of the Waste Management Licensing \nRegulations (Northern Ireland) 2003( e), or",
+      "statement": "相关授权的备选形式(e)为依北爱尔兰2003年废物管理许可条例第18条登记的豁免。",
+      "term": "relevant authorisation",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_506f",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L506-L520",
+      "pinpoint": "定义段 · relevant authorisation f",
+      "quote": "“relevant authorisation” means— \n(a)  a permit granted under regulation 13(1) of the Environmental Permitting (England and \nWales) Regulations 2010( a) or regulation 11 of the Pollution Prevention and Control \n(Scotland) Regulations 2012( b); \n(b)  an exempt waste operation under the Environmental Permitting (England and Wales) \nRegulations 2010 or any other operation exempt from the requirements of section \n33(1)(a) and (b) of the Environmental Protection Act 1990 under those Regulations; \n(c)  an exemption registered or otherwise permitted under regulations 17 and 19 of the Waste \nManagement Licensing (Scotland) Regulations 2011( c); \n(d)  a permit granted under regulation 10 of the Pollution Prevention and Control (Industrial \nEmissions) Regulations (Northern Ireland) 2013(d); \n(e)  an exemption registered under regulation 18 of the Waste Management Licensing \nRegulations (Northern Ireland) 2003( e), or \n(f)  a waste management licence granted under article 8 of the Waste and Contaminated Land \n(Northern Ireland) Order 1997( f);",
+      "statement": "相关授权的备选形式(f)为根据北爱尔兰1997年废物与受污染土地令第8条授予的废物管理许可证。",
+      "term": "relevant authorisation",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_521",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L521-L522",
+      "pinpoint": "定义段 · relevant compliance period ",
+      "quote": "“relevant compliance period” means any compliance period, or any part of a compliance \nperiod, in respect of which any person has any obligation under these Regulations;",
+      "statement": "相关合规期指任何人根据本条例承担任何义务所对应的合规期或其中一部分。",
+      "term": "relevant compliance period",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "WE_2_531",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L531-L533",
+      "pinpoint": "定义段 · reprocessor ",
+      "quote": "“reprocessor” means a person who, in the ordinary course of conduct of a trade, occupation or \nprofession, carries out one or more activities of recovery or recycling and who holds a relevant \nauthorisation;",
+      "statement": "再加工者指在通常商业、职业或专业活动中开展一项或多项回收利用或再循环活动且持有相关授权的人。",
+      "term": "reprocessor",
+      "kind": "definition",
+      "family": "环境与废弃物管理",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）",
+      "topics": [
+        "environment",
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null
+    }
+  ],
+  "origin_id": "legislation.gov.uk:uksi/2013/3113",
+  "version_status": "uncertain",
+  "version_basis": "S26题名及legislation.gov.uk/uksi/2013/3113/pdfs/uksi_20133113_en.pdf指向The Waste Electrical and Electronic Equipment Regulations 2013英文原始PDF，as-made仅标识该底本。WE快照哈希为ff005202dc5a2b54ebecfaa03f74eef901507aef91940bdb9dc16cc7dbca59bf。本段无修订沿革、生效或废止记录，不能确认2026-12-22适用版本。",
+  "dataset_id": null,
+  "gap": "已核L312–L534定义段及夹页脚注。L312–317缺词头及前项，仅提取地域对应；L534的removal缺结果条件，未提取。页码、刊载信息和引文编号不另作政策事件。未提供定义条号、适用范围与排除、附表1、后续实体义务、处罚、过渡及修订文本；援引条款、Waste Directive及其他外部文书均未核。待查上述内容及雾化设备具体技术属性；本段未点名雾化产品，不能据此确定其归类、回收责任或实际执法。"
+}

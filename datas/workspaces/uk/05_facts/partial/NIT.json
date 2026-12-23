@@ -1,0 +1,628 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F42628a18a52e-1-1",
+      "source_id": "NIT",
+      "locator": "L107-L108",
+      "pinpoint": "CDSSG08020｜Published",
+      "quote": "Published: \n 7 July 2022",
+      "statement": "手册页标示的发布日期为 2022-07-07；不是税制生效日。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2022-07-07",
+      "event_type": "手册发布",
+      "legal_status": "网页元数据，非立法事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-2",
+      "source_id": "NIT",
+      "locator": "L109-L111",
+      "pinpoint": "CDSSG08020｜Updated",
+      "quote": "Updated: \n\n 21 December 2026 - See all updates",
+      "statement": "手册页标示的更新日期为 2026-12-21；不是税制生效日。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-12-21",
+      "event_type": "手册更新",
+      "legal_status": "网页元数据，非立法事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-3",
+      "source_id": "NIT",
+      "locator": "L125",
+      "pinpoint": "CDSSG08020｜Commodity Codes and Taxes",
+      "quote": "The taxes that apply to the goods being declared can be identified by using the UK Global Tariff or NI Online Tariff on Gov.UK.",
+      "statement": "申报货物适用哪些税，可查 UK Global Tariff 或 NI Online Tariff。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "按手册对查询功能、表格或风险的文字说明记录；非执行样本。"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-4",
+      "source_id": "NIT",
+      "locator": "L127-L130",
+      "pinpoint": "CDSSG08020｜Commodity Codes and Taxes",
+      "quote": "The correct Online Tariff must be used according to:\n\n where the goods are being declared (in GB or NI)\n and whether the goods are 'at risk' of moving on to the EU or not.",
+      "statement": "申报人必须结合申报地（GB 或 NI）及货物是否有继续流向欧盟的风险（at risk），选择正确的在线税则。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "选择适用的在线税则",
+      "conditions": "在 GB 或 NI 申报；考虑货物是否有继续流向 EU 的风险。",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-5",
+      "source_id": "NIT",
+      "locator": "L137-L140",
+      "pinpoint": "CDSSG08020｜Which Tariff Measures apply in Northern Ireland ?",
+      "quote": "Which Tariff Measures apply in Northern Ireland ?\n\n Status of the goods \n | Tariff Measures Applicable",
+      "statement": "北爱尔兰进口表按货物状态（Status of the goods）列出适用的管制措施；此表不是关税计算表。",
+      "jurisdiction": "英国：北爱尔兰（NI）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "按手册对查询功能、表格或风险的文字说明记录；非执行样本。"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-6",
+      "source_id": "NIT",
+      "locator": "L142-L143",
+      "pinpoint": "CDSSG08020｜Which Tariff Measures apply in Northern Ireland ?｜NIDOM",
+      "quote": "NIDOM\n | EU control measures applied only",
+      "statement": "进口到北爱尔兰的货物状态为 NIDOM 时，仅适用欧盟的管制措施（指单证要求）。",
+      "jurisdiction": "英国：北爱尔兰（NI）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "北爱尔兰进口申报的管制措施适用方（原文未具体指名）",
+      "action": "仅适用欧盟的管制措施",
+      "conditions": "货物进口北爱尔兰；Status of the goods 为 NIDOM",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-7",
+      "source_id": "NIT",
+      "locator": "L145-L146",
+      "pinpoint": "CDSSG08020｜Which Tariff Measures apply in Northern Ireland ?｜NIIMP",
+      "quote": "NIIMP\n | UK and EU control measures applied",
+      "statement": "进口到北爱尔兰的货物状态为 NIIMP 时，同时适用英国和欧盟的管制措施（指单证要求）。",
+      "jurisdiction": "英国：北爱尔兰（NI）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "北爱尔兰进口申报的管制措施适用方（原文未具体指名）",
+      "action": "同时适用英国和欧盟的管制措施",
+      "conditions": "货物进口北爱尔兰；Status of the goods 为 NIIMP",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-8",
+      "source_id": "NIT",
+      "locator": "L149-L152",
+      "pinpoint": "CDSSG08020｜Which Customs Duty applies in Northern Ireland ?",
+      "quote": "Which Customs Duty applies in Northern Ireland ?\n\n AI Code \n | Duty Calculation",
+      "statement": "北爱尔兰关税计算表列示的是附加信息代码（AI Code）与关税计算方式（Duty Calculation）的对应关系，并非税率数值。",
+      "jurisdiction": "英国：北爱尔兰（NI）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "按手册对查询功能、表格或风险的文字说明记录；非执行样本。"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-9",
+      "source_id": "NIT",
+      "locator": "L154-L155",
+      "pinpoint": "CDSSG08020｜Which Customs Duty applies in Northern Ireland ?｜NIDOM with NIREM",
+      "quote": "NIDOM with NIREM\n | No duty calculated",
+      "statement": "对进口北爱尔兰且代码组合为 NIDOM with NIREM 的货物，不计算关税。",
+      "jurisdiction": "英国：北爱尔兰（NI）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口关税计算方（原文未具体指名）",
+      "action": "不计算关税",
+      "conditions": "进口北爱尔兰；AI Code 条件：NIDOM with NIREM",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-10",
+      "source_id": "NIT",
+      "locator": "L157-L158",
+      "pinpoint": "CDSSG08020｜Which Customs Duty applies in Northern Ireland ?｜NIDOM without NIREM",
+      "quote": "NIDOM without NIREM\n | Duty calculated based on EU duty rates",
+      "statement": "对进口北爱尔兰且代码组合为 NIDOM without NIREM 的货物，按欧盟税率计算关税。",
+      "jurisdiction": "英国：北爱尔兰（NI）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口关税计算方（原文未具体指名）",
+      "action": "按欧盟税率计算关税",
+      "conditions": "进口北爱尔兰；AI Code 条件：NIDOM without NIREM",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-11",
+      "source_id": "NIT",
+      "locator": "L160-L161",
+      "pinpoint": "CDSSG08020｜Which Customs Duty applies in Northern Ireland ?｜NIIMP with NIREM",
+      "quote": "NIIMP with NIREM\n | Duty calculated based on UK duty rates",
+      "statement": "对进口北爱尔兰且代码组合为 NIIMP with NIREM 的货物，按英国税率计算关税。",
+      "jurisdiction": "英国：北爱尔兰（NI）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口关税计算方（原文未具体指名）",
+      "action": "按英国税率计算关税",
+      "conditions": "进口北爱尔兰；AI Code 条件：NIIMP with NIREM",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-12",
+      "source_id": "NIT",
+      "locator": "L163-L164",
+      "pinpoint": "CDSSG08020｜Which Customs Duty applies in Northern Ireland ?｜NIIMP without NIREM",
+      "quote": "NIIMP without NIREM\n | Duty calculated based on EU duty rates",
+      "statement": "对进口北爱尔兰且代码组合为 NIIMP without NIREM 的货物，按欧盟税率计算关税。",
+      "jurisdiction": "英国：北爱尔兰（NI）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口关税计算方（原文未具体指名）",
+      "action": "按欧盟税率计算关税",
+      "conditions": "进口北爱尔兰；AI Code 条件：NIIMP without NIREM",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-13",
+      "source_id": "NIT",
+      "locator": "L167",
+      "pinpoint": "CDSSG08020｜两张北爱尔兰表后的提示",
+      "quote": "Failure to use the correct tariff may result in incorrect assumptions being made on revenue charges and documentary requirements being omitted from the declaration.",
+      "statement": "选错税则可能导致对税费作出错误判断。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "按手册对查询功能、表格或风险的文字说明记录；非执行样本。"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-15",
+      "source_id": "NIT",
+      "locator": "L169",
+      "pinpoint": "CDSSG08020｜四步查询说明",
+      "quote": "Once you have found the specific commodity code to be declared, you can identify the taxes that apply by completing the 4-steps outlined below:",
+      "statement": "四步查税流程的起点是已找到拟申报的具体商品编码。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "按手册对查询功能、表格或风险的文字说明记录；非执行样本。"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-16",
+      "source_id": "NIT",
+      "locator": "L173",
+      "pinpoint": "CDSSG08020｜Step 1: Select the Import Tab",
+      "quote": "Once the Commodity Code has been identified and the summary page for the code opened, the Imports Tab should be selected to view information on what taxes and duties apply to the goods.",
+      "statement": "确定商品编码并打开其摘要页后，应选择 Imports Tab 查看货物适用的税费。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "选择 Imports Tab",
+      "conditions": "已确定 Commodity Code 并打开该编码的摘要页。",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-17",
+      "source_id": "NIT",
+      "locator": "L175",
+      "pinpoint": "CDSSG08020｜Step 2: Select the country of origin for the goods",
+      "quote": "Step 2: Select the country of origin for the goods",
+      "statement": "按四步流程查询指定商品编码时，第二步是选择货物原产国。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "选择原产国",
+      "conditions": "已找到拟申报的商品编码，正在查询进口措施。",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-18",
+      "source_id": "NIT",
+      "locator": "L177-L179",
+      "pinpoint": "CDSSG08020｜Step 2｜原产国筛选",
+      "quote": "The Commodity Code's information can be filtered to only show details for a particular country.&nbsp; This can help to identify any duty rates or requirements for the chosen country of origin for the goods.\n\n Selecting the appropriate country from the drop down list&nbsp;filters the information on the measures to those which apply to the chosen country only.",
+      "statement": "在商品编码页从下拉列表选定原产国后，只显示适用于该国的措施，便于查明相关税率或要求。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "按手册对查询功能、表格或风险的文字说明记录；非执行样本。"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-19",
+      "source_id": "NIT",
+      "locator": "L183",
+      "pinpoint": "CDSSG08020｜Step 3｜country of origin",
+      "quote": "It is important to ensure you know which country of origin is being declared as this may affect the rate of duty that applies.&nbsp; It is also important to ensure you are in the correct Online Tariff according to the 'at risk' status of the goods for Northern Ireland or the UK Global Tariff if the goods are being imported into GB.",
+      "statement": "申报的原产国可能影响货物适用的关税税率。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "按手册对查询功能、表格或风险的文字说明记录；非执行样本。"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-22",
+      "source_id": "NIT",
+      "locator": "L185",
+      "pinpoint": "CDSSG08020｜Step 3｜preferences",
+      "quote": "Any preferences claimed will required documentary evidence to be declared in support of the claim.&nbsp;",
+      "statement": "申报人主张关税优惠时，须申报支持该项主张的单证证据。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "申报支持优惠主张的单证证据",
+      "conditions": "主张优惠（preferences）；具体证明材料未载。",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-23",
+      "source_id": "NIT",
+      "locator": "L191",
+      "pinpoint": "CDSSG08020｜Step 4: Identify the correct Tax Type Codes",
+      "quote": "Once the taxes that apply have been identified, the declarant needs to check these taxes against Appendix 8: DE 4/3 Tax Types to identify the codes to be declared in DE 4/3 for each tax that applies.",
+      "statement": "确定适用税种后，申报人须逐项对照 Appendix 8: DE 4/3 Tax Types，以确定在 DE 4/3 申报的税种代码。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "对照 Appendix 8 确定各适用税种的 DE 4/3 代码",
+      "conditions": "已确定适用税种；是否需填报取决于是否须缴付税款或提供担保。",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-24",
+      "source_id": "NIT",
+      "locator": "L193",
+      "pinpoint": "CDSSG08020｜Step 4｜Appendix 8 术语",
+      "quote": "Please note Third Country Duty is referred to In Appendix 8 as Customs Duties.",
+      "statement": "据该手册，Third Country Duty 在 Appendix 8 中称为 Customs Duties。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Third Country Duty（Appendix 8 中称 Customs Duties）"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-25",
+      "source_id": "NIT",
+      "locator": "L195",
+      "pinpoint": "CDSSG08020｜Step 4｜DE 4/3 可留空情形",
+      "quote": "Where there is no tax to be paid or secured for a given tax type, this data element may be left blank.",
+      "statement": "对某一税种，若既无须缴税也无须提供税款担保，DE 4/3 可留空。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "可不填该税种的 DE 4/3",
+      "conditions": "该税种既无须缴付税款，也无须提供担保。",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-26",
+      "source_id": "NIT",
+      "locator": "L196",
+      "pinpoint": "CDSSG08020｜Step 4｜declaration or CCR",
+      "quote": "The tax type only needs to be declared where revenue has to be paid or secured on the declaration or CCR.",
+      "statement": "仅在申报单或 CCR 上须缴付税款或提供担保时，才需要申报税种。",
+      "jurisdiction": "英国（UK）",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "申报税种",
+      "conditions": "在 declaration 或 CCR 上须缴付税款或提供担保。",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    },
+    {
+      "fact_id": "F42628a18a52e-1-27",
+      "source_id": "NIT",
+      "locator": "L198",
+      "pinpoint": "CDSSG08020｜Step 4 后注｜Northern Ireland Supplement",
+      "quote": "Additional&nbsp;revenue charges&nbsp;may be due on some goods moving between GB and NI depending on their 'at risk' status.&nbsp; See the Northern Ireland Supplement for details.",
+      "statement": "部分在 GB 与 NI 之间流动的货物可能产生额外税费，是否产生取决于其 at risk 状态。",
+      "jurisdiction": "英国：GB 与 NI 之间",
+      "product": "报关货物（通用指引，非雾化产品专条）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关货物的税费责任人（原文未具体指名）",
+      "action": "可能须承担额外税费",
+      "conditions": "货物在 GB 与 NI 之间流动；取决于 at risk 状态，具体条件须查 Northern Ireland Supplement。",
+      "exceptions": "本段未列其他例外；交叉引用材料未核。",
+      "legal_status": "HMRC 内部手册的申报指引，非独立法规；截至截点的栏目版本待核。",
+      "event_type": "不适用：申报口径而非生效事件"
+    }
+  ]
+}

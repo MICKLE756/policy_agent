@@ -1,0 +1,1429 @@
+{
+  "Facts": [
+    {
+      "fact_id": "ORG-2-001",
+      "source_id": "ORG",
+      "locator": "L378",
+      "pinpoint": "When you can treat products as originating from different country",
+      "quote": "Cumulation is the term used to describe a system that allows the origin of materials or processing undertaken in country A to be added to the materials and processing undertaken within country B, so long as they are further processed or added to products originating in country B. This allows those factors that contributed to the origin of country A materials to be considered as though undertaken in B.",
+      "statement": "累积（Cumulation）允许把A国材料的原产资格或在A国完成的加工计入B国的原产地判定，条件是相关材料在B国进一步加工，或加入原产于B国的产品。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Cumulation"
+    },
+    {
+      "fact_id": "ORG-2-002",
+      "source_id": "ORG",
+      "locator": "L380",
+      "pinpoint": "When you can treat products as originating from different country",
+      "quote": "With cumulation although not all preferential agreements enable this, where they do the working or processing carried out in each partner country on originating products does not have to be ‘sufficient working or processing’ as set out in the list rules although it should be beyond minimal processing.",
+      "statement": "在允许累积的优惠协定下，各伙伴国对原产产品的加工不必分别达到清单规则的“充分加工”（sufficient working or processing），但仍应超过最低限度加工。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "按累积规则核算加工",
+      "conditions": "协定允许累积；伙伴国加工原产产品。",
+      "exceptions": "并非所有优惠协定都允许。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-003",
+      "source_id": "ORG",
+      "locator": "L382-L390",
+      "pinpoint": "When you can treat products as originating from different country",
+      "quote": "There are 4 types of cumulation:\n\nbilateral\n\ndiagonal\n\nregional\n\nfull",
+      "statement": "指南列出四类累积：双边（bilateral）、对角（diagonal）、区域（regional）和完全累积（full）。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Types of cumulation"
+    },
+    {
+      "fact_id": "ORG-2-004",
+      "source_id": "ORG",
+      "locator": "L394",
+      "pinpoint": "Bilateral cumulation",
+      "quote": "Bilateral cumulation operates between 2 countries where a trade agreement contains a provision allowing them to cumulate origin. Materials originating in either country in the trade agreement will be considered as materials covered by the rule of origin. You’ll need to check which rule applies.",
+      "statement": "双边累积（Bilateral cumulation）限于协定明定可累积的两国，任一方的原产材料均可按该原产地规则处理。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Bilateral cumulation"
+    },
+    {
+      "fact_id": "ORG-2-005",
+      "source_id": "ORG",
+      "locator": "L410",
+      "pinpoint": "Diagonal cumulation",
+      "quote": "Diagonal cumulation operates between more than 2 countries. Materials originating in a defined country or countries, may be used as materials originating in the country of export, when used in an export to a country not in the agreement.",
+      "statement": "对角累积（Diagonal cumulation）涉及两个以上国家；按指南所述，出口到不在该协定内的国家时，指定国家的原产材料可视作出口国原产材料。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Diagonal cumulation"
+    },
+    {
+      "fact_id": "ORG-2-006",
+      "source_id": "ORG",
+      "locator": "L412",
+      "pinpoint": "Diagonal cumulation",
+      "quote": "Some trade agreements allow for diagonal cumulation and where it applies this will be set out in the agreement. You’ll need to check which rule applies.",
+      "statement": "只有部分贸易协定允许对角累积；经营者须查协定确认适用规则。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "核对协定中的对角累积条款",
+      "conditions": "拟使用对角累积。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-007",
+      "source_id": "ORG",
+      "locator": "L398",
+      "pinpoint": "Bilateral cumulation / Value-added rule",
+      "quote": "Cumulation allows the value of materials originating in the in the UK or in the other country to be excluded from the percentage maximum threshold.",
+      "statement": "双边累积下，适用增值规则时，英国或有关另一国的原产材料可不计入最高比例限额。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "从限额计算中排除原产材料价值",
+      "conditions": "两国协定允许双边累积；材料原产于英国或有关另一国；适用增值规则。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-008",
+      "source_id": "ORG",
+      "locator": "L402",
+      "pinpoint": "Bilateral cumulation / Change of the tariff classification rule",
+      "quote": "There is no need to check if there was a change of tariff classification of any materials originating in the UK or in the other country.",
+      "statement": "双边累积下，适用税则归类改变规则时，英国或有关另一国的原产材料无须核查是否改变税则归类。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "免查原产材料的税则归类改变",
+      "conditions": "两国协定允许双边累积；材料原产于英国或有关另一国；适用税则归类改变规则。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-009",
+      "source_id": "ORG",
+      "locator": "L406",
+      "pinpoint": "Bilateral cumulation / Manufacture from certain products rule",
+      "quote": "There is no need to check if the materials originating in the UK or in the other country meet the stated requirements.",
+      "statement": "双边累积下，适用以指定产品制造的规则时，英国或有关另一国的原产材料无须核查是否符合该规则列明的要求。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "免查原产材料是否符合列明要求",
+      "conditions": "两国协定允许双边累积；材料原产于英国或有关另一国；适用以指定产品制造的规则。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-010",
+      "source_id": "ORG",
+      "locator": "L416",
+      "pinpoint": "Diagonal cumulation / Value-added rule",
+      "quote": "Cumulation allows the value of materials originating in the in the UK or in the other country to be excluded from the percentage maximum threshold.",
+      "statement": "对角累积下，适用增值规则时，英国或有关另一国的原产材料可不计入最高比例限额。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "从限额计算中排除原产材料价值",
+      "conditions": "协定明定对角累积适用于有关国家及出口安排；材料原产于英国或有关另一国；适用增值规则。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-011",
+      "source_id": "ORG",
+      "locator": "L420",
+      "pinpoint": "Diagonal cumulation / Change of tariff classification rule",
+      "quote": "There is no need to check if there was a change of tariff classification of any materials originating in the UK or in the other country.",
+      "statement": "对角累积下，适用税则归类改变规则时，英国或有关另一国的原产材料无须核查是否改变税则归类。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "免查原产材料的税则归类改变",
+      "conditions": "协定明定对角累积适用于有关国家及出口安排；材料原产于英国或有关另一国；适用税则归类改变规则。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-012",
+      "source_id": "ORG",
+      "locator": "L424",
+      "pinpoint": "Diagonal cumulation / Manufacture from certain products rule",
+      "quote": "There is no need to check if the materials originating in the UK or in the other country meet the stated requirements.",
+      "statement": "对角累积下，适用以指定产品制造的规则时，英国或有关另一国的原产材料无须核查是否符合该规则列明的要求。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "免查原产材料是否符合列明要求",
+      "conditions": "协定明定对角累积适用于有关国家及出口安排；材料原产于英国或有关另一国；适用以指定产品制造的规则。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-013",
+      "source_id": "ORG",
+      "locator": "L426",
+      "pinpoint": "Diagonal cumulation / Intra-regional and inter-regional cumulation",
+      "quote": "Intra-regional and inter-regional cumulation are forms of diagonal cumulation, which only exist under the Developing Countries Trading Scheme .",
+      "statement": "区内累积和跨区累积是对角累积的形式；指南称这两种形式仅见于发展中国家贸易计划（Developing Countries Trading Scheme）。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Intra-regional and inter-regional cumulation"
+    },
+    {
+      "fact_id": "ORG-2-014",
+      "source_id": "ORG",
+      "locator": "L430",
+      "pinpoint": "Full cumulation",
+      "quote": "Full cumulation allows for the working or processing carried out on the materials that is more than insufficient in the countries participating in agreement to be considered as carried out in the final country of production. You’ll need to check which rule applies.",
+      "statement": "完全累积（Full cumulation）允许把协定参与国对材料所作、超过“不充分加工”程度的加工视为在最终生产国完成；具体适用规则须按协定核对。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Full cumulation"
+    },
+    {
+      "fact_id": "ORG-2-015",
+      "source_id": "ORG",
+      "locator": "L434",
+      "pinpoint": "Full cumulation / Value-added rule",
+      "quote": "Cumulation means that the value added to materials from a different country do not have to be included in the percentage maximum threshold.",
+      "statement": "完全累积下，适用增值规则时，来自另一国的材料所获增加值不必计入最高比例限额。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "可不计入增加值",
+      "conditions": "适用完全累积和增值规则；参与国加工超过不充分加工。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-016",
+      "source_id": "ORG",
+      "locator": "L438",
+      "pinpoint": "Full cumulation / Manufacture from certain products rule",
+      "quote": "Working or processing undertaken on materials from a different country can be counted towards any conditions which must be met.",
+      "statement": "完全累积下，另一国材料接受的加工可计入“以指定产品制造”规则所要求的加工条件。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "计入已完成的加工",
+      "conditions": "适用完全累积及以指定产品制造的规则；参与国加工超过不充分加工。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-017",
+      "source_id": "ORG",
+      "locator": "L442",
+      "pinpoint": "Claiming back duty when using inward processing",
+      "quote": "Inward processing is a procedure that allows the duty on goods to be suspended on import, when they are going to be further processed either before they are re-exported or released onto the home market.",
+      "statement": "进境加工（Inward processing）是指货物进口后将进一步加工、再复出口或投放国内市场时，可在进口环节暂缓征收关税的程序。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Inward processing"
+    },
+    {
+      "fact_id": "ORG-2-018",
+      "source_id": "ORG",
+      "locator": "L444",
+      "pinpoint": "Claiming back duty when using inward processing",
+      "quote": "Duty drawback is when you claim a refund of duty that was paid at the time the goods are imported when the goods are reexported.",
+      "statement": "退税（Duty drawback）指货物复出口时申请退还进口时已缴的关税。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Duty drawback"
+    },
+    {
+      "fact_id": "ORG-2-019",
+      "source_id": "ORG",
+      "locator": "L446",
+      "pinpoint": "Claiming back duty when using inward processing",
+      "quote": "The no drawback rule means you cannot claim back duties applicable to a country not included in the agreement. However, some agreements allow for partial drawback for a limited period.",
+      "statement": "适用不退税规则（no drawback rule）时，不得申请退还适用于协定外国家的关税。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申请退税的经营者",
+      "action": "不得申请退税",
+      "conditions": "有关协定适用不退税规则。",
+      "exceptions": "部分协定允许在有限期间内部分退税，期限和比例未载。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-020",
+      "source_id": "ORG",
+      "locator": "L448",
+      "pinpoint": "Claiming back duty when using inward processing",
+      "quote": "It means that all customs duties and equivalent charges must be paid on any materials, components or parts imported to manufacture a finished product on which preference will be claimed.",
+      "statement": "适用不退税规则时，为制造拟申请优惠待遇的成品而进口的材料、组件或零件，均须缴清关税及同等收费。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "制造用料的进口经营者",
+      "action": "缴清关税及同等收费",
+      "conditions": "适用不退税规则；进口投入用于制造将申请优惠待遇的成品。",
+      "exceptions": "部分协定的限期部分退税安排须另核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-021",
+      "source_id": "ORG",
+      "locator": "L450-L454",
+      "pinpoint": "Claiming back duty when using inward processing",
+      "quote": "You must decide if you should either:\n\nclaim the reduced amount of Customs Duty on any imported materials used in manufacturing the goods\n\npay any duties due and issue a preference document so your customer can claim preference",
+      "statement": "经营者须在两种做法中选择：为制造用进口材料申请减征关税，或缴清应缴税款并出具优惠凭证供客户申请优惠待遇。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "使用进口材料制造货物的经营者",
+      "action": "在材料减税与缴税后出具优惠凭证之间择一",
+      "conditions": "进境加工及退税的指南语境；具体协定待核。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-022",
+      "source_id": "ORG",
+      "locator": "L458",
+      "pinpoint": "If the goods are split, combined or changed after they’ve left the exporting country",
+      "quote": "Originating goods must be the same as those which left the country of export. Goods can move through or be stored in countries not in the agreement, provided they stay under customs supervision. If consignments are split or domestic legal requirements (such as labelling) are carried out, the goods must remain under customs supervision.",
+      "statement": "申请优惠待遇的原产货物须与离开出口国时的货物相同。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "保持货物同一性",
+      "conditions": "货物已离开出口国。",
+      "exceptions": "在海关监管下可过境或储存；指南也提及监管下分批及履行贴标等法定要求。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-023",
+      "source_id": "ORG",
+      "locator": "L458",
+      "pinpoint": "If the goods are split, combined or changed after they’ve left the exporting country",
+      "quote": "Originating goods must be the same as those which left the country of export. Goods can move through or be stored in countries not in the agreement, provided they stay under customs supervision. If consignments are split or domestic legal requirements (such as labelling) are carried out, the goods must remain under customs supervision.",
+      "statement": "原产货物可经协定外国家运输或在当地储存，但必须持续处于海关监管之下。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "运输或储存原产货物的经营者",
+      "action": "在海关监管下过境或储存",
+      "conditions": "货物离开出口国后，经协定外国家运输或在该国储存。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-024",
+      "source_id": "ORG",
+      "locator": "L458",
+      "pinpoint": "If the goods are split, combined or changed after they’ve left the exporting country",
+      "quote": "Originating goods must be the same as those which left the country of export. Goods can move through or be stored in countries not in the agreement, provided they stay under customs supervision. If consignments are split or domestic legal requirements (such as labelling) are carried out, the goods must remain under customs supervision.",
+      "statement": "货物分批或为满足当地法律要求而操作（例如贴标）时，货物须继续处于海关监管之下。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "安排分批或法定操作的经营者",
+      "action": "维持海关监管",
+      "conditions": "货物离开出口国后分批或履行当地法律要求。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-025",
+      "source_id": "ORG",
+      "locator": "L460-L466",
+      "pinpoint": "If the goods are split, combined or changed after they’ve left the exporting country",
+      "quote": "The importer may be required to submit evidence, for example:\n\na single transport document\n\na certificate of non-manipulation issued by the customs authorities of the country of transit\n\nfactual or concrete evidence based on marking or numbering of packages",
+      "statement": "进口人可能被要求举证；可举的例子有单一运输单证、过境国海关签发的未加工证明，或基于包装标记或编号的实证。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口人",
+      "action": "被要求时提交证据",
+      "conditions": "核查货物离开出口国后是否保持同一性。",
+      "exceptions": "所列为例示，不是三件均须提交。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-026",
+      "source_id": "ORG",
+      "locator": "L468",
+      "pinpoint": "If the goods are split, combined or changed after they’ve left the exporting country",
+      "quote": "If the goods were transported from a feeder vessel and then consolidated with other consignments in a seaport, then there should be a transport document (for example, a bill of lading) for each leg of the journey.",
+      "statement": "支线船运来的货物在海港与其他批货物拼装时，每段运输均应有运输单证，例如提单。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "安排或证明运输的经营者",
+      "action": "按运输区段备有单证",
+      "conditions": "支线船运输后在海港拼货。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-027",
+      "source_id": "ORG",
+      "locator": "L472",
+      "pinpoint": "Storing similar goods together",
+      "quote": "When using materials from the UK and other countries in the production of products, the producer must make sure they’re physically segregated. If the materials are stored together, they would be considered as not originating from the UK.",
+      "statement": "生产者在生产中同时使用英国和其他国家的材料时，须将其物理分隔。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "物理分隔材料",
+      "conditions": "同时使用英国和其他国家的材料。",
+      "exceptions": "符合账务分隔条件的可互换材料可合储（L474-L488）。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-028",
+      "source_id": "ORG",
+      "locator": "L472",
+      "pinpoint": "Storing similar goods together",
+      "quote": "When using materials from the UK and other countries in the production of products, the producer must make sure they’re physically segregated. If the materials are stored together, they would be considered as not originating from the UK.",
+      "statement": "英国和其他国家的材料混存时，通常视为不原产于英国。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "混存材料按非英国原产处理",
+      "conditions": "将生产用英国及其他国家的材料合储。",
+      "exceptions": "符合账务分隔条件的可互换材料可合储（L474-L488）。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-029",
+      "source_id": "ORG",
+      "locator": "L474",
+      "pinpoint": "Storing similar goods together",
+      "quote": "Fungible materials mean materials that are of the same kind and commercial quality, with the same technical and physical characteristics, and which cannot be distinguished from one another once they are incorporated into the finished product.",
+      "statement": "可互换材料（Fungible materials）须种类和商业质量相同、技术和物理特性相同，且并入成品后无法彼此区分。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Fungible materials"
+    },
+    {
+      "fact_id": "ORG-2-030",
+      "source_id": "ORG",
+      "locator": "L476-L480",
+      "pinpoint": "Storing similar goods together",
+      "quote": "You can use accounting segregation to store originating and non-originating fungible materials together if it would be difficult for you to do this because:\n\nof the cost\n\nit’s not practicable",
+      "statement": "因成本或实际不可行而难以物理分隔时，可用账务分隔（accounting segregation）合储原产和非原产的可互换材料。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "采用账务分隔合储",
+      "conditions": "对原产与非原产的可互换材料采取账务分隔；因成本或实际不可行而难以物理分隔。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-031",
+      "source_id": "ORG",
+      "locator": "L482",
+      "pinpoint": "Storing similar goods together",
+      "quote": "Accounting segregation means the originating materials will not lose their originating status.",
+      "statement": "采用账务分隔合储不使原产材料丧失原产资格。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "保留材料的原产资格",
+      "conditions": "对原产与非原产的可互换材料采取账务分隔；因成本或实际不可行而难以物理分隔。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-032",
+      "source_id": "ORG",
+      "locator": "L484",
+      "pinpoint": "Storing similar goods together",
+      "quote": "This method must make sure that the quantity of finished products obtained, which are originating, is no more than that which would have been obtained if there had been a physical segregation of the materials used.",
+      "statement": "账务分隔下，可认定为原产的成品数量不得超过物理分隔下可获得的原产成品数量。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "限制认定为原产的成品数量",
+      "conditions": "对原产与非原产的可互换材料采取账务分隔；因成本或实际不可行而难以物理分隔。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-033",
+      "source_id": "ORG",
+      "locator": "L486",
+      "pinpoint": "Storing similar goods together",
+      "quote": "Using accounting segregation, the origin of the materials that will be physically used in the production process does not matter. At the date of determining the origin of the product, the producer must hold enough quantities of originating materials, as reflected in the stock records, to produce that originating product.",
+      "statement": "采用账务分隔时，实际投入生产的那批材料的原产地不决定成品是否原产。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "不以实物领料批次判定原产地",
+      "conditions": "对原产与非原产的可互换材料采取账务分隔；因成本或实际不可行而难以物理分隔。判定日须有账载足量原产材料。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-034",
+      "source_id": "ORG",
+      "locator": "L486",
+      "pinpoint": "Storing similar goods together",
+      "quote": "Using accounting segregation, the origin of the materials that will be physically used in the production process does not matter. At the date of determining the origin of the product, the producer must hold enough quantities of originating materials, as reflected in the stock records, to produce that originating product.",
+      "statement": "判定产品原产地当日，生产者须持有足够生产该原产产品的原产材料，且库存记录须反映该数量。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "在判定日持有账载足量原产材料",
+      "conditions": "对原产与非原产的可互换材料采取账务分隔；因成本或实际不可行而难以物理分隔。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-035",
+      "source_id": "ORG",
+      "locator": "L488",
+      "pinpoint": "Storing similar goods together",
+      "quote": "Your records must follow a stock management method using accounting principles. This allows the customs authorities can make sure that no more final products receive originating status than would have been the case if the materials had been physically segregated.",
+      "statement": "采用账务分隔时，库存记录须按运用会计原则的库存管理方法编制，以供海关核对原产成品数量。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "按会计原则管理库存记录",
+      "conditions": "对原产与非原产的可互换材料采取账务分隔；因成本或实际不可行而难以物理分隔。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-036",
+      "source_id": "ORG",
+      "locator": "L492",
+      "pinpoint": "Exporting goods to a country not included in the agreement during production",
+      "quote": "You normally have to carry out processing or works on a product in the country included in the trade agreement. This is known as the ‘principle of territoriality’.",
+      "statement": "属地原则（principle of territoriality）指产品加工或作业通常须在贸易协定涵盖的国家内完成。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "principle of territoriality"
+    },
+    {
+      "fact_id": "ORG-2-037",
+      "source_id": "ORG",
+      "locator": "L494-L496",
+      "pinpoint": "Exporting goods to a country not included in the agreement during production",
+      "quote": "However, due to modern manufacturing processes it’s not always possible to do this. Some agreements may let you carry out processing or works in a country not included in the agreement.\n\nYou’ll have to follow the specific conditions to be able to claim preference, in these circumstances. If you do not, the returning product will be treated as non-originating.",
+      "statement": "部分协定允许在协定外国家加工，但回运产品要享受优惠待遇，须满足该协定的特定条件；不符合的按非原产产品处理。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "按协定条件认定回运产品原产资格",
+      "conditions": "在部分允许境外加工的协定下，产品经协定外加工后回运。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-038",
+      "source_id": "ORG",
+      "locator": "L506-L512",
+      "pinpoint": "Goods re-imported after working or processing outside the territory of a partner country",
+      "quote": "There is limited scope for operations to be carried out in countries not included in the agreement using outward processing but only if all following requirements are met the:\n\ntotal added value acquired in the country not in the agreement does not exceed a set percentage of the ex-works price of the product\n\ntotal value of the materials from a different country incorporated in a country in the agreement, taken together with the total added value acquired outside that country in the agreement, does not exceed the value allowed under the annex containing the list rules\n\nperson exporting the goods must give all the documentation needed to check the total value acquired in the country not in the agreement",
+      "statement": "在协定外国家进行出境加工（outward processing）后复进口，仅在境外增加值比例、合计价值限额及出口人举证三项条件全部满足时，才有适用优惠规则的余地。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "在同时满足三项条件时适用有限的出境加工安排",
+      "conditions": "仅限进口：货物经协定外出境加工后复进口；境外增加值不超出厂价规定比例、相关外来材料价值与境外增加值合计不超清单附件限额，且出口人须提供全部核价文件，三项须同时满足。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-039",
+      "source_id": "ORG",
+      "locator": "L508",
+      "pinpoint": "Goods re-imported after working or processing outside the territory of a partner country",
+      "quote": "total added value acquired in the country not in the agreement does not exceed a set percentage of the ex-works price of the product",
+      "statement": "协定外国家取得的总增加值不得超过产品出厂价的规定比例。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "以出厂价核对境外增加值上限",
+      "conditions": "仅限进口：货物经协定外出境加工后复进口；境外增加值不超出厂价规定比例、相关外来材料价值与境外增加值合计不超清单附件限额，且出口人须提供全部核价文件，三项须同时满足。",
+      "exceptions": "具体百分比原文未载。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-040",
+      "source_id": "ORG",
+      "locator": "L510",
+      "pinpoint": "Goods re-imported after working or processing outside the territory of a partner country",
+      "quote": "total value of the materials from a different country incorporated in a country in the agreement, taken together with the total added value acquired outside that country in the agreement, does not exceed the value allowed under the annex containing the list rules",
+      "statement": "在协定国并入的来自另一国的材料总值，加上在该协定国境外取得的总增加值，不得超过清单规则附件允许的数额。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "判定优惠原产地的经营者",
+      "action": "合并核对材料价值和境外增加值",
+      "conditions": "仅限进口：货物经协定外出境加工后复进口；境外增加值不超出厂价规定比例、相关外来材料价值与境外增加值合计不超清单附件限额，且出口人须提供全部核价文件，三项须同时满足。",
+      "exceptions": "清单附件未提供，具体限额未知。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-041",
+      "source_id": "ORG",
+      "locator": "L512",
+      "pinpoint": "Goods re-imported after working or processing outside the territory of a partner country",
+      "quote": "person exporting the goods must give all the documentation needed to check the total value acquired in the country not in the agreement",
+      "statement": "出口人须提供核实在协定外国家取得的总价值所需的全部文件。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "出口人",
+      "action": "提供全部核价文件",
+      "conditions": "仅限进口：货物经协定外出境加工后复进口；境外增加值不超出厂价规定比例、相关外来材料价值与境外增加值合计不超清单附件限额，且出口人须提供全部核价文件，三项须同时满足。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-042",
+      "source_id": "ORG",
+      "locator": "L514",
+      "pinpoint": "Goods re-imported after working or processing outside the territory of a partner country",
+      "quote": "‘Total added value’ means all the costs arising, including transport costs and the value of materials from a different country incorporated there.",
+      "statement": "在出境加工后复进口的核算中，总增加值（Total added value）包括产生的所有成本，含运输成本及在当地并入的来自另一国的材料价值。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Total added value"
+    },
+    {
+      "fact_id": "ORG-2-043",
+      "source_id": "ORG",
+      "locator": "L518-L524",
+      "pinpoint": "Goods imported from exhibitions",
+      "quote": "Goods originating in a preference country and consigned to the UK from an officially approved exhibition in a non-preference country may be imported under preference. You’ll need to produce a:\n\npreference document showing the name and address of the exhibition\n\ncopy invoice for the purchase of the goods, bearing the statement ‘These products were consigned to you from (name and place of exhibition)’ given by the preference country exporter who consigned them to the exhibition\n\ncertificate signed by the customs authority under whose control the goods remained during the exhibition confirming consignment from the preference country to the exhibition before consignment to the UK",
+      "statement": "原产于优惠国的货物，从非优惠国官方批准的展览会运往英国，备齐指南所列单证后可按优惠待遇进口。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口人",
+      "action": "以展品申请优惠进口",
+      "conditions": "货物原产于优惠国，从非优惠国官方批准的展览会发往英国；须出具优惠凭证、购货发票副本及海关证明。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-044",
+      "source_id": "ORG",
+      "locator": "L520",
+      "pinpoint": "Goods imported from exhibitions",
+      "quote": "preference document showing the name and address of the exhibition",
+      "statement": "展品进口所需的优惠凭证须载明展览会名称和地址。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口人",
+      "action": "出具载有展览会名称和地址的优惠凭证",
+      "conditions": "货物原产于优惠国，从非优惠国官方批准的展览会发往英国；须出具优惠凭证、购货发票副本及海关证明。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-045",
+      "source_id": "ORG",
+      "locator": "L522",
+      "pinpoint": "Goods imported from exhibitions",
+      "quote": "copy invoice for the purchase of the goods, bearing the statement ‘These products were consigned to you from (name and place of exhibition)’ given by the preference country exporter who consigned them to the exhibition",
+      "statement": "展品购货发票副本须载有将货物发往展览会的优惠国出口人提供的指定声明，说明货物从哪个展览会及地点发给收货人。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口人",
+      "action": "出具载有指定声明的购货发票副本",
+      "conditions": "货物原产于优惠国，从非优惠国官方批准的展览会发往英国；须出具优惠凭证、购货发票副本及海关证明。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-046",
+      "source_id": "ORG",
+      "locator": "L524",
+      "pinpoint": "Goods imported from exhibitions",
+      "quote": "certificate signed by the customs authority under whose control the goods remained during the exhibition confirming consignment from the preference country to the exhibition before consignment to the UK",
+      "statement": "进口人须出具由展期监管货物的海关签署的证明，确认货物先由优惠国运至展览会，再运往英国。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口人",
+      "action": "出具展期监管海关签署的运输顺序证明",
+      "conditions": "货物原产于优惠国，从非优惠国官方批准的展览会发往英国；须出具优惠凭证、购货发票副本及海关证明。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-047",
+      "source_id": "ORG",
+      "locator": "L530",
+      "pinpoint": "Split consignments when importing large machinery or plant",
+      "quote": "present the proof of origin with the first import declaration",
+      "statement": "大型机器或成套设备分批进口时，首次进口申报时须提交原产地证明。",
+      "jurisdiction": "UK",
+      "product": "大型机器或成套设备（非一般分批货物）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口人",
+      "action": "首次申报时提交原产地证明",
+      "conditions": "大型机器或成套设备一次进口不切实际而分批进口。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-048",
+      "source_id": "ORG",
+      "locator": "L532",
+      "pinpoint": "Split consignments when importing large machinery or plant",
+      "quote": "include a written statement explaining that further consignments are to follow",
+      "statement": "大型机器或成套设备分批进口时，须附书面声明说明其后还有货物分批运到。",
+      "jurisdiction": "UK",
+      "product": "大型机器或成套设备（非一般分批货物）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口人",
+      "action": "提交后续到货书面说明",
+      "conditions": "大型机器或成套设备一次进口不切实际而分批进口。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-049",
+      "source_id": "ORG",
+      "locator": "L534",
+      "pinpoint": "Split consignments when importing large machinery or plant",
+      "quote": "for later import declarations quote the reference number of the proof of origin and date of the first import declaration",
+      "statement": "大型机器或成套设备分批进口时，后续进口申报须注明原产地证明编号及首次进口申报日期。",
+      "jurisdiction": "UK",
+      "product": "大型机器或成套设备（非一般分批货物）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口人",
+      "action": "后续申报引用证明编号及首次申报日期",
+      "conditions": "大型机器或成套设备一次进口不切实际而分批进口。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-050",
+      "source_id": "ORG",
+      "locator": "L544-L546",
+      "pinpoint": "If you need an origin ruling",
+      "quote": "If the origin of your goods is not straight forward, you can apply for:\n\nan Advance Origin Ruling if you import into or export from Great Britain (England, Scotland and Wales) ",
+      "statement": "货物原产地不易确定时，进口到大不列颠（英格兰、苏格兰、威尔士）或从当地出口的经营者可以申请预先原产地裁定（Advance Origin Ruling）。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "大不列颠进出口经营者",
+      "action": "可申请 Advance Origin Ruling",
+      "conditions": "原产地不易确定；进口到或出口自 Great Britain。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-051",
+      "source_id": "ORG",
+      "locator": "L544-L548",
+      "pinpoint": "If you need an origin ruling",
+      "quote": "If the origin of your goods is not straight forward, you can apply for:\n\nan Advance Origin Ruling if you import into or export from Great Britain (England, Scotland and Wales) \n\na Binding Origin Information decision if you import into or from Northern Ireland ",
+      "statement": "货物原产地不易确定时，指南在北爱尔兰项下列出的申请途径是约束性原产地信息决定（Binding Origin Information decision）。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "涉及北爱尔兰的经营者",
+      "action": "可申请 Binding Origin Information decision",
+      "conditions": "指南原文为“import into or from Northern Ireland”；不将其改写为明确的出口规则。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）"
+    },
+    {
+      "fact_id": "ORG-2-052",
+      "source_id": "ORG",
+      "locator": "L550",
+      "pinpoint": "If you need an origin ruling",
+      "quote": "These are rulings that confirm the origin of specific goods and are valid for 3 years.",
+      "statement": "上述两类裁定均确认特定货物的原产地，有效期为3年。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "原产地裁定机关",
+      "action": "确认特定货物原产地，裁定有效期为3年",
+      "conditions": "限上述两类裁定；起算日原文未载。",
+      "exceptions": "本段未载其他例外，具体协定未核。",
+      "legal_status": "GOV.UK 指南所述口径；非协定正文，截点适用状态待核。",
+      "event_type": "不适用（指南解释，非生效事件）",
+      "value": 3,
+      "unit": "年"
+    },
+    {
+      "fact_id": "ORG-2-053",
+      "source_id": "ORG",
+      "locator": "L560-L561",
+      "pinpoint": "Updates to this page",
+      "quote": "19 June 2023 \nInformation about the Generalised Scheme of Preferences has been replaced with information about the Developing Countries Trading Scheme.",
+      "statement": "页面更新记录称，关于普惠制（Generalised Scheme of Preferences）的信息已替换为发展中国家贸易计划（Developing Countries Trading Scheme）的信息。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2023-06-19",
+      "event_type": "指南更新",
+      "legal_status": "网页发布记录，不是法律生效事件。"
+    },
+    {
+      "fact_id": "ORG-2-054",
+      "source_id": "ORG",
+      "locator": "L563-L564",
+      "pinpoint": "Updates to this page",
+      "quote": "5 October 2021 \nYou can use the trade tariff tool to check if there&#39;s a tariff quota for the goods you’re importing and any additional documents you may need.",
+      "statement": "该日的页面更新记录说明，可用贸易税则工具查询进口货物是否有税率配额以及可能需要哪些额外文件。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2021-10-05",
+      "event_type": "指南更新",
+      "legal_status": "网页发布记录，不是法律生效事件。"
+    },
+    {
+      "fact_id": "ORG-2-055",
+      "source_id": "ORG",
+      "locator": "L566-L567",
+      "pinpoint": "Updates to this page",
+      "quote": "1 December 2020 \nFirst published.",
+      "statement": "GOV.UK 的更新记录将该日列为本指南首次发布日期。",
+      "jurisdiction": "UK",
+      "product": "申请优惠原产地待遇的一般货物或其材料（非雾化产品专规）",
+      "family": "origin",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2020-12-01",
+      "event_type": "指南首次发布",
+      "legal_status": "网页发布记录，不是法律生效事件。"
+    }
+  ],
+  "origin_id": "GOV.UK-check-your-goods-meet-the-rules-of-origin",
+  "version_status": "uncertain",
+  "version_basis": "S86/ORG，GOV.UK 指南快照 3a593d457d666c21c18193486d3868ce9ad66d39f78b0d3d74ec5f6550375c1e。L554-L567 记载最后更新于 2023-06-19、首次发布于 2020-12-01；材料未证明 2026-12-22 仍为适用版本。",
+  "dataset_id": null,
+  "gap": "已读本批 L358-L694。L358-L374 为前节续文，缺少先行类别名称及其法律效果，未将所列耗材等解释为可排除的投入。L376-L550 提取累积、加工、运输、合储、复进口及裁定口径；L498-L500、L536-L540 为提示或延伸阅读，不据此另立义务。L552-L567 提取网页沿革；L569-L694 为导航、反馈及页脚，不作政策事实。未提供具体协定、伙伴国名单、产品税号、清单规则附件、比例及退税期限，也未提供实际申报或执法数据。不能据此认定某项雾化产品有优惠资格、享有特定税率或在截点适用某协定。"
+}

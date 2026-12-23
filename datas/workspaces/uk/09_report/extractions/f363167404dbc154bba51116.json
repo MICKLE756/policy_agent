@@ -1,0 +1,1316 @@
+{
+  "Facts": [
+    {
+      "fact_id": "HERBAL-F001",
+      "source_id": "HERBAL",
+      "locator": "L113-L118",
+      "pinpoint": "Guidance",
+      "quote": "From: \n\n Department of Health and Social Care \n\n Published: \n 11 August 2026",
+      "statement": "英国卫生和社会关怀部（Department of Health and Social Care）于2026年8月11日发布本指南。",
+      "kind": "event",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2026-08-11",
+      "family": "来源与范围",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "event_type": "指南发布",
+      "legal_status": "已发布；并非法规生效日"
+    },
+    {
+      "fact_id": "HERBAL-F002",
+      "source_id": "HERBAL",
+      "locator": "L188",
+      "pinpoint": "Nations in scope",
+      "quote": "This guidance applies to England, Wales, Scotland and Northern Ireland. The penalties for committing an offence may differ across jurisdictions.",
+      "statement": "指南覆盖英国四地，并提示处罚可能因法域而异。",
+      "kind": "observation",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": null,
+      "family": "来源与范围",
+      "topics": [
+        "classification",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "structure",
+        "execution"
+      ],
+      "method": "直接读取英国卫生和社会关怀部指南；非执法样本或法规原件。"
+    },
+    {
+      "fact_id": "HERBAL-F003",
+      "source_id": "HERBAL",
+      "locator": "L192-L198",
+      "pinpoint": "Products in scope",
+      "quote": "The products in scope of the restrictions are:\n\n tobacco products\n\n herbal smoking products\n\n cigarette papers",
+      "statement": "指南列明三类受限对象：烟草制品、草本吸烟制品和卷烟纸。",
+      "kind": "definition",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": null,
+      "family": "来源与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "structure"
+      ],
+      "term": "products in scope"
+    },
+    {
+      "fact_id": "HERBAL-F004",
+      "source_id": "HERBAL",
+      "locator": "L200-L220",
+      "pinpoint": "Products in scope",
+      "quote": "For tobacco products, this includes but is not limited to:\n\n cigarettes\n\n hand rolling tobacco\n\n cigars\n\n cigarillos\n\n pipe tobacco\n\n waterpipe tobacco, such as shisha\n\n nasal tobacco, commonly known as snuff\n\n chewing tobacco\n\n heated tobacco\n\n tobacco blunts",
+      "statement": "本指南所称烟草制品包括卷烟、手卷烟草、雪茄、小雪茄、斗烟、水烟、鼻烟、嚼烟、加热烟草及tobacco blunts，举例并不穷尽。",
+      "kind": "definition",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "来源与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "structure"
+      ],
+      "term": "tobacco products"
+    },
+    {
+      "fact_id": "HERBAL-F005",
+      "source_id": "HERBAL",
+      "locator": "L222-L228",
+      "pinpoint": "Products in scope",
+      "quote": "For herbal smoking products, this includes but is not limited to:\n\n herbal blunts\n\n herbal cigarettes\n\n herbal shisha",
+      "statement": "草本吸烟制品的非穷尽示例为herbal blunts、草本卷烟和草本水烟。",
+      "kind": "definition",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "草本吸烟制品",
+      "date": null,
+      "family": "来源与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "structure"
+      ],
+      "term": "herbal smoking products"
+    },
+    {
+      "fact_id": "HERBAL-F006",
+      "source_id": "HERBAL",
+      "locator": "L230",
+      "pinpoint": "Products in scope",
+      "quote": "Snus and other relevant oral tobacco products (as defined in section 7 of the Tobacco and Vapes Act 2026) have been banned in the UK since 1992. The new age of sale does not apply to these products.",
+      "statement": "指南称英国自1992年起已禁止snus及其他相关口用烟草制品。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "snus及其他相关口用烟草制品",
+      "date": "1992",
+      "family": "来源与范围",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "structure",
+        "timeline"
+      ],
+      "actor": "原文未载",
+      "action": "受既有禁令约束；具体行为未载",
+      "conditions": "范围参照Tobacco and Vapes Act 2026, section 7",
+      "exceptions": "本段未列",
+      "legal_status": "指南称既有禁令持续"
+    },
+    {
+      "fact_id": "HERBAL-F007",
+      "source_id": "HERBAL",
+      "locator": "L230",
+      "pinpoint": "Products in scope",
+      "quote": "Snus and other relevant oral tobacco products (as defined in section 7 of the Tobacco and Vapes Act 2026) have been banned in the UK since 1992. The new age of sale does not apply to these products.",
+      "statement": "新的销售年龄规定不适用于上述已禁口用烟草制品。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "snus及其他相关口用烟草制品",
+      "date": "2027-01-01",
+      "family": "来源与范围",
+      "topics": [
+        "classification",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "structure",
+        "timeline",
+        "execution"
+      ],
+      "actor": "销售者",
+      "action": "不适用新年龄制度",
+      "conditions": "不构成允许销售",
+      "exceptions": "本段未列",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动"
+    },
+    {
+      "fact_id": "HERBAL-F008",
+      "source_id": "HERBAL",
+      "locator": "L166-L172",
+      "pinpoint": "Summary",
+      "quote": "This guidance explains:\n\n the age of sale restrictions for tobacco products, herbal smoking products and cigarette papers across the UK from 1 January 2027\n\n age of sale notice requirements for tobacco retailers from 1 January 2027\n\n restrictions on the free distribution of these products from 29 October 2026",
+      "statement": "指南将三类产品的免费分发限制起始日列为2026年10月29日；摘要未列具体门槛。",
+      "kind": "event",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2026-10-29",
+      "family": "促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "event_type": "免费分发限制启动",
+      "legal_status": "指南列为2026年10月29日起适用；未独立核验启动文书"
+    },
+    {
+      "fact_id": "HERBAL-F009",
+      "source_id": "HERBAL",
+      "locator": "L166-L174",
+      "pinpoint": "Summary",
+      "quote": "This guidance explains:\n\n the age of sale restrictions for tobacco products, herbal smoking products and cigarette papers across the UK from 1 January 2027\n\n age of sale notice requirements for tobacco retailers from 1 January 2027\n\n restrictions on the free distribution of these products from 29 October 2026\n\n restrictions on selling these products at substantial discounts from 29 October 2026",
+      "statement": "指南将三类产品的大幅折扣销售限制起始日列为2026年10月29日；摘要未列具体门槛。",
+      "kind": "event",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2026-10-29",
+      "family": "促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "event_type": "大幅折扣销售限制启动",
+      "legal_status": "指南列为2026年10月29日起适用；未独立核验启动文书"
+    },
+    {
+      "fact_id": "HERBAL-F010",
+      "source_id": "HERBAL",
+      "locator": "L234",
+      "pinpoint": "Age of sale",
+      "quote": "From 1 January 2027, it will be an offence for retailers, including online retailers, to sell tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009.",
+      "statement": "自2027年1月1日起，零售商（包括网店）向2009年1月1日或之后出生者销售所列任一产品即属犯罪。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "零售商（含线上）",
+      "action": "不得销售",
+      "conditions": "客户于2009年1月1日或之后出生",
+      "exceptions": "指南将snus及section 7所指其他相关口用烟草排除在新销售年龄制度外；本段未列其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动"
+    },
+    {
+      "fact_id": "HERBAL-F011",
+      "source_id": "HERBAL",
+      "locator": "L236",
+      "pinpoint": "Age of sale",
+      "quote": "Before making a sale, retailers must be satisfied that the customer was born before 1 January 2009.",
+      "statement": "按新制度，零售商须在成交前确认顾客出生日期早于2009年1月1日。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "零售商",
+      "action": "售前确认出生门槛",
+      "conditions": "拟销售所列产品",
+      "exceptions": "指南将snus及section 7所指其他相关口用烟草排除在新销售年龄制度外；本段未列其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动"
+    },
+    {
+      "fact_id": "HERBAL-F012",
+      "source_id": "HERBAL",
+      "locator": "L240",
+      "pinpoint": "Age of sale",
+      "quote": "Customers attempting to buy tobacco products, herbal smoking products or cigarette papers should expect to show ID if they are asked to prove they are above the age of sale.",
+      "statement": "指南提醒顾客，被要求证明达到销售年龄时应准备出示身份证明；并非一律须出示。",
+      "kind": "observation",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": null,
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "method": "直接读取英国卫生和社会关怀部指南；非执法样本或法规原件。"
+    },
+    {
+      "fact_id": "HERBAL-F013",
+      "source_id": "HERBAL",
+      "locator": "L250",
+      "pinpoint": "Age of sale",
+      "quote": "The current restrictions on displays of tobacco products and prices will remain in place. Subject to parliamentary approval, there will be some changes in England, Wales and Northern Ireland to account for the new age of sale. Retailers can currently only accept a request to see a product or price list from someone aged 18 or over. This will change so that retailers can only accept a request from someone born before 1 January 2009.",
+      "statement": "指南称既有烟草产品及价格展示限制将保留。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售年龄",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers"
+      ],
+      "actor": "零售商",
+      "action": "继续遵守展示限制",
+      "conditions": "烟草产品及价格展示",
+      "exceptions": "本段未列",
+      "legal_status": "指南记为既有要求；截点后续变动未核"
+    },
+    {
+      "fact_id": "HERBAL-F014",
+      "source_id": "HERBAL",
+      "locator": "L250",
+      "pinpoint": "Age of sale",
+      "quote": "The current restrictions on displays of tobacco products and prices will remain in place. Subject to parliamentary approval, there will be some changes in England, Wales and Northern Ireland to account for the new age of sale. Retailers can currently only accept a request to see a product or price list from someone aged 18 or over. This will change so that retailers can only accept a request from someone born before 1 January 2009.",
+      "statement": "指南记载，零售商目前只可接受年满18岁者查看产品或价目表的请求。",
+      "kind": "rule",
+      "jurisdiction": "英格兰、威尔士、北爱尔兰",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "actor": "零售商",
+      "action": "限满18岁者提出查阅请求",
+      "conditions": "应顾客请求展示",
+      "exceptions": "本段未列",
+      "legal_status": "指南记为既有要求；截点后续变动未核"
+    },
+    {
+      "fact_id": "HERBAL-F015",
+      "source_id": "HERBAL",
+      "locator": "L250",
+      "pinpoint": "Age of sale",
+      "quote": "The current restrictions on displays of tobacco products and prices will remain in place. Subject to parliamentary approval, there will be some changes in England, Wales and Northern Ireland to account for the new age of sale. Retailers can currently only accept a request to see a product or price list from someone aged 18 or over. This will change so that retailers can only accept a request from someone born before 1 January 2009.",
+      "statement": "若获议会批准，接受查阅请求的门槛将改为出生日期早于2009年1月1日。",
+      "kind": "rule",
+      "jurisdiction": "英格兰、威尔士、北爱尔兰",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "outlook"
+      ],
+      "actor": "零售商",
+      "action": "仅接受出生日期早于界日者的查阅请求",
+      "conditions": "议会批准；应请求展示产品或价目表",
+      "exceptions": "本段未列",
+      "legal_status": "指南称尚待批准；截至截点未核批准结果"
+    },
+    {
+      "fact_id": "HERBAL-F016",
+      "source_id": "HERBAL",
+      "locator": "L254",
+      "pinpoint": "Age verification",
+      "quote": "If a retailer is unsure whether a customer attempting to buy tobacco products, herbal smoking products or cigarette papers was born before 1 January 2009, they should verify the customer’s age.",
+      "statement": "若无法确定顾客出生是否早于界日，指南建议零售商核验年龄。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "零售商",
+      "action": "宜核验年龄",
+      "conditions": "无法确定顾客是否出生于2009年1月1日前",
+      "exceptions": "指南将snus及section 7所指其他相关口用烟草排除在新销售年龄制度外；本段未列其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动"
+    },
+    {
+      "fact_id": "HERBAL-F017",
+      "source_id": "HERBAL",
+      "locator": "L256",
+      "pinpoint": "Age verification",
+      "quote": "The new age of sale is based on a fixed date, so retailers will only need to establish whether the customer’s date of birth is before 1 January 2009. This is different from other age-restricted products, where retailers need to calculate the customer’s age from their date of birth.",
+      "statement": "新制度比较出生日期与固定界日，无须按购买日计算周岁。",
+      "kind": "observation",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "method": "直接读取英国卫生和社会关怀部指南；非执法样本或法规原件。"
+    },
+    {
+      "fact_id": "HERBAL-F018",
+      "source_id": "HERBAL",
+      "locator": "L260",
+      "pinpoint": "Age verification in England, Wales and Northern Ireland",
+      "quote": "Regulations will set out the steps that retailers in England, Wales and Northern Ireland can take to verify that the customer was born before 1 January 2009. By taking these steps, retailers can ensure they have a defence if they are accused of committing an age of sale offence. This means that if a retailer can prove to a court that they have taken these steps, the court should not convict them. These regulations will be debated in Parliament in due course. We will update this guidance with further information on age verification.",
+      "statement": "指南称拟议法规将列出核验步骤；零售商若向法院证明已遵循这些步骤，可据此抗辩。",
+      "kind": "rule",
+      "jurisdiction": "英格兰、威尔士、北爱尔兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": null,
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "outlook"
+      ],
+      "actor": "被指违反销售年龄规定的零售商",
+      "action": "以遵循核验步骤抗辩",
+      "conditions": "步骤尚待议会审议，指南未列明",
+      "exceptions": "本段未列",
+      "legal_status": "指南称尚待批准；截至截点未核批准结果"
+    },
+    {
+      "fact_id": "HERBAL-F019",
+      "source_id": "HERBAL",
+      "locator": "L262",
+      "pinpoint": "Age verification in England, Wales and Northern Ireland",
+      "quote": "Retailers will also have a defence if they can prove they otherwise took all reasonable steps to avoid committing an offence.",
+      "statement": "即使未采用上述步骤，零售商亦可证明自己已采取一切合理步骤避免违法，以此抗辩。",
+      "kind": "rule",
+      "jurisdiction": "英格兰、威尔士、北爱尔兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "零售商",
+      "action": "以其他合理步骤抗辩",
+      "conditions": "须证明已采取一切合理步骤",
+      "exceptions": "指南将snus及section 7所指其他相关口用烟草排除在新销售年龄制度外；本段未列其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动"
+    },
+    {
+      "fact_id": "HERBAL-F020",
+      "source_id": "HERBAL",
+      "locator": "L266",
+      "pinpoint": "Age verification in Scotland",
+      "quote": "In Scotland, retailers selling tobacco products are legally required to operate an age verification policy and must have regard to the Scottish Government Tobacco or vaping product businesses - age verification policies: guidance for retailers .",
+      "statement": "苏格兰烟草零售商依法须实施年龄核验政策。",
+      "kind": "rule",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "actor": "零售商",
+      "action": "实施年龄核验政策",
+      "conditions": "销售烟草制品",
+      "exceptions": "本段未列",
+      "legal_status": "指南记为既有要求；截点后续变动未核"
+    },
+    {
+      "fact_id": "HERBAL-F021",
+      "source_id": "HERBAL",
+      "locator": "L266",
+      "pinpoint": "Age verification in Scotland",
+      "quote": "In Scotland, retailers selling tobacco products are legally required to operate an age verification policy and must have regard to the Scottish Government Tobacco or vaping product businesses - age verification policies: guidance for retailers .",
+      "statement": "苏格兰烟草零售商实施核验政策时须考虑苏格兰政府的相关指南。",
+      "kind": "rule",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "actor": "零售商",
+      "action": "考虑所引Scottish Government指南",
+      "conditions": "销售烟草制品",
+      "exceptions": "本段未列",
+      "legal_status": "指南记为既有要求；截点后续变动未核"
+    },
+    {
+      "fact_id": "HERBAL-F022",
+      "source_id": "HERBAL",
+      "locator": "L268",
+      "pinpoint": "Age verification in Scotland",
+      "quote": "From 29 October 2026, retailers selling herbal smoking products must also operate an age verification policy in the same way.",
+      "statement": "自2026年10月29日起，苏格兰草本吸烟制品零售商也须按同样方式实施年龄核验政策。",
+      "kind": "rule",
+      "jurisdiction": "苏格兰",
+      "product": "草本吸烟制品",
+      "date": "2026-10-29",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "零售商",
+      "action": "实施年龄核验政策",
+      "conditions": "销售草本吸烟制品",
+      "exceptions": "本段未列",
+      "legal_status": "指南列为2026年10月29日起适用；未独立核验启动文书"
+    },
+    {
+      "fact_id": "HERBAL-F023",
+      "source_id": "HERBAL",
+      "locator": "L270",
+      "pinpoint": "Age verification in Scotland",
+      "quote": "Legislation in Scotland sets out the forms of identification which can be used to verify a customer’s age.",
+      "statement": "指南称可接受的年龄核验证件由苏格兰立法规定，但未列举证件。",
+      "kind": "observation",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": null,
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "method": "直接读取英国卫生和社会关怀部指南；非执法样本或法规原件。"
+    },
+    {
+      "fact_id": "HERBAL-F024",
+      "source_id": "HERBAL",
+      "locator": "L272",
+      "pinpoint": "Age verification in Scotland",
+      "quote": "There is a defence available if the person believed the customer was born on or after 1 January 2009 having checked an approved form of identification listed in the legislation.",
+      "statement": "苏格兰抗辩段原文称核对认可证件后相信顾客出生于界日“当日或之后”（on or after）。该方向与销售门槛不一致，不能据此确认抗辩成立条件。",
+      "kind": "observation",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": null,
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "method": "直接读取英国卫生和社会关怀部指南；非执法样本或法规原件。"
+    },
+    {
+      "fact_id": "HERBAL-F025",
+      "source_id": "HERBAL",
+      "locator": "L238",
+      "pinpoint": "Age of sale",
+      "quote": "Selling to someone under the age of sale is a criminal offence and may result in formal action, including the issuing of a fixed penalty notice ( FPN ) or prosecution.",
+      "statement": "低于销售年龄的交易属刑事犯罪，处理方式可能为定额罚款通知或起诉。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "销售年龄执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "执法机关",
+      "action": "可发出FPN或起诉",
+      "conditions": "向不符合年龄条件者销售",
+      "exceptions": "指南将snus及section 7所指其他相关口用烟草排除在新销售年龄制度外；本段未列其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动"
+    },
+    {
+      "fact_id": "HERBAL-F026",
+      "source_id": "HERBAL",
+      "locator": "L280",
+      "pinpoint": "Penalties for selling to underage customers",
+      "quote": "From 1 January 2027, if a person commits an offence of selling tobacco products, herbal smoking products or cigarette papers to an underage person, they can receive an FPN of £200 in England, Wales and Scotland. In Northern Ireland, subject to approval by the Northern Ireland Assembly, a person can receive a £250 FPN for committing this offence.",
+      "statement": "英格兰、威尔士、苏格兰针对违反新年龄门槛的销售可发出£200定额罚款通知。",
+      "kind": "rule",
+      "jurisdiction": "英格兰、威尔士、苏格兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "销售年龄执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "执法机关",
+      "action": "可发定额罚款通知（FPN）",
+      "conditions": "向不符合新门槛者销售",
+      "exceptions": "指南将snus及section 7所指其他相关口用烟草排除在新销售年龄制度外；本段未列其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动",
+      "value": 200,
+      "unit": "GBP"
+    },
+    {
+      "fact_id": "HERBAL-F027",
+      "source_id": "HERBAL",
+      "locator": "L280",
+      "pinpoint": "Penalties for selling to underage customers",
+      "quote": "From 1 January 2027, if a person commits an offence of selling tobacco products, herbal smoking products or cigarette papers to an underage person, they can receive an FPN of £200 in England, Wales and Scotland. In Northern Ireland, subject to approval by the Northern Ireland Assembly, a person can receive a £250 FPN for committing this offence.",
+      "statement": "北爱尔兰针对违反新年龄门槛的销售可发出£250定额罚款通知，但金额尚以北爱尔兰议会批准为条件。",
+      "kind": "rule",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "销售年龄执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution",
+        "outlook"
+      ],
+      "actor": "执法机关",
+      "action": "可发定额罚款通知（FPN）",
+      "conditions": "向不符合新门槛者销售；须北爱尔兰议会批准",
+      "exceptions": "指南将snus及section 7所指其他相关口用烟草排除在新销售年龄制度外；本段未列其他例外",
+      "legal_status": "指南称尚待批准；截至截点未核批准结果",
+      "value": 250,
+      "unit": "GBP"
+    },
+    {
+      "fact_id": "HERBAL-F028",
+      "source_id": "HERBAL",
+      "locator": "L282",
+      "pinpoint": "Penalties for selling to underage customers",
+      "quote": "Alternatively, a person who commits this offence may receive a larger fine on summary conviction. A summary conviction is a finding or plea of guilt for a crime in a magistrates’ court in England, Wales and Northern Ireland or in a justice of the peace court or the sheriff court in Scotland.",
+      "statement": "指南所称简易定罪包括在英格兰、威尔士、北爱尔兰的magistrates’ court，或苏格兰的justice of the peace court或sheriff court，被裁定有罪或认罪。",
+      "kind": "definition",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": null,
+      "family": "销售年龄执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "term": "summary conviction"
+    },
+    {
+      "fact_id": "HERBAL-F029",
+      "source_id": "HERBAL",
+      "locator": "L282-L284",
+      "pinpoint": "Penalties for selling to underage customers",
+      "quote": "Alternatively, a person who commits this offence may receive a larger fine on summary conviction. A summary conviction is a finding or plea of guilt for a crime in a magistrates’ court in England, Wales and Northern Ireland or in a justice of the peace court or the sheriff court in Scotland.\n\n Any fine that is issued can be up to level 4 on the standard scale for summary offences (currently £2,500) in England, Wales and Scotland. In Northern Ireland, the fine can be up to level 5 on the standard scale (currently £5,000). For more information about standard scales, see:",
+      "statement": "英格兰、威尔士、苏格兰违反销售年龄规定者若经简易定罪，罚款最高为标准等级4（指南所列当时金额£2,500），是FPN的替代处置。",
+      "kind": "rule",
+      "jurisdiction": "英格兰、威尔士、苏格兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "销售年龄执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "法院",
+      "action": "可判罚款",
+      "conditions": "违反销售年龄规定并经简易定罪",
+      "exceptions": "指南将snus及section 7所指其他相关口用烟草排除在新销售年龄制度外；本段未列其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动",
+      "value": 2500,
+      "unit": "GBP（指南所列上限）"
+    },
+    {
+      "fact_id": "HERBAL-F030",
+      "source_id": "HERBAL",
+      "locator": "L282-L284",
+      "pinpoint": "Penalties for selling to underage customers",
+      "quote": "Alternatively, a person who commits this offence may receive a larger fine on summary conviction. A summary conviction is a finding or plea of guilt for a crime in a magistrates’ court in England, Wales and Northern Ireland or in a justice of the peace court or the sheriff court in Scotland.\n\n Any fine that is issued can be up to level 4 on the standard scale for summary offences (currently £2,500) in England, Wales and Scotland. In Northern Ireland, the fine can be up to level 5 on the standard scale (currently £5,000). For more information about standard scales, see:",
+      "statement": "北爱尔兰违反销售年龄规定者若经简易定罪，罚款最高为标准等级5（指南所列当时金额£5,000），是FPN的替代处置。",
+      "kind": "rule",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "销售年龄执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "法院",
+      "action": "可判罚款",
+      "conditions": "违反销售年龄规定并经简易定罪",
+      "exceptions": "指南将snus及section 7所指其他相关口用烟草排除在新销售年龄制度外；本段未列其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动",
+      "value": 5000,
+      "unit": "GBP（指南所列上限）"
+    },
+    {
+      "fact_id": "HERBAL-F031",
+      "source_id": "HERBAL",
+      "locator": "L292",
+      "pinpoint": "Penalties for selling to underage customers",
+      "quote": "It will be for the relevant enforcement authorities to determine the most appropriate enforcement action, including whether to issue an FPN or pursue prosecution.",
+      "statement": "具体发FPN还是寻求起诉，由相应执法机关决定。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "销售年龄执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "相应执法机关",
+      "action": "选择适当处置",
+      "conditions": "销售年龄违法案件",
+      "exceptions": "指南将snus及section 7所指其他相关口用烟草排除在新销售年龄制度外；本段未列其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动"
+    },
+    {
+      "fact_id": "HERBAL-F032",
+      "source_id": "HERBAL",
+      "locator": "L298-L300",
+      "pinpoint": "Reporting illegal sales",
+      "quote": "If you suspect that someone is selling tobacco products, herbal smoking products or cigarette papers to underage people, contact your:\n\n local trading standards office in England, Wales and Scotland",
+      "statement": "在英格兰、威尔士、苏格兰，怀疑有人向未达销售年龄者出售上述产品，可向当地交易标准办公室（local trading standards office）举报。",
+      "kind": "observation",
+      "jurisdiction": "英格兰、威尔士、苏格兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": null,
+      "family": "销售年龄执法",
+      "topics": [
+        "age",
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "method": "直接读取英国卫生和社会关怀部指南；非执法样本或法规原件。"
+    },
+    {
+      "fact_id": "HERBAL-F033",
+      "source_id": "HERBAL",
+      "locator": "L298-L302",
+      "pinpoint": "Reporting illegal sales",
+      "quote": "If you suspect that someone is selling tobacco products, herbal smoking products or cigarette papers to underage people, contact your:\n\n local trading standards office in England, Wales and Scotland \n\n local council in Northern Ireland",
+      "statement": "在北爱尔兰，怀疑有人向未达销售年龄者出售上述产品，可向地方议会（local council）举报。",
+      "kind": "observation",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": null,
+      "family": "销售年龄执法",
+      "topics": [
+        "age",
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "method": "直接读取英国卫生和社会关怀部指南；非执法样本或法规原件。"
+    },
+    {
+      "fact_id": "HERBAL-F034",
+      "source_id": "HERBAL",
+      "locator": "L308",
+      "pinpoint": "Notice requirements",
+      "quote": "Retailers are responsible for displaying an age of sale notice in a prominent place, which is visible at each point of sale of tobacco products.",
+      "statement": "烟草零售商须把销售年龄告示置于显眼位置，使每个烟草销售点都能看到。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售点告示",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "actor": "烟草零售商",
+      "action": "展示可见告示",
+      "conditions": "每个烟草销售点",
+      "exceptions": "本段未列",
+      "legal_status": "指南记为既有要求；截点后续变动未核"
+    },
+    {
+      "fact_id": "HERBAL-F035",
+      "source_id": "HERBAL",
+      "locator": "L310-L312",
+      "pinpoint": "Notice requirements",
+      "quote": "From 1 January 2027, the requirements for tobacco age of sale notices will change to align with the amended age of sale. From this date, retailers who sell tobacco products on premises across the UK will have to display a notice reading:\n\n It is illegal to sell tobacco products to anyone born on or after 1 January 2009",
+      "statement": "自2027年1月1日起，英国场所内烟草零售商须展示所引英文告示，明确禁止向2009年1月1日或之后出生者售烟。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品（含加热烟草）",
+      "date": "2027-01-01",
+      "family": "销售点告示",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "场所内烟草零售商",
+      "action": "更新告示为指定文字",
+      "conditions": "在场所内销售烟草制品",
+      "exceptions": "本段未列",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动"
+    },
+    {
+      "fact_id": "HERBAL-F036",
+      "source_id": "HERBAL",
+      "locator": "L314-L316",
+      "pinpoint": "Notice requirements",
+      "quote": "In Wales, the notice must also contain the Welsh, in addition to the English:\n\n Mae’n anghyfreithlon gwerthu cynhyrchion tybaco i unrhyw un a anwyd ar neu ar ôl 1 Ionawr 2009",
+      "statement": "威尔士烟草销售点的新告示除英文外，还须载有所引威尔士语文字。",
+      "kind": "rule",
+      "jurisdiction": "威尔士",
+      "product": "烟草制品（含加热烟草）",
+      "date": "2027-01-01",
+      "family": "销售点告示",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "烟草零售商",
+      "action": "同时展示指定威尔士语文字",
+      "conditions": "威尔士场所内销售",
+      "exceptions": "本段未列",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动"
+    },
+    {
+      "fact_id": "HERBAL-F037",
+      "source_id": "HERBAL",
+      "locator": "L338",
+      "pinpoint": "Size requirements for notices",
+      "quote": "Retailers are responsible for making sure that notices are printed to the appropriate size. Retailers can produce and display a notice different to the example provided in this guidance, as long as the minimum size requirements are met.",
+      "statement": "零售商负责确保告示以适当尺寸印制。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售点告示",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "actor": "零售商",
+      "action": "确保印刷尺寸合规",
+      "conditions": "印制烟草销售年龄告示",
+      "exceptions": "本段未列",
+      "legal_status": "指南说明；拟定新尺寸另待批准"
+    },
+    {
+      "fact_id": "HERBAL-F038",
+      "source_id": "HERBAL",
+      "locator": "L340",
+      "pinpoint": "Size requirements for notices",
+      "quote": "In England, Scotland and Northern Ireland, subject to parliamentary approval of regulations, the notices will be required to be a minimum size of 297 millimetres ( mm ) by 420mm (A3 size), with each character no smaller than 21mm in height.",
+      "statement": "英格兰、苏格兰、北爱尔兰拟要求告示至少297 mm × 420 mm（A3），须经议会批准。",
+      "kind": "rule",
+      "jurisdiction": "英格兰、苏格兰、北爱尔兰",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售点告示",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "outlook"
+      ],
+      "actor": "零售商",
+      "action": "告示至少297 mm × 420 mm（A3）",
+      "conditions": "印制烟草年龄告示；须经议会批准",
+      "exceptions": "本段未列",
+      "legal_status": "指南称尚待批准；截至截点未核批准结果"
+    },
+    {
+      "fact_id": "HERBAL-F039",
+      "source_id": "HERBAL",
+      "locator": "L340",
+      "pinpoint": "Size requirements for notices",
+      "quote": "In England, Scotland and Northern Ireland, subject to parliamentary approval of regulations, the notices will be required to be a minimum size of 297 millimetres ( mm ) by 420mm (A3 size), with each character no smaller than 21mm in height.",
+      "statement": "英格兰、苏格兰、北爱尔兰拟要求每个字符高度至少21 mm，须经议会批准。",
+      "kind": "rule",
+      "jurisdiction": "英格兰、苏格兰、北爱尔兰",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售点告示",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "outlook"
+      ],
+      "actor": "零售商",
+      "action": "每个字符高度至少21 mm",
+      "conditions": "印制烟草年龄告示；须经议会批准",
+      "exceptions": "本段未列",
+      "legal_status": "指南称尚待批准；截至截点未核批准结果"
+    },
+    {
+      "fact_id": "HERBAL-F040",
+      "source_id": "HERBAL",
+      "locator": "L342",
+      "pinpoint": "Size requirements for notices",
+      "quote": "In Wales, subject to approval by the Senedd of regulations, the notices will be required to be a minimum size of 297mm by 420mm (A3 size), with each letter or number no smaller than 12mm in height.",
+      "statement": "威尔士拟要求告示至少297 mm × 420 mm（A3），须经威尔士议会（Senedd）批准。",
+      "kind": "rule",
+      "jurisdiction": "威尔士",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售点告示",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "outlook"
+      ],
+      "actor": "零售商",
+      "action": "告示至少297 mm × 420 mm（A3）",
+      "conditions": "印制烟草年龄告示；须经威尔士议会（Senedd）批准",
+      "exceptions": "本段未列",
+      "legal_status": "指南称尚待批准；截至截点未核批准结果"
+    },
+    {
+      "fact_id": "HERBAL-F041",
+      "source_id": "HERBAL",
+      "locator": "L342",
+      "pinpoint": "Size requirements for notices",
+      "quote": "In Wales, subject to approval by the Senedd of regulations, the notices will be required to be a minimum size of 297mm by 420mm (A3 size), with each letter or number no smaller than 12mm in height.",
+      "statement": "威尔士拟要求每个字母或数字高度至少12 mm，须经威尔士议会（Senedd）批准。",
+      "kind": "rule",
+      "jurisdiction": "威尔士",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售点告示",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "outlook"
+      ],
+      "actor": "零售商",
+      "action": "每个字母或数字高度至少12 mm",
+      "conditions": "印制烟草年龄告示；须经威尔士议会（Senedd）批准",
+      "exceptions": "本段未列",
+      "legal_status": "指南称尚待批准；截至截点未核批准结果"
+    },
+    {
+      "fact_id": "HERBAL-F042",
+      "source_id": "HERBAL",
+      "locator": "L344",
+      "pinpoint": "Size requirements for notices",
+      "quote": "Subject to parliamentary approval, the same wording and size requirements will apply to the age of sale notices that bulk tobacconists must display at the entrance to their tobacco areas in England, Wales and Northern Ireland to qualify for display exemptions. Further details on bulk tobacconists and these exemptions can be found in:",
+      "statement": "如获议会批准，英格兰、威尔士及北爱尔兰的大宗烟草商为取得展示豁免，在烟草区域入口所贴告示也须符合相同文字和尺寸要求。",
+      "kind": "rule",
+      "jurisdiction": "英格兰、威尔士、北爱尔兰",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售点告示",
+      "topics": [
+        "retail",
+        "advertising",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "outlook"
+      ],
+      "actor": "大宗烟草商（bulk tobacconists）",
+      "action": "入口处展示符合相同规格的告示",
+      "conditions": "寻求展示豁免；须议会批准",
+      "exceptions": "本段未列",
+      "legal_status": "指南称尚待批准；截至截点未核批准结果"
+    },
+    {
+      "fact_id": "HERBAL-F043",
+      "source_id": "HERBAL",
+      "locator": "L358",
+      "pinpoint": "Download printable age of sale notices",
+      "quote": "You can use these notices as they are or create your own version (for example, with your own branding) as long as the notice displays the required wording and meets the minimum size requirements.",
+      "statement": "零售商可采用示例或自制告示（可用自有品牌），前提是文字符合要求且尺寸不低于下限。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售点告示",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "actor": "零售商",
+      "action": "可选用模板或自制告示",
+      "conditions": "满足指定文字和最低尺寸",
+      "exceptions": "本段未列",
+      "legal_status": "指南印制说明；新规尺寸待批"
+    },
+    {
+      "fact_id": "HERBAL-F044",
+      "source_id": "HERBAL",
+      "locator": "L360",
+      "pinpoint": "Download printable age of sale notices",
+      "quote": "Print these notices at A3 size or larger. Do not scale down or reduce the size of the printed notice.",
+      "statement": "对所提供模板，指南要求按A3或更大尺寸打印，不要缩印。",
+      "kind": "observation",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售点告示",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "method": "直接读取英国卫生和社会关怀部指南；非执法样本或法规原件。"
+    },
+    {
+      "fact_id": "HERBAL-F045",
+      "source_id": "HERBAL",
+      "locator": "L362",
+      "pinpoint": "Download printable age of sale notices",
+      "quote": "We are providing these printable notices ahead of parliamentary and Senedd approval of the regulations to help retailers plan for implementation.",
+      "statement": "指南说明可打印告示是在议会及Senedd批准法规之前提供，用于准备实施。",
+      "kind": "observation",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品（含加热烟草）",
+      "date": null,
+      "family": "销售点告示",
+      "topics": [
+        "age",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "method": "直接读取英国卫生和社会关怀部指南；非执法样本或法规原件。"
+    },
+    {
+      "fact_id": "HERBAL-F046",
+      "source_id": "HERBAL",
+      "locator": "L368-L370",
+      "pinpoint": "Enforcement of age of sale notices",
+      "quote": "From 1 January 2027, retailers who fail to display the required age of sale notice outlined in the sections above may receive:\n\n an FPN of £200 in England, Wales and Scotland, or £100 in Northern Ireland",
+      "statement": "自2027年1月1日起，英格兰、威尔士、苏格兰的烟草零售商未展示所要求的告示，可收到£200定额罚款通知。",
+      "kind": "rule",
+      "jurisdiction": "英格兰、威尔士、苏格兰",
+      "product": "烟草制品（含加热烟草）",
+      "date": "2027-01-01",
+      "family": "告示执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "执法机关",
+      "action": "可发FPN",
+      "conditions": "烟草零售商未展示规定告示",
+      "exceptions": "本段未列",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动",
+      "value": 200,
+      "unit": "GBP"
+    },
+    {
+      "fact_id": "HERBAL-F047",
+      "source_id": "HERBAL",
+      "locator": "L368-L370",
+      "pinpoint": "Enforcement of age of sale notices",
+      "quote": "From 1 January 2027, retailers who fail to display the required age of sale notice outlined in the sections above may receive:\n\n an FPN of £200 in England, Wales and Scotland, or £100 in Northern Ireland",
+      "statement": "自2027年1月1日起，北爱尔兰的烟草零售商未展示所要求的告示，可收到£100定额罚款通知。",
+      "kind": "rule",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草制品（含加热烟草）",
+      "date": "2027-01-01",
+      "family": "告示执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "执法机关",
+      "action": "可发FPN",
+      "conditions": "烟草零售商未展示规定告示",
+      "exceptions": "本段未列",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动",
+      "value": 100,
+      "unit": "GBP"
+    },
+    {
+      "fact_id": "HERBAL-F048",
+      "source_id": "HERBAL",
+      "locator": "L368-L372",
+      "pinpoint": "Enforcement of age of sale notices",
+      "quote": "From 1 January 2027, retailers who fail to display the required age of sale notice outlined in the sections above may receive:\n\n an FPN of £200 in England, Wales and Scotland, or £100 in Northern Ireland\n\n a larger fine on summary conviction up to level 3 on the standard scale (currently £1,000) in England, Wales, Scotland and Northern Ireland",
+      "statement": "自2027年1月1日起，英国四地烟草零售商未按要求展示告示而经简易定罪，罚款最高为标准等级3（指南所列当时金额£1,000）。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品（含加热烟草）",
+      "date": "2027-01-01",
+      "family": "告示执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "法院",
+      "action": "可判罚款",
+      "conditions": "未展示规定告示并经简易定罪",
+      "exceptions": "本段未列",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动",
+      "value": 1000,
+      "unit": "GBP（指南所列上限）"
+    },
+    {
+      "fact_id": "HERBAL-F049",
+      "source_id": "HERBAL",
+      "locator": "L378",
+      "pinpoint": "Proxy purchasing",
+      "quote": "From 1 January 2027, it will be an offence for anyone aged 18 or over to buy, or attempt to buy, tobacco products, herbal smoking products or cigarette papers on behalf of someone who was born on or after 1 January 2009. This is known as proxy purchasing.",
+      "statement": "自2027年1月1日起，年满18岁者替2009年1月1日或之后出生者购买或试图购买所列任一产品均属代购犯罪（proxy purchasing）。",
+      "kind": "rule",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸",
+      "date": "2027-01-01",
+      "family": "代购",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "actor": "年满18岁者",
+      "action": "不得代买或试图代买",
+      "conditions": "为出生于2009年1月1日或之后的他人购买",
+      "exceptions": "指南将snus及section 7所指其他相关口用烟草排除在新销售年龄制度外；本段未列其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未启动"
+    }
+  ],
+  "origin_id": "UK-DHSC:Selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+  "version_status": "uncertain",
+  "version_basis": "L107–L118标明指南标题、发布者及发布日期2026-08-11；该版明确区分2026-10-29与2027-01-01两批变化。L260、L280、L340–L344、L362仍将若干细则或金额列为待批。未提供截至2026-12-22的修订记录、批准结果或适用法规版本，故按指南所述时序抽取，不将待批事项写成现行法。",
+  "dataset_id": null,
+  "gap": "已读L1–L379：略过网站导航、目录重复项及示例图外观；抽取摘要至代购首段，目录列举的代购执法、免费分发、大幅折扣及其执法、销售者资格、非零售、免税和累犯处置的详细段落未提供。L354–L356的PDF未核。须追核L244–L248、L286–L290、L328–L334、L346–L350的分法域文书、苏格兰认可证件及抗辩条款（L272方向存疑）、新规批准与启动记录。材料为行政指南，不给所引法规虚配版本编号。加热烟草见L218；不能把烟草、草本吸烟制品或卷烟纸的规则外推至电子烟。"
+}

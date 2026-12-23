@@ -1,0 +1,2430 @@
+{
+  "Facts": [
+    {
+      "fact_id": "WE10_001",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L1985-L1986",
+      "pinpoint": "regulation 63(1)",
+      "quote": "63. —(1) An operator of an AATF will comply with the conditions specified in Part 2 of \nSchedule 11.",
+      "statement": "就AATF批准条件而言，AATF运营者须遵守附表11第2部分的条件。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "处理与出口批准",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者",
+      "conditions": "就AATF批准条件而言",
+      "action": "须遵守附表11第2部分的条件",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_002",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L1987",
+      "pinpoint": "regulation 63(2)",
+      "quote": "(2)  An approved exporter will comply with the conditions specified in Part 3 of Schedule 11.",
+      "statement": "就出口商批准条件而言，获批出口商（approved exporter）须遵守附表11第3部分的条件。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "处理与出口批准",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "获批出口商（approved exporter）",
+      "conditions": "就出口商批准条件而言",
+      "action": "须遵守附表11第3部分的条件",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_003",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L1989-L1992",
+      "pinpoint": "regulation 64(1)(a)",
+      "quote": "64. —(1) The appropriate authority may suspend or cancel the approval of an ATF or exporter \nwhere it appears to it that— \n(a)  in the case of an AATF, the operator of that AATF has failed, or is likely to fail, to \ncomply with any of the conditions specified in Part 2 of Schedule 11;",
+      "statement": "如主管机关认为AATF运营者已经或可能不遵守附表11第2部分的任何条件，主管机关（appropriate authority）可暂停或取消该ATF的批准。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "如主管机关认为AATF运营者已经或可能不遵守附表11第2部分的任何条件",
+      "action": "可暂停或取消该ATF的批准",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_004",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L1989-L1994",
+      "pinpoint": "regulation 64(1)(b)",
+      "quote": "64. —(1) The appropriate authority may suspend or cancel the approval of an ATF or exporter \nwhere it appears to it that— \n(a)  in the case of an AATF, the operator of that AATF has failed, or is likely to fail, to \ncomply with any of the conditions specified in Part 2 of Schedule 11; \n(b)  in the case of an exporter, the person who is approved has failed, or is likely to fail, to \ncomply with any of the conditions specified in Part 3 of Schedule 11; or",
+      "statement": "如主管机关认为获批出口商（approved exporter）已经或可能不遵守附表11第3部分的任何条件，主管机关（appropriate authority）可暂停或取消该出口商的批准。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "如主管机关认为获批出口商（approved exporter）已经或可能不遵守附表11第3部分的任何条件",
+      "action": "可暂停或取消该出口商的批准",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_005",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L1989-L2001",
+      "pinpoint": "regulation 64(1)(c)(i)–(iii)",
+      "quote": "64. —(1) The appropriate authority may suspend or cancel the approval of an ATF or exporter \nwhere it appears to it that— \n(a)  in the case of an AATF, the operator of that AATF has failed, or is likely to fail, to \ncomply with any of the conditions specified in Part 2 of Schedule 11; \n(b)  in the case of an exporter, the person who is approved has failed, or is likely to fail, to \ncomply with any of the conditions specified in Part 3 of Schedule 11; or \n(c)  the operator of an AATF or the approved exporter has knowingly or recklessly supplied \nfalse or misleading information— \n(i)  in his application for approval made under regulation 61 or 62, \n(ii)  in the case of an AATF, in connection with compliance with any of the conditions \nspecified in Part 2 of Schedule 11, or \n(iii)  in the case of an approved exporter, in connection with compliance with any of the \nconditions specified in Part 3 of Schedule 11.",
+      "statement": "如主管机关认为AATF运营者或获批出口商（approved exporter）明知或罔顾后果地在第61或62条批准申请中，或就遵守附表11对应条件（AATF为第2部分，获批出口商为第3部分）提供虚假或误导性资料，主管机关（appropriate authority）可暂停或取消相关ATF或出口商的批准。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "如主管机关认为AATF运营者或获批出口商（approved exporter）明知或罔顾后果地在第61或62条批准申请中，或就遵守附表11对应条件（AATF为第2部分，获批出口商为第3部分）提供虚假或误导性资料",
+      "action": "可暂停或取消相关ATF或出口商的批准",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_006",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2002-L2004",
+      "pinpoint": "regulation 64(2)",
+      "quote": "(2)  Where the appropriate authority is no longer satisfied that the requirements of Article 9(3) of \nthe Directive are met in relation to WEEE exported to a site outside the EEA, the appropriate \nauthority will cancel the approval of an exporter to the extent that it relates to that site.",
+      "statement": "如主管机关不再确信出口至欧洲经济区（EEA）外某场址的WEEE符合所引指令第9(3)条要求，主管机关（appropriate authority）须取消出口商批准中涉及该场址的部分。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "如主管机关不再确信出口至欧洲经济区（EEA）外某场址的WEEE符合所引指令第9(3)条要求",
+      "action": "须取消出口商批准中涉及该场址的部分",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_007",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2005-L2007",
+      "pinpoint": "regulation 64(3)",
+      "quote": "(3)  Where the appropriate authority suspends or cancels a grant of approval under paragraph (1) \nor cancels the approval of an exporter to the extent that it relates to a site under paragraph (2), it \nwill serve on the operator of the ATF or the exporter concerned a notification in writing stating—",
+      "statement": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时，主管机关（appropriate authority）须向相关ATF运营者或出口商送达书面通知。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时",
+      "action": "须向相关ATF运营者或出口商送达书面通知",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_008",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2005-L2008",
+      "pinpoint": "regulation 64(3)(a)",
+      "quote": "(3)  Where the appropriate authority suspends or cancels a grant of approval under paragraph (1) \nor cancels the approval of an exporter to the extent that it relates to a site under paragraph (2), it \nwill serve on the operator of the ATF or the exporter concerned a notification in writing stating— \n(a)  its decision to cancel or suspend (as the case may be) the grant of approval;",
+      "statement": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时，主管机关（appropriate authority）须在书面通知中载明取消或暂停批准的决定。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时",
+      "action": "须在书面通知中载明取消或暂停批准的决定",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_009",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2005-L2009",
+      "pinpoint": "regulation 64(3)(b)",
+      "quote": "(3)  Where the appropriate authority suspends or cancels a grant of approval under paragraph (1) \nor cancels the approval of an exporter to the extent that it relates to a site under paragraph (2), it \nwill serve on the operator of the ATF or the exporter concerned a notification in writing stating— \n(a)  its decision to cancel or suspend (as the case may be) the grant of approval; \n(b)  its reasons for the decision;",
+      "statement": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时，主管机关（appropriate authority）须在书面通知中载明决定理由。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时",
+      "action": "须在书面通知中载明决定理由",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_010",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2005-L2010",
+      "pinpoint": "regulation 64(3)(c)",
+      "quote": "(3)  Where the appropriate authority suspends or cancels a grant of approval under paragraph (1) \nor cancels the approval of an exporter to the extent that it relates to a site under paragraph (2), it \nwill serve on the operator of the ATF or the exporter concerned a notification in writing stating— \n(a)  its decision to cancel or suspend (as the case may be) the grant of approval; \n(b)  its reasons for the decision; \n(c)  the right of appeal under Part 12;",
+      "statement": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时，主管机关（appropriate authority）须在书面通知中载明第12部分下的上诉权。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时",
+      "action": "须在书面通知中载明第12部分下的上诉权",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_011",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2005-L2013",
+      "pinpoint": "regulation 64(3)(d)",
+      "quote": "(3)  Where the appropriate authority suspends or cancels a grant of approval under paragraph (1) \nor cancels the approval of an exporter to the extent that it relates to a site under paragraph (2), it \nwill serve on the operator of the ATF or the exporter concerned a notification in writing stating— \n(a)  its decision to cancel or suspend (as the case may be) the grant of approval; \n(b)  its reasons for the decision; \n(c)  the right of appeal under Part 12; \n(d)  in the case of a cancellation, the date when the cancellation will take effect, not being \nearlier than the expiration of the time limit for an appeal against the notice as provided for \nin Schedule 14; and",
+      "statement": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时（仅取消），主管机关（appropriate authority）须在书面通知中载明取消生效日，该日不得早于附表14规定的对通知提起上诉的期限届满时点。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时（仅取消）",
+      "action": "须在书面通知中载明取消生效日，该日不得早于附表14规定的对通知提起上诉的期限届满时点",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_012",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2005-L2017",
+      "pinpoint": "regulation 64(3)(e)(i)",
+      "quote": "(3)  Where the appropriate authority suspends or cancels a grant of approval under paragraph (1) \nor cancels the approval of an exporter to the extent that it relates to a site under paragraph (2), it \nwill serve on the operator of the ATF or the exporter concerned a notification in writing stating— \n(a)  its decision to cancel or suspend (as the case may be) the grant of approval; \n(b)  its reasons for the decision; \n(c)  the right of appeal under Part 12; \n(d)  in the case of a cancellation, the date when the cancellation will take effect, not being \nearlier than the expiration of the time limit for an appeal against the notice as provided for \nin Schedule 14; and \n(e)  in the case of a suspension, \n 44  \n(i)  the date when the suspension will take effect, not being earlier than the date of \nreceipt of the notification, and",
+      "statement": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时（仅暂停），主管机关（appropriate authority）须在书面通知中载明暂停生效日，该日不得早于收到通知之日。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时（仅暂停）",
+      "action": "须在书面通知中载明暂停生效日，该日不得早于收到通知之日",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_013",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2005-L2019",
+      "pinpoint": "regulation 64(3)(e)(ii)",
+      "quote": "(3)  Where the appropriate authority suspends or cancels a grant of approval under paragraph (1) \nor cancels the approval of an exporter to the extent that it relates to a site under paragraph (2), it \nwill serve on the operator of the ATF or the exporter concerned a notification in writing stating— \n(a)  its decision to cancel or suspend (as the case may be) the grant of approval; \n(b)  its reasons for the decision; \n(c)  the right of appeal under Part 12; \n(d)  in the case of a cancellation, the date when the cancellation will take effect, not being \nearlier than the expiration of the time limit for an appeal against the notice as provided for \nin Schedule 14; and \n(e)  in the case of a suspension, \n 44  \n(i)  the date when the suspension will take effect, not being earlier than the date of \nreceipt of the notification, and \n(ii)  the period of the suspension or any steps which are required to be taken in order to \nbring the suspension to an end.",
+      "statement": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时（仅暂停），主管机关（appropriate authority）须在书面通知中载明暂停期限或终止暂停所需采取的步骤。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "按第64(1)条暂停或取消批准，或按第64(2)条取消涉及特定场址的批准时（仅暂停）",
+      "action": "须在书面通知中载明暂停期限或终止暂停所需采取的步骤",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_014",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2021-L2022",
+      "pinpoint": "regulation 64(4)(a)",
+      "quote": "(4)  The approval of an ATF or an exporter will be deemed to be cancelled— \n(a)  on the date on which the approved facility ceases to be an ATF;",
+      "statement": "获批设施不再是ATF时，该ATF的批准自不再具有该身份之日起视为取消。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该ATF的批准",
+      "conditions": "获批设施不再是ATF时",
+      "action": "自不再具有该身份之日起视为取消",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_015",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2021-L2023",
+      "pinpoint": "regulation 64(4)(b)",
+      "quote": "(4)  The approval of an ATF or an exporter will be deemed to be cancelled— \n(a)  on the date on which the approved facility ceases to be an ATF; \n(b)  on the date on which the person who is approved ceases to be an exporter;",
+      "statement": "获批人不再是出口商时，该出口商的批准自不再具有该身份之日起视为取消。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该出口商的批准",
+      "conditions": "获批人不再是出口商时",
+      "action": "自不再具有该身份之日起视为取消",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_016",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2021-L2026",
+      "pinpoint": "regulation 64(4)(c)",
+      "quote": "(4)  The approval of an ATF or an exporter will be deemed to be cancelled— \n(a)  on the date on which the approved facility ceases to be an ATF; \n(b)  on the date on which the person who is approved ceases to be an exporter; \n(c)  in the case where operator of an AATF requests that a grant of approval that relates to \nthat AATF should be cancelled, with effect from the date of cancellation specified by that \noperator; or",
+      "statement": "AATF运营者请求取消该设施的批准时，该AATF的批准自运营者指定的取消日起视为取消。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该AATF的批准",
+      "conditions": "AATF运营者请求取消该设施的批准时",
+      "action": "自运营者指定的取消日起视为取消",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_017",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2021-L2029",
+      "pinpoint": "regulation 64(4)(d)",
+      "quote": "(4)  The approval of an ATF or an exporter will be deemed to be cancelled— \n(a)  on the date on which the approved facility ceases to be an ATF; \n(b)  on the date on which the person who is approved ceases to be an exporter; \n(c)  in the case where operator of an AATF requests that a grant of approval that relates to \nthat AATF should be cancelled, with effect from the date of cancellation specified by that \noperator; or \n(d)  in the case where an approved exporter requests that a grant of approval that relates to \nhim should be cancelled, with effect from the date of cancellation specified by that \nexporter.",
+      "statement": "获批出口商请求取消其批准时，该出口商的批准自该出口商指定的取消日起视为取消。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "批准暂停与取消",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该出口商的批准",
+      "conditions": "获批出口商请求取消其批准时",
+      "action": "自该出口商指定的取消日起视为取消",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_018",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2031-L2032",
+      "pinpoint": "regulation 65(1)(a)",
+      "quote": "65. —(1) The application charge referred to in— \n(a)  regulation 61(1)(c)(i)(aa) will be £500; and",
+      "statement": "就第61(1)(c)(i)(aa)条所指申请且未被第65(4)条收费方案取代的部分而言，批准申请人（具体类别未核）适用的申请费为500英镑。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "审批收费",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "批准申请人（具体类别未核）",
+      "conditions": "就第61(1)(c)(i)(aa)条所指申请且未被第65(4)条收费方案取代的部分而言",
+      "action": "适用的申请费为500英镑",
+      "exceptions": "第65(4)条：Environment Agency、Natural Resources Body for Wales或SEPA依据Environment Act 1995第41条制定的收费方案就向该机关提出的第61或62条申请取代本款时，在取代范围内不适用。",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件",
+      "value": 500,
+      "unit": "GBP"
+    },
+    {
+      "fact_id": "WE10_019",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2031-L2033",
+      "pinpoint": "regulation 65(1)(b)",
+      "quote": "65. —(1) The application charge referred to in— \n(a)  regulation 61(1)(c)(i)(aa) will be £500; and \n(b)  regulation 61(1)(c)(i)(bb) will be £2,570.",
+      "statement": "就第61(1)(c)(i)(bb)条所指申请且未被第65(4)条收费方案取代的部分而言，批准申请人（具体类别未核）适用的申请费为2570英镑。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "审批收费",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "批准申请人（具体类别未核）",
+      "conditions": "就第61(1)(c)(i)(bb)条所指申请且未被第65(4)条收费方案取代的部分而言",
+      "action": "适用的申请费为2570英镑",
+      "exceptions": "第65(4)条：Environment Agency、Natural Resources Body for Wales或SEPA依据Environment Act 1995第41条制定的收费方案就向该机关提出的第61或62条申请取代本款时，在取代范围内不适用。",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件",
+      "value": 2570,
+      "unit": "GBP"
+    },
+    {
+      "fact_id": "WE10_020",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2034",
+      "pinpoint": "regulation 65(2)",
+      "quote": "(2)  The extension of approval charge referred to in regulation 62(1)(c)(i) will be £110.",
+      "statement": "就第62(1)(c)(i)条所指申请且未被第65(4)条收费方案取代的部分而言，批准申请人（具体类别未核）适用的批准扩展费为110英镑。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "审批收费",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "批准申请人（具体类别未核）",
+      "conditions": "就第62(1)(c)(i)条所指申请且未被第65(4)条收费方案取代的部分而言",
+      "action": "适用的批准扩展费为110英镑",
+      "exceptions": "第65(4)条：Environment Agency、Natural Resources Body for Wales或SEPA依据Environment Act 1995第41条制定的收费方案就向该机关提出的第61或62条申请取代本款时，在取代范围内不适用。",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件",
+      "value": 110,
+      "unit": "GBP"
+    },
+    {
+      "fact_id": "WE10_021",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2035-L2038",
+      "pinpoint": "regulation 65(3)",
+      "quote": "(3)  Where for any reason approval is refused under regulation 61 or 62 or is suspended or \ncancelled under regulation 64 the appropriate authority will not be under any obligation to refund \nthe whole or any part of the application fee that has been paid in accordance with regulation \n61(1)(c)(i)(aa), 61(1)(c)(i)(bb) or 62(1)(c)(i).",
+      "statement": "如因任何原因按第61或62条拒绝批准或按第64条暂停或取消批准，且退款规定未被第65(4)条方案取代，主管机关（appropriate authority）无义务全部或部分退还按第61(1)(c)(i)(aa)、(bb)或62(1)(c)(i)条已付的申请费。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "审批收费",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "主管机关（appropriate authority）",
+      "conditions": "如因任何原因按第61或62条拒绝批准或按第64条暂停或取消批准，且退款规定未被第65(4)条方案取代",
+      "action": "无义务全部或部分退还按第61(1)(c)(i)(aa)、(bb)或62(1)(c)(i)条已付的申请费",
+      "exceptions": "第65(4)条：Environment Agency、Natural Resources Body for Wales或SEPA依据Environment Act 1995第41条制定的收费方案就向该机关提出的第61或62条申请取代本款时，在取代范围内不适用。",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_022",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2039-L2043",
+      "pinpoint": "regulation 65(4)(a)",
+      "quote": "(4)  The provisions of paragraphs (1), (2) and (3) will not apply if, or to the extent that, they have \nbeen superseded by the provisions of a charging scheme made under section 41 of the \nEnvironment Act 1995— \n(a)  by the Environment Agency in respect of applications for approval made under regulation \n61 or 62 to that appropriate authority;",
+      "statement": "就向该机关提出的第61或62条批准申请而言，Environment Agency依据《1995年环境法》（Environment Act 1995）第41条制定的收费方案如取代第65(1)至(3)条规定，被取代部分不再适用。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "审批收费",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "Environment Agency",
+      "conditions": "就向该机关提出的第61或62条批准申请而言",
+      "action": "依据《1995年环境法》（Environment Act 1995）第41条制定的收费方案如取代第65(1)至(3)条规定，被取代部分不再适用",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_023",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2039-L2045",
+      "pinpoint": "regulation 65(4)(b)",
+      "quote": "(4)  The provisions of paragraphs (1), (2) and (3) will not apply if, or to the extent that, they have \nbeen superseded by the provisions of a charging scheme made under section 41 of the \nEnvironment Act 1995— \n(a)  by the Environment Agency in respect of applications for approval made under regulation \n61 or 62 to that appropriate authority; \n(b)  by the Natural Resources Body for Wales in respect of applications for approval made \nunder regulation 61 or 62 to that appropriate authority; or;",
+      "statement": "就向该机关提出的第61或62条批准申请而言，Natural Resources Body for Wales依据《1995年环境法》（Environment Act 1995）第41条制定的收费方案如取代第65(1)至(3)条规定，被取代部分不再适用。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "审批收费",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "Natural Resources Body for Wales",
+      "conditions": "就向该机关提出的第61或62条批准申请而言",
+      "action": "依据《1995年环境法》（Environment Act 1995）第41条制定的收费方案如取代第65(1)至(3)条规定，被取代部分不再适用",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_024",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2039-L2047",
+      "pinpoint": "regulation 65(4)(c)",
+      "quote": "(4)  The provisions of paragraphs (1), (2) and (3) will not apply if, or to the extent that, they have \nbeen superseded by the provisions of a charging scheme made under section 41 of the \nEnvironment Act 1995— \n(a)  by the Environment Agency in respect of applications for approval made under regulation \n61 or 62 to that appropriate authority; \n(b)  by the Natural Resources Body for Wales in respect of applications for approval made \nunder regulation 61 or 62 to that appropriate authority; or; \n(c)  by SEPA in respect of applications for approval made under regulation 61 or 62 to that \nappropriate authority.",
+      "statement": "就向该机关提出的第61或62条批准申请而言，SEPA依据《1995年环境法》（Environment Act 1995）第41条制定的收费方案如取代第65(1)至(3)条规定，被取代部分不再适用。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "审批收费",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "SEPA",
+      "conditions": "就向该机关提出的第61或62条批准申请而言",
+      "action": "依据《1995年环境法》（Environment Act 1995）第41条制定的收费方案如取代第65(1)至(3)条规定，被取代部分不再适用",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_025",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2048-L2049",
+      "pinpoint": "regulation 65(5)",
+      "quote": "(5)  A charging scheme made under section 41 of the Environment Act 1995 will specify the \nextent to which it supersedes any of the provisions in paragraphs (1), (2) and (3).",
+      "statement": "根据Environment Act 1995第41条制定时，收费方案须说明对第65(1)至(3)条规定的取代范围。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "审批收费",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "收费方案",
+      "conditions": "根据Environment Act 1995第41条制定时",
+      "action": "须说明对第65(1)至(3)条规定的取代范围",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_026",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2050-L2053",
+      "pinpoint": "regulation 65(6)",
+      "quote": "(6)  To the extent that any of the provisions of paragraphs (1), (2) and (3) are superseded in \naccordance with paragraph (4), any reference in these Regulations to a charge specified in \nparagraph (1) or (2) will be read as a reference to the charge which supersedes that charge and \nwhich is prescribed by a charging scheme.",
+      "statement": "在第65(4)条规定的取代范围内，本法规中对第65(1)或(2)条收费的引用应理解为指收费方案规定的替代费用。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "审批收费",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "本法规中对第65(1)或(2)条收费的引用",
+      "conditions": "在第65(4)条规定的取代范围内",
+      "action": "应理解为指收费方案规定的替代费用",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_027",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2055-L2058",
+      "pinpoint": "regulation 66(1)(a)",
+      "quote": "66. —(1) An operator of an AATF or an approved exporter will provide reports to the \nappropriate authority— \n(a)  on or before 30th April in a relevant approval period in respect of the first quarter period \nin that approval period;",
+      "statement": "就相关批准期第1季度而言，AATF运营者或获批出口商（approved exporter）须最迟于该批准期内4月30日向主管机关提交该季度报告。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "就相关批准期第1季度而言",
+      "action": "须最迟于该批准期内4月30日向主管机关提交该季度报告",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_028",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2055-L2060",
+      "pinpoint": "regulation 66(1)(b)",
+      "quote": "66. —(1) An operator of an AATF or an approved exporter will provide reports to the \nappropriate authority— \n(a)  on or before 30th April in a relevant approval period in respect of the first quarter period \nin that approval period; \n(b)  on or before 31st July in a relevant approval period in respect of the second quarter period \nin that approval period;",
+      "statement": "就相关批准期第2季度而言，AATF运营者或获批出口商（approved exporter）须最迟于该批准期内7月31日向主管机关提交该季度报告。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "就相关批准期第2季度而言",
+      "action": "须最迟于该批准期内7月31日向主管机关提交该季度报告",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_029",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2055-L2062",
+      "pinpoint": "regulation 66(1)(c)",
+      "quote": "66. —(1) An operator of an AATF or an approved exporter will provide reports to the \nappropriate authority— \n(a)  on or before 30th April in a relevant approval period in respect of the first quarter period \nin that approval period; \n(b)  on or before 31st July in a relevant approval period in respect of the second quarter period \nin that approval period; \n(c)  on or before 31st October in a relevant approval period in respect of the third quarter \nperiod in that approval period; and",
+      "statement": "就相关批准期第3季度而言，AATF运营者或获批出口商（approved exporter）须最迟于该批准期内10月31日向主管机关提交该季度报告。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "就相关批准期第3季度而言",
+      "action": "须最迟于该批准期内10月31日向主管机关提交该季度报告",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_030",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2055-L2065",
+      "pinpoint": "regulation 66(1)(d)",
+      "quote": "66. —(1) An operator of an AATF or an approved exporter will provide reports to the \nappropriate authority— \n(a)  on or before 30th April in a relevant approval period in respect of the first quarter period \nin that approval period; \n(b)  on or before 31st July in a relevant approval period in respect of the second quarter period \nin that approval period; \n(c)  on or before 31st October in a relevant approval period in respect of the third quarter \nperiod in that approval period; and \n 45  \n(d)  on or before 31st January in the year immediately following the end of a relevant \napproval period in respect of the fourth quarter period in that approval period.",
+      "statement": "就相关批准期第4季度而言，AATF运营者或获批出口商（approved exporter）须最迟于该批准期结束后紧接一年的1月31日向主管机关提交该季度报告。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "就相关批准期第4季度而言",
+      "action": "须最迟于该批准期结束后紧接一年的1月31日向主管机关提交该季度报告",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_031",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2066-L2070",
+      "pinpoint": "regulation 66(2)(a)(i)",
+      "quote": "(2)  During the transitional period, the reports referred to in paragraph (1) will, include details \nof— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，AATF运营者须报告按本法规接收以供处理的WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时",
+      "action": "须报告按本法规接收以供处理的WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_032",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2066-L2072",
+      "pinpoint": "regulation 66(2)(a)(ii)",
+      "quote": "(2)  During the transitional period, the reports referred to in paragraph (1) will, include details \nof— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand \n(ii)  the total amount in tonnes of WEEE delivered to another ATF for treatment under \nthese Regulations,",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，AATF运营者须报告按本法规交给另一ATF处理的WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时",
+      "action": "须报告按本法规交给另一ATF处理的WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_033",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2066-L2075",
+      "pinpoint": "regulation 66(2)(a)(iii)(aa)",
+      "quote": "(2)  During the transitional period, the reports referred to in paragraph (1) will, include details \nof— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand \n(ii)  the total amount in tonnes of WEEE delivered to another ATF for treatment under \nthese Regulations, \n(iii)  where sub-paragraph (a)(ii) applies \n(aa)  the name and address of the operator of the ATF referred to in that sub-\nparagraph; and",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，如将WEEE交另一ATF处理，AATF运营者须报告该另一ATF运营者的名称和地址。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，如将WEEE交另一ATF处理",
+      "action": "须报告该另一ATF运营者的名称和地址",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_034",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2066-L2077",
+      "pinpoint": "regulation 66(2)(a)(iii)(bb)",
+      "quote": "(2)  During the transitional period, the reports referred to in paragraph (1) will, include details \nof— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand \n(ii)  the total amount in tonnes of WEEE delivered to another ATF for treatment under \nthese Regulations, \n(iii)  where sub-paragraph (a)(ii) applies \n(aa)  the name and address of the operator of the ATF referred to in that sub-\nparagraph; and \n(bb)  the address of the ATF where the treatment referred to in that sub-paragraph \nwas carried out;",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，如将WEEE交另一ATF处理，AATF运营者须报告实际处理该批WEEE的ATF地址。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，如将WEEE交另一ATF处理",
+      "action": "须报告实际处理该批WEEE的ATF地址",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_035",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2066-L2079",
+      "pinpoint": "regulation 66(2)(a)(iv)",
+      "quote": "(2)  During the transitional period, the reports referred to in paragraph (1) will, include details \nof— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand \n(ii)  the total amount in tonnes of WEEE delivered to another ATF for treatment under \nthese Regulations, \n(iii)  where sub-paragraph (a)(ii) applies \n(aa)  the name and address of the operator of the ATF referred to in that sub-\nparagraph; and \n(bb)  the address of the ATF where the treatment referred to in that sub-paragraph \nwas carried out; \n(iv)  the total amount in tonnes of WEEE in respect of which evidence of reuse as a whole \nappliance has been issued by that AATF under these Regulations,",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，AATF运营者须报告本AATF按法规已出具整机再使用证明的WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时",
+      "action": "须报告本AATF按法规已出具整机再使用证明的WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_036",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2066-L2082",
+      "pinpoint": "regulation 66(2)(a)(v)",
+      "quote": "(2)  During the transitional period, the reports referred to in paragraph (1) will, include details \nof— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand \n(ii)  the total amount in tonnes of WEEE delivered to another ATF for treatment under \nthese Regulations, \n(iii)  where sub-paragraph (a)(ii) applies \n(aa)  the name and address of the operator of the ATF referred to in that sub-\nparagraph; and \n(bb)  the address of the ATF where the treatment referred to in that sub-paragraph \nwas carried out; \n(iv)  the total amount in tonnes of WEEE in respect of which evidence of reuse as a whole \nappliance has been issued by that AATF under these Regulations, \n(v)  where sub-paragraph (iv) applies and the evidence relates to WEEE that has not been \nreceived at the premises of that AATF, the name and address of the reuse \nestablishment or undertaking in receipt of that WEEE, and",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，如本AATF已出具整机再使用证明但未在其场所接收该WEEE，AATF运营者须报告接收该WEEE的再使用机构或企业的名称和地址。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，如本AATF已出具整机再使用证明但未在其场所接收该WEEE",
+      "action": "须报告接收该WEEE的再使用机构或企业的名称和地址",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_037",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2083-L2094",
+      "pinpoint": "regulation 66(2)(a)(vi)",
+      "quote": "(vi)  where sub-paragraph (a)(i), (ii) or (iv) applies, details of the amounts in tonnes of \nWEEE will be provided by reference to the following categories— \n(aa)  each of the categories listed in Schedule 1 (excluding display equipment, \nappliances containing refrigerants, gas discharge lamps, LED light sources \nand photovoltaic panels), \n(bb)  display equipment, \n(cc)  appliances containing refrigerants, \n(dd)  gas discharge lamps, and LED light sources; and \n(ee)  photovoltaic panels \nand in the case of each category will specify the amount in tonnes of WEEE from \nprivate households, WEEE from users other than private households and from or on \nbehalf of which scheme it was received;",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，AATF运营者须报告按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板划分的吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE",
+      "action": "须报告按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板划分的吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_038",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2083-L2094",
+      "pinpoint": "regulation 66(2)(a)(vi)",
+      "quote": "(vi)  where sub-paragraph (a)(i), (ii) or (iv) applies, details of the amounts in tonnes of \nWEEE will be provided by reference to the following categories— \n(aa)  each of the categories listed in Schedule 1 (excluding display equipment, \nappliances containing refrigerants, gas discharge lamps, LED light sources \nand photovoltaic panels), \n(bb)  display equipment, \n(cc)  appliances containing refrigerants, \n(dd)  gas discharge lamps, and LED light sources; and \n(ee)  photovoltaic panels \nand in the case of each category will specify the amount in tonnes of WEEE from \nprivate households, WEEE from users other than private households and from or on \nbehalf of which scheme it was received;",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类，AATF运营者须报告每一类别中来自私人家庭的WEEE吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类",
+      "action": "须报告每一类别中来自私人家庭的WEEE吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_039",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2083-L2094",
+      "pinpoint": "regulation 66(2)(a)(vi)",
+      "quote": "(vi)  where sub-paragraph (a)(i), (ii) or (iv) applies, details of the amounts in tonnes of \nWEEE will be provided by reference to the following categories— \n(aa)  each of the categories listed in Schedule 1 (excluding display equipment, \nappliances containing refrigerants, gas discharge lamps, LED light sources \nand photovoltaic panels), \n(bb)  display equipment, \n(cc)  appliances containing refrigerants, \n(dd)  gas discharge lamps, and LED light sources; and \n(ee)  photovoltaic panels \nand in the case of each category will specify the amount in tonnes of WEEE from \nprivate households, WEEE from users other than private households and from or on \nbehalf of which scheme it was received;",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类，AATF运营者须报告每一类别中来自私人家庭以外用户的WEEE吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类",
+      "action": "须报告每一类别中来自私人家庭以外用户的WEEE吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_040",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2083-L2094",
+      "pinpoint": "regulation 66(2)(a)(vi)",
+      "quote": "(vi)  where sub-paragraph (a)(i), (ii) or (iv) applies, details of the amounts in tonnes of \nWEEE will be provided by reference to the following categories— \n(aa)  each of the categories listed in Schedule 1 (excluding display equipment, \nappliances containing refrigerants, gas discharge lamps, LED light sources \nand photovoltaic panels), \n(bb)  display equipment, \n(cc)  appliances containing refrigerants, \n(dd)  gas discharge lamps, and LED light sources; and \n(ee)  photovoltaic panels \nand in the case of each category will specify the amount in tonnes of WEEE from \nprivate households, WEEE from users other than private households and from or on \nbehalf of which scheme it was received;",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类，AATF运营者须报告每一类别中从哪个计划或代表哪个计划接收了WEEE。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类",
+      "action": "须报告每一类别中从哪个计划或代表哪个计划接收了WEEE",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_041",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2095-L2107",
+      "pinpoint": "regulation 66(2)(b)",
+      "quote": "(b)  in the case of an approved exporter, the total amount of WEEE in tonnes received and the \ntotal amount of WEEE in tonnes exported for reuse as a whole appliance, treatment, \nrecovery or recycling by reference to the following categories— \n(i)  each of the categories listed in Schedule 1 (excluding display equipment, appliances \ncontaining refrigerants, gas discharge lamps, LED light sources and photovoltaic \npanels), \n(ii)  display equipment, \n(iii)  appliances containing refrigerants, \n(iv)  gas discharge lamps and LED light sources, and; \n(v)  photovoltaic panels \nand in the case of each category will specify the amount in tonnes of WEEE from private \nhouseholds, WEEE from users other than private households and from or on behalf of \nwhich scheme it was received; and",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，获批出口商（approved exporter）须报告按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板划分的接收的WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "获批出口商（approved exporter）",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时",
+      "action": "须报告按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板划分的接收的WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_042",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2095-L2107",
+      "pinpoint": "regulation 66(2)(b)",
+      "quote": "(b)  in the case of an approved exporter, the total amount of WEEE in tonnes received and the \ntotal amount of WEEE in tonnes exported for reuse as a whole appliance, treatment, \nrecovery or recycling by reference to the following categories— \n(i)  each of the categories listed in Schedule 1 (excluding display equipment, appliances \ncontaining refrigerants, gas discharge lamps, LED light sources and photovoltaic \npanels), \n(ii)  display equipment, \n(iii)  appliances containing refrigerants, \n(iv)  gas discharge lamps and LED light sources, and; \n(v)  photovoltaic panels \nand in the case of each category will specify the amount in tonnes of WEEE from private \nhouseholds, WEEE from users other than private households and from or on behalf of \nwhich scheme it was received; and",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，获批出口商（approved exporter）须报告按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板划分的为整机再使用、处理、回收利用或再循环而出口的WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "获批出口商（approved exporter）",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时",
+      "action": "须报告按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板划分的为整机再使用、处理、回收利用或再循环而出口的WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_043",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2095-L2107",
+      "pinpoint": "regulation 66(2)(b)",
+      "quote": "(b)  in the case of an approved exporter, the total amount of WEEE in tonnes received and the \ntotal amount of WEEE in tonnes exported for reuse as a whole appliance, treatment, \nrecovery or recycling by reference to the following categories— \n(i)  each of the categories listed in Schedule 1 (excluding display equipment, appliances \ncontaining refrigerants, gas discharge lamps, LED light sources and photovoltaic \npanels), \n(ii)  display equipment, \n(iii)  appliances containing refrigerants, \n(iv)  gas discharge lamps and LED light sources, and; \n(v)  photovoltaic panels \nand in the case of each category will specify the amount in tonnes of WEEE from private \nhouseholds, WEEE from users other than private households and from or on behalf of \nwhich scheme it was received; and",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类，获批出口商（approved exporter）须报告每一类别中来自私人家庭的WEEE吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "获批出口商（approved exporter）",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类",
+      "action": "须报告每一类别中来自私人家庭的WEEE吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_044",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2095-L2107",
+      "pinpoint": "regulation 66(2)(b)",
+      "quote": "(b)  in the case of an approved exporter, the total amount of WEEE in tonnes received and the \ntotal amount of WEEE in tonnes exported for reuse as a whole appliance, treatment, \nrecovery or recycling by reference to the following categories— \n(i)  each of the categories listed in Schedule 1 (excluding display equipment, appliances \ncontaining refrigerants, gas discharge lamps, LED light sources and photovoltaic \npanels), \n(ii)  display equipment, \n(iii)  appliances containing refrigerants, \n(iv)  gas discharge lamps and LED light sources, and; \n(v)  photovoltaic panels \nand in the case of each category will specify the amount in tonnes of WEEE from private \nhouseholds, WEEE from users other than private households and from or on behalf of \nwhich scheme it was received; and",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类，获批出口商（approved exporter）须报告每一类别中来自私人家庭以外用户的WEEE吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "获批出口商（approved exporter）",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类",
+      "action": "须报告每一类别中来自私人家庭以外用户的WEEE吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_045",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2095-L2107",
+      "pinpoint": "regulation 66(2)(b)",
+      "quote": "(b)  in the case of an approved exporter, the total amount of WEEE in tonnes received and the \ntotal amount of WEEE in tonnes exported for reuse as a whole appliance, treatment, \nrecovery or recycling by reference to the following categories— \n(i)  each of the categories listed in Schedule 1 (excluding display equipment, appliances \ncontaining refrigerants, gas discharge lamps, LED light sources and photovoltaic \npanels), \n(ii)  display equipment, \n(iii)  appliances containing refrigerants, \n(iv)  gas discharge lamps and LED light sources, and; \n(v)  photovoltaic panels \nand in the case of each category will specify the amount in tonnes of WEEE from private \nhouseholds, WEEE from users other than private households and from or on behalf of \nwhich scheme it was received; and",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类，获批出口商（approved exporter）须报告每一类别中从哪个计划或代表哪个计划接收了WEEE。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "获批出口商（approved exporter）",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板分类",
+      "action": "须报告每一类别中从哪个计划或代表哪个计划接收了WEEE",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_046",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2108-L2109",
+      "pinpoint": "regulation 66(2)(c)(i)",
+      "quote": "(c)  in relation to each scheme to whom an evidence note has been issued— \n(i)  the name of the scheme; and",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，对每个已获出具证明单（evidence note）的计划（scheme），AATF运营者或获批出口商（approved exporter）须报告该计划的名称。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，对每个已获出具证明单（evidence note）的计划（scheme）",
+      "action": "须报告该计划的名称",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_047",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2108-L2110",
+      "pinpoint": "regulation 66(2)(c)(ii)",
+      "quote": "(c)  in relation to each scheme to whom an evidence note has been issued— \n(i)  the name of the scheme; and \n(ii)  the total tonnage of WEEE stated in all evidence notes issued to that scheme.",
+      "statement": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，对每个已获出具证明单（evidence note）的计划（scheme），AATF运营者或获批出口商（approved exporter）须报告向该计划出具的全部证明单所列WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "过渡期内（起止定义未载），按第66(1)条提交季度报告时，对每个已获出具证明单（evidence note）的计划（scheme）",
+      "action": "须报告向该计划出具的全部证明单所列WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_048",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2112-L2122",
+      "pinpoint": "regulation 66(3)",
+      "quote": "(3)  In addition to the requirements in paragraph (2), the reports referred to in paragraph (1) will \ninclude details of the total amount in tonnes of non-obligated WEEE received by the AATF or \napproved exporter and will also specify the total amount in tonnes of non-obligated WEEE \nreceived by the AATF that was retained by the operator of a designated collection facility under \nregulation 53, by reference to the following categories— \n(a)  each of the categories listed in Schedule 1 (excluding display equipment, appliances \ncontaining refrigerants, gas discharge lamps, LED light sources and photovoltaic panels); \n(b)  display equipment; \n(c)  appliances containing refrigerants; \n(d)  gas discharge lamps and LED light sources; and \n(e)  photovoltaic panels.",
+      "statement": "过渡期内（起止定义未载），除第66(2)条报告要求外，AATF运营者或获批出口商（approved exporter）还须在季度报告中按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板列明所接收的非义务范围WEEE（non-obligated WEEE）总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "过渡期内（起止定义未载），除第66(2)条报告要求外",
+      "action": "还须在季度报告中按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板列明所接收的非义务范围WEEE（non-obligated WEEE）总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_049",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2112-L2122",
+      "pinpoint": "regulation 66(3)",
+      "quote": "(3)  In addition to the requirements in paragraph (2), the reports referred to in paragraph (1) will \ninclude details of the total amount in tonnes of non-obligated WEEE received by the AATF or \napproved exporter and will also specify the total amount in tonnes of non-obligated WEEE \nreceived by the AATF that was retained by the operator of a designated collection facility under \nregulation 53, by reference to the following categories— \n(a)  each of the categories listed in Schedule 1 (excluding display equipment, appliances \ncontaining refrigerants, gas discharge lamps, LED light sources and photovoltaic panels); \n(b)  display equipment; \n(c)  appliances containing refrigerants; \n(d)  gas discharge lamps and LED light sources; and \n(e)  photovoltaic panels.",
+      "statement": "作为第66(2)条过渡期报告的补充，涉及由指定收集设施运营者按第53条留存并由AATF接收的non-obligated WEEE时，AATF运营者或获批出口商（approved exporter）还须按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板列明该部分总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "作为第66(2)条过渡期报告的补充，涉及由指定收集设施运营者按第53条留存并由AATF接收的non-obligated WEEE时",
+      "action": "还须按附表1各类别（剔除下述单列项目），另列显示设备、含制冷剂器具、气体放电灯与LED光源合组、光伏板列明该部分总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_050",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2123-L2125",
+      "pinpoint": "regulation 66(4)",
+      "quote": "(4)  In addition to the requirements in paragraph (2), the report referred to in paragraph (1)(d) \nwill include all of the information provided in the quarterly reports that relate to the relevant \napproval period.",
+      "statement": "过渡期内（起止定义未载），除第66(2)条要求外，AATF运营者或获批出口商（approved exporter）须在第66(1)(d)条第四季度报告中纳入相关批准期各季度报告的全部信息。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "过渡期内（起止定义未载），除第66(2)条要求外",
+      "action": "须在第66(1)(d)条第四季度报告中纳入相关批准期各季度报告的全部信息",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_051",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2135-L2139",
+      "pinpoint": "regulation 66(8)(a)(i)",
+      "quote": "(8)  From 1st January 2019, the reports referred to in paragraph (1) will, include details of— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand \n(ii)  the total amount in tonnes of WEEE delivered to another ATF for treatment under",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，AATF运营者须报告按本法规接收以供处理的WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时",
+      "action": "须报告按本法规接收以供处理的WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_052",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2135-L2141",
+      "pinpoint": "regulation 66(8)(a)(ii)",
+      "quote": "(8)  From 1st January 2019, the reports referred to in paragraph (1) will, include details of— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand \n(ii)  the total amount in tonnes of WEEE delivered to another ATF for treatment under \nthese Regulations, \n(iii)  where sub-paragraph (a)(ii) applies",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，AATF运营者须报告按本法规交给另一ATF处理的WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时",
+      "action": "须报告按本法规交给另一ATF处理的WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_053",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2135-L2144",
+      "pinpoint": "regulation 66(8)(a)(iii)(aa)",
+      "quote": "(8)  From 1st January 2019, the reports referred to in paragraph (1) will, include details of— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand \n(ii)  the total amount in tonnes of WEEE delivered to another ATF for treatment under \nthese Regulations, \n(iii)  where sub-paragraph (a)(ii) applies \n(aa)  the name and address of the operator of the ATF referred to in that sub-\nparagraph; and \n(bb)  the address of the ATF where the treatment referred to in that sub-paragraph",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，如将WEEE交另一ATF处理，AATF运营者须报告该另一ATF运营者的名称和地址。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，如将WEEE交另一ATF处理",
+      "action": "须报告该另一ATF运营者的名称和地址",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_054",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2135-L2146",
+      "pinpoint": "regulation 66(8)(a)(iii)(bb)",
+      "quote": "(8)  From 1st January 2019, the reports referred to in paragraph (1) will, include details of— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand \n(ii)  the total amount in tonnes of WEEE delivered to another ATF for treatment under \nthese Regulations, \n(iii)  where sub-paragraph (a)(ii) applies \n(aa)  the name and address of the operator of the ATF referred to in that sub-\nparagraph; and \n(bb)  the address of the ATF where the treatment referred to in that sub-paragraph \nwas carried out; \n(iv)  the total amount in tonnes of WEEE in respect of which evidence of reuse as a whole",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，如将WEEE交另一ATF处理，AATF运营者须报告实际处理该批WEEE的ATF地址。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，如将WEEE交另一ATF处理",
+      "action": "须报告实际处理该批WEEE的ATF地址",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_055",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2135-L2148",
+      "pinpoint": "regulation 66(8)(a)(iv)",
+      "quote": "(8)  From 1st January 2019, the reports referred to in paragraph (1) will, include details of— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand \n(ii)  the total amount in tonnes of WEEE delivered to another ATF for treatment under \nthese Regulations, \n(iii)  where sub-paragraph (a)(ii) applies \n(aa)  the name and address of the operator of the ATF referred to in that sub-\nparagraph; and \n(bb)  the address of the ATF where the treatment referred to in that sub-paragraph \nwas carried out; \n(iv)  the total amount in tonnes of WEEE in respect of which evidence of reuse as a whole \nappliance has been issued by that AATF under these Regulations, \n(v)  where sub-paragraph (iv) applies and the evidence relates to WEEE that has not been",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，AATF运营者须报告本AATF按法规已出具整机再使用证明的WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时",
+      "action": "须报告本AATF按法规已出具整机再使用证明的WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_056",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2135-L2150",
+      "pinpoint": "regulation 66(8)(a)(v)",
+      "quote": "(8)  From 1st January 2019, the reports referred to in paragraph (1) will, include details of— \n(a)  in the case of an AATF— \n(i)  the total amount in tonnes of WEEE received for treatment under these Regulations, \nand \n(ii)  the total amount in tonnes of WEEE delivered to another ATF for treatment under \nthese Regulations, \n(iii)  where sub-paragraph (a)(ii) applies \n(aa)  the name and address of the operator of the ATF referred to in that sub-\nparagraph; and \n(bb)  the address of the ATF where the treatment referred to in that sub-paragraph \nwas carried out; \n(iv)  the total amount in tonnes of WEEE in respect of which evidence of reuse as a whole \nappliance has been issued by that AATF under these Regulations, \n(v)  where sub-paragraph (iv) applies and the evidence relates to WEEE that has not been \nreceived at the premises of that AATF, the name and address of the reuse \nestablishment or undertaking in receipt of that WEEE; and",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，如本AATF已出具整机再使用证明但未在其场所接收该WEEE，AATF运营者须报告接收该WEEE的再使用机构或企业的名称和地址。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，如本AATF已出具整机再使用证明但未在其场所接收该WEEE",
+      "action": "须报告接收该WEEE的再使用机构或企业的名称和地址",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_057",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2151-L2155",
+      "pinpoint": "regulation 66(8)(a)(vi)",
+      "quote": "(vi)  where sub-paragraph (a)(i), (ii) or (iv) applies, details of the amounts in tonnes of \nWEEE will be provided by reference to each of the categories listed in Schedule 3 \nand in the case of each category will specify the amount in tonnes of WEEE from \nprivate households, WEEE from users other than private households and from or on \nbehalf of which scheme it was received,",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，AATF运营者须报告按附表3各类别划分的吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE",
+      "action": "须报告按附表3各类别划分的吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_058",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2151-L2155",
+      "pinpoint": "regulation 66(8)(a)(vi)",
+      "quote": "(vi)  where sub-paragraph (a)(i), (ii) or (iv) applies, details of the amounts in tonnes of \nWEEE will be provided by reference to each of the categories listed in Schedule 3 \nand in the case of each category will specify the amount in tonnes of WEEE from \nprivate households, WEEE from users other than private households and from or on \nbehalf of which scheme it was received,",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表3各类别分类，AATF运营者须报告每一类别中来自私人家庭的WEEE吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表3各类别分类",
+      "action": "须报告每一类别中来自私人家庭的WEEE吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_059",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2151-L2155",
+      "pinpoint": "regulation 66(8)(a)(vi)",
+      "quote": "(vi)  where sub-paragraph (a)(i), (ii) or (iv) applies, details of the amounts in tonnes of \nWEEE will be provided by reference to each of the categories listed in Schedule 3 \nand in the case of each category will specify the amount in tonnes of WEEE from \nprivate households, WEEE from users other than private households and from or on \nbehalf of which scheme it was received,",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表3各类别分类，AATF运营者须报告每一类别中来自私人家庭以外用户的WEEE吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表3各类别分类",
+      "action": "须报告每一类别中来自私人家庭以外用户的WEEE吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_060",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2151-L2155",
+      "pinpoint": "regulation 66(8)(a)(vi)",
+      "quote": "(vi)  where sub-paragraph (a)(i), (ii) or (iv) applies, details of the amounts in tonnes of \nWEEE will be provided by reference to each of the categories listed in Schedule 3 \nand in the case of each category will specify the amount in tonnes of WEEE from \nprivate households, WEEE from users other than private households and from or on \nbehalf of which scheme it was received,",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表3各类别分类，AATF运营者须报告每一类别中从哪个计划或代表哪个计划接收了WEEE。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收处理、转交另一ATF处理或出具整机再使用证明的WEEE，按附表3各类别分类",
+      "action": "须报告每一类别中从哪个计划或代表哪个计划接收了WEEE",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_061",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2156-L2161",
+      "pinpoint": "regulation 66(8)(b)",
+      "quote": "(b)  in the case of an approved exporter, the total amount of WEEE in tonnes received and the \ntotal amount of WEEE in tonnes exported for reuse as a whole appliance, treatment, \nrecovery or recycling by reference to each of the categories listed in Schedule 3 and in the \ncase of each category will specify the amount in tonnes of WEEE from private \nhouseholds, WEEE from users other than private households and from or on behalf of \nwhich scheme it was received; and",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，获批出口商（approved exporter）须报告按附表3各类别划分的接收的WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "获批出口商（approved exporter）",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时",
+      "action": "须报告按附表3各类别划分的接收的WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_062",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2156-L2161",
+      "pinpoint": "regulation 66(8)(b)",
+      "quote": "(b)  in the case of an approved exporter, the total amount of WEEE in tonnes received and the \ntotal amount of WEEE in tonnes exported for reuse as a whole appliance, treatment, \nrecovery or recycling by reference to each of the categories listed in Schedule 3 and in the \ncase of each category will specify the amount in tonnes of WEEE from private \nhouseholds, WEEE from users other than private households and from or on behalf of \nwhich scheme it was received; and",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，获批出口商（approved exporter）须报告按附表3各类别划分的为整机再使用、处理、回收利用或再循环而出口的WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "获批出口商（approved exporter）",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时",
+      "action": "须报告按附表3各类别划分的为整机再使用、处理、回收利用或再循环而出口的WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_063",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2156-L2161",
+      "pinpoint": "regulation 66(8)(b)",
+      "quote": "(b)  in the case of an approved exporter, the total amount of WEEE in tonnes received and the \ntotal amount of WEEE in tonnes exported for reuse as a whole appliance, treatment, \nrecovery or recycling by reference to each of the categories listed in Schedule 3 and in the \ncase of each category will specify the amount in tonnes of WEEE from private \nhouseholds, WEEE from users other than private households and from or on behalf of \nwhich scheme it was received; and",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表3各类别分类，获批出口商（approved exporter）须报告每一类别中来自私人家庭的WEEE吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "获批出口商（approved exporter）",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表3各类别分类",
+      "action": "须报告每一类别中来自私人家庭的WEEE吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_064",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2156-L2161",
+      "pinpoint": "regulation 66(8)(b)",
+      "quote": "(b)  in the case of an approved exporter, the total amount of WEEE in tonnes received and the \ntotal amount of WEEE in tonnes exported for reuse as a whole appliance, treatment, \nrecovery or recycling by reference to each of the categories listed in Schedule 3 and in the \ncase of each category will specify the amount in tonnes of WEEE from private \nhouseholds, WEEE from users other than private households and from or on behalf of \nwhich scheme it was received; and",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表3各类别分类，获批出口商（approved exporter）须报告每一类别中来自私人家庭以外用户的WEEE吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "获批出口商（approved exporter）",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表3各类别分类",
+      "action": "须报告每一类别中来自私人家庭以外用户的WEEE吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_065",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2156-L2161",
+      "pinpoint": "regulation 66(8)(b)",
+      "quote": "(b)  in the case of an approved exporter, the total amount of WEEE in tonnes received and the \ntotal amount of WEEE in tonnes exported for reuse as a whole appliance, treatment, \nrecovery or recycling by reference to each of the categories listed in Schedule 3 and in the \ncase of each category will specify the amount in tonnes of WEEE from private \nhouseholds, WEEE from users other than private households and from or on behalf of \nwhich scheme it was received; and",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表3各类别分类，获批出口商（approved exporter）须报告每一类别中从哪个计划或代表哪个计划接收了WEEE。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "获批出口商（approved exporter）",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，就接收及为整机再使用、处理、回收利用或再循环而出口的WEEE，按附表3各类别分类",
+      "action": "须报告每一类别中从哪个计划或代表哪个计划接收了WEEE",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_066",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2163-L2164",
+      "pinpoint": "regulation 66(8)(c)(i)",
+      "quote": "(c)  in relation to each scheme to whom an evidence note has been issued— \n(i)  the name of the scheme, and",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，对每个已获出具证明单（evidence note）的计划（scheme），AATF运营者或获批出口商（approved exporter）须报告该计划的名称。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，对每个已获出具证明单（evidence note）的计划（scheme）",
+      "action": "须报告该计划的名称",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_067",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2163-L2165",
+      "pinpoint": "regulation 66(8)(c)(ii)",
+      "quote": "(c)  in relation to each scheme to whom an evidence note has been issued— \n(i)  the name of the scheme, and \n(ii)  the total tonnage of WEEE stated in all evidence notes issued to that scheme.",
+      "statement": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，对每个已获出具证明单（evidence note）的计划（scheme），AATF运营者或获批出口商（approved exporter）须报告向该计划出具的全部证明单所列WEEE总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "按原文自2019年1月1日起，按第66(1)条提交季度报告时，对每个已获出具证明单（evidence note）的计划（scheme）",
+      "action": "须报告向该计划出具的全部证明单所列WEEE总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_068",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2166-L2168",
+      "pinpoint": "regulation 66(9)",
+      "quote": "(9)  In addition to the requirements in paragraph (8) the reports referred to in paragraph (1) will \ninclude details of the total amount in tonnes of non-obligated WEEE received by the AATF and \nthe approved exporter by reference to each of the categories listed in Schedule 3.",
+      "statement": "按原文自2019年1月1日起，除第66(8)条报告要求外，AATF运营者或获批出口商（approved exporter）还须在季度报告中按附表3各类别列明所接收的非义务范围WEEE（non-obligated WEEE）总吨数。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "按原文自2019年1月1日起，除第66(8)条报告要求外",
+      "action": "还须在季度报告中按附表3各类别列明所接收的非义务范围WEEE（non-obligated WEEE）总吨数",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_069",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2169-L2171",
+      "pinpoint": "regulation 66(10)",
+      "quote": "(10)  In addition to the requirements in paragraph (8), the report referred to in paragraph (1)(d) \nwill include all of the information provided in the quarterly reports that relate to the relevant \napproval period.",
+      "statement": "按原文自2019年1月1日起，除第66(8)条要求外，AATF运营者或获批出口商（approved exporter）须在第66(1)(d)条第四季度报告中纳入相关批准期各季度报告的全部信息。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "按原文自2019年1月1日起，除第66(8)条要求外",
+      "action": "须在第66(1)(d)条第四季度报告中纳入相关批准期各季度报告的全部信息",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_070",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2126-L2128",
+      "pinpoint": "regulation 66(5)",
+      "quote": "(5)  From 1st January 2014 until 31st December 2015 an operator of an AATF or an approved \nexporter will allow the appropriate authority to assess whether the conditions in Schedule 11 part 2 \nparagraph 14 have been met during the relevant approval period.",
+      "statement": "2014年1月1日至2015年12月31日，AATF运营者或获批出口商（approved exporter）须允许主管机关评估相关批准期内是否满足附表11第2部分第14段的条件。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2014-01-01",
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "2014年1月1日至2015年12月31日",
+      "action": "须允许主管机关评估相关批准期内是否满足附表11第2部分第14段的条件",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "原文规定的历史期间已结束",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_071",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2129-L2131",
+      "pinpoint": "regulation 66(6)",
+      "quote": "(6)  From 1st January 2016 until 31st December 2018 an operator of an AATF or an approved \nexporter will allow the appropriate authority to assess whether the conditions in Schedule 11 part 2 \nparagraph 15 have been met during the relevant approval period.",
+      "statement": "2016年1月1日至2018年12月31日，AATF运营者或获批出口商（approved exporter）须允许主管机关评估相关批准期内是否满足附表11第2部分第15段的条件。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2016-01-01",
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "2016年1月1日至2018年12月31日",
+      "action": "须允许主管机关评估相关批准期内是否满足附表11第2部分第15段的条件",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "原文规定的历史期间已结束",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_072",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2132-L2134",
+      "pinpoint": "regulation 66(7)",
+      "quote": "(7)  From 1st January 2019, an operator of an AATF or an approved exporter will allow the \nappropriate authority to assess whether the conditions in Schedule 11 part 2 paragraph 16 have \nbeen met during the relevant approval period.",
+      "statement": "按原文自2019年1月1日起，AATF运营者或获批出口商（approved exporter）须允许主管机关评估相关批准期内是否满足附表11第2部分第16段的条件。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "报告与评估",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2019-01-01",
+      "actor": "AATF运营者或获批出口商（approved exporter）",
+      "conditions": "按原文自2019年1月1日起",
+      "action": "须允许主管机关评估相关批准期内是否满足附表11第2部分第16段的条件",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_073",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2173-L2175",
+      "pinpoint": "regulation 67(1)",
+      "quote": "67. —(1) An AATF or an approved exporter will maintain records that enable completion of the \nreports referred to in regulation 66(1), 66(2), 66(5), 66(6) and 66(7) for each quarter period in a \nrelevant approval period.",
+      "statement": "对相关批准期的每个季度，AATF或获批出口商（approved exporter）须保有足以完成第66(1)、(2)、(5)、(6)及(7)条所指报告的记录。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "记录保存",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF或获批出口商（approved exporter）",
+      "conditions": "对相关批准期的每个季度",
+      "action": "须保有足以完成第66(1)、(2)、(5)、(6)及(7)条所指报告的记录",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_074",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2176-L2178",
+      "pinpoint": "regulation 67(2)",
+      "quote": "(2)  The records referred to in paragraph (1) will be kept for a period of at least four years \ncommencing on the date on which any such record is made and will be made available to the \nappropriate authority on demand.",
+      "statement": "就第67(1)条的每份记录而言，AATF或获批出口商（approved exporter）须从该记录制作之日起保存至少四年。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "记录保存",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF或获批出口商（approved exporter）",
+      "conditions": "就第67(1)条的每份记录而言",
+      "action": "须从该记录制作之日起保存至少四年",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件",
+      "value": 4,
+      "unit": "年"
+    },
+    {
+      "fact_id": "WE10_075",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2176-L2178",
+      "pinpoint": "regulation 67(2)",
+      "quote": "(2)  The records referred to in paragraph (1) will be kept for a period of at least four years \ncommencing on the date on which any such record is made and will be made available to the \nappropriate authority on demand.",
+      "statement": "主管机关要求查阅时，AATF或获批出口商（approved exporter）须向其提供第67(1)条记录。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "记录保存",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "AATF或获批出口商（approved exporter）",
+      "conditions": "主管机关要求查阅时",
+      "action": "须向其提供第67(1)条记录",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_076",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2182-L2189",
+      "pinpoint": "regulation 68",
+      "quote": "68.  The Secretary of State may, after consultation with such persons or bodies as appear to him \nrepresentative of the interests concerned, approve a distributor take back scheme to carry out the \nfunctions of— \n(a)  providing a system that will ensure the availability and accessibility free of charge of \ndesignated collection facilities in the United Kingdom for the purpose of achieving a high \nlevel of collection of WEEE from private households at such facilities; and \n(b)  providing distributors with an alternative means of discharging the obligation under \nregulation 42(1).",
+      "statement": "在咨询其认为能代表相关利益的个人或团体后，国务大臣（Secretary of State）可批准承担第68(a)及(b)条两项职能的分销商回收计划（distributor take back scheme）。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "分销商回收计划",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "国务大臣（Secretary of State）",
+      "conditions": "在咨询其认为能代表相关利益的个人或团体后",
+      "action": "可批准承担第68(a)及(b)条两项职能的分销商回收计划（distributor take back scheme）",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_077",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2182-L2187",
+      "pinpoint": "regulation 68(a)",
+      "quote": "68.  The Secretary of State may, after consultation with such persons or bodies as appear to him \nrepresentative of the interests concerned, approve a distributor take back scheme to carry out the \nfunctions of— \n(a)  providing a system that will ensure the availability and accessibility free of charge of \ndesignated collection facilities in the United Kingdom for the purpose of achieving a high \nlevel of collection of WEEE from private households at such facilities; and",
+      "statement": "在第68条规定的批准框架下，分销商回收计划（distributor take back scheme）的法定职能包括提供确保英国境内指定收集设施免费可用且可及的系统，以在这些设施实现高水平的私人家庭WEEE收集。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "分销商回收计划",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "分销商回收计划（distributor take back scheme）",
+      "conditions": "在第68条规定的批准框架下",
+      "action": "的法定职能包括提供确保英国境内指定收集设施免费可用且可及的系统，以在这些设施实现高水平的私人家庭WEEE收集",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_078",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2182-L2189",
+      "pinpoint": "regulation 68(b)",
+      "quote": "68.  The Secretary of State may, after consultation with such persons or bodies as appear to him \nrepresentative of the interests concerned, approve a distributor take back scheme to carry out the \nfunctions of— \n(a)  providing a system that will ensure the availability and accessibility free of charge of \ndesignated collection facilities in the United Kingdom for the purpose of achieving a high \nlevel of collection of WEEE from private households at such facilities; and \n(b)  providing distributors with an alternative means of discharging the obligation under \nregulation 42(1).",
+      "statement": "在第68条规定的批准框架下，分销商回收计划（distributor take back scheme）的法定职能包括向分销商提供履行第42(1)条义务的替代方式。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "分销商回收计划",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "分销商回收计划（distributor take back scheme）",
+      "conditions": "在第68条规定的批准框架下",
+      "action": "的法定职能包括向分销商提供履行第42(1)条义务的替代方式",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_079",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2191-L2197",
+      "pinpoint": "regulation 69(1)(a)–(b)",
+      "quote": "69. —(1) Where a distributor to whom regulation 43(2) applies, does not provide in-store take \nback and has not joined a distributor take back scheme approved by the Secretary of State under \nregulation 68 he will be required to— \n(a)  comply with all of the obligations which a take back scheme will discharge on behalf of \nits members; or \n(b)  submit an application to the Secretary of State requesting permission to use existing take \nback facilities.",
+      "statement": "既未提供店内回收又未加入国务大臣按第68条批准的分销商回收计划时，适用第43(2)条的分销商（distributor）须履行回收计划会代成员履行的全部义务，或向国务大臣申请许可使用既有回收设施。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "使用既有回收设施",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用第43(2)条的分销商（distributor）",
+      "conditions": "既未提供店内回收又未加入国务大臣按第68条批准的分销商回收计划时",
+      "action": "须履行回收计划会代成员履行的全部义务，或向国务大臣申请许可使用既有回收设施",
+      "exceptions": "本段未载其他例外，未核相关附表及修订",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_080",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2198-L2199",
+      "pinpoint": "regulation 69(2)(a)",
+      "quote": "(2)  The application referred to in paragraph (1)(b) will— \n(a)  be submitted in writing or online;",
+      "statement": "既未提供店内回收又未加入国务大臣按第68条批准的分销商回收计划时选择按第69(1)(b)条申请使用既有回收设施的，适用第43(2)条的分销商（distributor）须以书面或在线方式提交申请。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "使用既有回收设施",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用第43(2)条的分销商（distributor）",
+      "conditions": "既未提供店内回收又未加入国务大臣按第68条批准的分销商回收计划时选择按第69(1)(b)条申请使用既有回收设施的",
+      "action": "须以书面或在线方式提交申请",
+      "exceptions": "第69(2)(c)条后截断，后续要求及例外未核",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_081",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2198-L2202",
+      "pinpoint": "regulation 69(2)(b)",
+      "quote": "(2)  The application referred to in paragraph (1)(b) will— \n(a)  be submitted in writing or online; \n(b)  be submitted to the Secretary of State on or before 1st November in the year immediately \npreceding the commencement of the compliance period in which the exemption applied \nfor is to apply;",
+      "statement": "既未提供店内回收又未加入国务大臣按第68条批准的分销商回收计划时选择按第69(1)(b)条申请使用既有回收设施的，适用第43(2)条的分销商（distributor）须最迟于所申请豁免拟适用的合规期开始前一年的11月1日向国务大臣提交申请。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "使用既有回收设施",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用第43(2)条的分销商（distributor）",
+      "conditions": "既未提供店内回收又未加入国务大臣按第68条批准的分销商回收计划时选择按第69(1)(b)条申请使用既有回收设施的",
+      "action": "须最迟于所申请豁免拟适用的合规期开始前一年的11月1日向国务大臣提交申请",
+      "exceptions": "第69(2)(c)条后截断，后续要求及例外未核",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    },
+    {
+      "fact_id": "WE10_082",
+      "source_id": "WE",
+      "instrument_id": "UK-SI-2013-3113-as-made",
+      "locator": "L2198-L2203",
+      "pinpoint": "regulation 69(2)(c)",
+      "quote": "(2)  The application referred to in paragraph (1)(b) will— \n(a)  be submitted in writing or online; \n(b)  be submitted to the Secretary of State on or before 1st November in the year immediately \npreceding the commencement of the compliance period in which the exemption applied \nfor is to apply; \n(c)  provide details of the alternative collection facilities available; and",
+      "statement": "既未提供店内回收又未加入国务大臣按第68条批准的分销商回收计划时选择按第69(1)(b)条申请使用既有回收设施的，适用第43(2)条的分销商（distributor）须说明可用的替代收集设施详情。",
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE；本段未明确雾化产品归类）",
+      "family": "使用既有回收设施",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用第43(2)条的分销商（distributor）",
+      "conditions": "既未提供店内回收又未加入国务大臣按第68条批准的分销商回收计划时选择按第69(1)(b)条申请使用既有回收设施的",
+      "action": "须说明可用的替代收集设施详情",
+      "exceptions": "第69(2)(c)条后截断，后续要求及例外未核",
+      "legal_status": "2013年法规所列规则，2026-12-22适用状态未核实",
+      "event_type": "不适用：规范条款，非实际执行事件"
+    }
+  ],
+  "origin_id": "UK-Secretary-of-State-SI-2013-3113",
+  "version_status": "uncertain",
+  "version_basis": "WE（S26）元数据题名The Waste Electrical and Electronic Equipment Regulations 2013，legislation.gov.uk/uksi/2013/3113/pdfs/uksi_20133113_en.pdf 对应原制定版编号。L2126–L2135载分期日期，不证明截至2026-12-22的修订、取代或存续状态。",
+  "dataset_id": null,
+  "gap": "已读L1981–L2203，抽取第63–68条及第69条至(2)(c)。L1981–1983缺主句，未推定批准起效对象；页码未作事实。第69(2)(c)后仍有并列内容。未取得定义、适用范围、生效及修订文本、第42、43、53、61、62条、第12部分、附表1、3、11、14、所引指令第9(3)条及各收费方案。第67(1)条交叉引用照录。不能据此认定雾化设备分类、具体豁免、实际批准或执行情况。"
+}

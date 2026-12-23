@@ -14,10 +14,19 @@ MV 每月 / 随时检查：python3 industry_sync.py            # 写 industry/sy
 import os, sys, json, hashlib, datetime as dt, yaml
 W = os.path.abspath(os.environ.get('EXPERT_ROOT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 IND = f'{W}/industry'
-CFG = yaml.safe_load(open(f'{IND}/sources.yaml', encoding='utf-8'))
-SRC = CFG.get('experts', CFG); MODE = CFG.get('update_mode', 'batch'); RND = CFG.get('round') or {}
 NOW = dt.datetime.now().strftime('%Y-%m-%d %H:%M')
 A = sys.argv[1:]
+CFG = SRC = MODE = RND = None
+
+def ensure_cfg():
+    global CFG, SRC, MODE, RND
+    if CFG is not None:
+        return
+    path = f'{IND}/sources.yaml'
+    if not os.path.isfile(path):
+        raise SystemExit('本仓库没有 expert-group/shared/industry/sources.yaml，industry_sync 不能运行')
+    CFG = yaml.safe_load(open(path, encoding='utf-8'))
+    SRC = CFG.get('experts', CFG); MODE = CFG.get('update_mode', 'batch'); RND = CFG.get('round') or {}
 
 def jload(p, d):
     try: return json.load(open(p, encoding='utf-8'))
@@ -41,6 +50,7 @@ LOG = f'{IND}/change_log.json'; ORD = f'{IND}/revision_orders.json'
 log = jload(LOG, []); orders = jload(ORD, [])
 
 def changes():
+    ensure_cfg()
     old = base.get('sources', {}); out = []
     for e, ps in SRC.items():
         for p in ps:
@@ -52,6 +62,7 @@ def changes():
     return out
 
 def round_status():
+    ensure_cfg()
     st = RND.get('started', '0000'); mem = RND.get('members', [])
     done = {}
     for x in log:
@@ -63,6 +74,7 @@ def round_status():
                 complete=bool(mem) and all(e in done for e in mem))
 
 def check(write=True):
+    ensure_cfg()
     ch = changes(); rs = round_status()
     op = [o for o in orders if o.get('status') == 'open']
     if not ch: act = '无需重建'
@@ -112,28 +124,30 @@ def brief(e):
     L += [f"- {c['expert']}：{c['path']}（{c['changed_at']}）" + (f"，新增断言 {', '.join(c['new_claims'])}" if c['new_claims'] else '') for c in ch] or ['- 无']
     return '\n'.join(L) + '\n'
 
-if '--record' in A:
-    base['sources'] = {e: [dict(fp(p) or {'path': p, 'sha': None}, claims=sorted(claims(p))) for p in ps] for e, ps in SRC.items()}
-    base['sources_recorded'] = NOW
-    jsave(f'{IND}/industry_base.json', base); print('recorded', NOW); sys.exit()
-if '--brief' in A:
-    t = brief(arg('--brief'))
-    if arg('--out'): open(arg('--out'), 'w', encoding='utf-8').write(t)
-    print(t); sys.exit()
-if '--close-order' in A:
-    i = arg('--close-order'); o = next((x for x in orders if x['id'] == i), None)
-    if not o: sys.exit(f'无此修订单 {i}')
-    o.update(status='closed', closed_at=NOW, close_note=arg('--note') or ''); jsave(ORD, orders); print('closed', i); sys.exit()
-if '--after-run' in A:
-    e = arg('--after-run'); me = [c for c in changes() if c['expert'] == e]
-    ent = dict(expert=e, at=NOW, note=arg('--note') or '', files=[c['path'] for c in me],
-               new_claims=sorted({x for c in me for x in c['new_claims']}), dropped_claims=sorted({x for c in me for x in c['dropped_claims']}))
-    if not me: ent['warning'] = '状态文件与上次重建相同：本次运行没有改动共享结论，或忘了写状态文件'
-    log.append(ent); jsave(LOG, log)
-    idx = [k for k, x in enumerate(A) if x == '--order']
-    for k in idx:
-        to, topic, content = A[k + 1:k + 4]
-        orders.append(dict(id=f'RO-{len(orders) + 1:03d}', at=NOW, status='open', **{'from': e}, to=to, topic=topic, content=content))
-    if idx: jsave(ORD, orders)
-    print(json.dumps(ent, ensure_ascii=False, indent=1))
-print(json.dumps(check(), ensure_ascii=False, indent=1))
+if __name__ == '__main__':
+    ensure_cfg()
+    if '--record' in A:
+        base['sources'] = {e: [dict(fp(p) or {'path': p, 'sha': None}, claims=sorted(claims(p))) for p in ps] for e, ps in SRC.items()}
+        base['sources_recorded'] = NOW
+        jsave(f'{IND}/industry_base.json', base); print('recorded', NOW); sys.exit()
+    if '--brief' in A:
+        t = brief(arg('--brief'))
+        if arg('--out'): open(arg('--out'), 'w', encoding='utf-8').write(t)
+        print(t); sys.exit()
+    if '--close-order' in A:
+        i = arg('--close-order'); o = next((x for x in orders if x['id'] == i), None)
+        if not o: sys.exit(f'无此修订单 {i}')
+        o.update(status='closed', closed_at=NOW, close_note=arg('--note') or ''); jsave(ORD, orders); print('closed', i); sys.exit()
+    if '--after-run' in A:
+        e = arg('--after-run'); me = [c for c in changes() if c['expert'] == e]
+        ent = dict(expert=e, at=NOW, note=arg('--note') or '', files=[c['path'] for c in me],
+                   new_claims=sorted({x for c in me for x in c['new_claims']}), dropped_claims=sorted({x for c in me for x in c['dropped_claims']}))
+        if not me: ent['warning'] = '状态文件与上次重建相同：本次运行没有改动共享结论，或忘了写状态文件'
+        log.append(ent); jsave(LOG, log)
+        idx = [k for k, x in enumerate(A) if x == '--order']
+        for k in idx:
+            to, topic, content = A[k + 1:k + 4]
+            orders.append(dict(id=f'RO-{len(orders) + 1:03d}', at=NOW, status='open', **{'from': e}, to=to, topic=topic, content=content))
+        if idx: jsave(ORD, orders)
+        print(json.dumps(ent, ensure_ascii=False, indent=1))
+    print(json.dumps(check(), ensure_ascii=False, indent=1))

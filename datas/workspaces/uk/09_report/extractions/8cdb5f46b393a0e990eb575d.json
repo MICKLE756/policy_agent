@@ -1,0 +1,605 @@
+{
+  "Facts": [
+    {
+      "fact_id": "SCOTU18-F01",
+      "source_id": "SCOTU18",
+      "locator": "L64",
+      "pinpoint": "Published（L64）",
+      "quote": "29 October 2026 00:01",
+      "statement": "苏格兰政府于2026年10月29日00:01发布该新闻稿（时区未载）。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "雾化、烟草、尼古丁及草本吸烟产品",
+      "family": "发布",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "新闻发布",
+      "legal_status": "信息发布，非法律公布"
+    },
+    {
+      "fact_id": "SCOTU18-F02",
+      "source_id": "SCOTU18",
+      "locator": "L73",
+      "pinpoint": "新闻正文（L73）",
+      "quote": "Under-18s will no longer be able to buy nicotine or herbal smoking products in Scotland, under new legislation which comes into force today (29 October).",
+      "statement": "苏格兰限制未满18岁者购买尼古丁产品或草本吸烟产品的新立法于新闻稿所称的当日（10月29日）生效。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品（nicotine products）、草本吸烟产品（herbal smoking products）",
+      "family": "启动",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "销售年龄限制生效",
+      "legal_status": "据政府新闻稿，发布日已生效；截点有效文本未核",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:正式章号及适用版本未核"
+    },
+    {
+      "fact_id": "SCOTU18-F03",
+      "source_id": "SCOTU18",
+      "locator": "L99",
+      "pinpoint": "Background: / Key changes in Scotland include:（L99）",
+      "quote": "Age of sale for nicotine products and herbal smoking products. Only people aged 18 and over will be able to purchase these products",
+      "statement": "购买尼古丁产品或草本吸烟产品者须年满18岁。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品（nicotine products）、草本吸烟产品（herbal smoking products）",
+      "family": "购买年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "structure",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "购买者",
+      "action": "仅年满18岁者可购买",
+      "conditions": "在苏格兰购买上述任一类产品",
+      "exceptions": "新闻稿未列；未核法规正文",
+      "legal_status": "据政府新闻稿，发布日已生效；截点有效文本未核",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:正式章号及适用版本未核"
+    },
+    {
+      "fact_id": "SCOTU18-F04",
+      "source_id": "SCOTU18",
+      "locator": "L75",
+      "pinpoint": "新闻正文（L75）",
+      "quote": "The ban to protect children and young people from the harms of nicotine addiction, extends the protections in age-of-sale rules to all nicotine products, including pouches, strips and pearls, as well as herbal smoking products.",
+      "statement": "销售年龄规则扩大至所有尼古丁产品，包括尼古丁袋（pouches）、条片（strips）和珠状产品（pearls），也涵盖草本吸烟产品。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品（nicotine products）、草本吸烟产品（herbal smoking products）",
+      "family": "销售年龄适用范围",
+      "topics": [
+        "age",
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "销售者",
+      "action": "不得向未满18岁者销售",
+      "conditions": "在苏格兰销售上述任一类产品",
+      "exceptions": "新闻稿未列；未核法规正文",
+      "legal_status": "据政府新闻稿，发布日已生效；截点有效文本未核",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:正式章号及适用版本未核"
+    },
+    {
+      "fact_id": "SCOTU18-F05",
+      "source_id": "SCOTU18",
+      "locator": "L93",
+      "pinpoint": "Background:（L93）",
+      "quote": "The ban forms part of Tobacco and Vapes Act 2026 .",
+      "statement": "苏格兰政府将上述禁令归入《Tobacco and Vapes Act 2026》。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品（nicotine products）、草本吸烟产品（herbal smoking products）",
+      "family": "法源",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿背景说明；未附具体条号",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:正式章号及适用版本未核"
+    },
+    {
+      "fact_id": "SCOTU18-F06",
+      "source_id": "SCOTU18",
+      "locator": "L101",
+      "pinpoint": "Background: / Key changes in Scotland include:（L101）",
+      "quote": "Proxy purchase&nbsp; extended to cover adults aged 18 or over from buying or attempting to buy nicotine products and herbal smoking products on behalf of someone under 18",
+      "statement": "代购限制扩展至年满18岁者替未满18岁者购买或尝试购买尼古丁产品或草本吸烟产品。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品（nicotine products）、草本吸烟产品（herbal smoking products）",
+      "family": "代购",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "年满18岁的代购者",
+      "action": "不得购买或尝试购买",
+      "conditions": "代表未满18岁的人购买上述任一类产品",
+      "exceptions": "新闻稿未列；未核法规正文",
+      "legal_status": "新闻稿称限制已扩展；未载本项单独启动日期，截点状态未核"
+    },
+    {
+      "fact_id": "SCOTU18-F07",
+      "source_id": "SCOTU18",
+      "locator": "L77",
+      "pinpoint": "新闻正文（L77）",
+      "quote": "The new rules for Scotland also require anyone selling vaping, tobacco, nicotine and herbal smoking products to hold a valid registration by 29 April 2027.",
+      "statement": "销售所列四类产品中任一类者，须不迟于2027年4月29日持有有效登记。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "雾化、烟草、尼古丁及草本吸烟产品",
+      "family": "零售登记",
+      "topics": [
+        "access",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售上述任一类产品者",
+      "action": "持有有效登记（valid registration）",
+      "conditions": "在苏格兰销售；持有登记的期限为2027年4月29日",
+      "exceptions": "新闻稿未列；未核法规正文",
+      "legal_status": "据新闻稿设有办理期；不等同于发布日即开始执法"
+    },
+    {
+      "fact_id": "SCOTU18-F08",
+      "source_id": "SCOTU18",
+      "locator": "L103",
+      "pinpoint": "Background: / Key changes in Scotland include:（L103）",
+      "quote": "Retail register will be expanded to include nicotine products and herbal smoking products. Retailers have from 29 October 2026 to 29 April 2027 to register before enforcement starts",
+      "statement": "零售登记册将扩大至包括尼古丁产品和草本吸烟产品。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品（nicotine products）、草本吸烟产品（herbal smoking products）",
+      "family": "登记范围",
+      "topics": [
+        "access",
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售登记主管方（未具名）",
+      "action": "将上述产品纳入零售登记范围",
+      "conditions": "苏格兰零售登记册扩围",
+      "exceptions": "新闻稿未列；未核法规正文",
+      "legal_status": "新闻稿以将来时表述；具体启动条款及截点状态未核"
+    },
+    {
+      "fact_id": "SCOTU18-F09",
+      "source_id": "SCOTU18",
+      "locator": "L103",
+      "pinpoint": "Background: / Key changes in Scotland include:（L103）",
+      "quote": "Retail register will be expanded to include nicotine products and herbal smoking products. Retailers have from 29 October 2026 to 29 April 2027 to register before enforcement starts",
+      "statement": "零售商在启动登记执法前的办理窗口自2026年10月29日开始。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品（nicotine products）、草本吸烟产品（herbal smoking products）",
+      "family": "登记过渡",
+      "topics": [
+        "access",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "登记窗口开始",
+      "legal_status": "新闻稿所载过渡安排"
+    },
+    {
+      "fact_id": "SCOTU18-F10",
+      "source_id": "SCOTU18",
+      "locator": "L103",
+      "pinpoint": "Background: / Key changes in Scotland include:（L103）",
+      "quote": "Retail register will be expanded to include nicotine products and herbal smoking products. Retailers have from 29 October 2026 to 29 April 2027 to register before enforcement starts",
+      "statement": "零售商在启动登记执法前的办理窗口至2027年4月29日结束；未给出执法启动的独立日期。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品（nicotine products）、草本吸烟产品（herbal smoking products）",
+      "family": "登记过渡",
+      "topics": [
+        "access",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2027-04-29",
+      "event_type": "登记窗口截止",
+      "legal_status": "新闻稿所载未来期限"
+    },
+    {
+      "fact_id": "SCOTU18-F11",
+      "source_id": "SCOTU18",
+      "locator": "L93",
+      "pinpoint": "Background:（L93）",
+      "quote": "Local authorities will be responsible for enforcing the regulations.",
+      "statement": "地方当局（Local authorities）将负责执行相关新闻稿所述的规例。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品（nicotine products）、草本吸烟产品（herbal smoking products）",
+      "family": "执法权限",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "地方当局（Local authorities）",
+      "action": "负责执行规例",
+      "conditions": "新闻稿背景段所指的规例，细分权限未载",
+      "exceptions": "新闻稿未列；未核法规正文",
+      "legal_status": "新闻稿以将来时表述；具体启动条款及截点状态未核"
+    },
+    {
+      "fact_id": "SCOTU18-F12",
+      "source_id": "SCOTU18",
+      "locator": "L95",
+      "pinpoint": "Background:（L95）",
+      "quote": "All vaping products are already age restricted products in Scotland.",
+      "statement": "在该新闻稿发布时，苏格兰所有雾化产品已受年龄限制，并非此次才首次纳入。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "雾化产品（vaping products）",
+      "family": "既有销售年龄限制",
+      "topics": [
+        "age",
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "雾化产品销售者",
+      "action": "遵守既有年龄限制",
+      "conditions": "适用于所有雾化产品；该句未列既有规则的具体年龄或起始日",
+      "exceptions": "新闻稿未列；未核法规正文",
+      "legal_status": "据新闻稿，发布时已存在；截点状态未核"
+    },
+    {
+      "fact_id": "SCOTU18-F13",
+      "source_id": "SCOTU18",
+      "locator": "L95",
+      "pinpoint": "Background:（L95）",
+      "quote": "Legislation restricting the sale of nicotine products, non-nicotine vaping products and herbal smoking products &nbsp;to under-18s in England, Wales and Northern Ireland has also come into force today.",
+      "statement": "据苏格兰政府新闻稿，英格兰（England）限制向未满18岁者销售尼古丁产品、非尼古丁雾化产品和草本吸烟产品的立法于报道当日生效。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "尼古丁产品、非尼古丁雾化产品（non-nicotine vaping products）、草本吸烟产品",
+      "family": "启动",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "销售年龄限制生效",
+      "legal_status": "据政府新闻稿，发布日已生效；截点有效文本未核"
+    },
+    {
+      "fact_id": "SCOTU18-F14",
+      "source_id": "SCOTU18",
+      "locator": "L95",
+      "pinpoint": "Background:（L95）",
+      "quote": "Legislation restricting the sale of nicotine products, non-nicotine vaping products and herbal smoking products &nbsp;to under-18s in England, Wales and Northern Ireland has also come into force today.",
+      "statement": "据苏格兰政府新闻稿，威尔士（Wales）限制向未满18岁者销售尼古丁产品、非尼古丁雾化产品和草本吸烟产品的立法于报道当日生效。",
+      "jurisdiction": "英国·威尔士（Wales）",
+      "product": "尼古丁产品、非尼古丁雾化产品（non-nicotine vaping products）、草本吸烟产品",
+      "family": "启动",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "销售年龄限制生效",
+      "legal_status": "据政府新闻稿，发布日已生效；截点有效文本未核"
+    },
+    {
+      "fact_id": "SCOTU18-F15",
+      "source_id": "SCOTU18",
+      "locator": "L95",
+      "pinpoint": "Background:（L95）",
+      "quote": "Legislation restricting the sale of nicotine products, non-nicotine vaping products and herbal smoking products &nbsp;to under-18s in England, Wales and Northern Ireland has also come into force today.",
+      "statement": "据苏格兰政府新闻稿，北爱尔兰（Northern Ireland）限制向未满18岁者销售尼古丁产品、非尼古丁雾化产品和草本吸烟产品的立法于报道当日生效。",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "尼古丁产品、非尼古丁雾化产品（non-nicotine vaping products）、草本吸烟产品",
+      "family": "启动",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "销售年龄限制生效",
+      "legal_status": "据政府新闻稿，发布日已生效；截点有效文本未核"
+    },
+    {
+      "fact_id": "SCOTU18-F16",
+      "source_id": "SCOTU18",
+      "locator": "L105",
+      "pinpoint": "Background: / Key changes in Scotland include:（L105）",
+      "quote": "Free distribution. It will be an offence to give away any vaping or nicotine product, or coupon, to a member of the public",
+      "statement": "向公众成员免费赠送任何雾化产品、尼古丁产品或优惠券将构成违法行为（offence）。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "雾化产品、尼古丁产品或优惠券（coupon）",
+      "family": "免费分发",
+      "topics": [
+        "advertising",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "赠送者",
+      "action": "不得免费赠送",
+      "conditions": "接受方为公众成员；该句不以接受者未满18岁为限",
+      "exceptions": "新闻稿未列；未核法规正文",
+      "legal_status": "新闻稿以将来时表述；具体启动条款及截点状态未核"
+    },
+    {
+      "fact_id": "SCOTU18-F17",
+      "source_id": "SCOTU18",
+      "locator": "L107",
+      "pinpoint": "Background: / Key changes in Scotland include:（L107）",
+      "quote": "Substantial discount (sometimes known as nominal pricing). It will be an offence to sell vaping or nicotine products or coupons for these products at a substantial discount",
+      "statement": "以大幅折扣出售雾化产品、尼古丁产品或其优惠券将构成违法行为。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "雾化产品、尼古丁产品或这些产品的优惠券",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "不得以大幅折扣出售",
+      "conditions": "substantial discount，亦称 nominal pricing；原文未给数值门槛",
+      "exceptions": "新闻稿未列；未核法规正文",
+      "legal_status": "新闻稿以将来时表述；具体启动条款及截点状态未核"
+    },
+    {
+      "fact_id": "SCOTU18-F18",
+      "source_id": "SCOTU18",
+      "locator": "L109",
+      "pinpoint": "Background: / Key changes in Scotland include:（L109）",
+      "quote": "Vending machines will no longer be able to sell nicotine products and herbal smoking products",
+      "statement": "自动售货机将不得销售尼古丁产品或草本吸烟产品。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品（nicotine products）、草本吸烟产品（herbal smoking products）",
+      "family": "销售渠道",
+      "topics": [
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "自动售货机销售方",
+      "action": "不得通过自动售货机销售",
+      "conditions": "通过 vending machines 销售上述任一类产品",
+      "exceptions": "新闻稿未列；未核法规正文",
+      "legal_status": "新闻稿以将来时表述；具体启动条款及截点状态未核"
+    },
+    {
+      "fact_id": "SCOTU18-F19",
+      "source_id": "SCOTU18",
+      "locator": "L79",
+      "pinpoint": "新闻正文（L79）",
+      "quote": "Public Health Minister Maree Todd said: “We want to protect future generations from nicotine addiction and we know that nicotine products, particularly pouches, are starting to gain popularity among young people.",
+      "statement": "公共卫生部长 Maree Todd 表示，尼古丁产品、尤其是尼古丁袋，开始在年轻人中流行。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品，尤其是尼古丁袋",
+      "family": "使用趋势",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "部长发言，未提供调查、时间序列或年龄分组，不作为流行率统计。"
+    },
+    {
+      "fact_id": "SCOTU18-F20",
+      "source_id": "SCOTU18",
+      "locator": "L83",
+      "pinpoint": "新闻正文（L83）",
+      "quote": "I want to thank all of the retailers who have already registered and remind others they must to do so before the deadline next April.",
+      "statement": "公共卫生部长 Maree Todd 在发言中提到已有零售商完成登记。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "雾化、烟草、尼古丁及草本吸烟产品",
+      "family": "登记进展",
+      "topics": [
+        "access",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿引述部长发言；未载登记数量、覆盖率或核查方法。"
+    },
+    {
+      "fact_id": "SCOTU18-F21",
+      "source_id": "SCOTU18",
+      "locator": "L85",
+      "pinpoint": "新闻正文（L85）",
+      "quote": "Chief Medical Officer Gregor Smith&nbsp;said: ”Nicotine is a highly addictive substance that can lead to dependence and withdrawal symptoms including depression, difficulty concentrating and insomnia.",
+      "statement": "首席医疗官 Gregor Smith 表示，尼古丁具有高度成瘾性，可造成依赖及包括抑郁、注意力难以集中和失眠在内的戒断症状。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁（nicotine）",
+      "family": "政策健康背景",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "首席医疗官发言，不是本材料中的临床研究或发生率测量。"
+    },
+    {
+      "fact_id": "SCOTU18-F22",
+      "source_id": "SCOTU18",
+      "locator": "L87",
+      "pinpoint": "新闻正文（L87）",
+      "quote": "“Whilst vapes may have a role to play in assisting addicted people to stop smoking, it is very clear to me that those who do not smoke should never start using nicotine products and this especially applies to children and young people.",
+      "statement": "首席医疗官 Gregor Smith 表示，雾化产品可能有助成瘾者戒烟。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "雾化产品（vaping products）",
+      "family": "健康政策口径",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿引述官员意见；未提供疗效数据。"
+    },
+    {
+      "fact_id": "SCOTU18-F23",
+      "source_id": "SCOTU18",
+      "locator": "L87",
+      "pinpoint": "新闻正文（L87）",
+      "quote": "“Whilst vapes may have a role to play in assisting addicted people to stop smoking, it is very clear to me that those who do not smoke should never start using nicotine products and this especially applies to children and young people.",
+      "statement": "首席医疗官 Gregor Smith 建议不吸烟者不要开始使用尼古丁产品，尤其是儿童和年轻人。",
+      "jurisdiction": "英国·苏格兰（Scotland）",
+      "product": "尼古丁产品",
+      "family": "公共卫生建议",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "官员的健康建议，并非针对使用行为的法律禁令。"
+    }
+  ],
+  "origin_id": "Scottish-Government:news:sale-of-nicotine-products-to-under-18s-banned",
+  "version_status": "uncertain",
+  "version_basis": "gov.scot 新闻稿《Sale of nicotine products to under-18s banned》在 L63–L64 明载发布于 29 October 2026 00:01，L73、L95 的 today 按此解释。快照可证明发布时的官方说明，但不是整合法规，不能确认截至 2026-12-22 各项条款的适用版本。",
+  "dataset_id": null,
+  "gap": "已读 L1–L151；政策正文及背景清单至 L109 均已回查。排除导航、Cookie、页脚及预期健康或登记成效，不作为实际效果。未提供 Tobacco and Vapes Act 2026 正文、正式章号、修订及分条启动文书，亦未取得各辖区配套规例、附表、定义、豁免与处罚；不将年龄限制的生效日套用于赠送、折扣或自动售货机规则。缺登记执法启动的确切日期、大幅折扣门槛、登记统计和执法个案。"
+}

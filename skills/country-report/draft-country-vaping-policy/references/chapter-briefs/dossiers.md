@@ -4,7 +4,7 @@
 
 ## 正文与交付
 
-每题用 details.drawer.uk-topic-card 和 data-tgroup，summary 写问题与简答。用 enc-panel 组织法源、适用与豁免、时点与地域、参数、执行与处罚、行动及待决事项。按实际分组配 filterTopicCards。
+每题用 details.drawer.uk-topic-card 和 data-tgroup，summary 写问题与简答。用 enc-panel 组织法源、适用与豁免、时点与地域、参数、执行与处罚、行动及待决事项。筛选按钮由渲染器追加，不要手写 filterTopicCards。
 
 ## 逐项考虑的配图
 
@@ -22,7 +22,7 @@
 
 ## 成稿结构
 
-卡片首行直接回答问题，正文依次给适用边界、依据、例外、时间、执行、待决事项。为每卡设唯一 id。分类按钮带 data-tgrp-btn，参数与 data-tgroup 一致。
+卡片首行直接回答问题，正文依次给适用边界、依据、例外、时间、执行、待决事项。为每卡设唯一 id。分组写在 data-tgroup，不要手写 data-tgrp-btn。
 
 ## 交付前反查
 

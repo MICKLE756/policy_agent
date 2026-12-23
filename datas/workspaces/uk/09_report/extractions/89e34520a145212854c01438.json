@@ -1,0 +1,3905 @@
+{
+  "Facts": [
+    {
+      "fact_id": "A26-1-001",
+      "source_id": "A26",
+      "locator": "L166",
+      "pinpoint": "Executive Summary",
+      "quote": "This 2026 fact sheet presents an overview of vaping behaviour among adults in Great Britain. Drawing on ASH Smokefree GB survey data (n=13,259), key findings include:",
+      "statement": "ASH 2026年简报采用 ASH Smokefree GB 成年人调查数据，所列样本量为13,259。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "调查口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "Executive Summary 样本说明，未注明是否为未加权总数。",
+      "period": "2026",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：总样本数",
+      "value": 13259,
+      "unit": "人",
+      "raw_value": "n=13,259"
+    },
+    {
+      "fact_id": "A26-1-002",
+      "source_id": "A26",
+      "locator": "L167",
+      "pinpoint": "Executive Summary",
+      "quote": "10% of adults in Great Britain aged 18+ vape (an estimated 5.5 million people ). This is unchanged from last year.",
+      "statement": "2026年，大不列颠18岁及以上成年人中，当前使用雾化产品的比例（摘要精度）为10%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠18岁及以上成年人",
+      "denominator": "大不列颠18岁及以上成年人全体",
+      "value": 10,
+      "unit": "%",
+      "raw_value": "10%"
+    },
+    {
+      "fact_id": "A26-1-003",
+      "source_id": "A26",
+      "locator": "L167",
+      "pinpoint": "Executive Summary",
+      "quote": "10% of adults in Great Britain aged 18+ vape (an estimated 5.5 million people ). This is unchanged from last year.",
+      "statement": "ASH 摘要称18岁及以上成年人使用率与上年相同；表1另列一位小数。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。"
+    },
+    {
+      "fact_id": "A26-1-004",
+      "source_id": "A26",
+      "locator": "L168",
+      "pinpoint": "Executive Summary",
+      "quote": "11% of GB adults aged 18+ smoke , a fall from 13%, which was the prevalence from 2021 to 2025.",
+      "statement": "2026年，大不列颠18岁及以上成年人中，吸烟率为11%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "烟草吸烟（对照指标）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠18岁及以上成年人",
+      "denominator": "大不列颠18岁及以上成年人全体",
+      "value": 11,
+      "unit": "%",
+      "raw_value": "11%"
+    },
+    {
+      "fact_id": "A26-1-005",
+      "source_id": "A26",
+      "locator": "L168",
+      "pinpoint": "Executive Summary",
+      "quote": "11% of GB adults aged 18+ smoke , a fall from 13%, which was the prevalence from 2021 to 2025.",
+      "statement": "2021–2025年，大不列颠18岁及以上成年人中，吸烟率为13%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "烟草吸烟（对照指标）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2021–2025",
+      "population": "大不列颠18岁及以上成年人",
+      "denominator": "大不列颠18岁及以上成年人全体",
+      "value": 13,
+      "unit": "%",
+      "raw_value": "13%"
+    },
+    {
+      "fact_id": "A26-1-006",
+      "source_id": "A26",
+      "locator": "L432",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "Smoking rates in the UK have been steadily decreasing for the past 50 years.[9] In the ASH survey in 2008, 24% of adults smoked, compared with 11% of adults in 2026 (Figure 10).",
+      "statement": "2008年，大不列颠（Great Britain）成年人中，吸烟率为24%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "烟草吸烟（对照指标）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2008",
+      "method": "ASH 调查历史对比（Figure 10），2008年抽样口径未载。",
+      "period": "2008",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人全体",
+      "value": 24,
+      "unit": "%",
+      "raw_value": "24%"
+    },
+    {
+      "fact_id": "A26-1-007",
+      "source_id": "A26",
+      "locator": "L170",
+      "pinpoint": "Executive Summary",
+      "quote": "Misconceptions about vaping harms remain high: 52% of adults who smoke believe vaping is as harmful or more harmful than smoking.",
+      "statement": "2026年，大不列颠成年当前吸烟者中，认为雾化的危害与吸烟相同或更高者占比为52%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年当前吸烟者",
+      "denominator": "大不列颠成年当前吸烟者全体",
+      "value": 52,
+      "unit": "%",
+      "raw_value": "52%"
+    },
+    {
+      "fact_id": "A26-1-008",
+      "source_id": "A26",
+      "locator": "L171",
+      "pinpoint": "Executive Summary",
+      "quote": "Disposable vape use peaked in 2023 , when 31% of adults who vaped mainly used disposables, and has fallen to 8%.",
+      "statement": "2023年，大不列颠成年当前雾化产品使用者中，主要使用一次性产品者占比（峰值）为31%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "一次性雾化产品（disposables）",
+      "family": "一次性产品使用",
+      "topics": [
+        "market",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2023",
+      "population": "大不列颠成年当前雾化产品使用者",
+      "denominator": "大不列颠成年当前雾化产品使用者全体",
+      "value": 31,
+      "unit": "%",
+      "raw_value": "31%"
+    },
+    {
+      "fact_id": "A26-1-009",
+      "source_id": "A26",
+      "locator": "L171",
+      "pinpoint": "Executive Summary",
+      "quote": "Disposable vape use peaked in 2023 , when 31% of adults who vaped mainly used disposables, and has fallen to 8%.",
+      "statement": "2026年，大不列颠成年当前雾化产品使用者中，主要使用一次性产品者占比为8%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "一次性雾化产品（disposables）",
+      "family": "一次性产品使用",
+      "topics": [
+        "market",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution",
+        "features",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年当前雾化产品使用者",
+      "denominator": "大不列颠成年当前雾化产品使用者全体",
+      "value": 8,
+      "unit": "%",
+      "raw_value": "8%"
+    },
+    {
+      "fact_id": "A26-1-010",
+      "source_id": "A26",
+      "locator": "L260-L265",
+      "pinpoint": "1.1 Table 1",
+      "quote": "Table 1.  Number of current vapers among adults in Great Britain (2012-2026)\n\n | % adult population who currently vape \n | Percentage point change (YoY) \n | Rate of Growth (YoY) \n | Number of current adult vapers (millions)",
+      "statement": "表1覆盖2012至2026年，依次列出成年人当前雾化使用率、同比百分点变化、同比增长率和当前成年使用者人数（百万）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "调查口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "表1标题与列头；百分点列单元格沿用原表百分号。"
+    },
+    {
+      "fact_id": "A26-1-011",
+      "source_id": "A26",
+      "locator": "L267-L271",
+      "pinpoint": "1.1 Table 1 · 2012",
+      "quote": "2012 \n | 1.7% \n | - \n | - \n | 0.8",
+      "statement": "2012年，大不列颠（Great Britain）成年人中，当前雾化使用率为1.7%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2012",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2012",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 1.7,
+      "unit": "%",
+      "raw_value": "1.7%"
+    },
+    {
+      "fact_id": "A26-1-012",
+      "source_id": "A26",
+      "locator": "L267-L271",
+      "pinpoint": "1.1 Table 1 · 2012",
+      "quote": "2012 \n | 1.7% \n | - \n | - \n | 0.8",
+      "statement": "2012年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为0.8百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2012",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2012",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 0.8,
+      "unit": "百万人",
+      "raw_value": "0.8"
+    },
+    {
+      "fact_id": "A26-1-013",
+      "source_id": "A26",
+      "locator": "L273-L277",
+      "pinpoint": "1.1 Table 1 · 2013",
+      "quote": "2013 \n | 2.7% \n | 1.0% \n | +62% \n | 1.3",
+      "statement": "2013年，大不列颠（Great Britain）成年人中，当前雾化使用率为2.7%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2013",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2013",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 2.7,
+      "unit": "%",
+      "raw_value": "2.7%"
+    },
+    {
+      "fact_id": "A26-1-014",
+      "source_id": "A26",
+      "locator": "L273-L277",
+      "pinpoint": "1.1 Table 1 · 2013",
+      "quote": "2013 \n | 2.7% \n | 1.0% \n | +62% \n | 1.3",
+      "statement": "2013年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为1.0%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2013",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2013",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": 1.0,
+      "unit": "个百分点",
+      "raw_value": "1.0%"
+    },
+    {
+      "fact_id": "A26-1-015",
+      "source_id": "A26",
+      "locator": "L273-L277",
+      "pinpoint": "1.1 Table 1 · 2013",
+      "quote": "2013 \n | 2.7% \n | 1.0% \n | +62% \n | 1.3",
+      "statement": "2013年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为+62%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2013",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2013",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": 62.0,
+      "unit": "%",
+      "raw_value": "+62%"
+    },
+    {
+      "fact_id": "A26-1-016",
+      "source_id": "A26",
+      "locator": "L273-L277",
+      "pinpoint": "1.1 Table 1 · 2013",
+      "quote": "2013 \n | 2.7% \n | 1.0% \n | +62% \n | 1.3",
+      "statement": "2013年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为1.3百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2013",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2013",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 1.3,
+      "unit": "百万人",
+      "raw_value": "1.3"
+    },
+    {
+      "fact_id": "A26-1-017",
+      "source_id": "A26",
+      "locator": "L279-L283",
+      "pinpoint": "1.1 Table 1 · 2014",
+      "quote": "2014 \n | 4.2% \n | 1.6% \n | +60% \n | 2.1",
+      "statement": "2014年，大不列颠（Great Britain）成年人中，当前雾化使用率为4.2%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2014",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2014",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 4.2,
+      "unit": "%",
+      "raw_value": "4.2%"
+    },
+    {
+      "fact_id": "A26-1-018",
+      "source_id": "A26",
+      "locator": "L279-L283",
+      "pinpoint": "1.1 Table 1 · 2014",
+      "quote": "2014 \n | 4.2% \n | 1.6% \n | +60% \n | 2.1",
+      "statement": "2014年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为1.6%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2014",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2014",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": 1.6,
+      "unit": "个百分点",
+      "raw_value": "1.6%"
+    },
+    {
+      "fact_id": "A26-1-019",
+      "source_id": "A26",
+      "locator": "L279-L283",
+      "pinpoint": "1.1 Table 1 · 2014",
+      "quote": "2014 \n | 4.2% \n | 1.6% \n | +60% \n | 2.1",
+      "statement": "2014年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为+60%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2014",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2014",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": 60.0,
+      "unit": "%",
+      "raw_value": "+60%"
+    },
+    {
+      "fact_id": "A26-1-020",
+      "source_id": "A26",
+      "locator": "L279-L283",
+      "pinpoint": "1.1 Table 1 · 2014",
+      "quote": "2014 \n | 4.2% \n | 1.6% \n | +60% \n | 2.1",
+      "statement": "2014年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为2.1百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2014",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2014",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 2.1,
+      "unit": "百万人",
+      "raw_value": "2.1"
+    },
+    {
+      "fact_id": "A26-1-021",
+      "source_id": "A26",
+      "locator": "L285-L289",
+      "pinpoint": "1.1 Table 1 · 2015",
+      "quote": "2015 \n | 5.4% \n | 1.2% \n | +29% \n | 2.7",
+      "statement": "2015年，大不列颠（Great Britain）成年人中，当前雾化使用率为5.4%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2015",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2015",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 5.4,
+      "unit": "%",
+      "raw_value": "5.4%"
+    },
+    {
+      "fact_id": "A26-1-022",
+      "source_id": "A26",
+      "locator": "L285-L289",
+      "pinpoint": "1.1 Table 1 · 2015",
+      "quote": "2015 \n | 5.4% \n | 1.2% \n | +29% \n | 2.7",
+      "statement": "2015年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为1.2%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2015",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2015",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": 1.2,
+      "unit": "个百分点",
+      "raw_value": "1.2%"
+    },
+    {
+      "fact_id": "A26-1-023",
+      "source_id": "A26",
+      "locator": "L285-L289",
+      "pinpoint": "1.1 Table 1 · 2015",
+      "quote": "2015 \n | 5.4% \n | 1.2% \n | +29% \n | 2.7",
+      "statement": "2015年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为+29%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2015",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2015",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": 29.0,
+      "unit": "%",
+      "raw_value": "+29%"
+    },
+    {
+      "fact_id": "A26-1-024",
+      "source_id": "A26",
+      "locator": "L285-L289",
+      "pinpoint": "1.1 Table 1 · 2015",
+      "quote": "2015 \n | 5.4% \n | 1.2% \n | +29% \n | 2.7",
+      "statement": "2015年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为2.7百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2015",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2015",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 2.7,
+      "unit": "百万人",
+      "raw_value": "2.7"
+    },
+    {
+      "fact_id": "A26-1-025",
+      "source_id": "A26",
+      "locator": "L291-L295",
+      "pinpoint": "1.1 Table 1 · 2016",
+      "quote": "2016 \n | 5.7% \n | 0.3% \n | +7% \n | 2.9",
+      "statement": "2016年，大不列颠（Great Britain）成年人中，当前雾化使用率为5.7%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2016",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2016",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 5.7,
+      "unit": "%",
+      "raw_value": "5.7%"
+    },
+    {
+      "fact_id": "A26-1-026",
+      "source_id": "A26",
+      "locator": "L291-L295",
+      "pinpoint": "1.1 Table 1 · 2016",
+      "quote": "2016 \n | 5.7% \n | 0.3% \n | +7% \n | 2.9",
+      "statement": "2016年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为0.3%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2016",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2016",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": 0.3,
+      "unit": "个百分点",
+      "raw_value": "0.3%"
+    },
+    {
+      "fact_id": "A26-1-027",
+      "source_id": "A26",
+      "locator": "L291-L295",
+      "pinpoint": "1.1 Table 1 · 2016",
+      "quote": "2016 \n | 5.7% \n | 0.3% \n | +7% \n | 2.9",
+      "statement": "2016年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为+7%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2016",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2016",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": 7.0,
+      "unit": "%",
+      "raw_value": "+7%"
+    },
+    {
+      "fact_id": "A26-1-028",
+      "source_id": "A26",
+      "locator": "L291-L295",
+      "pinpoint": "1.1 Table 1 · 2016",
+      "quote": "2016 \n | 5.7% \n | 0.3% \n | +7% \n | 2.9",
+      "statement": "2016年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为2.9百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2016",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2016",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 2.9,
+      "unit": "百万人",
+      "raw_value": "2.9"
+    },
+    {
+      "fact_id": "A26-1-029",
+      "source_id": "A26",
+      "locator": "L297-L301",
+      "pinpoint": "1.1 Table 1 · 2017",
+      "quote": "2017 \n | 5.8% \n | 0.1% \n | +3% \n | 2.9",
+      "statement": "2017年，大不列颠（Great Britain）成年人中，当前雾化使用率为5.8%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2017",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2017",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 5.8,
+      "unit": "%",
+      "raw_value": "5.8%"
+    },
+    {
+      "fact_id": "A26-1-030",
+      "source_id": "A26",
+      "locator": "L297-L301",
+      "pinpoint": "1.1 Table 1 · 2017",
+      "quote": "2017 \n | 5.8% \n | 0.1% \n | +3% \n | 2.9",
+      "statement": "2017年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为0.1%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2017",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2017",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": 0.1,
+      "unit": "个百分点",
+      "raw_value": "0.1%"
+    },
+    {
+      "fact_id": "A26-1-031",
+      "source_id": "A26",
+      "locator": "L297-L301",
+      "pinpoint": "1.1 Table 1 · 2017",
+      "quote": "2017 \n | 5.8% \n | 0.1% \n | +3% \n | 2.9",
+      "statement": "2017年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为+3%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2017",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2017",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": 3.0,
+      "unit": "%",
+      "raw_value": "+3%"
+    },
+    {
+      "fact_id": "A26-1-032",
+      "source_id": "A26",
+      "locator": "L297-L301",
+      "pinpoint": "1.1 Table 1 · 2017",
+      "quote": "2017 \n | 5.8% \n | 0.1% \n | +3% \n | 2.9",
+      "statement": "2017年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为2.9百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2017",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2017",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 2.9,
+      "unit": "百万人",
+      "raw_value": "2.9"
+    },
+    {
+      "fact_id": "A26-1-033",
+      "source_id": "A26",
+      "locator": "L303-L307",
+      "pinpoint": "1.1 Table 1 · 2018",
+      "quote": "2018 \n | 6.2% \n | 0.4% \n | +7% \n | 3.2",
+      "statement": "2018年，大不列颠（Great Britain）成年人中，当前雾化使用率为6.2%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2018",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2018",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 6.2,
+      "unit": "%",
+      "raw_value": "6.2%"
+    },
+    {
+      "fact_id": "A26-1-034",
+      "source_id": "A26",
+      "locator": "L303-L307",
+      "pinpoint": "1.1 Table 1 · 2018",
+      "quote": "2018 \n | 6.2% \n | 0.4% \n | +7% \n | 3.2",
+      "statement": "2018年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为0.4%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2018",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2018",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": 0.4,
+      "unit": "个百分点",
+      "raw_value": "0.4%"
+    },
+    {
+      "fact_id": "A26-1-035",
+      "source_id": "A26",
+      "locator": "L303-L307",
+      "pinpoint": "1.1 Table 1 · 2018",
+      "quote": "2018 \n | 6.2% \n | 0.4% \n | +7% \n | 3.2",
+      "statement": "2018年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为+7%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2018",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2018",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": 7.0,
+      "unit": "%",
+      "raw_value": "+7%"
+    },
+    {
+      "fact_id": "A26-1-036",
+      "source_id": "A26",
+      "locator": "L303-L307",
+      "pinpoint": "1.1 Table 1 · 2018",
+      "quote": "2018 \n | 6.2% \n | 0.4% \n | +7% \n | 3.2",
+      "statement": "2018年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为3.2百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2018",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2018",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 3.2,
+      "unit": "百万人",
+      "raw_value": "3.2"
+    },
+    {
+      "fact_id": "A26-1-037",
+      "source_id": "A26",
+      "locator": "L309-L313",
+      "pinpoint": "1.1 Table 1 · 2019",
+      "quote": "2019 \n | 7.1% \n | 0.9% \n | +16% \n | 3.6",
+      "statement": "2019年，大不列颠（Great Britain）成年人中，当前雾化使用率为7.1%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2019",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2019",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 7.1,
+      "unit": "%",
+      "raw_value": "7.1%"
+    },
+    {
+      "fact_id": "A26-1-038",
+      "source_id": "A26",
+      "locator": "L309-L313",
+      "pinpoint": "1.1 Table 1 · 2019",
+      "quote": "2019 \n | 7.1% \n | 0.9% \n | +16% \n | 3.6",
+      "statement": "2019年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为0.9%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2019",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2019",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": 0.9,
+      "unit": "个百分点",
+      "raw_value": "0.9%"
+    },
+    {
+      "fact_id": "A26-1-039",
+      "source_id": "A26",
+      "locator": "L309-L313",
+      "pinpoint": "1.1 Table 1 · 2019",
+      "quote": "2019 \n | 7.1% \n | 0.9% \n | +16% \n | 3.6",
+      "statement": "2019年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为+16%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2019",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2019",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": 16.0,
+      "unit": "%",
+      "raw_value": "+16%"
+    },
+    {
+      "fact_id": "A26-1-040",
+      "source_id": "A26",
+      "locator": "L309-L313",
+      "pinpoint": "1.1 Table 1 · 2019",
+      "quote": "2019 \n | 7.1% \n | 0.9% \n | +16% \n | 3.6",
+      "statement": "2019年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为3.6百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2019",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2019",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 3.6,
+      "unit": "百万人",
+      "raw_value": "3.6"
+    },
+    {
+      "fact_id": "A26-1-041",
+      "source_id": "A26",
+      "locator": "L315-L319",
+      "pinpoint": "1.1 Table 1 · 2020",
+      "quote": "2020 \n | 6.3% \n | -0.8% \n | -11% \n | 3.3",
+      "statement": "2020年，大不列颠（Great Britain）成年人中，当前雾化使用率为6.3%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2020",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 6.3,
+      "unit": "%",
+      "raw_value": "6.3%"
+    },
+    {
+      "fact_id": "A26-1-042",
+      "source_id": "A26",
+      "locator": "L315-L319",
+      "pinpoint": "1.1 Table 1 · 2020",
+      "quote": "2020 \n | 6.3% \n | -0.8% \n | -11% \n | 3.3",
+      "statement": "2020年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为-0.8%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2020",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": -0.8,
+      "unit": "个百分点",
+      "raw_value": "-0.8%"
+    },
+    {
+      "fact_id": "A26-1-043",
+      "source_id": "A26",
+      "locator": "L315-L319",
+      "pinpoint": "1.1 Table 1 · 2020",
+      "quote": "2020 \n | 6.3% \n | -0.8% \n | -11% \n | 3.3",
+      "statement": "2020年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为-11%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2020",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": -11.0,
+      "unit": "%",
+      "raw_value": "-11%"
+    },
+    {
+      "fact_id": "A26-1-044",
+      "source_id": "A26",
+      "locator": "L315-L319",
+      "pinpoint": "1.1 Table 1 · 2020",
+      "quote": "2020 \n | 6.3% \n | -0.8% \n | -11% \n | 3.3",
+      "statement": "2020年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为3.3百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2020",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 3.3,
+      "unit": "百万人",
+      "raw_value": "3.3"
+    },
+    {
+      "fact_id": "A26-1-045",
+      "source_id": "A26",
+      "locator": "L321-L325",
+      "pinpoint": "1.1 Table 1 · 2021",
+      "quote": "2021 \n | 7.1% \n | 0.8% \n | +13% \n | 3.7",
+      "statement": "2021年，大不列颠（Great Britain）成年人中，当前雾化使用率为7.1%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2021",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 7.1,
+      "unit": "%",
+      "raw_value": "7.1%"
+    },
+    {
+      "fact_id": "A26-1-046",
+      "source_id": "A26",
+      "locator": "L321-L325",
+      "pinpoint": "1.1 Table 1 · 2021",
+      "quote": "2021 \n | 7.1% \n | 0.8% \n | +13% \n | 3.7",
+      "statement": "2021年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为0.8%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2021",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": 0.8,
+      "unit": "个百分点",
+      "raw_value": "0.8%"
+    },
+    {
+      "fact_id": "A26-1-047",
+      "source_id": "A26",
+      "locator": "L321-L325",
+      "pinpoint": "1.1 Table 1 · 2021",
+      "quote": "2021 \n | 7.1% \n | 0.8% \n | +13% \n | 3.7",
+      "statement": "2021年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为+13%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2021",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": 13.0,
+      "unit": "%",
+      "raw_value": "+13%"
+    },
+    {
+      "fact_id": "A26-1-048",
+      "source_id": "A26",
+      "locator": "L321-L325",
+      "pinpoint": "1.1 Table 1 · 2021",
+      "quote": "2021 \n | 7.1% \n | 0.8% \n | +13% \n | 3.7",
+      "statement": "2021年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为3.7百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2021",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 3.7,
+      "unit": "百万人",
+      "raw_value": "3.7"
+    },
+    {
+      "fact_id": "A26-1-049",
+      "source_id": "A26",
+      "locator": "L327-L331",
+      "pinpoint": "1.1 Table 1 · 2022",
+      "quote": "2022 \n | 8.3% \n | 1.2% \n | +18% \n | 4.3",
+      "statement": "2022年，大不列颠（Great Britain）成年人中，当前雾化使用率为8.3%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2022",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 8.3,
+      "unit": "%",
+      "raw_value": "8.3%"
+    },
+    {
+      "fact_id": "A26-1-050",
+      "source_id": "A26",
+      "locator": "L327-L331",
+      "pinpoint": "1.1 Table 1 · 2022",
+      "quote": "2022 \n | 8.3% \n | 1.2% \n | +18% \n | 4.3",
+      "statement": "2022年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为1.2%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2022",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": 1.2,
+      "unit": "个百分点",
+      "raw_value": "1.2%"
+    },
+    {
+      "fact_id": "A26-1-051",
+      "source_id": "A26",
+      "locator": "L327-L331",
+      "pinpoint": "1.1 Table 1 · 2022",
+      "quote": "2022 \n | 8.3% \n | 1.2% \n | +18% \n | 4.3",
+      "statement": "2022年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为+18%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2022",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": 18.0,
+      "unit": "%",
+      "raw_value": "+18%"
+    },
+    {
+      "fact_id": "A26-1-052",
+      "source_id": "A26",
+      "locator": "L327-L331",
+      "pinpoint": "1.1 Table 1 · 2022",
+      "quote": "2022 \n | 8.3% \n | 1.2% \n | +18% \n | 4.3",
+      "statement": "2022年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为4.3百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2022",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 4.3,
+      "unit": "百万人",
+      "raw_value": "4.3"
+    },
+    {
+      "fact_id": "A26-1-053",
+      "source_id": "A26",
+      "locator": "L333-L337",
+      "pinpoint": "1.1 Table 1 · 2023",
+      "quote": "2023 \n | 9.1% \n | 0.8% \n | +10% \n | 4.8",
+      "statement": "2023年，大不列颠（Great Britain）成年人中，当前雾化使用率为9.1%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2023",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 9.1,
+      "unit": "%",
+      "raw_value": "9.1%"
+    },
+    {
+      "fact_id": "A26-1-054",
+      "source_id": "A26",
+      "locator": "L333-L337",
+      "pinpoint": "1.1 Table 1 · 2023",
+      "quote": "2023 \n | 9.1% \n | 0.8% \n | +10% \n | 4.8",
+      "statement": "2023年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为0.8%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2023",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": 0.8,
+      "unit": "个百分点",
+      "raw_value": "0.8%"
+    },
+    {
+      "fact_id": "A26-1-055",
+      "source_id": "A26",
+      "locator": "L333-L337",
+      "pinpoint": "1.1 Table 1 · 2023",
+      "quote": "2023 \n | 9.1% \n | 0.8% \n | +10% \n | 4.8",
+      "statement": "2023年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为+10%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2023",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": 10.0,
+      "unit": "%",
+      "raw_value": "+10%"
+    },
+    {
+      "fact_id": "A26-1-056",
+      "source_id": "A26",
+      "locator": "L333-L337",
+      "pinpoint": "1.1 Table 1 · 2023",
+      "quote": "2023 \n | 9.1% \n | 0.8% \n | +10% \n | 4.8",
+      "statement": "2023年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为4.8百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2023",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 4.8,
+      "unit": "百万人",
+      "raw_value": "4.8"
+    },
+    {
+      "fact_id": "A26-1-057",
+      "source_id": "A26",
+      "locator": "L339-L343",
+      "pinpoint": "1.1 Table 1 · 2024",
+      "quote": "2024 \n | 10.7% \n | 1.6% \n | +17% \n | 5.7",
+      "statement": "2024年，大不列颠（Great Britain）成年人中，当前雾化使用率为10.7%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2024",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 10.7,
+      "unit": "%",
+      "raw_value": "10.7%"
+    },
+    {
+      "fact_id": "A26-1-058",
+      "source_id": "A26",
+      "locator": "L339-L343",
+      "pinpoint": "1.1 Table 1 · 2024",
+      "quote": "2024 \n | 10.7% \n | 1.6% \n | +17% \n | 5.7",
+      "statement": "2024年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为1.6%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2024",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": 1.6,
+      "unit": "个百分点",
+      "raw_value": "1.6%"
+    },
+    {
+      "fact_id": "A26-1-059",
+      "source_id": "A26",
+      "locator": "L339-L343",
+      "pinpoint": "1.1 Table 1 · 2024",
+      "quote": "2024 \n | 10.7% \n | 1.6% \n | +17% \n | 5.7",
+      "statement": "2024年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为+17%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2024",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": 17.0,
+      "unit": "%",
+      "raw_value": "+17%"
+    },
+    {
+      "fact_id": "A26-1-060",
+      "source_id": "A26",
+      "locator": "L339-L343",
+      "pinpoint": "1.1 Table 1 · 2024",
+      "quote": "2024 \n | 10.7% \n | 1.6% \n | +17% \n | 5.7",
+      "statement": "2024年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为5.7百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。",
+      "period": "2024",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 5.7,
+      "unit": "百万人",
+      "raw_value": "5.7"
+    },
+    {
+      "fact_id": "A26-1-061",
+      "source_id": "A26",
+      "locator": "L345-L349",
+      "pinpoint": "1.1 Table 1 · 2025",
+      "quote": "2025 \n | 10.4% \n | -0.3% \n | -3% \n | 5.6",
+      "statement": "2025年，大不列颠（Great Britain）成年人中，当前雾化使用率为10.4%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2025",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 10.4,
+      "unit": "%",
+      "raw_value": "10.4%"
+    },
+    {
+      "fact_id": "A26-1-062",
+      "source_id": "A26",
+      "locator": "L345-L349",
+      "pinpoint": "1.1 Table 1 · 2025",
+      "quote": "2025 \n | 10.4% \n | -0.3% \n | -3% \n | 5.6",
+      "statement": "2025年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为-0.3%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2025",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": -0.3,
+      "unit": "个百分点",
+      "raw_value": "-0.3%"
+    },
+    {
+      "fact_id": "A26-1-063",
+      "source_id": "A26",
+      "locator": "L345-L349",
+      "pinpoint": "1.1 Table 1 · 2025",
+      "quote": "2025 \n | 10.4% \n | -0.3% \n | -3% \n | 5.6",
+      "statement": "2025年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为-3%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2025",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": -3.0,
+      "unit": "%",
+      "raw_value": "-3%"
+    },
+    {
+      "fact_id": "A26-1-064",
+      "source_id": "A26",
+      "locator": "L345-L349",
+      "pinpoint": "1.1 Table 1 · 2025",
+      "quote": "2025 \n | 10.4% \n | -0.3% \n | -3% \n | 5.6",
+      "statement": "2025年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为5.6百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。采用2024年人口。",
+      "period": "2025",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 5.6,
+      "unit": "百万人",
+      "raw_value": "5.6"
+    },
+    {
+      "fact_id": "A26-1-065",
+      "source_id": "A26",
+      "locator": "L351-L355",
+      "pinpoint": "1.1 Table 1 · 2026",
+      "quote": "2026 \n | 10.3% \n | -0.1% \n | -1% \n | 5.5",
+      "statement": "2026年，大不列颠（Great Britain）成年人中，当前雾化使用率为10.3%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2026",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人",
+      "value": 10.3,
+      "unit": "%",
+      "raw_value": "10.3%"
+    },
+    {
+      "fact_id": "A26-1-066",
+      "source_id": "A26",
+      "locator": "L351-L355",
+      "pinpoint": "1.1 Table 1 · 2026",
+      "quote": "2026 \n | 10.3% \n | -0.1% \n | -1% \n | 5.5",
+      "statement": "2026年，大不列颠（Great Britain）成年人中，当前雾化使用率同比变化为-0.1%（百分点）。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按列头将%读作百分点。",
+      "period": "2026",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "当年与上年各自成年人口为比例基数",
+      "value": -0.1,
+      "unit": "个百分点",
+      "raw_value": "-0.1%"
+    },
+    {
+      "fact_id": "A26-1-067",
+      "source_id": "A26",
+      "locator": "L351-L355",
+      "pinpoint": "1.1 Table 1 · 2026",
+      "quote": "2026 \n | 10.3% \n | -0.1% \n | -1% \n | 5.5",
+      "statement": "2026年，大不列颠（Great Britain）成年人中，当前雾化使用率同比增长率为-1%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。",
+      "period": "2026",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "上年当前雾化使用率",
+      "value": -1.0,
+      "unit": "%",
+      "raw_value": "-1%"
+    },
+    {
+      "fact_id": "A26-1-068",
+      "source_id": "A26",
+      "locator": "L351-L355",
+      "pinpoint": "1.1 Table 1 · 2026",
+      "quote": "2026 \n | 10.3% \n | -0.1% \n | -1% \n | 5.5",
+      "statement": "2026年，大不列颠（Great Britain）成年人中，当前雾化使用人数约为5.5百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "表1列头L260-L265；按原表报告值，不据展示精度重算。按最近可得GB成年人口推估（L358）。采用2024年人口。",
+      "period": "2026",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "不适用：人口推估",
+      "value": 5.5,
+      "unit": "百万人",
+      "raw_value": "5.5"
+    },
+    {
+      "fact_id": "A26-1-069",
+      "source_id": "A26",
+      "locator": "L358",
+      "pinpoint": "1.1 Table 1",
+      "quote": "Estimates are based on the nearest available GB adult population estimates (in this case, both 2025 and 2026 estimates are calculated using 2024 GB population[1]).",
+      "statement": "ASH 按最近可得的大不列颠成年人口推估人数，2025和2026两年的估计均采用2024年人口。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "调查口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Table 1 表下注[1]，所引人口资料未附。"
+    },
+    {
+      "fact_id": "A26-1-070",
+      "source_id": "A26",
+      "locator": "L359",
+      "pinpoint": "1.1 Figure 1 后文",
+      "quote": "Current vaping grew most rapidly between 2020 and 2024 and appears to have now plateaued (Figure 1). The majority (73%) of GB adults have never tried a vape, 26% have ever tried one and 1% didn’t know.",
+      "statement": "2026年，大不列颠（Great Britain）成年人中，从未尝试使用雾化产品者占比为73%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人全体",
+      "value": 73,
+      "unit": "%",
+      "raw_value": "73%"
+    },
+    {
+      "fact_id": "A26-1-071",
+      "source_id": "A26",
+      "locator": "L359",
+      "pinpoint": "1.1 Figure 1 后文",
+      "quote": "Current vaping grew most rapidly between 2020 and 2024 and appears to have now plateaued (Figure 1). The majority (73%) of GB adults have never tried a vape, 26% have ever tried one and 1% didn’t know.",
+      "statement": "2026年，大不列颠（Great Britain）成年人中，曾尝试使用者占比（含当前使用者）为26%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人全体",
+      "value": 26,
+      "unit": "%",
+      "raw_value": "26%"
+    },
+    {
+      "fact_id": "A26-1-072",
+      "source_id": "A26",
+      "locator": "L359",
+      "pinpoint": "1.1 Figure 1 后文",
+      "quote": "Current vaping grew most rapidly between 2020 and 2024 and appears to have now plateaued (Figure 1). The majority (73%) of GB adults have never tried a vape, 26% have ever tried one and 1% didn’t know.",
+      "statement": "2026年，大不列颠（Great Britain）成年人中，对是否尝试过回答不知道者占比为1%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人全体",
+      "value": 1,
+      "unit": "%",
+      "raw_value": "1%"
+    },
+    {
+      "fact_id": "A26-1-073",
+      "source_id": "A26",
+      "locator": "L361",
+      "pinpoint": "1.1 Figure 1 后文",
+      "quote": "Among the group who used to vape but no longer do, 44% used to smoke but have also given that up, 29% currently smoke and 28% have never smoked.",
+      "statement": "2026年，大不列颠成年曾使用但目前不再使用雾化产品者中，已戒烟者占比为44%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年曾使用但目前不再使用雾化产品者",
+      "denominator": "大不列颠成年曾使用但目前不再使用雾化产品者全体",
+      "value": 44,
+      "unit": "%",
+      "raw_value": "44%"
+    },
+    {
+      "fact_id": "A26-1-074",
+      "source_id": "A26",
+      "locator": "L361",
+      "pinpoint": "1.1 Figure 1 后文",
+      "quote": "Among the group who used to vape but no longer do, 44% used to smoke but have also given that up, 29% currently smoke and 28% have never smoked.",
+      "statement": "2026年，大不列颠成年曾使用但目前不再使用雾化产品者中，当前吸烟者占比为29%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年曾使用但目前不再使用雾化产品者",
+      "denominator": "大不列颠成年曾使用但目前不再使用雾化产品者全体",
+      "value": 29,
+      "unit": "%",
+      "raw_value": "29%"
+    },
+    {
+      "fact_id": "A26-1-075",
+      "source_id": "A26",
+      "locator": "L361",
+      "pinpoint": "1.1 Figure 1 后文",
+      "quote": "Among the group who used to vape but no longer do, 44% used to smoke but have also given that up, 29% currently smoke and 28% have never smoked.",
+      "statement": "2026年，大不列颠成年曾使用但目前不再使用雾化产品者中，从未吸烟者占比为28%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年曾使用但目前不再使用雾化产品者",
+      "denominator": "大不列颠成年曾使用但目前不再使用雾化产品者全体",
+      "value": 28,
+      "unit": "%",
+      "raw_value": "28%"
+    },
+    {
+      "fact_id": "A26-1-076",
+      "source_id": "A26",
+      "locator": "L365",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Current smokers: 30% vape (1.7 million)",
+      "statement": "2026年，大不列颠成年当前吸烟者中，当前雾化使用率为30%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年当前吸烟者",
+      "denominator": "大不列颠成年当前吸烟者全体",
+      "value": 30,
+      "unit": "%",
+      "raw_value": "30%"
+    },
+    {
+      "fact_id": "A26-1-077",
+      "source_id": "A26",
+      "locator": "L365",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Current smokers: 30% vape (1.7 million)",
+      "statement": "2026年，大不列颠成年当前吸烟者中，当前使用雾化产品的人数约为1.7百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年当前吸烟者",
+      "denominator": "不适用：人数估计，非比例",
+      "value": 1.7,
+      "unit": "百万人",
+      "raw_value": "1.7 million"
+    },
+    {
+      "fact_id": "A26-1-078",
+      "source_id": "A26",
+      "locator": "L369",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Vaping is much more common among current and ex-smokers (Figure 2). Of the 10.3% of current vapers (an estimated 5.5 million adults), 60% (3.3 million) are ex-smokers, 32% (1.7 million) are current smokers and 8% (400,000) are never smokers. The proportion of vapers who also smoke tobacco fell from about two-thirds in 2013 (67%) to about one-third in 2021 (31%), then rose slightly between 2021 and 2025, before falling again in 2026. Conversely, the proportion of vapers who were ex-smokers rose until 2021. After 2021 there was a significant decrease in the proportion of current vapers who are ex-smokers, from 65% in 2021 to 53% in 2024, rising again to 60% in 2026.",
+      "statement": "2026年，大不列颠成年当前雾化产品使用者中，当前吸烟者占比为32%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年当前雾化产品使用者",
+      "denominator": "大不列颠成年当前雾化产品使用者全体",
+      "value": 32,
+      "unit": "%",
+      "raw_value": "32%"
+    },
+    {
+      "fact_id": "A26-1-079",
+      "source_id": "A26",
+      "locator": "L366",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Ex-smokers: 19% vape (3.3 million)",
+      "statement": "2026年，大不列颠成年已戒烟者中，当前雾化使用率为19%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年已戒烟者",
+      "denominator": "大不列颠成年已戒烟者全体",
+      "value": 19,
+      "unit": "%",
+      "raw_value": "19%"
+    },
+    {
+      "fact_id": "A26-1-080",
+      "source_id": "A26",
+      "locator": "L366",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Ex-smokers: 19% vape (3.3 million)",
+      "statement": "2026年，大不列颠成年已戒烟者中，当前使用雾化产品的人数约为3.3百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年已戒烟者",
+      "denominator": "不适用：人数估计，非比例",
+      "value": 3.3,
+      "unit": "百万人",
+      "raw_value": "3.3 million"
+    },
+    {
+      "fact_id": "A26-1-081",
+      "source_id": "A26",
+      "locator": "L369",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Vaping is much more common among current and ex-smokers (Figure 2). Of the 10.3% of current vapers (an estimated 5.5 million adults), 60% (3.3 million) are ex-smokers, 32% (1.7 million) are current smokers and 8% (400,000) are never smokers. The proportion of vapers who also smoke tobacco fell from about two-thirds in 2013 (67%) to about one-third in 2021 (31%), then rose slightly between 2021 and 2025, before falling again in 2026. Conversely, the proportion of vapers who were ex-smokers rose until 2021. After 2021 there was a significant decrease in the proportion of current vapers who are ex-smokers, from 65% in 2021 to 53% in 2024, rising again to 60% in 2026.",
+      "statement": "2026年，大不列颠成年当前雾化产品使用者中，已戒烟者占比为60%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年当前雾化产品使用者",
+      "denominator": "大不列颠成年当前雾化产品使用者全体",
+      "value": 60,
+      "unit": "%",
+      "raw_value": "60%"
+    },
+    {
+      "fact_id": "A26-1-082",
+      "source_id": "A26",
+      "locator": "L367",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Never-smokers: 1.5% vape (400,000)",
+      "statement": "2026年，大不列颠成年从未吸烟者中，当前雾化使用率为1.5%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年从未吸烟者",
+      "denominator": "大不列颠成年从未吸烟者全体",
+      "value": 1.5,
+      "unit": "%",
+      "raw_value": "1.5%"
+    },
+    {
+      "fact_id": "A26-1-083",
+      "source_id": "A26",
+      "locator": "L367",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Never-smokers: 1.5% vape (400,000)",
+      "statement": "2026年，大不列颠成年从未吸烟者中，当前使用雾化产品的人数约为40万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。400,000人除以1,000,000为0.4百万人。",
+      "period": "2026",
+      "population": "大不列颠成年从未吸烟者",
+      "denominator": "不适用：人数估计，非比例",
+      "value": 0.4,
+      "unit": "百万人",
+      "raw_value": "400,000"
+    },
+    {
+      "fact_id": "A26-1-084",
+      "source_id": "A26",
+      "locator": "L369",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Vaping is much more common among current and ex-smokers (Figure 2). Of the 10.3% of current vapers (an estimated 5.5 million adults), 60% (3.3 million) are ex-smokers, 32% (1.7 million) are current smokers and 8% (400,000) are never smokers. The proportion of vapers who also smoke tobacco fell from about two-thirds in 2013 (67%) to about one-third in 2021 (31%), then rose slightly between 2021 and 2025, before falling again in 2026. Conversely, the proportion of vapers who were ex-smokers rose until 2021. After 2021 there was a significant decrease in the proportion of current vapers who are ex-smokers, from 65% in 2021 to 53% in 2024, rising again to 60% in 2026.",
+      "statement": "2026年，大不列颠成年当前雾化产品使用者中，从未吸烟者占比为8%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年当前雾化产品使用者",
+      "denominator": "大不列颠成年当前雾化产品使用者全体",
+      "value": 8,
+      "unit": "%",
+      "raw_value": "8%"
+    },
+    {
+      "fact_id": "A26-1-085",
+      "source_id": "A26",
+      "locator": "L369",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Vaping is much more common among current and ex-smokers (Figure 2). Of the 10.3% of current vapers (an estimated 5.5 million adults), 60% (3.3 million) are ex-smokers, 32% (1.7 million) are current smokers and 8% (400,000) are never smokers. The proportion of vapers who also smoke tobacco fell from about two-thirds in 2013 (67%) to about one-third in 2021 (31%), then rose slightly between 2021 and 2025, before falling again in 2026. Conversely, the proportion of vapers who were ex-smokers rose until 2021. After 2021 there was a significant decrease in the proportion of current vapers who are ex-smokers, from 65% in 2021 to 53% in 2024, rising again to 60% in 2026.",
+      "statement": "2013年，大不列颠成年当前雾化产品使用者中，当前吸烟者占比为67%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2013",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2013",
+      "population": "大不列颠成年当前雾化产品使用者",
+      "denominator": "大不列颠成年当前雾化产品使用者全体",
+      "value": 67,
+      "unit": "%",
+      "raw_value": "67%"
+    },
+    {
+      "fact_id": "A26-1-086",
+      "source_id": "A26",
+      "locator": "L369",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Vaping is much more common among current and ex-smokers (Figure 2). Of the 10.3% of current vapers (an estimated 5.5 million adults), 60% (3.3 million) are ex-smokers, 32% (1.7 million) are current smokers and 8% (400,000) are never smokers. The proportion of vapers who also smoke tobacco fell from about two-thirds in 2013 (67%) to about one-third in 2021 (31%), then rose slightly between 2021 and 2025, before falling again in 2026. Conversely, the proportion of vapers who were ex-smokers rose until 2021. After 2021 there was a significant decrease in the proportion of current vapers who are ex-smokers, from 65% in 2021 to 53% in 2024, rising again to 60% in 2026.",
+      "statement": "2021年，大不列颠成年当前雾化产品使用者中，当前吸烟者占比为31%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2021",
+      "population": "大不列颠成年当前雾化产品使用者",
+      "denominator": "大不列颠成年当前雾化产品使用者全体",
+      "value": 31,
+      "unit": "%",
+      "raw_value": "31%"
+    },
+    {
+      "fact_id": "A26-1-087",
+      "source_id": "A26",
+      "locator": "L369",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Vaping is much more common among current and ex-smokers (Figure 2). Of the 10.3% of current vapers (an estimated 5.5 million adults), 60% (3.3 million) are ex-smokers, 32% (1.7 million) are current smokers and 8% (400,000) are never smokers. The proportion of vapers who also smoke tobacco fell from about two-thirds in 2013 (67%) to about one-third in 2021 (31%), then rose slightly between 2021 and 2025, before falling again in 2026. Conversely, the proportion of vapers who were ex-smokers rose until 2021. After 2021 there was a significant decrease in the proportion of current vapers who are ex-smokers, from 65% in 2021 to 53% in 2024, rising again to 60% in 2026.",
+      "statement": "2021年，大不列颠成年当前雾化产品使用者中，已戒烟者占比为65%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2021",
+      "population": "大不列颠成年当前雾化产品使用者",
+      "denominator": "大不列颠成年当前雾化产品使用者全体",
+      "value": 65,
+      "unit": "%",
+      "raw_value": "65%"
+    },
+    {
+      "fact_id": "A26-1-088",
+      "source_id": "A26",
+      "locator": "L369",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Vaping is much more common among current and ex-smokers (Figure 2). Of the 10.3% of current vapers (an estimated 5.5 million adults), 60% (3.3 million) are ex-smokers, 32% (1.7 million) are current smokers and 8% (400,000) are never smokers. The proportion of vapers who also smoke tobacco fell from about two-thirds in 2013 (67%) to about one-third in 2021 (31%), then rose slightly between 2021 and 2025, before falling again in 2026. Conversely, the proportion of vapers who were ex-smokers rose until 2021. After 2021 there was a significant decrease in the proportion of current vapers who are ex-smokers, from 65% in 2021 to 53% in 2024, rising again to 60% in 2026.",
+      "statement": "2024年，大不列颠成年当前雾化产品使用者中，已戒烟者占比为53%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2024",
+      "population": "大不列颠成年当前雾化产品使用者",
+      "denominator": "大不列颠成年当前雾化产品使用者全体",
+      "value": 53,
+      "unit": "%",
+      "raw_value": "53%"
+    },
+    {
+      "fact_id": "A26-1-089",
+      "source_id": "A26",
+      "locator": "L373",
+      "pinpoint": "1.2 Vaping prevalence among smokers",
+      "quote": "There remains a fair proportion of smokers who have never tried vaping, 28% in 2026 (Figure 3).",
+      "statement": "2026年，大不列颠成年当前吸烟者中，从未尝试雾化产品者占比为28%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年当前吸烟者",
+      "denominator": "大不列颠成年当前吸烟者全体",
+      "value": 28,
+      "unit": "%",
+      "raw_value": "28%"
+    },
+    {
+      "fact_id": "A26-1-090",
+      "source_id": "A26",
+      "locator": "L374",
+      "pinpoint": "1.2 Vaping prevalence among smokers",
+      "quote": "As observed among all adults, the increase in vaping among smokers has recently stalled with no significant change in the levels of use since 2024. An estimated 1.7 million smokers currently vape, 2.4 million have tried vaping but no longer vape and 1.6 million have never vaped.",
+      "statement": "2026年，大不列颠成年当前吸烟者中，曾尝试但目前不再使用雾化产品的人数约为2.4百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年当前吸烟者",
+      "denominator": "不适用：人数估计，非比例",
+      "value": 2.4,
+      "unit": "百万人",
+      "raw_value": "2.4 million"
+    },
+    {
+      "fact_id": "A26-1-091",
+      "source_id": "A26",
+      "locator": "L374",
+      "pinpoint": "1.2 Vaping prevalence among smokers",
+      "quote": "As observed among all adults, the increase in vaping among smokers has recently stalled with no significant change in the levels of use since 2024. An estimated 1.7 million smokers currently vape, 2.4 million have tried vaping but no longer vape and 1.6 million have never vaped.",
+      "statement": "2026年，大不列颠成年当前吸烟者中，从未使用过雾化产品的人数约为1.6百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年当前吸烟者",
+      "denominator": "不适用：人数估计，非比例",
+      "value": 1.6,
+      "unit": "百万人",
+      "raw_value": "1.6 million"
+    },
+    {
+      "fact_id": "A26-1-092",
+      "source_id": "A26",
+      "locator": "L377",
+      "pinpoint": "1.2 Vaping prevalence in ex-smokers",
+      "quote": "About one in five ex-smokers currently vape (19%, Figure 4), and a further 21% have tried vaping but no longer vape. This means there are an estimated 3.3 million ex-smokers who currently vape and 3.7 million ex-smokers who have tried vaping but no longer do it.",
+      "statement": "2026年，大不列颠成年已戒烟者中，曾尝试但目前不再使用雾化产品的人数约为3.7百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年已戒烟者",
+      "denominator": "不适用：人数估计，非比例",
+      "value": 3.7,
+      "unit": "百万人",
+      "raw_value": "3.7 million"
+    },
+    {
+      "fact_id": "A26-1-093",
+      "source_id": "A26",
+      "locator": "L377",
+      "pinpoint": "1.2 Vaping prevalence in ex-smokers",
+      "quote": "About one in five ex-smokers currently vape (19%, Figure 4), and a further 21% have tried vaping but no longer vape. This means there are an estimated 3.3 million ex-smokers who currently vape and 3.7 million ex-smokers who have tried vaping but no longer do it.",
+      "statement": "2026年，大不列颠成年已戒烟者中，曾尝试但目前不再使用雾化产品者占比为21%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年已戒烟者",
+      "denominator": "大不列颠成年已戒烟者全体",
+      "value": 21,
+      "unit": "%",
+      "raw_value": "21%"
+    },
+    {
+      "fact_id": "A26-1-094",
+      "source_id": "A26",
+      "locator": "L379",
+      "pinpoint": "1.2 Vaping prevalence in ex-smokers",
+      "quote": "Over a quarter (27%) of ex-smokers say they used a vape to quit smoking, amounting to 4.8 million people. Some ex-smokers quit many years ago, before e-cigarettes were available.",
+      "statement": "2026年，大不列颠成年已戒烟者中，自报借助雾化产品戒烟者占比为27%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年已戒烟者",
+      "denominator": "大不列颠成年已戒烟者全体",
+      "value": 27,
+      "unit": "%",
+      "raw_value": "27%"
+    },
+    {
+      "fact_id": "A26-1-095",
+      "source_id": "A26",
+      "locator": "L379",
+      "pinpoint": "1.2 Vaping prevalence in ex-smokers",
+      "quote": "Over a quarter (27%) of ex-smokers say they used a vape to quit smoking, amounting to 4.8 million people. Some ex-smokers quit many years ago, before e-cigarettes were available.",
+      "statement": "2026年，大不列颠成年已戒烟者中，自报借助雾化产品戒烟的人数约为4.8百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年已戒烟者",
+      "denominator": "不适用：人数估计，非比例",
+      "value": 4.8,
+      "unit": "百万人",
+      "raw_value": "4.8 million"
+    },
+    {
+      "fact_id": "A26-1-096",
+      "source_id": "A26",
+      "locator": "L380",
+      "pinpoint": "1.2 Vaping prevalence in ex-smokers",
+      "quote": "More than half (58%) of ex-smokers who quit in the last five years say they used a vape to quit, which amounts to 2.5 million ex-smokers. Among those who quit smoking using a vape in the last 5 years, 67% are still vaping while 32% have quit vaping as well (Table 2). The remaining 2% can’t recall or gave an invalid answer.",
+      "statement": "2026年，大不列颠过去五年内戒烟者中，自报借助雾化产品戒烟者占比为58%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠过去五年内戒烟者",
+      "denominator": "大不列颠过去五年内戒烟者全体",
+      "value": 58,
+      "unit": "%",
+      "raw_value": "58%"
+    },
+    {
+      "fact_id": "A26-1-097",
+      "source_id": "A26",
+      "locator": "L380",
+      "pinpoint": "1.2 Vaping prevalence in ex-smokers",
+      "quote": "More than half (58%) of ex-smokers who quit in the last five years say they used a vape to quit, which amounts to 2.5 million ex-smokers. Among those who quit smoking using a vape in the last 5 years, 67% are still vaping while 32% have quit vaping as well (Table 2). The remaining 2% can’t recall or gave an invalid answer.",
+      "statement": "2026年，大不列颠过去五年内戒烟者中，自报借助雾化产品戒烟的人数约为2.5百万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠过去五年内戒烟者",
+      "denominator": "不适用：人数估计，非比例",
+      "value": 2.5,
+      "unit": "百万人",
+      "raw_value": "2.5 million"
+    },
+    {
+      "fact_id": "A26-1-098",
+      "source_id": "A26",
+      "locator": "L381-L389",
+      "pinpoint": "1.2 Table 2",
+      "quote": "Table 2.  Current vaping status in GB adult ex-smokers who quit smoking in the last five years using a vape (2026)\n GB adult ex-smokers who \n quit smoking in the last \n five years using a vape  \n | Currently vape \n | Have quit vaping \n | Can't recall/ \n invalid answer \n | ALL",
+      "statement": "表2按仍在使用、已停止使用、无法回忆或答案无效及总体，列示过去五年内借助雾化产品戒烟的大不列颠成年人的当前雾化使用状态。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "调查口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "表2标题及列头。"
+    },
+    {
+      "fact_id": "A26-1-099",
+      "source_id": "A26",
+      "locator": "L391-L395",
+      "pinpoint": "1.2 Table 2",
+      "quote": "% \n | 67% \n | 32% \n | 2% \n | 100%",
+      "statement": "2026年，大不列颠过去五年内借助雾化产品戒烟的成年人中，仍使用雾化产品者占比为67%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB Adult Survey 2026，表2列头L381-L389，未加权基数n=585（L404）；各列照录，不强制合计。",
+      "period": "2026",
+      "population": "大不列颠过去五年内借助雾化产品戒烟的成年人",
+      "denominator": "过去五年内借助雾化产品戒烟的成年人全体（未加权n=585）",
+      "value": 67,
+      "unit": "%",
+      "raw_value": "67%"
+    },
+    {
+      "fact_id": "A26-1-100",
+      "source_id": "A26",
+      "locator": "L397-L401",
+      "pinpoint": "1.2 Table 2",
+      "quote": "Approx. number of people \n | 1.6 million \n | 780K \n | 40K \n | 2.5 million",
+      "statement": "2026年，大不列颠过去五年内借助雾化产品戒烟的成年人中，仍使用雾化产品者人数约为160万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB Adult Survey 2026，表2列头L381-L389，未加权基数n=585（L404）；各列照录，不强制合计。million乘1,000,000，K乘1,000。",
+      "period": "2026",
+      "population": "大不列颠过去五年内借助雾化产品戒烟的成年人",
+      "denominator": "不适用：人数估计，非比例",
+      "value": 1600000,
+      "unit": "人",
+      "raw_value": "1.6 million"
+    },
+    {
+      "fact_id": "A26-1-101",
+      "source_id": "A26",
+      "locator": "L391-L395",
+      "pinpoint": "1.2 Table 2",
+      "quote": "% \n | 67% \n | 32% \n | 2% \n | 100%",
+      "statement": "2026年，大不列颠过去五年内借助雾化产品戒烟的成年人中，已停止使用雾化产品者占比为32%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB Adult Survey 2026，表2列头L381-L389，未加权基数n=585（L404）；各列照录，不强制合计。",
+      "period": "2026",
+      "population": "大不列颠过去五年内借助雾化产品戒烟的成年人",
+      "denominator": "过去五年内借助雾化产品戒烟的成年人全体（未加权n=585）",
+      "value": 32,
+      "unit": "%",
+      "raw_value": "32%"
+    },
+    {
+      "fact_id": "A26-1-102",
+      "source_id": "A26",
+      "locator": "L397-L401",
+      "pinpoint": "1.2 Table 2",
+      "quote": "Approx. number of people \n | 1.6 million \n | 780K \n | 40K \n | 2.5 million",
+      "statement": "2026年，大不列颠过去五年内借助雾化产品戒烟的成年人中，已停止使用雾化产品者人数约为78万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB Adult Survey 2026，表2列头L381-L389，未加权基数n=585（L404）；各列照录，不强制合计。million乘1,000,000，K乘1,000。",
+      "period": "2026",
+      "population": "大不列颠过去五年内借助雾化产品戒烟的成年人",
+      "denominator": "不适用：人数估计，非比例",
+      "value": 780000,
+      "unit": "人",
+      "raw_value": "780K"
+    },
+    {
+      "fact_id": "A26-1-103",
+      "source_id": "A26",
+      "locator": "L391-L395",
+      "pinpoint": "1.2 Table 2",
+      "quote": "% \n | 67% \n | 32% \n | 2% \n | 100%",
+      "statement": "2026年，大不列颠过去五年内借助雾化产品戒烟的成年人中，无法回忆或答案无效者占比为2%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB Adult Survey 2026，表2列头L381-L389，未加权基数n=585（L404）；各列照录，不强制合计。",
+      "period": "2026",
+      "population": "大不列颠过去五年内借助雾化产品戒烟的成年人",
+      "denominator": "过去五年内借助雾化产品戒烟的成年人全体（未加权n=585）",
+      "value": 2,
+      "unit": "%",
+      "raw_value": "2%"
+    },
+    {
+      "fact_id": "A26-1-104",
+      "source_id": "A26",
+      "locator": "L397-L401",
+      "pinpoint": "1.2 Table 2",
+      "quote": "Approx. number of people \n | 1.6 million \n | 780K \n | 40K \n | 2.5 million",
+      "statement": "2026年，大不列颠过去五年内借助雾化产品戒烟的成年人中，无法回忆或答案无效者人数约为4万人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB Adult Survey 2026，表2列头L381-L389，未加权基数n=585（L404）；各列照录，不强制合计。million乘1,000,000，K乘1,000。",
+      "period": "2026",
+      "population": "大不列颠过去五年内借助雾化产品戒烟的成年人",
+      "denominator": "不适用：人数估计，非比例",
+      "value": 40000,
+      "unit": "人",
+      "raw_value": "40K"
+    },
+    {
+      "fact_id": "A26-1-105",
+      "source_id": "A26",
+      "locator": "L391-L395",
+      "pinpoint": "1.2 Table 2",
+      "quote": "% \n | 67% \n | 32% \n | 2% \n | 100%",
+      "statement": "2026年，大不列颠过去五年内借助雾化产品戒烟的成年人中，全组占比为100%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB Adult Survey 2026，表2列头L381-L389，未加权基数n=585（L404）；各列照录，不强制合计。",
+      "period": "2026",
+      "population": "大不列颠过去五年内借助雾化产品戒烟的成年人",
+      "denominator": "过去五年内借助雾化产品戒烟的成年人全体（未加权n=585）",
+      "value": 100,
+      "unit": "%",
+      "raw_value": "100%"
+    },
+    {
+      "fact_id": "A26-1-106",
+      "source_id": "A26",
+      "locator": "L404",
+      "pinpoint": "1.2 Table 2",
+      "quote": "ASH Smokefree GB Adult Survey 2026 . Unweighted base: Adult ex-smokers who quit in the last 5 years using a vape n=585",
+      "statement": "表2所用过去五年内借助雾化产品戒烟的成年受访者未加权样本量为585。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "调查口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "表2样本注。",
+      "period": "2026",
+      "population": "大不列颠（Great Britain）过去五年内借助雾化产品戒烟的成年人",
+      "denominator": "不适用：未加权样本量",
+      "value": 585,
+      "unit": "人",
+      "raw_value": "n=585"
+    },
+    {
+      "fact_id": "A26-1-107",
+      "source_id": "A26",
+      "locator": "L408",
+      "pinpoint": "1.2 Vaping behaviour in never smokers",
+      "quote": "About one in 70 adults who have never smoked currently vape (1.5%, Figure 5). Vaping among 11–17-year-olds who have never smoked also remains low at 1.4%. For more information on vaping among young people see  Use of vapes (e-cigarettes) and other novel tobacco and nicotine products among young people in Great Britain.",
+      "statement": "材料所述期间（年份未载），大不列颠11–17岁从未吸烟者中，当前使用雾化产品者占比为1.4%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "ASH 成人简报转述青少年资料，地区据所指向的 Great Britain 青少年报告标题；调查期及样本未知，不使用成人调查分母。",
+      "period": "原文未载",
+      "population": "大不列颠11–17岁从未吸烟者",
+      "denominator": "大不列颠11–17岁从未吸烟者全体",
+      "value": 1.4,
+      "unit": "%",
+      "raw_value": "1.4%"
+    },
+    {
+      "fact_id": "A26-1-108",
+      "source_id": "A26",
+      "locator": "L414",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "Vaping has plateaued across all age groups. It is lowest in those aged 55 or over (6%) and highest in those aged 25-34 (15%).",
+      "statement": "2026年，大不列颠55岁及以上人群中，当前雾化使用率（年龄组最低）为6%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠55岁及以上人群",
+      "denominator": "大不列颠55岁及以上人群全体",
+      "value": 6,
+      "unit": "%",
+      "raw_value": "6%"
+    },
+    {
+      "fact_id": "A26-1-109",
+      "source_id": "A26",
+      "locator": "L414",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "Vaping has plateaued across all age groups. It is lowest in those aged 55 or over (6%) and highest in those aged 25-34 (15%).",
+      "statement": "2026年，大不列颠25–34岁人群中，当前雾化使用率（年龄组最高）为15%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠25–34岁人群",
+      "denominator": "大不列颠25–34岁人群全体",
+      "value": 15,
+      "unit": "%",
+      "raw_value": "15%"
+    },
+    {
+      "fact_id": "A26-1-110",
+      "source_id": "A26",
+      "locator": "L417",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "In the ASH/ YouGov survey, vaping is most common in 25–34-year-olds (15%, Figure 7) and 35–44-year-olds (14%). This differs from insights from the Smoking Toolkit Study run by UCL which finds vaping to be most common among those under 25. The difference is likely linked to different sampling, questions and definitions in the two surveys. Common across both surveys is that vaping among younger adults has plateaued over the last couple of years.",
+      "statement": "2026年，大不列颠35–44岁人群中，当前雾化使用率为14%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠35–44岁人群",
+      "denominator": "大不列颠35–44岁人群全体",
+      "value": 14,
+      "unit": "%",
+      "raw_value": "14%"
+    },
+    {
+      "fact_id": "A26-1-111",
+      "source_id": "A26",
+      "locator": "L421",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "Vaping is more common among more disadvantaged groups reflecting that smoking is also concentrated in these populations. In the ASH/YouGov survey, 12% of those in social grades C2, D or E vape, compared with 9% of those in social grades A, B or C1.",
+      "statement": "2026年，大不列颠成年社会等级（social grades）C2、D或E人群中，当前雾化使用率为12%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年社会等级（social grades）C2、D或E人群",
+      "denominator": "大不列颠成年社会等级（social grades）C2、D或E人群全体",
+      "value": 12,
+      "unit": "%",
+      "raw_value": "12%"
+    },
+    {
+      "fact_id": "A26-1-112",
+      "source_id": "A26",
+      "locator": "L421",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "Vaping is more common among more disadvantaged groups reflecting that smoking is also concentrated in these populations. In the ASH/YouGov survey, 12% of those in social grades C2, D or E vape, compared with 9% of those in social grades A, B or C1.",
+      "statement": "2026年，大不列颠成年社会等级（social grades）A、B或C1人群中，当前雾化使用率为9%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年社会等级（social grades）A、B或C1人群",
+      "denominator": "大不列颠成年社会等级（social grades）A、B或C1人群全体",
+      "value": 9,
+      "unit": "%",
+      "raw_value": "9%"
+    },
+    {
+      "fact_id": "A26-1-113",
+      "source_id": "A26",
+      "locator": "L415",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "There has been an increase in 18-24 year olds trying vaping (from 32% in 2025 to 39% in 2026) but no change in current use which has been stable at 11% since 2021.",
+      "statement": "2025年，大不列颠18–24岁人群中，曾尝试雾化产品者占比为32%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2025",
+      "population": "大不列颠18–24岁人群",
+      "denominator": "大不列颠18–24岁人群全体",
+      "value": 32,
+      "unit": "%",
+      "raw_value": "32%"
+    },
+    {
+      "fact_id": "A26-1-114",
+      "source_id": "A26",
+      "locator": "L415",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "There has been an increase in 18-24 year olds trying vaping (from 32% in 2025 to 39% in 2026) but no change in current use which has been stable at 11% since 2021.",
+      "statement": "2026年，大不列颠18–24岁人群中，曾尝试雾化产品者占比为39%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠18–24岁人群",
+      "denominator": "大不列颠18–24岁人群全体",
+      "value": 39,
+      "unit": "%",
+      "raw_value": "39%"
+    },
+    {
+      "fact_id": "A26-1-115",
+      "source_id": "A26",
+      "locator": "L415",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "There has been an increase in 18-24 year olds trying vaping (from 32% in 2025 to 39% in 2026) but no change in current use which has been stable at 11% since 2021.",
+      "statement": "2021–2026年，大不列颠18–24岁人群中，当前雾化使用率（原文称保持稳定）为11%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2021–2026",
+      "population": "大不列颠18–24岁人群",
+      "denominator": "大不列颠18–24岁人群全体",
+      "value": 11,
+      "unit": "%",
+      "raw_value": "11%"
+    },
+    {
+      "fact_id": "A26-1-116",
+      "source_id": "A26",
+      "locator": "L429",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "Daily vaping has increased significantly in recent years from 4.5% of the population in 2020 to 7.8% in 2026 (Figure 9). From 2020 to 2026 non-daily vaping has remained at a similar level meaning that the rise in vaping during this time has largely been in daily use.",
+      "statement": "2020年，大不列颠（Great Britain）成年人中，每日雾化使用率为4.5%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2020",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人全体",
+      "value": 4.5,
+      "unit": "%",
+      "raw_value": "4.5%"
+    },
+    {
+      "fact_id": "A26-1-117",
+      "source_id": "A26",
+      "locator": "L427",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "Daily smoking is declining, falling from 9.7% of people in 2020 to 6.6% in 2026.",
+      "statement": "2020年，大不列颠（Great Britain）成年人中，每日吸烟率为9.7%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "烟草吸烟（对照指标）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2020",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人全体",
+      "value": 9.7,
+      "unit": "%",
+      "raw_value": "9.7%"
+    },
+    {
+      "fact_id": "A26-1-118",
+      "source_id": "A26",
+      "locator": "L429",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "Daily vaping has increased significantly in recent years from 4.5% of the population in 2020 to 7.8% in 2026 (Figure 9). From 2020 to 2026 non-daily vaping has remained at a similar level meaning that the rise in vaping during this time has largely been in daily use.",
+      "statement": "2026年，大不列颠（Great Britain）成年人中，每日雾化使用率为7.8%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人全体",
+      "value": 7.8,
+      "unit": "%",
+      "raw_value": "7.8%"
+    },
+    {
+      "fact_id": "A26-1-119",
+      "source_id": "A26",
+      "locator": "L427",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "Daily smoking is declining, falling from 9.7% of people in 2020 to 6.6% in 2026.",
+      "statement": "2026年，大不列颠（Great Britain）成年人中，每日吸烟率为6.6%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "烟草吸烟（对照指标）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠（Great Britain）成年人",
+      "denominator": "大不列颠（Great Britain）成年人全体",
+      "value": 6.6,
+      "unit": "%",
+      "raw_value": "6.6%"
+    },
+    {
+      "fact_id": "A26-1-120",
+      "source_id": "A26",
+      "locator": "L426",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "Of ex-smokers who vape, 88% vape daily and 60% of dual users do.",
+      "statement": "2026年，大不列颠成年已戒烟且使用雾化产品者中，每日使用雾化产品者占比为88%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年已戒烟且使用雾化产品者",
+      "denominator": "大不列颠成年已戒烟且使用雾化产品者全体",
+      "value": 88,
+      "unit": "%",
+      "raw_value": "88%"
+    },
+    {
+      "fact_id": "A26-1-121",
+      "source_id": "A26",
+      "locator": "L426",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "Of ex-smokers who vape, 88% vape daily and 60% of dual users do.",
+      "statement": "2026年，大不列颠成年同时吸烟和使用雾化产品者（dual users）中，每日使用雾化产品者占比为60%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年同时吸烟和使用雾化产品者（dual users）",
+      "denominator": "大不列颠成年同时吸烟和使用雾化产品者（dual users）全体",
+      "value": 60,
+      "unit": "%",
+      "raw_value": "60%"
+    },
+    {
+      "fact_id": "A26-1-122",
+      "source_id": "A26",
+      "locator": "L428",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "59% of ex-smokers who vape have done so for over 3 years.",
+      "statement": "2026年，大不列颠成年已戒烟且使用雾化产品者中，使用雾化产品超过3年者占比为59%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "method": "ASH Smokefree GB 成人调查，见L166；各组有效样本、加权和问题定义未见所给片段。",
+      "period": "2026",
+      "population": "大不列颠成年已戒烟且使用雾化产品者",
+      "denominator": "大不列颠成年已戒烟且使用雾化产品者全体",
+      "value": 59,
+      "unit": "%",
+      "raw_value": "59%"
+    },
+    {
+      "fact_id": "A26-1-123",
+      "source_id": "A26",
+      "locator": "L359",
+      "pinpoint": "1.1 Figure 1 后文",
+      "quote": "Current vaping grew most rapidly between 2020 and 2024 and appears to have now plateaued (Figure 1). The majority (73%) of GB adults have never tried a vape, 26% have ever tried one and 1% didn’t know.",
+      "statement": "ASH 称当前雾化使用在2020至2024年间增长最快。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-124",
+      "source_id": "A26",
+      "locator": "L257",
+      "pinpoint": "1.1 Vaping prevalence over time",
+      "quote": "From 2012 to 2024, current vaping prevalence rose from 1.7% to 10.7%. In 2025, 10.4% vaped, and in 2026 10.3%, suggesting a plateau.",
+      "statement": "ASH 认为截至2026年的当前雾化使用率走势提示可能已进入平台期。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-125",
+      "source_id": "A26",
+      "locator": "L369",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Vaping is much more common among current and ex-smokers (Figure 2). Of the 10.3% of current vapers (an estimated 5.5 million adults), 60% (3.3 million) are ex-smokers, 32% (1.7 million) are current smokers and 8% (400,000) are never smokers. The proportion of vapers who also smoke tobacco fell from about two-thirds in 2013 (67%) to about one-third in 2021 (31%), then rose slightly between 2021 and 2025, before falling again in 2026. Conversely, the proportion of vapers who were ex-smokers rose until 2021. After 2021 there was a significant decrease in the proportion of current vapers who are ex-smokers, from 65% in 2021 to 53% in 2024, rising again to 60% in 2026.",
+      "statement": "当前雾化使用者中仍吸烟者的比例在2021至2025年间略升，2026年再次下降。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-126",
+      "source_id": "A26",
+      "locator": "L369",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Vaping is much more common among current and ex-smokers (Figure 2). Of the 10.3% of current vapers (an estimated 5.5 million adults), 60% (3.3 million) are ex-smokers, 32% (1.7 million) are current smokers and 8% (400,000) are never smokers. The proportion of vapers who also smoke tobacco fell from about two-thirds in 2013 (67%) to about one-third in 2021 (31%), then rose slightly between 2021 and 2025, before falling again in 2026. Conversely, the proportion of vapers who were ex-smokers rose until 2021. After 2021 there was a significant decrease in the proportion of current vapers who are ex-smokers, from 65% in 2021 to 53% in 2024, rising again to 60% in 2026.",
+      "statement": "ASH 称当前雾化使用者中已戒烟者的占比在2021年前呈上升趋势。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-127",
+      "source_id": "A26",
+      "locator": "L369",
+      "pinpoint": "1.2 Vaping by smoking status",
+      "quote": "Vaping is much more common among current and ex-smokers (Figure 2). Of the 10.3% of current vapers (an estimated 5.5 million adults), 60% (3.3 million) are ex-smokers, 32% (1.7 million) are current smokers and 8% (400,000) are never smokers. The proportion of vapers who also smoke tobacco fell from about two-thirds in 2013 (67%) to about one-third in 2021 (31%), then rose slightly between 2021 and 2025, before falling again in 2026. Conversely, the proportion of vapers who were ex-smokers rose until 2021. After 2021 there was a significant decrease in the proportion of current vapers who are ex-smokers, from 65% in 2021 to 53% in 2024, rising again to 60% in 2026.",
+      "statement": "ASH 报告当前雾化使用者中已戒烟者的占比从2021年到2024年显著下降。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-128",
+      "source_id": "A26",
+      "locator": "L372",
+      "pinpoint": "1.2 Vaping prevalence among smokers",
+      "quote": "Vaping among smokers increased rapidly between 2013 and 2014, remained relatively stable until 2021, then rose sharply following the introduction of modern disposable vapes to the market. This increase was largely fuelled by smokers who had previously tried vapes starting to use them again.",
+      "statement": "吸烟者中雾化使用率在2013至2014年快速上升，此后至2021年相对稳定。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-129",
+      "source_id": "A26",
+      "locator": "L372",
+      "pinpoint": "1.2 Vaping prevalence among smokers",
+      "quote": "Vaping among smokers increased rapidly between 2013 and 2014, remained relatively stable until 2021, then rose sharply following the introduction of modern disposable vapes to the market. This increase was largely fuelled by smokers who had previously tried vapes starting to use them again.",
+      "statement": "ASH 报告现代一次性雾化产品进入市场后，吸烟者中的雾化使用率急升；该时序本身不证明因果关系。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "一次性产品使用",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-130",
+      "source_id": "A26",
+      "locator": "L372",
+      "pinpoint": "1.2 Vaping prevalence among smokers",
+      "quote": "Vaping among smokers increased rapidly between 2013 and 2014, remained relatively stable until 2021, then rose sharply following the introduction of modern disposable vapes to the market. This increase was largely fuelled by smokers who had previously tried vapes starting to use them again.",
+      "statement": "ASH 将吸烟者中雾化使用增长主要归于曾尝试者重新开始使用。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-131",
+      "source_id": "A26",
+      "locator": "L374",
+      "pinpoint": "1.2 Vaping prevalence among smokers",
+      "quote": "As observed among all adults, the increase in vaping among smokers has recently stalled with no significant change in the levels of use since 2024. An estimated 1.7 million smokers currently vape, 2.4 million have tried vaping but no longer vape and 1.6 million have never vaped.",
+      "statement": "ASH 报告自2024年以来吸烟者中的雾化使用水平没有显著变化。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-132",
+      "source_id": "A26",
+      "locator": "L410",
+      "pinpoint": "1.2 Vaping behaviour in never smokers",
+      "quote": "The overall proportion of adults who are vaping, smoking or doing both has remained similar since 2015. (Figure 6).",
+      "statement": "自2015年以来，使用雾化产品、吸烟或两者兼有的成年人合计占比大致稳定。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-133",
+      "source_id": "A26",
+      "locator": "L414",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "Vaping has plateaued across all age groups. It is lowest in those aged 55 or over (6%) and highest in those aged 25-34 (15%).",
+      "statement": "ASH 报告各年龄组雾化使用均进入平台期。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-134",
+      "source_id": "A26",
+      "locator": "L417",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "In the ASH/ YouGov survey, vaping is most common in 25–34-year-olds (15%, Figure 7) and 35–44-year-olds (14%). This differs from insights from the Smoking Toolkit Study run by UCL which finds vaping to be most common among those under 25. The difference is likely linked to different sampling, questions and definitions in the two surveys. Common across both surveys is that vaping among younger adults has plateaued over the last couple of years.",
+      "statement": "ASH 称其与 Smoking Toolkit Study 均观察到年轻成年人的使用率近两年趋稳。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-135",
+      "source_id": "A26",
+      "locator": "L417",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "In the ASH/ YouGov survey, vaping is most common in 25–34-year-olds (15%, Figure 7) and 35–44-year-olds (14%). This differs from insights from the Smoking Toolkit Study run by UCL which finds vaping to be most common among those under 25. The difference is likely linked to different sampling, questions and definitions in the two surveys. Common across both surveys is that vaping among younger adults has plateaued over the last couple of years.",
+      "statement": "ASH 认为两项调查对使用率最高年龄组的结论不同，可能与抽样、问题及定义差异有关。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-136",
+      "source_id": "A26",
+      "locator": "L419",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "Ever having tried vapes is over three times the level of current use among 18–24-year-olds in the ASH survey (Figure 8).",
+      "statement": "ASH 调查中18–24岁人群曾尝试雾化产品的比例超过当前使用比例的三倍。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-137",
+      "source_id": "A26",
+      "locator": "L421",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "Vaping is more common among more disadvantaged groups reflecting that smoking is also concentrated in these populations. In the ASH/YouGov survey, 12% of those in social grades C2, D or E vape, compared with 9% of those in social grades A, B or C1.",
+      "statement": "ASH 将较不利社会群体中更高的雾化使用率与吸烟也集中在这些群体联系起来。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-138",
+      "source_id": "A26",
+      "locator": "L429",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "Daily vaping has increased significantly in recent years from 4.5% of the population in 2020 to 7.8% in 2026 (Figure 9). From 2020 to 2026 non-daily vaping has remained at a similar level meaning that the rise in vaping during this time has largely been in daily use.",
+      "statement": "ASH 报告2020至2026年每日雾化使用率显著上升。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-139",
+      "source_id": "A26",
+      "locator": "L429",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "Daily vaping has increased significantly in recent years from 4.5% of the population in 2020 to 7.8% in 2026 (Figure 9). From 2020 to 2026 non-daily vaping has remained at a similar level meaning that the rise in vaping during this time has largely been in daily use.",
+      "statement": "ASH 报告2020至2026年非每日雾化使用率大致不变。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-140",
+      "source_id": "A26",
+      "locator": "L429",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "Daily vaping has increased significantly in recent years from 4.5% of the population in 2020 to 7.8% in 2026 (Figure 9). From 2020 to 2026 non-daily vaping has remained at a similar level meaning that the rise in vaping during this time has largely been in daily use.",
+      "statement": "ASH 将2020至2026年的雾化使用增长主要归于每日使用的增长。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-141",
+      "source_id": "A26",
+      "locator": "L431",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "It seems likely that daily vaping is displacing at least some smoking.[7,8]",
+      "statement": "ASH 推测每日雾化使用可能替代了部分吸烟行为，片段未提供因果检验。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 2026年简报对调查及趋势的描述或解释，未核图表、显著性检验及外引研究。"
+    },
+    {
+      "fact_id": "A26-1-142",
+      "source_id": "A26",
+      "locator": "L405",
+      "pinpoint": "1.2 Vaping prevalence in ex-smokers",
+      "quote": "Our findings are consistent with the Smoking Toolkit Study (an ongoing series of monthly surveys of the adult population of England) which shows that vapes are the most popular quitting aid and that there is a clear association between changes in population rates of quitting smoking and prevalence of vaping.[2] For further discussion of the STS, see Appendix 1. If the association is causal, then the use of e-cigarettes in quit attempts is estimated to have helped in the region of 30,000 to 50,000 additional smokers to successfully quit each year in England since 2013.[3]",
+      "statement": "据 ASH 转述，英格兰成年人月度调查 Smoking Toolkit Study 显示，雾化产品是最受欢迎的戒烟辅助工具。",
+      "jurisdiction": "英格兰（England）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH 2026年简报二手概述；调查地域见L405，具体波次及原表未核。"
+    },
+    {
+      "fact_id": "A26-1-143",
+      "source_id": "A26",
+      "locator": "L405",
+      "pinpoint": "1.2 Vaping prevalence in ex-smokers",
+      "quote": "Our findings are consistent with the Smoking Toolkit Study (an ongoing series of monthly surveys of the adult population of England) which shows that vapes are the most popular quitting aid and that there is a clear association between changes in population rates of quitting smoking and prevalence of vaping.[2] For further discussion of the STS, see Appendix 1. If the association is causal, then the use of e-cigarettes in quit attempts is estimated to have helped in the region of 30,000 to 50,000 additional smokers to successfully quit each year in England since 2013.[3]",
+      "statement": "据 ASH 转述，Smoking Toolkit Study 发现人群戒烟率变化与雾化使用率有明显关联。",
+      "jurisdiction": "英格兰（England）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH 2026年简报二手概述；调查地域见L405，具体波次及原表未核。"
+    },
+    {
+      "fact_id": "A26-1-144",
+      "source_id": "A26",
+      "locator": "L417",
+      "pinpoint": "1.3 Vaping by age and SES",
+      "quote": "In the ASH/ YouGov survey, vaping is most common in 25–34-year-olds (15%, Figure 7) and 35–44-year-olds (14%). This differs from insights from the Smoking Toolkit Study run by UCL which finds vaping to be most common among those under 25. The difference is likely linked to different sampling, questions and definitions in the two surveys. Common across both surveys is that vaping among younger adults has plateaued over the last couple of years.",
+      "statement": "据 ASH 转述，UCL 的 Smoking Toolkit Study 发现25岁以下人群雾化使用最普遍。",
+      "jurisdiction": "英格兰（England）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH 2026年简报二手概述；调查地域见L405，具体波次及原表未核。"
+    },
+    {
+      "fact_id": "A26-1-145",
+      "source_id": "A26",
+      "locator": "L405",
+      "pinpoint": "1.2 Vaping prevalence in ex-smokers",
+      "quote": "Our findings are consistent with the Smoking Toolkit Study (an ongoing series of monthly surveys of the adult population of England) which shows that vapes are the most popular quitting aid and that there is a clear association between changes in population rates of quitting smoking and prevalence of vaping.[2] For further discussion of the STS, see Appendix 1. If the association is causal, then the use of e-cigarettes in quit attempts is estimated to have helped in the region of 30,000 to 50,000 additional smokers to successfully quit each year in England since 2013.[3]",
+      "statement": "仅在所述关联为因果关系的假设下，ASH 引述的估算为自2013年起英格兰每年约增加30,000至50,000名成功戒烟者。",
+      "jurisdiction": "英格兰（England）",
+      "product": "雾化产品（vapes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "文献[3]条件性估计，非观察计数；未见模型和原文。"
+    },
+    {
+      "fact_id": "A26-1-146",
+      "source_id": "A26",
+      "locator": "L406",
+      "pinpoint": "1.2 Vaping prevalence in ex-smokers",
+      "quote": "Our findings are also consistent with randomised controlled trials which provide good evidence that vapes that contain nicotine are an effective quitting aid. A Cochrane systematic review of the evidence concludes that there is high certainty evidence that vapes that contain nicotine increase long-term quit rates to a greater extent than Nicotine Replacement Therapy (NRT).[4] Furthermore, there is high certainty evidence that nicotine e-cigarettes, varenicline and cytisine are the stop-smoking aids most likely to help people quit smoking.[5] Varenicline and cytisine are only available on prescription and were used in less than 1% of quit attempts in 2022.[6]",
+      "statement": "据 ASH 转述，Cochrane 系统综述认为有高确定性证据表明含尼古丁雾化产品比尼古丁替代疗法（NRT）更能提高长期戒烟率。",
+      "jurisdiction": "原研究地区未载",
+      "product": "含尼古丁电子烟（nicotine e-cigarettes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH 对文献[4]或[5]的二手概述，未核试验范围。"
+    },
+    {
+      "fact_id": "A26-1-147",
+      "source_id": "A26",
+      "locator": "L406",
+      "pinpoint": "1.2 Vaping prevalence in ex-smokers",
+      "quote": "Our findings are also consistent with randomised controlled trials which provide good evidence that vapes that contain nicotine are an effective quitting aid. A Cochrane systematic review of the evidence concludes that there is high certainty evidence that vapes that contain nicotine increase long-term quit rates to a greater extent than Nicotine Replacement Therapy (NRT).[4] Furthermore, there is high certainty evidence that nicotine e-cigarettes, varenicline and cytisine are the stop-smoking aids most likely to help people quit smoking.[5] Varenicline and cytisine are only available on prescription and were used in less than 1% of quit attempts in 2022.[6]",
+      "statement": "ASH 引述高确定性证据，将含尼古丁电子烟、伐尼克兰（varenicline）和金雀花碱（cytisine）列为最可能帮助戒烟的辅助工具。",
+      "jurisdiction": "原研究地区未载",
+      "product": "含尼古丁电子烟（nicotine e-cigarettes）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH 对文献[4]或[5]的二手概述，未核试验范围。"
+    },
+    {
+      "fact_id": "A26-1-148",
+      "source_id": "A26",
+      "locator": "L432",
+      "pinpoint": "1.4 Duration and frequency",
+      "quote": "Smoking rates in the UK have been steadily decreasing for the past 50 years.[9] In the ASH survey in 2008, 24% of adults smoked, compared with 11% of adults in 2026 (Figure 10).",
+      "statement": "ASH 称英国（UK）吸烟率在过去50年持续下降。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草吸烟（对照指标）",
+      "family": "吸烟与雾化行为",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH 引述文献[9]，未核原文；不同于GB成人调查范围。"
+    }
+  ],
+  "origin_id": "ASH-Use-of-vapes-and-other-novel-tobacco-and-nicotine-products-among-adults-in-Great-Britain",
+  "version_status": "uncertain",
+  "version_basis": "L146-L156列明ASH、题名、统计简报类型及Jul 2026；L166、L404确认2026调查。给定快照仅至L433，底账无获取日期或修订记录，无法确认截至2026-12-22是否已替换。",
+  "dataset_id": "ASH-Smokefree-GB-Adult-Survey-2026",
+  "gap": "已读L1-L433；提取摘要、第1节至1.4所给部分及表1、表2。导航及目录不是政策证据；未抽取L406非雾化药物的处方和使用信息。同值重复叙述合并，摘要10%与表1的10.3%保留不同精度；2012年同比为横杠而非零。表2分项百分比之和与总计不一致，沿用原值。成人调查限GB，不外推北爱尔兰；dataset_id指主调查，不涵盖历史波次、青少年或外引研究。待补1.4余文、章节2–5、图表、附录1–5、参考文献、PDF及历史版本；未核权重、定义、分组样本、禁令后行为及产品来源，不据此判定法规或政策效果。"
+}

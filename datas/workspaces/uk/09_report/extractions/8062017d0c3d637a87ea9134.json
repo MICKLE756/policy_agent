@@ -1,0 +1,1829 @@
+{
+  "Facts": [
+    {
+      "fact_id": "CONSD-5-001",
+      "source_id": "CONSD",
+      "locator": "L917",
+      "pinpoint": "Restricting flavour descriptions（L917）",
+      "quote": "Restricting flavour descriptions can make products less appealing to children and young people, without deterring adults from using vapes to help stop smoking (Taylor and others, 2025c). This was a theme that emerged out of responses to the smoke-free generation consultation.",
+      "statement": "咨询文件引述 Taylor and others (2025c)，认为限制口味描述可能降低产品对儿童和青少年的吸引力，同时不妨碍成人使用电子烟戒烟。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品",
+      "family": "口味描述",
+      "topics": [
+        "flavour",
+        "feedback"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-002",
+      "source_id": "CONSD",
+      "locator": "L921",
+      "pinpoint": "Single lead flavour（L921）",
+      "quote": "We propose to restrict flavour descriptors on the packaging for vaping products, including refill containers sold separately from the device, and nicotine products to a single, recognised flavour name, like apple or strawberry. This would include restricting hyphenated or combined flavour names, such as blueberry-apple.",
+      "statement": "拟将雾化产品（含单独销售的补充液容器）及尼古丁产品包装上的口味描述限为一个可识别的口味名，如 apple 或 strawberry；带连字符或组合名如 blueberry-apple 也受限。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "口味描述",
+      "topics": [
+        "flavour",
+        "packaging"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "仅标一个可识别的主口味名",
+      "conditions": "标示口味时；包括与设备分开销售的补充液容器",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-003",
+      "source_id": "CONSD",
+      "locator": "L923",
+      "pinpoint": "Single lead flavour（L923）",
+      "quote": "This proposal aims to reduce vaping among children and young people, while still allowing flavours to be available to help adults stop smoking.",
+      "statement": "该提案旨在减少青少年使用电子烟，同时保留成人戒烟可选用的口味；提案针对名称，不是取消这些口味。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品",
+      "family": "口味描述",
+      "topics": [
+        "flavour"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-004",
+      "source_id": "CONSD",
+      "locator": "L929",
+      "pinpoint": "Concept, sensory, food and drink categories（L929）",
+      "quote": "We propose restricting concept and sensory words from being used to describe a flavour.",
+      "statement": "拟限制以概念类词语描述口味。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "口味描述",
+      "topics": [
+        "flavour",
+        "packaging"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "限制concept words",
+      "conditions": "若该提案获采纳，适用于所述产品包装",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-005",
+      "source_id": "CONSD",
+      "locator": "L929",
+      "pinpoint": "Concept, sensory, food and drink categories（L929）",
+      "quote": "We propose restricting concept and sensory words from being used to describe a flavour.",
+      "statement": "拟限制以感官类词语描述口味。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "口味描述",
+      "topics": [
+        "flavour",
+        "packaging"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "限制sensory words",
+      "conditions": "若该提案获采纳，适用于所述产品包装",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-006",
+      "source_id": "CONSD",
+      "locator": "L931-L935",
+      "pinpoint": "Concept, sensory, food and drink categories（L931）",
+      "quote": "A concept name refers to any flavour name that does not directly describe a recognisable food, drink or natural flavour. Instead, it conveys a mood, idea, brand or even a number or codename, rather than describing an actual flavour. This could include flavour names such as:\n\n‘Unicorn Dream’\n\n‘DC100’",
+      "statement": "本次咨询中，concept name不直接描述可识别的食品、饮料或天然口味，而传达情绪、想法、品牌、数字或代号；例为 ‘Unicorn Dream’、‘DC100’。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品",
+      "family": "口味描述",
+      "topics": [
+        "flavour",
+        "classification"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "concept name"
+    },
+    {
+      "fact_id": "CONSD-5-007",
+      "source_id": "CONSD",
+      "locator": "L937",
+      "pinpoint": "Concept, sensory, food and drink categories（L937）",
+      "quote": "For the purpose of this consultation, we define a flavour as any distinguishable taste or aroma, whether natural or from artificial sources, that can be recognised as resembling a food, drink or other consumable substance.",
+      "statement": "本次咨询中，flavour指可辨别且可被识别为类似食品、饮料或其他可消费物质的味道或香气，天然和人工来源均包括在内。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品",
+      "family": "口味描述",
+      "topics": [
+        "flavour",
+        "classification"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "flavour"
+    },
+    {
+      "fact_id": "CONSD-5-008",
+      "source_id": "CONSD",
+      "locator": "L939",
+      "pinpoint": "Concept, sensory, food and drink categories（L939）",
+      "quote": "A sensory name refers to a recognisable taste, smell or sensation experienced when using a vape or nicotine product, such as ‘Mint Blast’.",
+      "statement": "本次咨询中，sensory name指使用雾化或尼古丁产品时可识别的味道、气味或感觉，如 ‘Mint Blast’。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品",
+      "family": "口味描述",
+      "topics": [
+        "flavour",
+        "classification"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "sensory name"
+    },
+    {
+      "fact_id": "CONSD-5-009",
+      "source_id": "CONSD",
+      "locator": "L941-L943",
+      "pinpoint": "Concept, sensory, food and drink categories（L941）",
+      "quote": "We also propose restricting descriptor names of certain food and drink categories that appeal to children and young people. This includes:\n\nconfectionery and sweets (such as ‘Chocolate’, ‘Candy’ and ‘Bubblegum’)",
+      "statement": "拟限制以吸引儿童和青少年的糖果和甜食（如 Chocolate、Candy 和 Bubblegum）类别名称描述口味。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "口味描述",
+      "topics": [
+        "flavour",
+        "packaging"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "限制该类口味描述名",
+      "conditions": "若该提案获采纳，适用于所述产品包装",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-010",
+      "source_id": "CONSD",
+      "locator": "L941-L945",
+      "pinpoint": "Concept, sensory, food and drink categories（L941）",
+      "quote": "We also propose restricting descriptor names of certain food and drink categories that appeal to children and young people. This includes:\n\nconfectionery and sweets (such as ‘Chocolate’, ‘Candy’ and ‘Bubblegum’)\n\ndesserts and cakes (such as ‘Brownie’ and ‘Cheesecake’)",
+      "statement": "拟限制以吸引儿童和青少年的甜点和蛋糕（如 Brownie 和 Cheesecake）类别名称描述口味。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "口味描述",
+      "topics": [
+        "flavour",
+        "packaging"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "限制该类口味描述名",
+      "conditions": "若该提案获采纳，适用于所述产品包装",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-011",
+      "source_id": "CONSD",
+      "locator": "L941-L947",
+      "pinpoint": "Concept, sensory, food and drink categories（L941）",
+      "quote": "We also propose restricting descriptor names of certain food and drink categories that appeal to children and young people. This includes:\n\nconfectionery and sweets (such as ‘Chocolate’, ‘Candy’ and ‘Bubblegum’)\n\ndesserts and cakes (such as ‘Brownie’ and ‘Cheesecake’)\n\nalcohol and other drinks (such as ‘Cola’)",
+      "statement": "拟限制以吸引儿童和青少年的酒类和其他饮料（如 Cola）类别名称描述口味。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "口味描述",
+      "topics": [
+        "flavour",
+        "packaging"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "限制该类口味描述名",
+      "conditions": "若该提案获采纳，适用于所述产品包装",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-012",
+      "source_id": "CONSD",
+      "locator": "L959-L965",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L959）",
+      "quote": "There is currently a lack of consistency of consumer information provided on vaping and nicotine product packaging, especially on the front of packs. This affects:\n\nnicotine strength\n\nage-of-sale symbols\n\nwaste disposal guidance",
+      "statement": "咨询文件指出，雾化与尼古丁产品包装所示尼古丁强度、销售年龄符号及废弃处置指引不一致，包装正面尤为如此。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "age",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-013",
+      "source_id": "CONSD",
+      "locator": "L967-L969",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L967）",
+      "quote": "We propose that all vaping and nicotine products, including vape components and refill containers sold separately from the device, should have:\n\na full list of ingredients, including flavour agents",
+      "statement": "拟要求所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器的包装列出全部成分，包括调味剂。",
+      "jurisdiction": "UK",
+      "product": "所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "列出全部成分，包括调味剂",
+      "conditions": "若采纳，适用于所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-014",
+      "source_id": "CONSD",
+      "locator": "L967-L971",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L967）",
+      "quote": "We propose that all vaping and nicotine products, including vape components and refill containers sold separately from the device, should have:\n\na full list of ingredients, including flavour agents\n\nexpiration details",
+      "statement": "拟要求所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器的包装标示有效期限信息。",
+      "jurisdiction": "UK",
+      "product": "所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "标示有效期限信息",
+      "conditions": "若采纳，适用于所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-015",
+      "source_id": "CONSD",
+      "locator": "L967-L973",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L967）",
+      "quote": "We propose that all vaping and nicotine products, including vape components and refill containers sold separately from the device, should have:\n\na full list of ingredients, including flavour agents\n\nexpiration details\n\nan age restriction symbol, for example a crossed-out 18 symbol",
+      "statement": "拟要求所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器的包装标示年龄限制符号，例如打叉的 18 符号。",
+      "jurisdiction": "UK",
+      "product": "所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "age"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "标示年龄限制符号，例如打叉的 18 符号",
+      "conditions": "若采纳，适用于所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-016",
+      "source_id": "CONSD",
+      "locator": "L967-L975",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L967）",
+      "quote": "We propose that all vaping and nicotine products, including vape components and refill containers sold separately from the device, should have:\n\na full list of ingredients, including flavour agents\n\nexpiration details\n\nan age restriction symbol, for example a crossed-out 18 symbol\n\na standardised display of nicotine strength, for example in milligrams, millilitres or as a percentage",
+      "statement": "拟要求所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器的包装以标准化方式显示尼古丁强度；毫克、毫升或百分比是文中举例。",
+      "jurisdiction": "UK",
+      "product": "所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "以标准化方式显示尼古丁强度；毫克、毫升或百分比是文中举例",
+      "conditions": "若采纳，适用于所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-017",
+      "source_id": "CONSD",
+      "locator": "L967-L977",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L967）",
+      "quote": "We propose that all vaping and nicotine products, including vape components and refill containers sold separately from the device, should have:\n\na full list of ingredients, including flavour agents\n\nexpiration details\n\nan age restriction symbol, for example a crossed-out 18 symbol\n\na standardised display of nicotine strength, for example in milligrams, millilitres or as a percentage\n\nnicotine delivery per puff or pouch, where relevant",
+      "statement": "拟要求所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器的包装在适用时标明每口吸入或每袋的尼古丁递送量。",
+      "jurisdiction": "UK",
+      "product": "所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "在适用时标明每口吸入或每袋的尼古丁递送量",
+      "conditions": "若采纳，适用于所有雾化产品及尼古丁产品，包括与设备分开销售的雾化部件和补充液容器；仅在递送量指标适用时",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-018",
+      "source_id": "CONSD",
+      "locator": "L979",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L979）",
+      "quote": "We are aware that packaging will already need to carry certain markings to comply with other relevant legislation. For example, information about waste display of electrical and electronic equipment, or Unique Formulation Identifier numbers (an EU requirement that applies to Northern Ireland but not Great Britain).",
+      "statement": "咨询文件称，其他相关法规已要求适用包装带有特定标记，以电气电子设备废弃处理信息为例。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-019",
+      "source_id": "CONSD",
+      "locator": "L979",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L979）",
+      "quote": "We are aware that packaging will already need to carry certain markings to comply with other relevant legislation. For example, information about waste display of electrical and electronic equipment, or Unique Formulation Identifier numbers (an EU requirement that applies to Northern Ireland but not Great Britain).",
+      "statement": "咨询正文称，Unique Formulation Identifier 编号是适用于北爱尔兰但不适用于大不列颠的欧盟要求；未详列适用产品。",
+      "jurisdiction": "北爱尔兰（Northern Ireland）；不适用于大不列颠（Great Britain）",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-020",
+      "source_id": "CONSD",
+      "locator": "L981",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L981）",
+      "quote": "We also propose that relevant products should have a nicotine warning label on the front and back of the packaging. For example, this warning could say: “This product contains nicotine which is a highly addictive substance”. Packaging should also have clear instructions on appropriate waste disposal.",
+      "statement": "拟要求相关产品包装正反面均有尼古丁警示；原文警示语仅为示例。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装信息",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "在正面和背面加尼古丁警示",
+      "conditions": "仅限相关产品；未具体列明",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-021",
+      "source_id": "CONSD",
+      "locator": "L981",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L981）",
+      "quote": "We also propose that relevant products should have a nicotine warning label on the front and back of the packaging. For example, this warning could say: “This product contains nicotine which is a highly addictive substance”. Packaging should also have clear instructions on appropriate waste disposal.",
+      "statement": "拟要求包装清楚说明如何适当处置废弃产品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "说明适当废弃处置方式",
+      "conditions": "若该提案获采纳，适用于所述产品包装",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-022",
+      "source_id": "CONSD",
+      "locator": "L983",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L983）",
+      "quote": "Where applicable, we propose that certain products have an instruction leaflet to inform users of any appropriate warnings and the adverse effects of nicotine.",
+      "statement": "拟对适用的特定产品附说明书，告知使用者适当警告及尼古丁的不良影响。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装信息",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "附含警告与不良影响的说明书",
+      "conditions": "仅在适用时，具体产品未列",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-023",
+      "source_id": "CONSD",
+      "locator": "L985-L987",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L985）",
+      "quote": "These proposals would:\n\nreduce confusion for consumers",
+      "statement": "咨询文件将“减少消费者困惑”列为预期作用，而非已观测结果。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装信息",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-024",
+      "source_id": "CONSD",
+      "locator": "L985-L989",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L985）",
+      "quote": "These proposals would:\n\nreduce confusion for consumers\n\nsupport enforcement of age-of-sale policies",
+      "statement": "咨询文件将“支持执行销售年龄政策”列为预期作用，而非已观测结果。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-025",
+      "source_id": "CONSD",
+      "locator": "L985-L991",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L985）",
+      "quote": "These proposals would:\n\nreduce confusion for consumers\n\nsupport enforcement of age-of-sale policies\n\nhelp ensure products are used correctly and disposed of safely",
+      "statement": "咨询文件将“帮助消费者正确使用、安全处置产品”列为预期作用，而非已观测结果。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-026",
+      "source_id": "CONSD",
+      "locator": "L993",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L993）",
+      "quote": "A consistent way of communicating nicotine strength would help consumers make informed decisions when buying products, particularly adult smokers trying to quit.",
+      "statement": "咨询文件将“以一致的强度标示帮助购买者、特别是试图戒烟的成年吸烟者作出知情选择”列为预期作用，而非已观测结果。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-027",
+      "source_id": "CONSD",
+      "locator": "L995",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L995）",
+      "quote": "Clear waste disposal information would help users dispose of vapes correctly and reduce pollution.",
+      "statement": "咨询文件将“以清晰的废弃指引促进正确处置并减少污染”列为预期作用，而非已观测结果。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-028",
+      "source_id": "CONSD",
+      "locator": "L997-L999",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L997）",
+      "quote": "These proposals build on some of the requirements already in place for certain vapes under TRPR . This includes:\n\na recommendation on the package to keep the product out of reach of children",
+      "statement": "咨询文件将“在包装上建议将产品放在儿童接触不到的地方”列作 TRPR 对某些电子烟已实施的要求。",
+      "jurisdiction": "UK",
+      "product": "TRPR 所涉部分电子烟",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "age"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅据咨询正文转述，未核 TRPR 条款和版本。"
+    },
+    {
+      "fact_id": "CONSD-5-029",
+      "source_id": "CONSD",
+      "locator": "L997-L1001",
+      "pinpoint": "Product information on and inside vaping and nicotine products packaging（L997）",
+      "quote": "These proposals build on some of the requirements already in place for certain vapes under TRPR . This includes:\n\na recommendation on the package to keep the product out of reach of children\n\na ban on any element or feature that suggests a financial benefit, such as vouchers or discounts on the packet",
+      "statement": "咨询文件将“禁止包装带有暗示经济利益的元素或特征，如优惠券或折扣”列作 TRPR 对某些电子烟已实施的要求。",
+      "jurisdiction": "UK",
+      "product": "TRPR 所涉部分电子烟",
+      "family": "包装信息",
+      "topics": [
+        "packaging",
+        "advertising"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅据咨询正文转述，未核 TRPR 条款和版本。"
+    },
+    {
+      "fact_id": "CONSD-5-030",
+      "source_id": "CONSD",
+      "locator": "L1007",
+      "pinpoint": "Time allowed to implement new packaging requirements（L1007）",
+      "quote": "If and when new requirements are introduced, manufacturers will need time to update their packaging to comply with the new rules. Retailers may also need time to sell old stock that does not comply with the new law.",
+      "statement": "文件指出，若引入新包装要求，制造商需时间调整，零售商也可能需要时间售出不符合新要求的旧库存。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装过渡",
+      "topics": [
+        "outlook",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-031",
+      "source_id": "CONSD",
+      "locator": "L1009",
+      "pinpoint": "Time allowed to implement new packaging requirements（L1009）",
+      "quote": "There should be a long enough notice period before new requirements come into force. This period would start from when the details of the new requirements are made clear. We have not yet decided what is the best way to share those details, but for example it could be in a government response to this consultation or when regulations are presented to the relevant national Parliament.",
+      "statement": "拟从新包装要求细节明确时起算通知期；公布方式未定，政府答复咨询或向有关议会提交规例均仅是可能方式。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装过渡",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-032",
+      "source_id": "CONSD",
+      "locator": "L1011",
+      "pinpoint": "Time allowed to implement new packaging requirements（L1011）",
+      "quote": "We propose a minimum notice period of 12 months would be enough. This would mean all products in scope of our vaping and nicotine product packaging proposals would need to comply with any new regulatory requirements by the end of a 12 month implementation period. However, a longer or shorter notice period may be needed, and we welcome views on this.",
+      "statement": "提议在新包装要求实施前至少提前12个月通知，允许对较长或较短期限提出意见，并非已确定的过渡期。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装过渡",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "制定新要求的机关",
+      "action": "拟给予至少12个月预告期",
+      "conditions": "若引入新要求，从细节明确时起算",
+      "exceptions": "较长或较短期限仍在咨询",
+      "legal_status": "征求意见中的提案，非生效要求",
+      "value": 12,
+      "unit": "月"
+    },
+    {
+      "fact_id": "CONSD-5-033",
+      "source_id": "CONSD",
+      "locator": "L1011",
+      "pinpoint": "Time allowed to implement new packaging requirements（L1011）",
+      "quote": "We propose a minimum notice period of 12 months would be enough. This would mean all products in scope of our vaping and nicotine product packaging proposals would need to comply with any new regulatory requirements by the end of a 12 month implementation period. However, a longer or shorter notice period may be needed, and we welcome views on this.",
+      "statement": "按所提12个月实施期，期满时适用范围内的所有产品均须符合新包装要求。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品包装",
+      "family": "包装过渡",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用产品责任方（具体分工未载）",
+      "action": "在拟议实施期届满前达标",
+      "conditions": "以引入新要求并采用所提12个月实施期为前提",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-034",
+      "source_id": "CONSD",
+      "locator": "L1017-L1023",
+      "pinpoint": "Vape device appearance（L1017）",
+      "quote": "Vapes can feature a range of branding, imagery, colours, finishes and artwork that may appeal to children and young people, such as:\n\ncartoon characters\n\nvivid multicoloured patterns\n\nlarge eye-catching logos",
+      "statement": "文件列举设备上的卡通形象、鲜艳多彩图案及醒目标志，认为这些外观可能吸引儿童和青少年。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "advertising",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-035",
+      "source_id": "CONSD",
+      "locator": "L1025",
+      "pinpoint": "Vape device appearance（L1025）",
+      "quote": "They can also come in novel shapes that imitate products, such as game devices.",
+      "statement": "文件指出，雾化设备可能采用仿其他产品的造型，例如游戏设备。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-036",
+      "source_id": "CONSD",
+      "locator": "L1029",
+      "pinpoint": "Current regulations（L1029）",
+      "quote": "Many of these features were particularly common in single-use vapes, which were banned for sale and supply across the UK on 1 June 2025. However, new products have since come to market that are very similar in appearance to single-use vapes.",
+      "statement": "咨询文件记载，全英国自2025年6月1日起禁止销售及供应一次性电子烟。",
+      "jurisdiction": "UK",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "设备外观",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-06-01",
+      "event_type": "销售及供应禁令生效",
+      "legal_status": "咨询正文记为已实施；未核各辖区文书及例外"
+    },
+    {
+      "fact_id": "CONSD-5-037",
+      "source_id": "CONSD",
+      "locator": "L1029",
+      "pinpoint": "Current regulations（L1029）",
+      "quote": "Many of these features were particularly common in single-use vapes, which were banned for sale and supply across the UK on 1 June 2025. However, new products have since come to market that are very similar in appearance to single-use vapes.",
+      "statement": "文件称，上述外观特征在一次性电子烟中尤为常见；禁售后市场出现了外观与一次性产品非常相似的新品。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-038",
+      "source_id": "CONSD",
+      "locator": "L1031",
+      "pinpoint": "Current regulations（L1031）",
+      "quote": "Research shows that bright colours for disposable vape devices were designed to appeal to young audiences in the UK (Smith and others, 2023a). It also shows that brand imagery directly on vaping devices helps target products at specific subgroups (Gomes and others, 2024).",
+      "statement": "文件引述 Smith and others (2023a)，称一次性设备的鲜艳颜色旨在吸引英国年轻受众。",
+      "jurisdiction": "UK",
+      "product": "一次性电子烟",
+      "family": "设备外观",
+      "topics": [
+        "single-use",
+        "advertising"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-039",
+      "source_id": "CONSD",
+      "locator": "L1031",
+      "pinpoint": "Current regulations（L1031）",
+      "quote": "Research shows that bright colours for disposable vape devices were designed to appeal to young audiences in the UK (Smith and others, 2023a). It also shows that brand imagery directly on vaping devices helps target products at specific subgroups (Gomes and others, 2024).",
+      "statement": "文件引述 Gomes and others (2024)，称设备本体上的品牌图像有助于针对特定人群推广产品。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-040",
+      "source_id": "CONSD",
+      "locator": "L1035",
+      "pinpoint": "Previous consultation findings（L1035）",
+      "quote": "Respondents to the call for evidence on youth vaping provided a broad range of reasons why vapes appeal to children, including their packaging and product appearance. Nearly half (48%) said that this included colours. Respondents also highlighted that some vapes are shaped like products such as soft drink cans and toys.",
+      "statement": "青少年雾化问题证据征集中，受访者将包装和产品外观列为吸引儿童的原因，并提及仿软饮罐或玩具的外形。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "feedback",
+        "packaging"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-041",
+      "source_id": "CONSD",
+      "locator": "L1035",
+      "pinpoint": "Previous consultation findings（L1035）",
+      "quote": "Respondents to the call for evidence on youth vaping provided a broad range of reasons why vapes appeal to children, including their packaging and product appearance. Nearly half (48%) said that this included colours. Respondents also highlighted that some vapes are shaped like products such as soft drink cans and toys.",
+      "statement": "在青少年雾化问题证据征集中，48%的受访者将颜色列为电子烟吸引儿童的原因之一。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "feedback",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "call for evidence on youth vaping 的受访者",
+      "denominator": "该征集受访者；人数未载",
+      "value": 48,
+      "unit": "%",
+      "method": "咨询正文转述受访者意见；样本数、抽样方式、加权及缺失处理未载，不代表全体居民或实际政策效果。"
+    },
+    {
+      "fact_id": "CONSD-5-042",
+      "source_id": "CONSD",
+      "locator": "L1037",
+      "pinpoint": "Previous consultation findings（L1037）",
+      "quote": "As vapes are often on show when in use, a lack of action on their colourful appearance would undermine wider efforts to discourage children and young people from using vapes, such as introducing any restrictions on packaging.",
+      "statement": "文件认为，设备在使用中常可见，不处理其彩色外观会削弱包装限制等劝阻青少年使用的措施。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-043",
+      "source_id": "CONSD",
+      "locator": "L1039",
+      "pinpoint": "Previous consultation findings（L1039）",
+      "quote": "The UK-wide creating a smoke-free generation and tackling youth vaping consultation found that there was strong support for regulating the product appearance of vapes. Nearly two-thirds (64.3%) of respondents thought banning colouring on vapes, among other changes, would be effective in reducing youth vaping.",
+      "statement": "在全英国无烟世代与青少年雾化咨询中，64.3%的受访者认为禁止电子烟着色等改变能有效减少青少年雾化；不是单项禁色措施的实测效果。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "feedback",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "creating a smoke-free generation and tackling youth vaping 咨询受访者",
+      "denominator": "该咨询受访者；人数未载",
+      "value": 64.3,
+      "unit": "%",
+      "method": "咨询正文转述受访者意见；样本数、抽样方式、加权及缺失处理未载，不代表全体居民或实际政策效果。"
+    },
+    {
+      "fact_id": "CONSD-5-044",
+      "source_id": "CONSD",
+      "locator": "L1041-L1047",
+      "pinpoint": "Previous consultation findings（L1041）",
+      "quote": "In October 2025, we published a UK-wide call for evidence to support legislation. This considered elements of vape appearance, including:\n\nsize\n\nshape\n\nthe presence of digital screens",
+      "statement": "2025年10月发布英国全境证据征集以支持立法，设备外观议题包括大小、形状和有无数字屏幕。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "feedback",
+        "technical"
+      ],
+      "chapters": [
+        "timeline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-10",
+      "event_type": "发布证据征集",
+      "legal_status": "已发布证据征集，非规例生效"
+    },
+    {
+      "fact_id": "CONSD-5-045",
+      "source_id": "CONSD",
+      "locator": "L1049",
+      "pinpoint": "Previous consultation findings（L1049）",
+      "quote": "Some evidence received as part of that call for evidence has fed into these proposals. In particular, a large number of responses to questions on the role of digital screens highlighted that screens could appeal to young people and should only be used to display safety and device status information.",
+      "statement": "文件称该次征集的部分证据用于形成提案；许多有关数字屏幕的答复认为屏幕可能吸引年轻人，应仅显示安全及设备状态信息。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "feedback",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-046",
+      "source_id": "CONSD",
+      "locator": "L1055-L1057",
+      "pinpoint": "Restricting the colour and finish of vapes（L1055）",
+      "quote": "We propose restricting the colour of vaping devices, including all visible parts, to:\n\nwhite, black or grey, with only one of those colours per device",
+      "statement": "提案对设备所有可见部件的要求为：白、黑或灰三选一，每台设备仅用其中一种颜色。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "设备设计及产品责任方（原文未细分）",
+      "action": "白、黑或灰三选一，每台设备仅用其中一种颜色",
+      "conditions": "适用于设备全部可见部件，若提案获采纳",
+      "exceptions": "液仓拟允许部分透明，以便查看液位（L1069）",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-047",
+      "source_id": "CONSD",
+      "locator": "L1055-L1059",
+      "pinpoint": "Restricting the colour and finish of vapes（L1055）",
+      "quote": "We propose restricting the colour of vaping devices, including all visible parts, to:\n\nwhite, black or grey, with only one of those colours per device\n\na matt finish",
+      "statement": "提案对设备所有可见部件的要求为：采用哑光表面。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "设备设计及产品责任方（原文未细分）",
+      "action": "采用哑光表面",
+      "conditions": "适用于设备全部可见部件，若提案获采纳",
+      "exceptions": "液仓拟允许部分透明，以便查看液位（L1069）",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-048",
+      "source_id": "CONSD",
+      "locator": "L1055-L1061",
+      "pinpoint": "Restricting the colour and finish of vapes（L1055）",
+      "quote": "We propose restricting the colour of vaping devices, including all visible parts, to:\n\nwhite, black or grey, with only one of those colours per device\n\na matt finish\n\nno variation in shades or opacity",
+      "statement": "提案对设备所有可见部件的要求为：不得改变色调深浅或不透明度。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "设备设计及产品责任方（原文未细分）",
+      "action": "不得改变色调深浅或不透明度",
+      "conditions": "适用于设备全部可见部件，若提案获采纳",
+      "exceptions": "液仓拟允许部分透明，以便查看液位（L1069）",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-049",
+      "source_id": "CONSD",
+      "locator": "L1063",
+      "pinpoint": "Restricting the colour and finish of vapes（L1063）",
+      "quote": "We recognise this differs from our proposal to restrict vaping product packaging to white only. However, we want to give users some limited choice over the colour of the product they use. This would help strike a balance between preventing colours that appeal to children while ensuring some choice for adult smokers looking to quit.",
+      "statement": "雾化产品包装拟限用白色，不同于设备本体可在三种颜色中选一的提案。",
+      "jurisdiction": "UK",
+      "product": "雾化产品包装",
+      "family": "设备外观",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关产品包装责任方（原文未细分）",
+      "action": "包装仅用白色",
+      "conditions": "若该提案获采纳，适用于所述产品包装",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-050",
+      "source_id": "CONSD",
+      "locator": "L1065",
+      "pinpoint": "Restricting the colour and finish of vapes（L1065）",
+      "quote": "We encourage respondents to consider whether it would be helpful to fully align the colour of vapes with their packaging.",
+      "statement": "咨询征询是否应让设备颜色与包装颜色完全一致，并未作出该决定。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "feedback",
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-051",
+      "source_id": "CONSD",
+      "locator": "L1067",
+      "pinpoint": "Restricting the colour and finish of vapes（L1067）",
+      "quote": "Restricting the colour of vapes to a white, black or grey colour with an opaque matt finish and no variance in shade would also help differentiate them from heated tobacco devices, where we are proposing Pantone 448C (drab dark brown). This is because a more dissuasive colour for a device used to consume tobacco should help reinforce that tobacco products are more harmful than vapes.",
+      "statement": "文件以加热烟草设备作比较：对此类设备提议采用 Pantone 448C（暗深棕色）。",
+      "jurisdiction": "UK",
+      "product": "加热烟草设备（heated tobacco devices）",
+      "family": "设备外观",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "设备设计及产品责任方（原文未细分）",
+      "action": "采用 Pantone 448C",
+      "conditions": "若采纳，适用于加热烟草设备",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-052",
+      "source_id": "CONSD",
+      "locator": "L1069",
+      "pinpoint": "Restricting the colour and finish of vapes（L1069）",
+      "quote": "Many of the considerations that apply to the colour of the device itself also apply to cosmetic lights, which can emit bright colours. To avoid these restrictions being undermined, we propose banning lights that are only intended to increase the appeal of a product. This would not apply to functional lights, such as those that indicate charge level. The tank would be allowed to be partially transparent so users can see the liquid level.",
+      "statement": "拟禁止仅为增加产品吸引力而设的灯光；显示电量等功能性灯光不在禁限范围。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "设备设计及产品责任方（原文未细分）",
+      "action": "禁用纯装饰灯光",
+      "conditions": "若采纳，适用于雾化设备",
+      "exceptions": "功能性灯光，例如电量指示灯",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-053",
+      "source_id": "CONSD",
+      "locator": "L1069",
+      "pinpoint": "Restricting the colour and finish of vapes（L1069）",
+      "quote": "Many of the considerations that apply to the colour of the device itself also apply to cosmetic lights, which can emit bright colours. To avoid these restrictions being undermined, we propose banning lights that are only intended to increase the appeal of a product. This would not apply to functional lights, such as those that indicate charge level. The tank would be allowed to be partially transparent so users can see the liquid level.",
+      "statement": "提案允许液仓部分透明，以便用户查看液位。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "设备设计及产品责任方（原文未细分）",
+      "action": "允许液仓部分透明",
+      "conditions": "限于便于观察液位的液仓",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-054",
+      "source_id": "CONSD",
+      "locator": "L1075",
+      "pinpoint": "Restricting branding, imagery and artwork on vapes（L1075）",
+      "quote": "We propose that vapes are banned from having images or artwork, except for where these may be a legal requirement, such as warnings.",
+      "statement": "拟禁止设备上的图像或美术图案；法律可能要求的内容（如警示）除外。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical",
+        "advertising"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "设备设计及产品责任方（原文未细分）",
+      "action": "禁用图像或美术图案",
+      "conditions": "若采纳，适用于雾化设备",
+      "exceptions": "法律要求的内容，如警示",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-055",
+      "source_id": "CONSD",
+      "locator": "L1077",
+      "pinpoint": "Restricting branding, imagery and artwork on vapes（L1077）",
+      "quote": "We also propose that branding should be limited to a single brand name, which would be subject to a set font, size and colour on the device. This aligns with the restrictions we are proposing for heated tobacco devices. It applies lessons from previous tobacco plain packaging laws and aims to reduce the appeal of vapes to children and young people.",
+      "statement": "设备品牌标识拟限为一个品牌名称，并规定该名称的字体、尺寸和颜色。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical",
+        "advertising"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "设备设计及产品责任方（原文未细分）",
+      "action": "仅用一个品牌名称并按规定样式显示",
+      "conditions": "若采纳，适用于雾化设备",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-056",
+      "source_id": "CONSD",
+      "locator": "L1083",
+      "pinpoint": "Restricting digital screens on vapes（L1083）",
+      "quote": "Digital screens may also play a part in making vapes more attractive to children and young people by displaying enticing and vibrant images, artworks and videos. Some screens also allow for further digital capabilities, such as playing games.",
+      "statement": "文件指出，部分屏幕可玩游戏，屏幕显示鲜艳图像、图案或视频可能增加对青少年的吸引力。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-057",
+      "source_id": "CONSD",
+      "locator": "L1085",
+      "pinpoint": "Restricting digital screens on vapes（L1085）",
+      "quote": "However, screens can also provide users with important information, such as battery life and nicotine content.",
+      "statement": "文件指出，屏幕也可提供电池续航、尼古丁含量等信息。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-058",
+      "source_id": "CONSD",
+      "locator": "L1087",
+      "pinpoint": "Restricting digital screens on vapes（L1087）",
+      "quote": "You will be asked whether you agree or disagree with proposals to ban digital screens on vapes, except where they display safety and status information.",
+      "statement": "提案拟禁止设备使用数字屏幕，但显示安全和状态信息的情形除外。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "设备设计及产品责任方（原文未细分）",
+      "action": "禁用数字屏幕",
+      "conditions": "若采纳，适用于雾化设备",
+      "exceptions": "显示安全及状态信息时例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-059",
+      "source_id": "CONSD",
+      "locator": "L1091-L1097",
+      "pinpoint": "Stopping vapes imitating other products（L1091）",
+      "quote": "We propose to limit the potential appeal of vapes. We want them to stop looking like other products. Currently vapes can and do copy the design of other products, such as:\n\nhighlighter pens\n\nrefillable water bottles\n\ngame devices",
+      "statement": "咨询正文列举已出现的仿形设备，包括仿荧光笔、可重复灌装的水瓶和游戏设备。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical",
+        "market"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-060",
+      "source_id": "CONSD",
+      "locator": "L1099",
+      "pinpoint": "Stopping vapes imitating other products（L1099）",
+      "quote": "These product designs may purposely be appealing to children and young people. Vapes that look like highlighter pens and water bottles make detecting them difficult in settings like schools. This allows children and young people to vape more easily.",
+      "statement": "文件指出，仿荧光笔或水瓶的设备在学校等场所较难被识别。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-061",
+      "source_id": "CONSD",
+      "locator": "L1101",
+      "pinpoint": "Stopping vapes imitating other products（L1101）",
+      "quote": "We propose to start from the principle that a vape should not be allowed to imitate another product. We are seeking your views on whether there should be any exemptions.",
+      "statement": "拟以设备不得模仿其他产品为原则，并征求是否应设例外的意见。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备外观",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "设备设计及产品责任方（原文未细分）",
+      "action": "不得模仿其他产品",
+      "conditions": "若采纳，适用于雾化设备",
+      "exceptions": "是否设置豁免尚在征求意见",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-062",
+      "source_id": "CONSD",
+      "locator": "L1103",
+      "pinpoint": "Stopping vapes imitating other products（L1103）",
+      "quote": "This approach aligns with the restrictions we are proposing for heated tobacco devices and should reduce the appeal of vapes to children and young people.",
+      "statement": "文件称仿形设备提案与加热烟草设备的拟议限制一致，减少对青少年的吸引力是预期效果。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）及加热烟草设备",
+      "family": "设备外观",
+      "topics": [
+        "technical",
+        "outlook"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-063",
+      "source_id": "CONSD",
+      "locator": "L1109",
+      "pinpoint": "Time allowed to implement new device requirements（L1109）",
+      "quote": "If new requirements are introduced, manufacturers will need time to redesign their devices to be compliant. Retailers may also need time to sell old stock that does not comply with the new law.",
+      "statement": "文件指出，若引入新设备要求，制造商需时间调整，零售商也可能需要时间售出不符合新要求的旧库存。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备过渡",
+      "topics": [
+        "outlook",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-064",
+      "source_id": "CONSD",
+      "locator": "L1111",
+      "pinpoint": "Time allowed to implement new device requirements（L1111）",
+      "quote": "There should be a long enough notice period before new requirements come into force. This period would start from when the details of the new requirements are made clear. We have not yet decided what is the best way to share those details, but for example it could be in a government response to this consultation or when regulations are presented to the relevant national Parliament.",
+      "statement": "拟从新设备要求细节明确时起算通知期；公布方式未定，政府答复咨询或向有关议会提交规例均仅是可能方式。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备过渡",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-065",
+      "source_id": "CONSD",
+      "locator": "L1113",
+      "pinpoint": "Time allowed to implement new device requirements（L1113）",
+      "quote": "We propose that a minimum notice period of 12 months would be enough. This would mean all vapes would need to comply with any new regulatory requirements by the end of a 12 month implementation period. However, a longer or shorter notice period may be needed, and we welcome views on this.",
+      "statement": "提议在新设备要求实施前至少提前12个月通知，允许对较长或较短期限提出意见，并非已确定的过渡期。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备过渡",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "制定新要求的机关",
+      "action": "拟给予至少12个月预告期",
+      "conditions": "若引入新要求，从细节明确时起算",
+      "exceptions": "较长或较短期限仍在咨询",
+      "legal_status": "征求意见中的提案，非生效要求",
+      "value": 12,
+      "unit": "月"
+    },
+    {
+      "fact_id": "CONSD-5-066",
+      "source_id": "CONSD",
+      "locator": "L1113",
+      "pinpoint": "Time allowed to implement new device requirements（L1113）",
+      "quote": "We propose that a minimum notice period of 12 months would be enough. This would mean all vapes would need to comply with any new regulatory requirements by the end of a 12 month implementation period. However, a longer or shorter notice period may be needed, and we welcome views on this.",
+      "statement": "按所提12个月实施期，期满时适用范围内的所有产品均须符合新设备要求。",
+      "jurisdiction": "UK",
+      "product": "雾化设备（vapes）",
+      "family": "设备过渡",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用产品责任方（具体分工未载）",
+      "action": "在拟议实施期届满前达标",
+      "conditions": "以引入新要求并采用所提12个月实施期为前提",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "征求意见中的提案，非生效要求"
+    },
+    {
+      "fact_id": "CONSD-5-067",
+      "source_id": "CONSD",
+      "locator": "L1121",
+      "pinpoint": "Evidence for restricting retail displays（L1121）",
+      "quote": "Retail displays are a way to reinforce acceptability, promote accessibility and encourage the purchase of products (Stahlberg and others, 2010). Research suggests that displays of tobacco, vaping and nicotine products can be particularly appealing to young people (Ford and others, 2024).",
+      "statement": "咨询引述 Stahlberg and others (2010)，称零售陈列可强化对产品的接受度、促进可及性并鼓励购买。",
+      "jurisdiction": "UK",
+      "product": "零售陈列产品",
+      "family": "零售陈列",
+      "topics": [
+        "retail",
+        "advertising"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-068",
+      "source_id": "CONSD",
+      "locator": "L1121",
+      "pinpoint": "Evidence for restricting retail displays（L1121）",
+      "quote": "Retail displays are a way to reinforce acceptability, promote accessibility and encourage the purchase of products (Stahlberg and others, 2010). Research suggests that displays of tobacco, vaping and nicotine products can be particularly appealing to young people (Ford and others, 2024).",
+      "statement": "咨询引述 Ford and others (2024)，称烟草、雾化和尼古丁产品陈列可能尤其吸引年轻人。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "零售陈列",
+      "topics": [
+        "retail",
+        "advertising"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-069",
+      "source_id": "CONSD",
+      "locator": "L1123",
+      "pinpoint": "Evidence for restricting retail displays（L1123）",
+      "quote": "There’s also evidence that current tobacco product display restrictions helped reduce smoking prevalence across the UK (Ford and others, 2020). Tobacco legislation coming into force between 2010 and 2015: post implementation review estimated that current restrictions have reduced the number of smokers by around 37,000 in the UK and had health benefits of about £2.8 billion between 2012 and 2021.",
+      "statement": "咨询引述 Ford and others (2020)，称现有烟草产品陈列限制有助于降低全英国吸烟率。",
+      "jurisdiction": "UK",
+      "product": "烟草产品",
+      "family": "零售陈列",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-070",
+      "source_id": "CONSD",
+      "locator": "L1123",
+      "pinpoint": "Evidence for restricting retail displays（L1123）",
+      "quote": "There’s also evidence that current tobacco product display restrictions helped reduce smoking prevalence across the UK (Ford and others, 2020). Tobacco legislation coming into force between 2010 and 2015: post implementation review estimated that current restrictions have reduced the number of smokers by around 37,000 in the UK and had health benefits of about £2.8 billion between 2012 and 2021.",
+      "statement": "咨询转述实施后评估对烟草陈列限制的估计：英国吸烟人数约减少37,000人；该估计非雾化产品陈列限制的效果。",
+      "jurisdiction": "UK",
+      "product": "烟草产品",
+      "family": "零售陈列",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "文末列 2012–2021；2010–2015 指所评估法律的生效期间",
+      "population": "英国吸烟者",
+      "denominator": "不适用：绝对量估计",
+      "value": 37000,
+      "unit": "人",
+      "method": "Tobacco legislation coming into force between 2010 and 2015: post implementation review 的估计；估计模型未载。around 37,000 为约数。"
+    },
+    {
+      "fact_id": "CONSD-5-071",
+      "source_id": "CONSD",
+      "locator": "L1123",
+      "pinpoint": "Evidence for restricting retail displays（L1123）",
+      "quote": "There’s also evidence that current tobacco product display restrictions helped reduce smoking prevalence across the UK (Ford and others, 2020). Tobacco legislation coming into force between 2010 and 2015: post implementation review estimated that current restrictions have reduced the number of smokers by around 37,000 in the UK and had health benefits of about £2.8 billion between 2012 and 2021.",
+      "statement": "咨询转述实施后评估对烟草陈列限制的估计：英国产生约28亿英镑健康收益；该估计非雾化产品陈列限制的效果。",
+      "jurisdiction": "UK",
+      "product": "烟草产品",
+      "family": "零售陈列",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "文末列 2012–2021；2010–2015 指所评估法律的生效期间",
+      "population": "英国健康收益",
+      "denominator": "不适用：绝对量估计",
+      "value": 2800000000,
+      "unit": "英镑",
+      "method": "Tobacco legislation coming into force between 2010 and 2015: post implementation review 的估计；估计模型未载。£2.8 billion 按十进制换算为 2800000000 英镑。"
+    },
+    {
+      "fact_id": "CONSD-5-072",
+      "source_id": "CONSD",
+      "locator": "L1125",
+      "pinpoint": "Evidence for restricting retail displays（L1125）",
+      "quote": "However, research shows that the continued retail display of cigarette papers, heated tobacco devices and other tobacco-related devices has limited the full effect of existing tobacco product display restrictions (Brocklebank and others, 2021). Evidence also shows that the display of vaping and nicotine products has been one of the main reasons behind the increase in their use in recent years (Ford and others, 2024).",
+      "statement": "咨询引述 Brocklebank and others (2021)，称卷烟纸、加热烟草设备等烟草相关设备持续在零售点陈列，限制了现有烟草陈列限制的效果。",
+      "jurisdiction": "UK",
+      "product": "卷烟纸、加热烟草及其他烟草相关设备",
+      "family": "零售陈列",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-073",
+      "source_id": "CONSD",
+      "locator": "L1125",
+      "pinpoint": "Evidence for restricting retail displays（L1125）",
+      "quote": "However, research shows that the continued retail display of cigarette papers, heated tobacco devices and other tobacco-related devices has limited the full effect of existing tobacco product display restrictions (Brocklebank and others, 2021). Evidence also shows that the display of vaping and nicotine products has been one of the main reasons behind the increase in their use in recent years (Ford and others, 2024).",
+      "statement": "咨询引述 Ford and others (2024)，将产品陈列列为近年雾化及尼古丁产品使用增加的主要原因之一；本段未列量化贡献。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品",
+      "family": "零售陈列",
+      "topics": [
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "咨询正文的叙述，未提供原始数据或独立核验。"
+    },
+    {
+      "fact_id": "CONSD-5-074",
+      "source_id": "CONSD",
+      "locator": "L1129-L1131",
+      "pinpoint": "Previous consultation findings（L1129）",
+      "quote": "In the UK-wide consultation on creating a smokefree generation:\n\n63.8% of respondents agreed that all tobacco products, cigarette papers and herbal smoking products should be covered under new age-of-sale measures",
+      "statement": "在全英国 creating a smokefree generation 咨询中，63.8%的受访者赞成新的销售年龄措施覆盖所有烟草产品、卷烟纸及草本吸烟产品；此比例不是对电子烟陈列限制的支持率。",
+      "jurisdiction": "UK",
+      "product": "烟草产品、卷烟纸及草本吸烟产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "feedback",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "原文未载",
+      "population": "全英国 creating a smokefree generation 咨询受访者",
+      "denominator": "该咨询受访者；人数未载",
+      "value": 63.8,
+      "unit": "%",
+      "method": "咨询正文转述受访者意见；样本数、抽样方式、加权及缺失处理未载，不代表全体居民或实际政策效果。"
+    }
+  ],
+  "origin_id": "UK-GOV.UK:tobacco-and-vapes-packaging-appearance-and-display:consultation",
+  "version_status": "uncertain",
+  "version_basis": "给定 GOV.UK 咨询页快照（S91/CONSD，哈希 cbcd33bbdddacc8960e20d6c39ea3cac24e41c2618fbdd948b7f40ac4e44d82b）的 L917–L1132 反复使用 “We propose” 和 “You will be asked”。材料未载本页发布日期、修订记录、咨询结果或后续规例，不能确认截至 2026-12-22 的适用状态。",
+  "dataset_id": null,
+  "gap": "本批已核 L917–L1132，包括口味名称、包装信息、设备外观及两个分别起算的拟议通知期、零售陈列及前次咨询比例。重复的咨询问句不另作事实。未提供其余正文、附件、调查分母、评估方法、TRPR 与各地一次性电子烟禁令原文；不将转述视作独立原始调查，不据咨询推定规则生效、实施日或豁免。"
+}

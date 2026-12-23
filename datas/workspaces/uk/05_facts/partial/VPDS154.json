@@ -1,0 +1,177 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F5f2c246501cc-1-1",
+      "source_id": "VPDS154",
+      "locator": "L107-L108",
+      "pinpoint": "VPDS154000 · Published",
+      "quote": "Published: \n 15 April 2026",
+      "statement": "HMRC 手册《Vaping Products Duty and Vaping Duty Stamps guidance》页面标示的发布日期为 2026-04-15。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税票（duty stamp）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-04-15",
+      "event_type": "手册发布",
+      "legal_status": "指南元数据，不是税票规则的生效日期"
+    },
+    {
+      "fact_id": "F5f2c246501cc-1-2",
+      "source_id": "VPDS154",
+      "locator": "L109-L111",
+      "pinpoint": "VPDS154000 · Updated",
+      "quote": "Updated: \n\n 30 November 2026 - See all updates",
+      "statement": "HMRC 手册《Vaping Products Duty and Vaping Duty Stamps guidance》页面标示的更新日期为 2026-11-30。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税票（duty stamp）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-11-30",
+      "event_type": "手册更新",
+      "legal_status": "指南元数据，不是税票规则的生效日期"
+    },
+    {
+      "fact_id": "F5f2c246501cc-1-3",
+      "source_id": "VPDS154",
+      "locator": "L123",
+      "pinpoint": "VPDS154000 · The duty stamp itself，第1段",
+      "quote": "The duty stamp is a paper label that can be attached as a self-adhesive label (referred to as a ‘wet stamp’) or requiring the addition of an adhesive (referred to as a ‘dry stamp’).",
+      "statement": "本节所称税票（duty stamp）是纸质标签，既可自粘（wet stamp），也可另加黏合剂粘贴（dry stamp）。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税票（duty stamp）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "classification",
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "duty stamp；wet stamp；dry stamp"
+    },
+    {
+      "fact_id": "F5f2c246501cc-1-4",
+      "source_id": "VPDS154",
+      "locator": "L125",
+      "pinpoint": "VPDS154000 · The duty stamp itself，尺寸",
+      "quote": "The stamp will be 18mm x 42mm.",
+      "statement": "HMRC 手册将税票的尺寸写为 18 mm × 42 mm。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税票（duty stamp）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical",
+        "packaging"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "读取手册的规格说明（will be），不是对实物的测量。"
+    },
+    {
+      "fact_id": "F5f2c246501cc-1-5",
+      "source_id": "VPDS154",
+      "locator": "L127",
+      "pinpoint": "VPDS154000 · The duty stamp itself，未公开内容说明",
+      "quote": "(This content has been withheld because of exemptions in the Freedom of Information Act 2000)",
+      "statement": "本节有一处内容未公开；页面给出的理由是《Freedom of Information Act 2000》的豁免规定。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税票（duty stamp）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "dossiers",
+        "needs",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对正文占位说明；未公开内容及具体豁免条款未知。"
+    },
+    {
+      "fact_id": "F5f2c246501cc-1-6",
+      "source_id": "VPDS154",
+      "locator": "L129",
+      "pinpoint": "VPDS154000 · The duty stamp itself，末段第1句",
+      "quote": "The trader will have to pay a fee for each duty stamp they require from the appointed supplier.",
+      "statement": "交易商（trader）向指定供应商（appointed supplier）取得所需税票时，须按每枚税票付费。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税票（duty stamp）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "交易商（trader）",
+      "action": "按枚付费",
+      "conditions": "向指定供应商取得所需税票；费额原文未载。",
+      "legal_status": "HMRC 手册所述要求；本节未载法定生效日。",
+      "exceptions": "本节未载例外。",
+      "event_type": "不适用：指南中的行为要求"
+    },
+    {
+      "fact_id": "F5f2c246501cc-1-7",
+      "source_id": "VPDS154",
+      "locator": "L129",
+      "pinpoint": "VPDS154000 · The duty stamp itself，末段",
+      "quote": "The trader will have to pay a fee for each duty stamp they require from the appointed supplier. However, they have no intrinsic value as they cannot be bought or sold to any other person.",
+      "statement": "按本节所述，交易商不得从指定供应商以外的其他人处购买税票。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税票（duty stamp）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "交易商（trader）",
+      "action": "不得从他人处购买税票",
+      "conditions": "对象为税票本身，不是贴有税票的雾化产品。",
+      "legal_status": "HMRC 手册所述要求；本节未载法定生效日。",
+      "exceptions": "本节未载例外。",
+      "event_type": "不适用：指南中的行为要求"
+    }
+  ]
+}

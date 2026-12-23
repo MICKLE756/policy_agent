@@ -41,7 +41,9 @@ def ask(api, task, instructions, data, validate=lambda v: v):
         logging.info("执行 %s 第 %d 次", task, attempt + 1)
         try:
             if runner is not None:
-                obj = runner.execute(task, header + feedback, packed(data))
+                obj = retry_network(
+                    lambda fb=feedback: runner.execute(task, header + fb, packed(data)),
+                    label=task)
             else:
                 payload = {"model": api.model, "input": header + "\n输入 JSON\n" + packed(data) + feedback,
                            "text": {"format": {"type": "json_object"}}}

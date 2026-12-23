@@ -91,7 +91,7 @@ def write_core(w,base,sc,p):
 def has_baseline_content(b):
  return bool(b.get('snapshot') or b.get('cross') or any(m.get('claims') for m in b.get('modules',[])) or b.get('bootstrap',{}).get('claims'))
 
-def prepare(w,sc,as_of,manifest=None,base_path=None,model_command=None):
+def prepare(w,sc,as_of,manifest=None,base_path=None,model_command=None,skip_seed=False):
  valid_date(as_of);w=_k0(w);w.mkdir(parents=True,exist_ok=True);sfile=w/'scope.json';p=w/'industry_base.json'
  if sfile.exists() and not same(read(sfile),sc):raise ValueError('workspace belongs to another industry or region')
  put(sfile,sc)
@@ -111,16 +111,16 @@ def prepare(w,sc,as_of,manifest=None,base_path=None,model_command=None):
    if valid_date(b['as_of'])>valid_date(as_of):raise ValueError('future baseline')
    if has_baseline_content(b):put(p,b)
    else:put(w/('empty_supplied_baseline_'+digest(b)[:12]+'.json'),b)
-  elif same(seed,sc):put(p,read(ROOT/seed['path']))
+  elif same(seed,sc) and not skip_seed:put(p,read(ROOT/seed['path']))
  if p.exists():
   b=read(p);bs=b.get('scope') or ({'industry_id':'e-cigarette','region':'US'} if b.get('market')=='US e-cigarette' else {})
   if not same(bs,sc):raise ValueError('baseline scope mismatch')
   if valid_date(b['as_of'])>valid_date(as_of):raise ValueError('future baseline')
   core=write_core(w,b,sc,p);status={'status':'reuse','scope':sc,'base_sha256':sha(p),'core_sha256':sha(w/'core_brief.json'),'as_of':as_of,'age_days':(valid_date(as_of)-valid_date(b['as_of'])).days,'refresh_required':(valid_date(as_of)-valid_date(b['as_of'])).days>90,'source_status':core['state']};put(w/'preflight.json',status);return status
  ev,log=retrieve(manifest,sc,as_of)
- req={'schema':'industry-bootstrap-request/1.0','scope':sc,'as_of':as_of,'sections':SECTIONS,'sources':ev,'retrieval_log':log,'required_claim_keys':['id','section','kind','statement','source_refs','verification','owner'],'kinds':['database_observation','ai_prior','hypothesis','gap'],'rules':['所有记录初始状态为候选，不得批准事实/市场测量。','database_observation 必须引用本请求中同范围直接证据及原文短摘录；跨行业只能作类比假设。','AI先验只作稳定知识/术语/框架，不提供无源市场数字、当前份额、现行法规或具名公司现状。','每个区块至少一条，允许明确未知；每条都要列验证路径和主责专家。']}
+ req={'schema':'industry-bootstrap-request/1.0','scope':sc,'as_of':as_of,'sections':SECTIONS,'sources':ev,'retrieval_log':log,'required_claim_keys':['id','section','kind','statement','source_refs','verification','owner'],'kinds':['database_observation','ai_prior','hypothesis','gap'],'owners':list(REG['active_order']),'rules':['所有记录初始状态为候选，不得批准事实/市场测量。','database_observation 必须引用本请求中同范围直接证据及原文短摘录；跨行业只能作类比假设。','AI先验只作稳定知识/术语/框架，不提供无源市场数字、当前份额、现行法规或具名公司现状。','每个区块至少一条，允许明确未知；每条都要列验证路径和主责专家。','owner 只能取 owners 中的专家编号。']}
  req['request_id']=digest(req);put(w/'bootstrap_request.json',req)
- prompt='你是行业认知初始化主持AI。按下附JSON的scope/sections/规则，阅读已召回资料，输出纯JSON：{"request_id":请求ID,"claims":[{"id":"K0-001","section":"boundary","kind":"ai_prior","statement":"...","source_refs":[],"verification":"后续如何核查","owner":"MI04"}]}。database_observation 的 source_refs 为 [{"id":证据ID,"quote":原文逐字短摘录}]，其他类型可引用类比资料但不能当事实。请使用既有知识给出实用行业地图和术语，不给无证据数字、最新法规或竞争判断；空缺可写gap。\n\n'+json.dumps(req,ensure_ascii=False,indent=2)
+ prompt='你是行业认知初始化主持AI。按下附JSON的scope/sections/owners/规则，阅读已召回资料，输出纯JSON：{"request_id":请求ID,"claims":[{"id":"K0-001","section":"boundary","kind":"ai_prior","statement":"...","source_refs":[],"verification":"后续如何核查","owner":"MI04"}]}。owner 只能取 owners 列表中的编号。database_observation 的 source_refs 为 [{"id":证据ID,"quote":原文逐字短摘录}]，其他类型可引用类比资料但不能当事实。请使用既有知识给出实用行业地图和术语，不给无证据数字、最新法规或竞争判断；空缺可写gap。\n\n'+json.dumps(req,ensure_ascii=False,indent=2)
  (w/'bootstrap_prompt.md').write_text(prompt,encoding='utf-8');status={'status':'needs_host_ai','scope':sc,'request_id':req['request_id'],'as_of':as_of,'sources_retrieved':len(ev),'retrieval_log':log};put(w/'preflight.json',status)
  if model_command:
   # Trusted host-supplied command only. No shell. Command must accept prompt on stdin, JSON on stdout.
@@ -134,7 +134,11 @@ def validate_candidate(req,c):
  for x in claims:
   if not isinstance(x,dict) or any(k not in x for k in req['required_claim_keys']):raise ValueError('missing claim fields')
   i=x['id'];s=x['section'];k=x['kind'];t=x['statement']
-  if i in ids or s not in SECTIONS or k not in req['kinds'] or x['owner'] not in REG['active_order'] or not str(t).strip() or not str(x['verification']).strip():raise ValueError('invalid claim')
+  if i in ids:raise ValueError(f'invalid claim {i}: duplicate id')
+  if s not in SECTIONS:raise ValueError(f'invalid claim {i}: section {s}')
+  if k not in req['kinds']:raise ValueError(f'invalid claim {i}: kind {k}')
+  if x['owner'] not in REG['active_order']:raise ValueError(f'invalid claim {i}: owner {x["owner"]}')
+  if not str(t).strip() or not str(x['verification']).strip():raise ValueError(f'invalid claim {i}: empty statement or verification')
   if x.get('approved') or x.get('status') in ('approved','verified','published') or x.get('type')=='F':raise ValueError('bootstrap cannot assert approved facts')
   refs=x['source_refs'];assert isinstance(refs,list),'bad source refs'
   for r in refs:

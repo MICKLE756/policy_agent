@@ -1,0 +1,105 @@
+{
+  "Facts": [
+    {
+      "fact_id": "TVANOTES-116-1",
+      "source_id": "TVANOTES",
+      "locator": "L523",
+      "pinpoint": "Explanatory Notes, division 10，Part 5，Section 116 释文",
+      "quote": "Section 116 defines terms used in Part 5 of the Act.",
+      "statement": "据解释性注释，第116条所界定的是本法第5部分使用的术语。",
+      "jurisdiction": "UK（各构成地区的适用范围未核）",
+      "product": "Part 5 所涉产品（本段未列举）",
+      "family": "federal",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "term": "terms used in Part 5 of the Act",
+      "date": null,
+      "instrument_id": "UK-ukpga-2026-18-version-uncertain"
+    },
+    {
+      "fact_id": "TVANOTES-116-2",
+      "source_id": "TVANOTES",
+      "locator": "L523",
+      "pinpoint": "Explanatory Notes, division 10，Part 5，Section 116 释文",
+      "quote": "Where a term is defined in Part 1 in section 50, the definitions in section 116 are the same.",
+      "statement": "据解释性注释，如果第116条涉及的术语在第1部分第50条已有定义，第116条对该术语的定义与第50条相同。",
+      "jurisdiction": "UK（各构成地区的适用范围未核）",
+      "product": "Part 5 所涉产品（本段未列举）",
+      "family": "federal",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "term": "a term … defined in Part 1 in section 50",
+      "date": null,
+      "instrument_id": "UK-ukpga-2026-18-version-uncertain"
+    },
+    {
+      "fact_id": "TVANOTES-117-1",
+      "source_id": "TVANOTES",
+      "locator": "L529",
+      "pinpoint": "Explanatory Notes, division 10，Part 5，Section 117 释文",
+      "quote": "Section 117 defines the term \"nicotine product\" for Part 5 of the Act.",
+      "statement": "据解释性注释，本法第117条界定第5部分所称的“尼古丁产品”（nicotine product）。",
+      "jurisdiction": "UK（各构成地区的适用范围未核）",
+      "product": "尼古丁产品（nicotine product）",
+      "family": "federal",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "term": "nicotine product",
+      "date": null,
+      "instrument_id": "UK-ukpga-2026-18-version-uncertain"
+    },
+    {
+      "fact_id": "TVANOTES-117-2",
+      "source_id": "TVANOTES",
+      "locator": "L529",
+      "pinpoint": "Explanatory Notes, division 10，Part 5，Section 117 释文",
+      "quote": "Section 117 defines the term \"nicotine product\" for Part 5 of the Act. This is the same as the definition in section 51 for Part 1.",
+      "statement": "据解释性注释，第117条对第5部分“尼古丁产品”（nicotine product）的定义，与第51条针对第1部分所作的定义相同。",
+      "jurisdiction": "UK（各构成地区的适用范围未核）",
+      "product": "尼古丁产品（nicotine product）",
+      "family": "federal",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "term": "nicotine product",
+      "date": null,
+      "instrument_id": "UK-ukpga-2026-18-version-uncertain"
+    }
+  ],
+  "origin_id": "legislation.gov.uk:ukpga/2026/18/notes",
+  "version_status": "uncertain",
+  "version_basis": "来源 URL 的 /ukpga/2026/18/notes/division/10/ 标识对应文书的解释性注释；L652 亦标为 Explanatory Notes。底账年份为 2026，快照哈希为 06ecee83fc9b52019cdf13f13b05ab83d3a76f63e23124c49cd819593f847829。这能定位注释快照，不能证明第116、117条截至 2026-12-22 的法定文本、生效或修订状态。",
+  "dataset_id": null,
+  "gap": "已读 L523–L688。L523、L526–L529 仅能核对定义的位置、适用部分及与第1部分定义的一致关系。应回查第50、51、116、117条原文以确定具体涵盖对象与排除项，并核实施行条款及修订记录。L532–L595 为脚注1–22的链接，未据此抽取所链文书的规则；L598–L646 为目录，所列 Annex A–C 正文未取得，不能据标题判定地域适用、立法日期或监管义务。L649–L688 为导航和网站声明，未提取为政策事实。"
+}

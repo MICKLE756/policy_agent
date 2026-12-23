@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" 
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:mml="http://www.w3.org/1998/Math/MathML">
+  <head prefix="og: http://ogp.me/ns# article: http://ogp.me/ns/article# book: http://ogp.me/ns/book#" >
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="alternate" type="application/pdf" title="Full Text (PDF)" href="/content/10.64898/2026.06.09.26355241v1.full.pdf" />
+<link rel="alternate" type="text/plain" title="Full Text (Plain)" href="/content/10.64898/2026.06.09.26355241v1.full.txt" />
+<link rel="alternate" type="application/vnd.ms-powerpoint" title="Powerpoint" href="/content/10.64898/2026.06.09.26355241v1.ppt" />
+<meta name="citation_funding_source" content="citation_funder_id=https://ror.org/054225q67;citation_grant_number=PRCRPG-Nov21\100002;" />
+<meta name="citation_funding_source" content="citation_funder_id=https://ror.org/03n0ht308;citation_grant_number=ES/Y001044/1;" />
+<meta name="type" content="article" />
+<meta name="category" content="article" />
+<meta name="HW.identifier" content="/medrxiv/early/2026/06/17/2026.06.09.26355241.atom" />
+<meta name="HW.pisa" content="medrxiv;2026.06.09.26355241v1" />
+<meta name="DC.Format" content="text/html" />
+<meta name="DC.Language" content="en" />
+<meta name="DC.Title" content="Impact of the disposable vape ban in Great Britain: a representative interrupted time-series study 2022-2026" />
+<meta name="DC.Identifier" content="10.64898/2026.06.09.26355241" />
+<meta name="DC.Date" content="2026-06-17" />
+<meta name="DC.Publisher" content="Cold Spring Harbor Laboratory Press" />
+<meta name="DC.Rights" content="© 2026, Posted by openRxiv. This pre-print is available under a Creative Commons License (Attribution-NonCommercial 4.0 International), CC BY-NC 4.0, as described at http://creativecommons.org/licenses/by-nc/4.0/" />
+<meta name="DC.AccessRights" content="restricted" />
+<meta name="DC.Description" content="Objective To examine changes in vaping and smoking trends following the announcement and implementation of the disposable vape ban in Great Britain.
+
+Design Interrupted time-series analysis of representative monthly cross-sectional data from the Smoking Toolkit Study.
+
+Setting Great Britain.
+
+Participants 118,946 adults (≥16y), including 12,042 young adults (16-24y), surveyed between Jan-2022 and Feb-2026.
+
+Main outcome measures Changes in trends in disposable vape use among vapers, and current vaping and smoking prevalence, using seasonally-adjusted generalised additive models with comparisons against a no-ban counterfactual in which pre-announcement trends continued unchanged.
+
+Results The proportion of vapers mainly using disposable devices began to decline following the announcement of the ban in Jan-2024, with the fall accelerating after implementation in June-2025. By Feb-2026, 5.6% (95%CI 4.6-6.9) of adult vapers and 7.1% (5.1-10.1) of young adult vapers mainly used disposables, compared with 62.0% (53.6-71.8) and 63.6% (52.7-76.7), respectively, under a no-ban counterfactual. Increases in vaping prevalence slowed post-announcement and plateaued post-implementation; by Feb-2026, prevalence was lower than the no-ban counterfactual in adults (13.6% v 18.8%; difference −5.2 percentage points, 95%CI −7.1 to −3.3) and young adults (27.8% v 39.1%; −11.3, −18.6 to −4.1). Declines in smoking prevalence stalled among adults and reversed among young adults post-announcement, before shifting downward again post-implementation; by Feb-2026, smoking prevalence was similar to the no-ban counterfactual in adults (difference +0.9 percentage points, −0.5 to +2.2) but possibly higher in young adults (+3.3, −0.5 to +7.1).
+
+Conclusions The disposable vape ban in Great Britain was associated with substantial changes after both announcement and implementation, including a marked reduction in disposable vape use and a slowing then plateauing of growth in overall vaping prevalence. However, declines in smoking also temporarily slowed—and among young adults, reversed—after the announcement, before downward trends resumed after implementation.
+
+What is already known on this topic 
+
+What this study adds 
+
+### Competing Interest Statement
+
+The authors have declared no competing interest.
+
+### Clinical Protocols
+
+&lt;https://osf.io/beac8&gt; 
+
+### Author Declarations
+
+I confirm all relevant ethical guidelines have been followed, and any necessary IRB and/or ethics committee approvals have been obtained.
+
+Yes
+
+The details of the IRB/oversight body that provided approval or exemption for the research described are given below:
+
+Participants provided informed consent, and the UCL Ethics Committee gave ethical approval for the Smoking Toolkit Study (ID 0498/001).
+
+I confirm that all necessary patient/participant consent has been obtained and the appropriate institutional forms have been archived, and that any patient/participant/sample identifiers included were not known to anyone (e.g., hospital staff, patients or participants themselves) outside the research group so cannot be used to identify individuals.
+
+Yes
+
+I understand that all clinical trials and any other prospective interventional studies must be registered with an ICMJE-approved registry, such as [ClinicalTrials.gov][1]. I confirm that any such study reported in the manuscript has been registered and the trial registration ID is provided (note: if posting a prospective study registered retrospectively, please provide a statement in the trial ID field explaining why the study was not registered in advance).
+
+Yes
+
+I have followed all appropriate research reporting guidelines, such as any relevant EQUATOR Network research reporting checklist(s) and other pertinent material, if applicable.
+
+Yes
+
+Monthly data and analysis code were provided openly to all through the Open Science Framework (&lt;https://osf.io/beac8&gt;).
+
+Cancer Research UK, https://ror.org/054225q67, PRCRPG-Nov21\100002
+
+Economic and Social Research Council, https://ror.org/03n0ht308, ES/Y001044/1
+
+ [1]: https://ClinicalTrials.gov" />
+<meta name="DC.Contributor" content="Harry Tattan-Birch" />
+<meta name="DC.Contributor" content="Sarah E. Jackson" />
+<meta name="DC.Contributor" content="Vera Buss" />
+<meta name="DC.Contributor" content="Sharon Cox" />
+<meta name="DC.Contributor" content="Lion Shahab" />
+<meta name="DC.Contributor" content="Loren Kock" />
+<meta name="DC.Contributor" content="Linda Bauld" />
+<meta name="DC.Contributor" content="Jamie Brown" />
+<meta name="article:published_time" content="2026-06-17" />
+<meta name="citation_title" content="Impact of the disposable vape ban in Great Britain: a representative interrupted time-series study 2022-2026" />
+<meta name="citation_abstract" lang="en" content="&lt;h3&gt;Abstract&lt;/h3&gt;
+&lt;h3&gt;Objective&lt;/h3&gt;
+&lt;p&gt;To examine changes in vaping and smoking trends following the announcement and implementation of the disposable vape ban in Great Britain.&lt;/p&gt;&lt;h3&gt;Design&lt;/h3&gt;
+&lt;p&gt;Interrupted time-series analysis of representative monthly cross-sectional data from the Smoking Toolkit Study.&lt;/p&gt;&lt;h3&gt;Setting&lt;/h3&gt;
+&lt;p&gt;Great Britain.&lt;/p&gt;&lt;h3&gt;Participants&lt;/h3&gt;
+&lt;p&gt;118,946 adults (≥16y), including 12,042 young adults (16-24y), surveyed between Jan-2022 and Feb-2026.&lt;/p&gt;&lt;h3&gt;Main outcome measures&lt;/h3&gt;
+&lt;p&gt;Changes in trends in disposable vape use among vapers, and current vaping and smoking prevalence, using seasonally-adjusted generalised additive models with comparisons against a no-ban counterfactual in which pre-announcement trends continued unchanged.&lt;/p&gt;&lt;h3&gt;Results&lt;/h3&gt;
+&lt;p&gt;The proportion of vapers mainly using disposable devices began to decline following the announcement of the ban in Jan-2024, with the fall accelerating after implementation in June-2025. By Feb-2026, 5.6% (95%CI 4.6-6.9) of adult vapers and 7.1% (5.1-10.1) of young adult vapers mainly used disposables, compared with 62.0% (53.6-71.8) and 63.6% (52.7-76.7), respectively, under a no-ban counterfactual. Increases in vaping prevalence slowed post-announcement and plateaued post-implementation; by Feb-2026, prevalence was lower than the no-ban counterfactual in adults (13.6% v 18.8%; difference −5.2 percentage points, 95%CI −7.1 to −3.3) and young adults (27.8% v 39.1%; −11.3, −18.6 to −4.1). Declines in smoking prevalence stalled among adults and reversed among young adults post-announcement, before shifting downward again post-implementation; by Feb-2026, smoking prevalence was similar to the no-ban counterfactual in adults (difference +0.9 percentage points, −0.5 to +2.2) but possibly higher in young adults (+3.3, −0.5 to +7.1).&lt;/p&gt;&lt;h3&gt;Conclusions&lt;/h3&gt;
+&lt;p&gt;The disposable vape ban in Great Britain was associated with substantial changes after both announcement and implementation, including a marked reduction in disposable vape use and a slowing then plateauing of growth in overall vaping prevalence. However, declines in smoking also temporarily slowed—and among young adults, reversed—after the announcement, before downward trends resumed after implementation.&lt;/p&gt;&lt;h3&gt;What is already known on this topic&lt;/h3&gt;
+&lt;p&gt;A ban on disposable vapes across the UK was announced in January 2024 and implemented in June 2025, following a rapid rise in use, particularly among youth and young adults.&lt;/p&gt;&lt;p&gt;Early data indicated a shift from disposable to reusable vapes following the announcement of the ban.&lt;/p&gt;&lt;p&gt;However, evidence is limited on the impact of the ban’s actual implementation on disposable vape use and on broader changes in vaping and smoking prevalence.&lt;/p&gt;&lt;h3&gt;What this study adds&lt;/h3&gt;
+&lt;p&gt;Use of disposable vapes among people who vape declined after the announcement of the ban and fell more steeply after it was implemented.&lt;/p&gt;&lt;p&gt;Growth in vaping prevalence slowed after the announcement and plateaued after implementation, both overall and in young adults.&lt;/p&gt;&lt;p&gt;Declines in smoking prevalence slowed among all adults, and among young adults reversed after the announcement, before resuming after implementation.&lt;/p&gt;" />
+<meta name="citation_journal_title" content="medRxiv" />
+<meta name="citation_publisher" content="Cold Spring Harbor Laboratory Press" />
+<meta name="citation_publication_date" content="2026/01/01" />
+<meta name="citation_mjid" content="medrxiv;2026.06.09.26355241v1" />
+<meta name="citation_id" content="2026.06.09.26355241v1" />
+<meta name="citation_public_url" content="https://www.medrxiv.org/content/10.64898/2026.06.09.26355241v1" />
+<meta name="citation_abstract_html_url" content="https://www.medrxiv.org/content/10.64898/2026.06.09.26355241v1.abstract" />
+<meta name="citation_full_html_url" content="https://www.medrxiv.org/content/10.64898/2026.06.09.26355241v1.full" />
+<meta name="citation_pdf_url" content="https://www.medrxiv.org/content/medrxiv/early/2026/06/17/2026.06.09.26355241.full.pdf" />
+<meta name="citation_issn" content="3067-2007" />
+<meta name="citation_doi" content="10.64898/2026.06.09.26355241" />
+<meta name="citation_num_pages" content="25" />
+<meta name="citation_article_type" content="Article" />
+<meta name="citation_firstpage" content="2026.06.09.26355241" />
+<meta name="citation_author" content="Harry Tattan-Birch" />
+<meta name="citation_author_institution" content="Department of Behavioural Science and Health, University College London" />
+<meta name="citation_author_email" content="h.tattan-birch{at}ucl.ac.uk" />
+<meta name="citation_author_orcid" content="http://orcid.org/0000-0001-9410-8343" />
+<meta name="citation_author" content="Sarah E. Jackson" />
+<meta name="citation_author_institution" content="Department of Behavioural Science and Health, University College London" />
+<meta name="citation_author_orcid" content="http://orcid.org/0000-0001-5658-6168" />
+<meta name="citation_author" content="Vera Buss" />
+<meta name="citation_author_institution" content="Department of Behavioural Science and Health, University College London" />
+<meta name="citation_author_institution" content="Behavioural Research UK" />
+<meta name="citation_author_orcid" content="http://orcid.org/0000-0001-9963-8693" />
+<meta name="citation_author" content="Sharon Cox" />
+<meta name="citation_author_institution" content="Department of Behavioural Science and Health, University College London" />
+<meta name="citation_author_institution" content="Behavioural Research UK" />
+<meta name="citation_author_orcid" content="http://orcid.org/0000-0001-8494-5105" />
+<meta name="citation_author" content="Lion Shahab" />
+<meta name="citation_author_institution" content="Department of Behavioural Science and Health, University College London" />
+<meta name="citation_author_institution" content="Behavioural Research UK" />
+<meta name="citation_author_orcid" content="http://orcid.org/0000-0003-4033-442X" />
+<meta name="citation_author" content="Loren Kock" />
+<meta name="citation_author_institution" content="Department of Behavioural Science and Health, University College London" />
+<meta name="citation_author_orcid" content="http://orcid.org/0000-0002-2961-8838" />
+<meta name="citation_author" content="Linda Bauld" />
+<meta name="citation_author_institution" content="Behavioural Research UK" />
+<meta name="citation_author_institution" content="Usher Institute, College of Medicine and Veterinary Medicine, University of Edinburgh" />
+<meta name="citation_author_orcid" content="http://orcid.org/0000-0001-7411-4260" />
+<meta name="citation_author" content="Jamie Brown" />
+<meta name="citation_author_institution" content="Department of Behavioural Science and Health, University College London" />
+<meta name="citation_author_institution" content="Behavioural Research UK" />
+<meta name="citation_author_orcid" content="http://orcid.org/0000-0002-2797-5428" />
+<meta name="citation_reference" content="Tattan-Birch H, Jackson SE, Kock L, et al. Rapid growth in disposable e-cigarette vaping among young adults in Great Britain from 2021 to 2022: a repeat cross-sectional survey. Addiction. Published Online First: 6 September 2022. doi: 10.1111/add.16044" />
+<meta name="citation_reference" content="Action on Smoking and Health. Use of e-cigarettes among young people in Great Britain 2023. Action on Smoking and Health 2023." />
+<meta name="citation_reference" content="Action on Smoking and Health. Policy options to tackle the issue of disposable (single use) vapes. 2023. https://ash.org.uk/resources/view/policy-options-to-tackle-the-issue-of-disposable-single-use-vapes (accessed 23 November 2023)" />
+<meta name="citation_reference" content="Reid HT, Fordham A, Rasha L, et al. Up in smoke: Considerations for lithium-ion batteries in disposable e-cigarettes. Joule. 2023;0. doi: 10.1016/j.joule.2023.11.008" />
+<meta name="citation_reference" content="Disposable vape waste quadruples to 5 million per week. Material Focus. 2023. https://materialfocus.org.uk/?press-releases=disposable-single-use-vapes-thrown-away-have-quadrupled-to-5-million-per-week (accessed 4 March 2026)" />
+<meta name="citation_reference" content="Jackson SE, Shahab L, Tattan-Birch H, et al. Vaping among adults in England who have never regularly smoked: a population-based study, 2016-24. Lancet Public Health. 2024;9:e755–65." />
+<meta name="citation_reference" content="Tattan-Birch H, Brown J, Shahab L, et al. Trends in vaping and smoking following the rise of disposable e-cigarettes: a repeat cross-sectional study in England between 2016 and 2023. The Lancet Regional Health – Europe. Published Online First: 23 May 2024. doi: 10.1016/j.lanepe.2024.100924" />
+<meta name="citation_reference" content="Hammond D, Reid JL, Burkhalter R, et al. Use of disposable e-cigarettes among youth who vape in Canada, England and the United States: Repeat cross-sectional surveys, 2017-2023. Addiction. Published Online First: 1 July 2024. doi: 10.1111/add.16596" />
+<meta name="citation_reference" content="Wang TW, Gentzke AS, Neff LJ, et al. Disposable E-cigarette use among U.s. youth - an emerging public health challenge. N Engl J Med. 2021;384:1573–6." />
+<meta name="citation_reference" content="Department of Health and Social Care. Disposable vapes banned to protect children’s health. Gov.uk. 2024. https://www.gov.uk/government/news/disposable-vapes-banned-to-protect-childrens-health (accessed 5 February 2024)" />
+<meta name="citation_reference" content="Jackson SE, Shahab L, Tattan-Birch H, et al. Changes in vaping trends since the announcement of an impending ban on disposable vapes: A population study in Great Britain. Addiction. 2025;120:1876–83." />
+<meta name="citation_reference" content="Constable O. Shops in Yorkshire found to be flouting single-use vape ban. BBC News. 2025. https://www.bbc.co.uk/news/articles/cjrnwdp48r7o (accessed 30 January 2026)" />
+<meta name="citation_reference" content="Kock L, Jackson S, Shahab L, et al. Changes in the use of e-cigarettes to stop smoking among adults following the rise of disposable vapes: A repeat cross-sectional survey 2016-23 in England. BMJ Public Health. 2026 (in press)." />
+<meta name="citation_reference" content="Carr RJ, Alattar SW, Al-Rifai LA, et al. Exploring the potential consequences of the disposable vape ban in the UK: A qualitative study with young adults who use disposable vapes. PLOS Glob Public Health. 2026;6:e0004686." />
+<meta name="citation_reference" content="Kock L, Shahab L, Moore G, et al. Protocol for expansion of an existing national monthly survey of smoking behaviour and alcohol use in England to Scotland and Wales: The Smoking and Alcohol Toolkit Study. Wellcome Open Research. 2021;6:67." />
+<meta name="citation_reference" content="Jackson SE, Beard E, Kujawski B, et al. Comparison of Trends in Self-reported Cigarette Consumption and Sales in England, 2011 to 2018. JAMA network open. 2019;2:e1910161." />
+<meta name="citation_reference" content="Fidler JA, Shahab L, West O, et al. ‘The smoking toolkit study’: a national study of smoking and smoking cessation in England. BMC Public Health. 2011;11:479." />
+<meta name="citation_reference" content="Tattan-Birch H, Jackson SE, Shahab L, et al. Oral nicotine pouch use in Great Britain: a repeat cross-sectional study, 2020-25. Lancet Public Health. 2026;11:e26–34." />
+<meta name="citation_reference" content="Tattan-Birch H, Jackson S, Shahab L, et al. Heated tobacco products for smoking cessation and reducing smoking prevalence. Cochrane Database Syst Rev. Published Online First: 17 November 2020. doi: 10.1002/14651858.CD013790" />
+<meta name="citation_reference" content="Jackson SE, Tattan-Birch H, Shahab L, et al. Who would be affected by a ban on disposable vapes? A population study in Great Britain. Public Health. 2024;227:291–8." />
+<meta name="citation_reference" content="Jackson SE, Tattan-Birch H, East K, et al. Trends in harm perceptions of e-cigarettes vs cigarettes among adults who smoke in England, 2014-2023. JAMA Network Open. 2024." />
+<meta name="citation_reference" content="Lumley T. Complex Surveys: A Guide to Analysis Using R. 1st edn. Hoboken: Wiley 2010." />
+<meta name="citation_reference" content="Lopez Bernal J, Soumerai S, Gasparrini A. A methodological framework for model selection in interrupted time series studies. J Clin Epidemiol. 2018;103:82–91." />
+<meta name="citation_reference" content="Howe CJ, Cole SR, Westreich DJ, et al. Splines for trend analysis and continuous confounder control. Epidemiology. 2011;22:874–5." />
+<meta name="citation_reference" content="Buss VH, Beard E, Shahab L, et al. Associations between the national ‘Swap to Stop’ programme offering free vapes for smoking cessation and quit attempts in England: Results from a population-based survey. Addiction. Published Online First: 5 March 2026. doi: 10.1111/add.70332" />
+<meta name="citation_reference" content="Opazo Breton M, Britton J, Brown J, et al. Was the implementation of standardised tobacco packaging legislation in England associated with changes in smoking prevalence? A segmented regression analysis between 2006 and 2019. Tob Control. 2021;32:195–204." />
+<meta name="citation_reference" content="Hackshaw L, McEwen A, West R, et al. Quit attempts in response to smoke-free legislation in England. Tob Control. 2010;19:160–4." />
+<meta name="citation_reference" content="Notley C, Varley A, Pope I, et al. Young people’s use of disposable vapes: A qualitative study. Addiction. Published Online First: 16 June 2024. doi: 10.1111/add.16570" />
+<meta name="citation_reference" content="Taylor E, Tattan-Birch H, East K. England’s disposable vape ban: An inadequate solution to youth vaping with potential unintended consequences. Addiction. 2025;120:402–4." />
+<meta name="citation_reference" content="East K, Taylor EV, Simonavičius E, et al. Use of ‘Elf Bar’ among youth and young adults who currently vape in England: cross-sectional associations with demographics, dependence indicators and reasons for use. Addiction. Published Online First: 21 March 2024. doi: 10.1111/add.16463" />
+<meta name="citation_reference" content="Smith MJ, MacKintosh AM, Ford A, et al. Youth’s engagement and perceptions of disposable e-cigarettes: a UK focus group study. BMJ Open. 2023;13:e068466." />
+<meta name="citation_reference" content="Tattan-Birch H, East K, Cox S, et al. Impact of standardising the colour and branding of vape devices on product appeal among young people: a randomised experiment in England, Canada and the United States. Tob Control. Published Online First: 20 May 2025. doi: 10.1136/tc-2024-059210" />
+<meta name="citation_reference" content="Rogers EM. Diffusion of preventive innovations. Addict Behav. 2002;27:989–93." />
+<meta name="citation_reference" content="Jackson SE, Brown J, Kimber C, et al. Changes in harm perceptions of e-cigarettes compared with cigarettes following the announcement of the disposable vape ban in Great Britain. Nicotine Tob Res. 2026;ntag030." />
+<meta name="citation_reference" content="Lim CCW, Trigg J, Sun T. Cigfluencers: how celebrities and influencers are glamourising smoking again. Tob Control. 2025;tc-2024-059240." />
+<meta name="citation_reference" content="Ann McNeill, Erikas Simonavičius, Leonie Brose, Eve Taylor, Katherine East, Elizabeth Zuikova, Robert Calder, Debbie Robson. Nicotine vaping in England: 2022 evidence update summary. Office for Health Improvement and Disparities 2022." />
+<meta name="citation_reference" content="Løchen M-L, Gram IT, Mannsverk J, et al. Association of occasional smoking with total mortality in the population-based Tromsø study, 2001-2015. BMJ Open. 2017;7:e019107." />
+<meta name="citation_reference" content="Franck C, Filion KB, Kimmelman J, et al. Ethical considerations of e-cigarette use for tobacco harm reduction. Respir Res. 2016;17:53." />
+<meta name="citation_reference" content="Cheng D, Lee B, Jeffers AM, et al. State E-cigarette flavor restrictions and tobacco product use in youths and adults. JAMA Netw Open. 2025;8:e2524184." />
+<meta name="citation_reference" content="Davis B, Friedman A, Pesko M. Restricting sales of flavored nicotine vaping products: Effects on cigarette and nicotine vaping product sales in Canada. Social Science Research Network. 2025." />
+<meta name="citation_reference" content="Friedman AS, Pesko MF, Whitacre TR. Flavored E-cigarette sales restrictions and young adult tobacco use. JAMA Health Forum. 2024;5:e244594." />
+<meta name="citation_reference" content="Siegel M, Katchmar A. Effect of flavored E-cigarette bans in the United States: What does the evidence show? Prev Med. 2022;165:107063." />
+<meta name="citation_reference" content="Tobacco and Vapes Bill. https://bills.parliament.uk/bills/3879 (accessed 4 August 2025)" />
+<meta name="twitter:title" content="Impact of the disposable vape ban in Great Britain: a representative interrupted time-series study 2022-2026" />
+<meta name="twitter:site" content="{at}medrxivpreprint" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://www.medrxiv.org/sites/default/files/images/medrxiv_logo_homepage7-5-small-test-up.png" />
+<meta name="twitter:description" content="Objective To examine changes in vaping and smoking trends following the announcement and implementation of the disposable vape ban in Great Britain.
+
+Design Interrupted time-series analysis of representative monthly cross-sectional data from the Smoking Toolkit Study.
+
+Setting Great Britain.
+
+Participants 118,946 adults (≥16y), including 12,042 young adults (16-24y), surveyed between Jan-2022 and Feb-2026.
+
+Main outcome measures Changes in trends in disposable vape use among vapers, and current vaping and smoking prevalence, using seasonally-adjusted generalised additive models with comparisons against a no-ban counterfactual in which pre-announcement trends continued unchanged.
+
+Results The proportion of vapers mainly using disposable devices began to decline following the announcement of the ban in Jan-2024, with the fall accelerating after implementation in June-2025. By Feb-2026, 5.6% (95%CI 4.6-6.9) of adult vapers and 7.1% (5.1-10.1) of young adult vapers mainly used disposables, compared with 62.0% (53.6-71.8) and 63.6% (52.7-76.7), respectively, under a no-ban counterfactual. Increases in vaping prevalence slowed post-announcement and plateaued post-implementation; by Feb-2026, prevalence was lower than the no-ban counterfactual in adults (13.6% v 18.8%; difference −5.2 percentage points, 95%CI −7.1 to −3.3) and young adults (27.8% v 39.1%; −11.3, −18.6 to −4.1). Declines in smoking prevalence stalled among adults and reversed among young adults post-announcement, before shifting downward again post-implementation; by Feb-2026, smoking prevalence was similar to the no-ban counterfactual in adults (difference +0.9 percentage points, −0.5 to +2.2) but possibly higher in young adults (+3.3, −0.5 to +7.1).
+
+Conclusions The disposable vape ban in Great Britain was associated with substantial changes after both announcement and implementation, including a marked reduction in disposable vape use and a slowing then plateauing of growth in overall vaping prevalence. However, declines in smoking also temporarily slowed—and among young adults, reversed—after the announcement, before downward trends resumed after implementation.
+
+What is already known on this topic 
+
+What this study adds 
+
+### Competing Interest Statement
+
+The authors have declared no competing interest.
+
+### Clinical Protocols
+
+&lt;https://osf.io/beac8&gt; 
+
+### Author Declarations
+
+I confirm all relevant ethical guidelines have been followed, and any necessary IRB and/or ethics committee approvals have been obtained.
+
+Yes
+
+The details of the IRB/oversight body that provided approval or exemption for the research described are given below:
+
+Participants provided informed consent, and the UCL Ethics Committee gave ethical approval for the Smoking Toolkit Study (ID 0498/001).
+
+I confirm that all necessary patient/participant consent has been obtained and the appropriate institutional forms have been archived, and that any patient/participant/sample identifiers included were not known to anyone (e.g., hospital staff, patients or participants themselves) outside the research group so cannot be used to identify individuals.
+
+Yes
+
+I understand that all clinical trials and any other prospective interventional studies must be registered with an ICMJE-approved registry, such as [ClinicalTrials.gov][1]. I confirm that any such study reported in the manuscript has been registered and the trial registration ID is provided (note: if posting a prospective study registered retrospectively, please provide a statement in the trial ID field explaining why the study was not registered in advance).
+
+Yes
+
+I have followed all appropriate research reporting guidelines, such as any relevant EQUATOR Network research reporting checklist(s) and other pertinent material, if applicable.
+
+Yes
+
+Monthly data and analysis code were provided openly to all through the Open Science Framework (&lt;https://osf.io/beac8&gt;).
+
+Cancer Research UK, https://ror.org/054225q67, PRCRPG-Nov21\100002
+
+Economic and Social Research Council, https://ror.org/03n0ht308, ES/Y001044/1
+
+ [1]: https://ClinicalTrials.gov" />
+<meta name="og-title" property="og:title" content="Impact of the disposable vape ban in Great Britain: a representative interrupted time-series study 2022-2026" />
+<meta name="og-url" property="og:url" content="https://www.medrxiv.org/content/10.64898/2026.06.09.26355241v1" />
+<meta name="og-site-name" property="og:site_name" content="medRxiv" />
+<meta name="og-description" property="og:description" content="Objective To examine changes in vaping and smoking trends following the announcement and implementation of the disposable vape ban in Great Britain.
+
+Design Interrupted time-series analysis of representative monthly cross-sectional data from the Smoking Toolkit Study.
+
+Setting Great Britain.
+
+Participants 118,946 adults (≥16y), including 12,042 young adults (16-24y), surveyed between Jan-2022 and Feb-2026.
+
+Main outcome measures Changes in trends in disposable vape use among vapers, and current vaping and smoking prevalence, using seasonally-adjusted generalised additive models with comparisons against a no-ban counterfactual in which pre-announcement trends continued unchanged.
+
+Results The proportion of vapers mainly using disposable devices began to decline following the announcement of the ban in Jan-2024, with the fall accelerating after implementation in June-2025. By Feb-2026, 5.6% (95%CI 4.6-6.9) of adult vapers and 7.1% (5.1-10.1) of young adult vapers mainly used disposables, compared with 62.0% (53.6-71.8) and 63.6% (52.7-76.7), respectively, under a no-ban counterfactual. Increases in vaping prevalence slowed post-announcement and plateaued post-implementation; by Feb-2026, prevalence was lower than the no-ban counterfactual in adults (13.6% v 18.8%; difference −5.2 percentage points, 95%CI −7.1 to −3.3) and young adults (27.8% v 39.1%; −11.3, −18.6 to −4.1). Declines in smoking prevalence stalled among adults and reversed among young adults post-announcement, before shifting downward again post-implementation; by Feb-2026, smoking prevalence was similar to the no-ban counterfactual in adults (difference +0.9 percentage points, −0.5 to +2.2) but possibly higher in young adults (+3.3, −0.5 to +7.1).
+
+Conclusions The disposable vape ban in Great Britain was associated with substantial changes after both announcement and implementation, including a marked reduction in disposable vape use and a slowing then plateauing of growth in overall vaping prevalence. However, declines in smoking also temporarily slowed—and among young adults, reversed—after the announcement, before downward trends resumed after implementation.
+
+What is already known on this topic 
+
+What this study adds 
+
+### Competing Interest Statement
+
+The authors have declared no competing interest.
+
+### Clinical Protocols
+
+&lt;https://osf.io/beac8&gt; 
+
+### Author Declarations
+
+I confirm all relevant ethical guidelines have been followed, and any necessary IRB and/or ethics committee approvals have been obtained.
+
+Yes
+
+The details of the IRB/oversight body that provided approval or exemption for the research described are given below:
+
+Participants provided informed consent, and the UCL Ethics Committee gave ethical approval for the Smoking Toolkit Study (ID 0498/001).
+
+I confirm that all necessary patient/participant consent has been obtained and the appropriate institutional forms have been archived, and that any patient/participant/sample identifiers included were not known to anyone (e.g., hospital staff, patients or participants themselves) outside the research group so cannot be used to identify individuals.
+
+Yes
+
+I understand that all clinical trials and any other prospective interventional studies must be registered with an ICMJE-approved registry, such as [ClinicalTrials.gov][1]. I confirm that any such study reported in the manuscript has been registered and the trial registration ID is provided (note: if posting a prospective study registered retrospectively, please provide a statement in the trial ID field explaining why the study was not registered in advance).
+
+Yes
+
+I have followed all appropriate research reporting guidelines, such as any relevant EQUATOR Network research reporting checklist(s) and other pertinent material, if applicable.
+
+Yes
+
+Monthly data and analysis code were provided openly to all through the Open Science Framework (&lt;https://osf.io/beac8&gt;).
+
+Cancer Research UK, https://ror.org/054225q67, PRCRPG-Nov21\100002
+
+Economic and Social Research Council, https://ror.org/03n0ht308, ES/Y001044/1
+
+ [1]: https://ClinicalTrials.gov" />
+<meta name="og-type" property="og:type" content="article" />
+<meta name="og-image" property="og:image" content="https://www.medrxiv.org/sites/default/files/images/medrxiv_logo_homepage7-5-small-test-up.png" />
+<meta name="citation_date" content="2026-06-17" />
+<meta name="citation_submitter_name" content="Harry Tattan-Birch" />
+<meta name="citation_submitter_email" content="h.tattan-birch{at}ucl.ac.uk" />
+<meta name="citation_submitter_id" content="10271" />
+<meta name="citation_submitter_institution" content="University College London" />
+<meta name="citation_submitter_orcid" content="0000-0001-9410-8343" />
+<link rel="shortcut icon" href="https://www.medrxiv.org/sites/default/files/images/favicon.ico" type="image/vnd.microsoft.icon" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="google-site-verification" content="ErtVBPBHtC1ayPFdq6aZ312gERJ6yEqQRJvsU-pXy-U" />
+<meta name="description" content="medRxiv - the preprint server for biology, operated by openRxiv, a nonprofit organization dedicated to advancing scientific communication" />
+<meta name="generator" content="Drupal 7 (http://drupal.org)" />
+<link rel="canonical" href="https://www.medrxiv.org/content/10.64898/2026.06.09.26355241v1" />
+<link rel="shortlink" href="https://www.medrxiv.org/node/1239231" />
+    <title>Impact of the disposable vape ban in Great Britain: a representative interrupted time-series study 2022-2026 | medRxiv</title>  
+    <link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_xE-rWrJf-fncB6ztZfd2huxqgxu4WO-qwma6Xer30m4.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_6khU6H18S5e7OUDFpDgXcCE-LgOpIvhpqaj2iIdc4RI.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_IkLyK6v4kajhoPSNF-AGjx5-8hWuSjFxUuyQ5l8ldS0.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_BTbypzlNYVbptuza8qzKwXCnB4TjuEzUY43Cz2FsXVA.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/all/modules/highwire/highwire/highwire.style.highwire.css?tq0nnj" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_6sCIxErTlEBx5LELt4jz3drvnyNPKGOElkRtbzPsDzI.css" media="all" />
+<link type="text/css" rel="stylesheet" href="//cdn.jsdelivr.net/qtip2/2.2.1/jquery.qtip.min.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_WlQSJCoobh281bFPRj8oYo6DITitbbkOwUoy20yt0ZA.css" media="all" />
+<style type="text/css" media="all">
+<!--/*--><![CDATA[/*><!--*/
+.panels-flexible-new .panels-flexible-region {
+  padding: 0;
+}
+
+.panels-flexible-new .panels-flexible-region-inside {
+  padding-right: 0.5em;
+  padding-left: 0.5em;
+}
+
+.panels-flexible-new .panels-flexible-region-inside-first {
+  padding-left: 0;
+}
+
+.panels-flexible-new .panels-flexible-region-inside-last {
+  padding-right: 0;
+}
+
+.panels-flexible-new .panels-flexible-column {
+  padding: 0;
+}
+
+.panels-flexible-new .panels-flexible-column-inside {
+  padding-right: 0.5em;
+  padding-left: 0.5em;
+}
+
+.panels-flexible-new .panels-flexible-column-inside-first {
+  padding-left: 0;
+}
+
+.panels-flexible-new .panels-flexible-column-inside-last {
+  padding-right: 0;
+}
+
+.panels-flexible-new .panels-flexible-row {
+  padding: 0 0 0.5em 0;
+  margin: 0;
+}
+
+.panels-flexible-new .panels-flexible-row-last {
+  padding-bottom: 0;
+}
+
+.panels-flexible-column-new-main {
+  float: left;
+  width: 99.0000%;
+}
+
+.panels-flexible-new-inside {
+  padding-right: 0px;
+}
+
+.panels-flexible-new {
+  width: auto;
+}
+
+.panels-flexible-region-new-center {
+  float: left;
+  width: 99.0000%;
+}
+
+.panels-flexible-row-new-main-row-inside {
+  padding-right: 0px;
+}
+
+
+/*]]>*/-->
+</style>
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_T39Su5PGJ5h7t-Tfc1z3rY8cT2Wsbe4Ak27_6G8Jx68.css" media="all" />
+<style type="text/css" media="all">
+<!--/*--><![CDATA[/*><!--*/
+#sliding-popup.sliding-popup-bottom,#sliding-popup.sliding-popup-bottom .eu-cookie-withdraw-banner,.eu-cookie-withdraw-tab{background:#808080;}#sliding-popup.sliding-popup-bottom.eu-cookie-withdraw-wrapper{background:transparent}#sliding-popup .popup-content #popup-text h1,#sliding-popup .popup-content #popup-text h2,#sliding-popup .popup-content #popup-text h3,#sliding-popup .popup-content #popup-text p,.eu-cookie-compliance-secondary-button,.eu-cookie-withdraw-tab{color:#ffffff !important;}.eu-cookie-withdraw-tab{border-color:#ffffff;}.eu-cookie-compliance-more-button{color:#ffffff !important;}
+
+/*]]>*/-->
+</style>
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU.css" media="all" />
+
+<!--[if lte IE 7]>
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_h6bj8_X8cU-XjbPX4TNPt0JYXFqUsObkSpuQOJVofyI.css" media="all" />
+<![endif]-->
+<link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_mWaPT4FeOYKOYUaYAC_LzgJdLQB5ym6mbBP--2NayfY.css" media="all" />
+
+<!--[if (lt IE 9)&(!IEMobile)]>
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_LdF_SYvm0FycHY0P363UyWp6s2vXizxl8GefnDtBwAE.css" media="all" />
+<![endif]-->
+
+<!--[if gte IE 9]><!-->
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_07yLOeqkJbzQPnnZy3S6AtH0zedduC9PB6sHotCN2vw.css" media="all" />
+<!--<![endif]-->
+<link type="text/css" rel="stylesheet" href="https://www.medrxiv.org/sites/default/files/css/css_L5tg1oH219U4qEzbaA-2bnkmUJJVrFya50HcbI2Brng.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://d33xdlntwy0kbs.cloudfront.net/cshl_custom_medrxiv.css" media="all" />
+    <script type="text/javascript">
+<!--//--><![CDATA[//><!--
+/*!
+ * yepnope1.5.4
+ * (c) WTFPL, GPLv2
+ */
+(function(a,b,c){function d(a){return"[object Function]"==o.call(a)}function e(a){return"string"==typeof a}function f(){}function g(a){return!a||"loaded"==a||"complete"==a||"uninitialized"==a}function h(){var a=p.shift();q=1,a?a.t?m(function(){("c"==a.t?B.injectCss:B.injectJs)(a.s,0,a.a,a.x,a.e,1)},0):(a(),h()):q=0}function i(a,c,d,e,f,i,j){function k(b){if(!o&&g(l.readyState)&&(u.r=o=1,!q&&h(),l.onload=l.onreadystatechange=null,b)){"img"!=a&&m(function(){t.removeChild(l)},50);for(var d in y[c])y[c].hasOwnProperty(d)&&y[c][d].onload()}}var j=j||B.errorTimeout,l=b.createElement(a),o=0,r=0,u={t:d,s:c,e:f,a:i,x:j};1===y[c]&&(r=1,y[c]=[]),"object"==a?l.data=c:(l.src=c,l.type=a),l.width=l.height="0",l.onerror=l.onload=l.onreadystatechange=function(){k.call(this,r)},p.splice(e,0,u),"img"!=a&&(r||2===y[c]?(t.insertBefore(l,s?null:n),m(k,j)):y[c].push(l))}function j(a,b,c,d,f){return q=0,b=b||"j",e(a)?i("c"==b?v:u,a,b,this.i++,c,d,f):(p.splice(this.i++,0,a),1==p.length&&h()),this}function k(){var a=B;return a.loader={load:j,i:0},a}var l=b.documentElement,m=a.setTimeout,n=b.getElementsByTagName("script")[0],o={}.toString,p=[],q=0,r="MozAppearance"in l.style,s=r&&!!b.createRange().compareNode,t=s?l:n.parentNode,l=a.opera&&"[object Opera]"==o.call(a.opera),l=!!b.attachEvent&&!l,u=r?"object":l?"script":"img",v=l?"script":u,w=Array.isArray||function(a){return"[object Array]"==o.call(a)},x=[],y={},z={timeout:function(a,b){return b.length&&(a.timeout=b[0]),a}},A,B;B=function(a){function b(a){var a=a.split("!"),b=x.length,c=a.pop(),d=a.length,c={url:c,origUrl:c,prefixes:a},e,f,g;for(f=0;f<d;f++)g=a[f].split("="),(e=z[g.shift()])&&(c=e(c,g));for(f=0;f<b;f++)c=x[f](c);return c}function g(a,e,f,g,h){var i=b(a),j=i.autoCallback;i.url.split(".").pop().split("?").shift(),i.bypass||(e&&(e=d(e)?e:e[a]||e[g]||e[a.split("/").pop().split("?")[0]]),i.instead?i.instead(a,e,f,g,h):(y[i.url]?i.noexec=!0:y[i.url]=1,f.load(i.url,i.forceCSS||!i.forceJS&&"css"==i.url.split(".").pop().split("?").shift()?"c":c,i.noexec,i.attrs,i.timeout),(d(e)||d(j))&&f.load(function(){k(),e&&e(i.origUrl,h,g),j&&j(i.origUrl,h,g),y[i.url]=2})))}function h(a,b){function c(a,c){if(a){if(e(a))c||(j=function(){var a=[].slice.call(arguments);k.apply(this,a),l()}),g(a,j,b,0,h);else if(Object(a)===a)for(n in m=function(){var b=0,c;for(c in a)a.hasOwnProperty(c)&&b++;return b}(),a)a.hasOwnProperty(n)&&(!c&&!--m&&(d(j)?j=function(){var a=[].slice.call(arguments);k.apply(this,a),l()}:j[n]=function(a){return function(){var b=[].slice.call(arguments);a&&a.apply(this,b),l()}}(k[n])),g(a[n],j,b,n,h))}else!c&&l()}var h=!!a.test,i=a.load||a.both,j=a.callback||f,k=j,l=a.complete||f,m,n;c(h?a.yep:a.nope,!!i),i&&c(i)}var i,j,l=this.yepnope.loader;if(e(a))g(a,0,l,0);else if(w(a))for(i=0;i<a.length;i++)j=a[i],e(j)?g(j,0,l,0):w(j)?B(j):Object(j)===j&&h(j,l);else Object(a)===a&&h(a,l)},B.addPrefix=function(a,b){z[a]=b},B.addFilter=function(a){x.push(a)},B.errorTimeout=1e4,null==b.readyState&&b.addEventListener&&(b.readyState="loading",b.addEventListener("DOMContentLoaded",A=function(){b.removeEventListener("DOMContentLoaded",A,0),b.readyState="complete"},0)),a.yepnope=k(),a.yepnope.executeStack=h,a.yepnope.injectJs=function(a,c,d,e,i,j){var k=b.createElement("script"),l,o,e=e||B.errorTimeout;k.src=a;for(o in d)k.setAttribute(o,d[o]);c=j?h:c||f,k.onreadystatechange=k.onload=function(){!l&&g(k.readyState)&&(l=1,c(),k.onload=k.onreadystatechange=null)},m(function(){l||(l=1,c(1))},e),i?k.onload():n.parentNode.insertBefore(k,n)},a.yepnope.injectCss=function(a,c,d,e,g,i){var e=b.createElement("link"),j,c=i?h:c||f;e.href=a,e.rel="stylesheet",e.type="text/css";for(j in d)e.setAttribute(j,d[j]);g||(n.parentNode.insertBefore(e,n),m(c,0))}})(this,document);
+
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/all/libraries/modernizr/modernizr.min.js?tq0nnj"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+yepnope({
+  test: Modernizr.matchmedia,
+  nope: '/sites/all/libraries/media-match/media.match.min.js'
+});
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_zGKjZ-O2vXo9JDp7xdHgCtFsgTHaDKNQe5t9dAwmB0c.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var _prum=[['id', '52e95df3abe53d2e33000000'], ['mark', 'firstbyte',
+      (new Date()).getTime()]]; (function() {
+      var s=document.getElementsByTagName('script')[0],
+      p=document.createElement('script');
+      p.async='async'; p.src='//rum-static.pingdom.net/prum.min.js';s.parentNode.insertBefore(p,s);})();
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_kDq7rHnU5nexyXM0Pum2UCz9RajMJbH8rXq_ytSRYbs.js"></script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_BX0ulZUmdIL7T26qOQaxEnbYjdVXv4bAMhhtyJ1qDNE.js"></script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_UmRrB-UFXjB2M0TNTJX1OHPY4ihdRnHXrGuavXlhuNI.js"></script>
+<script type="text/javascript" src="https://scholar.google.com/scholar_js/casa.js"></script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_D-eO96EHlBdAMfX70iF7rRmRokKJRvhXr1DUJbwJbW8.js"></script>
+<script type="text/javascript" src="//cdn.jsdelivr.net/qtip2/2.2.1/jquery.qtip.min.js"></script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_zsXNrZQCJB363epoGdzbQRET60K8jw76G8HZpkxOOvM.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+if(typeof window.MathJax === "undefined") window.MathJax = { menuSettings: { zoom: "Click" } };
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_hkuECaNUSDFlkmB-xLUQN6jT3KWKuigaamtoslB1D78.js"></script>
+<script type="text/javascript" src="https://www.google.com/recaptcha/api.js?hl=en&amp;render=explicit&amp;onload=drupalRecaptchaOnload"></script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_YHjsaEqc9JnGWDwQ4cf9mKhfKjxwlgwSQSpFjCkk4r8.js"></script>
+<script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=G-0K57TCX5BY"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "G-0K57TCX5BY", {"groups":"default","anonymize_ip":true});
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_JiWR4UoYrTJY8nHsIcL-J1r1Hd9omRHjriRMbjM-3ms.js"></script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_tVJbC-nIY95Gw3J-__nHSayB8tJCXnB9DXlBbggauB8.js"></script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_S1NLdHdtelRpbvp4r0uAmyOOJTDwZJ8jOECdvLqSxlg.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","setHasJsCookie":0,"ajaxPageState":{"theme":"jcore_1","theme_token":"k8d1thlDvHlyHegZ6_rfF7Wfbaamen5qQQcE_BnuZUI","js":{"sites\/all\/libraries\/enquire.js\/enquire.min.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/js\/highwire_panels_ajax_tab.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/highwire_markup_process\/js\/highwire_openurl.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/highwire_markup_process\/js\/highwire_google_scholar_sprinkle.js":1,"0":1,"1":1,"https:\/\/d33xdlntwy0kbs.cloudfront.net\/cshl_custom_medrxiv.js":1,"sites\/all\/modules\/contrib\/eu_cookie_compliance\/js\/eu_cookie_compliance.js":1,"sites\/default\/modules\/jnl_biorxiv_styles\/js\/adv-search-collection-toggle.js":1,"2":1,"sites\/all\/libraries\/modernizr\/modernizr.min.js":1,"3":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/jquery\/1.8\/jquery.min.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery-html-prefilter-3.5.0-backport.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"4":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.core.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.widget.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.button.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.mouse.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.draggable.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.position.min.js":1,"misc\/ui\/jquery.ui.position-1.13.0-backport.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.resizable.min.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.dialog.min.js":1,"misc\/ui\/jquery.ui.dialog-1.13.0-backport.js":1,"sites\/all\/modules\/contrib\/jquery_update\/replace\/ui\/ui\/minified\/jquery.ui.tooltip.min.js":1,"sites\/all\/modules\/contrib\/eu_cookie_compliance\/js\/jquery.cookie-1.4.1.min.js":1,"misc\/form-single-submit.js":1,"sites\/all\/modules\/highwire\/highwire\/js\/highwire.equal-heights.js":1,"sites\/all\/modules\/highwire\/highwire\/js\/highwire.panels-ajax-tab.js":1,"sites\/default\/modules\/jnl_biorxiv_styles\/js\/biorxiv-scripts.js":1,"sites\/all\/libraries\/colorbox\/jquery.colorbox-min.js":1,"sites\/all\/modules\/contrib\/colorbox\/js\/colorbox.js":1,"sites\/all\/modules\/contrib\/colorbox\/styles\/default\/colorbox_style.js":1,"https:\/\/scholar.google.com\/scholar_js\/casa.js":1,"sites\/all\/modules\/highwire\/highwire\/highwire_log\/highwire_log.js":1,"sites\/all\/modules\/highwire\/highwire\/highwire_nps_survey\/js\/nps_survey.js":1,"\/\/cdn.jsdelivr.net\/qtip2\/2.2.1\/jquery.qtip.min.js":1,"sites\/all\/modules\/highwire\/highwire\/js\/highwire.article-citation-author-tooltip.js":1,"sites\/all\/modules\/contrib\/panels_ajax_tab\/js\/panels_ajax_tab.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/highwire_markup_process\/js\/highwire_article_reference_popup.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/highwire_markup_process\/js\/highwire_at_symbol.js":1,"5":1,"sites\/all\/modules\/contrib\/captcha\/captcha.js":1,"misc\/textarea.js":1,"sites\/all\/modules\/contrib\/recaptcha\/js\/recaptcha.js":1,"https:\/\/www.google.com\/recaptcha\/api.js?hl=en\u0026render=explicit\u0026onload=drupalRecaptchaOnload":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/js\/highwire_share_dialog.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/js\/clipboard.min.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/js\/highwire_clipboard.js":1,"sites\/all\/modules\/highwire\/highwire\/highwire_citation\/plugins\/content_types\/js\/highwire_citation_export.js":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/js\/minipanel_dialog_link.js":1,"sites\/all\/modules\/contrib\/service_links\/js\/twitter_button.js":1,"sites\/all\/modules\/contrib\/service_links\/js\/facebook_like.js":1,"sites\/all\/modules\/contrib\/service_links\/js\/google_plus_one.js":1,"sites\/all\/modules\/highwire\/highwire\/js\/highwire.highwire-list-expand.js":1,"sites\/all\/modules\/contrib\/google_analytics\/googleanalytics.js":1,"https:\/\/www.googletagmanager.com\/gtag\/js?id=G-0K57TCX5BY":1,"6":1,"sites\/all\/modules\/highwire\/highwire\/js\/highwire.gtranslate.js":1,"sites\/all\/themes\/highwire\/jcore_1\/js\/hw_at_email_symbol.js":1,"sites\/all\/themes\/highwire\/jcore_1\/js\/theme-scripts.js":1,"sites\/all\/themes\/contrib\/omega\/omega\/js\/jquery.formalize.js":1,"sites\/all\/themes\/contrib\/omega\/omega\/js\/omega-mediaqueries.js":1,"sites\/all\/themes\/contrib\/omega\/omega\/js\/omega-equalheights.js":1,"sites\/all\/modules\/highwire\/highwire\/highwire_responsive\/js\/highwire-mediaqueries.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"misc\/ui\/jquery.ui.core.css":1,"misc\/ui\/jquery.ui.theme.css":1,"misc\/ui\/jquery.ui.button.css":1,"misc\/ui\/jquery.ui.resizable.css":1,"misc\/ui\/jquery.ui.dialog.css":1,"misc\/ui\/jquery.ui.tooltip.css":1,"modules\/comment\/comment.css":1,"sites\/all\/modules\/contrib\/date\/date_api\/date.css":1,"sites\/all\/modules\/contrib\/date\/date_popup\/themes\/datepicker.1.7.css":1,"modules\/field\/theme\/field.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_draw\/css\/highwire-draw.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_folders\/highwire_folders.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_responsive\/css\/highwire-responsive.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_saved_searches\/highwire_saved_searches.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_user\/highwire_user.css":1,"modules\/node\/node.css":1,"modules\/search\/search.css":1,"modules\/user\/user.css":1,"modules\/forum\/forum.css":1,"sites\/all\/modules\/contrib\/views\/css\/views.css":1,"sites\/all\/modules\/contrib\/ckeditor\/css\/ckeditor.css":1,"sites\/all\/modules\/contrib\/colorbox\/styles\/default\/colorbox_style.css":1,"sites\/all\/modules\/contrib\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire.style.highwire.css":1,"sites\/all\/modules\/highwire\/highwire\/css\/nlm-elements.css":1,"sites\/all\/modules\/contrib\/panels\/css\/panels.css":1,"sites\/default\/modules\/biorxiv\/css\/biorxiv.css":1,"public:\/\/ctools\/css\/263bfdb18936424f0ade19d6bd885f37.css":1,"\/\/cdn.jsdelivr.net\/qtip2\/2.2.1\/jquery.qtip.min.css":1,"sites\/all\/modules\/contrib\/panels_ajax_tab\/css\/panels_ajax_tab.css":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/css\/highwire_corrections.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire.style.markup.css":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/layouts\/highwire_2col_stacked\/highwire-2col-stacked.css":1,"sites\/all\/modules\/contrib\/forward\/forward.css":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/css\/highwire_share_link.css":1,"sites\/all\/modules\/highwire\/highwire\/plugins\/content_types\/css\/highwire_copy_permalink.css":1,"sites\/all\/modules\/contrib\/panels\/plugins\/layouts\/flexible\/flexible.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_collection\/css\/highwire_subject_collection.css":1,"sites\/all\/modules\/highwire\/highwire\/css\/highwire.highwire-list-expand.css":1,"0":1,"sites\/all\/modules\/contrib\/panels\/plugins\/layouts\/onecol\/onecol.css":1,"sites\/all\/modules\/contrib\/eu_cookie_compliance\/css\/eu_cookie_compliance.css":1,"sites\/all\/modules\/highwire\/highwire\/css\/highwire.gtranslate.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_theme_tools\/css\/font-hwicons.css":1,"sites\/all\/modules\/highwire\/highwire\/highwire_theme_tools\/css\/font-hwicons-glyphs.css":1,"1":1,"sites\/all\/themes\/highwire\/jcore_1\/eu_cookie_compliance.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/font-awesome-ie7.css":1,"https:\/\/cdn.jsdelivr.net\/npm\/@fortawesome\/fontawesome-free@6.7.2\/css\/all.min.css":1,"sites\/all\/themes\/contrib\/omega\/alpha\/css\/alpha-reset.css":1,"sites\/all\/themes\/contrib\/omega\/alpha\/css\/alpha-mobile.css":1,"sites\/all\/themes\/contrib\/omega\/alpha\/css\/alpha-alpha.css":1,"sites\/all\/themes\/contrib\/omega\/omega\/css\/formalize.css":1,"sites\/all\/themes\/contrib\/omega\/omega\/css\/omega-text.css":1,"sites\/all\/themes\/contrib\/omega\/omega\/css\/omega-branding.css":1,"sites\/all\/themes\/contrib\/omega\/omega\/css\/omega-menu.css":1,"sites\/all\/themes\/contrib\/omega\/omega\/css\/omega-forms.css":1,"sites\/all\/modules\/highwire\/highwire\/css\/highwire-forms.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/mobile-reset.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/font-awesome.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/forms.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/global.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/jquery-ui-elements.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/text.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/colors.css.less":1,"ie::normal::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default.css":1,"ie::normal::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default-normal.css":1,"ie::normal::sites\/all\/themes\/highwire\/jcore_1\/css\/grid\/jcore_default\/normal\/jcore-default-normal-30.css":1,"narrow::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default.css":1,"narrow::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default-narrow.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/grid\/jcore_default\/narrow\/jcore-default-narrow-30.css":1,"normal::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default.css":1,"normal::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default-normal.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/grid\/jcore_default\/normal\/jcore-default-normal-30.css":1,"wide::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default.css":1,"wide::sites\/all\/themes\/highwire\/jcore_1\/css\/jcore-1-jcore-default-wide.css":1,"sites\/all\/themes\/highwire\/jcore_1\/css\/grid\/jcore_default\/wide\/jcore-default-wide-30.css":1,"sites\/default\/modules\/jnl_biorxiv_styles\/css\/biorxiv-styles.css.less":1,"https:\/\/d33xdlntwy0kbs.cloudfront.net\/cshl_custom_medrxiv.css":1}},"colorbox":{"opacity":"0.85","current":"{current} of {total}","previous":"\u00ab Prev","next":"Next \u00bb","close":"Close","maxWidth":"98%","maxHeight":"98%","fixed":true,"mobiledetect":true,"mobiledevicewidth":"480px"},"highwire":{"nid":"1239231","apath":"\/medrxiv\/early\/2026\/06\/17\/2026.06.09.26355241.atom","pisa":"medrxiv;2026.06.09.26355241v1","ac":{"\/medrxiv\/early\/2026\/06\/17\/2026.06.09.26355241.atom":{"access":{"full":true},"pisa_id":"","apath":"\/medrxiv\/early\/2026\/06\/17\/2026.06.09.26355241.atom","jcode":"medrxiv"},"medrxiv;2026.06.09.26355241v1":{"access":{"full":true},"pisa_id":"medrxiv;2026.06.09.26355241v1","apath":"","jcode":"medrxiv"}},"processed":["highwire_math"],"markup":[{"requested":"abstract","variant":"abstract","view":"abstract","pisa":"medrxiv;2026.06.09.26355241v1"}],"modal_window_width":"560","share_modal_width":"560","share_modal_title":"Share this Article"},"jcarousel":{"ajaxPath":"\/jcarousel\/ajax\/views"},"instances":"{\u0022highwire_abstract_tooltip\u0022:{\u0022content\u0022:{\u0022text\u0022:\u0022\u0022},\u0022style\u0022:{\u0022tip\u0022:{\u0022width\u0022:20,\u0022height\u0022:20,\u0022border\u0022:1,\u0022offset\u0022:0,\u0022corner\u0022:true},\u0022classes\u0022:\u0022qtip-custom hw-tooltip hw-abstract-tooltip qtip-shadow qtip-rounded\u0022,\u0022classes_custom\u0022:\u0022hw-tooltip hw-abstract-tooltip\u0022},\u0022position\u0022:{\u0022at\u0022:\u0022right center\u0022,\u0022my\u0022:\u0022left center\u0022,\u0022viewport\u0022:true,\u0022adjust\u0022:{\u0022method\u0022:\u0022shift\u0022}},\u0022show\u0022:{\u0022event\u0022:\u0022mouseenter click \u0022,\u0022solo\u0022:true},\u0022hide\u0022:{\u0022event\u0022:\u0022mouseleave \u0022,\u0022fixed\u0022:1,\u0022delay\u0022:\u0022100\u0022}},\u0022highwire_author_tooltip\u0022:{\u0022content\u0022:{\u0022text\u0022:\u0022\u0022},\u0022style\u0022:{\u0022tip\u0022:{\u0022width\u0022:15,\u0022height\u0022:15,\u0022border\u0022:1,\u0022offset\u0022:0,\u0022corner\u0022:true},\u0022classes\u0022:\u0022qtip-custom hw-tooltip hw-author-tooltip qtip-shadow qtip-rounded\u0022,\u0022classes_custom\u0022:\u0022hw-tooltip hw-author-tooltip\u0022},\u0022position\u0022:{\u0022at\u0022:\u0022top center\u0022,\u0022my\u0022:\u0022bottom center\u0022,\u0022viewport\u0022:true,\u0022adjust\u0022:{\u0022method\u0022:\u0022\u0022}},\u0022show\u0022:{\u0022event\u0022:\u0022mouseenter \u0022,\u0022solo\u0022:true},\u0022hide\u0022:{\u0022event\u0022:\u0022mouseleave \u0022,\u0022fixed\u0022:1,\u0022delay\u0022:\u0022100\u0022}},\u0022highwire_reflinks_tooltip\u0022:{\u0022content\u0022:{\u0022text\u0022:\u0022\u0022},\u0022style\u0022:{\u0022tip\u0022:{\u0022width\u0022:15,\u0022height\u0022:15,\u0022border\u0022:1,\u0022mimic\u0022:\u0022top center\u0022,\u0022offset\u0022:0,\u0022corner\u0022:true},\u0022classes\u0022:\u0022qtip-custom hw-tooltip hw-ref-link-tooltip qtip-shadow qtip-rounded\u0022,\u0022classes_custom\u0022:\u0022hw-tooltip hw-ref-link-tooltip\u0022},\u0022position\u0022:{\u0022at\u0022:\u0022bottom left\u0022,\u0022my\u0022:\u0022top left\u0022,\u0022viewport\u0022:true,\u0022adjust\u0022:{\u0022method\u0022:\u0022flip\u0022}},\u0022show\u0022:{\u0022event\u0022:\u0022mouseenter \u0022,\u0022solo\u0022:true},\u0022hide\u0022:{\u0022event\u0022:\u0022mouseleave \u0022,\u0022fixed\u0022:1,\u0022delay\u0022:\u0022100\u0022}}}","qtipDebug":"{\u0022leaveElement\u0022:0}","panel_ajax_tab":{"path":"sites\/all\/modules\/contrib\/panels_ajax_tab"},"panels_ajax_pane":{"new-28877068-b9cb-4641-830b-b6b4638c98bb":"{\u0022encrypted\u0022:\u0022{\\\u0022encrypted\\\u0022:\\\u0022WcXnqrCYx3EwCtWYws\\\\\\\/MK2LK3ulZBVQYEbX4HBiII4z9bhxNfrn3Az7Laer1jjpAv14MLc2Q9E\\\\\\\/4RneWjeCQV1qEj9jP3P6QH6E6gW7O1ihnuHXE9cscId1u7dAmKpeIcg0Py4Fzt78s8cg4lGajtGbOtxuDP5jXHygSYjic3XEybU5wIr9Ee0+Ozuh6N6Uu2d16JXbtxgkmpsQKhAwUZ+8RuJ+jrtlfknXWXmp2OiwPoxE3bOJ9fAKxxlRxuN0UnLKRyCVXk63\\\\\\\/8DTLdKaysrfwYzEqwZId\\\\\\\/IWPfsdfN+ZkT49E\\\\\\\/G0b60jmxgujfITLs9\\\\\\\/WDmHVVZGh802exj\\\\\\\/+BsQG27L1Amnv9yhzvIuzszstuSUp2PoPsrHAPiIs0od9G9sMIMSzQ2vXS119+QNp+rp0gZianppXlz9S8ZCACXtXCOfYYC+uWX9j7saDIxxcRgTMdhqrs\\\\\\\/3iFdMKr80U\\\\\\\/dUTZuK26gtCizN3jGZwyK7IcnWqoSZpK6AYN06vWU+gCork\\\\\\\/JL165cxNKXXQqwEhG\\\\\\\/t3JoxNSZs68SqV53yj3syOFUABD6tiAAkHtt2VF+ccipod8wME7DCg7WOnj53XU21AXG30POTn1cHdGky7HRyv1HQWS9YUaR\\\\\\\/juDAmpT3R13jZTLcZ17L9BmaoZqICpu+Z\\\\\\\/qHncbyHytIUnmyXzbv0k8tYprAvWIHMv5I5D2PPBFvPFmZCymg0+zEIXvZf1PWzUUzQOQc4ISabXTVTbACJ12tnNXtVgbTJh7DkT4fQ\\\\\\\/4LisSPz+5wYm6UiVVcWSh2xyXTmg9F+FN7KEiowzij7zrWEPlJyKtC8xAhieDDsCtcFEJSaE1m\\\\\\\/uG6PwSiN9Kml1A005+FVBNEDUOqc7meL0+w2Ai8ob8\\\\\\\/ox3Xks6u8ahsPU6vAcJz\\\\\\\/ZOZEX+a+c1AyW\\\\\\\/fkNWPMMAiwT5YDFcP+gWXWa1wxvzTCjG4Xj32BNJrzqEM4pvjYmbV\\\\\\\/DgAAu\\\\\\\/J1kOjUnGXyLhX87HO442WydqnqfTOzf8+wkKv511cazt3lepwCBqPvwVYlKlx9l2AlvVK8lxwLRahXwD4haMXbQ0PCJgkUPt8dsEUAMkk\\\\\\\/NiiVNYlVRJlYR+Nbv+bDn0dQXfxyXoNXOu3RIT7NQnol14BBiZAtRSaYhxsJVUEIxqhpoPTTn9QJ\\\\\\\/OeDkRAUkPQL7nC3mKv+xTfuz82ctQ0CCCV0tFtzHJ32iU+oI4HOvJ\\\\\\\/glXaa9+kPGCMYMyGvZwSSPG9FNcryOsFkxiKsjq1n3hzZVdmhGbBGvFHJJMa597ranwmENPFkct83dWTrjcLuqRRzkAxlMCOEl83TuJZYbsnQzV7tNX5Voh5w3Xc\\\u0022,\\\u0022iv\\\u0022:\\\u0022eA7D3tHjXNYQjDdTU04Wsw==\\\u0022,\\\u0022salt\\\u0022:\\\u00228d5dcd1194eaf3f5060249ad66093448\\\u0022}\u0022,\u0022hmac\u0022:\u002231a32458d0f70a42dadb9b88fc10960dff3438280ab1decb13a12766a6ee98c7\u0022}"},"urlIsAjaxTrusted":{"\/content\/10.64898\/2026.06.09.26355241v1":true},"ws_fl":{"width":100,"height":21},"ws_gpo":{"size":"","annotation":"","lang":"","callback":"","width":300},"color":{"logo":"https:\/\/www.medrxiv.org\/sites\/default\/files\/medrxiv_inner_logo.png"},"highwire_list_expand":{"is_collapsed":"1"},"highwireResponsive":{"enquire_enabled":1,"breakpoints_configured":1,"breakpoints":{"zero":"all and (min-width: 0px)","xsmall":"all and (min-width: 380px)","narrow":"all and (min-width: 768px) and (min-device-width: 768px), (max-device-width: 800px) and (min-width: 768px) and (orientation:landscape)","normal":"all and (min-width: 980px) and (min-device-width: 980px), all and (max-device-width: 1024px) and (min-width: 1024px) and (orientation:landscape)","wide":"all and (min-width: 1220px)"}},"eu_cookie_compliance":{"popup_enabled":1,"popup_agreed_enabled":0,"popup_hide_agreed":0,"popup_clicking_confirmation":1,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv\u003E\n  \u003Cdiv class=\u0022popup-content info\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n      \u003Cp\u003EWe use cookies on this site to enhance your user experience. By clicking any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 role=\u0022dialog\u0022 aria-labelledby=\u0022Continue\u0022\n        class=\u0022agree-button eu-cookie-compliance-default-button\u0022\u003EContinue\u003C\/button\u003E\n                  \u003Cbutton type=\u0022button\u0022 role=\u0022dialog\u0022 aria-labelledby=\u0022Find out more\u0022\n        class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EFind out more\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv\u003E\n  \u003Cdiv class=\u0022popup-content info\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n          \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 role=\u0022dialog\u0022 aria-labelledby=\u0022Continue\u0022\n        class=\u0022agree-button eu-cookie-compliance-default-button\u0022\u003EContinue\u003C\/button\u003E\n                  \u003Cbutton type=\u0022button\u0022 role=\u0022dialog\u0022 aria-labelledby=\u0022Find out more\u0022\n        class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EFind out more\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":"768","popup_html_agreed":"\u003Cdiv\u003E\n  \u003Cdiv class=\u0022popup-content agreed\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n      \u003Ch2\u003EThank you for accepting cookies\u003C\/h2\u003E\u003Cp\u003EYou can now hide this message or find out more about cookies.\u003C\/p\u003E    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022hide-popup-button eu-cookie-compliance-hide-button\u0022\u003EHide\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button-thank-you\u0022 \u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","popup_use_bare_css":false,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"\/help\/cookie-policy","popup_link_new_window":1,"popup_position":null,"popup_language":"en","store_consent":false,"better_support_for_screen_readers":0,"reload_page":0,"domain":"","popup_eu_only_js":0,"cookie_lifetime":"365","cookie_session":false,"disagree_do_not_show_popup":0,"method":"default","whitelisted_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n      \u003Cp\u003E\u0026lt;h2\u0026gt;We use cookies on this site to enhance your user experience\u0026lt;\/h2\u0026gt;\u0026lt;p\u0026gt;You have given your consent for us to set cookies.\u0026lt;\/p\u0026gt;\u003C\/p\u003E\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button\u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E\n","withdraw_enabled":false},"googleanalytics":{"account":["G-0K57TCX5BY"],"trackOutbound":1,"trackMailto":1,"trackDownload":1,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackColorbox":1},"jnl_biorxiv_styles":{"defaultJCode":"medrxiv"},"omega":{"layouts":{"primary":"normal","order":["narrow","normal","wide"],"queries":{"narrow":"all and (min-width: 768px) and (min-device-width: 768px), (max-device-width: 800px) and (min-width: 768px) and (orientation:landscape)","normal":"all and (min-width: 980px) and (min-device-width: 980px), all and (max-device-width: 1024px) and (min-width: 1024px) and (orientation:landscape)","wide":"all and (min-width: 1220px)"}}}});
+//--><!]]>
+</script>
+    <!--[if lt IE 9]><script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+  </head>
+  <body class="html not-front not-logged-in page-node page-node- page-node-1239231 node-type-highwire-article context-content hw-default-jcode-medrxiv hw-article-type-article">
+<!-- Google Tag Manager -->
+<noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-P4HH5NV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<script type="text/javascript">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0];var j=d.createElement(s);var dl=l!='dataLayer'?'&l='+l:'';j.src='//www.googletagmanager.com/gtm.js?id='+i+dl;j.type='text/javascript';j.async=true;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-P4HH5NV');</script>
+<!-- End Google Tag Manager -->
+    <div id="skip-link">
+      <a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+    </div>
+        <div class="page clearfix page-box-shadows footer-borders panels-page panels-layout-jcore_2col" id="page">
+      <header id="section-header" class="section section-header">
+    
+  <div id="zone-branding" class="zone zone-branding clearfix print-display-block container-30">
+    <div class="grid-15 prefix-1 region region-branding print-display-block" id="region-branding">
+  <div class="region-inner region-branding-inner">
+        <div class="branding-data clearfix">
+            <div class="logo-img">
+        <a href="/" rel="home" class="" data-icon-position="" data-hide-link-title="0"><img alt="medRxiv" src="https://www.medrxiv.org/sites/default/files/medrxiv_inner_logo.png" /></a>      </div>
+                </div>
+          </div>
+</div><div class="grid-11 suffix-1 region region-branding-second print-hidden" id="region-branding-second">
+  <div class="region-inner region-branding-second-inner">
+    <div class="block block-system block-menu block-main-menu block-system-main-menu odd block-without-title" id="block-system-main-menu">
+  <div class="block-inner clearfix">
+                
+    <div class="content clearfix">
+      <nav class="menubar-nav"><ul class="menu" role="menu"><li class="first leaf" role="menuitem"><a href="/" title="" class="" data-icon-position="" data-hide-link-title="0">Home</a></li>
+<li class="leaf" role="menuitem"><a href="/content/about-medrxiv" class="" data-icon-position="" data-hide-link-title="0">About</a></li>
+<li class="leaf" role="menuitem"><a href="/submit-a-manuscript" class="" data-icon-position="" data-hide-link-title="0">Submit</a></li>
+<li class="last leaf" role="menuitem"><a href="/content/alertsrss" title="" class="" data-icon-position="" data-hide-link-title="0">ALERTS / RSS</a></li>
+</ul></nav>    </div>
+  </div>
+</div><div class="block block-panels-mini block-biorxiv-search-box block-panels-mini-biorxiv-search-box even block-without-title" id="block-panels-mini-biorxiv-search-box">
+  <div class="block-inner clearfix">
+                
+    <div class="content clearfix">
+      <div class="panel-display panel-1col clearfix" id="mini-panel-biorxiv_search_box">
+  <div class="panel-panel panel-col">
+    <div><div class="panel-pane pane-highwire-seach-quicksearch" >
+  
+      
+  
+  <div class="pane-content">
+    <form class="highwire-quicksearch button-style-mini button-style-mini" action="/content/10.64898/2026.06.09.26355241v1" method="post" id="highwire-search-quicksearch-form-0" accept-charset="UTF-8"><div><div class="form-item form-item-label-invisible form-type-textfield form-item-keywords">
+  <label class="element-invisible" for="search_rightsidebar_keywords_200152291">Search for this keyword </label>
+ <input placeholder="Search" type="text" id="search_rightsidebar_keywords_200152291" name="keywords" value="" size="60" maxlength="128" class="form-text" />
+</div>
+<div class="button-wrapper button-mini"><span class="icon-search"></span><input data-icon-only="1" data-font-icon="icon-search" data-icon-position="after" type="submit" id="search_rightsidebar_submit_1060614117" name="op" value="Search" class="form-submit" /></div><input type="hidden" name="form_build_id" value="form-bxceh9yep0MASC2nEo4c1AAb2NaUdqPkvkS581bFNbM" />
+<input type="hidden" name="form_id" value="highwire_search_quicksearch_form_0" />
+</div></form>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-custom pane-2 advanced-search-link" >
+  
+      
+  
+  <div class="pane-content">
+    <a href="/search">Advanced Search</a>  </div>
+
+  
+  </div>
+</div>
+  </div>
+</div>
+    </div>
+  </div>
+</div>  </div>
+</div>  </div>
+  
+  <div id="zone-header" class="zone zone-header clearfix container-30">
+  	      </div>
+</header>    
+      <section id="section-content" class="section section-content">
+    
+  <div id="zone-content" class="zone zone-content clearfix container-30">    
+        
+    <div class="grid-28 suffix-1 prefix-1 region region-content" id="region-content">
+  <div class="region-inner region-content-inner">
+    <a id="main-content"></a>
+                        <div class="block block-system block-main block-system-main odd block-without-title" id="block-system-main">
+  <div class="block-inner clearfix">
+                
+    <div class="content clearfix">
+      <div class="panel-display panels-960-layout jcore-2col-layout" >
+	  
+  <div class="panel-row-wrapper clearfix">
+		
+		<div class="main-content-wrapper grid-17 suffix-1 alpha">
+			<div class="panel-panel panel-region-content">
+			  <div class="inside"><div class="panel-pane pane-highwire-article-citation" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="highwire-article-citation highwire-citation-type-highwire-article node1239231" data-node-nid="1239231" id="node-1239231--21285227589" data-pisa="medrxiv;2026.06.09.26355241v1" data-pisa-master="medrxiv;2026.06.09.26355241" data-apath="/medrxiv/early/2026/06/17/2026.06.09.26355241.atom" data-hw-author-tooltip-instance=""><div  class="highwire-cite highwire-cite-highwire-article highwire-citation-medrxiv-article-top clearfix has-author-tooltip" >
+
+  
+      <h1 class="highwire-cite-title" id="page-title">Impact of the disposable vape ban in Great Britain: a representative interrupted time-series study 2022-2026</h1>  
+      <div  class="highwire-cite-authors" ><span  class="highwire-citation-authors"><span class="highwire-citation-author first hw-author-orcid-logo-wrapper" data-delta="0"><a href="http://orcid.org/0000-0001-9410-8343" target="_blank" class="hw-author-orcid-logo link-icon-only link-icon"><span class="hw-icon-orcid hw-icon-color-orcid"></span> <span class="title element-invisible">View ORCID Profile</span></a><span class="nlm-given-names">Harry</span> <span class="nlm-surname">Tattan-Birch</span></span>, <span class="highwire-citation-author hw-author-orcid-logo-wrapper" data-delta="1"><a href="http://orcid.org/0000-0001-5658-6168" target="_blank" class="hw-author-orcid-logo link-icon-only link-icon"><span class="hw-icon-orcid hw-icon-color-orcid"></span> <span class="title element-invisible">View ORCID Profile</span></a><span class="nlm-given-names">Sarah E.</span> <span class="nlm-surname">Jackson</span></span>, <span class="highwire-citation-author hw-author-orcid-logo-wrapper" data-delta="2"><a href="http://orcid.org/0000-0001-9963-8693" target="_blank" class="hw-author-orcid-logo link-icon-only link-icon"><span class="hw-icon-orcid hw-icon-color-orcid"></span> <span class="title element-invisible">View ORCID Profile</span></a><span class="nlm-given-names">Vera</span> <span class="nlm-surname">Buss</span></span>, <span class="highwire-citation-author hw-author-orcid-logo-wrapper" data-delta="3"><a href="http://orcid.org/0000-0001-8494-5105" target="_blank" class="hw-author-orcid-logo link-icon-only link-icon"><span class="hw-icon-orcid hw-icon-color-orcid"></span> <span class="title element-invisible">View ORCID Profile</span></a><span class="nlm-given-names">Sharon</span> <span class="nlm-surname">Cox</span></span>, <span class="highwire-citation-author hw-author-orcid-logo-wrapper" data-delta="4"><a href="http://orcid.org/0000-0003-4033-442X" target="_blank" class="hw-author-orcid-logo link-icon-only link-icon"><span class="hw-icon-orcid hw-icon-color-orcid"></span> <span class="title element-invisible">View ORCID Profile</span></a><span class="nlm-given-names">Lion</span> <span class="nlm-surname">Shahab</span></span>, <span class="highwire-citation-author hw-author-orcid-logo-wrapper" data-delta="5"><a href="http://orcid.org/0000-0002-2961-8838" target="_blank" class="hw-author-orcid-logo link-icon-only link-icon"><span class="hw-icon-orcid hw-icon-color-orcid"></span> <span class="title element-invisible">View ORCID Profile</span></a><span class="nlm-given-names">Loren</span> <span class="nlm-surname">Kock</span></span>, <span class="highwire-citation-author hw-author-orcid-logo-wrapper" data-delta="6"><a href="http://orcid.org/0000-0001-7411-4260" target="_blank" class="hw-author-orcid-logo link-icon-only link-icon"><span class="hw-icon-orcid hw-icon-color-orcid"></span> <span class="title element-invisible">View ORCID Profile</span></a><span class="nlm-given-names">Linda</span> <span class="nlm-surname">Bauld</span></span>, <span class="highwire-citation-author hw-author-orcid-logo-wrapper" data-delta="7"><a href="http://orcid.org/0000-0002-2797-5428" target="_blank" class="hw-author-orcid-logo link-icon-only link-icon"><span class="hw-icon-orcid hw-icon-color-orcid"></span> <span class="title element-invisible">View ORCID Profile</span></a><span class="nlm-given-names">Jamie</span> <span class="nlm-surname">Brown</span></span></span></div>
+  
+      <div  class="highwire-cite-metadata" ><span  class="highwire-cite-metadata-doi highwire-cite-metadata"><span class="label">doi:</span> https://doi.org/10.64898/2026.06.09.26355241 </span></div>
+  
+  
+  
+</div>
+<div id="hw-article-author-popups-node-1239231--21285227589" style="display: none;"><div class="author-tooltip-0"><div class="author-tooltip-name">Harry Tattan-Birch </div><div class="author-tooltip-affiliation"><span class="author-tooltip-text"><div class='author-affiliation'><span class='nlm-sup'>1</span><span class='nlm-institution'>Department of Behavioural Science and Health, University College London</span>, London, <span class='nlm-country'>United Kingdom</span></div>PhD</span></div><ul class="author-tooltip-find-more"><li class="author-tooltip-gs-link first"><a href="/lookup/google-scholar?link_type=googlescholar&amp;gs_type=author&amp;author%5B0%5D=Harry%2BTattan-Birch%2B" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on Google Scholar</a></li><li class="author-tooltip-pubmed-link"><a href="/lookup/external-ref?access_num=Tattan-Birch%20H&amp;link_type=AUTHORSEARCH" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on PubMed</a></li><li class="author-site-search-link"><a href="/search/author1%3AHarry%2BTattan-Birch%2B" rel="nofollow" class="" data-icon-position="" data-hide-link-title="0">Search for this author on this site</a></li><li class="author-orcid-link"><a href="http://orcid.org/0000-0001-9410-8343" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">ORCID record for Harry Tattan-Birch</a></li><li class="author-corresp-email-link last"><span>For correspondence: 
+<a href="/cdn-cgi/l/email-protection#4c2462382d38382d22612e253e2f24372d3831392f20622d2f623927" class="" data-icon-position="" data-hide-link-title="0">h.tattan-birch{at}ucl.ac.uk</a></span></li></ul></div><div class="author-tooltip-1"><div class="author-tooltip-name">Sarah E. Jackson </div><div class="author-tooltip-affiliation"><span class="author-tooltip-text"><div class='author-affiliation'><span class='nlm-sup'>1</span><span class='nlm-institution'>Department of Behavioural Science and Health, University College London</span>, London, <span class='nlm-country'>United Kingdom</span></div>PhD</span></div><ul class="author-tooltip-find-more"><li class="author-tooltip-gs-link first"><a href="/lookup/google-scholar?link_type=googlescholar&amp;gs_type=author&amp;author%5B0%5D=Sarah%2BE.%2BJackson%2B" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on Google Scholar</a></li><li class="author-tooltip-pubmed-link"><a href="/lookup/external-ref?access_num=Jackson%20SE&amp;link_type=AUTHORSEARCH" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on PubMed</a></li><li class="author-site-search-link"><a href="/search/author1%3ASarah%2BE.%2BJackson%2B" rel="nofollow" class="" data-icon-position="" data-hide-link-title="0">Search for this author on this site</a></li><li class="author-orcid-link last"><a href="http://orcid.org/0000-0001-5658-6168" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">ORCID record for Sarah E. Jackson</a></li></ul></div><div class="author-tooltip-2"><div class="author-tooltip-name">Vera Buss </div><div class="author-tooltip-affiliation"><span class="author-tooltip-text"><div class='author-affiliation'><span class='nlm-sup'>1</span><span class='nlm-institution'>Department of Behavioural Science and Health, University College London</span>, London, <span class='nlm-country'>United Kingdom</span></div><div class='author-affiliation'><span class='nlm-sup'>2</span><span class='nlm-institution'>Behavioural Research UK</span>, London, <span class='nlm-country'>United Kingdom</span></div>PhD</span></div><ul class="author-tooltip-find-more"><li class="author-tooltip-gs-link first"><a href="/lookup/google-scholar?link_type=googlescholar&amp;gs_type=author&amp;author%5B0%5D=Vera%2BBuss%2B" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on Google Scholar</a></li><li class="author-tooltip-pubmed-link"><a href="/lookup/external-ref?access_num=Buss%20V&amp;link_type=AUTHORSEARCH" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on PubMed</a></li><li class="author-site-search-link"><a href="/search/author1%3AVera%2BBuss%2B" rel="nofollow" class="" data-icon-position="" data-hide-link-title="0">Search for this author on this site</a></li><li class="author-orcid-link last"><a href="http://orcid.org/0000-0001-9963-8693" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">ORCID record for Vera Buss</a></li></ul></div><div class="author-tooltip-3"><div class="author-tooltip-name">Sharon Cox </div><div class="author-tooltip-affiliation"><span class="author-tooltip-text"><div class='author-affiliation'><span class='nlm-sup'>1</span><span class='nlm-institution'>Department of Behavioural Science and Health, University College London</span>, London, <span class='nlm-country'>United Kingdom</span></div><div class='author-affiliation'><span class='nlm-sup'>2</span><span class='nlm-institution'>Behavioural Research UK</span>, London, <span class='nlm-country'>United Kingdom</span></div>PhD</span></div><ul class="author-tooltip-find-more"><li class="author-tooltip-gs-link first"><a href="/lookup/google-scholar?link_type=googlescholar&amp;gs_type=author&amp;author%5B0%5D=Sharon%2BCox%2B" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on Google Scholar</a></li><li class="author-tooltip-pubmed-link"><a href="/lookup/external-ref?access_num=Cox%20S&amp;link_type=AUTHORSEARCH" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on PubMed</a></li><li class="author-site-search-link"><a href="/search/author1%3ASharon%2BCox%2B" rel="nofollow" class="" data-icon-position="" data-hide-link-title="0">Search for this author on this site</a></li><li class="author-orcid-link last"><a href="http://orcid.org/0000-0001-8494-5105" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">ORCID record for Sharon Cox</a></li></ul></div><div class="author-tooltip-4"><div class="author-tooltip-name">Lion Shahab </div><div class="author-tooltip-affiliation"><span class="author-tooltip-text"><div class='author-affiliation'><span class='nlm-sup'>1</span><span class='nlm-institution'>Department of Behavioural Science and Health, University College London</span>, London, <span class='nlm-country'>United Kingdom</span></div><div class='author-affiliation'><span class='nlm-sup'>2</span><span class='nlm-institution'>Behavioural Research UK</span>, London, <span class='nlm-country'>United Kingdom</span></div>PhD</span></div><ul class="author-tooltip-find-more"><li class="author-tooltip-gs-link first"><a href="/lookup/google-scholar?link_type=googlescholar&amp;gs_type=author&amp;author%5B0%5D=Lion%2BShahab%2B" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on Google Scholar</a></li><li class="author-tooltip-pubmed-link"><a href="/lookup/external-ref?access_num=Shahab%20L&amp;link_type=AUTHORSEARCH" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on PubMed</a></li><li class="author-site-search-link"><a href="/search/author1%3ALion%2BShahab%2B" rel="nofollow" class="" data-icon-position="" data-hide-link-title="0">Search for this author on this site</a></li><li class="author-orcid-link last"><a href="http://orcid.org/0000-0003-4033-442X" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">ORCID record for Lion Shahab</a></li></ul></div><div class="author-tooltip-5"><div class="author-tooltip-name">Loren Kock </div><div class="author-tooltip-affiliation"><span class="author-tooltip-text"><div class='author-affiliation'><span class='nlm-sup'>1</span><span class='nlm-institution'>Department of Behavioural Science and Health, University College London</span>, London, <span class='nlm-country'>United Kingdom</span></div></span></div><ul class="author-tooltip-find-more"><li class="author-tooltip-gs-link first"><a href="/lookup/google-scholar?link_type=googlescholar&amp;gs_type=author&amp;author%5B0%5D=Loren%2BKock%2B" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on Google Scholar</a></li><li class="author-tooltip-pubmed-link"><a href="/lookup/external-ref?access_num=Kock%20L&amp;link_type=AUTHORSEARCH" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on PubMed</a></li><li class="author-site-search-link"><a href="/search/author1%3ALoren%2BKock%2B" rel="nofollow" class="" data-icon-position="" data-hide-link-title="0">Search for this author on this site</a></li><li class="author-orcid-link last"><a href="http://orcid.org/0000-0002-2961-8838" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">ORCID record for Loren Kock</a></li></ul></div><div class="author-tooltip-6"><div class="author-tooltip-name">Linda Bauld </div><div class="author-tooltip-affiliation"><span class="author-tooltip-text"><div class='author-affiliation'><span class='nlm-sup'>2</span><span class='nlm-institution'>Behavioural Research UK</span>, London, <span class='nlm-country'>United Kingdom</span></div><div class='author-affiliation'><span class='nlm-sup'>3</span><span class='nlm-institution'>Usher Institute, College of Medicine and Veterinary Medicine, University of Edinburgh</span>, Edinburgh, <span class='nlm-country'>United Kingdom</span></div>PhD</span></div><ul class="author-tooltip-find-more"><li class="author-tooltip-gs-link first"><a href="/lookup/google-scholar?link_type=googlescholar&amp;gs_type=author&amp;author%5B0%5D=Linda%2BBauld%2B" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on Google Scholar</a></li><li class="author-tooltip-pubmed-link"><a href="/lookup/external-ref?access_num=Bauld%20L&amp;link_type=AUTHORSEARCH" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on PubMed</a></li><li class="author-site-search-link"><a href="/search/author1%3ALinda%2BBauld%2B" rel="nofollow" class="" data-icon-position="" data-hide-link-title="0">Search for this author on this site</a></li><li class="author-orcid-link last"><a href="http://orcid.org/0000-0001-7411-4260" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">ORCID record for Linda Bauld</a></li></ul></div><div class="author-tooltip-7"><div class="author-tooltip-name">Jamie Brown </div><div class="author-tooltip-affiliation"><span class="author-tooltip-text"><div class='author-affiliation'><span class='nlm-sup'>1</span><span class='nlm-institution'>Department of Behavioural Science and Health, University College London</span>, London, <span class='nlm-country'>United Kingdom</span></div><div class='author-affiliation'><span class='nlm-sup'>2</span><span class='nlm-institution'>Behavioural Research UK</span>, London, <span class='nlm-country'>United Kingdom</span></div>PhD</span></div><ul class="author-tooltip-find-more"><li class="author-tooltip-gs-link first"><a href="/lookup/google-scholar?link_type=googlescholar&amp;gs_type=author&amp;author%5B0%5D=Jamie%2BBrown%2B" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on Google Scholar</a></li><li class="author-tooltip-pubmed-link"><a href="/lookup/external-ref?access_num=Brown%20J&amp;link_type=AUTHORSEARCH" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">Find this author on PubMed</a></li><li class="author-site-search-link"><a href="/search/author1%3AJamie%2BBrown%2B" rel="nofollow" class="" data-icon-position="" data-hide-link-title="0">Search for this author on this site</a></li><li class="author-orcid-link last"><a href="http://orcid.org/0000-0002-2797-5428" target="_blank" title="Open in new tab" class="" data-icon-position="" data-hide-link-title="0">ORCID record for Jamie Brown</a></li></ul></div></div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-panel-tabs pane-panels-ajax-tab-tabs" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="item-list"><ul class="tabs inline panels-ajax-tab"><li class="first"><a href="/content/10.64898/2026.06.09.26355241v1" class="panels-ajax-tab-tab" data-panel-name="biorxiv_tab_art" data-target-id="highwire_article_tabs" data-entity-context="node:1239231" data-trigger="" data-url-enabled="1">Abstract</a><a href="/panels_ajax_tab/biorxiv_tab_art/node:1239231/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li><li><a href="/content/10.64898/2026.06.09.26355241v1.full-text" class="panels-ajax-tab-tab" data-panel-name="article_tab_full_text" data-target-id="highwire_article_tabs" data-entity-context="node:1239231" data-trigger="full-text" data-url-enabled="1">Full Text</a><a href="/panels_ajax_tab/article_tab_full_text/node:1239231/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li><li><a href="/content/10.64898/2026.06.09.26355241v1.article-info" class="panels-ajax-tab-tab" data-panel-name="biorxiv_tab_info" data-target-id="highwire_article_tabs" data-entity-context="node:1239231" data-trigger="article-info" data-url-enabled="1">Info/History</a><a href="/panels_ajax_tab/biorxiv_tab_info/node:1239231/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li><li><a href="/content/10.64898/2026.06.09.26355241v1.article-metrics" class="panels-ajax-tab-tab" data-panel-name="article_tab_metrics" data-target-id="highwire_article_tabs" data-entity-context="node:1239231" data-trigger="article-metrics" data-url-enabled="1">Metrics</a><a href="/panels_ajax_tab/article_tab_metrics/node:1239231/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li><li><a href="/content/10.64898/2026.06.09.26355241v1.supplementary-material" class="panels-ajax-tab-tab" data-panel-name="biorxiv_tab_data" data-target-id="highwire_article_tabs" data-entity-context="node:1239231" data-trigger="supplementary-material" data-url-enabled="1">Supplementary material</a><a href="/panels_ajax_tab/biorxiv_tab_data/node:1239231/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li><li><a href="/content/10.64898/2026.06.09.26355241v1.external-links" class="panels-ajax-tab-tab" data-panel-name="article_tab_data_code" data-target-id="highwire_article_tabs" data-entity-context="node:1239231" data-trigger="external-links" data-url-enabled="1">Data/Code</a><a href="/panels_ajax_tab/article_tab_data_code/node:1239231/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li><li class="last"><a href="/content/10.64898/2026.06.09.26355241v1.full.pdf+html" class="panels-ajax-tab-tab" data-panel-name="biorxiv_tab_pdf" data-target-id="highwire_article_tabs" data-entity-context="node:1239231" data-trigger="full.pdf+html" data-url-enabled="1"><i class="icon-file-alt"></i> Preview PDF</a><a href="/panels_ajax_tab/biorxiv_tab_pdf/node:1239231/1" rel="nofollow" style="display:none" class="js-crawler-link"></a></li></ul></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-panel-tabs-container" >
+  
+      
+  
+  <div class="pane-content">
+    <div data-panels-ajax-tab-preloaded="biorxiv_tab_art" id="panels-ajax-tab-container-highwire_article_tabs" class="panels-ajax-tab-container"><div class="panels-ajax-tab-loading" style ="display:none"><img class="loading" src="https://www.medrxiv.org/sites/all/modules/contrib/panels_ajax_tab/images/loading.gif" alt="Loading" title="Loading" /></div><div class="panels-ajax-tab-wrap-biorxiv_tab_art"><div class="panel-display panel-1col clearfix" >
+  <div class="panel-panel panel-col">
+    <div><div class="panel-pane pane-highwire-markup" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="highwire-markup"><div xmlns="http://www.w3.org/1999/xhtml" data-highwire-cite-ref-tooltip-instance="highwire_reflinks_tooltip" class="content-block-markup" xmlns:xhtml="http://www.w3.org/1999/xhtml"><div class="article abstract-view "><span class="highwire-journal-article-marker-start"></span><div class="section abstract" id="abstract-1"><h2 class="">Abstract</h2><div id="sec-1" class="subsection"><p id="p-2"><strong>Objective</strong> To examine changes in vaping and smoking trends following the announcement and implementation of the disposable vape ban in Great Britain.</p></div><div id="sec-2" class="subsection"><p id="p-3"><strong>Design</strong> Interrupted time-series analysis of representative monthly cross-sectional data from the Smoking Toolkit Study.</p></div><div id="sec-3" class="subsection"><p id="p-4"><strong>Setting</strong> Great Britain.</p></div><div id="sec-4" class="subsection"><p id="p-5"><strong>Participants</strong> 118,946 adults (≥16y), including 12,042 young adults (16-24y), surveyed between Jan-2022 and Feb-2026.</p></div><div id="sec-5" class="subsection"><p id="p-6"><strong>Main outcome measures</strong> Changes in trends in disposable vape use among vapers, and current vaping and smoking prevalence, using seasonally-adjusted generalised additive models with comparisons against a no-ban counterfactual in which pre-announcement trends continued unchanged.</p></div><div id="sec-6" class="subsection"><p id="p-7"><strong>Results</strong> The proportion of vapers mainly using disposable devices began to decline following the announcement of the ban in Jan-2024, with the fall accelerating after implementation in June-2025. By Feb-2026, 5.6% (95%CI 4.6-6.9) of adult vapers and 7.1% (5.1-10.1) of young adult vapers mainly used disposables, compared with 62.0% (53.6-71.8) and 63.6% (52.7-76.7), respectively, under a no-ban counterfactual. Increases in vaping prevalence slowed post-announcement and plateaued post-implementation; by Feb-2026, prevalence was lower than the no-ban counterfactual in adults (13.6% v 18.8%; difference −5.2 percentage points, 95%CI −7.1 to −3.3) and young adults (27.8% v 39.1%; −11.3, −18.6 to −4.1). Declines in smoking prevalence stalled among adults and reversed among young adults post-announcement, before shifting downward again post-implementation; by Feb-2026, smoking prevalence was similar to the no-ban counterfactual in adults (difference +0.9 percentage points, −0.5 to +2.2) but possibly higher in young adults (+3.3, −0.5 to +7.1).</p></div><div id="sec-7" class="subsection"><p id="p-8"><strong>Conclusions</strong> The disposable vape ban in Great Britain was associated with substantial changes after both announcement and implementation, including a marked reduction in disposable vape use and a slowing then plateauing of growth in overall vaping prevalence. However, declines in smoking also temporarily slowed—and among young adults, reversed—after the announcement, before downward trends resumed after implementation.</p></div><div id="sec-8" class="subsection"><p><strong>What is already known on this topic</strong></p><ul class="list-unord " id="list-1"><li id="list-item-1"><p id="p-9">A ban on disposable vapes across the UK was announced in January 2024 and implemented in June 2025, following a rapid rise in use, particularly among youth and young adults.</p></li><li id="list-item-2"><p id="p-10">Early data indicated a shift from disposable to reusable vapes following the announcement of the ban.</p></li><li id="list-item-3"><p id="p-11">However, evidence is limited on the impact of the ban’s actual implementation on disposable vape use and on broader changes in vaping and smoking prevalence.</p></li></ul></div><div id="sec-9" class="subsection"><p><strong>What this study adds</strong></p><ul class="list-unord " id="list-2"><li id="list-item-4"><p id="p-12">Use of disposable vapes among people who vape declined after the announcement of the ban and fell more steeply after it was implemented.</p></li><li id="list-item-5"><p id="p-13">Growth in vaping prevalence slowed after the announcement and plateaued after implementation, both overall and in young adults.</p></li><li id="list-item-6"><p id="p-14">Declines in smoking prevalence slowed among all adults, and among young adults reversed after the announcement, before resuming after implementation.</p></li></ul></div></div><h3>Competing Interest Statement</h3><p id="p-15">The authors have declared no competing interest.</p><h3>Clinical Protocols</h3><p id="p-16">
+<a href="https://osf.io/beac8">https://osf.io/beac8</a>
+</p><h3>Author Declarations</h3><p id="p-17">I confirm all relevant ethical guidelines have been followed, and any necessary IRB and/or ethics committee approvals have been obtained.</p><p id="p-18">Yes</p><p id="p-19">The details of the IRB/oversight body that provided approval or exemption for the research described are given below:</p><p id="p-20">Participants provided informed consent, and the UCL Ethics Committee gave ethical approval for the Smoking Toolkit Study (ID 0498/001).</p><p id="p-21">I confirm that all necessary patient/participant consent has been obtained and the appropriate institutional forms have been archived, and that any patient/participant/sample identifiers included were not known to anyone (e.g., hospital staff, patients or participants themselves) outside the research group so cannot be used to identify individuals.</p><p id="p-22">Yes</p><p id="p-23">I understand that all clinical trials and any other prospective interventional studies must be registered with an ICMJE-approved registry, such as <a href="https://ClinicalTrials.gov">ClinicalTrials.gov</a>. I confirm that any such study reported in the manuscript has been registered and the trial registration ID is provided (note: if posting a prospective study registered retrospectively, please provide a statement in the trial ID field explaining why the study was not registered in advance).</p><p id="p-24">Yes</p><p id="p-25">I have followed all appropriate research reporting guidelines, such as any relevant EQUATOR Network research reporting checklist(s) and other pertinent material, if applicable.</p><p id="p-26">Yes</p><div class="section data-availability" id="sec-30"><h2 class="">Data Availability</h2><p id="p-80">Monthly data and analysis code were provided openly to all through the Open Science Framework (<a href="https://osf.io/beac8">https://osf.io/beac8</a>).</p></div><div class="funding-group"><h2>Funder Information Declared</h2><div class="award-group" id="award-group-1"><span class="funding-source">Cancer Research UK, <span class="institution-wrap"><span class="institution-id">https://ror.org/054225q67</span></span></span><span class="award-id" id="award-id-1">, PRCRPG-Nov21\100002</span></div><div class="award-group" id="award-group-2"><span class="funding-source">Economic and Social Research Council, <span class="institution-wrap"><span class="institution-id">https://ror.org/03n0ht308</span></span></span><span class="award-id" id="award-id-2">, ES/Y001044/1</span></div></div><span class="highwire-journal-article-marker-end"></span></div><span class="related-urls"></span></div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-biorxiv-copyright" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="field field-name-field-highwire-copyright field-type-text field-label-inline clearfix"><div class="field-label">Copyright&nbsp;</div><div class="field-items"><div class="field-item even">The copyright holder for this preprint is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.<span class="license-type"> It is made available under a <a href="http://creativecommons.org/licenses/by-nc/4.0/" class="" data-icon-position="" data-hide-link-title="0">CC-BY-NC 4.0 International license</a>.</span></div></div></div>  </div>
+
+  
+  </div>
+</div>
+  </div>
+</div>
+</div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-back-to-top" >
+  
+      
+  
+  <div class="pane-content">
+    <a href="#page" class="back-to-top" data-icon-position="" data-hide-link-title="0"><span class="icon-chevron-up"></span> Back to top</a>  </div>
+
+  
+  </div>
+</div>
+			</div>
+		</div>
+		
+		<div class="sidebar-right-wrapper grid-10 omega">
+			<div class="panel-panel panel-region-sidebar-right">
+			  <div class="inside"><div class="panel-pane pane-highwire-node-pager" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="pager highwire-pager pager-mini clearfix highwire-node-pager highwire-article-pager"><span class="pager-prev"><a href="/content/10.64898/2026.06.16.26355686v1" title="Silent Manipulation of Mental Health Treatment Recommendations from a Large Language Model" rel="prev" class="pager-link-prev link-icon"><span class="icon-circle-arrow-left"></span> <span class="title">Previous</span></a></span><span class="pager-next"><a href="/content/10.1101/2025.03.28.25324751v1" title="WITHDRAWN: Multiple and novel molecular mechanisms in TUBA1A-related tubulinopathy: insights from deep clinical and neuroradiological phenotyping" rel="next" class="pager-link-next link-icon-right link-icon"><span class="title">Next</span> <span class="icon-circle-arrow-right"></span></a></span></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-custom pane-1" >
+  
+      
+  
+  <div class="pane-content">
+    Posted&nbsp;June 17, 2026.  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-panels-mini pane-biorxiv-art-tools" >
+  
+      
+  
+  <div class="pane-content">
+    <div id="mini-panel-biorxiv_art_tools" class="highwire-2col-stacked panel-display">
+	  
+  <div class="panel-row-wrapper clearfix">
+		<div class="content-left-wrapper content-column">
+          <div class="panel-panel panel-region-content-left">
+            <div class="inside"><div class="panel-pane pane-highwire-variant-link" >
+  
+      
+  
+  <div class="pane-content">
+    <a href="/content/10.64898/2026.06.09.26355241v1.full.pdf" target="_self" class="article-dl-pdf-link link-icon"><span class="icon-external-link-sign"></span> <span class="title">Download PDF</span></a>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-biorxiv-supplementary-fragment" >
+  
+      
+  
+  <div class="pane-content">
+    <p><a href="/content/10.64898/2026.06.09.26355241v1.supplementary-material"><i class="icon-file"></i>Supplementary Material </a></p>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-variant-link" >
+  
+      
+  
+  <div class="pane-content">
+    <a href="/content/early/2026/06/17/2026.06.09.26355241.external-links" target="_self" class="link-icon"><span class="icon-file"></span> <span class="title">Data/Code</span></a>  </div>
+
+  
+  </div>
+</div>
+          </div>
+        </div>
+        
+        <div class="content-right-wrapper content-column">
+          <div class="panel-panel panel-region-content-right">
+            <div class="inside"><div class="panel-pane pane-minipanel-dialog-link pane-biorxiv-art-email" >
+  
+      
+  
+  <div class="pane-content">
+    <div class='minipanel-dialog-wrapper'><div class='minipanel-dialog-link-link'><a href="/" oncontextmenu="javascript: return false;" class="minipanel-dialog-link-trigger" title="Email this Article" data-icon-position="" data-hide-link-title="0"><i class = 'icon-envelope'></i> Email</a></div><div class='minipanel-dialog-link-mini' style='display:none'><div class="panel-display panel-1col clearfix" id="mini-panel-biorxiv_art_email">
+  <div class="panel-panel panel-col">
+    <div><div class="panel-pane pane-block pane-forward-form pane-forward" >
+  
+      
+  
+  <div class="pane-content">
+    <form action="/content/10.64898/2026.06.09.26355241v1" method="post" id="forward-form" accept-charset="UTF-8"><div><div id="edit-instructions" class="form-item form-item-label-before form-type-item">
+ <p>Thank you for your interest in spreading the word about medRxiv.</p><p>NOTE: Your email address is requested solely to identify you as the sender of this article.</p>
+</div>
+<div class="form-item form-item-label-before form-type-textfield form-item-email">
+  <label for="edit-email">Your Email <span class="form-required" title="This field is required.">*</span></label>
+ <input type="text" id="edit-email" name="email" value="" size="58" maxlength="256" class="form-text required" />
+</div>
+<div class="form-item form-item-label-before form-type-textfield form-item-name">
+  <label for="edit-name">Your Name <span class="form-required" title="This field is required.">*</span></label>
+ <input type="text" id="edit-name" name="name" value="" size="58" maxlength="256" class="form-text required" />
+</div>
+<div class="form-item form-item-label-before form-type-textarea form-item-recipients">
+  <label for="edit-recipients">Send To <span class="form-required" title="This field is required.">*</span></label>
+ <div class="form-textarea-wrapper resizable"><textarea id="edit-recipients" name="recipients" cols="50" rows="5" class="form-textarea required"></textarea></div>
+<div class="description">Enter multiple addresses on separate lines or separate them with commas.</div>
+</div>
+<div id="edit-page" class="form-item form-item-label-before form-type-item">
+  <label for="edit-page">You are going to email the following </label>
+ <a href="/content/10.64898/2026.06.09.26355241v1" class="active" data-icon-position="" data-hide-link-title="0">Impact of the disposable vape ban in Great Britain: a representative interrupted time-series study 2022-2026</a>
+</div>
+<div id="edit-subject" class="form-item form-item-label-before form-type-item">
+  <label for="edit-subject">Message Subject </label>
+ (Your Name) has forwarded a page to you from medRxiv
+</div>
+<div id="edit-body" class="form-item form-item-label-before form-type-item">
+  <label for="edit-body">Message Body </label>
+ (Your Name) thought you would like to see this page from the medRxiv website.
+</div>
+<div class="form-item form-item-label-before form-type-textarea form-item-message">
+  <label for="edit-message--2">Your Personal Message </label>
+ <div class="form-textarea-wrapper resizable"><textarea id="edit-message--2" name="message" cols="50" rows="10" class="form-textarea"></textarea></div>
+</div>
+<input type="hidden" name="path" value="node/1239231" />
+<input type="hidden" name="path_cid" value="" />
+<input type="hidden" name="forward_footer" value=" " />
+<input type="hidden" name="form_build_id" value="form-lylTfRhYDekXc2MeJf1ZC-guOBA5ViagOMGWGMVC6rQ" />
+<input type="hidden" name="form_id" value="forward_form" />
+<fieldset class="captcha form-wrapper"><legend><span class="fieldset-legend">CAPTCHA</span></legend><div class="fieldset-wrapper"><div class="fieldset-description">This question is for testing whether or not you are a human visitor and to prevent automated spam submissions.</div><input type="hidden" name="captcha_sid" value="655206561" />
+<input type="hidden" name="captcha_token" value="fd873c5aa333e2db19ef5f6dd58afeb2" />
+<input type="hidden" name="captcha_response" value="Google no captcha" />
+<div class="g-recaptcha" data-sitekey="6Lee5DUtAAAAAJoGlg8lbjlp4F4ASvO-EpADvZTN" data-theme="light" data-type="image"></div></div></fieldset>
+<div class="form-actions form-wrapper" id="edit-actions"><input type="submit" id="edit-submit" name="op" value="Send Message" class="form-submit" /></div></div></form>  </div>
+
+  
+  </div>
+</div>
+  </div>
+</div>
+</div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-share-link highwire_clipboard_link_ajax"  id="shareit">
+  
+      
+  
+  <div class="pane-content">
+    <a href="/" class="link-icon"><span class="icon-share-alt"></span> <span class="title">Share</span></a>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-panels-mini pane-biorxiv-share highwire_clipboard_form_ajax_shareit" >
+  
+      
+  
+  <div class="pane-content">
+    
+<div class="panel-display omega-12-onecol" id="mini-panel-biorxiv_share">
+
+		  <div class="panel-panel grid-12 panel-region-preface">
+		  <div class="inside"><div class="panel-pane pane-highwire-article-citation" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="highwire-article-citation highwire-citation-type-highwire-article node1239231--3" data-node-nid="1239231" id="node-1239231--41987808822" data-pisa="medrxiv;2026.06.09.26355241v1" data-pisa-master="medrxiv;2026.06.09.26355241" data-seqnum="1239231" data-apath="/medrxiv/early/2026/06/17/2026.06.09.26355241.atom"><div  class="highwire-cite highwire-cite-highwire-article highwire-citation-biorxiv-article-pap-list clearfix" >
+
+      <div class="highwire-cite-title" >
+      <div class="highwire-cite-title">Impact of the disposable vape ban in Great Britain: a representative interrupted time-series study 2022-2026</div>    </div>
+  
+      <div  class="highwire-cite-authors" ><span  class="highwire-citation-authors"><span class="highwire-citation-author first" data-delta="0"><span class="nlm-given-names">Harry</span> <span class="nlm-surname">Tattan-Birch</span></span>, <span class="highwire-citation-author" data-delta="1"><span class="nlm-given-names">Sarah E.</span> <span class="nlm-surname">Jackson</span></span>, <span class="highwire-citation-author" data-delta="2"><span class="nlm-given-names">Vera</span> <span class="nlm-surname">Buss</span></span>, <span class="highwire-citation-author" data-delta="3"><span class="nlm-given-names">Sharon</span> <span class="nlm-surname">Cox</span></span>, <span class="highwire-citation-author" data-delta="4"><span class="nlm-given-names">Lion</span> <span class="nlm-surname">Shahab</span></span>, <span class="highwire-citation-author" data-delta="5"><span class="nlm-given-names">Loren</span> <span class="nlm-surname">Kock</span></span>, <span class="highwire-citation-author" data-delta="6"><span class="nlm-given-names">Linda</span> <span class="nlm-surname">Bauld</span></span>, <span class="highwire-citation-author" data-delta="7"><span class="nlm-given-names">Jamie</span> <span class="nlm-surname">Brown</span></span></span></div>
+  
+      <div  class="highwire-cite-metadata" ><span  class="highwire-cite-metadata-journal highwire-cite-metadata">medRxiv </span><span  class="highwire-cite-metadata-pages highwire-cite-metadata">2026.06.09.26355241; </span><span  class="highwire-cite-metadata-doi highwire-cite-metadata"><span class="doi_label">doi:</span> https://doi.org/10.64898/2026.06.09.26355241 </span></div>
+  
+  
+  </div>
+</div>  </div>
+
+  
+  </div>
+</div>
+	  </div>
+	
+  <div class="panel-panel grid-12 panel-region-content">
+  	<div class="inside"><div class="panel-pane pane-highwire-article-clipboard-copy" >
+  
+      
+  
+  <div class="pane-content">
+    <div class = "clipboard-copy">
+  <span class="label-url">
+    <label for="dynamic">Share This Article:</label>
+  </span>
+  <span class="input-text-url">
+    <input type="text" id="dynamic" value="https://www.medrxiv.org/content/10.64898/2026.06.09.26355241v1" size="50"/>
+  </span>
+  <span class="copy-button button">
+    <button id="copy-dynamic" class="clipboardjs-button" data-clipboard-target="#dynamic" data-clipboard-alert-style="tooltip" data-clipboard-alert-text="Copied!">Copy</button>
+  </span>
+</div>
+  </div>
+
+  
+  </div>
+</div>
+  </div>
+	
+		  <div class="panel-panel grid-12 panel-region-postscript">
+	    <div class="inside"><div class="panel-pane pane-service-links text-center" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="service-links"><a href="http://twitter.com/share?url=https%3A//www.medrxiv.org/content/10.64898/2026.06.09.26355241v1&amp;text=Impact%20of%20the%20disposable%20vape%20ban%20in%20Great%20Britain%3A%20a%20representative%20interrupted%20time-series%20study%202022-2026" id="twitter" title="Share this on Twitter" class="service-links-twitter" rel="nofollow" data-icon-position="" data-hide-link-title="0"><img src="https://www.medrxiv.org/sites/all/modules/highwire/highwire/images/twitter.png" alt="Twitter logo" /></a> <a href="http://www.facebook.com/sharer.php?u=https%3A//www.medrxiv.org/content/10.64898/2026.06.09.26355241v1&amp;t=Impact%20of%20the%20disposable%20vape%20ban%20in%20Great%20Britain%3A%20a%20representative%20interrupted%20time-series%20study%202022-2026" id="facebook" title="Share on Facebook" class="service-links-facebook" rel="nofollow" data-icon-position="" data-hide-link-title="0"><img src="https://www.medrxiv.org/sites/all/modules/highwire/highwire/images/fb-blue.png" alt="Facebook logo" /></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A//www.medrxiv.org/content/10.64898/2026.06.09.26355241v1&amp;title=Impact%20of%20the%20disposable%20vape%20ban%20in%20Great%20Britain%3A%20a%20representative%20interrupted%20time-series%20study%202022-2026&amp;summary=&amp;source=medRxiv" id="linkedin" title="Publish this post to LinkedIn" class="service-links-linkedin" rel="nofollow" data-icon-position="" data-hide-link-title="0"><img src="https://www.medrxiv.org/sites/all/modules/highwire/highwire/images/linkedin-32px.png" alt="LinkedIn logo" /></a> <a href="http://www.mendeley.com/import/?url=https%3A//www.medrxiv.org/content/10.64898/2026.06.09.26355241v1&amp;title=Impact%20of%20the%20disposable%20vape%20ban%20in%20Great%20Britain%3A%20a%20representative%20interrupted%20time-series%20study%202022-2026" id="mendeley" title="Share on Mendeley" class="service-links-mendeley" rel="nofollow" data-icon-position="" data-hide-link-title="0"><img src="https://www.medrxiv.org/sites/all/modules/highwire/highwire/images/mendeley.png" alt="Mendeley logo" /></a></div>  </div>
+
+  
+  </div>
+</div>
+	  </div>
+	
+</div>
+  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-minipanel-dialog-link pane-biorxiv-cite-tool" >
+  
+      
+  
+  <div class="pane-content">
+    <div class='minipanel-dialog-wrapper'><div class='minipanel-dialog-link-link'><a href="/" oncontextmenu="javascript: return false;" class="minipanel-dialog-link-trigger link-icon" title="Citation Tools"><span class="icon-globe"></span> <span class="title">Citation Tools</span></a></div><div class='minipanel-dialog-link-mini' style='display:none'><div class="panel-display panel-1col clearfix" id="mini-panel-biorxiv_cite_tool">
+  <div class="panel-panel panel-col">
+    <div><div class="panel-pane pane-highwire-citation-export" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="highwire-citation-export">  
+  <div class="highwire-citation-info">
+      <div class="highwire-article-citation highwire-citation-type-highwire-article cite-tool-node1239231--5" data-node-nid="1239231" id="citation-node-1239231--6744900523" data-pisa="medrxiv;2026.06.09.26355241v1" data-pisa-master="medrxiv;2026.06.09.26355241" data-seqnum="1239231" data-apath="/medrxiv/early/2026/06/17/2026.06.09.26355241.atom"><div  class="highwire-cite highwire-cite-highwire-article highwire-citation-biorxiv-article-pap-list clearfix" >
+
+      <div class="highwire-cite-title" >
+      <div class="highwire-cite-title">Impact of the disposable vape ban in Great Britain: a representative interrupted time-series study 2022-2026</div>    </div>
+  
+      <div  class="highwire-cite-authors" ><span  class="highwire-citation-authors"><span class="highwire-citation-author first" data-delta="0"><span class="nlm-given-names">Harry</span> <span class="nlm-surname">Tattan-Birch</span></span>, <span class="highwire-citation-author" data-delta="1"><span class="nlm-given-names">Sarah E.</span> <span class="nlm-surname">Jackson</span></span>, <span class="highwire-citation-author" data-delta="2"><span class="nlm-given-names">Vera</span> <span class="nlm-surname">Buss</span></span>, <span class="highwire-citation-author" data-delta="3"><span class="nlm-given-names">Sharon</span> <span class="nlm-surname">Cox</span></span>, <span class="highwire-citation-author" data-delta="4"><span class="nlm-given-names">Lion</span> <span class="nlm-surname">Shahab</span></span>, <span class="highwire-citation-author" data-delta="5"><span class="nlm-given-names">Loren</span> <span class="nlm-surname">Kock</span></span>, <span class="highwire-citation-author" data-delta="6"><span class="nlm-given-names">Linda</span> <span class="nlm-surname">Bauld</span></span>, <span class="highwire-citation-author" data-delta="7"><span class="nlm-given-names">Jamie</span> <span class="nlm-surname">Brown</span></span></span></div>
+  
+      <div  class="highwire-cite-metadata" ><span  class="highwire-cite-metadata-journal highwire-cite-metadata">medRxiv </span><span  class="highwire-cite-metadata-pages highwire-cite-metadata">2026.06.09.26355241; </span><span  class="highwire-cite-metadata-doi highwire-cite-metadata"><span class="doi_label">doi:</span> https://doi.org/10.64898/2026.06.09.26355241 </span></div>
+  
+  
+  </div>
+</div>  </div>
+  <div class="highwire-citation-formats">
+  	      <h2>Citation Manager Formats</h2>
+        <div class="highwire-citation-formats-links">
+      <span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.spage=&amp;rft.epage=&amp;rft.atitle=Impact%20of%20the%20disposable%20vape%20ban%20in%20Great%20Britain%3A%20a%20representative%20interrupted%20time-series%20study%202022-2026&amp;rft.volume=&amp;rft.issue=&amp;rft.date=2026-01-01%2000%3A00%3A00&amp;rft.stitle=&amp;rft.jtitle=medRxiv&amp;rft.au=Tattan-Birch%2C+Harry&amp;rft.au=Jackson%2C+Sarah+E.&amp;rft.au=Buss%2C+Vera&amp;rft.au=Cox%2C+Sharon&amp;rft.au=Shahab%2C+Lion&amp;rft.au=Kock%2C+Loren&amp;rft.au=Bauld%2C+Linda&amp;rft.au=Brown%2C+Jamie"></span><ul class="hw-citation-links inline button button-alt button-grid clearfix"><li class="bibtext first"><a href="/highwire/citation/1239231/bibtext" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">BibTeX</a></li><li class="bookends"><a href="/highwire/citation/1239231/bookends" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Bookends</a></li><li class="easybib"><a href="/highwire/citation/1239231/easybib" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">EasyBib</a></li><li class="endnote-tagged"><a href="/highwire/citation/1239231/endnote-tagged" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">EndNote (tagged)</a></li><li class="endnote-8-xml"><a href="/highwire/citation/1239231/endnote-8-xml" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">EndNote 8 (xml)</a></li><li class="medlars"><a href="/highwire/citation/1239231/medlars" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Medlars</a></li><li class="mendeley"><a href="/highwire/citation/1239231/mendeley" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Mendeley</a></li><li class="papers"><a href="/highwire/citation/1239231/papers" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Papers</a></li><li class="refworks-tagged"><a href="/highwire/citation/1239231/refworks-tagged" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">RefWorks Tagged</a></li><li class="reference-manager"><a href="/highwire/citation/1239231/reference-manager" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Ref Manager</a></li><li class="ris"><a href="/highwire/citation/1239231/ris" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">RIS</a></li><li class="zotero last"><a href="/highwire/citation/1239231/zotero" class="hw-download-citation-link" data-icon-position="" data-hide-link-title="0">Zotero</a></li></ul>    </div>
+  </div>
+</div>
+  </div>
+
+  
+  </div>
+</div>
+  </div>
+</div>
+</div></div>  </div>
+
+  
+  </div>
+</div>
+          </div>
+        </div>
+	</div> <!-- /.panel-row-wrapper -->	
+	
+	</div>
+
+  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-service-links" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="service-links"><div class="item-list"><ul><li class="first"><a href="http://twitter.com/share?url=https%3A//www.medrxiv.org/content/10.64898/2026.06.09.26355241v1&amp;count=horizontal&amp;via=&amp;text=Impact%20of%20the%20disposable%20vape%20ban%20in%20Great%20Britain%3A%20a%20representative%20interrupted%20time-series%20study%202022-2026&amp;counturl=https%3A//www.medrxiv.org/content/10.64898/2026.06.09.26355241v1" class="twitter-share-button service-links-twitter-widget" id="twitter_widget" title="Tweet This" rel="nofollow" data-icon-position="" data-hide-link-title="0"><span class="element-invisible">Tweet Widget</span></a></li><li><a href="http://www.facebook.com/plugins/like.php?href=https%3A//www.medrxiv.org/content/10.64898/2026.06.09.26355241v1&amp;layout=button_count&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;width=100&amp;height=21&amp;font=&amp;locale=" id="facebook_like" title="I Like it" class="service-links-facebook-like" rel="nofollow" data-icon-position="" data-hide-link-title="0"><span class="element-invisible">Facebook Like</span></a></li><li class="last"><a href="https://www.medrxiv.org/content/10.64898/2026.06.09.26355241v1" id="google_plus_one" title="Plus it" class="service-links-google-plus-one" rel="nofollow" data-icon-position="" data-hide-link-title="0"><span class="element-invisible">Google Plus One</span></a></li></ul></div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-article-collections" >
+  
+        <h2 class="pane-title">Subject Area</h2>
+    
+  
+  <div class="pane-content">
+    <div class="highwire-list-wrapper highwire-article-collections"><div class="highwire-list"><ul class="highwire-article-collection-term-list"><li class="first last odd"><span class="highwire-article-collection-term"><a href="/collection/health-policy" class="highlight" data-icon-position="" data-hide-link-title="0">Health Policy<i class="icon-caret-right"></i>
+</a></span></li></ul></div></div>  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-panels-mini pane-biorxiv-subject-collections block-style-col2" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="panel-flexible panels-flexible-new clearfix" id="mini-panel-biorxiv_subject_collections">
+<div class="panel-flexible-inside panels-flexible-new-inside">
+<div class="panels-flexible-region panels-flexible-region-new-center panels-flexible-region-first panels-flexible-region-last">
+  <div class="inside panels-flexible-region-inside panels-flexible-region-new-center-inside panels-flexible-region-inside-first panels-flexible-region-inside-last">
+<div class="panel-pane pane-snippet" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="snippet biorxiv-subject-areas-table-title" id="biorxiv-subject-areas-table-title">
+  
+      
+  <div class="snippet-content">
+    <b>Subject Areas</b>  </div>
+
+</div>
+  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-snippet" >
+  
+      
+  
+  <div class="pane-content">
+    <div class="snippet biorxiv-subject-areas-view-papers" id="biorxiv-subject-areas-view-papers">
+  
+      
+  <div class="snippet-content">
+    <a href="/content/early/recent"><strong>All Articles</strong></a>  </div>
+
+</div>
+  </div>
+
+  
+  </div>
+<div class="panel-separator"></div><div class="panel-pane pane-highwire-subject-collections" >
+  
+      
+  
+  <div class="pane-content">
+    <ul id="collection" class="collection highwire-list-expand"><li class="outer collection depth-2  child first"><div class = "data-wrapper"><a href="/collection/addiction-medicine" class="" data-icon-position="" data-hide-link-title="0">Addiction Medicine</a> <span class = "article-count">(659)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/allergy-and-immunology" class="" data-icon-position="" data-hide-link-title="0">Allergy and Immunology</a> <span class = "article-count">(945)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/anesthesia" class="" data-icon-position="" data-hide-link-title="0">Anesthesia</a> <span class = "article-count">(359)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/cardiovascular-medicine" class="" data-icon-position="" data-hide-link-title="0">Cardiovascular Medicine</a> <span class = "article-count">(5152)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/dentistry-and-oral-medicine" class="" data-icon-position="" data-hide-link-title="0">Dentistry and Oral Medicine</a> <span class = "article-count">(499)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/dermatology" class="" data-icon-position="" data-hide-link-title="0">Dermatology</a> <span class = "article-count">(450)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/emergency-medicine" class="" data-icon-position="" data-hide-link-title="0">Emergency Medicine</a> <span class = "article-count">(693)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/endocrinology-including-diabetes-mellitus-and-metabolic-disease" class="" data-icon-position="" data-hide-link-title="0">Endocrinology (including Diabetes Mellitus and Metabolic Disease)</a> <span class = "article-count">(1742)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/epidemiology" class="" data-icon-position="" data-hide-link-title="0">Epidemiology</a> <span class = "article-count">(16517)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/forensic-medicine" class="" data-icon-position="" data-hide-link-title="0">Forensic Medicine</a> <span class = "article-count">(37)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/gastroenterology" class="" data-icon-position="" data-hide-link-title="0">Gastroenterology</a> <span class = "article-count">(1279)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/genetic-and-genomic-medicine" class="" data-icon-position="" data-hide-link-title="0">Genetic and Genomic Medicine</a> <span class = "article-count">(7470)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/geriatric-medicine" class="" data-icon-position="" data-hide-link-title="0">Geriatric Medicine</a> <span class = "article-count">(782)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/health-economics" class="" data-icon-position="" data-hide-link-title="0">Health Economics</a> <span class = "article-count">(1122)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/health-informatics" class="" data-icon-position="" data-hide-link-title="0">Health Informatics</a> <span class = "article-count">(5481)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/health-policy" class="" data-icon-position="" data-hide-link-title="0">Health Policy</a> <span class = "article-count">(1505)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/health-systems-and-quality-improvement" class="" data-icon-position="" data-hide-link-title="0">Health Systems and Quality Improvement</a> <span class = "article-count">(1879)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/hematology" class="" data-icon-position="" data-hide-link-title="0">Hematology</a> <span class = "article-count">(619)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/hiv-aids" class="" data-icon-position="" data-hide-link-title="0">HIV/AIDS</a> <span class = "article-count">(1415)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/infectious_diseases" class="" data-icon-position="" data-hide-link-title="0">Infectious Diseases (except HIV/AIDS)</a> <span class = "article-count">(16635)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/intensive-care-and-critical-care-medicine" class="" data-icon-position="" data-hide-link-title="0">Intensive Care and Critical Care Medicine</a> <span class = "article-count">(1224)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/medical-education" class="" data-icon-position="" data-hide-link-title="0">Medical Education</a> <span class = "article-count">(715)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/medical-ethics" class="" data-icon-position="" data-hide-link-title="0">Medical Ethics</a> <span class = "article-count">(157)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/nephrology" class="" data-icon-position="" data-hide-link-title="0">Nephrology</a> <span class = "article-count">(778)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/neurology" class="" data-icon-position="" data-hide-link-title="0">Neurology</a> <span class = "article-count">(7844)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/nursing" class="" data-icon-position="" data-hide-link-title="0">Nursing</a> <span class = "article-count">(383)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/nutrition" class="" data-icon-position="" data-hide-link-title="0">Nutrition</a> <span class = "article-count">(1169)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/obstetrics-and-gynecology" class="" data-icon-position="" data-hide-link-title="0">Obstetrics and Gynecology</a> <span class = "article-count">(1326)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/occupational-and-environmental-health" class="" data-icon-position="" data-hide-link-title="0">Occupational and Environmental Health</a> <span class = "article-count">(1061)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/oncology" class="" data-icon-position="" data-hide-link-title="0">Oncology</a> <span class = "article-count">(3838)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/ophthalmology" class="" data-icon-position="" data-hide-link-title="0">Ophthalmology</a> <span class = "article-count">(1126)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/orthopedics" class="" data-icon-position="" data-hide-link-title="0">Orthopedics</a> <span class = "article-count">(417)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/otolaryngology" class="" data-icon-position="" data-hide-link-title="0">Otolaryngology</a> <span class = "article-count">(492)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/pain-medicine" class="" data-icon-position="" data-hide-link-title="0">Pain Medicine</a> <span class = "article-count">(521)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/palliative-medicine" class="" data-icon-position="" data-hide-link-title="0">Palliative Medicine</a> <span class = "article-count">(145)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/pathology" class="" data-icon-position="" data-hide-link-title="0">Pathology</a> <span class = "article-count">(743)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/pediatrics" class="" data-icon-position="" data-hide-link-title="0">Pediatrics</a> <span class = "article-count">(1892)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/pharmacology-and-therapeutics" class="" data-icon-position="" data-hide-link-title="0">Pharmacology and Therapeutics</a> <span class = "article-count">(773)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/primary-care-research" class="" data-icon-position="" data-hide-link-title="0">Primary Care Research</a> <span class = "article-count">(811)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/psychiatry-and-clinical-psychology" class="" data-icon-position="" data-hide-link-title="0">Psychiatry and Clinical Psychology</a> <span class = "article-count">(6305)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/public-and-global-health" class="" data-icon-position="" data-hide-link-title="0">Public and Global Health</a> <span class = "article-count">(10173)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/radiology-and-imaging" class="" data-icon-position="" data-hide-link-title="0">Radiology and Imaging</a> <span class = "article-count">(2627)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/rehabilitation-medicine-and-physical-therapy" class="" data-icon-position="" data-hide-link-title="0">Rehabilitation Medicine and Physical Therapy</a> <span class = "article-count">(1565)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/respiratory-medicine" class="" data-icon-position="" data-hide-link-title="0">Respiratory Medicine</a> <span class = "article-count">(1301)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/rheumatology" class="" data-icon-position="" data-hide-link-title="0">Rheumatology</a> <span class = "article-count">(678)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/sexual-and-reproductive-health" class="" data-icon-position="" data-hide-link-title="0">Sexual and Reproductive Health</a> <span class = "article-count">(833)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/sports-medicine" class="" data-icon-position="" data-hide-link-title="0">Sports Medicine</a> <span class = "article-count">(612)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/surgery" class="" data-icon-position="" data-hide-link-title="0">Surgery</a> <span class = "article-count">(815)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/toxicology" class="" data-icon-position="" data-hide-link-title="0">Toxicology</a> <span class = "article-count">(109)</span></div></li>
+<li class="outer collection depth-2  child"><div class = "data-wrapper"><a href="/collection/transplantation" class="" data-icon-position="" data-hide-link-title="0">Transplantation</a> <span class = "article-count">(325)</span></div></li>
+<li class="outer collection depth-2  child last"><div class = "data-wrapper"><a href="/collection/urology" class="" data-icon-position="" data-hide-link-title="0">Urology</a> <span class = "article-count">(317)</span></div></li>
+</ul>  </div>
+
+  
+  </div>
+  </div>
+</div>
+</div>
+</div>
+  </div>
+
+  
+  </div>
+</div>
+			</div>
+		</div>
+	
+	</div> <!-- /.panel-row-wrapper -->	
+	
+	</div>
+
+    </div>
+  </div>
+</div>      </div>
+</div>  </div>
+</section>    
+  
+  </div>    <div class="region region-page-bottom" id="region-page-bottom">
+  <div class="region-inner region-page-bottom-inner">
+      </div>
+</div><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_C8MjDfCrOw9v2YeUdGb4IqObpP7qnrS0rkSMku4sC4c.js"></script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_XAw_CRK0-f9CvrNzsjsghFkViP1lB_yK0xB4EHqV77U.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+function euCookieComplianceLoadScripts() {}
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var eu_cookie_compliance_cookie_name = "";
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://d33xdlntwy0kbs.cloudfront.net/cshl_custom_medrxiv.js"></script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_2lJC5gTZ8B3-P19n2LPEd0viiCEmLJ5gcIAFYex1r0U.js"></script>
+<script type="text/javascript" src="https://www.medrxiv.org/sites/default/files/js/js_E7ZzhCXa6OBjxexIONUQCrKayJSMB8poN5FccOWSPFw.js"></script>
+  <script>window.__CF$cv$params={r:'a6d617719c3cff44',t:'MTc5Nzg0Nzc2OQ==',u:'01a29813e31b7736bd6b919829fa9b9b',ut:'Chr4JWLPv6svCherUoWfvjchYzXtKrrZjK8mw9c8M4JBle_8dy-OMex_HEbdI25YmAFLKuRTeiiFv0t9RIC5Jf6Ru0MAAlZOWBg0UrhckFtkHg_a6YmxZmg_2vJ_pUvP8q44wk32ZUeDuV--u2iiVzJMoKFZDjqwIIIARegMzm3KMjYWNcNgLMZeYOoS0WrFaQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6d617719c3cff44',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

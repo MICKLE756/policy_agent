@@ -1,0 +1,1646 @@
+{
+  "Facts": [
+    {
+      "fact_id": "CBP-1-001",
+      "source_id": "CBP",
+      "locator": "L54",
+      "pinpoint": "Tackling illicit activity in high street shops（L54）",
+      "quote": "Illicit activity in high street shops can involve the sale of counterfeit goods, illegal tobacco and vapes, and other forms of retail crime. People engaged in such activity are sometimes linked to organised crime groups.",
+      "statement": "简报将非法烟草和雾化产品销售列为商业街商店可能涉及的违法活动。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "烟草和雾化产品",
+      "family": "执法",
+      "topics": [
+        "market",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "下议院图书馆（House of Commons Library）简报转述，未核原始记录；不代表全国发生率。"
+    },
+    {
+      "fact_id": "CBP-1-002",
+      "source_id": "CBP",
+      "locator": "L62",
+      "pinpoint": "Counterfeit goods, money laundering and other criminal activities in high street shops（L62）",
+      "quote": "The National Crime Agency (NCA) has estimated that at least &pound;1 billion of criminal cash is laundered through high street stores annually , particularly &ldquo;Cash-intensive businesses such as barbershops, vape shops, nail bars, American-themed sweet shops and car washes&rdquo; . The NCA explains that :",
+      "statement": "英国国家犯罪局（National Crime Agency，NCA）将雾化产品店列为洗钱风险描述中的现金密集型商户示例。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "雾化产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "简报转述NCA列举的业态，不能据此认定具体门店违法。"
+    },
+    {
+      "fact_id": "CBP-1-003",
+      "source_id": "CBP",
+      "locator": "L62",
+      "pinpoint": "Counterfeit goods, money laundering and other criminal activities in high street shops（L62）",
+      "quote": "The National Crime Agency (NCA) has estimated that at least &pound;1 billion of criminal cash is laundered through high street stores annually , particularly &ldquo;Cash-intensive businesses such as barbershops, vape shops, nail bars, American-themed sweet shops and car washes&rdquo; . The NCA explains that :",
+      "statement": "NCA估计，每年经商业街商店洗白的犯罪所得现金至少为10亿英镑，并非雾化店专属金额。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每年，基准年份未载",
+      "population": "经商业街商店洗白的犯罪所得现金",
+      "denominator": "不适用，非比例",
+      "value": 1000000000,
+      "unit": "英镑/年",
+      "method": "NCA估算，方法未载；at least &pound;1 billion，按十亿换算。",
+      "operator": ">="
+    },
+    {
+      "fact_id": "CBP-1-004",
+      "source_id": "CBP",
+      "locator": "L66-L68",
+      "pinpoint": "Counterfeit goods, money laundering and other criminal activities in high street shops（L66）",
+      "quote": "Revenue from the trade in illicit goods can also help fund other criminal activities. The National Trading Standards Chair, Lord Michael Bichard, says the market for illicit tobacco and vape products is:\n\n [&hellip;] largely powered by organised crime, and the products represent an important money-spinner that help fund organised crime groups&rsquo; other illegal schemes, such as human trafficking and modern slavery.",
+      "statement": "全国交易标准机构（National Trading Standards）主席Lord Michael Bichard认为，非法烟草和雾化产品市场主要由有组织犯罪推动。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "烟草和雾化产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "简报引述National Trading Standards主席判断，未提供资金流量测算。"
+    },
+    {
+      "fact_id": "CBP-1-005",
+      "source_id": "CBP",
+      "locator": "L66-L68",
+      "pinpoint": "Counterfeit goods, money laundering and other criminal activities in high street shops（L66）",
+      "quote": "Revenue from the trade in illicit goods can also help fund other criminal activities. The National Trading Standards Chair, Lord Michael Bichard, says the market for illicit tobacco and vape products is:\n\n [&hellip;] largely powered by organised crime, and the products represent an important money-spinner that help fund organised crime groups&rsquo; other illegal schemes, such as human trafficking and modern slavery.",
+      "statement": "Lord Michael Bichard认为，非法烟草和雾化产品收益为有组织犯罪集团的其他非法活动提供资金。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "烟草和雾化产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "简报引述National Trading Standards主席判断，未提供资金流量测算。"
+    },
+    {
+      "fact_id": "CBP-1-006",
+      "source_id": "CBP",
+      "locator": "L72",
+      "pinpoint": "Counterfeit goods, money laundering and other criminal activities in high street shops（L72）",
+      "quote": "The CTSI gave evidence to the Home Affairs Committee on 16 June 2026 about criminality on the high streets as part of its inquiry into the impact of serious and organised crime on local neighbourhoods .",
+      "statement": "特许交易标准协会（CTSI）向内政事务委员会（Home Affairs Committee）就商业街犯罪作证。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-06-16",
+      "event_type": "委员会取证",
+      "legal_status": "简报记载的历史事件"
+    },
+    {
+      "fact_id": "CBP-1-007",
+      "source_id": "CBP",
+      "locator": "L78",
+      "pinpoint": "Sale of counterfeit and illicit goods on high streets（L78）",
+      "quote": "By its nature, illicit activity can only be recorded when it is discovered. Official statistics on illicit trading of goods are not routinely published. However, various agencies have published findings from surveys and published information from enforcement operations, which help paint a picture of the scale of the problem. For example:",
+      "statement": "简报指出，非法商品交易的官方统计并不定期公布。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "market",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "needs",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "下议院图书馆（House of Commons Library）简报转述，未核原始记录；不代表全国发生率。"
+    },
+    {
+      "fact_id": "CBP-1-008",
+      "source_id": "CBP",
+      "locator": "L78",
+      "pinpoint": "Sale of counterfeit and illicit goods on high streets（L78）",
+      "quote": "By its nature, illicit activity can only be recorded when it is discovered. Official statistics on illicit trading of goods are not routinely published. However, various agencies have published findings from surveys and published information from enforcement operations, which help paint a picture of the scale of the problem. For example:",
+      "statement": "简报指出，非法活动只有被发现才会记录，执法记录因而仅覆盖已发现活动。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "market",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "needs",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "下议院图书馆（House of Commons Library）简报转述，未核原始记录；不代表全国发生率。"
+    },
+    {
+      "fact_id": "CBP-1-009",
+      "source_id": "CBP",
+      "locator": "L80",
+      "pinpoint": "Sale of counterfeit and illicit goods on high streets（L80）",
+      "quote": "In March 2025, the National Trading Standards Chair, Lord Michael Bichard stated that &ldquo;Trading Standards seized more than a million illegal vapes, 19 million counterfeit cigarettes and 5,103kg of illicit hand rolling tobacco last year.&rdquo;",
+      "statement": "National Trading Standards主席2025年3月称，交易标准部门（Trading Standards）在其所称的“去年”查获非法雾化产品超过1000000件。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "雾化产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "last year（2025年3月发言；起止日未载）",
+      "population": "Trading Standards查获的非法雾化产品",
+      "denominator": "不适用，非比例",
+      "value": 1000000,
+      "unit": "件",
+      "method": "简报引述主席发言；原数 more than a million，million按百万换算，去除千位逗号；未载去重方式。",
+      "operator": ">"
+    },
+    {
+      "fact_id": "CBP-1-010",
+      "source_id": "CBP",
+      "locator": "L80",
+      "pinpoint": "Sale of counterfeit and illicit goods on high streets（L80）",
+      "quote": "In March 2025, the National Trading Standards Chair, Lord Michael Bichard stated that &ldquo;Trading Standards seized more than a million illegal vapes, 19 million counterfeit cigarettes and 5,103kg of illicit hand rolling tobacco last year.&rdquo;",
+      "statement": "National Trading Standards主席2025年3月称，交易标准部门（Trading Standards）在其所称的“去年”查获假冒卷烟19000000支。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "卷烟",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "last year（2025年3月发言；起止日未载）",
+      "population": "Trading Standards查获的假冒卷烟",
+      "denominator": "不适用，非比例",
+      "value": 19000000,
+      "unit": "支",
+      "method": "简报引述主席发言；原数 19 million，million按百万换算，去除千位逗号；未载去重方式。",
+      "operator": "="
+    },
+    {
+      "fact_id": "CBP-1-011",
+      "source_id": "CBP",
+      "locator": "L80",
+      "pinpoint": "Sale of counterfeit and illicit goods on high streets（L80）",
+      "quote": "In March 2025, the National Trading Standards Chair, Lord Michael Bichard stated that &ldquo;Trading Standards seized more than a million illegal vapes, 19 million counterfeit cigarettes and 5,103kg of illicit hand rolling tobacco last year.&rdquo;",
+      "statement": "National Trading Standards主席2025年3月称，交易标准部门（Trading Standards）在其所称的“去年”查获非法手卷烟草5103kg。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "手卷烟草",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "last year（2025年3月发言；起止日未载）",
+      "population": "Trading Standards查获的非法手卷烟草",
+      "denominator": "不适用，非比例",
+      "value": 5103,
+      "unit": "kg",
+      "method": "简报引述主席发言；原数 5,103kg，million按百万换算，去除千位逗号；未载去重方式。",
+      "operator": "="
+    },
+    {
+      "fact_id": "CBP-1-012",
+      "source_id": "CBP",
+      "locator": "L82",
+      "pinpoint": "Sale of counterfeit and illicit goods on high streets（L82）",
+      "quote": "In its bulletin for April 2024 to March 2025 , HMRC stated that its work with Trading Standards to disrupt the illicit tobacco trade at retail level resulted in the seizure of over 23.5 million illicit cigarettes and over 7,000 kilos of illicit hand-rolling tobacco.",
+      "statement": "英国税务海关总署（HMRC）称，与Trading Standards联合打击零售非法烟草交易查获非法卷烟超过23500000支。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "卷烟",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "April 2024 to March 2025",
+      "population": "HMRC与Trading Standards零售联合行动查获的非法卷烟",
+      "denominator": "不适用，非比例",
+      "value": 23500000,
+      "unit": "支",
+      "method": "简报转述HMRC公报，原数 over 23.5 million，million按百万换算，kilos按kg记；未载与其他行动的重合情况。",
+      "operator": ">"
+    },
+    {
+      "fact_id": "CBP-1-013",
+      "source_id": "CBP",
+      "locator": "L82",
+      "pinpoint": "Sale of counterfeit and illicit goods on high streets（L82）",
+      "quote": "In its bulletin for April 2024 to March 2025 , HMRC stated that its work with Trading Standards to disrupt the illicit tobacco trade at retail level resulted in the seizure of over 23.5 million illicit cigarettes and over 7,000 kilos of illicit hand-rolling tobacco.",
+      "statement": "英国税务海关总署（HMRC）称，与Trading Standards联合打击零售非法烟草交易查获非法手卷烟草超过7000kg。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "手卷烟草",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "April 2024 to March 2025",
+      "population": "HMRC与Trading Standards零售联合行动查获的非法手卷烟草",
+      "denominator": "不适用，非比例",
+      "value": 7000,
+      "unit": "kg",
+      "method": "简报转述HMRC公报，原数 over 7,000 kilos，million按百万换算，kilos按kg记；未载与其他行动的重合情况。",
+      "operator": ">"
+    },
+    {
+      "fact_id": "CBP-1-014",
+      "source_id": "CBP",
+      "locator": "L84",
+      "pinpoint": "Sale of counterfeit and illicit goods on high streets（L84）",
+      "quote": "The CTSI 2025 surveyon the experiences of Trading Standards professionals found that convenience stores, vape shops, fast-food takeaways and &ldquo;American candy&rdquo; stores were the shops most linked to illicit activity.",
+      "statement": "CTSI的2025年调查将雾化产品店与便利店、快餐外卖店和美式糖果店并列为与非法活动关联最密切的店型。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "雾化产品",
+      "family": "执法",
+      "topics": [
+        "market",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025",
+      "method": "Trading Standards专业人员经验调查，样本量与排序方法未载；非门店违法比例。"
+    },
+    {
+      "fact_id": "CBP-1-015",
+      "source_id": "CBP",
+      "locator": "L86",
+      "pinpoint": "Sale of counterfeit and illicit goods on high streets（L86）",
+      "quote": "The Intellectual Property Office&rsquo;s annual survey of Trading Standards officers&rsquo; work on IP crime (for the period April 2024 to March 2025 ), found that whilst &ldquo;Clothing and tobacco products remain at the top of the list for IP crime investigations&rdquo; there has been a &ldquo;notable increase in cases involving counterfeit vape products.&rdquo; It said other areas of focus included &ldquo;perfume, footwear, electricals and watches/jewellery, with an increase in the number of investigations relating to toys and perfume.&rdquo;",
+      "statement": "知识产权局（Intellectual Property Office）2024年4月至2025年3月年度调查称，涉及假冒雾化产品的案件明显增加。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "雾化产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Trading Standards人员知识产权犯罪工作调查；未载基期、案件数或显著性检验。"
+    },
+    {
+      "fact_id": "CBP-1-016",
+      "source_id": "CBP",
+      "locator": "L90-L92",
+      "pinpoint": "Involvement of serious and organised crime groups（L90）",
+      "quote": "The Intellectual Property Office&rsquo;s annual survey of Trading Standards officers 2024 to 2025 found links between the sale of counterfeit and illegal goods and other serious and organised crime:\n\n Trading Standards Officers observed strong connections between counterfeit goods and various other criminal activities, with organised crime groups being the most common link, followed by money laundering, modern day slavery, drug dealing and benefit fraud.",
+      "statement": "知识产权局2024至2025年调查中，交易标准人员报告假冒商品最常关联有组织犯罪集团。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "假冒商品（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "简报转述人员调查，非雾化产品分项。"
+    },
+    {
+      "fact_id": "CBP-1-017",
+      "source_id": "CBP",
+      "locator": "L94-L96",
+      "pinpoint": "Involvement of serious and organised crime groups（L94）",
+      "quote": "The CTSI&rsquo;s 2025 survey on the experiences of Trading Standards professionals , found that:\n\n 96% of Trading Standards professionals said that they had encountered serious organised crime or organised crime groups within their duties",
+      "statement": "CTSI 2025年调查中，96%的受访交易标准专业人员曾在履职中遇到严重有组织犯罪或有组织犯罪集团。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025年调查",
+      "population": "CTSI受访交易标准专业人员",
+      "denominator": "该题受访交易标准专业人员，人数未载",
+      "value": 96,
+      "unit": "%",
+      "method": "简报转述CTSI经验调查；抽样、加权及缺失值未载，不是雾化店占比。"
+    },
+    {
+      "fact_id": "CBP-1-018",
+      "source_id": "CBP",
+      "locator": "L94-L98",
+      "pinpoint": "Involvement of serious and organised crime groups（L94）",
+      "quote": "The CTSI&rsquo;s 2025 survey on the experiences of Trading Standards professionals , found that:\n\n 96% of Trading Standards professionals said that they had encountered serious organised crime or organised crime groups within their duties\n\n 97% were aware of suspected organised crime groups operating out of retail premises on their local high streets",
+      "statement": "CTSI 2025年调查中，97%的受访交易标准专业人员知悉疑似有组织犯罪集团在当地商业街零售场所开展活动。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025年调查",
+      "population": "CTSI受访交易标准专业人员",
+      "denominator": "该题受访交易标准专业人员，人数未载",
+      "value": 97,
+      "unit": "%",
+      "method": "简报转述CTSI经验调查；抽样、加权及缺失值未载，不是雾化店占比。"
+    },
+    {
+      "fact_id": "CBP-1-019",
+      "source_id": "CBP",
+      "locator": "L94-L100",
+      "pinpoint": "Involvement of serious and organised crime groups（L94）",
+      "quote": "The CTSI&rsquo;s 2025 survey on the experiences of Trading Standards professionals , found that:\n\n 96% of Trading Standards professionals said that they had encountered serious organised crime or organised crime groups within their duties\n\n 97% were aware of suspected organised crime groups operating out of retail premises on their local high streets\n\n 99% have seen an increase in the number of cash intensive businesses opening on their local high streets since 2020",
+      "statement": "CTSI 2025年调查中，99%的受访交易标准专业人员观察到自2020年以来当地商业街新开现金密集型商户数量增加。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025年调查，回顾自2020年以来变化",
+      "population": "CTSI受访交易标准专业人员",
+      "denominator": "该题受访交易标准专业人员，人数未载",
+      "value": 99,
+      "unit": "%",
+      "method": "简报转述CTSI经验调查；抽样、加权及缺失值未载，不是雾化店占比。"
+    },
+    {
+      "fact_id": "CBP-1-020",
+      "source_id": "CBP",
+      "locator": "L102",
+      "pinpoint": "Involvement of serious and organised crime groups（L102）",
+      "quote": "The CTSI report found that &ldquo;dodgy shops&rdquo; were present in towns and villages across the UK &ndash; not just in urbanised centres. Part 3 of the report includes a &ldquo;hot spot&rdquo; map of where there appears to be high prevalence of high street shops linked to organised crime.",
+      "statement": "CTSI报告称，英国各地城镇及村庄均有可疑商店，并不限于城市中心。",
+      "jurisdiction": "UK",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "简报转述CTSI报告，未核第3部分热点地图。"
+    },
+    {
+      "fact_id": "CBP-1-021",
+      "source_id": "CBP",
+      "locator": "L106-L108",
+      "pinpoint": "Impact of illicit activity（L106）",
+      "quote": "The CTSI thinks that the scale of organised criminal activities &ndash; including (but not limited to) counterfeiting &ndash; is underestimated , both in terms of the potential value to organised crime groups and the danger for consumers. It says that:\n\n Counterfeit activity now spans both physical retail premises and an expanding digital landscape, across social media, websites and online marketplaces, making enforcement more complex and enabling criminals to target consumers at unprecedented scale.",
+      "statement": "CTSI指出，假冒商品活动同时涉及实体店、社交媒体、网站和网络市场，增加执法难度。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "假冒商品（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "online",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "下议院图书馆（House of Commons Library）简报转述，未核原始记录；不代表全国发生率。"
+    },
+    {
+      "fact_id": "CBP-1-022",
+      "source_id": "CBP",
+      "locator": "L124",
+      "pinpoint": "Enforcement action（L124）",
+      "quote": "In certain consumer protection areas &ndash; such as counterfeit goods, illicit tobacco and vapes, and unsafe products &ndash; local authority Trading Standards is the lead enforcement agency. However, given the frequent links to serious criminality, taking action against high street shops can often require coordination across policing and other enforcement agencies.",
+      "statement": "简报将地方政府交易标准部门（local authority Trading Standards）列为非法烟草和雾化产品领域的牵头执法机关。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "烟草和雾化产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "下议院图书馆（House of Commons Library）简报转述，未核原始记录；不代表全国发生率。"
+    },
+    {
+      "fact_id": "CBP-1-023",
+      "source_id": "CBP",
+      "locator": "L124",
+      "pinpoint": "Enforcement action（L124）",
+      "quote": "In certain consumer protection areas &ndash; such as counterfeit goods, illicit tobacco and vapes, and unsafe products &ndash; local authority Trading Standards is the lead enforcement agency. However, given the frequent links to serious criminality, taking action against high street shops can often require coordination across policing and other enforcement agencies.",
+      "statement": "简报指出，因商业街商店案件常关联严重犯罪，执法可能需要警方与其他执法机关协调。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "下议院图书馆（House of Commons Library）简报转述，未核原始记录；不代表全国发生率。"
+    },
+    {
+      "fact_id": "CBP-1-024",
+      "source_id": "CBP",
+      "locator": "L128",
+      "pinpoint": "Tobacco and vapes（L128）",
+      "quote": "In April 2023, the government announced the creation of a specialised &ldquo;illicit vapes enforcement squad&rdquo; in England, to be led by Trading Standards. In December 2023, the Welsh Government announced it would also provide funding to Trading Standards Wales to help tackle illegal vapes.",
+      "statement": "政府宣布在英格兰设立拟由Trading Standards牵头的非法雾化产品执法专队（illicit vapes enforcement squad）。",
+      "jurisdiction": "英格兰",
+      "product": "雾化产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2023-04",
+      "event_type": "宣布设队",
+      "legal_status": "宣布设立，实际启动时间未载"
+    },
+    {
+      "fact_id": "CBP-1-025",
+      "source_id": "CBP",
+      "locator": "L128",
+      "pinpoint": "Tobacco and vapes（L128）",
+      "quote": "In April 2023, the government announced the creation of a specialised &ldquo;illicit vapes enforcement squad&rdquo; in England, to be led by Trading Standards. In December 2023, the Welsh Government announced it would also provide funding to Trading Standards Wales to help tackle illegal vapes.",
+      "statement": "威尔士政府（Welsh Government）宣布将向Trading Standards Wales提供资金以打击非法雾化产品。",
+      "jurisdiction": "威尔士",
+      "product": "雾化产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2023-12",
+      "event_type": "资助公告",
+      "legal_status": "宣布拟资助，金额及拨付未载"
+    },
+    {
+      "fact_id": "CBP-1-026",
+      "source_id": "CBP",
+      "locator": "L130",
+      "pinpoint": "Tobacco and vapes（L130）",
+      "quote": "In March 2025, the Department of Health and Social Care announced a &pound;10 million funding boost for Trading Standards to tackle illicit and underage sales of tobacco and vapes.",
+      "statement": "卫生与社会保健部（Department of Health and Social Care）宣布为Trading Standards追加1000万英镑，打击烟草和雾化产品非法销售及向未成年人销售。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "烟草和雾化产品",
+      "family": "执法",
+      "topics": [
+        "age",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-03",
+      "event_type": "追加经费公告",
+      "legal_status": "宣布追加，未核拨付",
+      "value": 10000000,
+      "unit": "英镑"
+    },
+    {
+      "fact_id": "CBP-1-027",
+      "source_id": "CBP",
+      "locator": "L132",
+      "pinpoint": "Tobacco and vapes（L132）",
+      "quote": "In addition, the Tobacco and Vapes Act 2026 includes provisions which give Trading Standards new powers designed to help tackle illicit trading, including:",
+      "statement": "简报称《2026年烟草与雾化产品法》（Tobacco and Vapes Act 2026）含赋予Trading Standards打击非法交易新权力的条款。",
+      "jurisdiction": "UK（各条地域不同）",
+      "product": "烟草和雾化产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:CBP-10889@2026-06-26",
+      "method": "下议院图书馆（House of Commons Library）简报转述，未核原始记录；不代表全国发生率。"
+    },
+    {
+      "fact_id": "CBP-1-028",
+      "source_id": "CBP",
+      "locator": "L132-L134",
+      "pinpoint": "Tobacco and vapes（L132）",
+      "quote": "In addition, the Tobacco and Vapes Act 2026 includes provisions which give Trading Standards new powers designed to help tackle illicit trading, including:\n\n a prohibition on the sale of vaping and nicotine products to anyone under the age of 18 in England and Wales",
+      "statement": "简报称Tobacco and Vapes Act 2026规定在英格兰和威尔士禁止向未满18岁者销售雾化产品及尼古丁产品。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "雾化产品及尼古丁产品",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "important-laws",
+        "dossiers",
+        "summary",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "禁止销售",
+      "conditions": "买方未满18岁",
+      "exceptions": "原文未载，未核法规原文",
+      "legal_status": "简报概述2026年法内容；具体条款及截点生效状态未核",
+      "event_type": "制度描述，非生效事件",
+      "value": 18,
+      "unit": "岁",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:CBP-10889@2026-06-26"
+    },
+    {
+      "fact_id": "CBP-1-029",
+      "source_id": "CBP",
+      "locator": "L132-L136",
+      "pinpoint": "Tobacco and vapes（L132）",
+      "quote": "In addition, the Tobacco and Vapes Act 2026 includes provisions which give Trading Standards new powers designed to help tackle illicit trading, including:\n\n a prohibition on the sale of vaping and nicotine products to anyone under the age of 18 in England and Wales\n\n the introduction of regulations to restrict the displays of tobacco and vapes in store",
+      "statement": "简报将引入限制店内烟草及雾化产品陈列的规例列为2026年法的措施。",
+      "jurisdiction": "UK（该项地域未载）",
+      "product": "烟草和雾化产品",
+      "family": "陈列",
+      "topics": [
+        "advertising",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "important-laws",
+        "dossiers",
+        "features",
+        "outlook"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "规例制定机关未载",
+      "action": "引入陈列限制规例",
+      "conditions": "店内陈列",
+      "exceptions": "原文未载，未核法规原文",
+      "legal_status": "规例安排；未证实配套规例已制定或生效",
+      "event_type": "制度描述，非生效事件",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:CBP-10889@2026-06-26"
+    },
+    {
+      "fact_id": "CBP-1-030",
+      "source_id": "CBP",
+      "locator": "L132-L138",
+      "pinpoint": "Tobacco and vapes（L132）",
+      "quote": "In addition, the Tobacco and Vapes Act 2026 includes provisions which give Trading Standards new powers designed to help tackle illicit trading, including:\n\n a prohibition on the sale of vaping and nicotine products to anyone under the age of 18 in England and Wales\n\n the introduction of regulations to restrict the displays of tobacco and vapes in store\n\n the introduction of a licensing regime in England, Wales and Northern Ireland for retailers wanting to sell tobacco, nicotine or vaping products (this is expected to come into force in 2027 &ndash; a mandatory registration system for businesses selling tobacco and nicotine vapes already operates in Scotland )",
+      "statement": "简报称2026年法引入覆盖英格兰、威尔士和北爱尔兰的零售许可制度，预计2027年生效。",
+      "jurisdiction": "英格兰、威尔士和北爱尔兰",
+      "product": "烟草、尼古丁产品或雾化产品",
+      "family": "准入",
+      "topics": [
+        "access",
+        "retail",
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "important-laws",
+        "dossiers",
+        "outlook",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "拟销售相关产品的零售商",
+      "action": "纳入零售许可制度",
+      "conditions": "拟销售烟草、尼古丁产品或雾化产品之一",
+      "exceptions": "原文未载，未核法规原文",
+      "legal_status": "预计2027年生效，非确定启动日",
+      "event_type": "制度描述，非生效事件",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:CBP-10889@2026-06-26"
+    },
+    {
+      "fact_id": "CBP-1-031",
+      "source_id": "CBP",
+      "locator": "L138",
+      "pinpoint": "Tobacco and vapes（L138）",
+      "quote": "the introduction of a licensing regime in England, Wales and Northern Ireland for retailers wanting to sell tobacco, nicotine or vaping products (this is expected to come into force in 2027 &ndash; a mandatory registration system for businesses selling tobacco and nicotine vapes already operates in Scotland )",
+      "statement": "简报预计三地零售许可制度于2027年生效。",
+      "jurisdiction": "英格兰、威尔士和北爱尔兰",
+      "product": "烟草、尼古丁产品或雾化产品",
+      "family": "准入",
+      "topics": [
+        "access",
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2027",
+      "event_type": "预期生效",
+      "legal_status": "简报预测，未核启动令",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:CBP-10889@2026-06-26"
+    },
+    {
+      "fact_id": "CBP-1-032",
+      "source_id": "CBP",
+      "locator": "L138",
+      "pinpoint": "Tobacco and vapes（L138）",
+      "quote": "the introduction of a licensing regime in England, Wales and Northern Ireland for retailers wanting to sell tobacco, nicotine or vaping products (this is expected to come into force in 2027 &ndash; a mandatory registration system for businesses selling tobacco and nicotine vapes already operates in Scotland )",
+      "statement": "简报称苏格兰已实施面向销售烟草和含尼古丁雾化产品企业的强制登记制度。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草和含尼古丁雾化产品",
+      "family": "准入",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "dossiers",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关销售企业",
+      "action": "强制登记",
+      "conditions": "销售烟草和含尼古丁雾化产品（原文并列，具体范围未载）",
+      "exceptions": "原文未载，未核法规原文",
+      "legal_status": "简报发布时已运行，法律依据及截点状态未核",
+      "event_type": "制度描述，非生效事件"
+    },
+    {
+      "fact_id": "CBP-1-033",
+      "source_id": "CBP",
+      "locator": "L140",
+      "pinpoint": "Tobacco and vapes（L140）",
+      "quote": "New enforcement powers will include on-the-spot fines in England and Wales for retailers found to be breaking age-restricted sales laws.",
+      "statement": "简报称英格兰和威尔士的新执法权将包括对违反销售年龄限制法律的零售商当场罚款。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "烟草和雾化产品",
+      "family": "执法",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "important-laws",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "执法人员（本句未列具体职务）",
+      "action": "当场罚款（on-the-spot fines）",
+      "conditions": "零售商被发现违反销售年龄限制法律",
+      "exceptions": "原文未载，未核法规原文",
+      "legal_status": "简报用将来时；启动日及金额未载",
+      "event_type": "制度描述，非生效事件",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:CBP-10889@2026-06-26"
+    },
+    {
+      "fact_id": "CBP-1-034",
+      "source_id": "CBP",
+      "locator": "L142",
+      "pinpoint": "Tobacco and vapes（L142）",
+      "quote": "In addition to the provisions in the 2026 act, it is now illegal for businesses in England to sell disposable vapes (also known as single-use vapes) . The ban came into force on 1 June 2025.",
+      "statement": "简报称英格兰企业不得销售一次性雾化产品，该禁令独立于2026年法所述措施。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes / single-use vapes）",
+      "family": "一次性禁售",
+      "topics": [
+        "single-use",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": "2025-06-01",
+      "actor": "企业",
+      "action": "禁止销售",
+      "conditions": "在英格兰销售一次性雾化产品",
+      "exceptions": "原文未载，未核法规原文",
+      "legal_status": "简报称2025-06-01生效，未核截点后续变化",
+      "event_type": "制度描述，非生效事件"
+    },
+    {
+      "fact_id": "CBP-1-035",
+      "source_id": "CBP",
+      "locator": "L142",
+      "pinpoint": "Tobacco and vapes（L142）",
+      "quote": "In addition to the provisions in the 2026 act, it is now illegal for businesses in England to sell disposable vapes (also known as single-use vapes) . The ban came into force on 1 June 2025.",
+      "statement": "英格兰企业销售一次性雾化产品禁令于2025年6月1日生效。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes / single-use vapes）",
+      "family": "一次性禁售",
+      "topics": [
+        "single-use",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-06-01",
+      "event_type": "禁售生效",
+      "legal_status": "简报明确记载已生效，未载正式文号"
+    },
+    {
+      "fact_id": "CBP-1-036",
+      "source_id": "CBP",
+      "locator": "L146",
+      "pinpoint": "Operation Machinize（L146）",
+      "quote": "Operation Machinize is a joint initiative between the National Crime Agency, police forces, Regional Organised Crime Units, HMRC, Trading Standards and Home Office Immigration Enforcement. The operation carried out two coordinated actions in March to April 2025 and October 2025 across England and Wales. The operations led to shop closures and arrests, and seizures of cash, cigarettes, illegal vapes and vehicles.",
+      "statement": "Operation Machinize由NCA、各警队、区域有组织犯罪单位（Regional Organised Crime Units）、HMRC、Trading Standards及内政部移民执法部门（Home Office Immigration Enforcement）联合开展。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "下议院图书馆（House of Commons Library）简报转述，未核原始记录；不代表全国发生率。"
+    },
+    {
+      "fact_id": "CBP-1-037",
+      "source_id": "CBP",
+      "locator": "L146",
+      "pinpoint": "Operation Machinize（L146）",
+      "quote": "Operation Machinize is a joint initiative between the National Crime Agency, police forces, Regional Organised Crime Units, HMRC, Trading Standards and Home Office Immigration Enforcement. The operation carried out two coordinated actions in March to April 2025 and October 2025 across England and Wales. The operations led to shop closures and arrests, and seizures of cash, cigarettes, illegal vapes and vehicles.",
+      "statement": "Operation Machinize于2025年3月至4月在英格兰和威尔士开展协调行动。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-03/2025-04",
+      "event_type": "联合执法",
+      "legal_status": "简报记载的历史事件"
+    },
+    {
+      "fact_id": "CBP-1-038",
+      "source_id": "CBP",
+      "locator": "L146",
+      "pinpoint": "Operation Machinize（L146）",
+      "quote": "Operation Machinize is a joint initiative between the National Crime Agency, police forces, Regional Organised Crime Units, HMRC, Trading Standards and Home Office Immigration Enforcement. The operation carried out two coordinated actions in March to April 2025 and October 2025 across England and Wales. The operations led to shop closures and arrests, and seizures of cash, cigarettes, illegal vapes and vehicles.",
+      "statement": "Operation Machinize于2025年10月在英格兰和威尔士开展协调行动。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-10",
+      "event_type": "联合执法",
+      "legal_status": "简报记载的历史事件"
+    },
+    {
+      "fact_id": "CBP-1-039",
+      "source_id": "CBP",
+      "locator": "L146",
+      "pinpoint": "Operation Machinize（L146）",
+      "quote": "Operation Machinize is a joint initiative between the National Crime Agency, police forces, Regional Organised Crime Units, HMRC, Trading Standards and Home Office Immigration Enforcement. The operation carried out two coordinated actions in March to April 2025 and October 2025 across England and Wales. The operations led to shop closures and arrests, and seizures of cash, cigarettes, illegal vapes and vehicles.",
+      "statement": "Operation Machinize两轮行动的合并成果包括查获非法雾化产品。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "雾化产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "简报汇总2025年3月至4月及10月两轮行动，未按轮次分列，未载数量或具体关店、逮捕事由。"
+    },
+    {
+      "fact_id": "CBP-1-040",
+      "source_id": "CBP",
+      "locator": "L146",
+      "pinpoint": "Operation Machinize（L146）",
+      "quote": "Operation Machinize is a joint initiative between the National Crime Agency, police forces, Regional Organised Crime Units, HMRC, Trading Standards and Home Office Immigration Enforcement. The operation carried out two coordinated actions in March to April 2025 and October 2025 across England and Wales. The operations led to shop closures and arrests, and seizures of cash, cigarettes, illegal vapes and vehicles.",
+      "statement": "Operation Machinize两轮行动的合并成果包括关闭商店。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "简报汇总2025年3月至4月及10月两轮行动，未按轮次分列，未载数量或具体关店、逮捕事由。"
+    },
+    {
+      "fact_id": "CBP-1-041",
+      "source_id": "CBP",
+      "locator": "L146",
+      "pinpoint": "Operation Machinize（L146）",
+      "quote": "Operation Machinize is a joint initiative between the National Crime Agency, police forces, Regional Organised Crime Units, HMRC, Trading Standards and Home Office Immigration Enforcement. The operation carried out two coordinated actions in March to April 2025 and October 2025 across England and Wales. The operations led to shop closures and arrests, and seizures of cash, cigarettes, illegal vapes and vehicles.",
+      "statement": "Operation Machinize两轮行动的合并成果包括实施逮捕。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "简报汇总2025年3月至4月及10月两轮行动，未按轮次分列，未载数量或具体关店、逮捕事由。"
+    },
+    {
+      "fact_id": "CBP-1-042",
+      "source_id": "CBP",
+      "locator": "L150",
+      "pinpoint": "Local policing operations（L150）",
+      "quote": "Clear, Hold, Build is an operational framework used by every police force in England and Wales. It provides a model for co-ordinating the response from the police and other partner agencies to serious and organised crime at the local level, including on high streets.",
+      "statement": "英格兰和威尔士各警队均使用Clear, Hold, Build框架协调警方和伙伴机构应对包括商业街在内的地方严重及有组织犯罪。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "下议院图书馆（House of Commons Library）简报转述，未核原始记录；不代表全国发生率。"
+    },
+    {
+      "fact_id": "CBP-1-043",
+      "source_id": "CBP",
+      "locator": "L152",
+      "pinpoint": "Local policing operations（L152）",
+      "quote": "Police forces also lead enforcement operations at the local level. For example, Greater Manchester Police&rsquo;s Operation Vulcan , which began in 2022, has led to hundreds of shops being closed and seizures of large quantities of illicit and counterfeit goods.&nbsp;",
+      "statement": "大曼彻斯特警方（Greater Manchester Police）的Operation Vulcan启动。",
+      "jurisdiction": "大曼彻斯特",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2022",
+      "event_type": "地方执法行动启动",
+      "legal_status": "简报记载的历史事件"
+    },
+    {
+      "fact_id": "CBP-1-044",
+      "source_id": "CBP",
+      "locator": "L152",
+      "pinpoint": "Local policing operations（L152）",
+      "quote": "Police forces also lead enforcement operations at the local level. For example, Greater Manchester Police&rsquo;s Operation Vulcan , which began in 2022, has led to hundreds of shops being closed and seizures of large quantities of illicit and counterfeit goods.&nbsp;",
+      "statement": "简报称Operation Vulcan已促成数百家商店关闭。",
+      "jurisdiction": "大曼彻斯特",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "地方行动概述，无准确数量或雾化门店分项。"
+    },
+    {
+      "fact_id": "CBP-1-045",
+      "source_id": "CBP",
+      "locator": "L156-L158",
+      "pinpoint": "Landlords（L156）",
+      "quote": "Wendy Martin, Director, National Trading Standards told the Business and Trade Committee in November 2025 that wider pressures on high streets have made landlords more willing to turn a blind eye to tenants breaking the law. She said:\n\n Anecdotally,&nbsp;with&nbsp;the&nbsp;mix of lots more&nbsp;online shopping for a lot of products&nbsp;over the last period&nbsp;plus the impact of&nbsp;the&nbsp;cost of living,&nbsp;the suggestion is that&nbsp;even&nbsp;legitimate or semi-legitimate landlords, if you can call&nbsp;them&nbsp;that,&nbsp;will ask fewer questions because they&nbsp;need income.",
+      "statement": "National Trading Standards主任Wendy Martin认为，商业街经营压力使房东更可能忽视租户违法。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-11",
+      "method": "向Business and Trade Committee提供的轶事性证言，非系统调查。"
+    },
+    {
+      "fact_id": "CBP-1-046",
+      "source_id": "CBP",
+      "locator": "L160",
+      "pinpoint": "Landlords（L160）",
+      "quote": "The CTSI report Hidden in Plain Sight suggests landlords should take greater action against criminal tenants, to resolve issues more quickly. It recommends that &ldquo;law-abiding landlords&rdquo; should be better supported in evicting criminal tenants, while complicit landlords should be fined for knowingly allowing their premises to be used for illegal purposes.",
+      "statement": "CTSI报告建议加强对守法房东驱逐犯罪租户的支持。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "报告建议，不是现行义务或处罚依据。"
+    },
+    {
+      "fact_id": "CBP-1-047",
+      "source_id": "CBP",
+      "locator": "L160",
+      "pinpoint": "Landlords（L160）",
+      "quote": "The CTSI report Hidden in Plain Sight suggests landlords should take greater action against criminal tenants, to resolve issues more quickly. It recommends that &ldquo;law-abiding landlords&rdquo; should be better supported in evicting criminal tenants, while complicit landlords should be fined for knowingly allowing their premises to be used for illegal purposes.",
+      "statement": "CTSI报告建议对明知场所用于非法目的仍予以允许的共谋房东处以罚款。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "报告建议，不是现行义务或处罚依据。"
+    },
+    {
+      "fact_id": "CBP-1-048",
+      "source_id": "CBP",
+      "locator": "L166",
+      "pinpoint": "Closure orders（L166）",
+      "quote": "Local authorities and police forces in England and Wales can apply to the courts for a closure order on retail premises, under chapter 3, part 4 of the Anti-social Behaviour, Crime and Policing Act 2014 . When granted, the premises is closed for a maximum of three months, with an option to extend to six months.",
+      "statement": "英格兰和威尔士的地方政府可依据Anti-social Behaviour, Crime and Policing Act 2014第4部第3章向法院申请零售场所关闭令。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "地方政府",
+      "action": "可向法院申请关闭令",
+      "conditions": "针对零售场所，具体法定门槛未载",
+      "exceptions": "两级地方政府地区的郡议会（County Councils）不能直接申请，见L182；其他例外未载",
+      "legal_status": "简报作为既有机制介绍，未核截点修订",
+      "event_type": "制度描述，非生效事件",
+      "instrument_id": "UK:Anti-social Behaviour, Crime and Policing Act 2014:Part4-Ch3:CBP-10889@2026-06-26"
+    },
+    {
+      "fact_id": "CBP-1-049",
+      "source_id": "CBP",
+      "locator": "L166",
+      "pinpoint": "Closure orders（L166）",
+      "quote": "Local authorities and police forces in England and Wales can apply to the courts for a closure order on retail premises, under chapter 3, part 4 of the Anti-social Behaviour, Crime and Policing Act 2014 . When granted, the premises is closed for a maximum of three months, with an option to extend to six months.",
+      "statement": "英格兰和威尔士的警队可依据Anti-social Behaviour, Crime and Policing Act 2014第4部第3章向法院申请零售场所关闭令。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "警队",
+      "action": "可向法院申请关闭令",
+      "conditions": "针对零售场所，具体法定门槛未载",
+      "exceptions": "原文未载，未核法规原文",
+      "legal_status": "简报作为既有机制介绍，未核截点修订",
+      "event_type": "制度描述，非生效事件",
+      "instrument_id": "UK:Anti-social Behaviour, Crime and Policing Act 2014:Part4-Ch3:CBP-10889@2026-06-26"
+    },
+    {
+      "fact_id": "CBP-1-050",
+      "source_id": "CBP",
+      "locator": "L166",
+      "pinpoint": "Closure orders（L166）",
+      "quote": "Local authorities and police forces in England and Wales can apply to the courts for a closure order on retail premises, under chapter 3, part 4 of the Anti-social Behaviour, Crime and Policing Act 2014 . When granted, the premises is closed for a maximum of three months, with an option to extend to six months.",
+      "statement": "简报称零售场所关闭令获准后，初始关闭期限最长为3个月。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "受令零售场所",
+      "action": "初始关闭期限最长为3个月",
+      "conditions": "法院已准予关闭令",
+      "exceptions": "原文未载，未核法规原文",
+      "legal_status": "简报作为既有机制介绍，未核截点修订",
+      "event_type": "制度描述，非生效事件",
+      "value": 3,
+      "unit": "个月",
+      "instrument_id": "UK:Anti-social Behaviour, Crime and Policing Act 2014:Part4-Ch3:CBP-10889@2026-06-26"
+    },
+    {
+      "fact_id": "CBP-1-051",
+      "source_id": "CBP",
+      "locator": "L166",
+      "pinpoint": "Closure orders（L166）",
+      "quote": "Local authorities and police forces in England and Wales can apply to the courts for a closure order on retail premises, under chapter 3, part 4 of the Anti-social Behaviour, Crime and Policing Act 2014 . When granted, the premises is closed for a maximum of three months, with an option to extend to six months.",
+      "statement": "简报称零售场所关闭令获准后，关闭期限可延至总计6个月。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "受令零售场所",
+      "action": "关闭期限可延至总计6个月",
+      "conditions": "法院已准予关闭令，延长条件未载",
+      "exceptions": "原文未载，未核法规原文",
+      "legal_status": "简报作为既有机制介绍，未核截点修订",
+      "event_type": "制度描述，非生效事件",
+      "value": 6,
+      "unit": "个月",
+      "instrument_id": "UK:Anti-social Behaviour, Crime and Policing Act 2014:Part4-Ch3:CBP-10889@2026-06-26"
+    },
+    {
+      "fact_id": "CBP-1-052",
+      "source_id": "CBP",
+      "locator": "L170",
+      "pinpoint": "Closure orders（L170）",
+      "quote": "On 10 June 2026, the government announced its intention to extend the maximum period of a closure order to up to 12 months . The aim is to give investigators more time to gather evidence and pursue prosecutions against people involved in illegal activity. The government can extend the maximum length of a closure order through secondary legislation, using new powers under section 3 of the Crime and Policing Act 2026 .",
+      "statement": "政府宣布拟将关闭令最长期限延至12个月。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "event",
+      "date": "2026-06-10",
+      "event_type": "政策意向公告",
+      "legal_status": "拟议，非生效",
+      "value": 12,
+      "unit": "个月"
+    },
+    {
+      "fact_id": "CBP-1-053",
+      "source_id": "CBP",
+      "locator": "L170",
+      "pinpoint": "Closure orders（L170）",
+      "quote": "On 10 June 2026, the government announced its intention to extend the maximum period of a closure order to up to 12 months . The aim is to give investigators more time to gather evidence and pursue prosecutions against people involved in illegal activity. The government can extend the maximum length of a closure order through secondary legislation, using new powers under section 3 of the Crime and Policing Act 2026 .",
+      "statement": "简报称政府可依据Crime and Policing Act 2026第3条通过次级立法延长关闭令期限上限。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "important-laws",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "政府",
+      "action": "可延长关闭令期限上限",
+      "conditions": "通过次级立法（secondary legislation）",
+      "exceptions": "原文未载，未核法规原文",
+      "legal_status": "授权，未证实已行使",
+      "event_type": "制度描述，非生效事件",
+      "instrument_id": "UK:Crime and Policing Act 2026:s3:CBP-10889@2026-06-26"
+    },
+    {
+      "fact_id": "CBP-1-054",
+      "source_id": "CBP",
+      "locator": "L172-L174",
+      "pinpoint": "Closure orders（L172）",
+      "quote": "On 22 June 2026, the Home Office published a consultation , seeking views on increasing:\n\n the maximum duration of closure orders",
+      "statement": "内政部（Home Office）发布咨询，征求对提高关闭令最长期限的意见。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "event",
+      "date": "2026-06-22",
+      "event_type": "发布咨询",
+      "legal_status": "咨询事项，非生效规则"
+    },
+    {
+      "fact_id": "CBP-1-055",
+      "source_id": "CBP",
+      "locator": "L172-L176",
+      "pinpoint": "Closure orders（L172）",
+      "quote": "On 22 June 2026, the Home Office published a consultation , seeking views on increasing:\n\n the maximum duration of closure orders\n\n the maximum period for which a closure order can be extended",
+      "statement": "内政部（Home Office）发布咨询，征求对提高关闭令最长可延长期限的意见。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "event",
+      "date": "2026-06-22",
+      "event_type": "发布咨询",
+      "legal_status": "咨询事项，非生效规则"
+    },
+    {
+      "fact_id": "CBP-1-056",
+      "source_id": "CBP",
+      "locator": "L172-L178",
+      "pinpoint": "Closure orders（L172）",
+      "quote": "On 22 June 2026, the Home Office published a consultation , seeking views on increasing:\n\n the maximum duration of closure orders\n\n the maximum period for which a closure order can be extended\n\n the maximum overall duration of an extended order",
+      "statement": "内政部（Home Office）发布咨询，征求对提高延长后关闭令的最长总期限的意见。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "event",
+      "date": "2026-06-22",
+      "event_type": "发布咨询",
+      "legal_status": "咨询事项，非生效规则"
+    },
+    {
+      "fact_id": "CBP-1-057",
+      "source_id": "CBP",
+      "locator": "L172-L180",
+      "pinpoint": "Closure orders（L172）",
+      "quote": "On 22 June 2026, the Home Office published a consultation , seeking views on increasing:\n\n the maximum duration of closure orders\n\n the maximum period for which a closure order can be extended\n\n the maximum overall duration of an extended order\n\n The consultation is due to close on 31 July 2026.",
+      "statement": "内政部关于延长关闭令期限的咨询预定于2026年7月31日结束。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "event",
+      "date": "2026-07-31",
+      "event_type": "预定咨询截止",
+      "legal_status": "预定日期，未核实际结束及结果"
+    },
+    {
+      "fact_id": "CBP-1-058",
+      "source_id": "CBP",
+      "locator": "L182",
+      "pinpoint": "Closure orders（L182）",
+      "quote": "In its Hidden in Plain Sight report, the CTSI raised concerns of cases where a premises is shut down through a closure order and the same individuals behind the business establish another shop nearby (sometimes even next door to the closed premises). They have also raised concerns over the &ldquo;significant challenges&rdquo; with closure orders &ldquo;related to their duration, practical application, and the fact that they are not available to all Local Authorities&rdquo; (County Councils, where Trading Standards sometimes sit, cannot apply directly for closure orders in two-tier authorities ). It makes other recommendations in the report for strengthening closure powers.",
+      "statement": "CTSI报告提到，部分场所被关闭后，原经营者在附近另开商店。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "简报转述Hidden in Plain Sight个案，未载复发率或产品分项。"
+    },
+    {
+      "fact_id": "CBP-1-059",
+      "source_id": "CBP",
+      "locator": "L182",
+      "pinpoint": "Closure orders（L182）",
+      "quote": "In its Hidden in Plain Sight report, the CTSI raised concerns of cases where a premises is shut down through a closure order and the same individuals behind the business establish another shop nearby (sometimes even next door to the closed premises). They have also raised concerns over the &ldquo;significant challenges&rdquo; with closure orders &ldquo;related to their duration, practical application, and the fact that they are not available to all Local Authorities&rdquo; (County Councils, where Trading Standards sometimes sit, cannot apply directly for closure orders in two-tier authorities ). It makes other recommendations in the report for strengthening closure powers.",
+      "statement": "在两级地方政府地区，郡议会（County Councils）不能直接申请关闭令。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "郡议会",
+      "action": "不能直接申请关闭令",
+      "conditions": "两级地方政府地区；Trading Standards有时设于郡议会",
+      "exceptions": "原文未载，未核法规原文",
+      "legal_status": "简报作为既有机制介绍，未核截点修订",
+      "event_type": "制度描述，非生效事件",
+      "instrument_id": "UK:Anti-social Behaviour, Crime and Policing Act 2014:Part4-Ch3:CBP-10889@2026-06-26"
+    },
+    {
+      "fact_id": "CBP-1-060",
+      "source_id": "CBP",
+      "locator": "L186",
+      "pinpoint": "Increasing action against shops linked to organised crime（L186）",
+      "quote": "On 19 May 2026, the Home Office announced it had provided additional funding to the NCA and police forces to tackle &ldquo;dodgy shops&rdquo;. It announced that it would:",
+      "statement": "内政部宣布已为NCA和警方打击可疑商店提供额外资金。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-05-19",
+      "event_type": "资助公告",
+      "legal_status": "简报转述已提供资金的公告，未核支付记录"
+    },
+    {
+      "fact_id": "CBP-1-061",
+      "source_id": "CBP",
+      "locator": "L186-L188",
+      "pinpoint": "Increasing action against shops linked to organised crime（L186）",
+      "quote": "On 19 May 2026, the Home Office announced it had provided additional funding to the NCA and police forces to tackle &ldquo;dodgy shops&rdquo;. It announced that it would:\n\n provide &pound;20 million for an &ldquo;enhanced law enforcement response&rdquo;, including establishing &ldquo;a new multi-agency co-ordination cell&rdquo; based in the NCA",
+      "statement": "内政部宣布拟提供2000万英镑加强执法响应。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-05-19",
+      "event_type": "执法资源计划公告",
+      "legal_status": "计划，未核落实程度"
+    },
+    {
+      "fact_id": "CBP-1-062",
+      "source_id": "CBP",
+      "locator": "L186-L188",
+      "pinpoint": "Increasing action against shops linked to organised crime（L186）",
+      "quote": "On 19 May 2026, the Home Office announced it had provided additional funding to the NCA and police forces to tackle &ldquo;dodgy shops&rdquo;. It announced that it would:\n\n provide &pound;20 million for an &ldquo;enhanced law enforcement response&rdquo;, including establishing &ldquo;a new multi-agency co-ordination cell&rdquo; based in the NCA",
+      "statement": "内政部宣布拟在NCA设立新的多机构协调小组（multi-agency co-ordination cell）。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-05-19",
+      "event_type": "执法资源计划公告",
+      "legal_status": "计划，未核落实程度"
+    },
+    {
+      "fact_id": "CBP-1-063",
+      "source_id": "CBP",
+      "locator": "L186-L190",
+      "pinpoint": "Increasing action against shops linked to organised crime（L186）",
+      "quote": "On 19 May 2026, the Home Office announced it had provided additional funding to the NCA and police forces to tackle &ldquo;dodgy shops&rdquo;. It announced that it would:\n\n provide &pound;20 million for an &ldquo;enhanced law enforcement response&rdquo;, including establishing &ldquo;a new multi-agency co-ordination cell&rdquo; based in the NCA\n\n recruit 75 new police officers across theNCA, Greater Manchester Police, West Midlands Police, Kent Police and Essex Police, to &ldquo;build intelligence at a national level and increase the number of dedicated officers tackling organised crime on the ground&rdquo;",
+      "statement": "内政部宣布拟在NCA及大曼彻斯特、西米德兰兹、肯特和埃塞克斯警务机构合计新招75名警员。",
+      "jurisdiction": "UK（简报全国语境，具体覆盖未载）",
+      "product": "商业街零售（非雾化专项）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-05-19",
+      "event_type": "执法资源计划公告",
+      "legal_status": "计划，未核落实程度"
+    }
+  ],
+  "origin_id": "House of Commons Library:CBP-10889",
+  "version_status": "uncertain",
+  "version_basis": "S35链接标识cbp-10889；L25–34标明UK Parliament、House of Commons Library、Research Briefing、Tackling illicit activity in high street shops及Published Friday, 26 June, 2026。只能核对该发布日期及网页叙述，未见修订记录、截至2026-12-22的法规合并本、启动令及咨询结果。",
+  "dataset_id": null,
+  "gap": "已读L1–L191（末行为空），抽取零售风险、查获量、调查、制度、执法与政策时间线。排除导航、非雾化专项的普通商品安全、供应链剥削和税损等，跨品类背景不得当作雾化分项。未附简报全文附件、CTSI报告及地图、IPO调查、NCA估算、HMRC公报和行动明细；调查分母、查获量重叠及辖区细分待核。正式法律仅有简报转述，instrument_id中CBP日期为临时引证版本而非法规版本，待核正式章号、条文、适用地域、例外、配套规例和启动日期；苏格兰登记、英格兰一次性禁售未载文书名。另待核关闭令咨询后续及经费落实。"
+}

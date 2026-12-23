@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import logging
+import threading
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from uuid import uuid4
@@ -22,20 +23,22 @@ class ContainerRunner:
         self.digest = skill_digest()
         self.version = None
         self.containers = {}
+        self._lock = threading.Lock()
 
     def execute(self, task, instructions, data, *, allow_search=False):
         if self.digest != skill_digest():
             raise RuntimeError("运行期间技能文件已变化，请重新启动")
-        if self.version is None:
-            self.version = publish(self.api, build_zip())
-        # Keep the reviewer's filesystem separate from the author's. Never chain conversations.
-        role = "host" if allow_search else task.split("/", 1)[0]
-        if role not in ("host", "extract", "study", "chapter", "review", "entry", "quality", "figures", "integration"):
-            role = "planning"
+        with self._lock:
+            if self.version is None:
+                self.version = publish(self.api, build_zip())
+            version = self.version
+        # Isolate each task filesystem. Never chain conversations or reuse leftover files.
+        key = task
         for attempt in range(2):
-            if role not in self.containers:
-                self.containers[role] = create_container(self.api, role, *self.version)
-            cid = self.containers[role]
+            with self._lock:
+                if key not in self.containers:
+                    self.containers[key] = create_container(self.api, key.replace("/", "-"), *version)
+                cid = self.containers[key]
             try:
                 return self._run(cid, task, instructions, data, allow_search)
             except ApiError as exc:
@@ -43,7 +46,18 @@ class ContainerRunner:
                 if attempt or not expired:
                     raise
                 logger.warning("容器不可用，重新创建并上传当前任务 %s", task)
-                del self.containers[role]
+                with self._lock:
+                    self.containers.pop(key, None)
+
+    def close(self):
+        with self._lock:
+            ids = list(self.containers.values())
+            self.containers.clear()
+        for cid in ids:
+            try:
+                self.api.request("DELETE", f"/containers/{cid}")
+            except Exception as exc:
+                logger.warning("未能删除容器 %s：%s", cid, exc)
 
     def _run(self, cid, task, instructions, data, allow_search):
         token = uuid4().hex

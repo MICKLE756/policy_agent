@@ -1,0 +1,1857 @@
+{
+  "Facts": [
+    {
+      "fact_id": "UKIA-15-001",
+      "source_id": "UKIA",
+      "locator": "L3324-L3329",
+      "pinpoint": "第218段",
+      "quote": "218. The emissions associated with the burning of waste in landfill sites due to fires caused by \ndisposable vapes consists of combustion-related GHG emissions and black carbon \nemissions. These have also been modelled by Eunomia and we have adjusted these figures \nfor England-only and extrapolated to cover the appraisal period. As a result of the ban, there \nwill be a reduction in these emissions and these are outlined in Table 31 for years 1, 5 and \n10 of the appraisal period.",
+      "statement": "评估以 Eunomia 模型估算一次性雾化产品引发填埋场废物火灾的排放，调整为仅含英格兰并外推至评估期。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "第218段对模型范围的说明。"
+    },
+    {
+      "fact_id": "UKIA-15-002",
+      "source_id": "UKIA",
+      "locator": "L3331-L3332",
+      "pinpoint": "表31表头；第218段",
+      "quote": "Table 31: Reduced emissions from waste fires caused by disposable vapes \n  2025 2029 2034",
+      "statement": "表31的三个年份列依次为2025、2029和2034年，对应评估第1、5和10年。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "表头与第218段对照。"
+    },
+    {
+      "fact_id": "UKIA-15-003",
+      "source_id": "UKIA",
+      "locator": "L3331-L3336",
+      "pinpoint": "表31，燃烧相关温室气体行，2025列",
+      "quote": "Table 31: Reduced emissions from waste fires caused by disposable vapes \n  2025 2029 2034 \nCombustion -related \nGHG emissions \n(tCO 2e) \n2,605 4,625 7,166",
+      "statement": "评估预计禁令在2025年通过减少废物火灾使燃烧相关温室气体排放减少2,605吨二氧化碳当量。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "将 Eunomia 模型调整至英格兰并外推至评估期；为禁令情景相对基线的预测减排量。",
+      "period": "2025",
+      "population": "一次性雾化产品引起的废物火灾；燃烧相关温室气体",
+      "denominator": "不适用（总量）",
+      "value": 2605,
+      "unit": "tCO₂e"
+    },
+    {
+      "fact_id": "UKIA-15-004",
+      "source_id": "UKIA",
+      "locator": "L3331-L3336",
+      "pinpoint": "表31，燃烧相关温室气体行，2029列",
+      "quote": "Table 31: Reduced emissions from waste fires caused by disposable vapes \n  2025 2029 2034 \nCombustion -related \nGHG emissions \n(tCO 2e) \n2,605 4,625 7,166",
+      "statement": "评估预计禁令在2029年通过减少废物火灾使燃烧相关温室气体排放减少4,625吨二氧化碳当量。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "将 Eunomia 模型调整至英格兰并外推至评估期；为禁令情景相对基线的预测减排量。",
+      "period": "2029",
+      "population": "一次性雾化产品引起的废物火灾；燃烧相关温室气体",
+      "denominator": "不适用（总量）",
+      "value": 4625,
+      "unit": "tCO₂e"
+    },
+    {
+      "fact_id": "UKIA-15-005",
+      "source_id": "UKIA",
+      "locator": "L3331-L3336",
+      "pinpoint": "表31，燃烧相关温室气体行，2034列",
+      "quote": "Table 31: Reduced emissions from waste fires caused by disposable vapes \n  2025 2029 2034 \nCombustion -related \nGHG emissions \n(tCO 2e) \n2,605 4,625 7,166",
+      "statement": "评估预计禁令在2034年通过减少废物火灾使燃烧相关温室气体排放减少7,166吨二氧化碳当量。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "将 Eunomia 模型调整至英格兰并外推至评估期；为禁令情景相对基线的预测减排量。",
+      "period": "2034",
+      "population": "一次性雾化产品引起的废物火灾；燃烧相关温室气体",
+      "denominator": "不适用（总量）",
+      "value": 7166,
+      "unit": "tCO₂e"
+    },
+    {
+      "fact_id": "UKIA-15-006",
+      "source_id": "UKIA",
+      "locator": "L3331-L3338",
+      "pinpoint": "表31，黑碳行，2025列",
+      "quote": "Table 31: Reduced emissions from waste fires caused by disposable vapes \n  2025 2029 2034 \nCombustion -related \nGHG emissions \n(tCO 2e) \n2,605 4,625 7,166 \nBlack carbon \nemissions (tCO 2e) 13,218 23,467 36,363",
+      "statement": "评估预计禁令在2025年通过减少废物火灾使黑碳排放减少13,218吨二氧化碳当量。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "将 Eunomia 模型调整至英格兰并外推至评估期；为禁令情景相对基线的预测减排量。",
+      "period": "2025",
+      "population": "一次性雾化产品引起的废物火灾；黑碳",
+      "denominator": "不适用（总量）",
+      "value": 13218,
+      "unit": "tCO₂e"
+    },
+    {
+      "fact_id": "UKIA-15-007",
+      "source_id": "UKIA",
+      "locator": "L3331-L3338",
+      "pinpoint": "表31，黑碳行，2029列",
+      "quote": "Table 31: Reduced emissions from waste fires caused by disposable vapes \n  2025 2029 2034 \nCombustion -related \nGHG emissions \n(tCO 2e) \n2,605 4,625 7,166 \nBlack carbon \nemissions (tCO 2e) 13,218 23,467 36,363",
+      "statement": "评估预计禁令在2029年通过减少废物火灾使黑碳排放减少23,467吨二氧化碳当量。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "将 Eunomia 模型调整至英格兰并外推至评估期；为禁令情景相对基线的预测减排量。",
+      "period": "2029",
+      "population": "一次性雾化产品引起的废物火灾；黑碳",
+      "denominator": "不适用（总量）",
+      "value": 23467,
+      "unit": "tCO₂e"
+    },
+    {
+      "fact_id": "UKIA-15-008",
+      "source_id": "UKIA",
+      "locator": "L3331-L3338",
+      "pinpoint": "表31，黑碳行，2034列",
+      "quote": "Table 31: Reduced emissions from waste fires caused by disposable vapes \n  2025 2029 2034 \nCombustion -related \nGHG emissions \n(tCO 2e) \n2,605 4,625 7,166 \nBlack carbon \nemissions (tCO 2e) 13,218 23,467 36,363",
+      "statement": "评估预计禁令在2034年通过减少废物火灾使黑碳排放减少36,363吨二氧化碳当量。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "将 Eunomia 模型调整至英格兰并外推至评估期；为禁令情景相对基线的预测减排量。",
+      "period": "2034",
+      "population": "一次性雾化产品引起的废物火灾；黑碳",
+      "denominator": "不适用（总量）",
+      "value": 36363,
+      "unit": "tCO₂e"
+    },
+    {
+      "fact_id": "UKIA-15-009",
+      "source_id": "UKIA",
+      "locator": "L3340-L3343",
+      "pinpoint": "第219段",
+      "quote": "219. In order to monetise the emissions savings from avoided waste fires as a result of the ban, \nthe total number of emissions for each year in Table 31 are multiplied by carbon values for \nthe corresponding year in Table 29. The calculation methodology for this is as follows for \neach year of the appraisal period:",
+      "statement": "评估将表31逐年减排量乘以表29同年碳价值，估算避免火灾的减排收益。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "第219段文字说明；公式文本有乱码。"
+    },
+    {
+      "fact_id": "UKIA-15-010",
+      "source_id": "UKIA",
+      "locator": "L3357-L3358",
+      "pinpoint": "第220段",
+      "quote": "220. This results in present value benefits of £12.9m for the reduction in combustion-related \nGHG emissions and of £65.5m for the reduction in black carbon emissions. Sensitivity",
+      "statement": "评估估算减少废物火灾的燃烧相关温室气体排放带来的收益现值为12.9百万英镑。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按年度碳价值货币化；片段未给折现参数。",
+      "period": "2025—2034年评估期",
+      "population": "燃烧相关温室气体减排收益",
+      "denominator": "不适用（总量）",
+      "value": 12.9,
+      "unit": "百万英镑（现值）"
+    },
+    {
+      "fact_id": "UKIA-15-011",
+      "source_id": "UKIA",
+      "locator": "L3357-L3358",
+      "pinpoint": "第220段",
+      "quote": "220. This results in present value benefits of £12.9m for the reduction in combustion-related \nGHG emissions and of £65.5m for the reduction in black carbon emissions. Sensitivity",
+      "statement": "评估估算减少废物火灾的黑碳排放带来的收益现值为65.5百万英镑。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按年度碳价值货币化；片段未给折现参数。",
+      "period": "2025—2034年评估期",
+      "population": "黑碳减排收益",
+      "denominator": "不适用（总量）",
+      "value": 65.5,
+      "unit": "百万英镑（现值）"
+    },
+    {
+      "fact_id": "UKIA-15-012",
+      "source_id": "UKIA",
+      "locator": "L3358-L3361",
+      "pinpoint": "第220段",
+      "quote": "GHG emissions and of £65.5m for the reduction in black carbon emissions. Sensitivity \nanalysis has been undertaken both for combustion-related GHG emissions and black carbon \nemissions, which is +/- 12% for the number of emissions each year multiplied by the same \ncarbon values.",
+      "statement": "评估对两类排放的年度排放量分别作上下12%的敏感性分析，碳价值保持不变。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "第220段敏感性分析设定。"
+    },
+    {
+      "fact_id": "UKIA-15-013",
+      "source_id": "UKIA",
+      "locator": "L3363-L3369",
+      "pinpoint": "第221段",
+      "quote": "221. A ban on disposable vapes is expected to have positive amenity benefits by reducing the \namount of them in circulation as well as littered. The presence of litter can contribute to a \nfear of crime and injury, both of which have a negative well-being impact. Litter can also \ndiscourage the use of public spaces. Clean environments have a value to people who care \nfor the welfare of wildlife and other people, and littered environments affect people’s sense \nof safety, enjoyment and willingness to use public spaces. Therefore, there is a social \ndisamenity cost associated with litter.",
+      "statement": "评估预计禁令通过减少流通及被乱扔的一次性雾化产品，改善公共空间的环境舒适度。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-014",
+      "source_id": "UKIA",
+      "locator": "L3364-L3369",
+      "pinpoint": "第221段",
+      "quote": "amount of them in circulation as well as littered. The presence of litter can contribute to a \nfear of crime and injury, both of which have a negative well-being impact. Litter can also \ndiscourage the use of public spaces. Clean environments have a value to people who care \nfor the welfare of wildlife and other people, and littered environments affect people’s sense \nof safety, enjoyment and willingness to use public spaces. Therefore, there is a social \ndisamenity cost associated with litter.",
+      "statement": "评估把对犯罪和受伤的担忧以及使用公共空间意愿降低，列为垃圾造成社会损失的途径。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-015",
+      "source_id": "UKIA",
+      "locator": "L3371-L3379",
+      "pinpoint": "第222段",
+      "quote": "222. These impacts are difficult to monetise directly, so we have adapted a willingness to pay \n(WTP) method. The Economics for the Environment Consultancy (Eftec) estimated that \nhouseholds’ mean marginal willingness to pay for a 1 percentage point reduction in Local \n \n57  \n \n \nAuthority area litter is £0.66 per year in 2020 prices. 145  By adjusting for inflation, this is \nequivalent to £0.74 per year in 2023 prices.",
+      "statement": "地方当局辖区内乱扔垃圾减少1个百分点，家庭年平均边际支付意愿按2020年价格为£0.66。",
+      "jurisdiction": "原估值研究地区未载；用于英格兰评估",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "影响评估引用 Economics for the Environment Consultancy（Eftec）支付意愿估计，非实际付款。",
+      "period": "2020年价格；调查期未载",
+      "population": "家庭",
+      "denominator": "每户每年；垃圾减少1个百分点",
+      "value": 0.66,
+      "unit": "英镑"
+    },
+    {
+      "fact_id": "UKIA-15-016",
+      "source_id": "UKIA",
+      "locator": "L3371-L3379",
+      "pinpoint": "第222段",
+      "quote": "222. These impacts are difficult to monetise directly, so we have adapted a willingness to pay \n(WTP) method. The Economics for the Environment Consultancy (Eftec) estimated that \nhouseholds’ mean marginal willingness to pay for a 1 percentage point reduction in Local \n \n57  \n \n \nAuthority area litter is £0.66 per year in 2020 prices. 145  By adjusting for inflation, this is \nequivalent to £0.74 per year in 2023 prices.",
+      "statement": "地方当局辖区内乱扔垃圾减少1个百分点，家庭年平均边际支付意愿按2023年价格为£0.74。",
+      "jurisdiction": "原估值研究地区未载；用于英格兰评估",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "影响评估引用 Economics for the Environment Consultancy（Eftec）支付意愿估计，非实际付款。经通胀调整。",
+      "period": "2023年价格；调查期未载",
+      "population": "家庭",
+      "denominator": "每户每年；垃圾减少1个百分点",
+      "value": 0.74,
+      "unit": "英镑"
+    },
+    {
+      "fact_id": "UKIA-15-017",
+      "source_id": "UKIA",
+      "locator": "L3381-L3384",
+      "pinpoint": "第223段",
+      "quote": "223. Based on there being 23,860,129 households in England 146 , we estimate that the total \nWTP for a 1 percentage point improvement in terrestrial environment is £17,679,428 per \nannum. It is assumed that a small proportion of this estimate can be attributed to a reduction \nin littered disposable vapes.",
+      "statement": "评估用23,860,129户作为英格兰家庭数。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "第223段引用ONS家庭数据（脚注146）。",
+      "period": "参考来源ONS（2023）；计数时点未载",
+      "population": "英格兰家庭",
+      "denominator": "不适用（总量）",
+      "value": 23860129,
+      "unit": "户"
+    },
+    {
+      "fact_id": "UKIA-15-018",
+      "source_id": "UKIA",
+      "locator": "L3381-L3384",
+      "pinpoint": "第223段",
+      "quote": "223. Based on there being 23,860,129 households in England 146 , we estimate that the total \nWTP for a 1 percentage point improvement in terrestrial environment is £17,679,428 per \nannum. It is assumed that a small proportion of this estimate can be attributed to a reduction \nin littered disposable vapes.",
+      "statement": "评估估算英格兰陆地环境垃圾指标改善1个百分点的家庭总支付意愿为每年£17,679,428；并非全额归因于雾化产品。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按家庭数汇总支付意愿；采用原文总额。",
+      "period": "每年，2023年价格",
+      "population": "英格兰所有家庭",
+      "denominator": "每改善1个百分点",
+      "value": 17679428,
+      "unit": "英镑/年"
+    },
+    {
+      "fact_id": "UKIA-15-019",
+      "source_id": "UKIA",
+      "locator": "L3386-L3389",
+      "pinpoint": "第224段",
+      "quote": "224. Our attribution is based on research undertaken by Zero Waste Scotland.147  At least \n15,000 tonnes of litter is discarded into the urban and rural environment and is subsequently \ncleared by LAs each year in Scotland, which equates to approximately 250 million easily \nvisible items every year. In 2022, the amount of disposable vapes littered equated to 0.1% to",
+      "statement": "据评估所引Zero Waste Scotland研究，苏格兰城乡每年被丢弃并由地方当局清理的垃圾为至少15,000吨。",
+      "jurisdiction": "苏格兰",
+      "product": "所有乱扔垃圾（一次性雾化产品占比的背景）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "影响评估转述脚注147，未核原始研究。",
+      "period": "年度量，年份未载",
+      "population": "由地方当局清理的城乡垃圾",
+      "denominator": "不适用（总量）",
+      "value": 15000,
+      "unit": "吨/年（下限）"
+    },
+    {
+      "fact_id": "UKIA-15-020",
+      "source_id": "UKIA",
+      "locator": "L3386-L3389",
+      "pinpoint": "第224段",
+      "quote": "224. Our attribution is based on research undertaken by Zero Waste Scotland.147  At least \n15,000 tonnes of litter is discarded into the urban and rural environment and is subsequently \ncleared by LAs each year in Scotland, which equates to approximately 250 million easily \nvisible items every year. In 2022, the amount of disposable vapes littered equated to 0.1% to",
+      "statement": "据评估所引Zero Waste Scotland研究，苏格兰城乡每年被丢弃并由地方当局清理的垃圾为约2.5亿件容易看见的垃圾。",
+      "jurisdiction": "苏格兰",
+      "product": "所有乱扔垃圾（一次性雾化产品占比的背景）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "影响评估转述脚注147，未核原始研究。",
+      "period": "年度量，年份未载",
+      "population": "由地方当局清理的城乡垃圾",
+      "denominator": "不适用（总量）",
+      "value": 250000000,
+      "unit": "件/年（约数）"
+    },
+    {
+      "fact_id": "UKIA-15-021",
+      "source_id": "UKIA",
+      "locator": "L3386-L3390",
+      "pinpoint": "第224段",
+      "quote": "224. Our attribution is based on research undertaken by Zero Waste Scotland.147  At least \n15,000 tonnes of litter is discarded into the urban and rural environment and is subsequently \ncleared by LAs each year in Scotland, which equates to approximately 250 million easily \nvisible items every year. In 2022, the amount of disposable vapes littered equated to 0.1% to \n0.5% of the tonnage of total litter, and between 0.3% to 1.1% of the count of total litter. In",
+      "statement": "据Zero Waste Scotland研究，2022年一次性雾化产品占乱扔垃圾总重量的估计区间下限为0.1%。",
+      "jurisdiction": "苏格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "影响评估转述区间端点，不是点估计。",
+      "period": "2022",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "全部乱扔垃圾的重量",
+      "value": 0.1,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-022",
+      "source_id": "UKIA",
+      "locator": "L3386-L3390",
+      "pinpoint": "第224段",
+      "quote": "224. Our attribution is based on research undertaken by Zero Waste Scotland.147  At least \n15,000 tonnes of litter is discarded into the urban and rural environment and is subsequently \ncleared by LAs each year in Scotland, which equates to approximately 250 million easily \nvisible items every year. In 2022, the amount of disposable vapes littered equated to 0.1% to \n0.5% of the tonnage of total litter, and between 0.3% to 1.1% of the count of total litter. In",
+      "statement": "据Zero Waste Scotland研究，2022年一次性雾化产品占乱扔垃圾总重量的估计区间上限为0.5%。",
+      "jurisdiction": "苏格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "影响评估转述区间端点，不是点估计。",
+      "period": "2022",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "全部乱扔垃圾的重量",
+      "value": 0.5,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-023",
+      "source_id": "UKIA",
+      "locator": "L3386-L3390",
+      "pinpoint": "第224段",
+      "quote": "224. Our attribution is based on research undertaken by Zero Waste Scotland.147  At least \n15,000 tonnes of litter is discarded into the urban and rural environment and is subsequently \ncleared by LAs each year in Scotland, which equates to approximately 250 million easily \nvisible items every year. In 2022, the amount of disposable vapes littered equated to 0.1% to \n0.5% of the tonnage of total litter, and between 0.3% to 1.1% of the count of total litter. In",
+      "statement": "据Zero Waste Scotland研究，2022年一次性雾化产品占乱扔垃圾总件数的估计区间下限为0.3%。",
+      "jurisdiction": "苏格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "影响评估转述区间端点，不是点估计。",
+      "period": "2022",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "全部乱扔垃圾的件数",
+      "value": 0.3,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-024",
+      "source_id": "UKIA",
+      "locator": "L3386-L3390",
+      "pinpoint": "第224段",
+      "quote": "224. Our attribution is based on research undertaken by Zero Waste Scotland.147  At least \n15,000 tonnes of litter is discarded into the urban and rural environment and is subsequently \ncleared by LAs each year in Scotland, which equates to approximately 250 million easily \nvisible items every year. In 2022, the amount of disposable vapes littered equated to 0.1% to \n0.5% of the tonnage of total litter, and between 0.3% to 1.1% of the count of total litter. In",
+      "statement": "据Zero Waste Scotland研究，2022年一次性雾化产品占乱扔垃圾总件数的估计区间上限为1.1%。",
+      "jurisdiction": "苏格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "影响评估转述区间端点，不是点估计。",
+      "period": "2022",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "全部乱扔垃圾的件数",
+      "value": 1.1,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-025",
+      "source_id": "UKIA",
+      "locator": "L3390-L3395",
+      "pinpoint": "第224段",
+      "quote": "0.5% of the tonnage of total litter, and between 0.3% to 1.1% of the count of total litter. In \norder to monetise the amenity benefit, we have used the proportion of the count of litter \nattributable to disposable vapes – the mid-point of the range constitutes a central scenario \nand the ranges form a low and high scenario for sensitivity analysis. By projecting the \nproportion forward using the same growth rate in Table 4 (and as Zero Waste Scotland), we \narrive at the following proportions across the appraisal period as outlined in Table 32.",
+      "statement": "估算环境舒适度收益时按件数占比而非重量占比归因；以区间中点作为中央情景，两端作为敏感性情景，按表4增长率外推。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。"
+    },
+    {
+      "fact_id": "UKIA-15-026",
+      "source_id": "UKIA",
+      "locator": "L3397-L3403",
+      "pinpoint": "表32表头",
+      "quote": "Table 32: Projection of proportion of litter attributable to disposable vapes \n  2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 \nProportion \nof litter \nmade up by \ndisposable \nvapes",
+      "statement": "表32按年列出2025年至2034年乱扔垃圾中一次性雾化产品的预测占比。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。"
+    },
+    {
+      "fact_id": "UKIA-15-027",
+      "source_id": "UKIA",
+      "locator": "L3397-L3404",
+      "pinpoint": "表32，Proportion of litter made up by disposable vapes，2025年列",
+      "quote": "Table 32: Projection of proportion of litter attributable to disposable vapes \n  2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 \nProportion \nof litter \nmade up by \ndisposable \nvapes  \n1.2% 1.5% 1.7% 2.0% 2.2% 2.5% 2.7% 3.0% 3.2% 3.4%",
+      "statement": "表32预计2025年乱扔垃圾中一次性雾化产品按件数占1.2%，作为估算禁令可避免垃圾的基线。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。",
+      "period": "2025",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "当年全部乱扔垃圾件数",
+      "value": 1.2,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-028",
+      "source_id": "UKIA",
+      "locator": "L3397-L3404",
+      "pinpoint": "表32，Proportion of litter made up by disposable vapes，2026年列",
+      "quote": "Table 32: Projection of proportion of litter attributable to disposable vapes \n  2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 \nProportion \nof litter \nmade up by \ndisposable \nvapes  \n1.2% 1.5% 1.7% 2.0% 2.2% 2.5% 2.7% 3.0% 3.2% 3.4%",
+      "statement": "表32预计2026年乱扔垃圾中一次性雾化产品按件数占1.5%，作为估算禁令可避免垃圾的基线。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。",
+      "period": "2026",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "当年全部乱扔垃圾件数",
+      "value": 1.5,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-029",
+      "source_id": "UKIA",
+      "locator": "L3397-L3404",
+      "pinpoint": "表32，Proportion of litter made up by disposable vapes，2027年列",
+      "quote": "Table 32: Projection of proportion of litter attributable to disposable vapes \n  2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 \nProportion \nof litter \nmade up by \ndisposable \nvapes  \n1.2% 1.5% 1.7% 2.0% 2.2% 2.5% 2.7% 3.0% 3.2% 3.4%",
+      "statement": "表32预计2027年乱扔垃圾中一次性雾化产品按件数占1.7%，作为估算禁令可避免垃圾的基线。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。",
+      "period": "2027",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "当年全部乱扔垃圾件数",
+      "value": 1.7,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-030",
+      "source_id": "UKIA",
+      "locator": "L3397-L3404",
+      "pinpoint": "表32，Proportion of litter made up by disposable vapes，2028年列",
+      "quote": "Table 32: Projection of proportion of litter attributable to disposable vapes \n  2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 \nProportion \nof litter \nmade up by \ndisposable \nvapes  \n1.2% 1.5% 1.7% 2.0% 2.2% 2.5% 2.7% 3.0% 3.2% 3.4%",
+      "statement": "表32预计2028年乱扔垃圾中一次性雾化产品按件数占2.0%，作为估算禁令可避免垃圾的基线。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。",
+      "period": "2028",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "当年全部乱扔垃圾件数",
+      "value": 2.0,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-031",
+      "source_id": "UKIA",
+      "locator": "L3397-L3404",
+      "pinpoint": "表32，Proportion of litter made up by disposable vapes，2029年列",
+      "quote": "Table 32: Projection of proportion of litter attributable to disposable vapes \n  2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 \nProportion \nof litter \nmade up by \ndisposable \nvapes  \n1.2% 1.5% 1.7% 2.0% 2.2% 2.5% 2.7% 3.0% 3.2% 3.4%",
+      "statement": "表32预计2029年乱扔垃圾中一次性雾化产品按件数占2.2%，作为估算禁令可避免垃圾的基线。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。",
+      "period": "2029",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "当年全部乱扔垃圾件数",
+      "value": 2.2,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-032",
+      "source_id": "UKIA",
+      "locator": "L3397-L3404",
+      "pinpoint": "表32，Proportion of litter made up by disposable vapes，2030年列",
+      "quote": "Table 32: Projection of proportion of litter attributable to disposable vapes \n  2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 \nProportion \nof litter \nmade up by \ndisposable \nvapes  \n1.2% 1.5% 1.7% 2.0% 2.2% 2.5% 2.7% 3.0% 3.2% 3.4%",
+      "statement": "表32预计2030年乱扔垃圾中一次性雾化产品按件数占2.5%，作为估算禁令可避免垃圾的基线。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。",
+      "period": "2030",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "当年全部乱扔垃圾件数",
+      "value": 2.5,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-033",
+      "source_id": "UKIA",
+      "locator": "L3397-L3404",
+      "pinpoint": "表32，Proportion of litter made up by disposable vapes，2031年列",
+      "quote": "Table 32: Projection of proportion of litter attributable to disposable vapes \n  2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 \nProportion \nof litter \nmade up by \ndisposable \nvapes  \n1.2% 1.5% 1.7% 2.0% 2.2% 2.5% 2.7% 3.0% 3.2% 3.4%",
+      "statement": "表32预计2031年乱扔垃圾中一次性雾化产品按件数占2.7%，作为估算禁令可避免垃圾的基线。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。",
+      "period": "2031",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "当年全部乱扔垃圾件数",
+      "value": 2.7,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-034",
+      "source_id": "UKIA",
+      "locator": "L3397-L3404",
+      "pinpoint": "表32，Proportion of litter made up by disposable vapes，2032年列",
+      "quote": "Table 32: Projection of proportion of litter attributable to disposable vapes \n  2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 \nProportion \nof litter \nmade up by \ndisposable \nvapes  \n1.2% 1.5% 1.7% 2.0% 2.2% 2.5% 2.7% 3.0% 3.2% 3.4%",
+      "statement": "表32预计2032年乱扔垃圾中一次性雾化产品按件数占3.0%，作为估算禁令可避免垃圾的基线。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。",
+      "period": "2032",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "当年全部乱扔垃圾件数",
+      "value": 3.0,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-035",
+      "source_id": "UKIA",
+      "locator": "L3397-L3404",
+      "pinpoint": "表32，Proportion of litter made up by disposable vapes，2033年列",
+      "quote": "Table 32: Projection of proportion of litter attributable to disposable vapes \n  2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 \nProportion \nof litter \nmade up by \ndisposable \nvapes  \n1.2% 1.5% 1.7% 2.0% 2.2% 2.5% 2.7% 3.0% 3.2% 3.4%",
+      "statement": "表32预计2033年乱扔垃圾中一次性雾化产品按件数占3.2%，作为估算禁令可避免垃圾的基线。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。",
+      "period": "2033",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "当年全部乱扔垃圾件数",
+      "value": 3.2,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-036",
+      "source_id": "UKIA",
+      "locator": "L3397-L3404",
+      "pinpoint": "表32，Proportion of litter made up by disposable vapes，2034年列",
+      "quote": "Table 32: Projection of proportion of litter attributable to disposable vapes \n  2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 \nProportion \nof litter \nmade up by \ndisposable \nvapes  \n1.2% 1.5% 1.7% 2.0% 2.2% 2.5% 2.7% 3.0% 3.2% 3.4%",
+      "statement": "表32预计2034年乱扔垃圾中一次性雾化产品按件数占3.4%，作为估算禁令可避免垃圾的基线。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按乱扔垃圾件数归因，以苏格兰区间中点为中央情景，按表4增长率外推，不是实测份额。",
+      "period": "2034",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "当年全部乱扔垃圾件数",
+      "value": 3.4,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-037",
+      "source_id": "UKIA",
+      "locator": "L3406-L3409",
+      "pinpoint": "第225段",
+      "quote": "225. As a result of the ban, it is assumed that there will be a 100% reduction in disposable \nvapes litter. In order to calculate the reduction of disamenity of litter, the yearly proportion of \nlitter outlined in Table 32 is multiplied by the total WTP estimate. The calculation \nmethodology is as follows for each year of the appraisal period:",
+      "statement": "评估假设禁令将使一次性雾化产品乱扔量减少100%；这不是实施效果观测。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "评估情景假设。",
+      "period": "2025—2034年评估期",
+      "population": "乱扔的一次性雾化产品",
+      "denominator": "无禁令情景下该产品乱扔量",
+      "value": 100,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-038",
+      "source_id": "UKIA",
+      "locator": "L3406-L3409",
+      "pinpoint": "第225段",
+      "quote": "225. As a result of the ban, it is assumed that there will be a 100% reduction in disposable \nvapes litter. In order to calculate the reduction of disamenity of litter, the yearly proportion of \nlitter outlined in Table 32 is multiplied by the total WTP estimate. The calculation \nmethodology is as follows for each year of the appraisal period:",
+      "statement": "评估将表32逐年件数占比乘以总支付意愿，计算减少垃圾带来的年度环境舒适度收益。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "第225段文字说明。"
+    },
+    {
+      "fact_id": "UKIA-15-039",
+      "source_id": "UKIA",
+      "locator": "L3432-L3435",
+      "pinpoint": "第226段",
+      "quote": "226. This amounts to a present value benefit of £3.5m over the appraisal period. Sensitivity \nanalysis on the proportion of litter disposable vapes make up has also been undertaken \nbased on the upper and lower bounds of the range provided for the proportion of count of \nlitter.",
+      "statement": "评估期内减少垃圾带来的环境舒适度收益现值估计为£3.5m。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "环境效益评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按件数占比分配支付意愿；另以占比上下限作敏感性分析。",
+      "period": "2025—2034年评估期",
+      "population": "减少一次性雾化产品垃圾带来的环境舒适度收益",
+      "denominator": "不适用（总量）",
+      "value": 3.5,
+      "unit": "百万英镑（现值）"
+    },
+    {
+      "fact_id": "UKIA-15-040",
+      "source_id": "UKIA",
+      "locator": "L3452-L3455",
+      "pinpoint": "第227段",
+      "quote": "227. As stated earlier in the IA, stakeholders we engaged with indicated that there is no \nknowledge of domestic production of disposable vapes in England. As a result, we have not \nsought to monetise any costs or benefits to manufacturers as these impacts would be \nnegligible since they would not apply to many (or even any) domestic businesses. Instead,",
+      "statement": "受访利益相关方表示未获悉英格兰有一次性雾化产品生产；这不等于已证实产量为零。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "评估转述利益相关方意见，访谈样本与覆盖率未载。"
+    },
+    {
+      "fact_id": "UKIA-15-041",
+      "source_id": "UKIA",
+      "locator": "L3452-L3457",
+      "pinpoint": "第227段",
+      "quote": "227. As stated earlier in the IA, stakeholders we engaged with indicated that there is no \nknowledge of domestic production of disposable vapes in England. As a result, we have not \nsought to monetise any costs or benefits to manufacturers as these impacts would be \nnegligible since they would not apply to many (or even any) domestic businesses. Instead, \nwe have provided some high-level qualitative discussion for impacts in regards to what could \nbe a likely scenario.",
+      "statement": "评估认为受影响的本土制造商可能很少，因此未将制造商成本或收益货币化，仅作定性讨论。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "第227段估值范围说明，未货币化不代表成本或收益为零。"
+    },
+    {
+      "fact_id": "UKIA-15-042",
+      "source_id": "UKIA",
+      "locator": "L3459-L3462",
+      "pinpoint": "第228段",
+      "quote": "228. Manufacturers of the banned items will face familiarisation costs, from the time taken to \nread and understand the legislation and subsequently make business decisions relating to \nthe ban. For some this could involve decisions relating to altering production processes or \nadjusting business plans. Therefore, it is expected that familiarisation costs will be higher per",
+      "statement": "评估预计制造商需花时间理解法规并决定是否调整生产流程或经营计划，因而产生熟悉法规的成本。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-043",
+      "source_id": "UKIA",
+      "locator": "L3462-L3464",
+      "pinpoint": "第228段",
+      "quote": "adjusting business plans. Therefore, it is expected that familiarisation costs will be higher per \nbusiness for manufacturers than for other businesses (i.e. retailers, wholesalers, importers \nand re-branders), though they could vary for each individual manufacturer.",
+      "statement": "评估预计制造商每家企业的熟悉法规成本高于零售商、批发商、进口商和重新贴牌商，但不同制造商之间可能有差异。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-044",
+      "source_id": "UKIA",
+      "locator": "L3466-L3467",
+      "pinpoint": "第229段",
+      "quote": "229. Following the implementation of the ban, manufacturers will be forced to stop selling \ndisposable vapes in England. Domestic manufacturers may stop production of these items",
+      "statement": "按影响评估描述，禁令实施后制造商须停止在英格兰销售一次性雾化产品。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "禁令范围",
+      "topics": [
+        "single-use",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对禁令实施情景的描述，非正式条款或现行效力核验。"
+    },
+    {
+      "fact_id": "UKIA-15-045",
+      "source_id": "UKIA",
+      "locator": "L3467-L3469",
+      "pinpoint": "第229段",
+      "quote": "disposable vapes in England. Domestic manufacturers may stop production of these items \nentirely, though it should be noted that because the ban does not cover a ban on the \nmanufacture of disposable vapes, they could still produced to export. Following the",
+      "statement": "按影响评估描述，禁令不禁止制造一次性雾化产品，因此制造商仍可为出口生产；这不证明其他出口要求均不适用。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "禁令范围",
+      "topics": [
+        "single-use",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "第229段说明禁令范围；正式法规未附。"
+    },
+    {
+      "fact_id": "UKIA-15-046",
+      "source_id": "UKIA",
+      "locator": "L3466-L3469",
+      "pinpoint": "第229段",
+      "quote": "229. Following the implementation of the ban, manufacturers will be forced to stop selling \ndisposable vapes in England. Domestic manufacturers may stop production of these items \nentirely, though it should be noted that because the ban does not cover a ban on the \nmanufacture of disposable vapes, they could still produced to export. Following the",
+      "statement": "评估认为本土制造商可能完全停止生产一次性雾化产品，但并非禁令要求其停产。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-047",
+      "source_id": "UKIA",
+      "locator": "L3470-L3474",
+      "pinpoint": "第229段",
+      "quote": "implementation of the ban, businesses will be expected to choose the course of action which \nmaximises their profit function. Though there is potential for some producers to cease \ntrading and exit the market, it is also expected that some producers will move to production \nof the next most profitable alternative for their business, likely alternative vaping products \n(e.g. reusable vapes).",
+      "statement": "评估认为部分生产商可能停业并退出市场。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-048",
+      "source_id": "UKIA",
+      "locator": "L3471-L3474",
+      "pinpoint": "第229段",
+      "quote": "maximises their profit function. Though there is potential for some producers to cease \ntrading and exit the market, it is also expected that some producers will move to production \nof the next most profitable alternative for their business, likely alternative vaping products \n(e.g. reusable vapes).",
+      "statement": "评估预计部分生产商将转产对其而言盈利次高的替代品，例如可重复使用的雾化产品。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-049",
+      "source_id": "UKIA",
+      "locator": "L3476-L3480",
+      "pinpoint": "第230段",
+      "quote": "230. Where manufacturers switch to producing other items, such as reusable vapes, there is \nunlikely to be much capital investment cost associated with making this switch. This is \nbecause disposable and reuseable vapes contain the similar components and materials, and \nso manufacturers may not need to purchase entirely new production capital in order to \nswitch production.",
+      "statement": "评估预计转产可重复使用雾化产品所需资本投入可能不大，因为组件和材料相似，未必需要购置全新的生产设备。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-050",
+      "source_id": "UKIA",
+      "locator": "L3482-L3486",
+      "pinpoint": "第231段",
+      "quote": "231. As previously mentioned, disposable vapes often contain the same components and \nmaterials as reusable vapes and so there is likely to be negligible alternative material costs \nto producers if they decide to switch to producing reusable vapes but perhaps there could be \nmore of the same finite resources used to produce reusable vapes instead. It should also be \nnoted that this cost could overlap with changes in profit margins.",
+      "statement": "评估预计转产可重复使用雾化产品的替代材料成本可能很小，并提示该成本可能与利润率变化重复计算。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-051",
+      "source_id": "UKIA",
+      "locator": "L3483-L3485",
+      "pinpoint": "第231段",
+      "quote": "materials as reusable vapes and so there is likely to be negligible alternative material costs \nto producers if they decide to switch to producing reusable vapes but perhaps there could be \nmore of the same finite resources used to produce reusable vapes instead. It should also be",
+      "statement": "评估指出，可重复使用产品的生产可能耗用更多同类有限资源。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-052",
+      "source_id": "UKIA",
+      "locator": "L3488-L3492",
+      "pinpoint": "第232段",
+      "quote": "232. If businesses stockpile more disposable vapes than can be sold before the ban is \nimplemented, there is a risk that they will be left with excess stock, which they may need to \npay to dispose of, as well as marketing materials. This is expected to be low risk because \nthere will be a transition period of at least 6 months prior to enforcement of the legislation to \nallow businesses time to run-down stocks. The responses from the ‘Creating a smokefree",
+      "statement": "评估认为，若禁令前的囤货量超过可售量，零售商可能须付费处理剩余库存及营销材料。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-053",
+      "source_id": "UKIA",
+      "locator": "L3490-L3492",
+      "pinpoint": "第232段",
+      "quote": "pay to dispose of, as well as marketing materials. This is expected to be low risk because \nthere will be a transition period of at least 6 months prior to enforcement of the legislation to \nallow businesses time to run-down stocks. The responses from the ‘Creating a smokefree",
+      "statement": "评估将库存积压风险判断为较低，依据是预计执法前至少有6个月供企业消化库存；这不是经核实的法定起止日。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-054",
+      "source_id": "UKIA",
+      "locator": "L3492-L3499",
+      "pinpoint": "第232段",
+      "quote": "allow businesses time to run-down stocks. The responses from the ‘Creating a smokefree \ngeneration and tackling youth vaping’ consultation mostly agreed that an implementation \n \n59  \n \n \nperiod for restrictions on disposable vape should be no less than 6 months after the law is \nintroduced, with 59.5% agreeing. 148  The main theme in responses was that businesses",
+      "statement": "在“Creating a smokefree generation and tackling youth vaping”咨询中，59.5%同意从法律出台到实施一次性雾化产品限制应不少于6个月。",
+      "jurisdiction": "英国政府咨询；答复者地域分布未载",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "评估转述政府咨询答复，不代表全体企业或居民。",
+      "period": "咨询期间未载；脚注148引DHSC（2024）",
+      "population": "该咨询中针对实施准备期作答者",
+      "denominator": "该题答复；答复数、未答处理及加权未载",
+      "value": 59.5,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-055",
+      "source_id": "UKIA",
+      "locator": "L3499-L3501",
+      "pinpoint": "第232段",
+      "quote": "introduced, with 59.5% agreeing. 148  The main theme in responses was that businesses \n(including retailers) and consumers needed time to adjust to the changes (more specifically, \nthe need to sell existing stock by businesses) so it should be no less than 6 months.",
+      "statement": "咨询回复的主要理由是企业和消费者需要适应时间，尤其是企业需要售完现有库存。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "评估归纳咨询回复主题，不代表所有受访者。"
+    },
+    {
+      "fact_id": "UKIA-15-056",
+      "source_id": "UKIA",
+      "locator": "L3503-L3506",
+      "pinpoint": "第233段",
+      "quote": "233. Given the government response announcing the ban has been published over a year \nbefore implementation and there will be further communications on this prior to the \nimplementation period, this further supports businesses in providing them with adequate \ntime to prepare and adapt (i.e. practically giving more than 6 months’ notice).",
+      "statement": "评估称宣布禁令的政府答复在计划实施前一年多已公布；这段实际预告时间不同于法定过渡期。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-057",
+      "source_id": "UKIA",
+      "locator": "L3503-L3506",
+      "pinpoint": "第233段",
+      "quote": "233. Given the government response announcing the ban has been published over a year \nbefore implementation and there will be further communications on this prior to the \nimplementation period, this further supports businesses in providing them with adequate \ntime to prepare and adapt (i.e. practically giving more than 6 months’ notice).",
+      "statement": "评估预计在实施准备期开始前还会进一步沟通禁令安排。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-058",
+      "source_id": "UKIA",
+      "locator": "L3508-L3511",
+      "pinpoint": "第234段",
+      "quote": "234. Though they are less environmentally damaging, reusable vapes may not be a perfect \nsubstitute for disposable vapes for those who do choose to switch. Consumers with a \npreference for disposable vapes compared to alternatives will lose out as a result of the ban, \nas well as losing out through reduced consumer choice. Disposable vapes are easy-to-use",
+      "statement": "评估认为，对偏好一次性产品的使用者，可重复使用产品未必是完全替代品，禁令还会缩小其选择范围。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-059",
+      "source_id": "UKIA",
+      "locator": "L3511-L3517",
+      "pinpoint": "第234段",
+      "quote": "as well as losing out through reduced consumer choice. Disposable vapes are easy-to-use \nand don’t require much maintenance. Users do not need to worry about refilling them as \nthey come pre-filled, or cleaning and replacing various components unlike the case with \nreusable vapes. Therefore, there are likely to be some disutility costs to consumers as a \nresult of the loss of convenience with disposable vapes whether they switch to using \nreusable vapes or stop vaping altogether as they would have preferred to use a disposable \nvape.",
+      "statement": "评估认为，无论转用可重复使用产品还是停止使用，偏好一次性产品者均可能因失去免加注、少维护的便利而蒙受效用损失。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-060",
+      "source_id": "UKIA",
+      "locator": "L3519-L3523",
+      "pinpoint": "第235段",
+      "quote": "235. However, there is evidence to suggest that any disutility costs from reusable vapes being \ninferior to disposable vapes are of less concern than the environmental considerations.149  \nMain themes from respondents to the consultation who were in support of a prohibition on \nthe sale and supply of disposable vapes, included litter, environmental harms and waste \nmanagement. In addition, disutility costs may be short-lived but it is not possible to quantify",
+      "statement": "支持禁止销售和供应一次性雾化产品的咨询回复主要关注乱扔垃圾、环境损害和废物管理。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "评估转述脚注149政府咨询回复；所述为支持者的主题，不是总体意见比例。"
+    },
+    {
+      "fact_id": "UKIA-15-061",
+      "source_id": "UKIA",
+      "locator": "L3523-L3525",
+      "pinpoint": "第235段",
+      "quote": "management. In addition, disutility costs may be short-lived but it is not possible to quantify \nthis impact. It is also likely that some current users of disposable vapes will switch to using \nreusable vapes as a result of the ban. We have assumed that 51% of current users will",
+      "statement": "评估认为消费者效用损失可能短暂，但未能量化。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-062",
+      "source_id": "UKIA",
+      "locator": "L3524-L3526",
+      "pinpoint": "第235段",
+      "quote": "this impact. It is also likely that some current users of disposable vapes will switch to using \nreusable vapes as a result of the ban. We have assumed that 51% of current users will \nswitch to alternative vaping products.",
+      "statement": "评估假设51%的现有一次性雾化产品使用者将改用其他雾化产品。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "影响评估的转用假设，不是实际转用率。",
+      "period": "禁令实施情景；转换期限未载",
+      "population": "现有一次性雾化产品使用者",
+      "denominator": "现有一次性雾化产品使用者总数",
+      "value": 51,
+      "unit": "%"
+    },
+    {
+      "fact_id": "UKIA-15-063",
+      "source_id": "UKIA",
+      "locator": "L3532-L3536",
+      "pinpoint": "第236段",
+      "quote": "236. Where disposable vape manufacturers choose to switch to producing reusable vapes \n(potentially in addition to refill components), they are likely to lose some profit otherwise they \nwould have already made the switch. We could also expect the market for reusable vapes to \nexpand and this would further diminish this loss. However, it is reasonable to expect a \nproportion of the lost profit to be recouped through the production of other items.",
+      "statement": "评估预计，选择转产可重复使用产品（可能兼产补充组件）的制造商仍可能损失部分利润。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-064",
+      "source_id": "UKIA",
+      "locator": "L3534-L3536",
+      "pinpoint": "第236段",
+      "quote": "would have already made the switch. We could also expect the market for reusable vapes to \nexpand and this would further diminish this loss. However, it is reasonable to expect a \nproportion of the lost profit to be recouped through the production of other items.",
+      "statement": "评估预计可重复使用产品市场扩大可能减轻制造商的利润损失。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-065",
+      "source_id": "UKIA",
+      "locator": "L3535-L3536",
+      "pinpoint": "第236段",
+      "quote": "expand and this would further diminish this loss. However, it is reasonable to expect a \nproportion of the lost profit to be recouped through the production of other items.",
+      "statement": "评估预计生产其他商品可弥补制造商的部分利润损失。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-066",
+      "source_id": "UKIA",
+      "locator": "L3549-L3550",
+      "pinpoint": "第237段",
+      "quote": "237. There could be increased market for current domestic manufacturers of reusable vapes \nand their refill components. Stakeholder engagement indicated that there is no knowledge of",
+      "statement": "评估认为现有本土可重复使用雾化产品及其补充组件制造商的市场可能扩大。",
+      "jurisdiction": "英国",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-067",
+      "source_id": "UKIA",
+      "locator": "L3549-L3552",
+      "pinpoint": "第237段",
+      "quote": "237. There could be increased market for current domestic manufacturers of reusable vapes \nand their refill components. Stakeholder engagement indicated that there is no knowledge of \nany disposable or reusable vape devices in the UK, as well as pre-filled pods/cartridges \nmostly being produced overseas. Stakeholder engagement also confirmed that the vast",
+      "statement": "在讨论英国本土制造时，评估称利益相关方未获悉一次性或可重复使用设备的本土生产；原句未明写“produced”，不能据此判定英国无设备或产量为零。",
+      "jurisdiction": "英国",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "第237段制造业语境下的利益相关方陈述，不是生产普查。"
+    },
+    {
+      "fact_id": "UKIA-15-068",
+      "source_id": "UKIA",
+      "locator": "L3550-L3552",
+      "pinpoint": "第237段",
+      "quote": "and their refill components. Stakeholder engagement indicated that there is no knowledge of \nany disposable or reusable vape devices in the UK, as well as pre-filled pods/cartridges \nmostly being produced overseas. Stakeholder engagement also confirmed that the vast",
+      "statement": "据评估所引利益相关方意见，预填充烟弹（pre-filled pods/cartridges）大多在海外生产。",
+      "jurisdiction": "英国",
+      "product": "预填充烟弹",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "利益相关方反馈，未载样本、时期及具体占比。"
+    },
+    {
+      "fact_id": "UKIA-15-069",
+      "source_id": "UKIA",
+      "locator": "L3552-L3554",
+      "pinpoint": "第237段",
+      "quote": "mostly being produced overseas. Stakeholder engagement also confirmed that the vast \nmajority of e-liquid consumed in the UK is produced in the UK, hence confirming that there is \na considerably large e-liquid production market in the UK.",
+      "statement": "据评估所引利益相关方意见，英国消费的烟液绝大多数在英国生产。",
+      "jurisdiction": "英国",
+      "product": "烟液（e-liquid）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "利益相关方反馈，未载调查样本、时期及份额。"
+    },
+    {
+      "fact_id": "UKIA-15-070",
+      "source_id": "UKIA",
+      "locator": "L3556-L3559",
+      "pinpoint": "第238段",
+      "quote": "238. The potential increase in profit to these businesses is dependent on changes in consumer \nbehaviour caused by the ban. If consumers switch to refillable vapes (i.e. those with a tank \nto refill with e-liquid) as opposed to prefilled pod/cartridge devices, there will likely be \nincreased profit for domestic manufacturers of e-liquid.",
+      "statement": "评估预计，若消费者转用可自行加注烟液的储液仓设备，而非预填充烟弹设备，英国烟液制造商的利润可能增加。",
+      "jurisdiction": "英国",
+      "product": "烟液（e-liquid）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-071",
+      "source_id": "UKIA",
+      "locator": "L3561-L3563",
+      "pinpoint": "第239段",
+      "quote": "239. Though it should also be noted that through our stakeholder engagement it was indicated \nthat if there is a significant shift to the use of refillable vapes, some capital expenditure may \nbe required to expand production of bottled e-liquid to meet additional demand. Additionally,",
+      "statement": "据利益相关方反馈，若消费显著转向可加注设备，为扩大瓶装烟液产能可能需要资本支出。",
+      "jurisdiction": "英国",
+      "product": "瓶装烟液",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对消费转向情景的利益相关方判断，无投资额。"
+    },
+    {
+      "fact_id": "UKIA-15-072",
+      "source_id": "UKIA",
+      "locator": "L3563-L3566",
+      "pinpoint": "第239段",
+      "quote": "be required to expand production of bottled e-liquid to meet additional demand. Additionally, \nif there is a scenario where there is a more significant shift to prefilled pod devices, there is a \nchance that the filling of prefilled cartridges/pods in the UK could become an economic \nrequirement, leading to capital expenditure on pod-filling machinery.",
+      "statement": "若消费更显著转向预填充烟弹设备，评估认为在英国灌装可能变得有经济必要，从而产生购置灌装机械的资本支出。",
+      "jurisdiction": "英国",
+      "product": "预填充烟弹",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-073",
+      "source_id": "UKIA",
+      "locator": "L3569-L3572",
+      "pinpoint": "第240段",
+      "quote": "240. In addition to retailers being able to partially offset the lost profit through sales of \nalternative vaping products, some are also likely further offset this through sales of \ntobacco/cigarettes and other non-vaping products for nicotine replacement (e.g. in the form \nof chewing gum, skin patches, mouth sprays, etc.).",
+      "statement": "评估预计零售商可通过销售替代雾化产品部分抵消一次性雾化产品的利润损失。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-074",
+      "source_id": "UKIA",
+      "locator": "L3569-L3572",
+      "pinpoint": "第240段",
+      "quote": "240. In addition to retailers being able to partially offset the lost profit through sales of \nalternative vaping products, some are also likely further offset this through sales of \ntobacco/cigarettes and other non-vaping products for nicotine replacement (e.g. in the form \nof chewing gum, skin patches, mouth sprays, etc.).",
+      "statement": "评估预计部分零售商还可通过销售烟草或卷烟进一步抵消利润损失，但未给转购比例。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品及烟草/卷烟",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    },
+    {
+      "fact_id": "UKIA-15-075",
+      "source_id": "UKIA",
+      "locator": "L3569-L3572",
+      "pinpoint": "第240段",
+      "quote": "240. In addition to retailers being able to partially offset the lost profit through sales of \nalternative vaping products, some are also likely further offset this through sales of \ntobacco/cigarettes and other non-vaping products for nicotine replacement (e.g. in the form \nof chewing gum, skin patches, mouth sprays, etc.).",
+      "statement": "评估预计销售非雾化尼古丁替代产品（如口香糖、贴片或口腔喷剂）也可能为部分零售商弥补利润损失。",
+      "jurisdiction": "英格兰",
+      "product": "一次性雾化产品及非雾化尼古丁替代产品",
+      "family": "非货币化影响",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对政策情景的定性判断，不是实施后观测。"
+    }
+  ],
+  "origin_id": "Defra:UKIA-2024-176",
+  "version_status": "uncertain",
+  "version_basis": "输入底账标为Defra影响评估UKIA 2024/176（2024），指向legislation.gov.uk对应PDF；片段可核对段落及表31、32，但无封面、签发版本或截至2026-12-22的版本链。该材料是政策影响评估，不是证明禁令现行效力的法源。",
+  "dataset_id": null,
+  "gap": "已读L3324–L3574：第218–240段、表31–32及脚注145–149；第241段仅有未完首句，未据此推断转用烟草的幅度。表4增长率、表29碳价值、Eunomia模型、Eftec估值、ONS家庭数、Zero Waste Scotland研究及DHSC咨询原件均未随本批提供；公式乱码仅按相邻文字解释，未补造公式、样本量或折现参数。未见正式法规编号、启动条款或实施后监测，预测值不作实绩。底账标题提到的表40不在本批范围。"
+}

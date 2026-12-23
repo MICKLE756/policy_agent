@@ -1,0 +1,2297 @@
+{
+  "Facts": [
+    {
+      "fact_id": "UKIA-13-001",
+      "source_id": "UKIA",
+      "locator": "L2613-L2615",
+      "pinpoint": "脚注137",
+      "quote": "137  Defra research conducted in 2023 based on a sample (a compiled list of approximately 40 products that were deemed to be disposable \nvapes based on the definition given in paragraph 80) of products for sale from both online and in-store retailers, including specialist vape stores, \nnewsagents and supermarkets.",
+      "statement": "Defra 2023年编制了约40款按第80段认定为一次性电子烟的在售产品清单，覆盖网上与实体零售，包括专卖店、报刊店及超市。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "脚注描述样本构成，未给抽样概率或销量权重。"
+    },
+    {
+      "fact_id": "UKIA-13-002",
+      "source_id": "UKIA",
+      "locator": "L2620-L2621",
+      "pinpoint": "Table 19｜Price",
+      "quote": "Table 19: Retail price estimates for disposable vapes \n Price",
+      "statement": "表19列示一次性电子烟的零售价格估计。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "表题和列头。"
+    },
+    {
+      "fact_id": "UKIA-13-003",
+      "source_id": "UKIA",
+      "locator": "L2622",
+      "pinpoint": "Table 19｜Price｜Low",
+      "quote": "Low £3.95",
+      "statement": "低情景下，一次性电子烟的零售估价为每支3.95英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023年样本价格或据此推算",
+      "population": "零售价格估计",
+      "denominator": "每支一次性电子烟",
+      "value": 3.95,
+      "unit": "英镑/支",
+      "method": "Defra 2023年约40款产品的线上与实体零售样本（脚注137）；不是按销量加权的全国成交价。"
+    },
+    {
+      "fact_id": "UKIA-13-004",
+      "source_id": "UKIA",
+      "locator": "L2623",
+      "pinpoint": "Table 19｜Price｜Central",
+      "quote": "Central £5.30",
+      "statement": "中央情景下，一次性电子烟的零售估价为每支5.30英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023年样本价格或据此推算",
+      "population": "零售价格估计",
+      "denominator": "每支一次性电子烟",
+      "value": 5.3,
+      "unit": "英镑/支",
+      "method": "Defra 2023年约40款产品的线上与实体零售样本（脚注137）；不是按销量加权的全国成交价。"
+    },
+    {
+      "fact_id": "UKIA-13-005",
+      "source_id": "UKIA",
+      "locator": "L2624",
+      "pinpoint": "Table 19｜Price｜High",
+      "quote": "High £6.99",
+      "statement": "高情景下，一次性电子烟的零售估价为每支6.99英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023年样本价格或据此推算",
+      "population": "零售价格估计",
+      "denominator": "每支一次性电子烟",
+      "value": 6.99,
+      "unit": "英镑/支",
+      "method": "Defra 2023年约40款产品的线上与实体零售样本（脚注137）；不是按销量加权的全国成交价。"
+    },
+    {
+      "fact_id": "UKIA-13-006",
+      "source_id": "UKIA",
+      "locator": "L2660-L2661",
+      "pinpoint": "Table 20｜Price",
+      "quote": "Table 20: Wholesale price estimates for disposable vapes \n Price",
+      "statement": "表20列示一次性电子烟的批发价格估计。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "表题和列头。"
+    },
+    {
+      "fact_id": "UKIA-13-007",
+      "source_id": "UKIA",
+      "locator": "L2662",
+      "pinpoint": "Table 20｜Price｜Low",
+      "quote": "Low £2.17",
+      "statement": "低情景下，一次性电子烟的批发估价为每支2.17英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023年样本价格或据此推算",
+      "population": "批发价格估计",
+      "denominator": "每支一次性电子烟",
+      "value": 2.17,
+      "unit": "英镑/支",
+      "method": "第172段：表19零售价扣减45%利润率；敏感性情景使用样本最低、最高价。"
+    },
+    {
+      "fact_id": "UKIA-13-008",
+      "source_id": "UKIA",
+      "locator": "L2663",
+      "pinpoint": "Table 20｜Price｜Central",
+      "quote": "Central £2.91",
+      "statement": "中央情景下，一次性电子烟的批发估价为每支2.91英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023年样本价格或据此推算",
+      "population": "批发价格估计",
+      "denominator": "每支一次性电子烟",
+      "value": 2.91,
+      "unit": "英镑/支",
+      "method": "第172段：表19零售价扣减45%利润率；敏感性情景使用样本最低、最高价。"
+    },
+    {
+      "fact_id": "UKIA-13-009",
+      "source_id": "UKIA",
+      "locator": "L2664",
+      "pinpoint": "Table 20｜Price｜High",
+      "quote": "High £3.84",
+      "statement": "高情景下，一次性电子烟的批发估价为每支3.84英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023年样本价格或据此推算",
+      "population": "批发价格估计",
+      "denominator": "每支一次性电子烟",
+      "value": 3.84,
+      "unit": "英镑/支",
+      "method": "第172段：表19零售价扣减45%利润率；敏感性情景使用样本最低、最高价。"
+    },
+    {
+      "fact_id": "UKIA-13-010",
+      "source_id": "UKIA",
+      "locator": "L2707-L2708",
+      "pinpoint": "Table 21｜Price",
+      "quote": "Table 21: Importer/re-brander price estimates for disposable vapes \n Price",
+      "statement": "表21列示一次性电子烟的进口商／换牌商（re-branders）价格估计。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "表题和列头。"
+    },
+    {
+      "fact_id": "UKIA-13-011",
+      "source_id": "UKIA",
+      "locator": "L2709",
+      "pinpoint": "Table 21｜Price｜Low",
+      "quote": "Low £1.91",
+      "statement": "低情景下，一次性电子烟的进口商／换牌商（re-branders）估价为每支1.91英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023年样本价格或据此推算",
+      "population": "进口商／换牌商（re-branders）价格估计",
+      "denominator": "每支一次性电子烟",
+      "value": 1.91,
+      "unit": "英镑/支",
+      "method": "第176段：表20批发价扣减12%利润率；低、高情景由样本价格两端推算。"
+    },
+    {
+      "fact_id": "UKIA-13-012",
+      "source_id": "UKIA",
+      "locator": "L2710",
+      "pinpoint": "Table 21｜Price｜Central",
+      "quote": "Central £2.56",
+      "statement": "中央情景下，一次性电子烟的进口商／换牌商（re-branders）估价为每支2.56英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023年样本价格或据此推算",
+      "population": "进口商／换牌商（re-branders）价格估计",
+      "denominator": "每支一次性电子烟",
+      "value": 2.56,
+      "unit": "英镑/支",
+      "method": "第176段：表20批发价扣减12%利润率；低、高情景由样本价格两端推算。"
+    },
+    {
+      "fact_id": "UKIA-13-013",
+      "source_id": "UKIA",
+      "locator": "L2711",
+      "pinpoint": "Table 21｜Price｜High",
+      "quote": "High £3.38",
+      "statement": "高情景下，一次性电子烟的进口商／换牌商（re-branders）估价为每支3.38英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023年样本价格或据此推算",
+      "population": "进口商／换牌商（re-branders）价格估计",
+      "denominator": "每支一次性电子烟",
+      "value": 3.38,
+      "unit": "英镑/支",
+      "method": "第176段：表20批发价扣减12%利润率；低、高情景由样本价格两端推算。"
+    },
+    {
+      "fact_id": "UKIA-13-014",
+      "source_id": "UKIA",
+      "locator": "L2626-L2630",
+      "pinpoint": "第169段",
+      "quote": "169. In order to calculate profit loss to retailers, the average price of a disposable vape has \nbeen multiplied by projected disposable vape sales in the absence of intervention (as \noutlined in the ‘Assumptions’ section) for each year in the appraisal period (to calculate \nrevenue), and this is then multiplied by the average profit margin. The calculation \nmethodology for this for each year of the appraisal period is as follows:",
+      "statement": "评估按年用零售商平均售价乘无干预时预计销量，再乘平均利润率，估算该环节利润损失。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-015",
+      "source_id": "UKIA",
+      "locator": "L2649-L2650",
+      "pinpoint": "第170段",
+      "quote": "170. For the central scenario, this results in a present value cost of £16,432.9m over the \nappraisal period.",
+      "statement": "中央情景下，零售商利润损失在评估期内的现值为16,432.9百万英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "零售商",
+      "denominator": "不适用：评估期合计",
+      "value": 16432.9,
+      "unit": "百万英镑（现值）",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-016",
+      "source_id": "UKIA",
+      "locator": "L2666-L2670",
+      "pinpoint": "第173段",
+      "quote": "173. Similarly to the calculation for profit loss to retailers, in order to calculate the profit loss to \nwholesalers, the average wholesale price of a disposable vape has been multiplied by \nprojected disposable vape sales in the absence of intervention for each year in the appraisal \nperiod and this is then multiplied by the average profit margin. The calculation methodology \nfor this for each year of the appraisal period is as follows:",
+      "statement": "评估按年用批发商平均售价乘无干预时预计销量，再乘平均利润率，估算该环节利润损失。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-017",
+      "source_id": "UKIA",
+      "locator": "L2691-L2692",
+      "pinpoint": "第174段",
+      "quote": "174. For the central scenario, this results in a present value cost of £2,410.2m over the \nappraisal period.",
+      "statement": "中央情景下，批发商利润损失在评估期内的现值为2,410.2百万英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "批发商",
+      "denominator": "不适用：评估期合计",
+      "value": 2410.2,
+      "unit": "百万英镑（现值）",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-018",
+      "source_id": "UKIA",
+      "locator": "L2713-L2717",
+      "pinpoint": "第177段",
+      "quote": "177. Similarly to the preceding calculations for profit loss, in order to calculate the profit loss to \nimporters and re-branders, the average price charged by of a disposable vape has been \nmultiplied by projected disposable vape sales in the absence of intervention for each year in \nthe appraisal period and this is then multiplied by the average profit margin. The calculation \nmethodology for this for each year of the appraisal period is as follows:",
+      "statement": "评估按年用进口商／换牌商平均售价乘无干预时预计销量，再乘平均利润率，估算该环节利润损失。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-019",
+      "source_id": "UKIA",
+      "locator": "L2740-L2741",
+      "pinpoint": "第178段",
+      "quote": "178. For the central scenario, this results in a present value cost of £2,651.2m over the \nappraisal period.",
+      "statement": "中央情景下，进口商／换牌商利润损失在评估期内的现值为2,651.2百万英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "进口商／换牌商",
+      "denominator": "不适用：评估期合计",
+      "value": 2651.2,
+      "unit": "百万英镑（现值）",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-020",
+      "source_id": "UKIA",
+      "locator": "L2656-L2658",
+      "pinpoint": "第172段",
+      "quote": "172. By deducting the profit margin of 45% from the retail prices in Table 19, we can calculate \napproximate wholesale prices as outlined in Table 20. Sensitivity analysis has also been \ncarried out, using the lowest and highest price within our sample.",
+      "statement": "由零售价反推批发价时，评估采用45%的零售利润率。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "一次性电子烟零售环节",
+      "denominator": "零售价",
+      "value": 45,
+      "unit": "%",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-021",
+      "source_id": "UKIA",
+      "locator": "L2652-L2654",
+      "pinpoint": "第171段",
+      "quote": "171. Through engagement with stakeholders, the average profit margin for disposable vapes for \nwholesalers mostly falls between 10% to 14%. For the purposes of our analysis, we have \ntaken the mid-point of this range and so the average profit margin is assumed to be 12%.",
+      "statement": "据利益相关方反馈，批发商的利润率大多在10%至14%之间。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "利益相关方沟通，受访数量、权重和分布未载。"
+    },
+    {
+      "fact_id": "UKIA-13-022",
+      "source_id": "UKIA",
+      "locator": "L2652-L2654",
+      "pinpoint": "第171段",
+      "quote": "171. Through engagement with stakeholders, the average profit margin for disposable vapes for \nwholesalers mostly falls between 10% to 14%. For the purposes of our analysis, we have \ntaken the mid-point of this range and so the average profit margin is assumed to be 12%.",
+      "statement": "评估以所述区间中点12%作为批发商平均利润率假设。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "批发商",
+      "denominator": "该环节销售收入",
+      "value": 12,
+      "unit": "%",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-023",
+      "source_id": "UKIA",
+      "locator": "L2694-L2696",
+      "pinpoint": "第175段",
+      "quote": "175. Stakeholder engagement confirmed that importers and re-branders are likely to operate on \nslightly higher profit margins than wholesalers, in the range of 10-20%. We have taken the \nmid-point of this range and so the average profit margin is assumed to be 15%.",
+      "statement": "据利益相关方反馈，进口商／换牌商的利润率可能略高于批发商，约在10%至20%之间。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "利益相关方沟通，受访数量、权重和分布未载。"
+    },
+    {
+      "fact_id": "UKIA-13-024",
+      "source_id": "UKIA",
+      "locator": "L2694-L2696",
+      "pinpoint": "第175段",
+      "quote": "175. Stakeholder engagement confirmed that importers and re-branders are likely to operate on \nslightly higher profit margins than wholesalers, in the range of 10-20%. We have taken the \nmid-point of this range and so the average profit margin is assumed to be 15%.",
+      "statement": "评估以所述区间中点15%作为进口商／换牌商平均利润率假设。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "供应链利润",
+      "topics": [
+        "single-use",
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "进口商／换牌商",
+      "denominator": "该环节销售收入",
+      "value": 15,
+      "unit": "%",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-025",
+      "source_id": "UKIA",
+      "locator": "L2743-L2745",
+      "pinpoint": "第179段",
+      "quote": "179. Landfill tax is an extra environmental tax that must be paid when any waste is disposed of \nat a landfill site by businesses, LAs and other organisations. It is charged by the weight of \nwaste that going to landfill. With disposable vapes banned, there is likely to be a loss in",
+      "statement": "评估将填埋税（Landfill Tax）描述为企业、地方政府和其他组织将废物送至填埋场时按重量缴纳的环境税。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "送往填埋场的废物（评估关注一次性电子烟废物）",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的税制背景说明，并非税法原文。"
+    },
+    {
+      "fact_id": "UKIA-13-026",
+      "source_id": "UKIA",
+      "locator": "L2745-L2748",
+      "pinpoint": "第179段",
+      "quote": "waste that going to landfill. With disposable vapes banned, there is likely to be a loss in \nlandfill tax revenue to Government. It is important to note that the landfill tax revenue \nrepresents a transfer of money between relevant parties – in this case, it is a loss of revenue \nto Government and a savings to LAs. 138",
+      "statement": "评估将禁令可能减少的填埋税视为转移支付：政府少收的税款对应地方政府的节省。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "送往填埋场的废物（评估关注一次性电子烟废物）",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-027",
+      "source_id": "UKIA",
+      "locator": "L2798",
+      "pinpoint": "脚注138（第179段）",
+      "quote": "138   It is not expected that businesses will be affected by this.",
+      "statement": "就这项填埋税转移而言，评估预计企业不会受影响。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "送往填埋场的废物（评估关注一次性电子烟废物）",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-028",
+      "source_id": "UKIA",
+      "locator": "L2750-L2751",
+      "pinpoint": "第180段",
+      "quote": "180. Landfill tax normally increases each year in line with inflation based on Retail Price Index \n(RPI). In keeping with our price year, the standard rate of landfill tax in 2023 is £102.10 per",
+      "statement": "据评估说明，填埋税通常每年随零售价格指数（Retail Price Index，RPI）反映的通胀上调。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "送往填埋场的废物（评估关注一次性电子烟废物）",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-029",
+      "source_id": "UKIA",
+      "locator": "L2751-L2752",
+      "pinpoint": "第180段",
+      "quote": "(RPI). In keeping with our price year, the standard rate of landfill tax in 2023 is £102.10 per \ntonne.139  However, in the 2024 Spring Budget, it was announced that tax rates for the year",
+      "statement": "评估引用的2023年填埋税标准税率为每吨102.10英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "送往填埋场的废物（评估关注一次性电子烟废物）",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023",
+      "population": "填埋税",
+      "denominator": "每吨填埋废物",
+      "value": 102.1,
+      "unit": "英镑/吨",
+      "method": "第180段价格口径；脚注139、140所引税务与预算文件未独立核验。"
+    },
+    {
+      "fact_id": "UKIA-13-030",
+      "source_id": "UKIA",
+      "locator": "L2752-L2754",
+      "pinpoint": "第180段",
+      "quote": "tonne.139  However, in the 2024 Spring Budget, it was announced that tax rates for the year \n2025-26 will increase to £126.15 per tonne to better reflect actual RPI and ensure the tax \ncontinues to incentivise investment in more sustainable waste management infrastructure.140",
+      "statement": "据评估转述，2024年春季预算宣布2025–26年税率将升至每吨126.15英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "送往填埋场的废物（评估关注一次性电子烟废物）",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025–26",
+      "population": "填埋税",
+      "denominator": "每吨填埋废物",
+      "value": 126.15,
+      "unit": "英镑/吨",
+      "method": "第180段价格口径；脚注139、140所引税务与预算文件未独立核验。"
+    },
+    {
+      "fact_id": "UKIA-13-031",
+      "source_id": "UKIA",
+      "locator": "L2755-L2757",
+      "pinpoint": "第180段",
+      "quote": "Given that the ban is coming into force in 2025, it has been deemed appropriate to use this \nnewer figure and adjust it to 2023 prices to be consistent with the cost-benefit analysis. By \ndeflating £126.15 in 2025 prices to 2023 prices, we arrive at a figure of £122.81.",
+      "statement": "评估将2025年价格的每吨126.15英镑折算为2023年价格的122.81英镑，作为模型输入而非法定税率。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "送往填埋场的废物（评估关注一次性电子烟废物）",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期；2023年价格",
+      "population": "填埋税",
+      "denominator": "每吨填埋废物",
+      "value": 122.81,
+      "unit": "英镑/吨",
+      "method": "第180段价格口径；脚注139、140所引税务与预算文件未独立核验。"
+    },
+    {
+      "fact_id": "UKIA-13-032",
+      "source_id": "UKIA",
+      "locator": "L2755-L2757",
+      "pinpoint": "第180段",
+      "quote": "Given that the ban is coming into force in 2025, it has been deemed appropriate to use this \nnewer figure and adjust it to 2023 prices to be consistent with the cost-benefit analysis. By \ndeflating £126.15 in 2025 prices to 2023 prices, we arrive at a figure of £122.81.",
+      "statement": "评估以一次性电子烟禁令将于2025年生效为选用新税率的依据；本段不证明实际启动。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025",
+      "event_type": "评估所述预定生效",
+      "legal_status": "预期，未核实施文书"
+    },
+    {
+      "fact_id": "UKIA-13-033",
+      "source_id": "UKIA",
+      "locator": "L2759-L2764",
+      "pinpoint": "第181段",
+      "quote": "181. The landfill tax per tonne is multiplied by the estimated tonnes of disposable vape waste \narisings expected to be diverted from landfill as a result of the ban for each year of the \nappraisal period (as outlined in the ‘Assumptions’ section of the IA). It is assumed that \n33.6% of disposable vapes waste arisings end up in landfill each year and this proportion is \nassumed to remain constant across the appraisal period. The calculation methodology for \nthis is as follows for each year of the appraisal period:",
+      "statement": "评估逐年以每吨税额乘禁令预计从填埋分流的一次性电子烟废物吨数，计算税收损失。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "送往填埋场的废物（评估关注一次性电子烟废物）",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-034",
+      "source_id": "UKIA",
+      "locator": "L2761-L2764",
+      "pinpoint": "第181段",
+      "quote": "appraisal period (as outlined in the ‘Assumptions’ section of the IA). It is assumed that \n33.6% of disposable vapes waste arisings end up in landfill each year and this proportion is \nassumed to remain constant across the appraisal period. The calculation methodology for \nthis is as follows for each year of the appraisal period:",
+      "statement": "评估假设一次性电子烟废物每年有33.6%进入填埋场，整个评估期不变。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "送往填埋场的废物（评估关注一次性电子烟废物）",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "一次性电子烟废物",
+      "denominator": "各年产生的一次性电子烟废物总量",
+      "value": 33.6,
+      "unit": "%",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-035",
+      "source_id": "UKIA",
+      "locator": "L2794-L2796",
+      "pinpoint": "第182段",
+      "quote": "182. For the central scenario this results in a present value cost of £8.6m over the appraisal \nperiod. Sensitivity analysis has also been undertaken around the tonnes of waste diverted \nfrom landfill in line with the tonnes of waste arisings (i.e. +/- 12%).",
+      "statement": "中央情景下，评估期内政府填埋税收入损失现值为8.6百万英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "送往填埋场的废物（评估关注一次性电子烟废物）",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "政府填埋税收入",
+      "denominator": "不适用：期间合计",
+      "value": 8.6,
+      "unit": "百万英镑（现值）",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-036",
+      "source_id": "UKIA",
+      "locator": "L2794-L2796",
+      "pinpoint": "第182段",
+      "quote": "182. For the central scenario this results in a present value cost of £8.6m over the appraisal \nperiod. Sensitivity analysis has also been undertaken around the tonnes of waste diverted \nfrom landfill in line with the tonnes of waste arisings (i.e. +/- 12%).",
+      "statement": "填埋分流吨数的敏感性分析随废物产生量上下浮动12%。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "送往填埋场的废物（评估关注一次性电子烟废物）",
+      "family": "填埋税",
+      "topics": [
+        "tax",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-037",
+      "source_id": "UKIA",
+      "locator": "L2809-L2812",
+      "pinpoint": "第183段",
+      "quote": "183. There will be costs associated with inspection and law enforcement services to support the \nban. Trading Standards Authorities (TSAs) would be best placed to enforce the ban, and \nwork will be undertaken with LAs to establish the most effective and efficient way of \nenforcement.",
+      "statement": "评估认为贸易标准机关（Trading Standards Authorities，TSAs）最适合执行禁令，拟与地方政府商定具体执行方式。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对英格兰执法安排及成本边界的说明，非实地检查记录。"
+    },
+    {
+      "fact_id": "UKIA-13-038",
+      "source_id": "UKIA",
+      "locator": "L2814-L2816",
+      "pinpoint": "第184段",
+      "quote": "184. Enforcement costs relate to the estimated additional burden to the TSAs across England \nwhich will enforce the policy, using a reactive method (i.e. inspections only occur after a \ncomplaint). As the ban will be enforced using a reactive method, compliant businesses will",
+      "statement": "英格兰地方执法成本按投诉触发检查估算，并非按例行巡查估算。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对英格兰执法安排及成本边界的说明，非实地检查记录。"
+    },
+    {
+      "fact_id": "UKIA-13-039",
+      "source_id": "UKIA",
+      "locator": "L2816-L2817",
+      "pinpoint": "第184段",
+      "quote": "complaint). As the ban will be enforced using a reactive method, compliant businesses will \nnot face any enforcement-related costs. Non-compliant businesses will incur costs",
+      "statement": "在投诉触发检查的模型中，评估预计合规企业不负担执法相关成本。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对英格兰执法安排及成本边界的说明，非实地检查记录。"
+    },
+    {
+      "fact_id": "UKIA-13-040",
+      "source_id": "UKIA",
+      "locator": "L2817-L2819",
+      "pinpoint": "第184段",
+      "quote": "not face any enforcement-related costs. Non-compliant businesses will incur costs \nassociated with seized products if they are inspected but these have not been monetised, as \nper Better Regulation guidance to assume 100% compliance by businesses.",
+      "statement": "被检查的不合规企业会因产品被扣押而承担成本；评估依 Better Regulation 指引的完全合规假设，未将该成本货币化。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对英格兰执法安排及成本边界的说明，非实地检查记录。"
+    },
+    {
+      "fact_id": "UKIA-13-041",
+      "source_id": "UKIA",
+      "locator": "L2821-L2824",
+      "pinpoint": "第185段",
+      "quote": "185. The assumptions and calculation of enforcement costs have been agreed with the \nAssociation of Chief Trading Standards Officers (ACTSO). It is expected that enforcement \ncosts will only be incurred in the first three years of the policy (i.e. only during the first three \nyears of the appraisal period) as it is assumed that all businesses are compliant.",
+      "statement": "评估称执法成本的假设和算法已经首席贸易标准官协会（Association of Chief Trading Standards Officers，ACTSO）同意。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对英格兰执法安排及成本边界的说明，非实地检查记录。"
+    },
+    {
+      "fact_id": "UKIA-13-042",
+      "source_id": "UKIA",
+      "locator": "L2826-L2828",
+      "pinpoint": "第186段",
+      "quote": "186. The following costs for inspection incurred by TSAs are indicative and have only been \nincluded to inform the analysis for the IA. There is a possibility that these costs will need to \nbe reviewed in future and potentially refined further.",
+      "statement": "贸易标准机关的检查成本仅为本次影响评估的指示性估计，日后可能修订。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对英格兰执法安排及成本边界的说明，非实地检查记录。"
+    },
+    {
+      "fact_id": "UKIA-13-043",
+      "source_id": "UKIA",
+      "locator": "L2831-L2834",
+      "pinpoint": "第187段",
+      "quote": "England may require a visit to check compliance or carry out enforcement. ACTSO stated \nthat it is unlikely that there will be any visits to supermarkets, petrol station forecourt shops \nor convenience stores owned by reputable chains, hence this figure is lower than the total \nnumber of retailers. Of these premises, it is estimated that 10% will be inspected (i.e. 3311",
+      "statement": "ACTSO 认为不大可能走访超市、加油站前场商店或信誉良好的连锁便利店，因此待访场所估数低于零售商总数；这不是法律豁免。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对英格兰执法安排及成本边界的说明，非实地检查记录。"
+    },
+    {
+      "fact_id": "UKIA-13-044",
+      "source_id": "UKIA",
+      "locator": "L2903-L2905",
+      "pinpoint": "第190段",
+      "quote": "190. In addition to inspection costs, there may also be increased costs to trading standards for \nseizure events, associated disposal costs and potential legal costs. These costs have not \nbeen monetised in this IA.",
+      "statement": "扣押、相关处置及潜在法律费用可能增加贸易标准机关的支出，但未纳入本评估的货币化成本。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估对英格兰执法安排及成本边界的说明，非实地检查记录。"
+    },
+    {
+      "fact_id": "UKIA-13-045",
+      "source_id": "UKIA",
+      "locator": "L2830-L2831",
+      "pinpoint": "第187段",
+      "quote": "187.  It is estimated that of the premises selling disposable vapes, a total of 33,105 premises in \nEngland may require a visit to check compliance or carry out enforcement. ACTSO stated",
+      "statement": "可能需要走访以核查合规或执法的销售场所估计为33,105处。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "不适用：候选场所总数",
+      "value": 33105,
+      "unit": "处",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-046",
+      "source_id": "UKIA",
+      "locator": "L2834-L2835",
+      "pinpoint": "第187段",
+      "quote": "number of retailers. Of these premises, it is estimated that 10% will be inspected (i.e. 3311 \npremises). Inspecting premises selling these items in the first instance will occupy 2 hours of",
+      "statement": "模型预计候选场所中有10%会接受检查。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "33,105处候选场所",
+      "value": 10,
+      "unit": "%",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-047",
+      "source_id": "UKIA",
+      "locator": "L2834-L2835",
+      "pinpoint": "第187段",
+      "quote": "number of retailers. Of these premises, it is estimated that 10% will be inspected (i.e. 3311 \npremises). Inspecting premises selling these items in the first instance will occupy 2 hours of",
+      "statement": "模型预计首次检查3,311处场所。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "不适用：首次检查总数",
+      "value": 3311,
+      "unit": "处",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-048",
+      "source_id": "UKIA",
+      "locator": "L2835-L2837",
+      "pinpoint": "第187段",
+      "quote": "premises). Inspecting premises selling these items in the first instance will occupy 2 hours of \nan officer’s time per year at a rate of £83.18 per hour in 2023 prices (originally £84.45 in \n2024 prices which has been deflated to 2023 prices to align with our price base year). This is",
+      "statement": "每处首次检查预计每年占用执法人员2小时。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "每处首次受检场所",
+      "value": 2,
+      "unit": "小时/处/年",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-049",
+      "source_id": "UKIA",
+      "locator": "L2835-L2837",
+      "pinpoint": "第187段",
+      "quote": "premises). Inspecting premises selling these items in the first instance will occupy 2 hours of \nan officer’s time per year at a rate of £83.18 per hour in 2023 prices (originally £84.45 in \n2024 prices which has been deflated to 2023 prices to align with our price base year). This is",
+      "statement": "检查人工费按2023年价格为每小时83.18英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "每执法工时",
+      "value": 83.18,
+      "unit": "英镑/小时（2023年价格）",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-050",
+      "source_id": "UKIA",
+      "locator": "L2836-L2837",
+      "pinpoint": "第187段",
+      "quote": "an officer’s time per year at a rate of £83.18 per hour in 2023 prices (originally £84.45 in \n2024 prices which has been deflated to 2023 prices to align with our price base year). This is",
+      "statement": "检查人工费折算前按2024年价格为每小时84.45英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "每执法工时",
+      "value": 84.45,
+      "unit": "英镑/小时（2024年价格）",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-051",
+      "source_id": "UKIA",
+      "locator": "L2835-L2838",
+      "pinpoint": "第187段",
+      "quote": "premises). Inspecting premises selling these items in the first instance will occupy 2 hours of \nan officer’s time per year at a rate of £83.18 per hour in 2023 prices (originally £84.45 in \n2024 prices which has been deflated to 2023 prices to align with our price base year). This is \nequates to around £551,000 and is calculated as follows:",
+      "statement": "首次检查的年度成本约551,000英镑（2023年价格）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "不适用：首次检查合计",
+      "value": 551000,
+      "unit": "英镑/年",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-052",
+      "source_id": "UKIA",
+      "locator": "L2864-L2867",
+      "pinpoint": "第188段",
+      "quote": "188. Assuming there is a 25% non-compliance rate following the initial visit (i.e. by 828 \npremises), inspecting premises selling these items in the second instance will occupy 3 \nhours of an officer’s time per year at a rate of £83.18 per hour. This equates to around \n£207,000 and is calculated as follows:",
+      "statement": "模型假设初访后仍不合规的场所占25%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "首次检查的3,311处场所",
+      "value": 25,
+      "unit": "%",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-053",
+      "source_id": "UKIA",
+      "locator": "L2864-L2867",
+      "pinpoint": "第188段",
+      "quote": "188. Assuming there is a 25% non-compliance rate following the initial visit (i.e. by 828 \npremises), inspecting premises selling these items in the second instance will occupy 3 \nhours of an officer’s time per year at a rate of £83.18 per hour. This equates to around \n£207,000 and is calculated as follows:",
+      "statement": "按初访后25%仍不合规估算，有828处场所需复查。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "不适用：复查场所总数",
+      "value": 828,
+      "unit": "处",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-054",
+      "source_id": "UKIA",
+      "locator": "L2864-L2867",
+      "pinpoint": "第188段",
+      "quote": "188. Assuming there is a 25% non-compliance rate following the initial visit (i.e. by 828 \npremises), inspecting premises selling these items in the second instance will occupy 3 \nhours of an officer’s time per year at a rate of £83.18 per hour. This equates to around \n£207,000 and is calculated as follows:",
+      "statement": "每处复查预计每年占用执法人员3小时。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "每处复查场所",
+      "value": 3,
+      "unit": "小时/处/年",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-055",
+      "source_id": "UKIA",
+      "locator": "L2864-L2867",
+      "pinpoint": "第188段",
+      "quote": "188. Assuming there is a 25% non-compliance rate following the initial visit (i.e. by 828 \npremises), inspecting premises selling these items in the second instance will occupy 3 \nhours of an officer’s time per year at a rate of £83.18 per hour. This equates to around \n£207,000 and is calculated as follows:",
+      "statement": "复查人工成本沿用每小时83.18英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "每执法工时",
+      "value": 83.18,
+      "unit": "英镑/小时",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-056",
+      "source_id": "UKIA",
+      "locator": "L2864-L2867",
+      "pinpoint": "第188段",
+      "quote": "188. Assuming there is a 25% non-compliance rate following the initial visit (i.e. by 828 \npremises), inspecting premises selling these items in the second instance will occupy 3 \nhours of an officer’s time per year at a rate of £83.18 per hour. This equates to around \n£207,000 and is calculated as follows:",
+      "statement": "复查年度成本约207,000英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "不适用：复查合计",
+      "value": 207000,
+      "unit": "英镑/年",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-057",
+      "source_id": "UKIA",
+      "locator": "L2899-L2901",
+      "pinpoint": "第189段",
+      "quote": "189. Therefore, the total annual enforcement cost to local authorities attributed to inspection \ncosts is £757,277. Enforcement costs are expected to only be incurred for the first 3 years of \nthe policy. This results a present value cost of £2.2m over the appraisal period.",
+      "statement": "地方政府每年因检查而产生的执法成本估计为757,277英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "不适用：年度合计",
+      "value": 757277,
+      "unit": "英镑/年",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-058",
+      "source_id": "UKIA",
+      "locator": "L2821-L2824",
+      "pinpoint": "第185段",
+      "quote": "185. The assumptions and calculation of enforcement costs have been agreed with the \nAssociation of Chief Trading Standards Officers (ACTSO). It is expected that enforcement \ncosts will only be incurred in the first three years of the policy (i.e. only during the first three \nyears of the appraisal period) as it is assumed that all businesses are compliant.",
+      "statement": "模型仅在政策开始后的前三年计入执法成本。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "不适用：计费期间",
+      "value": 3,
+      "unit": "年",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-059",
+      "source_id": "UKIA",
+      "locator": "L2899-L2901",
+      "pinpoint": "第189段",
+      "quote": "189. Therefore, the total annual enforcement cost to local authorities attributed to inspection \ncosts is £757,277. Enforcement costs are expected to only be incurred for the first 3 years of \nthe policy. This results a present value cost of £2.2m over the appraisal period.",
+      "statement": "地方政府检查成本在评估期内的现值估计为2.2百万英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟",
+      "family": "地方执法成本",
+      "topics": [
+        "enforcement",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（仅政策前三年发生检查成本）",
+      "population": "英格兰一次性电子烟销售场所的地方检查",
+      "denominator": "不适用：期间合计",
+      "value": 2.2,
+      "unit": "百万英镑（现值）",
+      "method": "投诉触发的成本模型；金额及场所数均非执法实绩。"
+    },
+    {
+      "fact_id": "UKIA-13-060",
+      "source_id": "UKIA",
+      "locator": "L2914-L2920",
+      "pinpoint": "第191段",
+      "quote": "191. As a result of the ban on disposable vapes, businesses will face reduced profits. However, \nsome of this impact could be partially offset by an increase in expenditure on alternative \nvaping products. There is also likely to be some profit gained through the sale of tobacco \ngoods or other non-vaping products, however we have only monetised the profit gained from \nalternative vaping products. As this is an indirect impact to businesses, we have provided an \nillustrative scenario in our analysis and assume that these products will have the same profit \nmargins as disposable vapes.",
+      "statement": "评估仅将替代雾化产品销售带来的利润回补货币化；烟草或其他非雾化商品销售也可能带来利润，但未计入。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-061",
+      "source_id": "UKIA",
+      "locator": "L2918-L2920",
+      "pinpoint": "第191段",
+      "quote": "alternative vaping products. As this is an indirect impact to businesses, we have provided an \nillustrative scenario in our analysis and assume that these products will have the same profit \nmargins as disposable vapes.",
+      "statement": "评估将替代产品销售视为间接影响；示例情景假设其利润率与一次性电子烟相同。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-062",
+      "source_id": "UKIA",
+      "locator": "L2922-L2924",
+      "pinpoint": "第192段",
+      "quote": "192. Retailers could expect a proportion of their lost profit from disposable vapes to be \nrecouped from sales of reusable vapes and refill liquid/cartridges. We assume in our central \nscenario that 51% of existing users of disposable vapes will switch to alternative vaping",
+      "statement": "零售商可能通过销售可重复使用设备及补充烟液或烟弹，收回部分一次性电子烟利润损失。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-063",
+      "source_id": "UKIA",
+      "locator": "L2922-L2927",
+      "pinpoint": "第192段",
+      "quote": "192. Retailers could expect a proportion of their lost profit from disposable vapes to be \nrecouped from sales of reusable vapes and refill liquid/cartridges. We assume in our central \nscenario that 51% of existing users of disposable vapes will switch to alternative vaping \nproducts. As outlined earlier in the IA, we have also conducted some sensitivity analysis on \nthis proportion with it being 40% of users switching in a low scenario and 100% of users \nswitching in a high scenario.",
+      "statement": "中央情景假设现有一次性电子烟用户中有51%转用其他雾化产品。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "现有一次性电子烟用户",
+      "denominator": "全部现有一次性电子烟用户",
+      "value": 51,
+      "unit": "%",
+      "method": "用户转换的情景假设，不是禁令实施后调查到的转换率。"
+    },
+    {
+      "fact_id": "UKIA-13-064",
+      "source_id": "UKIA",
+      "locator": "L2922-L2927",
+      "pinpoint": "第192段",
+      "quote": "192. Retailers could expect a proportion of their lost profit from disposable vapes to be \nrecouped from sales of reusable vapes and refill liquid/cartridges. We assume in our central \nscenario that 51% of existing users of disposable vapes will switch to alternative vaping \nproducts. As outlined earlier in the IA, we have also conducted some sensitivity analysis on \nthis proportion with it being 40% of users switching in a low scenario and 100% of users \nswitching in a high scenario.",
+      "statement": "低情景假设现有一次性电子烟用户中有40%转用其他雾化产品。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "现有一次性电子烟用户",
+      "denominator": "全部现有一次性电子烟用户",
+      "value": 40,
+      "unit": "%",
+      "method": "用户转换的情景假设，不是禁令实施后调查到的转换率。"
+    },
+    {
+      "fact_id": "UKIA-13-065",
+      "source_id": "UKIA",
+      "locator": "L2922-L2927",
+      "pinpoint": "第192段",
+      "quote": "192. Retailers could expect a proportion of their lost profit from disposable vapes to be \nrecouped from sales of reusable vapes and refill liquid/cartridges. We assume in our central \nscenario that 51% of existing users of disposable vapes will switch to alternative vaping \nproducts. As outlined earlier in the IA, we have also conducted some sensitivity analysis on \nthis proportion with it being 40% of users switching in a low scenario and 100% of users \nswitching in a high scenario.",
+      "statement": "高情景假设现有一次性电子烟用户中有100%转用其他雾化产品。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "现有一次性电子烟用户",
+      "denominator": "全部现有一次性电子烟用户",
+      "value": 100,
+      "unit": "%",
+      "method": "用户转换的情景假设，不是禁令实施后调查到的转换率。"
+    },
+    {
+      "fact_id": "UKIA-13-066",
+      "source_id": "UKIA",
+      "locator": "L2929-L2931",
+      "pinpoint": "第193段",
+      "quote": "193. We assume that 50% of the switched products will go to cartridge devices and the \nremaining 50% will go to refillable tank devices. From desk-based research, we estimate the \naverage retail price of the components to be the following as outlined in Table 22.",
+      "statement": "在转用替代产品的分配假设中，烟弹式（cartridge devices）设备占50%。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "替代雾化产品",
+      "denominator": "已转向替代产品的部分，而非全体原用户",
+      "value": 50,
+      "unit": "%",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-067",
+      "source_id": "UKIA",
+      "locator": "L2929-L2931",
+      "pinpoint": "第193段",
+      "quote": "193. We assume that 50% of the switched products will go to cartridge devices and the \nremaining 50% will go to refillable tank devices. From desk-based research, we estimate the \naverage retail price of the components to be the following as outlined in Table 22.",
+      "statement": "在转用替代产品的分配假设中，可补液储液仓式（refillable tank devices）设备占50%。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "替代雾化产品",
+      "denominator": "已转向替代产品的部分，而非全体原用户",
+      "value": 50,
+      "unit": "%",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-068",
+      "source_id": "UKIA",
+      "locator": "L2932-L2934",
+      "pinpoint": "Table 22｜表头",
+      "quote": "Table 22: Retail price estimates for alternative vaping products \nReusable vape \ntype Component Price",
+      "statement": "表22按可重复使用设备类型与部件列示零售估价。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "表头；第193段称估价来自案头研究。"
+    },
+    {
+      "fact_id": "UKIA-13-069",
+      "source_id": "UKIA",
+      "locator": "L2935-L2937",
+      "pinpoint": "Table 22｜Component / Price",
+      "quote": "Cartridge vape \nRechargeable vape with pre-filled cartridge (i.e. \ndevice with no re-fills) £9.00",
+      "statement": "含预装烟弹的可充电设备（不含补充装）的平均零售估价为9.00英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "价格调查期间原文未载",
+      "population": "含预装烟弹的可充电设备（不含补充装）",
+      "denominator": "每台",
+      "value": 9,
+      "unit": "英镑",
+      "method": "第193段案头研究估价；未给报价样本或加权方法。"
+    },
+    {
+      "fact_id": "UKIA-13-070",
+      "source_id": "UKIA",
+      "locator": "L2938",
+      "pinpoint": "Table 22｜Component / Price",
+      "quote": "Refill cartridges (pack of 2) £7.00",
+      "statement": "两只装补充烟弹的平均零售估价为7.00英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "价格调查期间原文未载",
+      "population": "两只装补充烟弹",
+      "denominator": "每包（2只）",
+      "value": 7,
+      "unit": "英镑",
+      "method": "第193段案头研究估价；未给报价样本或加权方法。"
+    },
+    {
+      "fact_id": "UKIA-13-071",
+      "source_id": "UKIA",
+      "locator": "L2939-L2941",
+      "pinpoint": "Table 22｜Component / Price",
+      "quote": "Refillable vape \nRechargeable vape with tank (i.e. device with no e-\nliquid) £17.00",
+      "statement": "带储液仓的可充电设备（不含烟液）的平均零售估价为17.00英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "价格调查期间原文未载",
+      "population": "带储液仓的可充电设备（不含烟液）",
+      "denominator": "每台",
+      "value": 17,
+      "unit": "英镑",
+      "method": "第193段案头研究估价；未给报价样本或加权方法。"
+    },
+    {
+      "fact_id": "UKIA-13-072",
+      "source_id": "UKIA",
+      "locator": "L2942",
+      "pinpoint": "Table 22｜Component / Price",
+      "quote": "Bottle of e-liquid (10ml) £3.00",
+      "statement": "10毫升装烟液的平均零售估价为3.00英镑。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "价格调查期间原文未载",
+      "population": "10毫升装烟液",
+      "denominator": "每瓶（10毫升）",
+      "value": 3,
+      "unit": "英镑",
+      "method": "第193段案头研究估价；未给报价样本或加权方法。"
+    },
+    {
+      "fact_id": "UKIA-13-073",
+      "source_id": "UKIA",
+      "locator": "L2944-L2946",
+      "pinpoint": "第194段",
+      "quote": "194. As outlined earlier in the ‘Assumptions’ section, we assume that based on the number of \ncharge cycles of an average vape battery (300), that a new device will be purchased for \nevery 300 disposable vapes. Refill cartridges which are normally sold in packs of 2 will be",
+      "statement": "模型采用的电子烟电池平均充电循环数为300次。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "电子烟电池",
+      "denominator": "每块电池",
+      "value": 300,
+      "unit": "次",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-074",
+      "source_id": "UKIA",
+      "locator": "L2944-L2946",
+      "pinpoint": "第194段",
+      "quote": "194. As outlined earlier in the ‘Assumptions’ section, we assume that based on the number of \ncharge cycles of an average vape battery (300), that a new device will be purchased for \nevery 300 disposable vapes. Refill cartridges which are normally sold in packs of 2 will be",
+      "statement": "模型假设每替代300支一次性电子烟购入一台新设备。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "可重复使用设备",
+      "denominator": "每台新购设备",
+      "value": 300,
+      "unit": "支一次性电子烟/台",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-075",
+      "source_id": "UKIA",
+      "locator": "L2946-L2948",
+      "pinpoint": "第194段",
+      "quote": "every 300 disposable vapes. Refill cartridges which are normally sold in packs of 2 will be \npurchased for every 2 disposable vapes, and a 10ml bottle of e-liquid will be purchased for \nevery 5 disposable vapes.",
+      "statement": "模型假设每替代2支一次性电子烟购买一份补充烟弹（通常每包2只）。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "补充烟弹",
+      "denominator": "每份补充烟弹（通常2只装）",
+      "value": 2,
+      "unit": "支一次性电子烟/份",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-076",
+      "source_id": "UKIA",
+      "locator": "L2946-L2948",
+      "pinpoint": "第194段",
+      "quote": "every 300 disposable vapes. Refill cartridges which are normally sold in packs of 2 will be \npurchased for every 2 disposable vapes, and a 10ml bottle of e-liquid will be purchased for \nevery 5 disposable vapes.",
+      "statement": "模型假设每替代5支一次性电子烟购买一瓶10毫升烟液。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "评估期（本段未列完整起止日期）",
+      "population": "补充烟液",
+      "denominator": "每瓶10毫升烟液",
+      "value": 5,
+      "unit": "支一次性电子烟/瓶",
+      "method": "Defra 影响评估的情景估算，非实测结果。"
+    },
+    {
+      "fact_id": "UKIA-13-077",
+      "source_id": "UKIA",
+      "locator": "L2950-L2953",
+      "pinpoint": "第195段",
+      "quote": "195. Based on there being a 51% switch from disposable vapes to alternative vaping products, \nthis means that we can apportion 51% of disposable vapes POM from the baseline scenario \n(from Figure 1 and Table 3 in the ‘Assumptions’ section of the IA) to these users likely to \nswitch to alternative vaping products. This is outlined in Table 23.",
+      "statement": "评估将51%的用户转换假设用于数量分配，把无干预基线投放市场量（POM）的51%归给预计转换用户。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "中央情景各年",
+      "population": "基线一次性电子烟",
+      "denominator": "基线一次性电子烟投放市场量",
+      "value": 51,
+      "unit": "%",
+      "method": "按用户比例分摊图1及表3的基线数量，并非销量观测。"
+    },
+    {
+      "fact_id": "UKIA-13-078",
+      "source_id": "UKIA",
+      "locator": "L2960-L2962",
+      "pinpoint": "Table 23｜表题与年份",
+      "quote": "Table 23: Number of disposable vapes from baseline scenario apportioned to users likely to switch to \nalternative vaping products \n  2025 2029 2034",
+      "statement": "表23按2025、2029、2034年列出基线数量中归于预计转用替代雾化产品者的一次性电子烟支数。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "表题和年份列头。"
+    },
+    {
+      "fact_id": "UKIA-13-079",
+      "source_id": "UKIA",
+      "locator": "L2962-L2967",
+      "pinpoint": "Table 23｜Number of disposable vapes apportioned…｜2025",
+      "quote": "2025 2029 2034 \nNumber of disposable \nvapes apportioned to users \nlikely to switch to \nalternative vaping products \n225,333,919 400,041,577 619,891,292",
+      "statement": "中央情景中，2025年基线销量中归于预计转换用户的一次性电子烟为225,333,919支，并非替代设备销量。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025",
+      "population": "归于预计转换用户的基线一次性电子烟",
+      "denominator": "不适用：分摊数量合计",
+      "value": 225333919,
+      "unit": "支",
+      "method": "第195段：按51%分摊无干预基线投放市场量；与年份列头同序读取。"
+    },
+    {
+      "fact_id": "UKIA-13-080",
+      "source_id": "UKIA",
+      "locator": "L2962-L2967",
+      "pinpoint": "Table 23｜Number of disposable vapes apportioned…｜2029",
+      "quote": "2025 2029 2034 \nNumber of disposable \nvapes apportioned to users \nlikely to switch to \nalternative vaping products \n225,333,919 400,041,577 619,891,292",
+      "statement": "中央情景中，2029年基线销量中归于预计转换用户的一次性电子烟为400,041,577支，并非替代设备销量。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2029",
+      "population": "归于预计转换用户的基线一次性电子烟",
+      "denominator": "不适用：分摊数量合计",
+      "value": 400041577,
+      "unit": "支",
+      "method": "第195段：按51%分摊无干预基线投放市场量；与年份列头同序读取。"
+    },
+    {
+      "fact_id": "UKIA-13-081",
+      "source_id": "UKIA",
+      "locator": "L2962-L2967",
+      "pinpoint": "Table 23｜Number of disposable vapes apportioned…｜2034",
+      "quote": "2025 2029 2034 \nNumber of disposable \nvapes apportioned to users \nlikely to switch to \nalternative vaping products \n225,333,919 400,041,577 619,891,292",
+      "statement": "中央情景中，2034年基线销量中归于预计转换用户的一次性电子烟为619,891,292支，并非替代设备销量。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2034",
+      "population": "归于预计转换用户的基线一次性电子烟",
+      "denominator": "不适用：分摊数量合计",
+      "value": 619891292,
+      "unit": "支",
+      "method": "第195段：按51%分摊无干预基线投放市场量；与年份列头同序读取。"
+    },
+    {
+      "fact_id": "UKIA-13-082",
+      "source_id": "UKIA",
+      "locator": "L2969-L2971",
+      "pinpoint": "第196段（本批所见部分）",
+      "quote": "196. Based on there being a 50/50 split between these users switching to cartridge vapes and \nrefillable vapes, the figures in Table X will be halved for each. And so, the number of new \ndevices that will have to be purchased based on charge cycles will be the same for each and",
+      "statement": "评估将归于转换用户的数量均分给烟弹式与可补液式两类，并据相同充电循环假设预计两类新购设备数相等。",
+      "jurisdiction": "英国（本段未单列构成国范围）",
+      "product": "一次性电子烟及替代雾化产品",
+      "family": "替代产品与利润回补",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "段内交叉引用原作 Table X；末句在本批截断，未推算后续数值。"
+    }
+  ],
+  "origin_id": "Defra-UKIA-2024-176",
+  "version_status": "uncertain",
+  "version_basis": "输入元数据指向 legislation.gov.uk 的 UKIA 2024/176 影响评估 PDF（2024），快照 SHA-256 为 a912855def509c91828024d4c4a42e7a663b5347a4feb8d715b6c2b6f7dc7fed。段号、表号及脚注可定位当时的评估口径；未取得完整版本记录或截至2026-12-22的后续核验，不能据此确认现行法规、税率或实际政策效果。",
+  "dataset_id": null,
+  "gap": "已核读 L2606–L2971，包括脚注135–140、表19–23、第169–195段及第196段开头。独立成本、价格和转换估计均属于同一影响评估，表19样本不是全市场普查；模型输出不是禁令实施后的观测。开头的分类、RPC及ONS引用缺所对应正文，未作为独立实证；乱码公式仅按邻近可读正文核对。未取得第80段定义、Assumptions节、图1、表3、脚注所引原件或第196段余文；Table X编号未补猜。表40不在本批，不能从本批得出关税结论。"
+}

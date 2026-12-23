@@ -1,0 +1,682 @@
+{
+  "Facts": [
+    {
+      "fact_id": "TV1F01",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L64-L68",
+      "pinpoint": "2026 CHAPTER 18, enactment date",
+      "quote": "Tobacco and Vapes Act 2026\n 2026 CHAPTER 18\n An Act to make provision about the supply of tobacco, vapes and other products, including provision prohibiting the sale of tobacco to people born on or after 1 January 2009 and provision about the licensing of retail sales and the registration of retailers; to enable product and information requirements to be imposed in connection with tobacco, vapes and other products; to control the advertising and promotion of tobacco, vapes and other products; and to make provision about smoke-free places, vape-free places and heated tobacco-free places.\n [29th April 2026]\n B e it enacted by the King’s most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:—",
+      "statement": "英国《烟草与雾化产品法》（Tobacco and Vapes Act 2026，2026 c. 18）于2026年4月29日获御准。",
+      "family": "立法时间",
+      "topics": [
+        "access",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "timeline",
+        "summary",
+        "sources"
+      ],
+      "kind": "event",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草、雾化产品及其他产品",
+      "date": "2026-04-29",
+      "event_type": "御准（Royal Assent）",
+      "legal_status": "已制定；御准日期不能替代各条启动日期"
+    },
+    {
+      "fact_id": "TV1F02",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L66",
+      "pinpoint": "Long title",
+      "quote": "to make provision about the supply of tobacco, vapes and other products",
+      "statement": "该法长标题涉及雾化产品等的供应。",
+      "family": "供应",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "observation",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vapes）",
+      "date": null,
+      "method": "核对法案长标题，仅识别立法范围，不据此认定具体限制或其生效。"
+    },
+    {
+      "fact_id": "TV1F03",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L66",
+      "pinpoint": "Long title",
+      "quote": "to enable product and information requirements to be imposed in connection with tobacco, vapes and other products",
+      "statement": "该法长标题将允许设定雾化产品等的产品和信息要求列为目的。",
+      "family": "产品与信息要求",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "observation",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vapes）",
+      "date": null,
+      "method": "核对法案长标题，仅识别立法范围，不据此认定具体限制或其生效。"
+    },
+    {
+      "fact_id": "TV1F04",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L66",
+      "pinpoint": "Long title",
+      "quote": "to control the advertising and promotion of tobacco, vapes and other products",
+      "statement": "该法长标题将管控雾化产品等的广告和促销列为目的。",
+      "family": "广告促销",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "observation",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vapes）",
+      "date": null,
+      "method": "核对法案长标题，仅识别立法范围，不据此认定具体限制或其生效。"
+    },
+    {
+      "fact_id": "TV1F05",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L66",
+      "pinpoint": "Long title",
+      "quote": "to make provision about smoke-free places, vape-free places and heated tobacco-free places",
+      "statement": "该法长标题涉及禁用雾化产品的场所（vape-free places）。",
+      "family": "使用场所",
+      "topics": [
+        "vape-free"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "observation",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vapes）",
+      "date": null,
+      "method": "核对法案长标题，仅识别立法范围，不据此认定具体限制或其生效。"
+    },
+    {
+      "fact_id": "TV1F06",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L70",
+      "pinpoint": "Part 1 heading",
+      "quote": "Part 1 Sale and distribution: England and Wales",
+      "statement": "该法第1部的销售与分销条文以英格兰和威尔士为地域范围。",
+      "family": "地域范围",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "summary"
+      ],
+      "kind": "observation",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "method": "按第1部标题识别地域，具体条文可能进一步限于其中一地。"
+    },
+    {
+      "fact_id": "TV1F07",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L73-L76",
+      "pinpoint": "Part 1, s. 1(1)(a)–(c)",
+      "quote": "(1) It is an offence to sell any of the following to a person born on or after 1 January 2009— &#xD;\n (a) a tobacco product; &#xD;\n (b) a herbal smoking product; &#xD;\n (c) cigarette papers.",
+      "statement": "第1条针对2009年1月1日或以后出生者的销售限制列举烟草产品、草本吸烟产品和卷烟纸，未单列雾化产品。",
+      "family": "年龄门槛适用范围",
+      "topics": [
+        "classification",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "features"
+      ],
+      "kind": "observation",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸（与雾化产品对照）",
+      "date": null,
+      "method": "核对第1条第1款封闭列举，与第10条分开记录；未见产品总定义，不推定类别是否重叠。"
+    },
+    {
+      "fact_id": "TV1F08",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L156",
+      "pinpoint": "Part 1, s. 10(1)",
+      "quote": "(1) It is an offence to sell a vaping product or nicotine product to a person who is under the age of 18.",
+      "statement": "向未满18岁者销售雾化产品或尼古丁产品构成犯罪。",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution",
+        "summary",
+        "features"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "actor": "销售者",
+      "action": "不得销售",
+      "conditions": "购买者未满18岁",
+      "exceptions": "第10(2)款允许证明已按法规核龄或另已采取一切合理防范措施作为抗辩。",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实",
+      "value": 18,
+      "unit": "岁"
+    },
+    {
+      "fact_id": "TV1F09",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L157-L159",
+      "pinpoint": "Part 1, s. 10(2)(a)–(b)",
+      "quote": "(2) It is a defence for a person charged with an offence under this section to prove— &#xD;\n (a) that they took such steps as may be specified in regulations made by the Secretary of State to verify that the customer was at least 18 years old, or &#xD;\n (b) that they otherwise took all reasonable steps to avoid the commission of the offence.",
+      "statement": "被控违反第10条者可证明自己已按国务大臣（Secretary of State）所订法规指定的步骤核实顾客年满18岁，或已另行采取一切合理措施避免犯罪，以此抗辩。",
+      "family": "核龄抗辩",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "actor": "第10条被告",
+      "action": "证明任一路径即可提出抗辩",
+      "conditions": "被控向未满18岁者销售相关产品",
+      "exceptions": "所引款未列其他例外，后续条款未核",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实"
+    },
+    {
+      "fact_id": "TV1F10",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L157-L159",
+      "pinpoint": "Part 1, s. 10(2)(a)",
+      "quote": "(2) It is a defence for a person charged with an offence under this section to prove— &#xD;\n (a) that they took such steps as may be specified in regulations made by the Secretary of State to verify that the customer was at least 18 years old, or &#xD;\n (b) that they otherwise took all reasonable steps to avoid the commission of the offence.",
+      "statement": "国务大臣（Secretary of State）可通过法规指定核实顾客年满18岁的步骤，供第10条抗辩使用。",
+      "family": "核龄授权",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "actor": "国务大臣",
+      "action": "可用法规指定核龄步骤",
+      "conditions": "第10(2)(a)款抗辩；受第10(3)至(4)款程序约束，材料未载具体步骤",
+      "exceptions": "所引款未列其他例外，后续条款未核",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实"
+    },
+    {
+      "fact_id": "TV1F11",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L160",
+      "pinpoint": "Part 1, s. 10(3)",
+      "quote": "(3) Before making regulations under subsection (2) (a) the Secretary of State must obtain the consent of the Welsh Ministers if the regulations contain provision which would be within the legislative competence of Senedd Cymru if contained in an Act of the Senedd.",
+      "statement": "如第10(2)(a)款法规包含若写入威尔士议会法即属威尔士议会（Senedd Cymru）立法权限的规定，国务大臣须在制定法规前取得威尔士部长（Welsh Ministers）同意。",
+      "family": "立法权限",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "outlook"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "actor": "国务大臣（Secretary of State）",
+      "action": "须事先取得威尔士部长同意",
+      "conditions": "拟订核龄法规含属威尔士议会立法权限的规定",
+      "exceptions": "所引款未列其他例外，后续条款未核",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实"
+    },
+    {
+      "fact_id": "TV1F12",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L161",
+      "pinpoint": "Part 1, s. 10(4)",
+      "quote": "(4) Regulations under subsection (2) (a) are subject to the affirmative resolution procedure.",
+      "statement": "第10(2)(a)款核龄法规适用肯定决议程序（affirmative resolution procedure）。",
+      "family": "立法程序",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "outlook"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "actor": "核龄法规制定机关",
+      "action": "适用肯定决议程序",
+      "conditions": "依据第10(2)(a)款制定法规",
+      "exceptions": "所引款未列其他例外，后续条款未核",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实"
+    },
+    {
+      "fact_id": "TV1F13",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L162",
+      "pinpoint": "Part 1, s. 10(5)",
+      "quote": "(5) A person who commits an offence under this section is liable on summary conviction to a fine not exceeding level 4 on the standard scale.",
+      "statement": "犯第10条所定罪行者经简易程序定罪，可处罚金，上限为标准等级表（standard scale）第4级。",
+      "family": "刑罚",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "actor": "第10条犯罪人",
+      "action": "可被处罚金",
+      "conditions": "因向未满18岁者销售相关产品经简易程序定罪（summary conviction）",
+      "exceptions": "第10(2)款允许证明已按法规核龄或另已采取一切合理防范措施作为抗辩。",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实",
+      "value": 4,
+      "unit": "标准等级表级别（上限，非金额）"
+    },
+    {
+      "fact_id": "TV1F14",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L164",
+      "pinpoint": "Part 1, s. 11(1)",
+      "quote": "(1) It is an offence for a person aged 18 or over to buy, or attempt to buy, a vaping product or nicotine product on behalf of a person who is under the age of 18.",
+      "statement": "年满18岁者替未满18岁者购买或试图购买雾化产品或尼古丁产品构成犯罪。",
+      "family": "代购",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution",
+        "summary"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "actor": "年满18岁的代购者",
+      "action": "不得代购或尝试代购",
+      "conditions": "为未满18岁者购买",
+      "exceptions": "第11(2)款规定无理由怀疑对方未满18岁的抗辩。",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实"
+    },
+    {
+      "fact_id": "TV1F15",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L165",
+      "pinpoint": "Part 1, s. 11(2)",
+      "quote": "(2) It is a defence for a person charged with an offence under this section to prove that they had no reason to suspect that the other person was under the age of 18.",
+      "statement": "被控违反第11条者可证明自己没有理由怀疑被代购人未满18岁，以此抗辩。",
+      "family": "代购抗辩",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "actor": "第11条被告",
+      "action": "可提出无理由怀疑年龄的抗辩",
+      "conditions": "被控代购或试图代购，须证明没有理由怀疑对方未满18岁",
+      "exceptions": "所引款未列其他例外，后续条款未核",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实"
+    },
+    {
+      "fact_id": "TV1F16",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L166",
+      "pinpoint": "Part 1, s. 11(3)",
+      "quote": "(3) A person who commits an offence under this section is liable on summary conviction to a fine not exceeding level 4 on the standard scale.",
+      "statement": "犯第11条所定罪行者经简易程序定罪，可处罚金，上限为标准等级表（standard scale）第4级。",
+      "family": "刑罚",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "actor": "第11条犯罪人",
+      "action": "可被处罚金",
+      "conditions": "因代购或试图代购经简易程序定罪（summary conviction）",
+      "exceptions": "第11(2)款规定无理由怀疑对方未满18岁的抗辩。",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实",
+      "value": 4,
+      "unit": "标准等级表级别（上限，非金额）"
+    },
+    {
+      "fact_id": "TV1F17",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L168",
+      "pinpoint": "Part 1, s. 12(1)",
+      "quote": "(1) A person commits an offence if the person has the management or control of premises on which a vape vending machine or a nicotine product vending machine is available for use.",
+      "statement": "场所有可供使用的雾化产品自动售货机或尼古丁产品自动售货机时，管理或控制该场所者构成犯罪。",
+      "family": "自动售货机",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution",
+        "summary",
+        "features"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "actor": "场所管理人或控制人",
+      "action": "不得在所管理或控制场所内有可供使用的相关售货机",
+      "conditions": "任一类售货机可供使用",
+      "exceptions": "第12(2)款只对符合条件的精神卫生医院住院区内的雾化产品售货机设例外。",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实"
+    },
+    {
+      "fact_id": "TV1F18",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L169",
+      "pinpoint": "Part 1, s. 12(2)",
+      "quote": "(2) But subsection (1) does not apply in relation to a vape vending machine made available for use in a mental health hospital if the machine is in an area that is intended wholly or mainly for inpatients.",
+      "statement": "精神卫生医院（mental health hospital）内的雾化产品自动售货机如位于完全或主要供住院患者使用的区域，不适用第12(1)款。",
+      "family": "自动售货机例外",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping products）",
+      "date": null,
+      "actor": "符合条件场所的管理人或控制人",
+      "action": "不适用第12(1)款",
+      "conditions": "符合第12(4)款医院定义，且机器位于完全或主要供住院患者使用的区域",
+      "exceptions": "本款未把尼古丁产品自动售货机列为例外",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实"
+    },
+    {
+      "fact_id": "TV1F19",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L170",
+      "pinpoint": "Part 1, s. 12(3)",
+      "quote": "(3) A person who commits an offence under this section is liable on summary conviction to a fine not exceeding level 4 on the standard scale.",
+      "statement": "犯第12条所定罪行者经简易程序定罪，可处罚金，上限为标准等级表（standard scale）第4级。",
+      "family": "刑罚",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping product）或尼古丁产品（nicotine product）",
+      "date": null,
+      "actor": "第12条犯罪人",
+      "action": "可被处罚金",
+      "conditions": "因管理或控制有相关自动售货机可供使用的场所经简易程序定罪（summary conviction）",
+      "exceptions": "第12(2)款只对符合条件的精神卫生医院住院区内的雾化产品售货机设例外。",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实",
+      "value": 4,
+      "unit": "标准等级表级别（上限，非金额）"
+    },
+    {
+      "fact_id": "TV1F20",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L172-L177",
+      "pinpoint": "Part 1, s. 12(4), mental health hospital",
+      "quote": "“ mental health hospital ” means an institution (or part of an institution) maintained wholly or mainly for the reception and treatment of inpatients who—&#xD;\n (a)\n are aged 18 or over, and&#xD;\n\n (b)\n are suffering from mental disorder (within the meaning of the Mental Health Act 1983);",
+      "statement": "第12条所称精神卫生医院指完全或主要用于接收和治疗年满18岁且患有《1983年精神健康法》（Mental Health Act 1983）所指精神障碍的住院患者的机构或机构的一部分。",
+      "family": "自动售货机定义",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution",
+        "features"
+      ],
+      "kind": "definition",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vapes）",
+      "date": null,
+      "term": "mental health hospital"
+    },
+    {
+      "fact_id": "TV1F21",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L179-L184",
+      "pinpoint": "Part 1, s. 12(4), nicotine product vending machine",
+      "quote": "“ nicotine product vending machine ” means a machine—&#xD;\n (a)\n from which nicotine products may be bought, or&#xD;\n\n (b)\n from which they are dispensed to a customer in connection with a sale;",
+      "statement": "第12条所称尼古丁产品自动售货机指可从中购买尼古丁产品，或在与销售有关的情况下向顾客发放该类产品的机器。",
+      "family": "自动售货机定义",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution",
+        "features"
+      ],
+      "kind": "definition",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "尼古丁产品（nicotine products）",
+      "date": null,
+      "term": "nicotine product vending machine"
+    },
+    {
+      "fact_id": "TV1F22",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L186-L191",
+      "pinpoint": "Part 1, s. 12(4), vape vending machine",
+      "quote": "“ vape vending machine ” means a machine—&#xD;\n (a)\n from which vaping products may be bought, or&#xD;\n\n (b)\n from which they are dispensed to a customer in connection with a sale.",
+      "statement": "第12条所称雾化产品自动售货机指可从中购买雾化产品，或在与销售有关的情况下向顾客发放该类产品的机器。",
+      "family": "自动售货机定义",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "execution",
+        "features"
+      ],
+      "kind": "definition",
+      "jurisdiction": "英国：英格兰和威尔士（England and Wales）",
+      "product": "雾化产品（vaping products）",
+      "date": null,
+      "term": "vape vending machine"
+    },
+    {
+      "fact_id": "TV1F23",
+      "source_id": "TV",
+      "instrument_id": "UK-ukpga-2026-18-enacted",
+      "locator": "L194-L196",
+      "pinpoint": "Part 1, s. 13(1)(a)",
+      "quote": "13 Displays of products or prices in England \n (1) The Secretary of State may by regulations impose prohibitions, requirements or limitations on retailers in relation to— &#xD;\n (a) the display, in the course of business, of relevant products in a place in England where the products are offered for sale;",
+      "statement": "国务大臣（Secretary of State）可制定法规，对零售商在英格兰销售相关产品的地点于经营中展示该类产品的行为施加禁止、要求或限制。",
+      "family": "陈列授权",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "jurisdiction": "英国：英格兰（England）",
+      "product": "相关产品（relevant products），是否包括雾化产品待核",
+      "date": null,
+      "actor": "国务大臣",
+      "action": "可制定法规管控零售商展示产品",
+      "conditions": "零售商在英格兰提供该产品出售的地点于经营中展示；并非直接禁令",
+      "exceptions": "第13条后文及例外未载",
+      "legal_status": "原始制定文本；截至2026-12-22该款是否生效及有无修订未核实"
+    }
+  ],
+  "origin_id": "UK-Parliament-ukpga-2026-18",
+  "version_status": "uncertain",
+  "version_basis": "legislation.gov.uk 的 /ukpga/2026/18/enacted 快照，L25–L28及L64–L68确认法名、编号及御准日期；L61–L62明确为原始制定版。未见启动条款、分期生效文书及截至2026-12-22的修订记录，不能确认截点适用状态。",
+  "dataset_id": null,
+  "gap": "已读L1–L196，止于第13(1)(a)款。抽取立法范围、地域、年龄制度对照、第10–12条和第13条可见授权。排除网页导航及第1–9条仅涉烟草等产品的具体义务、抗辩和罚则，未将出生日期门槛套用于雾化产品。待补第13条余文及相关产品定义、雾化及尼古丁产品总定义、其他地区条文、核龄及陈列配套法规、启动与过渡条款、修订及附表、Mental Health Act 1983所引定义。长标题不能证明具体许可、登记、广告或场所禁令；本段无口味规则或实际执行证据。"
+}

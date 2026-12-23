@@ -1,1030 +1,945 @@
 {
   "country": "UK",
-  "as_of": "2026-12-17",
-  "snapshot": "2026-12-17",
+  "as_of": "2026-12-22",
+  "snapshot": "UK",
   "stats": {
-    "files": 107,
-    "unique": 107,
+    "files": 97,
+    "unique": 97,
     "duplicates": {}
   },
   "batches": [
     {
       "items": [
         {
-          "name": "ACT.txt",
-          "source_id": "ACT",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\ACT\\extracted.txt",
+          "name": "TV.txt",
+          "source_id": "TV",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\TV\\extracted.txt",
           "mode": "full",
-          "bytes": 398756,
-          "url": "https://www.legislation.gov.uk/ukpga/2026/18/pdfs/ukpga_20260018_en.pdf",
+          "bytes": 401146,
+          "url": "https://www.legislation.gov.uk/ukpga/2026/18/enacted",
           "form": "statute"
         }
       ],
-      "bytes": 398756
+      "bytes": 401146
     },
     {
       "items": [
         {
           "name": "UKIA.txt",
           "source_id": "UKIA",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\UKIA\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\UKIA\\extracted.txt",
           "mode": "full",
-          "bytes": 272542,
+          "bytes": 277152,
           "url": "https://www.legislation.gov.uk/ukia/2024/176/pdfs/ukia_20240176_en.pdf",
           "form": "statute"
         }
       ],
-      "bytes": 272542
+      "bytes": 277152
     },
     {
       "items": [
         {
-          "name": "WEEE.txt",
-          "source_id": "WEEE",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\WEEE\\extracted.txt",
+          "name": "WE.txt",
+          "source_id": "WE",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\WE\\extracted.txt",
           "mode": "full",
-          "bytes": 246395,
+          "bytes": 250292,
           "url": "https://www.legislation.gov.uk/uksi/2013/3113/pdfs/uksi_20133113_en.pdf",
           "form": "statute"
         }
       ],
-      "bytes": 246395
+      "bytes": 250292
     },
     {
       "items": [
         {
           "name": "HAN2.txt",
           "source_id": "HAN2",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\HAN2\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\HAN2\\extracted.txt",
           "mode": "full",
-          "bytes": 234590,
+          "bytes": 236865,
           "url": "https://hansard.parliament.uk/Commons/2025-03-26/debates/AB0F9438-782E-4884-AFFC-0E30C18D1E36/TobaccoAndVapesBill",
           "form": "parliament_record"
         }
       ],
-      "bytes": 234590
+      "bytes": 236865
     },
     {
       "items": [
         {
           "name": "CONSD.txt",
           "source_id": "CONSD",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\CONSD\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\CONSD\\extracted.txt",
           "mode": "full",
-          "bytes": 194703,
+          "bytes": 198443,
           "url": "https://www.gov.uk/government/consultations/tobacco-and-vapes-packaging-appearance-and-display/tobacco-and-vapes-packaging-appearance-and-display",
           "form": "regulator"
         },
         {
-          "name": "TRPR26.txt",
-          "source_id": "TRPR26",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\TRPR26\\extracted.txt",
-          "mode": "full",
-          "bytes": 154764,
-          "url": "https://www.legislation.gov.uk/uksi/2016/507/2026-10-29?view=plain",
-          "form": "statute"
-        }
-      ],
-      "bytes": 349467
-    },
-    {
-      "items": [
-        {
-          "name": "DH.txt",
-          "source_id": "DH",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\DH\\extracted.txt",
-          "mode": "full",
-          "bytes": 114455,
-          "url": "https://www.gov.uk/government/publications/mens-health-strategy-one-year-on-report/mens-health-strategy-one-year-on-report",
-          "form": "regulator"
-        },
-        {
-          "name": "D-W.txt",
-          "source_id": "D-W",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\D-W\\extracted.txt",
-          "mode": "full",
-          "bytes": 108228,
-          "url": "https://www.legislation.gov.uk/wsi/2024/1324/pdfs/wsi_20241324_mi.pdf",
-          "form": "statute"
-        },
-        {
-          "name": "TRPR.txt",
-          "source_id": "TRPR",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\TRPR\\extracted.txt",
-          "mode": "full",
-          "bytes": 108720,
-          "url": "https://www.legislation.gov.uk/uksi/2016/507/pdfs/uksi_20160507_en.pdf#page=19",
-          "form": "statute"
-        }
-      ],
-      "bytes": 331403
-    },
-    {
-      "items": [
-        {
           "name": "NTS.txt",
           "source_id": "NTS",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\NTS\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\NTS\\extracted.txt",
           "mode": "full",
-          "bytes": 91956,
+          "bytes": 165476,
+          "url": "https://www.nationaltradingstandards.uk/uploads/ANNUAL%20REPORT%2025-26%20v2.docx.pdf",
+          "form": "survey"
+        }
+      ],
+      "bytes": 363919
+    },
+    {
+      "items": [
+        {
+          "name": "TRPR26.txt",
+          "source_id": "TRPR26",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\TRPR26\\extracted.txt",
+          "mode": "full",
+          "bytes": 156245,
+          "url": "https://www.legislation.gov.uk/uksi/2016/507/2026-10-29?view=plain",
+          "form": "statute"
+        },
+        {
+          "name": "GPSR.txt",
+          "source_id": "GPSR",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\GPSR\\extracted.txt",
+          "mode": "full",
+          "bytes": 119180,
+          "url": "https://www.legislation.gov.uk/uksi/2005/1803",
+          "form": "statute"
+        },
+        {
+          "name": "TR.txt",
+          "source_id": "TR",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\TR\\extracted.txt",
+          "mode": "full",
+          "bytes": 110361,
+          "url": "https://www.legislation.gov.uk/uksi/2016/507/pdfs/uksi_20160507_en.pdf",
+          "form": "statute"
+        }
+      ],
+      "bytes": 385786
+    },
+    {
+      "items": [
+        {
+          "name": "UKFTT1115.txt",
+          "source_id": "UKFTT1115",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\UKFTT1115\\extracted.txt",
+          "mode": "full",
+          "bytes": 94578,
+          "url": "http://www.bailii.org/uk/cases/UKFTT/TC/2024/TC09381.html",
+          "form": "court"
+        },
+        {
+          "name": "NTS-2.txt",
+          "source_id": "NTS-2",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\NTS-2\\extracted.txt",
+          "mode": "full",
+          "bytes": 93693,
           "url": "https://www.nationaltradingstandards.uk/uploads/annual%20report%2024-25.pdf",
           "form": "enforcement"
         },
         {
           "name": "FLAV.txt",
           "source_id": "FLAV",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\FLAV\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\FLAV\\extracted.txt",
           "mode": "full",
-          "bytes": 84578,
+          "bytes": 81878,
           "url": "https://www.gov.uk/government/calls-for-evidence/tobacco-and-vapes-evidence-to-support-legislation/tobacco-and-vapes-evidence-to-support-legislation",
           "form": "regulator"
         },
         {
-          "name": "Q5.txt",
-          "source_id": "Q5",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\Q5\\extracted.txt",
+          "name": "SC2010.txt",
+          "source_id": "SC2010",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\SC2010\\extracted.txt",
           "mode": "full",
-          "bytes": 81022,
-          "url": "https://ash.org.uk/uploads/ASH_Breaking-new-ground_Dec-2025.pdf",
-          "form": "survey"
-        },
-        {
-          "name": "HAN1.txt",
-          "source_id": "HAN1",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\HAN1\\extracted.txt",
-          "mode": "full",
-          "bytes": 71897,
-          "url": "https://hansard.parliament.uk/Commons/2025-01-30/debates/b919f3e9-fbdf-4f4b-ae25-834e486c7506/tobacco-and-vapes-bill-sixteenth-sitting",
-          "form": "parliament_record"
-        },
-        {
-          "name": "Q1.txt",
-          "source_id": "Q1",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\Q1\\extracted.txt",
-          "mode": "full",
-          "bytes": 70664,
-          "url": "https://ash.org.uk/resources/view/use-of-e-cigarettes-among-adults-in-great-britain",
-          "form": "survey"
+          "bytes": 80597,
+          "url": "https://www.legislation.gov.uk/asp/2010/3/part/1",
+          "form": "statute"
         }
       ],
-      "bytes": 400117
+      "bytes": 350746
     },
     {
       "items": [
         {
+          "name": "HAN1.txt",
+          "source_id": "HAN1",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\HAN1\\extracted.txt",
+          "mode": "full",
+          "bytes": 72615,
+          "url": "https://hansard.parliament.uk/Commons/2025-01-30/debates/b919f3e9-fbdf-4f4b-ae25-834e486c7506/tobacco-and-vapes-bill-sixteenth-sitting",
+          "form": "parliament_record"
+        },
+        {
+          "name": "A26.txt",
+          "source_id": "A26",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\A26\\extracted.txt",
+          "mode": "full",
+          "bytes": 72289,
+          "url": "https://ash.org.uk/resources/view/use-of-e-cigarettes-among-adults-in-great-britain",
+          "form": "survey"
+        },
+        {
           "name": "SFPL.txt",
           "source_id": "SFPL",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SFPL\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\SFPL\\extracted.txt",
           "mode": "full",
-          "bytes": 70015,
+          "bytes": 71599,
           "url": "https://www.gov.uk/government/consultations/smoke-free-heated-tobacco-free-and-vape-free-places-in-england/smoke-free-heated-tobacco-free-and-vape-free-places-in-england",
           "form": "regulator"
         },
         {
-          "name": "Q4.txt",
-          "source_id": "Q4",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\Q4\\extracted.txt",
+          "name": "VP.txt",
+          "source_id": "VP",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\VP\\extracted.txt",
           "mode": "full",
-          "bytes": 67700,
-          "url": "https://www.gov.uk/government/publications/trading-standards-ip-crime-survey-and-successes-2024-to-2025/trading-standards-survey-2024-to-2025",
-          "form": "survey"
-        },
-        {
-          "name": "SI331.txt",
-          "source_id": "SI331",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SI331\\extracted.txt",
-          "mode": "full",
-          "bytes": 63732,
+          "bytes": 64752,
           "url": "https://www.legislation.gov.uk/uksi/2026/331/pdfs/uksi_20260331_en.pdf",
           "form": "statute"
         },
         {
+          "name": "DW.txt",
+          "source_id": "DW",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\DW\\extracted.txt",
+          "mode": "full",
+          "bytes": 53514,
+          "url": "https://www.legislation.gov.uk/wsi/2024/1324/made/data.html",
+          "form": "statute"
+        },
+        {
+          "name": "COST.txt",
+          "source_id": "COST",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\COST\\extracted.txt",
+          "mode": "full",
+          "bytes": 52809,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10439490/",
+          "form": "survey"
+        }
+      ],
+      "bytes": 387578
+    },
+    {
+      "items": [
+        {
           "name": "EXIT19.txt",
           "source_id": "EXIT19",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\EXIT19\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\EXIT19\\extracted.txt",
           "mode": "full",
-          "bytes": 49247,
+          "bytes": 49875,
           "url": "https://www.legislation.gov.uk/uksi/2019/41/part/3",
           "form": "statute"
         },
         {
           "name": "NOTICE.txt",
           "source_id": "NOTICE",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\NOTICE\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\NOTICE\\extracted.txt",
           "mode": "full",
-          "bytes": 46945,
+          "bytes": 47886,
           "url": "https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice",
           "form": "regulator"
         },
         {
-          "name": "Q3.txt",
-          "source_id": "Q3",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\Q3\\extracted.txt",
+          "name": "Y26.txt",
+          "source_id": "Y26",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\Y26\\extracted.txt",
           "mode": "full",
-          "bytes": 45226,
+          "bytes": 46137,
           "url": "https://ash.org.uk/resources/view/use-of-e-cigarettes-among-young-people-in-great-britain",
           "form": "survey"
         },
         {
-          "name": "D-EN.txt",
-          "source_id": "D-EN",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\D-EN\\extracted.txt",
+          "name": "DE.txt",
+          "source_id": "DE",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\DE\\extracted.txt",
           "mode": "full",
-          "bytes": 44353,
+          "bytes": 45082,
           "url": "https://www.legislation.gov.uk/uksi/2024/1216/pdfs/uksi_20241216_en.pdf",
           "form": "statute"
-        }
-      ],
-      "bytes": 387218
-    },
-    {
-      "items": [
+        },
+        {
+          "name": "BUY.txt",
+          "source_id": "BUY",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\BUY\\extracted.txt",
+          "mode": "full",
+          "bytes": 44297,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11813730/",
+          "form": "survey"
+        },
         {
           "name": "NAS.txt",
           "source_id": "NAS",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\NAS\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\NAS\\extracted.txt",
           "mode": "full",
-          "bytes": 39592,
+          "bytes": 40335,
           "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation",
           "form": "regulator"
         },
         {
-          "name": "TAR-FAIL.txt",
-          "source_id": "TAR-FAIL",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\TAR-FAIL\\extracted.txt",
+          "name": "TVAC.txt",
+          "source_id": "TVAC",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\TVAC\\extracted.txt",
           "mode": "full",
-          "bytes": 39387,
-          "url": "https://www.trade-tariff.service.gov.uk/headings/8543",
-          "form": "regulator"
-        },
-        {
-          "name": "ACT-R.txt",
-          "source_id": "ACT-R",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\ACT-R\\extracted.txt",
-          "mode": "full",
-          "bytes": 38202,
+          "bytes": 39444,
           "url": "https://www.legislation.gov.uk/ukpga/2026/18/contents",
           "form": "statute"
         },
         {
-          "name": "WEEE-A.txt",
-          "source_id": "WEEE-A",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\WEEE-A\\extracted.txt",
+          "name": "WA.txt",
+          "source_id": "WA",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\WA\\extracted.txt",
           "mode": "full",
-          "bytes": 38469,
+          "bytes": 39040,
           "url": "https://www.legislation.gov.uk/uksi/2025/910/pdfs/uksi_20250910_en.pdf",
           "form": "statute"
         },
         {
-          "name": "PRICE.txt",
-          "source_id": "PRICE",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\PRICE\\extracted.txt",
+          "name": "FA.txt",
+          "source_id": "FA",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\FA\\extracted.txt",
           "mode": "full",
-          "bytes": 35822,
-          "url": "https://www.gov.uk/government/calls-for-evidence/youth-vaping-call-for-evidence/outcome/youth-vaping-call-for-evidence-analysis",
-          "form": "regulator"
-        },
+          "bytes": 35343,
+          "url": "https://www.legislation.gov.uk/ukpga/2026/11/part/4/enacted",
+          "form": "statute"
+        }
+      ],
+      "bytes": 387439
+    },
+    {
+      "items": [
         {
-          "name": "VPDPREP.txt",
-          "source_id": "VPDPREP",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\VPDPREP\\extracted.txt",
+          "name": "EU.txt",
+          "source_id": "EU",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\EU\\extracted.txt",
           "mode": "full",
-          "bytes": 34887,
-          "url": "https://www.gov.uk/government/publications/preparing-for-vaping-products-duty-and-the-vaping-duty-stamps-scheme/prepare-for-vaping-products-duty-and-the-vaping-duty-stamps-scheme",
-          "form": "guidance"
-        },
-        {
-          "name": "EXIT20.txt",
-          "source_id": "EXIT20",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\EXIT20\\extracted.txt",
-          "mode": "full",
-          "bytes": 34106,
+          "bytes": 34700,
           "url": "https://www.legislation.gov.uk/uksi/2020/1316/pdfs/uksi_20201316_en.pdf",
           "form": "statute"
         },
         {
           "name": "LOCAL.txt",
           "source_id": "LOCAL",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\LOCAL\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\LOCAL\\extracted.txt",
           "mode": "full",
-          "bytes": 31125,
+          "bytes": 31765,
           "url": "https://www.anglesey.gov.wales/en/business/trading-standards/trading-standards-guidance/age-restricted-products/280809",
           "form": "local_gov"
         },
         {
           "name": "TVANOTES.txt",
           "source_id": "TVANOTES",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\TVANOTES\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\TVANOTES\\extracted.txt",
           "mode": "full",
-          "bytes": 29441,
+          "bytes": 29899,
           "url": "https://www.legislation.gov.uk/ukpga/2026/18/notes/division/10/index.htm",
           "form": "statute"
         },
         {
-          "name": "FIN.txt",
-          "source_id": "FIN",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\FIN\\extracted.txt",
+          "name": "SA.txt",
+          "source_id": "SA",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\SA\\extracted.txt",
           "mode": "full",
-          "bytes": 28293,
-          "url": "https://www.legislation.gov.uk/ukpga/2026/11/part/4/2026-10-01?view=plain",
-          "form": "statute"
-        },
-        {
-          "name": "D-SCA.txt",
-          "source_id": "D-SCA",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\D-SCA\\extracted.txt",
-          "mode": "full",
-          "bytes": 27992,
+          "bytes": 28444,
           "url": "https://www.legislation.gov.uk/ssi/2025/28/pdfs/ssi_20250028_en.pdf",
           "form": "statute"
         },
         {
-          "name": "ONS25.txt",
-          "source_id": "ONS25",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\ONS25\\extracted.txt",
+          "name": "FP.txt",
+          "source_id": "FP",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\FP\\extracted.txt",
           "mode": "full",
-          "bytes": 27598,
+          "bytes": 28368,
+          "url": "https://www.gov.uk/guidance/tobacco-vaping-and-nicotine-products-fixed-penalty-notices",
+          "form": "guidance"
+        },
+        {
+          "name": "OPN.txt",
+          "source_id": "OPN",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\OPN\\extracted.txt",
+          "mode": "full",
+          "bytes": 28318,
           "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/adultsmokinghabitsingreatbritain/2025",
-          "form": "statistics"
-        }
-      ],
-      "bytes": 404914
-    },
-    {
-      "items": [
+          "form": "survey"
+        },
         {
           "name": "POP.txt",
           "source_id": "POP",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\POP\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\POP\\extracted.txt",
           "mode": "full",
-          "bytes": 27443,
+          "bytes": 28053,
           "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
           "form": "statistics"
         },
         {
           "name": "ORG.txt",
           "source_id": "ORG",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\ORG\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\ORG\\extracted.txt",
           "mode": "full",
-          "bytes": 26821,
+          "bytes": 27514,
           "url": "https://www.gov.uk/guidance/check-your-goods-meet-the-rules-of-origin",
           "form": "guidance"
         },
         {
-          "name": "N-PARL.txt",
-          "source_id": "N-PARL",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\N-PARL\\extracted.txt",
-          "mode": "full",
-          "bytes": 26942,
-          "url": "https://www.niassembly.gov.uk/globalassets/documents/committees/2022-2027/agriculture-environment-and-rural-affairs/minutes-of-proceedings/2024-2025/committee-for-agriculture-environment-and-rural-affairs---minutes-of-proceedings-7-november-2024.pdf",
-          "form": "statute"
-        },
-        {
           "name": "HERBAL.txt",
           "source_id": "HERBAL",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\HERBAL\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\HERBAL\\extracted.txt",
           "mode": "full",
-          "bytes": 25788,
+          "bytes": 26424,
           "url": "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
           "form": "guidance"
         },
         {
           "name": "LGA.txt",
           "source_id": "LGA",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\LGA\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\LGA\\extracted.txt",
           "mode": "full",
-          "bytes": 22245,
+          "bytes": 22883,
           "url": "https://www2.local.gov.uk/parliament/briefings-and-responses/tobacco-and-vapes-act-faqs",
           "form": "local_gov"
         },
         {
-          "name": "MHRA.txt",
-          "source_id": "MHRA",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\MHRA\\extracted.txt",
+          "name": "MH.txt",
+          "source_id": "MH",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\MH\\extracted.txt",
           "mode": "full",
-          "bytes": 21349,
+          "bytes": 22220,
           "url": "https://www.gov.uk/guidance/e-cigarettes-regulations-for-consumer-products",
           "form": "regulator"
         },
         {
           "name": "SELLVAP.txt",
           "source_id": "SELLVAP",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SELLVAP\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\SELLVAP\\extracted.txt",
           "mode": "full",
-          "bytes": 21666,
+          "bytes": 22206,
           "url": "https://www.gov.uk/guidance/selling-vaping-and-nicotine-products",
           "form": "guidance"
         },
         {
+          "name": "NIQB53.txt",
+          "source_id": "NIQB53",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\NIQB53\\extracted.txt",
+          "mode": "full",
+          "bytes": 21825,
+          "url": "https://www.judiciaryni.uk/files/judiciaryni/decisions/Denmin%20Limited%27s%20Application%20v%20Clerk%20of%20Petty%20Sessions%2C%20District%20of%20Lisburn_0.pdf",
+          "form": "court"
+        },
+        {
           "name": "CBP.txt",
           "source_id": "CBP",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\CBP\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\CBP\\extracted.txt",
           "mode": "full",
-          "bytes": 19484,
+          "bytes": 19599,
           "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10889/",
           "form": "parliament_record"
         },
         {
-          "name": "OPSS.txt",
-          "source_id": "OPSS",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\OPSS\\extracted.txt",
+          "name": "OP.txt",
+          "source_id": "OP",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\OP\\extracted.txt",
           "mode": "full",
-          "bytes": 18369,
+          "bytes": 19276,
           "url": "https://www.gov.uk/product-safety-alerts-reports-recalls",
           "form": "regulator"
-        },
+        }
+      ],
+      "bytes": 391494
+    },
+    {
+      "items": [
         {
-          "name": "CLASS-E.txt",
-          "source_id": "CLASS-E",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\CLASS-E\\extracted.txt",
+          "name": "DS.txt",
+          "source_id": "DS",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\DS\\extracted.txt",
           "mode": "full",
-          "bytes": 18630,
-          "url": "https://www.gov.uk/guidance/classifying-electrical-equipment-for-import-and-export",
-          "form": "guidance"
-        },
-        {
-          "name": "D-SC.txt",
-          "source_id": "D-SC",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\D-SC\\extracted.txt",
-          "mode": "full",
-          "bytes": 17934,
+          "bytes": 18203,
           "url": "https://www.legislation.gov.uk/ssi/2024/269/pdfs/ssi_20240269_en.pdf",
           "form": "statute"
         },
         {
-          "name": "CLASS-L.txt",
-          "source_id": "CLASS-L",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\CLASS-L\\extracted.txt",
+          "name": "TAR.txt",
+          "source_id": "TAR",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\TAR\\extracted.txt",
           "mode": "full",
-          "bytes": 17547,
+          "bytes": 18099,
           "url": "https://www.gov.uk/guidance/classifying-tobacco",
           "form": "guidance"
         },
         {
           "name": "STAMPS.txt",
           "source_id": "STAMPS",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\STAMPS\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\STAMPS\\extracted.txt",
           "mode": "full",
-          "bytes": 17231,
+          "bytes": 17794,
           "url": "https://www.gov.uk/guidance/how-vaping-duty-stamps-work",
           "form": "guidance"
         },
         {
           "name": "BAN.txt",
           "source_id": "BAN",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\BAN\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\BAN\\extracted.txt",
           "mode": "full",
-          "bytes": 16247,
+          "bytes": 16818,
           "url": "https://www.gov.uk/guidance/single-use-vapes-ban",
           "form": "guidance"
         },
         {
           "name": "U18NEWS.txt",
           "source_id": "U18NEWS",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\U18NEWS\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\U18NEWS\\extracted.txt",
           "mode": "full",
-          "bytes": 15266,
+          "bytes": 15626,
           "url": "https://www.gov.uk/government/news/under-18-sales-ban-extended-to-nicotine-products-and-all-vapes",
           "form": "regulator"
         },
         {
           "name": "TVAP8.txt",
           "source_id": "TVAP8",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\TVAP8\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\TVAP8\\extracted.txt",
           "mode": "full",
-          "bytes": 14696,
+          "bytes": 14849,
           "url": "https://www.legislation.gov.uk/ukpga/2026/18/part/8/enacted?view=plain",
           "form": "statute"
         },
         {
           "name": "VPDINTRO.txt",
           "source_id": "VPDINTRO",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\VPDINTRO\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\VPDINTRO\\extracted.txt",
           "mode": "full",
-          "bytes": 13889,
+          "bytes": 14281,
           "url": "https://www.gov.uk/government/publications/introduction-of-vaping-products-duty-from-1-october-2026/introduction-of-vaping-products-duty-from-1-october-2026",
           "form": "guidance"
         },
         {
-          "name": "NI-CASE.txt",
-          "source_id": "NI-CASE",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\NI-CASE\\extracted.txt",
+          "name": "NICT.txt",
+          "source_id": "NICT",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\NICT\\extracted.txt",
           "mode": "full",
-          "bytes": 13102,
+          "bytes": 14178,
           "url": "https://www.judiciaryni.uk/judicial-decisions",
           "form": "court"
         },
         {
           "name": "DHSC2.txt",
           "source_id": "DHSC2",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\DHSC2\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\DHSC2\\extracted.txt",
           "mode": "full",
-          "bytes": 13266,
+          "bytes": 13736,
           "url": "https://healthmedia.blog.gov.uk/2026/10/29/new-vape-and-nicotine-rules-explained/",
           "form": "regulator"
         },
         {
           "name": "RETADV.txt",
           "source_id": "RETADV",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\RETADV\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\RETADV\\extracted.txt",
           "mode": "full",
-          "bytes": 13199,
+          "bytes": 13601,
           "url": "https://www.gov.uk/government/publications/advice-for-retailers-and-producers",
           "form": "guidance"
         },
         {
           "name": "WHOLE.txt",
           "source_id": "WHOLE",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\WHOLE\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\WHOLE\\extracted.txt",
           "mode": "full",
-          "bytes": 12580,
+          "bytes": 13036,
           "url": "https://www.gov.uk/guidance/handling-wholesale-or-retail-vaping-products-in-the-uk",
           "form": "guidance"
         },
         {
-          "name": "SC213.txt",
-          "source_id": "SC213",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SC213\\extracted.txt",
-          "mode": "full",
-          "bytes": 12747,
-          "url": "https://www.legislation.gov.uk/ssi/2026/213/pdfs/ssi_20260213_en.pdf",
-          "form": "statute"
-        }
-      ],
-      "bytes": 406441
-    },
-    {
-      "items": [
-        {
-          "name": "Q6.txt",
-          "source_id": "Q6",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\Q6\\extracted.txt",
-          "mode": "full",
-          "bytes": 12163,
-          "url": "https://www.gov.uk/government/publications/understanding-the-vaping-market/executive-summary-understanding-the-vaping-market",
-          "form": "survey"
-        },
-        {
           "name": "DHSC1.txt",
           "source_id": "DHSC1",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\DHSC1\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\DHSC1\\extracted.txt",
           "mode": "full",
-          "bytes": 11882,
+          "bytes": 12340,
           "url": "https://healthmedia.blog.gov.uk/2026/06/01/ending-the-advertising-and-sponsorship-of-vaping-and-nicotine-products-from-1-june-2027/",
           "form": "regulator"
         },
         {
-          "name": "WEEE-G.txt",
-          "source_id": "WEEE-G",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\WEEE-G\\extracted.txt",
-          "mode": "full",
-          "bytes": 11832,
-          "url": "https://www.gov.uk/guidance/regulations-waste-electrical-and-electronic-equipment",
-          "form": "guidance"
-        },
-        {
           "name": "VEND.txt",
           "source_id": "VEND",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\VEND\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\VEND\\extracted.txt",
           "mode": "full",
-          "bytes": 11800,
+          "bytes": 12238,
           "url": "https://www.gov.uk/guidance/tobacco-and-vaping-product-vending-machine-ban",
           "form": "guidance"
         },
         {
           "name": "MHRAPROF.txt",
           "source_id": "MHRAPROF",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\MHRAPROF\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\MHRAPROF\\extracted.txt",
           "mode": "full",
-          "bytes": 11804,
+          "bytes": 12221,
           "url": "https://www.gov.uk/government/publications/mhra-e-cigarette-and-vape-products-regulator-profile/mhra-e-cigarette-and-vape-products-regulator-profile",
           "form": "regulator"
         },
         {
           "name": "UCL.txt",
           "source_id": "UCL",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\UCL\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\UCL\\extracted.txt",
           "mode": "full",
-          "bytes": 11741,
+          "bytes": 12083,
           "url": "https://www.medrxiv.org/content/10.64898/2026.06.09.26355241v1",
           "form": "survey"
         },
         {
           "name": "GROCER.txt",
           "source_id": "GROCER",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\GROCER\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\GROCER\\extracted.txt",
           "mode": "full",
-          "bytes": 11093,
+          "bytes": 11867,
           "url": "https://www.thegrocer.co.uk/news/vape-ban-fallout-deepens-as-sales-and-volumes-continue-to-fall/718556.article",
           "form": "survey"
         },
         {
           "name": "NITAR.txt",
           "source_id": "NITAR",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\NITAR\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\NITAR\\extracted.txt",
           "mode": "full",
-          "bytes": 11273,
+          "bytes": 11680,
           "url": "https://www.gov.uk/guidance/categorising-goods-for-internal-market-movements-from-great-britain-to-northern-ireland",
+          "form": "guidance"
+        },
+        {
+          "name": "CB.txt",
+          "source_id": "CB",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\CB\\extracted.txt",
+          "mode": "full",
+          "bytes": 11478,
+          "url": "https://www.gov.uk/government/publications/tobacco-products-and-e-cigarette-cross-border-sales-registration/guide-to-making-registrations",
           "form": "guidance"
         },
         {
           "name": "CCFS87.txt",
           "source_id": "CCFS87",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\CCFS87\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\CCFS87\\extracted.txt",
           "mode": "full",
-          "bytes": 10986,
+          "bytes": 11371,
           "url": "https://www.gov.uk/government/publications/compliance-checks-vaping-duty-stamps-penalties-and-sanctions-ccfs87/vaping-duty-stamps-penalties-and-sanctions-ccfs87",
           "form": "guidance"
         },
         {
           "name": "MF.txt",
           "source_id": "MF",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\MF\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\MF\\extracted.txt",
           "mode": "full",
-          "bytes": 10822,
+          "bytes": 10993,
           "url": "https://materialfocus.org.uk/?press-releases=6m-vapes-and-pods-are-thrown-away-every-week-despite-the-vape-ban",
           "form": "survey"
         },
         {
           "name": "VPDNEWS.txt",
           "source_id": "VPDNEWS",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\VPDNEWS\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\VPDNEWS\\extracted.txt",
           "mode": "full",
-          "bytes": 10547,
+          "bytes": 10870,
           "url": "https://www.gov.uk/government/news/new-vaping-products-duty-comes-into-effect",
           "form": "regulator"
         },
         {
           "name": "ENBANC.txt",
           "source_id": "ENBANC",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\ENBANC\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\ENBANC\\extracted.txt",
           "mode": "full",
-          "bytes": 10023,
+          "bytes": 10259,
           "url": "https://www.legislation.gov.uk/uksi/2024/1216/contents",
           "form": "statute"
         },
         {
           "name": "HM.txt",
           "source_id": "HM",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\HM\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\HM\\extracted.txt",
           "mode": "full",
-          "bytes": 9554,
+          "bytes": 9934,
           "url": "https://www.gov.uk/guidance/check-if-youre-impacted-by-vaping-products-duty-and-the-vaping-duty-stamps-scheme",
           "form": "guidance"
         },
         {
-          "name": "SC-CASE.txt",
-          "source_id": "SC-CASE",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SC-CASE\\extracted.txt",
-          "mode": "full",
-          "bytes": 9227,
-          "url": "https://www.scotcourts.gov.uk/judgments/",
-          "form": "court"
-        },
-        {
           "name": "SI331C.txt",
           "source_id": "SI331C",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SI331C\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\SI331C\\extracted.txt",
           "mode": "full",
-          "bytes": 9458,
+          "bytes": 9698,
           "url": "https://www.legislation.gov.uk/uksi/2026/331/contents",
           "form": "statute"
         },
         {
           "name": "NI152.txt",
           "source_id": "NI152",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\NI152\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\NI152\\extracted.txt",
           "mode": "full",
-          "bytes": 9044,
+          "bytes": 9211,
           "url": "https://www.legislation.gov.uk/nisr/2026/152",
           "form": "statute"
         },
         {
-          "name": "SCREG.txt",
-          "source_id": "SCREG",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SCREG\\extracted.txt",
+          "name": "NI.txt",
+          "source_id": "NI",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\NI\\extracted.txt",
           "mode": "full",
-          "bytes": 8891,
+          "bytes": 9026,
+          "url": "https://www.gov.uk/government/publications/chapter-9-general-advice-on-due-diligence-northern-ireland",
+          "form": "guidance"
+        },
+        {
+          "name": "SC.txt",
+          "source_id": "SC",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\SC\\extracted.txt",
+          "mode": "full",
+          "bytes": 9014,
           "url": "https://www.legislation.gov.uk/ssi/2026/210/made/data.html",
           "form": "statute"
         },
         {
           "name": "PRODADV.txt",
           "source_id": "PRODADV",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\PRODADV\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\PRODADV\\extracted.txt",
           "mode": "full",
-          "bytes": 8647,
+          "bytes": 8958,
           "url": "https://www.gov.uk/government/publications/advice-for-producers-of-e-cigarette-and-vape-products/advice-for-producers-of-e-cigarette-and-vape-products",
           "form": "guidance"
         },
         {
           "name": "DD9.txt",
           "source_id": "DD9",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\DD9\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\DD9\\extracted.txt",
           "mode": "full",
-          "bytes": 8548,
+          "bytes": 8836,
           "url": "https://www.gov.uk/government/publications/chapter-9-general-advice-on-due-diligence-great-britain/chapter-9-general-advice-on-due-diligence-electronic-cigarette-devices-and-refill-containers-vaping-products",
           "form": "guidance"
         },
         {
-          "name": "IMPORT.txt",
-          "source_id": "IMPORT",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\IMPORT\\extracted.txt",
+          "name": "IMP.txt",
+          "source_id": "IMP",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\IMP\\extracted.txt",
           "mode": "full",
-          "bytes": 8399,
+          "bytes": 8618,
           "url": "https://www.gov.uk/guidance/importing-and-exporting-vaping-products",
           "form": "guidance"
         },
         {
-          "name": "D-WA.txt",
-          "source_id": "D-WA",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\D-WA\\extracted.txt",
+          "name": "VPDPREP.txt",
+          "source_id": "VPDPREP",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\VPDPREP\\extracted.txt",
           "mode": "full",
-          "bytes": 8370,
-          "url": "https://www.legislation.gov.uk/wsi/2025/708/pdfs/wsi_20250708_mi.pdf",
-          "form": "statute"
-        },
-        {
-          "name": "SI338.txt",
-          "source_id": "SI338",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SI338\\extracted.txt",
-          "mode": "full",
-          "bytes": 7559,
-          "url": "https://www.legislation.gov.uk/uksi/2026/338/pdfs/uksi_20260338_en.pdf",
-          "form": "statute"
+          "bytes": 8020,
+          "url": "https://www.gov.uk/government/publications/preparing-for-vaping-products-duty-and-the-vaping-duty-stamps-scheme/prepare-for-vaping-products-duty-and-the-vaping-duty-stamps-scheme",
+          "form": "guidance"
         },
         {
           "name": "ASHBAN.txt",
           "source_id": "ASHBAN",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\ASHBAN\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\ASHBAN\\extracted.txt",
           "mode": "full",
-          "bytes": 7410,
+          "bytes": 7662,
           "url": "https://ash.org.uk/media-centre/news/press-releases/disposable-vape-use-falls-sharply-during-the-first-year-of-the-ban",
           "form": "survey"
         },
         {
-          "name": "CONS.txt",
-          "source_id": "CONS",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\CONS\\extracted.txt",
+          "name": "ST.txt",
+          "source_id": "ST",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\ST\\extracted.txt",
           "mode": "full",
-          "bytes": 7222,
+          "bytes": 7620,
+          "url": "https://www.legislation.gov.uk/uksi/2026/338/made/data.html",
+          "form": "statute"
+        },
+        {
+          "name": "PACK.txt",
+          "source_id": "PACK",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\PACK\\extracted.txt",
+          "mode": "full",
+          "bytes": 7566,
           "url": "https://www.gov.uk/government/consultations/tobacco-and-vapes-packaging-appearance-and-display",
           "form": "regulator"
         },
         {
-          "name": "AGE.txt",
-          "source_id": "AGE",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\AGE\\extracted.txt",
-          "mode": "full",
-          "bytes": 7434,
-          "url": "https://www.legislation.gov.uk/uksi/2026/1278/pdfs/uksi_20261278_en.pdf",
-          "form": "statute"
-        },
-        {
           "name": "FIFE.txt",
           "source_id": "FIFE",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\FIFE\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\FIFE\\extracted.txt",
           "mode": "full",
-          "bytes": 7317,
+          "bytes": 7541,
           "url": "https://www.fife.gov.uk/business/trading-standards/the-single-use-vapes-ban",
           "form": "local_gov"
-        },
+        }
+      ],
+      "bytes": 409325
+    },
+    {
+      "items": [
         {
           "name": "CAMBS.txt",
           "source_id": "CAMBS",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\CAMBS\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\CAMBS\\extracted.txt",
           "mode": "full",
-          "bytes": 6990,
+          "bytes": 7453,
           "url": "https://www.cambridgeshire.gov.uk/business/trading-standards/trading-standards-for-consumers/vapes",
           "form": "local_gov"
         },
         {
           "name": "ASA.txt",
           "source_id": "ASA",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\ASA\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\ASA\\extracted.txt",
           "mode": "full",
-          "bytes": 7022,
+          "bytes": 7406,
           "url": "https://www.asa.org.uk/news/new-advertising-guidance-on-tobacco-vapes-and-related-products.html",
           "form": "regulator"
         },
         {
           "name": "NIT.txt",
           "source_id": "NIT",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\NIT\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\NIT\\extracted.txt",
           "mode": "full",
-          "bytes": 6996,
+          "bytes": 7306,
           "url": "https://www.gov.uk/hmrc-internal-manuals/customs-cds-volume-3-tariff-step-by-step-guide/cdssg08020",
           "form": "guidance"
         },
         {
-          "name": "D-NI.txt",
-          "source_id": "D-NI",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\D-NI\\extracted.txt",
-          "mode": "full",
-          "bytes": 6531,
-          "url": "https://www.legislation.gov.uk/nisr/2024/212/pdfs/nisr_20240212_en.pdf",
-          "form": "statute"
-        },
-        {
           "name": "SI338C.txt",
           "source_id": "SI338C",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SI338C\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\SI338C\\extracted.txt",
           "mode": "full",
-          "bytes": 6427,
+          "bytes": 6558,
           "url": "https://www.legislation.gov.uk/uksi/2026/338/contents",
           "form": "statute"
         },
         {
           "name": "SC26.txt",
           "source_id": "SC26",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SC26\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\SC26\\extracted.txt",
           "mode": "full",
-          "bytes": 6314,
+          "bytes": 6402,
           "url": "https://www.legislation.gov.uk/ssi/2026/278/pdfs/ssi_20260278_en.pdf",
           "form": "statute"
         },
         {
-          "name": "D-NIA.txt",
-          "source_id": "D-NIA",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\D-NIA\\extracted.txt",
+          "name": "DN.txt",
+          "source_id": "DN",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\DN\\extracted.txt",
           "mode": "full",
-          "bytes": 6255,
-          "url": "https://www.legislation.gov.uk/nisr/2025/126/pdfs/nisr_20250126_en.pdf",
+          "bytes": 6182,
+          "url": "https://www.legislation.gov.uk/nisr/2024/212/made/data.html",
           "form": "statute"
-        },
-        {
-          "name": "PLACE.txt",
-          "source_id": "PLACE",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\PLACE\\extracted.txt",
-          "mode": "full",
-          "bytes": 5943,
-          "url": "https://www.gov.uk/government/consultations/smoke-free-heated-tobacco-free-and-vape-free-places-in-england",
-          "form": "regulator"
         },
         {
           "name": "NI26.txt",
           "source_id": "NI26",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\NI26\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\NI26\\extracted.txt",
           "mode": "full",
-          "bytes": 6060,
+          "bytes": 6157,
           "url": "https://www.legislation.gov.uk/nisr/2026/214/pdfs/nisr_20260214_en.pdf",
           "form": "statute"
         },
         {
           "name": "PORTS.txt",
           "source_id": "PORTS",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\PORTS\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\PORTS\\extracted.txt",
           "mode": "full",
-          "bytes": 5923,
+          "bytes": 6129,
           "url": "https://www.portsmouth.gov.uk/services/environmental-health/trading-standards/vapes-and-single-use-vape-ban",
           "form": "local_gov"
         },
         {
-          "name": "CASE.txt",
-          "source_id": "CASE",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\CASE\\extracted.txt",
-          "mode": "full",
-          "bytes": 5547,
-          "url": "https://caselaw.nationalarchives.gov.uk/",
-          "form": "court"
-        },
-        {
-          "name": "NOTICE-H.txt",
-          "source_id": "NOTICE-H",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\NOTICE-H\\extracted.txt",
-          "mode": "full",
-          "bytes": 5355,
-          "url": "https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice",
-          "form": "regulator"
-        },
-        {
           "name": "SCOTU18.txt",
           "source_id": "SCOTU18",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SCOTU18\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\SCOTU18\\extracted.txt",
           "mode": "full",
-          "bytes": 4959,
+          "bytes": 5109,
           "url": "https://www.gov.scot/news/sale-of-nicotine-products-to-under-18s-banned/",
           "form": "regulator"
         },
         {
-          "name": "S-PARL.txt",
-          "source_id": "S-PARL",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\S-PARL\\extracted.txt",
+          "name": "TT.txt",
+          "source_id": "TT",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\TT\\extracted.txt",
           "mode": "full",
-          "bytes": 4639,
-          "url": "https://www.parliament.scot/bills-and-laws",
-          "form": "statute"
-        },
-        {
-          "name": "TAR.txt",
-          "source_id": "TAR",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\TAR\\extracted.txt",
-          "mode": "full",
-          "bytes": 4480,
+          "bytes": 4739,
           "url": "https://www.gov.uk/trade-tariff",
-          "form": "regulator"
+          "form": "guidance"
         },
         {
           "name": "VPDS195.txt",
           "source_id": "VPDS195",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\VPDS195\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\VPDS195\\extracted.txt",
           "mode": "full",
-          "bytes": 4259,
+          "bytes": 4500,
           "url": "https://www.gov.uk/hmrc-internal-manuals/vaping-products-duty-and-vaping-duty-stamps-guidance/vpds195300",
           "form": "guidance"
         },
         {
           "name": "VPDS154.txt",
           "source_id": "VPDS154",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\VPDS154\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\VPDS154\\extracted.txt",
           "mode": "full",
-          "bytes": 4166,
+          "bytes": 4407,
           "url": "https://www.gov.uk/hmrc-internal-manuals/vaping-products-duty-and-vaping-duty-stamps-guidance/vpds154000",
-          "form": "guidance"
-        },
-        {
-          "name": "W-G.txt",
-          "source_id": "W-G",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\W-G\\extracted.txt",
-          "mode": "full",
-          "bytes": 4188,
-          "url": "https://www.gov.wales/single-use-vapes-ban",
-          "form": "guidance"
-        },
-        {
-          "name": "SC-G.txt",
-          "source_id": "SC-G",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\SC-G\\extracted.txt",
-          "mode": "full",
-          "bytes": 4014,
-          "url": "https://www.gov.scot/publications/environmental-protection-single-use-vapes-scotland-regulations-2024-enforcement-guidance/pages/2/",
           "form": "guidance"
         },
         {
           "name": "STAFFS.txt",
           "source_id": "STAFFS",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\STAFFS\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\STAFFS\\extracted.txt",
           "mode": "full",
-          "bytes": 3096,
+          "bytes": 3219,
           "url": "https://www.staffordshire.gov.uk/newsroom/2026/ban-disposable-vapes-has-impact-fight-against-illegal-products-continues",
           "form": "local_gov"
         },
         {
-          "name": "HL2730.txt",
-          "source_id": "HL2730",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\HL2730\\extracted.txt",
+          "name": "WDDIR.txt",
+          "source_id": "WDDIR",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\WDDIR\\extracted.txt",
           "mode": "full",
-          "bytes": 2069,
-          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-23/hl2730",
-          "form": "parliament_record"
+          "bytes": 2734,
+          "url": "https://www.gov.wales/environmental-protection-act-1990-environmental-protection-single-use-vapes-wales-direction-2025",
+          "form": "local_gov"
         },
         {
           "name": "WQ.txt",
           "source_id": "WQ",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\WQ\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\WQ\\extracted.txt",
           "mode": "full",
-          "bytes": 2034,
+          "bytes": 2099,
           "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-11/9286",
           "form": "parliament_record"
         },
         {
-          "name": "NIREG.txt",
-          "source_id": "NIREG",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\NIREG\\extracted.txt",
-          "mode": "full",
-          "bytes": 1903,
-          "url": "https://www.legislation.gov.uk/nisr/2026/152/pdfs/nisr_20260152_en.pdf",
-          "form": "statute"
-        },
-        {
           "name": "WD.txt",
           "source_id": "WD",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\WD\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\WD\\extracted.txt",
           "mode": "full",
-          "bytes": 1813,
+          "bytes": 1913,
           "url": "https://www.gov.wales/single-use-vapes-ban-direction-local-authorities",
           "form": "local_gov"
         },
         {
-          "name": "BILL.txt",
-          "source_id": "BILL",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\BILL\\extracted.txt",
+          "name": "BILLS.txt",
+          "source_id": "BILLS",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\BILLS\\extracted.txt",
           "mode": "full",
-          "bytes": 1649,
+          "bytes": 1814,
           "url": "https://bills.parliament.uk/bills/3879/stages",
-          "form": "statute"
+          "form": "parliament_record"
+        },
+        {
+          "name": "HL2730.txt",
+          "source_id": "HL2730",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\HL2730\\extracted.txt",
+          "mode": "full",
+          "bytes": 1612,
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-23/hl2730",
+          "form": "parliament_record"
         },
         {
           "name": "FA125.txt",
           "source_id": "FA125",
-          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy\\datas\\raw-data\\UK\\2026-12-17\\FA125\\extracted.txt",
+          "path": "C:\\File\\Competitor_Earnings_Analysis\\policy_agent\\datas\\raw-data\\UK\\FA125\\extracted.txt",
           "mode": "full",
-          "bytes": 1312,
+          "bytes": 1328,
           "url": "https://www.legislation.gov.uk/ukpga/2026/11/section/125/2026-03-18/data.xht?view=snippet&wrap=true",
           "form": "statute"
         }
       ],
-      "bytes": 372990
+      "bytes": 87067
     }
   ]
 }

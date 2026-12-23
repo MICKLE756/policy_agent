@@ -1,0 +1,2538 @@
+{
+  "Facts": [
+    {
+      "fact_id": "POP2_001",
+      "source_id": "POP",
+      "locator": "L361",
+      "pinpoint": "Download this table Table 1: Population and annual change for the UK and its constituent countries, mid-2025",
+      "quote": "Download this table Table 1: Population and annual change for the UK and its constituent countries, mid-2025",
+      "statement": "表1的标题范围是英国及其构成国的2025年年中人口和年度变化；本段仅有下载提示。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_002",
+      "source_id": "POP",
+      "locator": "L367",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was lower in mid-2025 than the previous year, though still contributed most to population growth in the UK. The rate of UK population change resulting from net international migration was 0.3% in mid-2025, compared with 1.0% in the previous year.",
+      "statement": "截至2025年年中的一年，英国国际净迁移低于上一年度。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_003",
+      "source_id": "POP",
+      "locator": "L367",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was lower in mid-2025 than the previous year, though still contributed most to population growth in the UK. The rate of UK population change resulting from net international migration was 0.3% in mid-2025, compared with 1.0% in the previous year.",
+      "statement": "截至2025年年中的一年，国际净迁移仍是英国人口增长的最大贡献项。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_004",
+      "source_id": "POP",
+      "locator": "L367",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was lower in mid-2025 than the previous year, though still contributed most to population growth in the UK. The rate of UK population change resulting from net international migration was 0.3% in mid-2025, compared with 1.0% in the previous year.",
+      "statement": "截至2025年年中的一年，英国国际净迁移带来的人口变动率为0.3%。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "英国国际净迁移人数",
+      "denominator": "英国2024年年中估计人口",
+      "value": 0.3,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按L484以年度分项事件估计数除以上年年中人口再乘100；不是占总增量的比例。"
+    },
+    {
+      "fact_id": "POP2_005",
+      "source_id": "POP",
+      "locator": "L368",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was the largest contributor to change for England (0.4%) for mid-2025, although this was not the case for Wales (0.1%), Scotland (0.2%) or Northern Ireland (0.1%). Rates of population change by component are explained in Section 6: Definitions . In the year to mid-2025, the contribution to population change from internal migration and natural change varied across the countries of the UK:",
+      "statement": "截至2025年年中的一年，英格兰国际净迁移带来的人口变动率为0.4%。",
+      "jurisdiction": "England",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "英格兰国际净迁移人数",
+      "denominator": "英格兰2024年年中估计人口",
+      "value": 0.4,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按L484以年度分项事件估计数除以上年年中人口再乘100；不是占总增量的比例。"
+    },
+    {
+      "fact_id": "POP2_006",
+      "source_id": "POP",
+      "locator": "L368",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was the largest contributor to change for England (0.4%) for mid-2025, although this was not the case for Wales (0.1%), Scotland (0.2%) or Northern Ireland (0.1%). Rates of population change by component are explained in Section 6: Definitions . In the year to mid-2025, the contribution to population change from internal migration and natural change varied across the countries of the UK:",
+      "statement": "截至2025年年中的一年，国际净迁移是英格兰人口变动的最大贡献项。",
+      "jurisdiction": "England",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_007",
+      "source_id": "POP",
+      "locator": "L368",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was the largest contributor to change for England (0.4%) for mid-2025, although this was not the case for Wales (0.1%), Scotland (0.2%) or Northern Ireland (0.1%). Rates of population change by component are explained in Section 6: Definitions . In the year to mid-2025, the contribution to population change from internal migration and natural change varied across the countries of the UK:",
+      "statement": "截至2025年年中的一年，威尔士国际净迁移带来的人口变动率为0.1%。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "威尔士国际净迁移人数",
+      "denominator": "威尔士2024年年中估计人口",
+      "value": 0.1,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按L484以年度分项事件估计数除以上年年中人口再乘100；不是占总增量的比例。"
+    },
+    {
+      "fact_id": "POP2_008",
+      "source_id": "POP",
+      "locator": "L368",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was the largest contributor to change for England (0.4%) for mid-2025, although this was not the case for Wales (0.1%), Scotland (0.2%) or Northern Ireland (0.1%). Rates of population change by component are explained in Section 6: Definitions . In the year to mid-2025, the contribution to population change from internal migration and natural change varied across the countries of the UK:",
+      "statement": "截至2025年年中的一年，国际净迁移不是威尔士人口变动的最大贡献项。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_009",
+      "source_id": "POP",
+      "locator": "L368",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was the largest contributor to change for England (0.4%) for mid-2025, although this was not the case for Wales (0.1%), Scotland (0.2%) or Northern Ireland (0.1%). Rates of population change by component are explained in Section 6: Definitions . In the year to mid-2025, the contribution to population change from internal migration and natural change varied across the countries of the UK:",
+      "statement": "截至2025年年中的一年，苏格兰国际净迁移带来的人口变动率为0.2%。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "苏格兰国际净迁移人数",
+      "denominator": "苏格兰2024年年中估计人口",
+      "value": 0.2,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按L484以年度分项事件估计数除以上年年中人口再乘100；不是占总增量的比例。"
+    },
+    {
+      "fact_id": "POP2_010",
+      "source_id": "POP",
+      "locator": "L368",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was the largest contributor to change for England (0.4%) for mid-2025, although this was not the case for Wales (0.1%), Scotland (0.2%) or Northern Ireland (0.1%). Rates of population change by component are explained in Section 6: Definitions . In the year to mid-2025, the contribution to population change from internal migration and natural change varied across the countries of the UK:",
+      "statement": "截至2025年年中的一年，国际净迁移不是苏格兰人口变动的最大贡献项。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_011",
+      "source_id": "POP",
+      "locator": "L368",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was the largest contributor to change for England (0.4%) for mid-2025, although this was not the case for Wales (0.1%), Scotland (0.2%) or Northern Ireland (0.1%). Rates of population change by component are explained in Section 6: Definitions . In the year to mid-2025, the contribution to population change from internal migration and natural change varied across the countries of the UK:",
+      "statement": "截至2025年年中的一年，北爱尔兰国际净迁移带来的人口变动率为0.1%。",
+      "jurisdiction": "Northern Ireland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "北爱尔兰国际净迁移人数",
+      "denominator": "北爱尔兰2024年年中估计人口",
+      "value": 0.1,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按L484以年度分项事件估计数除以上年年中人口再乘100；不是占总增量的比例。"
+    },
+    {
+      "fact_id": "POP2_012",
+      "source_id": "POP",
+      "locator": "L368",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was the largest contributor to change for England (0.4%) for mid-2025, although this was not the case for Wales (0.1%), Scotland (0.2%) or Northern Ireland (0.1%). Rates of population change by component are explained in Section 6: Definitions . In the year to mid-2025, the contribution to population change from internal migration and natural change varied across the countries of the UK:",
+      "statement": "截至2025年年中的一年，国际净迁移不是北爱尔兰人口变动的最大贡献项。",
+      "jurisdiction": "Northern Ireland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_013",
+      "source_id": "POP",
+      "locator": "L367",
+      "pinpoint": "Contributors to population change",
+      "quote": "Net international migration was lower in mid-2025 than the previous year, though still contributed most to population growth in the UK. The rate of UK population change resulting from net international migration was 0.3% in mid-2025, compared with 1.0% in the previous year.",
+      "statement": "截至2024年年中的一年，英国国际净迁移带来的人口变动率为1.0%。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2024年年中的一年",
+      "population": "英国国际净迁移人数",
+      "denominator": "前一年度基数的具体时点原文未载",
+      "value": 1.0,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。公报列出的上一年比较值。"
+    },
+    {
+      "fact_id": "POP2_014",
+      "source_id": "POP",
+      "locator": "L370",
+      "pinpoint": "Contributors to population change",
+      "quote": "for Wales and Scotland, natural change was negative; the population of Wales and Scotland is older on average than the population of England or Northern Ireland, leading to a slightly higher rate of deaths and lower rate of births; the average number of children that are born to women in Wales and Scotland is also lower than the rest of the UK, which contributes to fewer births",
+      "statement": "截至2025年年中的一年，威尔士人口自然变动为负。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_015",
+      "source_id": "POP",
+      "locator": "L370",
+      "pinpoint": "Contributors to population change",
+      "quote": "for Wales and Scotland, natural change was negative; the population of Wales and Scotland is older on average than the population of England or Northern Ireland, leading to a slightly higher rate of deaths and lower rate of births; the average number of children that are born to women in Wales and Scotland is also lower than the rest of the UK, which contributes to fewer births",
+      "statement": "截至2025年年中的一年，威尔士人口平均年龄高于英格兰或北爱尔兰。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_016",
+      "source_id": "POP",
+      "locator": "L370",
+      "pinpoint": "Contributors to population change",
+      "quote": "for Wales and Scotland, natural change was negative; the population of Wales and Scotland is older on average than the population of England or Northern Ireland, leading to a slightly higher rate of deaths and lower rate of births; the average number of children that are born to women in Wales and Scotland is also lower than the rest of the UK, which contributes to fewer births",
+      "statement": "截至2025年年中的一年，威尔士人口年龄较高，公报将其与略高的死亡率联系起来。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_017",
+      "source_id": "POP",
+      "locator": "L370",
+      "pinpoint": "Contributors to population change",
+      "quote": "for Wales and Scotland, natural change was negative; the population of Wales and Scotland is older on average than the population of England or Northern Ireland, leading to a slightly higher rate of deaths and lower rate of births; the average number of children that are born to women in Wales and Scotland is also lower than the rest of the UK, which contributes to fewer births",
+      "statement": "截至2025年年中的一年，威尔士人口年龄较高，公报将其与较低的出生率联系起来。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_018",
+      "source_id": "POP",
+      "locator": "L370",
+      "pinpoint": "Contributors to population change",
+      "quote": "for Wales and Scotland, natural change was negative; the population of Wales and Scotland is older on average than the population of England or Northern Ireland, leading to a slightly higher rate of deaths and lower rate of births; the average number of children that are born to women in Wales and Scotland is also lower than the rest of the UK, which contributes to fewer births",
+      "statement": "截至2025年年中的一年，威尔士女性平均生育子女数低于英国其余地区，公报认为这使出生人数减少。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_019",
+      "source_id": "POP",
+      "locator": "L370",
+      "pinpoint": "Contributors to population change",
+      "quote": "for Wales and Scotland, natural change was negative; the population of Wales and Scotland is older on average than the population of England or Northern Ireland, leading to a slightly higher rate of deaths and lower rate of births; the average number of children that are born to women in Wales and Scotland is also lower than the rest of the UK, which contributes to fewer births",
+      "statement": "截至2025年年中的一年，苏格兰人口自然变动为负。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_020",
+      "source_id": "POP",
+      "locator": "L370",
+      "pinpoint": "Contributors to population change",
+      "quote": "for Wales and Scotland, natural change was negative; the population of Wales and Scotland is older on average than the population of England or Northern Ireland, leading to a slightly higher rate of deaths and lower rate of births; the average number of children that are born to women in Wales and Scotland is also lower than the rest of the UK, which contributes to fewer births",
+      "statement": "截至2025年年中的一年，苏格兰人口平均年龄高于英格兰或北爱尔兰。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_021",
+      "source_id": "POP",
+      "locator": "L370",
+      "pinpoint": "Contributors to population change",
+      "quote": "for Wales and Scotland, natural change was negative; the population of Wales and Scotland is older on average than the population of England or Northern Ireland, leading to a slightly higher rate of deaths and lower rate of births; the average number of children that are born to women in Wales and Scotland is also lower than the rest of the UK, which contributes to fewer births",
+      "statement": "截至2025年年中的一年，苏格兰人口年龄较高，公报将其与略高的死亡率联系起来。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_022",
+      "source_id": "POP",
+      "locator": "L370",
+      "pinpoint": "Contributors to population change",
+      "quote": "for Wales and Scotland, natural change was negative; the population of Wales and Scotland is older on average than the population of England or Northern Ireland, leading to a slightly higher rate of deaths and lower rate of births; the average number of children that are born to women in Wales and Scotland is also lower than the rest of the UK, which contributes to fewer births",
+      "statement": "截至2025年年中的一年，苏格兰人口年龄较高，公报将其与较低的出生率联系起来。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_023",
+      "source_id": "POP",
+      "locator": "L370",
+      "pinpoint": "Contributors to population change",
+      "quote": "for Wales and Scotland, natural change was negative; the population of Wales and Scotland is older on average than the population of England or Northern Ireland, leading to a slightly higher rate of deaths and lower rate of births; the average number of children that are born to women in Wales and Scotland is also lower than the rest of the UK, which contributes to fewer births",
+      "statement": "截至2025年年中的一年，苏格兰女性平均生育子女数低于英国其余地区，公报认为这使出生人数减少。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_024",
+      "source_id": "POP",
+      "locator": "L372",
+      "pinpoint": "Contributors to population change",
+      "quote": "for Scotland, total net migration (international and internal net migration) offset the negative natural change, resulting in a very small overall increase in population",
+      "statement": "截至2025年年中的一年，苏格兰国际与境内净迁移合计抵消了人口自然减少，使总人口微增。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_025",
+      "source_id": "POP",
+      "locator": "L374",
+      "pinpoint": "Contributors to population change",
+      "quote": "for England and Northern Ireland, internal migration was negative; there was a small net outflow of people migrating to the rest of the UK",
+      "statement": "截至2025年年中的一年，英格兰向英国其他地区小幅净迁出。",
+      "jurisdiction": "England",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_026",
+      "source_id": "POP",
+      "locator": "L374",
+      "pinpoint": "Contributors to population change",
+      "quote": "for England and Northern Ireland, internal migration was negative; there was a small net outflow of people migrating to the rest of the UK",
+      "statement": "截至2025年年中的一年，北爱尔兰向英国其他地区小幅净迁出。",
+      "jurisdiction": "Northern Ireland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_027",
+      "source_id": "POP",
+      "locator": "L376-L377",
+      "pinpoint": "Figure 4: The contribution from each component of population change varies by country",
+      "quote": "Figure 4: The contribution from each component of population change varies by country\n Population change, England, Wales, Scotland and Northern Ireland, mid-2002 to mid-2025",
+      "statement": "图4比较英国四个构成国2002年年中至2025年年中的人口变动构成。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_028",
+      "source_id": "POP",
+      "locator": "L396",
+      "pinpoint": "Figure 4: The contribution from each component of population change varies by country",
+      "quote": "Rates are expressed as negatives where their impact is to reduce the population size.",
+      "statement": "图4将使人口减少的分项变动率列为负数。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_029",
+      "source_id": "POP",
+      "locator": "L398",
+      "pinpoint": "Figure 4: The contribution from each component of population change varies by country",
+      "quote": "\"Other changes\", which includes changes in armed forces personnel and dependants, and unattributable population change are small and not displayed.",
+      "statement": "图4未显示幅度较小的“Other changes”，包括军人及家属人数变动和无法归因的人口变动。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_030",
+      "source_id": "POP",
+      "locator": "L401",
+      "pinpoint": "Age composition",
+      "quote": "The median (average) age increased in all UK countries in the year to mid-2025. The median age in mid-2025 was:",
+      "statement": "截至2025年年中的一年，英国各构成国的年龄中位数均上升。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_031",
+      "source_id": "POP",
+      "locator": "L401",
+      "pinpoint": "Age composition",
+      "quote": "The median (average) age increased in all UK countries in the year to mid-2025. The median age in mid-2025 was:",
+      "statement": "以下年龄列表的指标为2025年年中年龄中位数。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_032",
+      "source_id": "POP",
+      "locator": "L403",
+      "pinpoint": "Age composition",
+      "quote": "40.9 years in the UK",
+      "statement": "2025年年中，英国年龄中位数为40.9岁。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025年年中",
+      "population": "英国常住人口",
+      "denominator": "不适用：年龄分布中位数",
+      "value": 40.9,
+      "unit": "岁",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。表头L401；中位数定义见L473-L474。"
+    },
+    {
+      "fact_id": "POP2_033",
+      "source_id": "POP",
+      "locator": "L409",
+      "pinpoint": "Age composition",
+      "quote": "40.6 years in England and Northern Ireland",
+      "statement": "2025年年中，英格兰年龄中位数为40.6岁。",
+      "jurisdiction": "England",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025年年中",
+      "population": "英格兰常住人口",
+      "denominator": "不适用：年龄分布中位数",
+      "value": 40.6,
+      "unit": "岁",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。表头L401；中位数定义见L473-L474。"
+    },
+    {
+      "fact_id": "POP2_034",
+      "source_id": "POP",
+      "locator": "L405",
+      "pinpoint": "Age composition",
+      "quote": "43.2 years in Wales",
+      "statement": "2025年年中，威尔士年龄中位数为43.2岁。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025年年中",
+      "population": "威尔士常住人口",
+      "denominator": "不适用：年龄分布中位数",
+      "value": 43.2,
+      "unit": "岁",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。表头L401；中位数定义见L473-L474。"
+    },
+    {
+      "fact_id": "POP2_035",
+      "source_id": "POP",
+      "locator": "L407",
+      "pinpoint": "Age composition",
+      "quote": "43.1 years in Scotland",
+      "statement": "2025年年中，苏格兰年龄中位数为43.1岁。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025年年中",
+      "population": "苏格兰常住人口",
+      "denominator": "不适用：年龄分布中位数",
+      "value": 43.1,
+      "unit": "岁",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。表头L401；中位数定义见L473-L474。"
+    },
+    {
+      "fact_id": "POP2_036",
+      "source_id": "POP",
+      "locator": "L409",
+      "pinpoint": "Age composition",
+      "quote": "40.6 years in England and Northern Ireland",
+      "statement": "2025年年中，北爱尔兰年龄中位数为40.6岁。",
+      "jurisdiction": "Northern Ireland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025年年中",
+      "population": "北爱尔兰常住人口",
+      "denominator": "不适用：年龄分布中位数",
+      "value": 40.6,
+      "unit": "岁",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。表头L401；中位数定义见L473-L474。"
+    },
+    {
+      "fact_id": "POP2_037",
+      "source_id": "POP",
+      "locator": "L411",
+      "pinpoint": "Age composition",
+      "quote": "The age structure of the population is determined by the patterns of births, deaths and migration in previous years. The sizes of population cohorts at different ages vary.",
+      "statement": "公报将人口年龄结构归因于历年出生、死亡和迁移模式。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_038",
+      "source_id": "POP",
+      "locator": "L412",
+      "pinpoint": "Figure 5: Age structure of the UK population, mid-2011 to mid-2025",
+      "quote": "Figure 5: Age structure of the UK population, mid-2011 to mid-2025",
+      "statement": "图5涵盖2011年年中至2025年年中的英国人口年龄结构。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_039",
+      "source_id": "POP",
+      "locator": "L429",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "The number of people aged 65 years and over increased in all countries, in the year to mid-2025. This continues the long-term trend of an ageing population. The number increased by:",
+      "statement": "截至2025年年中的一年，英国各构成国65岁及以上人口均增加，下列百分比为该组人数增幅。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_040",
+      "source_id": "POP",
+      "locator": "L433",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "2.0% in England",
+      "statement": "截至2025年年中的一年，英格兰65岁及以上人口增加2.0%。",
+      "jurisdiction": "England",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "英格兰65岁及以上常住人口",
+      "denominator": "英格兰上年同期同年龄组人口",
+      "value": 2.0,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。指标及期间见L429，为组内人数增幅。"
+    },
+    {
+      "fact_id": "POP2_041",
+      "source_id": "POP",
+      "locator": "L437",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "The population aged 16 to 64 years also increased in England but decreased slightly for the other countries, in the same period. The number of people aged 15 years and under decreased in all countries, for England by 0.9%, Wales by 1.6% and Scotland and Northern Ireland both by 1.5%.",
+      "statement": "截至2025年年中的一年，英格兰16至64岁人口增加。",
+      "jurisdiction": "England",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_042",
+      "source_id": "POP",
+      "locator": "L437",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "The population aged 16 to 64 years also increased in England but decreased slightly for the other countries, in the same period. The number of people aged 15 years and under decreased in all countries, for England by 0.9%, Wales by 1.6% and Scotland and Northern Ireland both by 1.5%.",
+      "statement": "截至2025年年中的一年，英格兰15岁及以下人口减少0.9%。",
+      "jurisdiction": "England",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "英格兰15岁及以下常住人口",
+      "denominator": "英格兰上年同期同年龄组人口",
+      "value": -0.9,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。期间承接L429；原文decreased by表示下降，变动率记负数。"
+    },
+    {
+      "fact_id": "POP2_043",
+      "source_id": "POP",
+      "locator": "L435",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "1.5% in Wales",
+      "statement": "截至2025年年中的一年，威尔士65岁及以上人口增加1.5%。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "威尔士65岁及以上常住人口",
+      "denominator": "威尔士上年同期同年龄组人口",
+      "value": 1.5,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。指标及期间见L429，为组内人数增幅。"
+    },
+    {
+      "fact_id": "POP2_044",
+      "source_id": "POP",
+      "locator": "L437",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "The population aged 16 to 64 years also increased in England but decreased slightly for the other countries, in the same period. The number of people aged 15 years and under decreased in all countries, for England by 0.9%, Wales by 1.6% and Scotland and Northern Ireland both by 1.5%.",
+      "statement": "截至2025年年中的一年，威尔士16至64岁人口略有减少。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_045",
+      "source_id": "POP",
+      "locator": "L437",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "The population aged 16 to 64 years also increased in England but decreased slightly for the other countries, in the same period. The number of people aged 15 years and under decreased in all countries, for England by 0.9%, Wales by 1.6% and Scotland and Northern Ireland both by 1.5%.",
+      "statement": "截至2025年年中的一年，威尔士15岁及以下人口减少1.6%。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "威尔士15岁及以下常住人口",
+      "denominator": "威尔士上年同期同年龄组人口",
+      "value": -1.6,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。期间承接L429；原文decreased by表示下降，变动率记负数。"
+    },
+    {
+      "fact_id": "POP2_046",
+      "source_id": "POP",
+      "locator": "L431",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "2.1% in both Scotland and Northern Ireland",
+      "statement": "截至2025年年中的一年，苏格兰65岁及以上人口增加2.1%。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "苏格兰65岁及以上常住人口",
+      "denominator": "苏格兰上年同期同年龄组人口",
+      "value": 2.1,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。指标及期间见L429，为组内人数增幅。"
+    },
+    {
+      "fact_id": "POP2_047",
+      "source_id": "POP",
+      "locator": "L437",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "The population aged 16 to 64 years also increased in England but decreased slightly for the other countries, in the same period. The number of people aged 15 years and under decreased in all countries, for England by 0.9%, Wales by 1.6% and Scotland and Northern Ireland both by 1.5%.",
+      "statement": "截至2025年年中的一年，苏格兰16至64岁人口略有减少。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_048",
+      "source_id": "POP",
+      "locator": "L437",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "The population aged 16 to 64 years also increased in England but decreased slightly for the other countries, in the same period. The number of people aged 15 years and under decreased in all countries, for England by 0.9%, Wales by 1.6% and Scotland and Northern Ireland both by 1.5%.",
+      "statement": "截至2025年年中的一年，苏格兰15岁及以下人口减少1.5%。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "苏格兰15岁及以下常住人口",
+      "denominator": "苏格兰上年同期同年龄组人口",
+      "value": -1.5,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。期间承接L429；原文decreased by表示下降，变动率记负数。"
+    },
+    {
+      "fact_id": "POP2_049",
+      "source_id": "POP",
+      "locator": "L431",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "2.1% in both Scotland and Northern Ireland",
+      "statement": "截至2025年年中的一年，北爱尔兰65岁及以上人口增加2.1%。",
+      "jurisdiction": "Northern Ireland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "北爱尔兰65岁及以上常住人口",
+      "denominator": "北爱尔兰上年同期同年龄组人口",
+      "value": 2.1,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。指标及期间见L429，为组内人数增幅。"
+    },
+    {
+      "fact_id": "POP2_050",
+      "source_id": "POP",
+      "locator": "L437",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "The population aged 16 to 64 years also increased in England but decreased slightly for the other countries, in the same period. The number of people aged 15 years and under decreased in all countries, for England by 0.9%, Wales by 1.6% and Scotland and Northern Ireland both by 1.5%.",
+      "statement": "截至2025年年中的一年，北爱尔兰16至64岁人口略有减少。",
+      "jurisdiction": "Northern Ireland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_051",
+      "source_id": "POP",
+      "locator": "L437",
+      "pinpoint": "Age composition / Figure 5",
+      "quote": "The population aged 16 to 64 years also increased in England but decreased slightly for the other countries, in the same period. The number of people aged 15 years and under decreased in all countries, for England by 0.9%, Wales by 1.6% and Scotland and Northern Ireland both by 1.5%.",
+      "statement": "截至2025年年中的一年，北爱尔兰15岁及以下人口减少1.5%。",
+      "jurisdiction": "Northern Ireland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "北爱尔兰15岁及以下常住人口",
+      "denominator": "北爱尔兰上年同期同年龄组人口",
+      "value": -1.5,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。期间承接L429；原文decreased by表示下降，变动率记负数。"
+    },
+    {
+      "fact_id": "POP2_052",
+      "source_id": "POP",
+      "locator": "L439",
+      "pinpoint": "Old-age-dependency ratio",
+      "quote": "Dependency ratios are used to inform government financial planning. The old-age-dependency ratio (OADR) is the number of people of pensionable age for every 1,000 people of working age.",
+      "statement": "抚养比用于为政府财政规划提供依据。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_053",
+      "source_id": "POP",
+      "locator": "L439",
+      "pinpoint": "Old-age-dependency ratio",
+      "quote": "Dependency ratios are used to inform government financial planning. The old-age-dependency ratio (OADR) is the number of people of pensionable age for every 1,000 people of working age.",
+      "statement": "老年抚养比（OADR）是每1000名劳动年龄人口对应的达到领取养老金年龄的人数。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "old-age-dependency ratio (OADR)"
+    },
+    {
+      "fact_id": "POP2_054",
+      "source_id": "POP",
+      "locator": "L440",
+      "pinpoint": "Old-age-dependency ratio",
+      "quote": "In the year to mid-2025, the OADR was 285 for the UK overall. For England, the OADR was 280, for Wales 336, for Scotland 305, and for Northern Ireland 275.",
+      "statement": "截至2025年年中的一年，英国每1000名劳动年龄人口对应285名达到领取养老金年龄的人。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "英国达到领取养老金年龄的人口",
+      "denominator": "英国每1000名劳动年龄人口",
+      "value": 285,
+      "unit": "人/千名劳动年龄人口",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按L439的OADR定义，具体年龄界限未载。"
+    },
+    {
+      "fact_id": "POP2_055",
+      "source_id": "POP",
+      "locator": "L440",
+      "pinpoint": "Old-age-dependency ratio",
+      "quote": "In the year to mid-2025, the OADR was 285 for the UK overall. For England, the OADR was 280, for Wales 336, for Scotland 305, and for Northern Ireland 275.",
+      "statement": "截至2025年年中的一年，英格兰每1000名劳动年龄人口对应280名达到领取养老金年龄的人。",
+      "jurisdiction": "England",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "英格兰达到领取养老金年龄的人口",
+      "denominator": "英格兰每1000名劳动年龄人口",
+      "value": 280,
+      "unit": "人/千名劳动年龄人口",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按L439的OADR定义，具体年龄界限未载。"
+    },
+    {
+      "fact_id": "POP2_056",
+      "source_id": "POP",
+      "locator": "L440",
+      "pinpoint": "Old-age-dependency ratio",
+      "quote": "In the year to mid-2025, the OADR was 285 for the UK overall. For England, the OADR was 280, for Wales 336, for Scotland 305, and for Northern Ireland 275.",
+      "statement": "截至2025年年中的一年，威尔士每1000名劳动年龄人口对应336名达到领取养老金年龄的人。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "威尔士达到领取养老金年龄的人口",
+      "denominator": "威尔士每1000名劳动年龄人口",
+      "value": 336,
+      "unit": "人/千名劳动年龄人口",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按L439的OADR定义，具体年龄界限未载。"
+    },
+    {
+      "fact_id": "POP2_057",
+      "source_id": "POP",
+      "locator": "L440",
+      "pinpoint": "Old-age-dependency ratio",
+      "quote": "In the year to mid-2025, the OADR was 285 for the UK overall. For England, the OADR was 280, for Wales 336, for Scotland 305, and for Northern Ireland 275.",
+      "statement": "截至2025年年中的一年，苏格兰每1000名劳动年龄人口对应305名达到领取养老金年龄的人。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "苏格兰达到领取养老金年龄的人口",
+      "denominator": "苏格兰每1000名劳动年龄人口",
+      "value": 305,
+      "unit": "人/千名劳动年龄人口",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按L439的OADR定义，具体年龄界限未载。"
+    },
+    {
+      "fact_id": "POP2_058",
+      "source_id": "POP",
+      "locator": "L440",
+      "pinpoint": "Old-age-dependency ratio",
+      "quote": "In the year to mid-2025, the OADR was 285 for the UK overall. For England, the OADR was 280, for Wales 336, for Scotland 305, and for Northern Ireland 275.",
+      "statement": "截至2025年年中的一年，北爱尔兰每1000名劳动年龄人口对应275名达到领取养老金年龄的人。",
+      "jurisdiction": "Northern Ireland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "北爱尔兰达到领取养老金年龄的人口",
+      "denominator": "北爱尔兰每1000名劳动年龄人口",
+      "value": 275,
+      "unit": "人/千名劳动年龄人口",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按L439的OADR定义，具体年龄界限未载。"
+    },
+    {
+      "fact_id": "POP2_059",
+      "source_id": "POP",
+      "locator": "L442",
+      "pinpoint": "Estimates of the very old",
+      "quote": "The publication Estimates of the very old, including centenarians, UK: 2002 to 2025 will be released on 23 October 2026. The release contains annual mid-year population estimates of people aged 90 years and over by sex and single year of age to 105 years and over, and comparisons between UK countries.",
+      "statement": "公报预计于2026年10月23日发布英国2002至2025年高龄人口（含百岁老人）估计。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-10-23",
+      "event_type": "计划发布",
+      "legal_status": "非法律事件；公报所列计划，未核实实现情况"
+    },
+    {
+      "fact_id": "POP2_060",
+      "source_id": "POP",
+      "locator": "L442",
+      "pinpoint": "Estimates of the very old",
+      "quote": "The publication Estimates of the very old, including centenarians, UK: 2002 to 2025 will be released on 23 October 2026. The release contains annual mid-year population estimates of people aged 90 years and over by sex and single year of age to 105 years and over, and comparisons between UK countries.",
+      "statement": "拟发布的高龄人口估计按性别和单岁年龄列示90岁至105岁及以上人口，并比较各构成国。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_061",
+      "source_id": "POP",
+      "locator": "L444",
+      "pinpoint": "Population by sex",
+      "quote": "In the UK, there were an estimated 35.4 million females and 34.0 million males in the year to mid-2025, with the number of males increasing at a slightly faster rate than females (0.4% and 0.3%, respectively) from mid-2024.",
+      "statement": "截至2025年年中的一年，英国女性人口估计为35.4百万人。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "英国女性常住人口",
+      "denominator": "不适用：人数或人数差额",
+      "value": 35.4,
+      "unit": "百万人",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。"
+    },
+    {
+      "fact_id": "POP2_062",
+      "source_id": "POP",
+      "locator": "L444",
+      "pinpoint": "Population by sex",
+      "quote": "In the UK, there were an estimated 35.4 million females and 34.0 million males in the year to mid-2025, with the number of males increasing at a slightly faster rate than females (0.4% and 0.3%, respectively) from mid-2024.",
+      "statement": "截至2025年年中的一年，英国女性人口较2024年年中增加0.3%。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "英国女性常住人口",
+      "denominator": "2024年年中英国女性人口",
+      "value": 0.3,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按原文respectively依次对应男性、女性。"
+    },
+    {
+      "fact_id": "POP2_063",
+      "source_id": "POP",
+      "locator": "L444",
+      "pinpoint": "Population by sex",
+      "quote": "In the UK, there were an estimated 35.4 million females and 34.0 million males in the year to mid-2025, with the number of males increasing at a slightly faster rate than females (0.4% and 0.3%, respectively) from mid-2024.",
+      "statement": "截至2025年年中的一年，英国男性人口估计为34.0百万人。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "英国男性常住人口",
+      "denominator": "不适用：人数或人数差额",
+      "value": 34.0,
+      "unit": "百万人",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。"
+    },
+    {
+      "fact_id": "POP2_064",
+      "source_id": "POP",
+      "locator": "L444",
+      "pinpoint": "Population by sex",
+      "quote": "In the UK, there were an estimated 35.4 million females and 34.0 million males in the year to mid-2025, with the number of males increasing at a slightly faster rate than females (0.4% and 0.3%, respectively) from mid-2024.",
+      "statement": "截至2025年年中的一年，英国男性人口较2024年年中增加0.4%。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2025年年中的一年",
+      "population": "英国男性常住人口",
+      "denominator": "2024年年中英国男性人口",
+      "value": 0.4,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。按原文respectively依次对应男性、女性。"
+    },
+    {
+      "fact_id": "POP2_065",
+      "source_id": "POP",
+      "locator": "L451",
+      "pinpoint": "5. Revisions to population data / Revisions to population estimates for mid-2022, mid-2023 and mid-2024, UK",
+      "quote": "Mid-2022, mid-2023 and mid-2024 population estimates for the UK were revised in October 2026 to include improved international migration estimates for England and Wales, and for Scotland (revised for mid-2023 and mid-2024).",
+      "statement": "英国采用改进的国际迁移估计，修订了2022、2023和2024年年中人口估计。其中苏格兰仅修订2023和2024年。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-10",
+      "event_type": "统计修订",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_066",
+      "source_id": "POP",
+      "locator": "L454",
+      "pinpoint": "5. Revisions to population data / Revisions to population estimates for mid-2022, mid-2023 and mid-2024, England and Wales",
+      "quote": "Mid-2022, mid-2023 and mid-2024 population estimates for England and Wales were revised in July 2026 to include improved international migration estimates.",
+      "statement": "英格兰和威尔士采用改进的国际迁移估计，修订了2022、2023和2024年年中人口估计。",
+      "jurisdiction": "England and Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-07",
+      "event_type": "统计修订",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_067",
+      "source_id": "POP",
+      "locator": "L457",
+      "pinpoint": "5. Revisions to population data / Revisions to population estimates for mid-2023 and mid-2024, Scotland",
+      "quote": "Mid-2023 and mid-2024 population estimates for Scotland were revised in July 2026 to include improved international migration estimates. Information on the impact of the revisions is available in the Background notes of the Mid-2025 population estimates, Scotland .",
+      "statement": "苏格兰采用改进的国际迁移估计，修订了2023和2024年年中人口估计。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-07",
+      "event_type": "统计修订",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_068",
+      "source_id": "POP",
+      "locator": "L452",
+      "pinpoint": "5. Revisions to population data / Revisions to population estimates for mid-2022, mid-2023 and mid-2024, UK",
+      "quote": "For mid-2024, the UK population was revised to 69,256,300, a decrease of 25,200 (negative 0.04%).",
+      "statement": "2024年年中，英国人口修订为69,256,300人。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2024年年中",
+      "population": "英国常住人口",
+      "denominator": "不适用：人数或人数差额",
+      "value": 69256300,
+      "unit": "人",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。2026年10月修订（L451）。"
+    },
+    {
+      "fact_id": "POP2_069",
+      "source_id": "POP",
+      "locator": "L452",
+      "pinpoint": "5. Revisions to population data / Revisions to population estimates for mid-2022, mid-2023 and mid-2024, UK",
+      "quote": "For mid-2024, the UK population was revised to 69,256,300, a decrease of 25,200 (negative 0.04%).",
+      "statement": "2024年年中，英国人口估计下调25,200人。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2024年年中",
+      "population": "英国常住人口估计修订差额",
+      "denominator": "不适用：人数或人数差额",
+      "value": -25200,
+      "unit": "人",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。decrease记负值。"
+    },
+    {
+      "fact_id": "POP2_070",
+      "source_id": "POP",
+      "locator": "L452",
+      "pinpoint": "5. Revisions to population data / Revisions to population estimates for mid-2022, mid-2023 and mid-2024, UK",
+      "quote": "For mid-2024, the UK population was revised to 69,256,300, a decrease of 25,200 (negative 0.04%).",
+      "statement": "2024年年中，英国人口估计下调0.04%。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2024年年中",
+      "population": "英国常住人口估计修订幅度",
+      "denominator": "修订前英国同期估计人口（该行未列基数）",
+      "value": -0.04,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。negative记负值。"
+    },
+    {
+      "fact_id": "POP2_071",
+      "source_id": "POP",
+      "locator": "L459",
+      "pinpoint": "5. Revisions to population data / Revision from provisional UK estimate",
+      "quote": "In November 2025, we published a provisional mid-2025 estimate of the UK population of 69.5 million (69,487,000). We now estimate the population of the UK to be 69,484,000, around 3,000 (less than 0.01%) smaller than the provisional estimate. A provisional UK estimate for mid-2026 will be released in November 2026.",
+      "statement": "英国2025年年中人口临时估计于2025年11月发布。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2025-11",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_072",
+      "source_id": "POP",
+      "locator": "L459",
+      "pinpoint": "5. Revisions to population data / Revision from provisional UK estimate",
+      "quote": "In November 2025, we published a provisional mid-2025 estimate of the UK population of 69.5 million (69,487,000). We now estimate the population of the UK to be 69,484,000, around 3,000 (less than 0.01%) smaller than the provisional estimate. A provisional UK estimate for mid-2026 will be released in November 2026.",
+      "statement": "2025年年中，英国人口临时估计为69,487,000人（约69.5百万人）。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025年年中",
+      "population": "英国常住人口",
+      "denominator": "不适用：人数或人数差额",
+      "value": 69487000,
+      "unit": "人",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。2025年11月临时值，取括号内人数；临时版具体方法未核。"
+    },
+    {
+      "fact_id": "POP2_073",
+      "source_id": "POP",
+      "locator": "L459",
+      "pinpoint": "5. Revisions to population data / Revision from provisional UK estimate",
+      "quote": "In November 2025, we published a provisional mid-2025 estimate of the UK population of 69.5 million (69,487,000). We now estimate the population of the UK to be 69,484,000, around 3,000 (less than 0.01%) smaller than the provisional estimate. A provisional UK estimate for mid-2026 will be released in November 2026.",
+      "statement": "2025年年中，英国本期公报估计人口为69,484,000人。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025年年中",
+      "population": "英国常住人口",
+      "denominator": "不适用：人数或人数差额",
+      "value": 69484000,
+      "unit": "人",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。本期值，区别于临时估计。"
+    },
+    {
+      "fact_id": "POP2_074",
+      "source_id": "POP",
+      "locator": "L459",
+      "pinpoint": "5. Revisions to population data / Revision from provisional UK estimate",
+      "quote": "In November 2025, we published a provisional mid-2025 estimate of the UK population of 69.5 million (69,487,000). We now estimate the population of the UK to be 69,484,000, around 3,000 (less than 0.01%) smaller than the provisional estimate. A provisional UK estimate for mid-2026 will be released in November 2026.",
+      "statement": "2025年年中，英国本期人口估计较临时值少约3,000人。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025年年中",
+      "population": "英国常住人口估计差额",
+      "denominator": "不适用：人数或人数差额",
+      "value": -3000,
+      "unit": "人",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。around表示近似，smaller记负值。",
+      "qualifier": "约"
+    },
+    {
+      "fact_id": "POP2_075",
+      "source_id": "POP",
+      "locator": "L459",
+      "pinpoint": "5. Revisions to population data / Revision from provisional UK estimate",
+      "quote": "In November 2025, we published a provisional mid-2025 estimate of the UK population of 69.5 million (69,487,000). We now estimate the population of the UK to be 69,484,000, around 3,000 (less than 0.01%) smaller than the provisional estimate. A provisional UK estimate for mid-2026 will be released in November 2026.",
+      "statement": "2025年年中，英国本期人口估计较临时值的降幅小于0.01%。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025年年中",
+      "population": "英国常住人口估计降幅",
+      "denominator": "2025年11月公布的临时估计69,487,000人",
+      "value": 0.01,
+      "unit": "%",
+      "method": "ONS年中常住人口估计，队列要素法（cohort component method，L475-L476、L486-L487）。以降幅绝对值表示；value为严格上界，不是实际降幅。",
+      "operator": "<"
+    },
+    {
+      "fact_id": "POP2_076",
+      "source_id": "POP",
+      "locator": "L459",
+      "pinpoint": "5. Revisions to population data / Revision from provisional UK estimate",
+      "quote": "In November 2025, we published a provisional mid-2025 estimate of the UK population of 69.5 million (69,487,000). We now estimate the population of the UK to be 69,484,000, around 3,000 (less than 0.01%) smaller than the provisional estimate. A provisional UK estimate for mid-2026 will be released in November 2026.",
+      "statement": "公报预计2026年11月发布英国2026年年中人口临时估计。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-11",
+      "event_type": "计划发布",
+      "legal_status": "非法律事件；公报所列计划，未核实实现情况"
+    },
+    {
+      "fact_id": "POP2_077",
+      "source_id": "POP",
+      "locator": "L466",
+      "pinpoint": "6. Definitions / Components of change",
+      "quote": "Components of change are the factors that contribute to population change. This includes births and deaths (commonly referred to as natural change) and net migration. Migration includes movements of people between countries of the UK and the rest of the world (international migration) and between the UK countries (internal migration).",
+      "statement": "人口变动要素包括出生和死亡（自然变动）及净迁移。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Components of change"
+    },
+    {
+      "fact_id": "POP2_078",
+      "source_id": "POP",
+      "locator": "L466",
+      "pinpoint": "6. Definitions / Components of change",
+      "quote": "Components of change are the factors that contribute to population change. This includes births and deaths (commonly referred to as natural change) and net migration. Migration includes movements of people between countries of the UK and the rest of the world (international migration) and between the UK countries (internal migration).",
+      "statement": "国际迁移指英国各构成国与世界其他地区之间的人口迁移。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "international migration"
+    },
+    {
+      "fact_id": "POP2_079",
+      "source_id": "POP",
+      "locator": "L468",
+      "pinpoint": "6. Definitions / Internal migration",
+      "quote": "Describes moves made between countries of the UK. Unlike international migration, there is no internationally agreed definition.",
+      "statement": "境内迁移指英国各构成国之间的迁移，没有国际统一定义。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Internal migration"
+    },
+    {
+      "fact_id": "POP2_080",
+      "source_id": "POP",
+      "locator": "L470",
+      "pinpoint": "6. Definitions / International migration",
+      "quote": "We use the United Nations (UN) recommended definition of a long-term international migrant: \"a person who moves to a country other than that of his or her usual residence for a period of at least a year (12 months), so that the country of destination effectively becomes his or her new country of usual residence.\"",
+      "statement": "按联合国（UN）建议，长期国际移民是迁至原常住国以外国家至少一年（12个月）、使目的国成为新常住国的人。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "long-term international migrant"
+    },
+    {
+      "fact_id": "POP2_081",
+      "source_id": "POP",
+      "locator": "L472",
+      "pinpoint": "6. Definitions / International migration",
+      "quote": "EU+ migration refers to the migration of people who hold EU nationality. Non-EU+ is the sum of the rest of the world, including the rest of Europe, not included in the EU+ category. British nationals are excluded from these numbers. More information is available in our Long-term international migration, provisional: year ending December 2025 bulletin .",
+      "statement": "EU+迁移指持有欧盟国籍者的迁移；此组统计排除英国国民。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "EU+ migration"
+    },
+    {
+      "fact_id": "POP2_082",
+      "source_id": "POP",
+      "locator": "L472",
+      "pinpoint": "6. Definitions / International migration",
+      "quote": "EU+ migration refers to the migration of people who hold EU nationality. Non-EU+ is the sum of the rest of the world, including the rest of Europe, not included in the EU+ category. British nationals are excluded from these numbers. More information is available in our Long-term international migration, provisional: year ending December 2025 bulletin .",
+      "statement": "非EU+涵盖未纳入EU+的世界其余地区，包括欧洲其他地区；排除英国国民。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Non-EU+"
+    },
+    {
+      "fact_id": "POP2_083",
+      "source_id": "POP",
+      "locator": "L474",
+      "pinpoint": "6. Definitions / Median age",
+      "quote": "The age of the person in the middle of the group, such that one half of the group is younger than that person, and the other half is older.",
+      "statement": "年龄中位数是群体中间位置者的年龄，一半人更年轻，另一半更年长。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Median age"
+    },
+    {
+      "fact_id": "POP2_084",
+      "source_id": "POP",
+      "locator": "L476",
+      "pinpoint": "6. Definitions / Mid-year population estimates",
+      "quote": "Population estimates produced using the cohort component method. This is a standard demographic method that estimates the size of the population using the components of population change to update a population base. These are accredited official statistics .",
+      "statement": "年中人口估计采用队列要素法，以人口变动各要素更新基期人口。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Mid-year population estimates"
+    },
+    {
+      "fact_id": "POP2_085",
+      "source_id": "POP",
+      "locator": "L478",
+      "pinpoint": "6. Definitions / Natural change",
+      "quote": "The difference between births and deaths. If natural change is greater than zero, then there have been more births than deaths. If natural change is negative, then there have been more deaths than births.",
+      "statement": "自然变动为出生数减死亡数；负数表示死亡多于出生。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Natural change"
+    },
+    {
+      "fact_id": "POP2_086",
+      "source_id": "POP",
+      "locator": "L480",
+      "pinpoint": "6. Definitions / Net migration",
+      "quote": "The difference between the number of people coming to live in an area (immigration) and the number of people leaving to live elsewhere (emigration). When more people are coming to the area than leaving, net migration is above zero and so adds to the population. Net migration takes account of both international and internal migration.",
+      "statement": "净迁移为迁入居住人数减迁出居住人数，包括国际和境内迁移。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Net migration"
+    },
+    {
+      "fact_id": "POP2_087",
+      "source_id": "POP",
+      "locator": "L482",
+      "pinpoint": "6. Definitions / Net international migration",
+      "quote": "The difference between the number of people arriving in the UK from the rest of the world and leaving the UK for the rest of the world.",
+      "statement": "国际净迁移为从世界其他地区迁入英国的人数减从英国迁往世界其他地区的人数。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Net international migration"
+    },
+    {
+      "fact_id": "POP2_088",
+      "source_id": "POP",
+      "locator": "L484",
+      "pinpoint": "6. Definitions / Rate of population change by component",
+      "quote": "We use these rates to compare how the different components of population change have contributed to changes in the size of the population in different areas. Rates for mid-2025 are calculated by dividing the estimated number of events for each component in the year to mid-2025 by the mid-2024 population estimate. We then multiply this figure by 100 to present the rate per 100 population.",
+      "statement": "2025年年中分项人口变动率为截至该时点一年内该分项估计事件数除以2024年年中估计人口再乘100。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Rate of population change by component"
+    },
+    {
+      "fact_id": "POP2_089",
+      "source_id": "POP",
+      "locator": "L487",
+      "pinpoint": "6. Definitions / Usually resident population",
+      "quote": "These data estimate the \"usually resident population\". This is the standard United Nations definition outlined in the Principles and Recommendations for Population and Housing Censuses (PDF, 3.76MB) . It includes only people who reside in a country for 12 months or more, making them usually resident in that country. Visitors and short-term migrants are excluded.",
+      "statement": "本公报按联合国常住人口定义，仅计在一国居住至少12个月者，排除访客和短期移民。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Usually resident population"
+    },
+    {
+      "fact_id": "POP2_090",
+      "source_id": "POP",
+      "locator": "L485",
+      "pinpoint": "6. Definitions / Rate of population change by component",
+      "quote": "The annual percentage change in the size of the population is the sum of all rates of change for each component. Figures may not sum exactly because of rounding.",
+      "statement": "人口规模年度百分比变化等于各分项变动率之和；四舍五入可能使列示值之和存在偏差。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_091",
+      "source_id": "POP",
+      "locator": "L493-L495",
+      "pinpoint": "7. Data on population estimates",
+      "quote": "Estimates of the population for the UK, England, Wales, Scotland and Northern Ireland \n Dataset | Released 1 October 2026\n National and subnational mid-year population estimates for the UK and its constituent countries, by age and sex.",
+      "statement": "英国及构成国按年龄和性别划分的全国及地方年中人口估计数据集于2026-10-01发布。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-10-01",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_092",
+      "source_id": "POP",
+      "locator": "L501-L503",
+      "pinpoint": "8. Data from other statistics producers",
+      "quote": "Mid-year population estimates for Scotland: mid-2025 \n Report | Released 14 July 2026\n The latest annual mid-year population estimates for Scotland and its constituent NHS Board and council areas, produced by the National Records of Scotland.",
+      "statement": "苏格兰国家档案局（National Records of Scotland）的2025年年中人口估计报告于2026-07-14发布。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-07-14",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_093",
+      "source_id": "POP",
+      "locator": "L504-L506",
+      "pinpoint": "8. Data from other statistics producers",
+      "quote": "Mid-year population estimates for Northern Ireland: mid-2025 \n Report | Released 24 September 2026\n The latest annual mid-year population estimates for Northern Ireland, produced by the Northern Ireland Statistics and Research Agency.",
+      "statement": "北爱尔兰统计与研究局（Northern Ireland Statistics and Research Agency）的2025年年中人口估计报告于2026-09-24发布。",
+      "jurisdiction": "Northern Ireland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-09-24",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_094",
+      "source_id": "POP",
+      "locator": "L507-L509",
+      "pinpoint": "8. Data from other statistics producers",
+      "quote": "Mid-year population estimates for Wales: mid-2025 \n Report | Released 29 July 2026\n Commentary on the latest population estimates for Wales, produced by the Welsh Government.",
+      "statement": "威尔士政府（Welsh Government）的2025年年中人口估计评论于2026-07-29发布。",
+      "jurisdiction": "Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-07-29",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_095",
+      "source_id": "POP",
+      "locator": "L515-L517",
+      "pinpoint": "9. Quality, methods and data sources",
+      "quote": "Population estimates for England and Wales quality and methods guide (QMG): mid-year 2025 \n Methodology | Released 29 July 2026\n What the population estimates statistics cover, how we produce them, and their quality and comparability. Includes definitions and latest, past and upcoming changes.",
+      "statement": "英格兰和威尔士2025年年中人口估计质量与方法指南（QMG）于2026-07-29发布。",
+      "jurisdiction": "England and Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-07-29",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_096",
+      "source_id": "POP",
+      "locator": "L518-L520",
+      "pinpoint": "9. Quality, methods and data sources",
+      "quote": "Mid-year population estimates Scotland: methodology guide (PDF, 268KB) \n Methodology | Released 14 July 2026\n Covers the concepts and methodologies underpinning the population estimates for Scotland in more detail.",
+      "statement": "苏格兰年中人口估计方法指南于2026-07-14发布。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-07-14",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_097",
+      "source_id": "POP",
+      "locator": "L521-L523",
+      "pinpoint": "9. Quality, methods and data sources",
+      "quote": "Mid-year population estimates for Northern Ireland: methodology paper \n Methodology | Released 24 September 2026\n Covers the concepts and methodologies underpinning the population estimates for Northern Ireland in more detail.",
+      "statement": "北爱尔兰年中人口估计方法文件于2026-09-24发布。",
+      "jurisdiction": "Northern Ireland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-09-24",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_098",
+      "source_id": "POP",
+      "locator": "L532-L534",
+      "pinpoint": "10. Related links",
+      "quote": "Population estimates for England and Wales: mid-2025 \n Bulletin | Released 29 July 2026\n National and subnational mid-year population estimates for England and Wales by administrative area, age and sex, produced by the Office for National Statistics.",
+      "statement": "英国国家统计局（ONS）的英格兰和威尔士2025年年中人口估计公报于2026-07-29发布。",
+      "jurisdiction": "England and Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-07-29",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_099",
+      "source_id": "POP",
+      "locator": "L535-L537",
+      "pinpoint": "10. Related links",
+      "quote": "Long-term international migration, provisional: year ending December 2025 \n Bulletin | Released 21 May 2026\n UK long-term international migration to year ending December 2025. Includes breakdowns by age, sex, nationality and reason. Official statistics in development.",
+      "statement": "英国截至2025年12月一年的长期国际迁移临时统计公报于2026-05-21发布。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-05-21",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_100",
+      "source_id": "POP",
+      "locator": "L538-L540",
+      "pinpoint": "10. Related links",
+      "quote": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2023 and mid-2024, revised mid-2022 \n Bulletin | Released 7 November 2025\n National population estimates broken down into small geographical areas (Super Output Areas, health geographies, electoral wards, Parliamentary constituencies and National Parks).",
+      "statement": "英格兰和威尔士小区域2023和2024年年中人口估计及2022年年中修订值公报于2025-11-07发布。",
+      "jurisdiction": "England and Wales",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2025-11-07",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_101",
+      "source_id": "POP",
+      "locator": "L541-L543",
+      "pinpoint": "10. Related links",
+      "quote": "Small area population estimates, Scotland: mid-2011 to mid-2024 \n Report | Released 1 September 2026\n Population estimates for data zones and other geographies across Scotland.",
+      "statement": "苏格兰2011至2024年年中小区域人口估计报告于2026-09-01发布。",
+      "jurisdiction": "Scotland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-09-01",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_102",
+      "source_id": "POP",
+      "locator": "L544-L546",
+      "pinpoint": "10. Related links",
+      "quote": "Population estimates for small geographical areas within Northern Ireland: mid-2024 \n Datasets | Released 11 December 2025\n Population estimates for small geographical areas within Northern Ireland.",
+      "statement": "北爱尔兰2024年年中小区域人口估计数据集于2025-12-11发布。",
+      "jurisdiction": "Northern Ireland",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2025-12-11",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_103",
+      "source_id": "POP",
+      "locator": "L526",
+      "pinpoint": "Accredited official statistics",
+      "quote": "These accredited official statistics were independently reviewed by the Office for Statistics Regulation in November 2020. They comply with the standards of trustworthiness, quality and value in the Code of Practice for Statistics and should be labelled \"accredited official statistics\".",
+      "statement": "统计监管办公室（Office for Statistics Regulation）于2020年11月独立审查了该官方统计。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2020-11",
+      "event_type": "独立审查",
+      "legal_status": "非法律事件；公报记载已完成"
+    },
+    {
+      "fact_id": "POP2_104",
+      "source_id": "POP",
+      "locator": "L526",
+      "pinpoint": "Accredited official statistics",
+      "quote": "These accredited official statistics were independently reviewed by the Office for Statistics Regulation in November 2020. They comply with the standards of trustworthiness, quality and value in the Code of Practice for Statistics and should be labelled \"accredited official statistics\".",
+      "statement": "公报称该统计符合《统计实务守则》（Code of Practice for Statistics）的可信度、质量和价值标准，应标为经认证的官方统计（accredited official statistics）。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_105",
+      "source_id": "POP",
+      "locator": "L547-L549",
+      "pinpoint": "10. Related links",
+      "quote": "Nomis website \n Datasets | Updated regularly\n The mid-year population estimates will also be available on the Nomis website where you can use the \"Query data\" option to create customised extracts for your chosen year, area, sex and age combination.",
+      "statement": "公报称年中人口估计也将可通过Nomis按年份、地区、性别和年龄组合查询。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ONS公报正文或图注，未另核底表；仅描述人口或统计口径。"
+    },
+    {
+      "fact_id": "POP2_106",
+      "source_id": "POP",
+      "locator": "L555",
+      "pinpoint": "11. Cite this page",
+      "quote": "Office for National Statistics (ONS), released 1 October 2026, ONS website, statistical bulletin, Population estimates for the UK, England, Wales, Scotland and Northern Ireland: mid-2025",
+      "statement": "英国国家统计局（Office for National Statistics，ONS）于2026年10月1日发布英国及四个构成国2025年年中人口估计公报。",
+      "jurisdiction": "UK",
+      "product": "不适用：一般人口基线，非雾化产品使用者统计",
+      "family": "人口统计",
+      "topics": [
+        "market",
+        "population"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-10-01",
+      "event_type": "发布",
+      "legal_status": "非法律事件；公报记载已完成"
+    }
+  ],
+  "origin_id": "ONS:annualmidyearpopulationestimates:mid2025",
+  "version_status": "verified",
+  "version_basis": "L553-L555载明ONS、公报全名和2026-10-01发布日期，L493-L495列同日数据集；L450-L459明确历史修订与2025年年中临时值的区别。截至2026-12-22，可核实的是该期已发布的历史估计及其口径，不认定为此后未再修订，也不把预告视为已发布。",
+  "dataset_id": "ONS:Estimates-of-the-population-for-the-UK-England-Wales-Scotland-and-Northern-Ireland:2026-10-01",
+  "gap": "已读L361-L611，抽取人口构成、变动、修订、定义、图注及发布信息。未提供L1-L360、表1数据行、图4和图5交互数据或下载附件；第7至10节链接仅按本页说明记录，未核外部数据集、方法指南和后续发布。排除嵌入代码、导航、联系方式与页脚。未见雾化产品使用率、使用者人数或18岁及以上人口数；不得把一般人口或16至64岁组当作成年雾化产品市场分母。"
+}

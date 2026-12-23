@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "country-report"))
 from core import config
 from core.flow import pipeline
 from core.flow.report_model import ask
-from core.local import sources, acquire, addresses, fetch
+from core.local import acquire, addresses, fetch
 from core.remote import respond, skill
 from core.remote.api import Api, ApiError
 from test_staged_production import FixtureAPI
@@ -27,7 +27,9 @@ def hosted(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "WS_ROOT", tmp_path / "ws")
     monkeypatch.setattr(config, "OUT_ROOT", tmp_path / "out")
     monkeypatch.setattr(config, "PROFILES", tmp_path / "profiles")
-    monkeypatch.setattr(sources, "RAW_ROOT", tmp_path / "raw")
+    monkeypatch.setattr(config, "RAW_ROOT", tmp_path / "raw")
+    from core.flow import evidence
+    monkeypatch.setattr(evidence, "EXTRACT_WORKERS", 1)
     monkeypatch.setattr(skill, "ZIP_PATH", tmp_path / "report.zip")
     for k in ("OPENAI_API_KEY", "OPENAI_MODEL", "OPENAI_BASE_URL"):
         monkeypatch.delenv(k, raising=False)
@@ -43,7 +45,6 @@ def hosted(tmp_path, monkeypatch):
 def test_remote_pipeline(hosted, monkeypatch):
     import requests
     from io import BytesIO
-    monkeypatch.setattr(acquire, "RAW_ROOT", sources.RAW_ROOT)
     monkeypatch.setattr(addresses, "PROFILES", config.PROFILES)
     monkeypatch.setattr(fetch, "_pause", lambda: None)
     inventory = config.WS_ROOT.parent / "inventory.json"
@@ -51,7 +52,9 @@ def test_remote_pipeline(hosted, monkeypatch):
         response = requests.Response()
         response.status_code = 200
         name = url.split("/")[-1]
-        response.raw = BytesIO(f"<p>2024</p><p>Sample {name}</p>".encode())
+        n = 10 if name == "alpha" else 20
+        response.raw = BytesIO(
+            (f"<p>2024</p><p>Sample {name} {n}</p>" + "<p>Extractable fixture body.</p>" * 24).encode())
         return response
     monkeypatch.setattr(requests, "get", download)
     for names in (["old", "beta", "removed"], ["alpha", "beta"]):
@@ -60,7 +63,7 @@ def test_remote_pipeline(hosted, monkeypatch):
                  role="survey", title=k) for k in names]}), encoding="utf8")
         addresses.project_addresses("ZX", inventory, DAY)
         acquire.download_sources("ZX", DAY)
-    assert (sources.RAW_ROOT / "ZX" / DAY / "alpha/extracted.txt").exists()
+    assert (config.RAW_ROOT / "ZX" / "alpha/extracted.txt").exists()
     inputs, outputs, tasks = {}, {}, {}
     simulated = FixtureAPI()
     created = []
@@ -119,7 +122,7 @@ def test_remote_pipeline(hosted, monkeypatch):
     assert json.loads(respond.research_text(hosted, "policy-world", "fixture host instructions"))["ok"]
     out, = pipeline.run_pipeline(hosted, "ZX", DAY)
     assert out.exists() and created == ["/skills"]
-    state = config.workspace_for("ZX") / "09_report" / DAY / "production.json"
+    state = config.workspace_for("ZX") / "09_report" / "production.json"
     production = json.loads(state.read_text(encoding="utf8"))
     assert production["facts"] == production["cited_sources"] == 2
     assert production["figures"] == 1
@@ -127,6 +130,7 @@ def test_remote_pipeline(hosted, monkeypatch):
     assert execution["backend"] == "container" and execution["skill_version"] == "7"
     assert tasks["study/market"] != tasks["review/market"]
     assert tasks["chapter/duty"] != tasks["review/chapter/duty"]
+    assert tasks["chapter/duty"] != tasks["chapter/timeline"]
     assert len([k for k in tasks if k.startswith("chapter/")]) == 13
     before = out.read_bytes()
     tasks.clear()
@@ -173,7 +177,7 @@ def test_missing_container_file_is_not_a_success(hosted, monkeypatch):
     from core.remote import container_runner
     runner = hosted.container_runner
     runner.version = ("skill_demo", "7")
-    runner.containers["planning"] = "cntr_demo"
+    runner.containers["profile"] = "cntr_demo"
     monkeypatch.setattr(container_runner, "upload_texts", lambda *a: ["/mnt/data/input.json"])
     monkeypatch.setattr(container_runner, "start_response", lambda *a, **kw: {
         "status": "completed", "output": [{"type": "message", "content": []}]})

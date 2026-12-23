@@ -5,6 +5,7 @@ Only trusted host-supplied assets may be registered. Scope checks are not produc
 import argparse,collections,datetime as dt,hashlib,json,math,sqlite3,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[3]
+REGISTRY=ROOT/'expert-group'/'group_registry.json'
 SCHEMA='library/1.0-candidate'
 ASOF='2026-12-02'
 INDUSTRY='e-cigarette'
@@ -97,7 +98,12 @@ def normalize_status(s):
     return {'unknown':'unknown','未知':'unknown','explicit_no':'explicit_no','not_applicable':'not_applicable','conflict':'conflict','supported':'observed_archive','来源支持':'observed_archive','confirmed':'observed_archive','规则归纳':'derived_candidate','derived':'derived_candidate','conditional':'conditional','条件性':'conditional','partial':'conditional','历史迁移_局部':'conditional'}[s]
 
 def seed(c,root=ROOT):
-    root=Path(root); mi=root/'13_MI04_产品服务与供给演进/1_Skill'; reg=read(root/'group_registry.json'); logs=[]
+    root=Path(root); mi=root/'13_MI04_产品服务与供给演进/1_Skill'; registry=root/'expert-group'/'group_registry.json'
+    if not registry.is_file():
+        registry=REGISTRY
+    if not (mi/'input/review_db.json').is_file() or not registry.is_file():
+        raise FileNotFoundError('历史 Library 种子不在本仓库：缺 MI04 输入或 expert-group/group_registry.json')
+    reg=read(registry); logs=[]
     def asset(aid,p,region,kind,owner,as_of,family=None):
         a=register(c,aid,p,INDUSTRY,region,kind,owner,as_of,family,root=root);logs.append(a);return a
     a=asset('HIST-STRUCT',mi/'input/review_db.json','GLOBAL_REVIEW','structure_review','A1/MI04',ASOF)

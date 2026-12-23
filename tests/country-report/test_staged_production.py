@@ -22,6 +22,9 @@ class FixtureAPI:
         self.calls = []
         self.reject = False
 
+    def close(self):
+        return None
+
     def request(self, method, url, payload, timeout):
         assert method == "POST" and url == "/responses" and "previous_response_id" not in payload
         task = payload["input"].splitlines()[0]
@@ -34,10 +37,11 @@ class FixtureAPI:
     def reply(self, task, data):
         if task.startswith("extract/"):
             sid = data["source"]["source_id"]
+            n = 10 if sid == "alpha" else 20
             row = dict(kind="stat", method="普查", statement="样本规模", product="雾化产品",
                        family="market", jurisdiction="ZX", chapters=CHAPTERS, topics=["market"],
-                       value=10 if sid == "alpha" else 20, unit="家", denominator="全部", population="门店",
-                       period="2024", locator="L2", quote=f"Sample {sid}", date=None)
+                       value=n, unit="家", denominator="全部", population="门店",
+                       period="2024", locator="L2", quote=f"Sample {sid} {n}", date=None)
             if "legacy" in data:
                 row["fact_id"] = data["legacy"][0]["fact_id"]
             return dict(Facts=[row], origin_id=sid, version_status="verified", version_basis="文首日期")
@@ -92,11 +96,13 @@ def isolated(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "WS_ROOT", tmp_path / "ws")
     monkeypatch.setattr(config, "OUT_ROOT", tmp_path / "out")
     monkeypatch.setattr(config, "PROFILES", tmp_path / "profiles")
-    monkeypatch.setattr(sources, "RAW_ROOT", tmp_path / "raw")
+    monkeypatch.setattr(config, "RAW_ROOT", tmp_path / "raw")
+    monkeypatch.setattr(evidence, "EXTRACT_WORKERS", 1)
     for sid in ("alpha", "beta"):
-        root = tmp_path / "raw" / "ZX" / DAY / sid
+        root = tmp_path / "raw" / "ZX" / sid
         root.mkdir(parents=True)
-        (root / "extracted.txt").write_text(f"2024\nSample {sid}\n", encoding="utf8")
+        n = 10 if sid == "alpha" else 20
+        (root / "extracted.txt").write_text(f"2024\nSample {sid} {n}\n", encoding="utf8")
         save(root / "manifest.json", {"url": "https://example.invalid/" + sid, "form": "survey"})
     return FixtureAPI(), config.workspace_for("ZX")
 
@@ -126,7 +132,8 @@ def test_legacy(isolated):
     sources.save_plan(plan)
     dest = ws / "05_facts"
     dest.mkdir()
-    rows = [dict(fact_id="F"+sid, source_id=sid, locator="L2", quote="Sample "+sid,
+    rows = [dict(fact_id="F"+sid, source_id=sid, locator="L2",
+                 quote="Sample %s %s" % (sid, 10 if sid == "alpha" else 20),
                  date=None, family="market", kind="旧类型") for sid in ("alpha", "beta")]
     save(dest / "facts.01.json", rows)
     folder = evidence.prepare_evidence(api, "ZX", DAY, False)
@@ -150,7 +157,7 @@ def test_long_inputs(isolated):
 
 def test_corrupt_quote(isolated):
     api, ws = isolated
-    (sources.RAW_ROOT / "ZX" / DAY / "alpha/extracted.txt").write_text("2024\nwrong", encoding="utf8")
+    (config.RAW_ROOT / "ZX" / "alpha/extracted.txt").write_text("2024\nwrong", encoding="utf8")
     with pytest.raises(ValueError, match="原句与快照"):
         pipeline.run_pipeline(api, "ZX", DAY)
     assert not config.report_dir("ZX").exists()
@@ -162,10 +169,17 @@ def test_real_entry_with_offline_upstream(isolated, monkeypatch):
     api, ws = isolated
     calls = []
     monkeypatch.setattr(run, "prepare", lambda args: ("ZX", DAY))
-    monkeypatch.setattr(run, "Api", lambda: api)
+    from contextlib import contextmanager
+
+    @contextmanager
+    def fake_open():
+        yield api
+
+    monkeypatch.setattr(run, "open_api", fake_open)
     monkeypatch.setattr(run, "ensure_k0", lambda *args: calls.append("k0"))
     monkeypatch.setattr(run, "project_addresses", lambda *args: calls.append("addresses"))
     monkeypatch.setattr(run, "download_sources", lambda *args: calls.append("download"))
+    monkeypatch.setattr(run, "reuse_historical_snapshot", lambda *args: None)
 
     def stage(country, key, as_of, model):
         calls.append(key)
@@ -178,7 +192,7 @@ def test_real_entry_with_offline_upstream(isolated, monkeypatch):
     assert run.main(["run.py", "ZX"]) == 0
     assert calls == ["k0", "a1", "landscape", "addresses", "download", "policy-world",
                      "product-implications", "engine"]
-    assert read(ws / "09_report" / DAY / "production.json")["status"] == "passed"
+    assert read(ws / "09_report" / "production.json")["status"] == "passed"
 
 
 @pytest.mark.parametrize("fault", ["same_origin", "omitted", "bad_review", "blank"])
@@ -202,7 +216,7 @@ def test_fail_closed(isolated, fault, monkeypatch):
     monkeypatch.setattr(api, "reply", reply)
     with pytest.raises(ValueError):
         pipeline.run_pipeline(api, "ZX", DAY)
-    assert read(ws / "09_report" / DAY / "production.json")["status"] == "failed"
+    assert read(ws / "09_report" / "production.json")["status"] == "failed"
     assert not config.report_dir("ZX").exists()
 
 
@@ -261,9 +275,29 @@ def test_large_topic_every_fact_accounted(isolated, monkeypatch):
             obj["Facts"] = [dict(obj["Facts"][0], statement=f"样本说明 {i}") for i in range(60)]
         return obj
 
-    monkeypatch.setattr(api, "reply", reply)
+    raw = Path(config.RAW_ROOT) / "ZX"
+    for sid in ("alpha", "beta"):
+        n = 10 if sid == "alpha" else 20
+        lines = ["2024", f"Sample {sid} {n}"] + [f"Sample {sid} {n} {i}" for i in range(1, 60)]
+        (raw / sid / "extracted.txt").write_text("\n".join(lines) + "\n", encoding="utf8")
+
+    def reply_unique(task, data):
+        obj = reply(task, data)
+        if task.startswith("extract/"):
+            sid = data["source"]["source_id"]
+            base = obj["Facts"][0]
+            facts = []
+            for i in range(60):
+                locator = "L2" if i == 0 else f"L{i + 2}"
+                n = 10 if sid == "alpha" else 20
+                quote = f"Sample {sid} {n}" if i == 0 else f"Sample {sid} {n} {i}"
+                facts.append(dict(base, statement=f"样本说明 {i}", locator=locator, quote=quote))
+            obj["Facts"] = facts
+        return obj
+
+    monkeypatch.setattr(api, "reply", reply_unique)
     pipeline.run_pipeline(api, "ZX", DAY, True, ["execution"])
-    folder = ws / "09_report" / DAY
+    folder = ws / "09_report"
     study = read(next((folder / "studies").glob("*.json")))
     assert len(study["excluded"]) == 116
     assert len(study["claims"]) == 2
@@ -284,7 +318,7 @@ def test_targeted_quality_repair(isolated, monkeypatch):
     monkeypatch.setattr(api, "reply", reply)
     pipeline.run_pipeline(api, "ZX", DAY, True, ["duty", "execution"])
     assert api.calls.count("chapter/duty") == 2 and api.calls.count("chapter/execution") == 1
-    folder = ws / "09_report" / DAY
+    folder = ws / "09_report"
     assert read(folder / "quality-0.json")["total"] == 80
     assert read(folder / "quality-1.json")["passed"]
 
@@ -318,7 +352,7 @@ def test_independent_law_and_topic_entries(isolated, monkeypatch):
     assert [len(BeautifulSoup(p.read_text(encoding="utf8"), "html.parser").select("details.drawer"))
             for p in outputs] == [1, 2]
     assert len([t for t in api.calls if t.startswith("review/entry/")]) == 3
-    assert read(ws / "09_report" / DAY / "integration.json")["results"][0]["review"]["verdict"] == "pass"
+    assert read(ws / "09_report" / "integration.json")["results"][0]["review"]["verdict"] == "pass"
 
 def test_one_repeated_claim_cannot_pass_full_report(isolated, monkeypatch):
     api, ws = isolated
@@ -345,6 +379,6 @@ def test_gap_recovery_reopens_evidence(isolated, monkeypatch):
         return original(task, data)
     monkeypatch.setattr(api, "reply", reply)
     pipeline.run_pipeline(api, "ZX", DAY, True, ["execution"])
-    result = read(ws / "09_report" / DAY / "integration.json")
+    result = read(ws / "09_report" / "integration.json")
     assert result["plan"]["recovery_count"] == 1
     assert result["results"][0]["review"]["verdict"] == "pass"

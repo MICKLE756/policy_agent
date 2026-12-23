@@ -21,5 +21,5 @@
 
 ## 执行发布
 1. 保存新记录、证据、旧记录索引及补标账。用 `python3 references/tagging-v32/validate_v32.py formal --records TAGS.jsonl --evidence EVIDENCE.jsonl --expected-index UNITS.jsonl` 验收，其中 UNITS 为完整待发布实施方式键清单，每行 source_id/source_version/unit_id。错误必须补齐或降级，不得跳过。候选执行 `candidate --records candidate_records.jsonl --evidence 证据片段.csv`，只能产生候选审计。
-2. 旧60列、技术树及旧库导入前必须通过对应新记录门禁；原有数据库可保持原结构，通过独立sidecar保存新字段，消费专家按相同稳定ID/实施方式关联。共享 evidence-store 未完成新字段适配前，不得称已正式写入新库。用 `run_shared_v32.py` 或已加门禁的 `run_shared_v04.py`；该旧库迁移不能替代S1新契约入库。
+2. 旧60列、技术树及旧库导入前必须通过对应新记录门禁；原有数据库可保持原结构，通过独立sidecar保存新字段，消费专家按相同稳定ID/实施方式关联。共享 evidence-store 未完成新字段适配前，不得称已正式写入新库。本仓库没有 `run_shared_v32.py` 或旧共享库。国家报告 A1 阶段按本协议研究并写出结构包，不跑旧库迁移。
 3. 同一批由审核专家检查完整待发布清单与旧导入记录的匹配、样本原文/图表及多标签召回。金标准初始目标：身份/引用100%，相关对象/原文因果边召回≥90%，抽象映射/TRIZ准确率≥85%；这些是待验证门槛非已经达到。规则候选不计正式深读。

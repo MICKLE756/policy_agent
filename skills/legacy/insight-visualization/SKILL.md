@@ -18,7 +18,7 @@ description: 专家群共用洞察可视化与报告生成；将已完成的研�
 3. VIS2 依据 `references/component_registry.json` 的适用/禁用条件选型。为每条核心结论独立选择，可多组件组合，不要求把60种用全。至少试验一个更适合表达复杂关系的候选形式；无额外解释收益时保留简单图或文字。选型回执记录备选与弃用原因。
 4. VIS3 将真实数据绑定到组件参数。若没有同一统计总体、观测日期、匹配分母、原始网格、边证据等，则改变表达形式或标未知，不能补造。直接读取原始数据或由可复算脚本转换。
 5. VIS4 使用结论式标题；每张图给出必要的单位、分母、时间、范围、证据ID及简短适用边界。核心数字突出，次要口径、原值、来源和竞争解释默认折叠；禁止把运行进度/内部状态当洞察。多图组合共享尺度或明确区分口径。技术树分重点与展开版；因果图显式标边状态。
-6. VIS5 执行 `python scripts/render.py --input report.json --output report.html`。先运行校验；输入失败时回到VIS3，而不是静默截断、填零或修正。新专家可通过单独 adapter 连接，既有 MI09 使用 `scripts/adapt_mi09.py`，历史数据保留。
+6. VIS5 执行 `python scripts/render.py --input report.json --output report.html`。先运行校验；输入失败时回到VIS3，而不是静默截断、填零或修正。新专家可通过单独 adapter 连接。本仓库没有 `scripts/adapt_mi09.py` 和冻结 MI09 样例。
 7. VIS6 证据保真回归：对照原表、图表值、日期、排序、基期、分母、引用与主张；确保100%堆积的类别互斥完整；桑基同一队列；归一尺度、置信区间及推断边注明。图表不自动赋予预测或因果资格。
 8. VIS7 视觉复审：桌面与窄屏真实浏览器渲染，检查标题、轴、文字、图例、长标签、折叠、点击与横向溢出。必要时改图种，拆长图而不是缩小所有字体。对图表颜色不依赖红绿辨识；图像注明原图/标注，地图注明边界、投影与数据。HTML 可用性不等于独立研究审核。
 9. VIS8 发布：正文只呈现有证据且能改变判断的洞察，证据底稿和报告数据独立交付；由专家群发布复审核验结论与数据。不得把候选实现、示例或回归测试宣称生产部署。
@@ -26,7 +26,7 @@ description: 专家群共用洞察可视化与报告生成；将已完成的研�
 ## 已实现入口
 - 组件登记：`references/component_registry.json`（每种名称、用途、禁用条件、实施方式、示例字段）。`required_data` 为当前完整示例字段清单；是否必填以渲染校验为准。
 - 60种示例：`examples/gallery.json`；均为合成教学样例。
-- 旧MI09迁移：`examples/mi09_v27_frozen.json` 和 `scripts/adapt_mi09.py`；仅迁移14张研究卡的22个证据块、5个假设机制，不替代全量原研究报告。
+- 旧MI09迁移脚本和冻结样例不在本仓库。`examples/gallery.json` 可由 `scripts/build_examples.py` 生成。缺 plotly、jsonschema 或 Pillow 时，可视化回归测试跳过。
 - 运行：Python >=3.10；`pip install -r requirements.txt`；`python scripts/build_examples.py` 仅重建示例，不写研究数据。
 - 检查：`python scripts/test_components.py`；`python scripts/check_browser.py <html...> --output evals/browser_checks.json`（需 Playwright 和 Chromium；内存载入 HTML）。
 

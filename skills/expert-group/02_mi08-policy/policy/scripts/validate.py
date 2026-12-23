@@ -62,9 +62,10 @@ def validate_run(run, snap, inv, onto):
            + (f'；不足：{bare[:5]}' if bare else ''))
     if len(pols) >= 8:
         need_k = max(3, len(pols) // 2)
-        _q(out, 'Q-CONS', len(cons) >= need_k,
-           f'法规规模 ≥8 时约束数 ≥ 法规数一半（{need_k}）；过薄说明世界模型建在过少的证据上'
-           f'（当前 {len(cons)} 条）')
+        active = [c for c in cons if c.get('kind') != 'note']
+        _q(out, 'Q-CONS', len(active) >= need_k,
+           f'法规规模 ≥8 时 kind≠note 的约束数 ≥ 法规数一半（{need_k}）；过薄说明世界模型建在过少的证据上'
+           f'（当前 {len(active)} 条）')
     # --- regression ---（以下为美国历史 fixture 的回归，仅 US 运行加载；其他国家跳过）
     is_us = (run.get('constraints', {}).get('scope') or {}).get('country') in (None, 'US') and \
             any(p['policy_id'].startswith('US-') for p in snap['policies'])

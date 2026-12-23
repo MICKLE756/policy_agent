@@ -6,14 +6,14 @@ from pathlib import Path
 def verify(directory,analysis=None):
     root=Path(directory); log=root/'receipts.jsonl'; errors=[]; nodes=[]; last=''
     if not log.exists():return {'ok':False,'errors':['receipts.jsonl missing'],'nodes':[]}
-    for line in log.read_text().splitlines():
+    for line in log.read_text(encoding='utf-8').splitlines():
         r=json.loads(line); p=root/r['artifact']; nodes.append(r['node_id'])
         if not p.exists() or hashlib.sha256(p.read_bytes()).hexdigest()!=r['sha256']:errors.append('changed/missing '+r['artifact'])
         if last and r['created_at']<last:errors.append('nonmonotonic checkpoint time')
         last=r['created_at']
     if analysis is not None:
         try:
-            binding=json.loads((root/'analysis_binding.json').read_text())
+            binding=json.loads((root/'analysis_binding.json').read_text(encoding='utf-8'))
             expected=build_binding(root,Path(analysis))
             for key in ['run_id','analysis_sha256','adopted','policy_binding']:
                 if binding.get(key)!=expected.get(key):errors.append('analysis binding mismatch: '+key)
@@ -24,11 +24,11 @@ def seal(node,artifact,directory,note):
     if node not in [f'B{i}' for i in range(10)]:raise ValueError('node must be B0-B9')
     src=Path(artifact); raw=src.read_bytes();json.loads(raw)
     root=Path(directory);root.mkdir(parents=True,exist_ok=True);log=root/'receipts.jsonl'
-    rows=[json.loads(x) for x in log.read_text().splitlines()] if log.exists() else []
+    rows=[json.loads(x) for x in log.read_text(encoding='utf-8').splitlines()] if log.exists() else []
     name=f'{len(rows)+1:03d}_{node}.json';target=root/name
     with target.open('xb') as f:f.write(raw)
     r={'sequence':len(rows)+1,'node_id':node,'created_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'artifact':name,'sha256':hashlib.sha256(raw).hexdigest(),'note':note}
-    with log.open('a') as f:f.write(json.dumps(r,ensure_ascii=False)+'\n')
+    with log.open('a', encoding='utf-8') as f:f.write(json.dumps(r,ensure_ascii=False)+'\n')
     return r
 
 def canonical_hash(value):
@@ -43,9 +43,9 @@ def find_values(value,key):
         for v in value:yield from find_values(v,key)
 
 def build_binding(directory,analysis):
-    root=Path(directory);path=Path(analysis);d=json.loads(path.read_text());run_id=d['run']['run_id']
-    receipts=[json.loads(line) for line in (root/'receipts.jsonl').read_text().splitlines()]
-    stages=[(r,json.loads((root/r['artifact']).read_text())) for r in receipts]
+    root=Path(directory);path=Path(analysis);d=json.loads(path.read_text(encoding='utf-8'));run_id=d['run']['run_id']
+    receipts=[json.loads(line) for line in (root/'receipts.jsonl').read_text(encoding='utf-8').splitlines()]
+    stages=[(r,json.loads((root/r['artifact']).read_text(encoding='utf-8'))) for r in receipts]
     b0=[(r,v) for r,v in stages if r['node_id']=='B0' and (v.get('run_id')==run_id or v.get('run',{}).get('run_id')==run_id)]
     if not b0:raise ValueError('B0 run identity does not match final analysis')
     initial=b0[0][1].get('snapshot',{})
@@ -65,7 +65,7 @@ def build_binding(directory,analysis):
 def bind(directory,analysis):
     root=Path(directory);r=build_binding(root,analysis);r['bound_at']=datetime.datetime.now(datetime.timezone.utc).isoformat()
     # This pointer is regenerated after real revisions; the stage receipts remain immutable.
-    (root/'analysis_binding.json').write_text(json.dumps(r,ensure_ascii=False,indent=2))
+    (root/'analysis_binding.json').write_text(json.dumps(r,ensure_ascii=False,indent=2), encoding='utf-8')
     return r
 
 def main():

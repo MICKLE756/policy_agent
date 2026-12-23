@@ -1,0 +1,770 @@
+{
+  "Facts": [
+    {
+      "fact_id": "PRODADV-F01",
+      "source_id": "PRODADV",
+      "locator": "L114",
+      "pinpoint": "标题及发布日期",
+      "quote": "Published 13 November 2024",
+      "statement": "英国药品和保健品监管局（MHRA）于2024年11月13日发布《Advice for Producers of E-Cigarette and Vape Products》。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "指南发布",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2024-11-13",
+      "event_type": "指南发布",
+      "legal_status": "已发布指南；发布日期不是法规生效日。"
+    },
+    {
+      "fact_id": "PRODADV-F02",
+      "source_id": "PRODADV",
+      "locator": "L140",
+      "pinpoint": "正文导语",
+      "quote": "A producer is anyone who manufactures or imports e-cigarette or refill container products and anyone who re-brands them as their own.",
+      "statement": "本指南所称生产者（producer）包括制造电子烟或补充容器的人、进口这些产品的人，或将这些产品改挂为自有品牌的人。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "主体范围",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "summary",
+        "structure",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "producer"
+    },
+    {
+      "fact_id": "PRODADV-F03",
+      "source_id": "PRODADV",
+      "locator": "L144",
+      "pinpoint": "1. Introduction",
+      "quote": "If you import or re-brand products, check with your supplier whether they have already made a UK notification for the specific product you sell. If they have done so, you do not need to submit a duplicate notification.",
+      "statement": "进口商或改挂品牌者应向供应商核实，所售的具体产品是否已经在英国通报。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口商或改挂品牌者",
+      "action": "向供应商核对具体产品的英国通报记录",
+      "conditions": "进口或更换产品品牌",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F04",
+      "source_id": "PRODADV",
+      "locator": "L144",
+      "pinpoint": "1. Introduction",
+      "quote": "If you import or re-brand products, check with your supplier whether they have already made a UK notification for the specific product you sell. If they have done so, you do not need to submit a duplicate notification.",
+      "statement": "若供应商已就所售的具体产品作出英国通报，进口商或改挂品牌者无需重复通报。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "进口商或改挂品牌者",
+      "action": "无需重复通报",
+      "conditions": "供应商已经就所售具体产品作出英国通报",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F05",
+      "source_id": "PRODADV",
+      "locator": "L146",
+      "pinpoint": "1. Introduction",
+      "quote": "Part 6  of the  Tobacco and Related Products Regulations (TRPR) 2016  sets out the requirements for e-cigarettes and refill containers.",
+      "statement": "指南将电子烟和补充容器的监管要求定位至《Tobacco and Related Products Regulations (TRPR) 2016》Part 6。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "instrument_id": "UK|Tobacco and Related Products Regulations 2016|版本未载",
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F06",
+      "source_id": "PRODADV",
+      "locator": "L148",
+      "pinpoint": "1. Introduction",
+      "quote": "Producers must submit information about their products to us through the MHRA Submission Portal and European Common Entry Gate (EU-CEG) notification portal for UK wide supply.",
+      "statement": "向全英国供货时，生产者必须同时通过 MHRA Submission Portal 和 European Common Entry Gate（EU-CEG）提交通报信息。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "summary",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "生产者",
+      "action": "通过两个指定门户提交产品信息",
+      "conditions": "向全英国供货（UK wide supply）",
+      "exceptions": "L144说明：对进口或改挂品牌者，供应商已作相应英国通报的具体产品无需重复通报。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F07",
+      "source_id": "PRODADV",
+      "locator": "L152-L153",
+      "pinpoint": "2. Before getting started",
+      "quote": "Registering to make submissions to the MHRA this page provides guidance on how to make\nsubmissions to the MHRA, this includes information for e-cigarette submissions.",
+      "statement": "“Registering to make submissions to the MHRA”页面涵盖电子烟申报。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F08",
+      "source_id": "PRODADV",
+      "locator": "L155",
+      "pinpoint": "2. Before getting started",
+      "quote": "Ensure that you have watched our videos below and have referred to the user reference guides prior to clicking on the link in the Getting Started section.",
+      "statement": "指南要求申报人在点击 Getting Started 中的链接前观看演示视频并查阅用户指南。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "准备注册的申报人",
+      "action": "观看视频并查阅用户指南",
+      "conditions": "点击 Getting Started 部分链接之前",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F09",
+      "source_id": "PRODADV",
+      "locator": "L157",
+      "pinpoint": "2. Before getting started",
+      "quote": "Three short video demos are provided below which cover all aspects of the user access management process - these steps will enable your organisation to gain access and manage user permissions for using MHRA Submissions.",
+      "statement": "指南提供三个简短演示，介绍机构如何取得 MHRA Submissions 访问权限并管理用户权限。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F10",
+      "source_id": "PRODADV",
+      "locator": "L159",
+      "pinpoint": "2. Before getting started",
+      "quote": "You can access all three videos on Sharefile .",
+      "statement": "三个演示视频均可通过 Sharefile 访问。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F11",
+      "source_id": "PRODADV",
+      "locator": "L161",
+      "pinpoint": "2. Before getting started",
+      "quote": "User registration - the end to end process for adding an initial company administrator",
+      "statement": "User registration 演示如何添加首名公司管理员。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F12",
+      "source_id": "PRODADV",
+      "locator": "L163",
+      "pinpoint": "2. Before getting started",
+      "quote": "Add a new user - how to add an internal colleague as a user or company administrator",
+      "statement": "Add a new user 演示如何把内部同事添加为用户或公司管理员。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F13",
+      "source_id": "PRODADV",
+      "locator": "L165",
+      "pinpoint": "2. Before getting started",
+      "quote": "Add a new external user - how to add a third party consultant/consultancy as a user or company administrator",
+      "statement": "Add a new external user 演示如何把外部顾问或咨询机构添加为用户或公司管理员。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F14",
+      "source_id": "PRODADV",
+      "locator": "L169-L173",
+      "pinpoint": "3. User reference guides",
+      "quote": "There are two user reference guides which contain step-by-step guidance on the processes:\n\nGaining Access to MHRA Submissions\n\nManaging users on MHRA Submissions",
+      "statement": "指南列出两份分步手册：Gaining Access to MHRA Submissions（取得访问权限）和 Managing users on MHRA Submissions（管理用户）。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F15",
+      "source_id": "PRODADV",
+      "locator": "L177",
+      "pinpoint": "4. Application",
+      "quote": "Once you have an MHRA Submission Portal account, you can continue with the application process. The following documents have published to help you:",
+      "statement": "取得 MHRA Submission Portal 账户后，申报人可继续办理申请。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "继续办理申请",
+      "conditions": "已取得 MHRA Submission Portal 账户",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F16",
+      "source_id": "PRODADV",
+      "locator": "L177-L181",
+      "pinpoint": "4. Application",
+      "quote": "Once you have an MHRA Submission Portal account, you can continue with the application process. The following documents have published to help you:\n\nE-cigarette user reference guide\n\nE-cigarette user reference guide - troubleshooting",
+      "statement": "申请小节列出 E-cigarette user reference guide 及其 troubleshooting 故障排查指南。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F17",
+      "source_id": "PRODADV",
+      "locator": "L183",
+      "pinpoint": "4. Application",
+      "quote": "Our submission portal provides an option to generate new submitter ID instead of pre-populating your EU submitter ID, please report this to us via the ‘Help and Support’ tile on MHRA submission portal before completing any submissions.",
+      "statement": "MHRA 门户可能显示生成新申报人编号（submitter ID）的选项，而非自动填入已有的 EU submitter ID。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F18",
+      "source_id": "PRODADV",
+      "locator": "L183",
+      "pinpoint": "4. Application",
+      "quote": "Our submission portal provides an option to generate new submitter ID instead of pre-populating your EU submitter ID, please report this to us via the ‘Help and Support’ tile on MHRA submission portal before completing any submissions.",
+      "statement": "若门户提供生成新编号的选项而未自动填入 EU submitter ID，指南请申报人在完成任何申报之前，通过 Help and Support 报告该情况。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "在完成任何申报前通过 Help and Support 报告",
+      "conditions": "门户提供生成新编号的选项而非预填欧盟编号",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F19",
+      "source_id": "PRODADV",
+      "locator": "L185",
+      "pinpoint": "4. Application",
+      "quote": "Once you have validated the submitter ID assigned by the MHRA submission portal and it corresponds with your EU submitter ID, you will have an option to raise a request to update your company display name. A request can be raised via the ‘Help and Support’ tile.",
+      "statement": "核验 MHRA 门户分配的 submitter ID 并确认其与 EU submitter ID 相符后，申报人可通过 Help and Support 申请更改公司显示名称。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "可申请更改公司显示名称",
+      "conditions": "已核验门户分配的编号，且与欧盟申报人编号相符",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F20",
+      "source_id": "PRODADV",
+      "locator": "L187",
+      "pinpoint": "4. Application",
+      "quote": "Please note: The company name displayed on the MHRA submission portal is also used in the extract published on our website.",
+      "statement": "MHRA 网站公布的摘录使用申报门户中显示的公司名称。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F21",
+      "source_id": "PRODADV",
+      "locator": "L187",
+      "pinpoint": "4. Application",
+      "quote": "Please note: The company name displayed on the MHRA submission portal is also used in the extract published on our website. If your company ownership has changed and you require a new company ID on the MHRA submission portal then you can raise a ticket via the ‘Help and Support’ tile for a change of ownership.",
+      "statement": "若公司所有权发生变更且需要新的门户公司编号，可通过 Help and Support 提交所有权变更工单。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "公司申报人",
+      "action": "可提交所有权变更工单",
+      "conditions": "公司所有权已变更且需要新的 MHRA 门户公司编号",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F22",
+      "source_id": "PRODADV",
+      "locator": "L189",
+      "pinpoint": "4. Application",
+      "quote": "The MHRA does not provide an XML creator.",
+      "statement": "MHRA 不提供 XML 生成工具。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F23",
+      "source_id": "PRODADV",
+      "locator": "L189",
+      "pinpoint": "4. Application",
+      "quote": "The MHRA does not provide an XML creator. Notifications to the MHRA can be provided via existing XML documents or manually using our bulk uploader or online form.",
+      "statement": "向 MHRA 通报可使用现有 XML 文档，或通过批量上传工具（bulk uploader）或在线表单手动提交。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "可选用现有 XML 文档、批量上传工具或在线表单",
+      "conditions": "向 MHRA 提交通报",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F24",
+      "source_id": "PRODADV",
+      "locator": "L193",
+      "pinpoint": "5. Fee reduction",
+      "quote": "To receive fee reduction for both Northern Ireland and Great Britain products must retain the same ECID in both regions. The regulations enable submitters to pay a single fee for Great Britain and Northern Ireland. Changes to the ECID between regions will result in two unique product identifiers which will be charged accordingly.",
+      "statement": "同一产品要取得覆盖北爱尔兰和大不列颠的减费，必须在两地保留相同的 ECID。",
+      "jurisdiction": "大不列颠（Great Britain）及北爱尔兰（Northern Ireland）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "通报收费",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "两地保留相同 ECID",
+      "conditions": "就两地产品申请减费",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F25",
+      "source_id": "PRODADV",
+      "locator": "L193",
+      "pinpoint": "5. Fee reduction",
+      "quote": "To receive fee reduction for both Northern Ireland and Great Britain products must retain the same ECID in both regions. The regulations enable submitters to pay a single fee for Great Britain and Northern Ireland. Changes to the ECID between regions will result in two unique product identifiers which will be charged accordingly.",
+      "statement": "指南称，申报人可为大不列颠和北爱尔兰两地的产品通报只付一笔费用。",
+      "jurisdiction": "大不列颠（Great Britain）及北爱尔兰（Northern Ireland）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "通报收费",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "可为两地支付单笔费用",
+      "conditions": "涉及两地且产品在两地保留相同 ECID",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F26",
+      "source_id": "PRODADV",
+      "locator": "L193",
+      "pinpoint": "5. Fee reduction",
+      "quote": "To receive fee reduction for both Northern Ireland and Great Britain products must retain the same ECID in both regions. The regulations enable submitters to pay a single fee for Great Britain and Northern Ireland. Changes to the ECID between regions will result in two unique product identifiers which will be charged accordingly.",
+      "statement": "若产品在两地使用不同 ECID，则按两个独立的产品标识收费。",
+      "jurisdiction": "大不列颠（Great Britain）及北爱尔兰（Northern Ireland）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "通报收费",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "按两个产品标识分别计费",
+      "conditions": "两地 ECID 不同",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F27",
+      "source_id": "PRODADV",
+      "locator": "L197",
+      "pinpoint": "6. Contact",
+      "quote": "Should you encounter technical difficulties, please contact submissions@mhra.gov.uk (include a screenshot of the error).",
+      "statement": "遇到技术问题时，指南请申报人向 submissions@mhra.gov.uk 发邮件并附错误截图。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "以电子邮件联系并附错误截图",
+      "conditions": "遇到技术问题",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F28",
+      "source_id": "PRODADV",
+      "locator": "L199",
+      "pinpoint": "6. Contact",
+      "quote": "The format and content of notifications will remain in line with those set out in the Commission Implementing Decision (EU) 2015/2183 on e-cigarettes.",
+      "statement": "指南说明，电子烟通报的格式和内容将继续与 Commission Implementing Decision (EU) 2015/2183 所列要求一致。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "important-laws",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "instrument_id": "EU|Commission Implementing Decision (EU) 2015/2183|版本未载",
+      "actor": "电子烟申报人",
+      "action": "通报格式及内容与所引决定保持一致",
+      "conditions": "按本指南提交通报",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F29",
+      "source_id": "PRODADV",
+      "locator": "L201",
+      "pinpoint": "6. Contact",
+      "quote": "Details of the information notifications are required to contain, are set out by the Commission in the Data Dictionary (PDF, 888KB, 37 pages).",
+      "statement": "指南指向欧委会 Data Dictionary（PDF, 888KB, 37 pages），供核对通报须包含的信息。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对MHRA指南对应小节；记录页面说明，不代表已实测门户或核实所引文件。"
+    },
+    {
+      "fact_id": "PRODADV-F30",
+      "source_id": "PRODADV",
+      "locator": "L203",
+      "pinpoint": "6. Contact",
+      "quote": "If you make your product available in Great Britain under several brand names, you will be able to include all brand names for identical products in a single notification, for no additional fee. Each brand should be listed on the notification as a separate presentation.",
+      "statement": "在大不列颠以多个品牌提供完全相同的产品时，可在一份通报中列入全部品牌名称。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "可将所有品牌名列入一份通报",
+      "conditions": "在大不列颠以多个品牌提供相同产品",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F31",
+      "source_id": "PRODADV",
+      "locator": "L203",
+      "pinpoint": "6. Contact",
+      "quote": "If you make your product available in Great Britain under several brand names, you will be able to include all brand names for identical products in a single notification, for no additional fee. Each brand should be listed on the notification as a separate presentation.",
+      "statement": "在大不列颠将相同产品的多个品牌名称列入同一份通报，不收额外费用。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "通报收费",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "无需为合并列入品牌名另付费用",
+      "conditions": "在大不列颠将相同产品的多个品牌合并通报",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    },
+    {
+      "fact_id": "PRODADV-F32",
+      "source_id": "PRODADV",
+      "locator": "L203",
+      "pinpoint": "6. Contact",
+      "quote": "If you make your product available in Great Britain under several brand names, you will be able to include all brand names for identical products in a single notification, for no additional fee. Each brand should be listed on the notification as a separate presentation.",
+      "statement": "在大不列颠合并通报同一产品的多个品牌时，每个品牌应在通报中单列为一个 presentation。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）或补充容器（refill containers）",
+      "family": "产品通报",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "action": "按品牌分别列为独立 presentation",
+      "conditions": "在大不列颠以多个品牌提供相同产品并合并通报",
+      "exceptions": "本段未载其他例外。",
+      "legal_status": "MHRA于2024年发布的指南口径；截点适用状态未核实。"
+    }
+  ],
+  "origin_id": "MHRA|Advice for Producers of E-Cigarette and Vape Products",
+  "version_status": "uncertain",
+  "version_basis": "L107-L114标明发布机构、指南名称及发布日期（13 November 2024）；材料未提供更新记录、替代公告或截至2026-12-22的版本确认，不能把发布日期当作截点效力依据。",
+  "dataset_id": null,
+  "gap": "已核查L1-L312：抽取导语及第1至6节（含末节的大不列颠多品牌规则），未把导航、版权、反馈表单及页脚作为政策事实。未取得TRPR 2016 Part 6正式条文及修订链、Decision (EU) 2015/2183正文、Data Dictionary、视频及链接手册。两门户要求的原句仅指全英国供货，不能据此确定单一区域的申报路径。材料未给出收费金额、行政处罚、实际执行结果或截点适用版本。"
+}

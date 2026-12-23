@@ -135,15 +135,24 @@ def assess(api, folder, prepared, fragments, attempt):
     cited = sorted({k for row in rows.values() for k in row["facts"]})
     evidence = {k: {field: prepared[1][k].get(field) for field in
                     ("source_id", "quote", "jurisdiction", "period", "unit", "denominator")} for k in cited}
-    if len(packed(evidence)) <= 60000:
-        data["evidence"] = evidence
-    else:
-        data["evidence_scope"] = "逐章已审原句，本轮按判断与引用编号复核一致性，不宣称复核全部原文"
+    data["evidence"] = evidence
+    if len(packed(evidence)) > 60000:
+        overhead = len(packed({k: {f: v for f, v in row.items() if f != "quote"}
+                               for k, row in evidence.items()}))
+        budget = max(40, (60000 - overhead) // max(1, len(evidence)))
+        trimmed = {}
+        for key, row in evidence.items():
+            quote = row.get("quote") or ""
+            trimmed[key] = dict(row, quote=quote if len(quote) <= budget else quote[:budget] + "…")
+        data["evidence"] = trimmed
+        data["evidence_scope"] = "引用原句超过容量，已按条截取并保留全部引用编号"
     data["country"] = read(folder / "country_profile.json")["country"]
     data["as_of"] = folder.name
     if len(packed(data)) > 110000:
+        budget = max(400, 110000 // max(1, len(rows) * 4))
         for sid, row in rows.items():
-            row.pop("text")
+            text = row.get("text") or ""
+            row["text"] = text if len(text) <= budget else text[:budget] + "…"
             row["review"] = read(folder / "chapter_reviews" / (sid + ".json"))["finding"]
             row["headings"] = [t.get_text(" ", strip=True) for t in
                                BeautifulSoup(fragments[sid], "html.parser").select("h3,h4,summary")]

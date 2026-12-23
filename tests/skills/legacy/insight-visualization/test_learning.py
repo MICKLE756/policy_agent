@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 from pathlib import Path
 import tempfile, copy, json, sys, subprocess
+import pytest
+pytest.importorskip("plotly")
+_GALLERY = Path(__file__).resolve().parents[4]/'skills'/'legacy'/'insight-visualization'/'examples'/'gallery.json'
+if not _GALLERY.is_file():
+    pytest.skip("examples/gallery.json 未生成", allow_module_level=True)
 sys.path.insert(0,str(Path(__file__).resolve().parents[4]/'skills'/'legacy'/'insight-visualization'/'scripts'))
 from learn import Store, BASE, digest, file_hash, read, CRITERIA, run_research
 from render import Renderer, chart
@@ -34,7 +39,7 @@ with tempfile.TemporaryDirectory() as t:
     ok('proposal binds candidate file and case hash',lambda:st.propose(prop));pp=st.state()['proposals']['TEST-PROP'];rr={'proposal_id':'TEST-PROP','proposal_digest':digest({k:v for k,v in pp.items() if k!='status'}),'reviewer':'fixture-author','independence':'fixture','disposition':'candidate_verified','open_blockers':[],'semantic_check':'fixture','compatibility_check':'fixture','visual_check':'fixture','test_receipt_check':'fixture'}
     reject('proposal self-approval blocked',lambda:st.verify_proposal(rr));rr['reviewer']='fixture-other';rev['revision']=3;st.ingest(rev);reject('changed source case blocks proposal release',lambda:st.verify_proposal(rr));
     # Tampering with an existing line must be rejected.
-    p=Path(t)/'events.jsonl';p.write_text(p.read_text().replace('"sequence": 1','"sequence": 9',1));reject('event hash chain tampering detected',lambda:Store(t))
+    p=Path(t)/'events.jsonl';p.write_text(p.read_text(encoding='utf-8').replace('"sequence": 1','"sequence": 9',1), encoding='utf-8');reject('event hash chain tampering detected',lambda:Store(t))
 # New feature: original no-reference data and shared reference version.
 gallery=read(BASE/'examples/gallery.json');sm=next(c for g in gallery['groups'] for c in g['components'] if c['kind']=='small_multiples');d=copy.deepcopy(sm['data']);old=chart('small_multiples',d);d['reference']={'label':'共同参考','values':[28,28,29,30,31],'basis':'synthetic fixture'};new=chart('small_multiples',d)
 assert len(new.data)==2*len(old.data);assert all(list(new.data[j].y)==d['reference']['values'] for j in range(1,len(new.data),2));checks.append({'test':'shared reference repeated with identical values','result':'pass'})

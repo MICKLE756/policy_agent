@@ -1,0 +1,1522 @@
+{
+  "Facts": [
+    {
+      "fact_id": "UKIA-16-F001",
+      "source_id": "UKIA",
+      "locator": "L3564-L3566",
+      "pinpoint": "第240段之前的续文",
+      "quote": "if there is a scenario where there is a more significant shift to prefilled pod devices, there is a \nchance that the filling of prefilled cartridges/pods in the UK could become an economic \nrequirement, leading to capital expenditure on pod-filling machinery.",
+      "statement": "若市场更大幅度转向预注液烟弹设备，在英国灌装烟弹才可能成为经济上的需要，并产生灌装设备资本支出；并非规定必须在英国灌装。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F002",
+      "source_id": "UKIA",
+      "locator": "L3569-L3572",
+      "pinpoint": "第240段",
+      "quote": "240. In addition to retailers being able to partially offset the lost profit through sales of \nalternative vaping products, some are also likely further offset this through sales of \ntobacco/cigarettes and other non-vaping products for nicotine replacement (e.g. in the form \nof chewing gum, skin patches, mouth sprays, etc.).",
+      "statement": "评估预计，除销售其他雾化产品外，部分零售商还可能通过销售烟草或非雾化尼古丁替代品，进一步抵消利润损失。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F003",
+      "source_id": "UKIA",
+      "locator": "L3574-L3576",
+      "pinpoint": "第241段",
+      "quote": "241. In regards to tobacco products, it is difficult to predict the switching behaviour using our \ncounterfactual for disposable vapes sales. As outlined earlier in the IA, we assume 51% of \ncurrent disposable vape users will switch to alternative vaping products, and Table 12 shows",
+      "statement": "评估假设现有一次性电子烟使用者中有51%会转用其他雾化产品。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "反事实模型假设，非行为调查实测值；第241段引用表12，原表未附。",
+      "value": 51,
+      "unit": "%",
+      "population": "现有一次性电子烟使用者",
+      "denominator": "模型中的现有一次性电子烟使用者总数",
+      "period": "禁令情景；具体年份未载"
+    },
+    {
+      "fact_id": "UKIA-16-F004",
+      "source_id": "UKIA",
+      "locator": "L3576-L3578",
+      "pinpoint": "第241段",
+      "quote": "current disposable vape users will switch to alternative vaping products, and Table 12 shows \nthat we assume 29% of current users will either revert/re-lapse to smoking tobacco or use an \nalternative nicotine product. For tobacco products, it may not be totally accurate to assume",
+      "statement": "评估假设现有一次性电子烟使用者中有29%会转回吸烟或使用其他尼古丁产品（两类合计）。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "反事实模型假设，非行为调查实测值；第241段引用表12，原表未附。",
+      "value": 29,
+      "unit": "%",
+      "population": "现有一次性电子烟使用者",
+      "denominator": "模型中的现有一次性电子烟使用者总数",
+      "period": "禁令情景；具体年份未载"
+    },
+    {
+      "fact_id": "UKIA-16-F005",
+      "source_id": "UKIA",
+      "locator": "L3578-L3583",
+      "pinpoint": "第241段",
+      "quote": "alternative nicotine product. For tobacco products, it may not be totally accurate to assume \nthat this proportion of 29% will be constant over the appraisal period, especially since one of \nthe main measures announced as part of the Tobacco and Vapes Bill 150  in 2024 is to raise \nthe legal age of sale for tobacco products by making it an offence to sell tobacco products to \nthose born on or after 1 January 2009, thereby phasing out the sale of tobacco products, \nwhile not stopping anyone who currently legally smokes from being able to do so. As a result",
+      "statement": "评估认为，鉴于拟议烟草销售年龄措施，不宜认定评估期内涉及转回吸烟或改用其他尼古丁产品的29%比例保持不变。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F006",
+      "source_id": "UKIA",
+      "locator": "L3579-L3583",
+      "pinpoint": "第241段",
+      "quote": "that this proportion of 29% will be constant over the appraisal period, especially since one of \nthe main measures announced as part of the Tobacco and Vapes Bill 150  in 2024 is to raise \nthe legal age of sale for tobacco products by making it an offence to sell tobacco products to \nthose born on or after 1 January 2009, thereby phasing out the sale of tobacco products, \nwhile not stopping anyone who currently legally smokes from being able to do so. As a result",
+      "statement": "据评估转述，2024年公布的 Tobacco and Vapes Bill 措施拟将向2009年1月1日或以后出生者销售烟草定为违法；该出生日期不是禁售生效日。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "烟草产品（tobacco products），非电子烟",
+      "family": "企业影响",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "第241段对法案措施的转述；脚注150指向DHSC资料，未取得法案正文，不能证明已生效。"
+    },
+    {
+      "fact_id": "UKIA-16-F007",
+      "source_id": "UKIA",
+      "locator": "L3583-L3586",
+      "pinpoint": "第241段",
+      "quote": "while not stopping anyone who currently legally smokes from being able to do so. As a result \nof this interaction and there being uncertainty with future sales, we have not sought to \nmonetise any potential profit gained through sales of tobacco products as a result of the ban \non disposable vapes.",
+      "statement": "鉴于政策交互作用及未来销量不确定，评估未将一次性电子烟禁令可能带来的烟草销售利润货币化。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F008",
+      "source_id": "UKIA",
+      "locator": "L3588-L3592",
+      "pinpoint": "第242段",
+      "quote": "242. As vapes more generally are used for smoking cessation, there is also a chance that as a \nresult of the ban on disposable vapes, some users may refer to other forms of smoking \ncessation with other products for nicotine replacement. However, as there is uncertainty with \nthis and the variety of products, we have not attempted to quantify the potential profit gained \nthrough sales with these products.",
+      "statement": "因使用者是否改用其他尼古丁替代品以及会选何种产品不确定，评估未量化这些替代品带来的潜在销售利润。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F009",
+      "source_id": "UKIA",
+      "locator": "L3594-L3596",
+      "pinpoint": "第243段",
+      "quote": "243. There is potential for there to be a reduction in transport fuel costs to businesses \ntransporting vapes, assuming that they switch to selling reusable vapes and their refill \ncomponents once disposable vapes have been banned. Not all disposable vapes will be",
+      "statement": "若禁令后改售可重复使用设备和补充件，评估认为运输雾化产品的企业可能减少燃料支出。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F010",
+      "source_id": "UKIA",
+      "locator": "L3603-L3608",
+      "pinpoint": "第243段",
+      "quote": "replaced by reusable vapes, but in fact a proportion of them will be the refill components (i.e. \nrefill pods/cartridges and bottles of e-liquid). It is likely that there will be a need for fewer \ndeliveries as overall each vape lasts longer, and refillable components are lighter than \ndisposable vapes, however there is uncertainty as to how retailers will make their orders and \nin what ratios for the various vaping products, which could differ amongst different \nbusinesses.",
+      "statement": "评估预计设备寿命延长且补充件较轻，送货次数可能减少；不同零售商的订货方式和产品配比未知。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F011",
+      "source_id": "UKIA",
+      "locator": "L3610-L3618",
+      "pinpoint": "第244段",
+      "quote": "244. If there is a reduction in weight as a result of switching to transporting the alternative \nproducts, this will require less fuel to transport. A number of factors are unknown making it \ndifficult to form a reliable estimate of fuel savings, such as: \n• Average distance travelled by each vape product in the UK \n• Number of vapes/refill components carried on average in a lorry/van \n• Ratio of vapes to refill components \n• Mode/s of transport and vehicles used \n• Fuel cost of the additional weight per mile, which will depend on the mode of transport \nand the weight a vehicle is already transporting.",
+      "statement": "因单件运输距离、每车件数、产品配比、运输方式及单位增重的里程燃料成本未知，评估难以可靠估算节油量。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F012",
+      "source_id": "UKIA",
+      "locator": "L3620-L3624",
+      "pinpoint": "第245段",
+      "quote": "245. Any reduction in fuel costs from the ban is likely to be relatively small, particularly \nconsidering that the impact would be experienced across a number of companies, with many \nlikely to be transporting a small number of vaping products within each truckload. Hence, the \ncost-benefit analysis, and more specifically the EANDCB estimate, will not be sensitive to \nthis assumption. It should also be noted that this impact could overlap with changes in profit",
+      "statement": "评估预计各企业分摊的燃料节省较小，企业直接净成本指标（EANDCB）对这一假设不敏感。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F013",
+      "source_id": "UKIA",
+      "locator": "L3624-L3625",
+      "pinpoint": "第245段",
+      "quote": "this assumption. It should also be noted that this impact could overlap with changes in profit \nmargins.",
+      "statement": "评估提示，节省燃料支出的影响可能与利润率变化重复计算。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F014",
+      "source_id": "UKIA",
+      "locator": "L3628-L3630",
+      "pinpoint": "第246段",
+      "quote": "246. In addition to potentially lower fuel costs to businesses, the use of less fuel will result in \nlower greenhouse gas emissions. However, this has not been monetised as it is likely that \nfuel savings to retailers are likely to be small.",
+      "statement": "评估未将减少运输燃料产生的温室气体减排货币化，原因是预计节油量较小。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F015",
+      "source_id": "UKIA",
+      "locator": "L3632-L3635",
+      "pinpoint": "第247段",
+      "quote": "247. Because fewer disposable vapes will be produced as a result of the ban, production-\nrelated emissions savings will be delivered. These benefits have not been monetised in the \nmain cost-benefit analysis as there is no knowledge of domestic disposable vape \nmanufacture and so, production emissions savings will not accrue in England. Research by",
+      "statement": "由于没有已知的国内一次性电子烟制造活动，评估认为减少生产的减排收益不归于英格兰，未将其纳入主成本效益分析的货币估值。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F016",
+      "source_id": "UKIA",
+      "locator": "L3635-L3637",
+      "pinpoint": "第247段",
+      "quote": "manufacture and so, production emissions savings will not accrue in England. Research by \nEunomia has shown that production emissions account for around 26% of total GHG \nemissions in the disposable vape lifecycle, which is a much higher proportion than the",
+      "statement": "据评估引用的 Eunomia 研究，生产环节占一次性电子烟生命周期温室气体排放的比例为约26%。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "评估转引 Eunomia (2023)，脚注151；近似占比，不是禁令减排率。",
+      "value": 26,
+      "unit": "%",
+      "population": "一次性电子烟生命周期排放",
+      "denominator": "一次性电子烟全生命周期温室气体排放量",
+      "period": "研究发表于2023年；数据期未载",
+      "dataset_id": "Eunomia-2023-Project21447"
+    },
+    {
+      "fact_id": "UKIA-16-F017",
+      "source_id": "UKIA",
+      "locator": "L3635-L3639",
+      "pinpoint": "第247段",
+      "quote": "manufacture and so, production emissions savings will not accrue in England. Research by \nEunomia has shown that production emissions account for around 26% of total GHG \nemissions in the disposable vape lifecycle, which is a much higher proportion than the \nmonetised GHG emission impacts from incineration (around 2%) and waste fires (around \n15%). 151",
+      "statement": "据评估引用的 Eunomia 研究，焚烧环节占一次性电子烟生命周期温室气体排放的比例为约2%。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "评估转引 Eunomia (2023)，脚注151；近似占比，不是禁令减排率。",
+      "value": 2,
+      "unit": "%",
+      "population": "一次性电子烟生命周期排放",
+      "denominator": "一次性电子烟全生命周期温室气体排放量",
+      "period": "研究发表于2023年；数据期未载",
+      "dataset_id": "Eunomia-2023-Project21447"
+    },
+    {
+      "fact_id": "UKIA-16-F018",
+      "source_id": "UKIA",
+      "locator": "L3635-L3639",
+      "pinpoint": "第247段",
+      "quote": "manufacture and so, production emissions savings will not accrue in England. Research by \nEunomia has shown that production emissions account for around 26% of total GHG \nemissions in the disposable vape lifecycle, which is a much higher proportion than the \nmonetised GHG emission impacts from incineration (around 2%) and waste fires (around \n15%). 151",
+      "statement": "据评估引用的 Eunomia 研究，废物火灾环节占一次性电子烟生命周期温室气体排放的比例为约15%。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "评估转引 Eunomia (2023)，脚注151；近似占比，不是禁令减排率。",
+      "value": 15,
+      "unit": "%",
+      "population": "一次性电子烟生命周期排放",
+      "denominator": "一次性电子烟全生命周期温室气体排放量",
+      "period": "研究发表于2023年；数据期未载",
+      "dataset_id": "Eunomia-2023-Project21447"
+    },
+    {
+      "fact_id": "UKIA-16-F019",
+      "source_id": "UKIA",
+      "locator": "L3641-L3645",
+      "pinpoint": "第248段",
+      "quote": "248. In addition to production emissions savings, there will also be emissions savings from the \nextraction of critical raw materials to produce disposable vapes. Research by Eunomia \nshowed that raw material extraction accounts for the most significant share of GHG \nemissions associated with disposable vape lifecycle, almost 60% of total GHG emissions \ncan be attributed to this stage.",
+      "statement": "据评估引用的 Eunomia 研究，原材料开采环节占一次性电子烟生命周期温室气体排放的比例为接近60%。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "评估转引 Eunomia (2023)，脚注151；近似占比，不是禁令减排率。",
+      "value": 60,
+      "unit": "%",
+      "population": "一次性电子烟生命周期排放",
+      "denominator": "一次性电子烟全生命周期温室气体排放量",
+      "period": "研究发表于2023年；数据期未载",
+      "dataset_id": "Eunomia-2023-Project21447"
+    },
+    {
+      "fact_id": "UKIA-16-F020",
+      "source_id": "UKIA",
+      "locator": "L3656-L3658",
+      "pinpoint": "第249段",
+      "quote": "emissions associated with the disposable vape lifecycle), if the avoided GHG emissions from \nraw material extraction were monetised there would be even more substantial benefits. \nHowever, as these impacts would not accrue domestically they have not been monetised.",
+      "statement": "评估未将避免原材料开采带来的减排收益货币化，因为这部分收益不在国内产生。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F021",
+      "source_id": "UKIA",
+      "locator": "L3660-L3663",
+      "pinpoint": "第250段",
+      "quote": "250. The implementation of the ban on disposable vapes may reduce clean-up costs to local \nauthorities (LAs) for littered items. However, it is likely that most littered disposable vapes \nwould be collected and cleaned-up (e.g. through street cleaning) and so savings for this are \nlikely to be very small. For consumers who decide to switch to reusable vapes, they are less",
+      "statement": "评估预计地方当局清理散落垃圾的费用可能略降，但多数弃置的一次性电子烟本会在日常清扫中清除，节省可能很小。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F022",
+      "source_id": "UKIA",
+      "locator": "L3663-L3665",
+      "pinpoint": "第250段",
+      "quote": "likely to be very small. For consumers who decide to switch to reusable vapes, they are less \nlikely to litter them due to their reusability aspect, and so vapes overall are less likely to be \npresent as litter.",
+      "statement": "评估预计改用可重复使用设备的消费者较不容易随手丢弃设备。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F023",
+      "source_id": "UKIA",
+      "locator": "L3667-L3672",
+      "pinpoint": "第251段",
+      "quote": "251. It is known that littering can lead to vapes entering land areas (e.g. city parks), and to a \nlesser extent, aquatic environments (e.g. vapes being disposed of in restroom facilities). It is \ndifficult to quantify the impact that such littering may have on the environment since there is \nlimited research around the rate of degradation of a vape placed in aquatic or land-based \nenvironments, in addition to what components of the vape will come into contact with the \nenvironment.",
+      "statement": "评估指出，弃置电子烟可进入陆地或水域；有关其降解速度及哪些部件接触环境的研究有限，难以量化影响。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F024",
+      "source_id": "UKIA",
+      "locator": "L3674-L3676",
+      "pinpoint": "第252段",
+      "quote": "252. One potential avenue by which disposable vapes may damage the environment is the use \nof plastic in the vape casing. If littered, it is possible that over an undefined period of time, \nthe plastic will degrade to form small microplastics in the environment. Some data suggests",
+      "statement": "评估指出，弃置电子烟的塑料外壳可能降解形成微塑料，所需时间未确定。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F025",
+      "source_id": "UKIA",
+      "locator": "L3676-L3678",
+      "pinpoint": "第252段",
+      "quote": "the plastic will degrade to form small microplastics in the environment. Some data suggests \nthat microplastics can be toxic and cause inflammation if ingested by animals or humans, \nand there is a more general risk to animals with accidental ingestion of vapes which may",
+      "statement": "评估转述部分研究：动物或人摄入微塑料可能出现毒性反应或炎症；并非电子烟废弃物暴露的实测结果。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F026",
+      "source_id": "UKIA",
+      "locator": "L3678-L3679",
+      "pinpoint": "第252段",
+      "quote": "and there is a more general risk to animals with accidental ingestion of vapes which may \nlead to choking. 152",
+      "statement": "评估指出，动物误食电子烟可能窒息。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F027",
+      "source_id": "UKIA",
+      "locator": "L3681-L3683",
+      "pinpoint": "第253段",
+      "quote": "253. The lithium-ion batteries which many disposable vapes contain may also be a source of \ndamage to the environment as they could be classified as hazardous waste due to the \nmetallic compounds they contain.153",
+      "statement": "评估指出，许多一次性电子烟含锂离子电池；其中的金属化合物使电池可能被归为危险废物，并非本段作出的法定分类。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F028",
+      "source_id": "UKIA",
+      "locator": "L3685-L3688",
+      "pinpoint": "第254段",
+      "quote": "254. Emissions savings from fires at landfill sites have been monetised earlier on in the IA. \nHowever, this is likely to be a lower bound estimate for the total number of waste fires \ncaused by disposable vapes, since fires may also be caused in waste collection vehicles, \nwaste transfer sites and recycling facilities.",
+      "statement": "评估已将填埋场火灾减排货币化；其涵盖的火灾数量可能偏低，因为收运车辆、中转站和回收设施也可能发生火灾。",
+      "jurisdiction": "英国影响评估（英格兰政策影响；具体地域见命题）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F029",
+      "source_id": "UKIA",
+      "locator": "L3690-L3691",
+      "pinpoint": "第255段",
+      "quote": "255. It is estimated that 200 waste fires were caused by lithium-ion batteries in the UK in 2020, \ncosting a total of approximately £158 million (in 2020 prices). 154  Around 84.4% of these costs",
+      "statement": "据估算，2020年英国有200起废物火灾由锂离子电池引起。",
+      "jurisdiction": "英国",
+      "product": "废物流中的锂离子电池（不限于电子烟电池）",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "评估转引 Eunomia (2021)，脚注154；不限于电子烟，未载样本和估算细节。",
+      "value": 200,
+      "unit": "起",
+      "population": "英国锂离子电池引起的废物火灾",
+      "denominator": "不适用：事件总量",
+      "period": "2020",
+      "dataset_id": "Eunomia-2021-Cutting-Lithium-Ion-Battery-Fires"
+    },
+    {
+      "fact_id": "UKIA-16-F030",
+      "source_id": "UKIA",
+      "locator": "L3690-L3691",
+      "pinpoint": "第255段",
+      "quote": "255. It is estimated that 200 waste fires were caused by lithium-ion batteries in the UK in 2020, \ncosting a total of approximately £158 million (in 2020 prices). 154  Around 84.4% of these costs",
+      "statement": "上述2020年英国锂离子电池废物火灾估计共造成约1.58亿英镑成本（2020年价格）。",
+      "jurisdiction": "英国",
+      "product": "废物流中的锂离子电池（不限于电子烟电池）",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "评估转引 Eunomia (2021)，脚注154；不限于电子烟，未载样本和估算细节。",
+      "value": 158000000,
+      "unit": "英镑（2020年价格；£158 million × 1,000,000）",
+      "population": "英国锂离子电池引起的废物火灾",
+      "denominator": "不适用：成本总额",
+      "period": "2020",
+      "dataset_id": "Eunomia-2021-Cutting-Lithium-Ion-Battery-Fires"
+    },
+    {
+      "fact_id": "UKIA-16-F031",
+      "source_id": "UKIA",
+      "locator": "L3691-L3693",
+      "pinpoint": "第255段",
+      "quote": "costing a total of approximately £158 million (in 2020 prices). 154  Around 84.4% of these costs \nwere incurred by waste site operators with many types of cost including in the form of \nmaterial damage, business interruption, resources and stock. Around 7.2% of the costs were",
+      "statement": "废物场所运营方承担上述估计总成本的约84.4%。",
+      "jurisdiction": "英国",
+      "product": "废物流中的锂离子电池（不限于电子烟电池）",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "评估转引 Eunomia (2021)，脚注154；不限于电子烟，未载样本和估算细节。",
+      "value": 84.4,
+      "unit": "%",
+      "population": "英国锂离子电池引起的废物火灾",
+      "denominator": "英国2020年锂离子电池废物火灾总成本",
+      "period": "2020",
+      "dataset_id": "Eunomia-2021-Cutting-Lithium-Ion-Battery-Fires"
+    },
+    {
+      "fact_id": "UKIA-16-F032",
+      "source_id": "UKIA",
+      "locator": "L3693-L3695",
+      "pinpoint": "第255段",
+      "quote": "material damage, business interruption, resources and stock. Around 7.2% of the costs were \nincurred by fire and rescue services in the form of resource costs, and the remainder of \ncosts were mostly incurred by the environment and society in the form of GHG emissions",
+      "statement": "消防和救援部门的资源成本占上述估计总成本的约7.2%。",
+      "jurisdiction": "英国",
+      "product": "废物流中的锂离子电池（不限于电子烟电池）",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "评估转引 Eunomia (2021)，脚注154；不限于电子烟，未载样本和估算细节。",
+      "value": 7.2,
+      "unit": "%",
+      "population": "英国锂离子电池引起的废物火灾",
+      "denominator": "英国2020年锂离子电池废物火灾总成本",
+      "period": "2020",
+      "dataset_id": "Eunomia-2021-Cutting-Lithium-Ion-Battery-Fires"
+    },
+    {
+      "fact_id": "UKIA-16-F033",
+      "source_id": "UKIA",
+      "locator": "L3694-L3696",
+      "pinpoint": "第255段",
+      "quote": "incurred by fire and rescue services in the form of resource costs, and the remainder of \ncosts were mostly incurred by the environment and society in the form of GHG emissions \nand air pollution. A more recent study estimated that lithium-ion batteries cause 710 fires at",
+      "statement": "其余成本主要由环境和社会承担，表现为温室气体排放和空气污染。",
+      "jurisdiction": "英国",
+      "product": "废物流中的锂离子电池（不限于电子烟电池）",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "评估转引 Eunomia (2021)，脚注154；不限于电子烟，未载样本和估算细节。"
+    },
+    {
+      "fact_id": "UKIA-16-F034",
+      "source_id": "UKIA",
+      "locator": "L3696-L3709",
+      "pinpoint": "第255段",
+      "quote": "and air pollution. A more recent study estimated that lithium-ion batteries cause 710 fires at \n                                            \n152  Eunomia (2023), Analysis of the Market for Vapes: Exploring the environmental impacts of single-use vapes, \nhttps://sciencesearch.defra.gov.uk/ProjectDetails?ProjectId=21447 \n153  Eunomia (2023), Analysis of the Market for Vapes: Exploring the environmental impacts of single-use vapes, \nhttps://sciencesearch.defra.gov.uk/ProjectDetails?ProjectId=21447 \n154  Eunomia (2021), Cutting Lithium-Ion Battery Fires In The Waste Industry, https://eunomia.eco/reports/cutting-lithium-ion-battery-fires-in-the-\nwaste-industry/  \n \n \n63  \n \n \nwastes sites and waste trucks per year 155 , however as data is not available for the proportion",
+      "statement": "评估另引一项较新的研究，估计废物场所和垃圾运输车辆每年发生710起锂离子电池火灾；不能据此确定电子烟电池火灾数。",
+      "jurisdiction": "英国影响评估引用；该研究地域未单列",
+      "product": "废物流中的锂离子电池（不限于电子烟电池）",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "第255段跨页原句；脚注155列 Material Focus (2022)。具体地域覆盖及估计方法未载。",
+      "value": 710,
+      "unit": "起/年",
+      "population": "废物场所和垃圾运输车辆的锂离子电池火灾",
+      "denominator": "不适用：年度起数",
+      "period": "每年；观察年份未载，脚注155引2022年研究",
+      "dataset_id": "Material-Focus-2022-battery-fires"
+    },
+    {
+      "fact_id": "UKIA-16-F035",
+      "source_id": "UKIA",
+      "locator": "L3709-L3711",
+      "pinpoint": "第255段",
+      "quote": "wastes sites and waste trucks per year 155 , however as data is not available for the proportion \nof these fires attributable to the batteries in disposable vapes, it has not been possible to \nmonetise the benefits associated with the reduced cost of fires.",
+      "statement": "由于缺乏上述火灾中可归因于一次性电子烟电池的比例，评估未能将避免火灾成本的收益货币化。",
+      "jurisdiction": "英国",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "环境影响",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F036",
+      "source_id": "UKIA",
+      "locator": "L3714-L3717",
+      "pinpoint": "第256段、表33表头",
+      "quote": "256. For the EANDCB, costs and benefits have been identified in Table 33 as being direct to \nbusiness: \nTable 33: Direct impacts to business as a result of the ban \nGroup Affected Impact Cost / Benefit One -off / Ongoing",
+      "statement": "评估用表33为 EANDCB 计算列出企业直接影响，按受影响群体、影响项目、成本或收益、一次性或持续性分类。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F037",
+      "source_id": "UKIA",
+      "locator": "L3718-L3719",
+      "pinpoint": "表33，制造商栏／熟悉新规行",
+      "quote": "Manufacturers \nFamiliarisation costs Cost One-off",
+      "statement": "表33将制造商熟悉新规列为禁令的直接影响，性质为一次性成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的成本收益分类，非实测损益；表头见L3716-L3717。"
+    },
+    {
+      "fact_id": "UKIA-16-F038",
+      "source_id": "UKIA",
+      "locator": "L3718-L3720",
+      "pinpoint": "表33，制造商栏／失去一次性电子烟销售利润行",
+      "quote": "Manufacturers \nFamiliarisation costs Cost One-off \nLoss of profit from sale of disposable vapes Cost Ongoing",
+      "statement": "表33将制造商失去一次性电子烟销售利润列为禁令的直接影响，性质为持续性成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的成本收益分类，非实测损益；表头见L3716-L3717。"
+    },
+    {
+      "fact_id": "UKIA-16-F039",
+      "source_id": "UKIA",
+      "locator": "L3718-L3723",
+      "pinpoint": "表33，制造商栏／为生产替代产品而投资设备行",
+      "quote": "Manufacturers \nFamiliarisation costs Cost One-off \nLoss of profit from sale of disposable vapes Cost Ongoing \nCapital investment cost for production of \nalternative items \nCost One-off",
+      "statement": "表33将制造商为生产替代产品而投资设备列为禁令的直接影响，性质为一次性成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的成本收益分类，非实测损益；表头见L3716-L3717。"
+    },
+    {
+      "fact_id": "UKIA-16-F040",
+      "source_id": "UKIA",
+      "locator": "L3724-L3726",
+      "pinpoint": "表33，进口商／重新贴牌商栏／熟悉新规行",
+      "quote": "Importers/re-\nbranders \nFamiliarisation costs Cost One-off",
+      "statement": "表33将进口商／重新贴牌商熟悉新规列为禁令的直接影响，性质为一次性成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的成本收益分类，非实测损益；表头见L3716-L3717。"
+    },
+    {
+      "fact_id": "UKIA-16-F041",
+      "source_id": "UKIA",
+      "locator": "L3724-L3727",
+      "pinpoint": "表33，进口商／重新贴牌商栏／失去一次性电子烟销售利润行",
+      "quote": "Importers/re-\nbranders \nFamiliarisation costs Cost One-off \nLoss of profit from sale of disposable vapes Cost Ongoing",
+      "statement": "表33将进口商／重新贴牌商失去一次性电子烟销售利润列为禁令的直接影响，性质为持续性成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的成本收益分类，非实测损益；表头见L3716-L3717。"
+    },
+    {
+      "fact_id": "UKIA-16-F042",
+      "source_id": "UKIA",
+      "locator": "L3728",
+      "pinpoint": "表33，批发商栏／熟悉新规行",
+      "quote": "Wholesalers Familiarisation costs Cost One-off Loss of profit from sale of disposable vapes Cost Ongoing",
+      "statement": "表33将批发商熟悉新规列为禁令的直接影响，性质为一次性成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的成本收益分类，非实测损益；表头见L3716-L3717。"
+    },
+    {
+      "fact_id": "UKIA-16-F043",
+      "source_id": "UKIA",
+      "locator": "L3728",
+      "pinpoint": "表33，批发商栏／失去一次性电子烟销售利润行",
+      "quote": "Wholesalers Familiarisation costs Cost One-off Loss of profit from sale of disposable vapes Cost Ongoing",
+      "statement": "表33将批发商失去一次性电子烟销售利润列为禁令的直接影响，性质为持续性成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的成本收益分类，非实测损益；表头见L3716-L3717。"
+    },
+    {
+      "fact_id": "UKIA-16-F044",
+      "source_id": "UKIA",
+      "locator": "L3729-L3730",
+      "pinpoint": "表33，零售商栏／熟悉新规行",
+      "quote": "Retailers \nFamiliarisation costs Cost One-off",
+      "statement": "表33将零售商熟悉新规列为禁令的直接影响，性质为一次性成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的成本收益分类，非实测损益；表头见L3716-L3717。"
+    },
+    {
+      "fact_id": "UKIA-16-F045",
+      "source_id": "UKIA",
+      "locator": "L3729-L3731",
+      "pinpoint": "表33，零售商栏／失去一次性电子烟销售利润行",
+      "quote": "Retailers \nFamiliarisation costs Cost One-off \nLoss of profit from sale of disposable vapes Cost Ongoing",
+      "statement": "表33将零售商失去一次性电子烟销售利润列为禁令的直接影响，性质为持续性成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的成本收益分类，非实测损益；表头见L3716-L3717。"
+    },
+    {
+      "fact_id": "UKIA-16-F046",
+      "source_id": "UKIA",
+      "locator": "L3729-L3732",
+      "pinpoint": "表33，零售商栏／处理过剩库存行",
+      "quote": "Retailers \nFamiliarisation costs Cost One-off \nLoss of profit from sale of disposable vapes Cost Ongoing \nExcess stock costs Cost One-off",
+      "statement": "表33将零售商处理过剩库存列为禁令的直接影响，性质为一次性成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的成本收益分类，非实测损益；表头见L3716-L3717。"
+    },
+    {
+      "fact_id": "UKIA-16-F047",
+      "source_id": "UKIA",
+      "locator": "L3729-L3733",
+      "pinpoint": "表33，零售商栏／节省燃料费用行",
+      "quote": "Retailers \nFamiliarisation costs Cost One-off \nLoss of profit from sale of disposable vapes Cost Ongoing \nExcess stock costs Cost One-off \nReduction in fuel costs  Benefit Ongoing",
+      "statement": "表33将零售商节省燃料费用列为禁令的直接影响，性质为持续性收益。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的成本收益分类，非实测损益；表头见L3716-L3717。"
+    },
+    {
+      "fact_id": "UKIA-16-F048",
+      "source_id": "UKIA",
+      "locator": "L3735-L3737",
+      "pinpoint": "第257段",
+      "quote": "257. Most of the direct costs and benefits to business have been monetised. As there is no \nevidence to suggest domestic manufacture, we have only discussed these impacts \nqualitatively. Additionally, a couple of direct impacts to retailers have not been monetised,",
+      "statement": "评估仅对国内制造商受到的影响作定性讨论，因为未掌握国内制造的证据。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F049",
+      "source_id": "UKIA",
+      "locator": "L3737-L3741",
+      "pinpoint": "第257段",
+      "quote": "qualitatively. Additionally, a couple of direct impacts to retailers have not been monetised, \nnamely excess stock costs and a reduction in fuel costs. It is not expected that retailers will \nincur excess stock costs as there will be an implementation period of at least 6 months to \nexhaust stocks which was deemed sufficient with support from the consultation, and the \nreduction in fuel costs will be negligible.",
+      "statement": "零售商的过剩库存成本未货币化：评估预计至少有6个月可消化库存，并认为咨询结果支持该时长足够。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F050",
+      "source_id": "UKIA",
+      "locator": "L3737-L3741",
+      "pinpoint": "第257段",
+      "quote": "qualitatively. Additionally, a couple of direct impacts to retailers have not been monetised, \nnamely excess stock costs and a reduction in fuel costs. It is not expected that retailers will \nincur excess stock costs as there will be an implementation period of at least 6 months to \nexhaust stocks which was deemed sufficient with support from the consultation, and the \nreduction in fuel costs will be negligible.",
+      "statement": "评估认为零售商节省的燃料费用可忽略，未予货币化。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F051",
+      "source_id": "UKIA",
+      "locator": "L3743-L3745",
+      "pinpoint": "第258段",
+      "quote": "258. Familiarisation costs . These costs are necessary for businesses currently \nselling/supplying disposable vapes to understand the new regulations and ensure \ncompliance.",
+      "statement": "评估将现有一次性电子烟销售或供应企业为理解新规、确保合规而付出的成本视为熟悉新规的成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F052",
+      "source_id": "UKIA",
+      "locator": "L3747-L3750",
+      "pinpoint": "第259段",
+      "quote": "259. Loss of profit from sale of disposable vapes. There is a direct ban on business activity \nas businesses will no longer be able sell disposable vapes. And so, there will be a loss of \nprofit to businesses in the supply chain as a result of the removal of disposable vapes from \nthe market. The potential profit gained through the sale of alternative items is indirect",
+      "statement": "评估将供应链企业失去一次性电子烟销售利润列为直接影响，因为禁令直接限制销售活动。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F053",
+      "source_id": "UKIA",
+      "locator": "L3750-L3752",
+      "pinpoint": "第259段",
+      "quote": "the market. The potential profit gained through the sale of alternative items is indirect \nbecause this benefit is dependent on the behaviour of consumers changing to alternative \nvaping products as a result of the ban.",
+      "statement": "评估将替代产品的潜在销售利润归为间接收益，因为收益取决于消费者是否转购。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F054",
+      "source_id": "UKIA",
+      "locator": "L3764-L3768",
+      "pinpoint": "第260段",
+      "quote": "6 months’ worth of stock (i.e. longer than the implementation period), it is likely that they will \nface costs to dispose of the remaining stock that could not be sold ahead of implementation \nin order to remove stock that is not in compliance with the new regulations. However, as \nthere was support in the consultation that the implementation period must be no shorter than \n6 months, it is unlikely that there will be excess stock costs.",
+      "statement": "若库存超过约6个月的销量，评估认为零售商可能需付费处置实施前未售出的不合规库存；这不是已发生的成本。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F055",
+      "source_id": "UKIA",
+      "locator": "L3770-L3773",
+      "pinpoint": "第261段",
+      "quote": "261. Reduction in fuel costs to retailers.  Businesses will no longer be able to sell disposable \nvapes and so will no longer be able to transport these goods to their premise for sale. It is \nmore likely that businesses will switch to reusable vapes and their refill components which \nwill likely be lighter overall in their ratio than disposable vapes.",
+      "statement": "评估预计零售商改运可重复使用设备和补充件后，按实际组合计算的货物总重量可能较轻。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F056",
+      "source_id": "UKIA",
+      "locator": "L3775-L3781",
+      "pinpoint": "第262段",
+      "quote": "262. Capital investment costs to manufacturers. As a result of the ban on disposable vapes, \nmanufacturers will either exit the market or adjust by changing their production with capital \nequipment to produce alternative items. As there is no evidence of domestic manufacturers, \nfrom an illustrative perspective we feel it would be more likely that manufacturers would \nswitch to producing alternative items. Therefore, one-off capital investment would be \nrequired to ensure new products are compliant with the new regulations (i.e. not considered \ndisposable vapes under the definition in legislation).",
+      "statement": "在无国内制造商证据的情况下，评估仅作示例分析：制造商可退出或转产；若转产，预计需一次性投资设备，使新产品不落入法规的一次性电子烟定义。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F057",
+      "source_id": "UKIA",
+      "locator": "L3782-L3784",
+      "pinpoint": "表34标题与表头",
+      "quote": "EANDCB calculation \nTable 34: EANDCB estimate (2023 prices) \nGroup Affected Direct Impact NPV Estimate   (to 1 decimal place)",
+      "statement": "表34列示 EANDCB 计算使用的企业直接影响净现值（NPV），按2023年价格、保留一位小数报告。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的事前影响评估；属情景分析，不是禁令实施后的实测结果。"
+    },
+    {
+      "fact_id": "UKIA-16-F058",
+      "source_id": "UKIA",
+      "locator": "L3785-L3787",
+      "pinpoint": "表34，进口商／重新贴牌商／熟悉新规成本",
+      "quote": "Importers/re-\nbranders  \nFamiliarisation costs £0.0",
+      "statement": "表34中，进口商／重新贴牌商的熟悉新规成本净现值列作 £0.0（2023年价格，显示至一位小数；金额倍率未载）。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "表34模型估计；表头见L3783-L3784。未换算为绝对英镑；显示为0.0不代表精确为零。",
+      "value": 0.0,
+      "unit": "£（按表列数值；倍率未知）",
+      "population": "进口商／重新贴牌商",
+      "denominator": "不适用：直接影响的净现值",
+      "period": "评估期未载；价格基年2023"
+    },
+    {
+      "fact_id": "UKIA-16-F059",
+      "source_id": "UKIA",
+      "locator": "L3785-L3788",
+      "pinpoint": "表34，进口商／重新贴牌商／一次性电子烟销售利润损失",
+      "quote": "Importers/re-\nbranders  \nFamiliarisation costs £0.0 \nLoss of profit from sales of disposable vapes £2,651.2",
+      "statement": "表34中，进口商／重新贴牌商的一次性电子烟销售利润损失净现值列作 £2,651.2（2023年价格，显示至一位小数；金额倍率未载）。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "表34模型估计；表头见L3783-L3784。未换算为绝对英镑；显示为0.0不代表精确为零。",
+      "value": 2651.2,
+      "unit": "£（按表列数值；倍率未知）",
+      "population": "进口商／重新贴牌商",
+      "denominator": "不适用：直接影响的净现值",
+      "period": "评估期未载；价格基年2023"
+    },
+    {
+      "fact_id": "UKIA-16-F060",
+      "source_id": "UKIA",
+      "locator": "L3789",
+      "pinpoint": "表34，批发商／熟悉新规成本",
+      "quote": "Wholesalers  Familiarisation costs £0.0 Loss of profit from sales of disposable vapes £2,410.2",
+      "statement": "表34中，批发商的熟悉新规成本净现值列作 £0.0（2023年价格，显示至一位小数；金额倍率未载）。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "表34模型估计；表头见L3783-L3784。未换算为绝对英镑；显示为0.0不代表精确为零。",
+      "value": 0.0,
+      "unit": "£（按表列数值；倍率未知）",
+      "population": "批发商",
+      "denominator": "不适用：直接影响的净现值",
+      "period": "评估期未载；价格基年2023"
+    },
+    {
+      "fact_id": "UKIA-16-F061",
+      "source_id": "UKIA",
+      "locator": "L3789",
+      "pinpoint": "表34，批发商／一次性电子烟销售利润损失",
+      "quote": "Wholesalers  Familiarisation costs £0.0 Loss of profit from sales of disposable vapes £2,410.2",
+      "statement": "表34中，批发商的一次性电子烟销售利润损失净现值列作 £2,410.2（2023年价格，显示至一位小数；金额倍率未载）。",
+      "jurisdiction": "英国影响评估（英格兰政策影响）",
+      "product": "一次性电子烟（disposable vapes）及其替代品",
+      "family": "企业直接影响",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "表34模型估计；表头见L3783-L3784。未换算为绝对英镑；显示为0.0不代表精确为零。",
+      "value": 2410.2,
+      "unit": "£（按表列数值；倍率未知）",
+      "population": "批发商",
+      "denominator": "不适用：直接影响的净现值",
+      "period": "评估期未载；价格基年2023"
+    }
+  ],
+  "origin_id": "Defra-UKIA-2024-176",
+  "version_status": "uncertain",
+  "version_basis": "指定来源标为UKIA 2024/176，年份2024；节选含第240—262段及表33、表34开头，属于事前影响评估而非法规正文。只有分段快照，不能据此核定截至2026-12-22的版本或相关法律状态。",
+  "dataset_id": null,
+  "gap": "已读L3564-L3789；首行接续前段，末行止于表34批发商行。已抽取情景假设、未估值原因、环境研究转引和表内直接影响。表12、表34后续行、完整金额单位及评估期、标题所指表40、法规正文与附件均不在本批；不外推税额、总NPV或法定实施日期。脚注150—155仅作出处，未核原作。电池火灾估计不可当作电子烟归因数，两项研究亦不足以证明增长趋势。"
+}

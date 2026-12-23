@@ -168,7 +168,7 @@ def _produce(api, country, as_of, folder, chapters):
             publish(path, html)
         html = "\n".join(fragments.values())
     else:
-        candidate = folder / f"{country}_{as_of}.html"
+        candidate = folder / f"{country}.html"
         render_report.render(candidate)
         html = candidate.read_text(encoding="utf8")
         paths = [out / candidate.name]

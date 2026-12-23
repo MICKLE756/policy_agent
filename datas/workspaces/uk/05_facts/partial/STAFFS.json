@@ -1,0 +1,194 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F85438faf20f8-1-1",
+      "source_id": "STAFFS",
+      "locator": "L81",
+      "pinpoint": "Community，20 July 2026，禁令出台及目的",
+      "quote": "The ban’s introduction in June 2025 set out to protect young people’s health and prevent litter flooding the country’s high streets.",
+      "statement": "据郡议会，一次性电子烟禁令于2025年6月推出；原文未给出具体日期。",
+      "jurisdiction": "英格兰斯塔福德郡（Staffordshire）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "禁令时间",
+      "topics": [
+        "single-use"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-06",
+      "event_type": "推出（introduction）",
+      "legal_status": "地方新闻稿回顾已推出的禁令；未核法定生效条款及地域边界。"
+    },
+    {
+      "fact_id": "F85438faf20f8-1-4",
+      "source_id": "STAFFS",
+      "locator": "L83",
+      "pinpoint": "Community，20 July 2026，销售变化与执法重点",
+      "quote": "While the sale of single use vapes has decreased, the fight against illegal and oversized products, the shops that sell them and their sales to under 18s continues.",
+      "statement": "郡议会称一次性电子烟销售已减少，未给出降幅、比较期间或销售数据的地域范围。",
+      "jurisdiction": "英格兰斯塔福德郡（Staffordshire）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "销售变化",
+      "topics": [
+        "single-use",
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-07-20",
+      "method": "地方新闻稿定性描述；没有销量、样本或对照，不能由此识别禁令的净效果。"
+    },
+    {
+      "fact_id": "F85438faf20f8-1-7",
+      "source_id": "STAFFS",
+      "locator": "L85",
+      "pinpoint": "Community，20 July 2026，上年执法结果",
+      "quote": "Last year, Staffordshire County Council’s Trading Standards service seized over&nbsp;18,000 illegal vapes worth approximately £250,000.",
+      "statement": "郡贸易标准部门（Trading Standards service）上年查获超过18,000件非法电子烟。",
+      "jurisdiction": "英格兰斯塔福德郡（Staffordshire）",
+      "product": "非法电子烟（illegal vapes）",
+      "family": "查获数量",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "summary",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "value": 18000,
+      "value_qualifier": "严格大于",
+      "unit": "件",
+      "population": "郡贸易标准部门上年查获的非法电子烟",
+      "period": "Last year（以2026年7月20日刊发日为参照，即2025年；具体起止日未载）",
+      "denominator": "不适用：执法总数或总额，非比率。",
+      "method": "郡议会新闻稿报告的地方执法结果；未提供逐案记录、估值方法或去重口径。"
+    },
+    {
+      "fact_id": "F85438faf20f8-1-9",
+      "source_id": "STAFFS",
+      "locator": "L85",
+      "pinpoint": "Community，20 July 2026，上年执法结果",
+      "quote": "Officers also worked with Staffordshire Police and district and borough colleagues to close 13 premises selling illicit tobacco goods.",
+      "statement": "执法人员上年与斯塔福德郡警方（Staffordshire Police）及区、市镇同事合作，关闭了13处销售非法烟草制品的场所。",
+      "jurisdiction": "英格兰斯塔福德郡（Staffordshire）",
+      "product": "非法烟草制品（illicit tobacco goods），未指明为电子烟",
+      "family": "场所关闭",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "value": 13,
+      "value_qualifier": "等于",
+      "unit": "处",
+      "population": "联合行动关闭的非法烟草制品销售场所",
+      "period": "Last year（以2026年7月20日刊发日为参照，即2025年；具体起止日未载）",
+      "denominator": "不适用：执法总数或总额，非比率。",
+      "method": "郡议会新闻稿报告的地方执法结果；未提供逐案记录、估值方法或去重口径。"
+    },
+    {
+      "fact_id": "F85438faf20f8-1-10",
+      "source_id": "STAFFS",
+      "locator": "L91",
+      "pinpoint": "Community，20 July 2026，Anthony Screen 引语",
+      "quote": "“This latest result demonstrates our determination to tackle illicit trade, protect consumers and support businesses that operate within the law. Those who seek to profit from illegal products at the expense of public health, community wellbeing and our environment should be in no doubt that enforcement action will be taken.”",
+      "statement": "郡议会主管社区安全与韧性的内阁成员 Anthony Screen 表示，将对以非法产品牟利、损害公共利益者采取执法行动；这是公开表态，不是新增处罚决定。",
+      "jurisdiction": "英格兰斯塔福德郡（Staffordshire）",
+      "product": "非法产品（illegal products），语境为非法贸易",
+      "family": "执法表态",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "execution",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2026-07-20",
+      "method": "斯塔福德郡议会（Staffordshire County Council）新闻稿自述；不是独立评估。"
+    },
+    {
+      "fact_id": "F85438faf20f8-1-11",
+      "source_id": "STAFFS",
+      "locator": "L93",
+      "pinpoint": "Community，20 July 2026，零售商与预防教育",
+      "quote": "Officers also work with retailers to ensure they are aware of their legal responsibilities, including the requirement to operate effective age verification policies.",
+      "statement": "执法人员与零售商合作，帮助其了解包括年龄核验在内的法律责任。",
+      "jurisdiction": "英格兰斯塔福德郡（Staffordshire）",
+      "product": "电子烟",
+      "family": "零售指导",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-07-20",
+      "method": "斯塔福德郡议会（Staffordshire County Council）新闻稿自述；不是独立评估。"
+    },
+    {
+      "fact_id": "F85438faf20f8-1-13",
+      "source_id": "STAFFS",
+      "locator": "L93",
+      "pinpoint": "Community，20 July 2026，零售商与预防教育",
+      "quote": "The service also supports wider education and prevention activity, delivered with public health and community safety partners, to raise awareness of the health risks associated with vaping among children and young people.",
+      "statement": "郡贸易标准部门支持与公共卫生和社区安全伙伴共同开展教育和预防活动，以提高对儿童和年轻人使用电子烟健康风险的认识。",
+      "jurisdiction": "英格兰斯塔福德郡（Staffordshire）",
+      "product": "电子烟",
+      "family": "预防教育",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-07-20",
+      "method": "斯塔福德郡议会（Staffordshire County Council）新闻稿自述；不是独立评估。"
+    },
+    {
+      "fact_id": "F85438faf20f8-1-14",
+      "source_id": "STAFFS",
+      "locator": "L95",
+      "pinpoint": "Community，20 July 2026，公众举报方式",
+      "quote": "People can report their concerns to Trading Standards on the confidential helpline on 01785 330356 or on the&nbsp; Trading Standards webpage.",
+      "statement": "公众可拨打保密热线01785 330356，或通过贸易标准部门网页向该部门反映问题。",
+      "jurisdiction": "英格兰斯塔福德郡（Staffordshire）",
+      "product": "电子烟（本文语境）",
+      "family": "举报渠道",
+      "topics": [
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-07-20",
+      "method": "郡议会在刊发日公布的举报渠道；没有举报量或处理结果。"
+    }
+  ]
+}

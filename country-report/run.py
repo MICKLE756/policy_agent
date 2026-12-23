@@ -7,14 +7,14 @@ from pathlib import Path
 
 logger = logging.getLogger(__name__)
 
-from cli import prepare
+from cli import open_api, prepare
 from core.flow.host import EngineQaFailed, run_engine, run_stage
 from core.flow.evidence import prepare_evidence
 from core.flow.pipeline import produce
 from core.flow.stages import ensure_k0
 from core.local.acquire import download_sources
 from core.local.addresses import project_addresses
-from core.remote.api import Api
+from core.local.sources import reuse_historical_snapshot
 
 USAGE = "用法：python country-report/run.py [国家代码]"
 
@@ -39,17 +39,19 @@ def main(argv: list[str]) -> int:
         print(USAGE)
         return 0
     country, as_of = prepare(argv[1:])
-    api = Api()
-    ensure_k0(country, as_of, api)                                            # 步1 K0
-    run_stage(country, "a1", as_of, api)                                      # 步2 A1
-    inventory_path = run_stage(country, "landscape", as_of, api)["inventory"]  # 步3 版图
-    project_addresses(country, inventory_path, as_of)                         # 步4a 投影地址
-    download_sources(country, as_of)                                          # 步4b 下载
-    folder = prepare_evidence(api, country, as_of, fresh=True)
-    run_stage(country, "policy-world", as_of, api)
-    run_stage(country, "product-implications", as_of, api)
-    run_engine_with_repair(country, as_of, api)
-    produce(api, country, as_of, folder)
+    historical = reuse_historical_snapshot(country, as_of)
+    with open_api() as api:
+        ensure_k0(country, as_of, api)                                            # 步1 K0
+        run_stage(country, "a1", as_of, api)                                      # 步2 A1
+        inventory_path = run_stage(country, "landscape", as_of, api)["inventory"]  # 步3 版图
+        project_addresses(country, inventory_path, as_of)                         # 步4a 投影地址
+        if historical is None:
+            download_sources(country, as_of)                                      # 步4b 下载
+        folder = prepare_evidence(api, country, as_of, fresh=True)
+        run_stage(country, "policy-world", as_of, api)
+        run_stage(country, "product-implications", as_of, api)
+        run_engine_with_repair(country, as_of, api)
+        produce(api, country, as_of, folder)
     return 0
 
 

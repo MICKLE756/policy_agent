@@ -1,0 +1,2208 @@
+{
+  "Facts": [
+    {
+      "fact_id": "TRPR26-599-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L599-L600",
+      "pinpoint": "reg. 20(1)(a)",
+      "quote": "20. —(1) In the case of cigarettes, the emissions information means—&#xD;\n(a) the tar, nicotine and carbon monoxide emission levels (“TNCO emissions”) by brand and variant name, measured in compliance with regulation 14(1) and (2); and &#xD;",
+      "statement": "卷烟排放信息按品牌和变体名称列明依第14(1)、(2)条测得的焦油、尼古丁和一氧化碳排放水平（TNCO emissions）。",
+      "jurisdiction": "UK",
+      "product": "卷烟（cigarettes）",
+      "family": "成分与排放信息",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "emissions information"
+    },
+    {
+      "fact_id": "TRPR26-599-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L599-L601",
+      "pinpoint": "reg. 20(1)(b)",
+      "quote": "20. —(1) In the case of cigarettes, the emissions information means—&#xD;\n(a) the tar, nicotine and carbon monoxide emission levels (“TNCO emissions”) by brand and variant name, measured in compliance with regulation 14(1) and (2); and &#xD;\n(b) where available to a producer, information on other emissions and their levels (“non-TNCO emissions”), by brand and variant name. &#xD;",
+      "statement": "生产者可取得资料时，卷烟排放信息还包括按品牌和变体名称列示的其他排放物及其水平（non-TNCO emissions）。",
+      "jurisdiction": "UK",
+      "product": "卷烟（cigarettes）",
+      "family": "成分与排放信息",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "emissions information"
+    },
+    {
+      "fact_id": "TRPR26-602-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L602",
+      "pinpoint": "reg. 20(2)",
+      "quote": "(2) In the case of a tobacco product other than cigarettes, the emissions information means information about the product's TNCO and non-TNCO emissions by brand and variant name, so far as the information is available to the producer.&#xD;",
+      "statement": "对非卷烟烟草制品，排放信息按品牌和变体名称列出TNCO与非TNCO排放，以生产者可取得的资料为限。",
+      "jurisdiction": "UK",
+      "product": "卷烟以外的烟草制品",
+      "family": "成分与排放信息",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "emissions information"
+    },
+    {
+      "fact_id": "TRPR26-603-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L603",
+      "pinpoint": "reg. 20(3)",
+      "quote": "(3) The emissions information must set out a description of the methods of measurement used for measuring emissions for the purposes of paragraphs (1)(b) and (2).&#xD;",
+      "statement": "排放信息须说明测量方法。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "成分与排放信息",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "排放信息须说明测量方法。",
+      "conditions": "只针对第20(1)(b)及(2)条所涉排放测量。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-605-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L605-L606",
+      "pinpoint": "reg. 20A(1)(a)",
+      "quote": "20A. — (1)   A producer of cigarettes or hand rolling tobacco which contain an additive listed in Schedule 2 must— &#xD;\n(a) carry out the study specified in regulation 20B in respect of that additive; and &#xD;",
+      "statement": "生产者须针对所列添加剂开展第20B条规定的研究。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "生产者须针对所列添加剂开展第20B条规定的研究。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-605-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L605-L607",
+      "pinpoint": "reg. 20A(1)(b)",
+      "quote": "20A. — (1)   A producer of cigarettes or hand rolling tobacco which contain an additive listed in Schedule 2 must— &#xD;\n(a) carry out the study specified in regulation 20B in respect of that additive; and &#xD;\n(b) on or before the relevant deadline, submit a report on the results of the study to the Secretary of State [ F38 and, where the product is an NI tobacco product, to ] the European Commission. &#xD;",
+      "statement": "生产者须在适用截止日或之前向国务大臣（Secretary of State）提交研究结果报告。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "生产者须在适用截止日或之前向国务大臣（Secretary of State）提交研究结果报告。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-607-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L607",
+      "pinpoint": "reg. 20A(1)(b)",
+      "quote": "(b) on or before the relevant deadline, submit a report on the results of the study to the Secretary of State [ F38 and, where the product is an NI tobacco product, to ] the European Commission. &#xD;",
+      "statement": "属于NI tobacco product的产品，生产者还须在相同期限内向欧洲委员会（European Commission）提交报告。",
+      "jurisdiction": "UK（NI tobacco product）",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "属于NI tobacco product的产品，生产者还须在相同期限内向欧洲委员会（European Commission）提交报告。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-608-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L608-L609",
+      "pinpoint": "reg. 20A(2)(a)",
+      "quote": "(2)   The report must include— &#xD;\n(a) an executive summary; &#xD;",
+      "statement": "研究结果报告须包括执行摘要。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "研究结果报告须包括执行摘要。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-608-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L608-L611",
+      "pinpoint": "reg. 20A(2)(b)(i)",
+      "quote": "(2)   The report must include— &#xD;\n(a) an executive summary; &#xD;\n(b) a comprehensive overview— &#xD;\n(i) compiling the available scientific literature on the additive concerned; and &#xD;",
+      "statement": "研究结果报告须包括汇集该添加剂现有科学文献的综合概述。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "研究结果报告须包括汇集该添加剂现有科学文献的综合概述。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-608-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L608-L612",
+      "pinpoint": "reg. 20A(2)(b)(ii)",
+      "quote": "(2)   The report must include— &#xD;\n(a) an executive summary; &#xD;\n(b) a comprehensive overview— &#xD;\n(i) compiling the available scientific literature on the additive concerned; and &#xD;\n(ii) summarising the data, whether published or not, which is available to the producer on the effects of that additive; and &#xD;",
+      "statement": "研究结果报告须包括综合概述中对生产者掌握的该添加剂影响数据的总结，不论数据是否发表。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "研究结果报告须包括综合概述中对生产者掌握的该添加剂影响数据的总结，不论数据是否发表。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-608-4",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L608-L613",
+      "pinpoint": "reg. 20A(2)(c)",
+      "quote": "(2)   The report must include— &#xD;\n(a) an executive summary; &#xD;\n(b) a comprehensive overview— &#xD;\n(i) compiling the available scientific literature on the additive concerned; and &#xD;\n(ii) summarising the data, whether published or not, which is available to the producer on the effects of that additive; and &#xD;\n(c) such supplementary information regarding the additive as the [ F39 appropriate authority may request ] . &#xD;",
+      "statement": "研究结果报告须包括适当机关（appropriate authority）可能要求的有关该添加剂的补充资料。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "研究结果报告须包括适当机关（appropriate authority）可能要求的有关该添加剂的补充资料。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-614-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L614-L615",
+      "pinpoint": "reg. 20A(3)(a)",
+      "quote": "(3)   The relevant deadline is— &#xD;\n(a) 1st July 2018 where paragraph (1) applies to a producer on 1st January 2017; or &#xD;",
+      "statement": "若第(1)款在2017年1月1日适用于该生产者，报告截止日为2018年7月1日。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2018-07-01",
+      "actor": "该产品的生产者",
+      "action": "若第(1)款在2017年1月1日适用于该生产者，报告截止日为2018年7月1日。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-614-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L614-L616",
+      "pinpoint": "reg. 20A(3)(b)",
+      "quote": "(3)   The relevant deadline is— &#xD;\n(a) 1st July 2018 where paragraph (1) applies to a producer on 1st January 2017; or &#xD;\n(b) in any other case, 18 months after the day paragraph (1) first applies to a producer in respect of a particular additive. &#xD;",
+      "statement": "其他情形下，截止日为第(1)款就特定添加剂首次适用于该生产者之日后18个月。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "其他情形下，截止日为第(1)款就特定添加剂首次适用于该生产者之日后18个月。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-617-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L617",
+      "pinpoint": "reg. 20A(4)",
+      "quote": "(4)   A producer must cooperate with a requirement of the [ F40 appropriate authority ] for the report submitted under paragraph (1)(b) to be peer reviewed by an independent scientific body. &#xD;",
+      "statement": "适当机关要求由独立科学机构对已提交报告作同行评审时，生产者须配合。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "适当机关要求由独立科学机构对已提交报告作同行评审时，生产者须配合。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-618-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L618-L620",
+      "pinpoint": "reg. 20A(5)",
+      "quote": "(5)   This regulation does not apply to a person who produces cigarettes or hand rolling tobacco containing an additive listed in Schedule 2 where— &#xD;\n(a) the person is a small or medium sized enterprise as defined in the Annex to Commission Recommendation 2003/361/ EC concerning the definition of micro, small and medium-sized enterprises [ F41 but, for the purposes of this regulation as it applies in Great Britain, with the modifications in paragraph (7) ] ; and &#xD;\n(b) the additive concerned is the subject of a report which has been submitted to the [ F42 appropriate authority ] by another producer. &#xD;",
+      "statement": "符合指定中小企业定义且另一生产者已就该添加剂向适当机关提交报告的生产者，不适用第20A条。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "符合指定中小企业定义且另一生产者已就该添加剂向适当机关提交报告的生产者，不适用第20A条。",
+      "conditions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "exceptions": "豁免仅限本条，不推及其他报告义务。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-621-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L621-L623",
+      "pinpoint": "reg. 20A(6)",
+      "quote": "[ F43 (6)   Regulations may amend the list of additives in Schedule 2 as it applies in Great Britain, which list must contain additives— &#xD;\n(a) for which initial indications, research, or regulation in jurisdictions outside Great Britain exist suggesting that they have one of the properties set out in regulation 20B(1)(a) to (d); and &#xD;\n(b) which are amongst the most commonly used additives by weight or number according to the reporting of ingredients pursuant to regulation 18. &#xD;",
+      "statement": "可通过规章修改适用于大不列颠的附表2添加剂清单。",
+      "jurisdiction": "UK（Great Britain）",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "有权制定规章者（本段未具名）",
+      "action": "可通过规章修改适用于大不列颠的附表2添加剂清单。",
+      "conditions": "清单须包含同时符合第(6)(a)、(b)项条件的添加剂；授权不证明已经改表。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-621-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L621-L623",
+      "pinpoint": "reg. 20A(6)(a)–(b)",
+      "quote": "[ F43 (6)   Regulations may amend the list of additives in Schedule 2 as it applies in Great Britain, which list must contain additives— &#xD;\n(a) for which initial indications, research, or regulation in jurisdictions outside Great Britain exist suggesting that they have one of the properties set out in regulation 20B(1)(a) to (d); and &#xD;\n(b) which are amongst the most commonly used additives by weight or number according to the reporting of ingredients pursuant to regulation 18. &#xD;",
+      "statement": "清单须包含同时符合两项标准的添加剂：初步迹象、研究或大不列颠以外法域的监管提示其具有第20B(1)(a)至(d)项之一的性质；且按第18条成分报告，以重量或数量衡量属于最常用添加剂之列。",
+      "jurisdiction": "UK（Great Britain）",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "制定清单的机关",
+      "action": "清单须包含同时符合两项标准的添加剂：初步迹象、研究或大不列颠以外法域的监管提示其具有第20B(1)(a)至(d)项之一的性质；且按第18条成分报告，以重量或数量衡量属于最常用添加剂之列。",
+      "conditions": "限于本条所指的产品、行为和信息。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-626-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L626",
+      "pinpoint": "reg. 20A(7)(a)(i)",
+      "quote": "(i) in paragraph 1, for “EUR 50 million, and/or an annual balance sheet total not exceeding EUR 43 million” there were substituted “£44,000,000, and/or an annual balance sheet not exceeding £38,000,000”; &#xD;",
+      "statement": "在大不列颠适用第20A条时，Commission Recommendation 2003/361/EC附件第2(1)条的EUR 50 million及／或年度资产负债表总额不超过EUR 43 million的措辞改读为£44,000,000及／或年度资产负债表不超过£38,000,000。",
+      "jurisdiction": "UK（Great Britain）",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "small or medium sized enterprise"
+    },
+    {
+      "fact_id": "TRPR26-627-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L627",
+      "pinpoint": "reg. 20A(7)(a)(ii)",
+      "quote": "(ii) in paragraph 2, for “EUR 10 million” there were substituted “£8,800,000”; &#xD;",
+      "statement": "在大不列颠适用第20A条时，Commission Recommendation 2003/361/EC附件第2(2)条的EUR 10 million改读为£8,800,000。",
+      "jurisdiction": "UK（Great Britain）",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "small or medium sized enterprise"
+    },
+    {
+      "fact_id": "TRPR26-628-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L628",
+      "pinpoint": "reg. 20A(7)(a)(iii)",
+      "quote": "(iii) in paragraph 3, for “EUR 2 million” there were substituted “£1,750,000”; &#xD;",
+      "statement": "在大不列颠适用第20A条时，Commission Recommendation 2003/361/EC附件第2(3)条的EUR 2 million改读为£1,750,000。",
+      "jurisdiction": "UK（Great Britain）",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "small or medium sized enterprise"
+    },
+    {
+      "fact_id": "TRPR26-630-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L630",
+      "pinpoint": "reg. 20A(7)(b)(i)",
+      "quote": "(i) in paragraph (2)(a), for “EUR 1 250 000” there were substituted “£1,100,000”; &#xD;",
+      "statement": "在大不列颠适用第20A条时，Commission Recommendation 2003/361/EC附件第3(2)(a)条的EUR 1 250 000改读为£1,100,000。",
+      "jurisdiction": "UK（Great Britain）",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "small or medium sized enterprise"
+    },
+    {
+      "fact_id": "TRPR26-631-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L631",
+      "pinpoint": "reg. 20A(7)(b)(ii)",
+      "quote": "(ii) in paragraph (2)(d), for “EUR 10 million” there were substituted “£8,800,000”; &#xD;",
+      "statement": "在大不列颠适用第20A条时，Commission Recommendation 2003/361/EC附件第3(2)(d)条的EUR 10 million改读为£8,800,000。",
+      "jurisdiction": "UK（Great Britain）",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "small or medium sized enterprise"
+    },
+    {
+      "fact_id": "TRPR26-632-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L632",
+      "pinpoint": "reg. 20A(7)(b)(iii)",
+      "quote": "(iii) in paragraph 5, for “by national or Community rules” there were substituted “under the law of Great Britain (or any part of it)”; &#xD;",
+      "statement": "在大不列颠适用第20A条时，Commission Recommendation 2003/361/EC附件第3(5)条的“by national or Community rules”改读为依据大不列颠或其任何部分的法律。",
+      "jurisdiction": "UK（Great Britain）",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "small or medium sized enterprise"
+    },
+    {
+      "fact_id": "TRPR26-633-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L633",
+      "pinpoint": "reg. 20A(7)(c)",
+      "quote": "(c) in Article 5, in paragraph (b), for “national law” there were substituted “the law of Great Britain (or any part of it)”. &#xD;",
+      "statement": "在大不列颠适用第20A条时，Commission Recommendation 2003/361/EC附件第5(b)条的“national law”改读为大不列颠或其任何部分的法律。",
+      "jurisdiction": "UK（Great Britain）",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "small or medium sized enterprise"
+    },
+    {
+      "fact_id": "TRPR26-634-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L634-L635",
+      "pinpoint": "reg. 20A(8)(a)",
+      "quote": "(8)   In this regulation “appropriate authority”— &#xD;\n(a) where the product is a GB tobacco product, means the Secretary of State; &#xD;",
+      "statement": "就GB tobacco product，第20A条的适当机关为国务大臣（Secretary of State）。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "appropriate authority"
+    },
+    {
+      "fact_id": "TRPR26-634-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L634-L638",
+      "pinpoint": "reg. 20A(8)(b)",
+      "quote": "(8)   In this regulation “appropriate authority”— &#xD;\n(a) where the product is a GB tobacco product, means the Secretary of State; &#xD;\n(b) where the product is an NI tobacco product, means— &#xD;\n(i) the Secretary of State, or &#xD;\n(ii) the European Commission. ] ] &#xD;",
+      "statement": "就NI tobacco product，第20A条的适当机关指国务大臣或欧洲委员会；该定义不改变第(1)(b)款明列的双重报送。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "appropriate authority"
+    },
+    {
+      "fact_id": "TRPR26-655-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L655-L656",
+      "pinpoint": "reg. 20B(1)(a)",
+      "quote": "20B. — (1)   The study referred to in regulation 20A(1)(a) must be a comprehensive study which examines whether an additive— &#xD;\n(a) contributes to the toxicity or addictiveness of the product concerned, and whether this has the effect of increasing the toxicity or addictiveness of the product to a significant or measurable degree; &#xD;",
+      "statement": "第20A(1)(a)条所要求的综合研究须审查添加剂是否促成毒性或成瘾性，以及是否因此使其增加至显著或可测量的程度。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "第20A(1)(a)条所要求的综合研究须审查添加剂是否促成毒性或成瘾性，以及是否因此使其增加至显著或可测量的程度。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-655-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L655-L657",
+      "pinpoint": "reg. 20B(1)(b)",
+      "quote": "20B. — (1)   The study referred to in regulation 20A(1)(a) must be a comprehensive study which examines whether an additive— &#xD;\n(a) contributes to the toxicity or addictiveness of the product concerned, and whether this has the effect of increasing the toxicity or addictiveness of the product to a significant or measurable degree; &#xD;\n(b) results in a characterising flavour; &#xD;",
+      "statement": "第20A(1)(a)条所要求的综合研究须审查添加剂是否导致特征性风味（characterising flavour）。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical",
+        "flavour"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "第20A(1)(a)条所要求的综合研究须审查添加剂是否导致特征性风味（characterising flavour）。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-658-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L658",
+      "pinpoint": "reg. 20B(1)(c)",
+      "quote": "(c) facilitates inhalation or nicotine uptake; &#xD;",
+      "statement": "第20A(1)(a)条所要求的综合研究须审查添加剂是否促进吸入或尼古丁摄取。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "第20A(1)(a)条所要求的综合研究须审查添加剂是否促进吸入或尼古丁摄取。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-659-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L659",
+      "pinpoint": "reg. 20B(1)(d)",
+      "quote": "(d) leads to the formation of substances that have CMR properties, and if so— &#xD;",
+      "statement": "第20A(1)(a)条所要求的综合研究须审查添加剂是否导致形成具有CMR性质的物质。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "第20A(1)(a)条所要求的综合研究须审查添加剂是否导致形成具有CMR性质的物质。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-659-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L659-L660",
+      "pinpoint": "reg. 20B(1)(d)(i)",
+      "quote": "(d) leads to the formation of substances that have CMR properties, and if so— &#xD;\n(i) in what quantities; and &#xD;",
+      "statement": "第20A(1)(a)条所要求的综合研究须如形成具有CMR性质的物质，审查其形成量。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "第20A(1)(a)条所要求的综合研究须如形成具有CMR性质的物质，审查其形成量。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-659-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L659-L661",
+      "pinpoint": "reg. 20B(1)(d)(ii)",
+      "quote": "(d) leads to the formation of substances that have CMR properties, and if so— &#xD;\n(i) in what quantities; and &#xD;\n(ii) whether this has the effect of increasing the CMR properties of the product concerned to a significant or measurable degree. &#xD;",
+      "statement": "第20A(1)(a)条所要求的综合研究须如形成具有CMR性质的物质，审查是否使产品的CMR性质增加至显著或可测量的程度。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "第20A(1)(a)条所要求的综合研究须如形成具有CMR性质的物质，审查是否使产品的CMR性质增加至显著或可测量的程度。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-662-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L662-L663",
+      "pinpoint": "reg. 20B(2)(a)",
+      "quote": "(2)   The study must also— &#xD;\n(a) take into account the intended use of the product concerned; &#xD;",
+      "statement": "第20A(1)(a)条所要求的综合研究须考虑产品的预期用途。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "第20A(1)(a)条所要求的综合研究须考虑产品的预期用途。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-664-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L664",
+      "pinpoint": "reg. 20B(2)(b)",
+      "quote": "(b) examine in particular the emissions resulting from the combustion process involving the additive concerned; and &#xD;",
+      "statement": "第20A(1)(a)条所要求的综合研究须特别审查涉及该添加剂的燃烧过程所产生的排放。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "第20A(1)(a)条所要求的综合研究须特别审查涉及该添加剂的燃烧过程所产生的排放。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-665-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L665",
+      "pinpoint": "reg. 20B(2)(c)",
+      "quote": "(c) examine the interaction of that additive with other ingredients contained in the product concerned. &#xD;",
+      "statement": "第20A(1)(a)条所要求的综合研究须审查该添加剂与同一产品其他成分的相互作用。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "第20A(1)(a)条所要求的综合研究须审查该添加剂与同一产品其他成分的相互作用。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-666-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L666",
+      "pinpoint": "reg. 20B(3)",
+      "quote": "(3)   Two or more producers who use the same additive in their products, in a comparable product composition, may carry out a joint study. ] &#xD;",
+      "statement": "两名或以上生产者若在组成可比的产品中使用同一添加剂，可以联合研究。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "两名或以上生产者若在组成可比的产品中使用同一添加剂，可以联合研究。",
+      "conditions": "产品含附表2所列添加剂；适用第20A(5)条豁免。",
+      "exceptions": "第20A(5)条：生产者符合指定中小企业定义（大不列颠按第(7)款修读），且另一生产者已就同一添加剂向适当机关提交报告，两条件须同时满足。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-671-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L671-L672",
+      "pinpoint": "reg. 21(1)(a)",
+      "quote": "21. —(1) A producer of a tobacco product must submit the following information to the Secretary of State—&#xD;\n(a) that producer's sales volumes in [ F44 the relevant part of the United ] Kingdom by brand and variant name, reported in sticks or kilograms (“sales volume data”); &#xD;",
+      "statement": "烟草制品生产者须向国务大臣（Secretary of State）按品牌和变体名称，以支或千克报告其在英国相关地区的销量。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "烟草制品生产者须向国务大臣（Secretary of State）按品牌和变体名称，以支或千克报告其在英国相关地区的销量。",
+      "conditions": "按第21(2)条申报上一日历年的相应资料。",
+      "exceptions": "第21(6)条：已按第22或24条提交的信息不必重复提交。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-673-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L673",
+      "pinpoint": "reg. 21(1)(b)",
+      "quote": "(b) any studies available to the producer, whether published or not, on market research and preferences of consumer groups (including in particular young people and current smokers), relating to ingredients and emissions in tobacco products (“market research data”); and &#xD;",
+      "statement": "烟草制品生产者须向国务大臣（Secretary of State）报送可获得的有关烟草制品成分与排放的市场研究和消费者群体偏好研究，不论发表与否，尤其包括年轻人和现有吸烟者。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "烟草制品生产者须向国务大臣（Secretary of State）报送可获得的有关烟草制品成分与排放的市场研究和消费者群体偏好研究，不论发表与否，尤其包括年轻人和现有吸烟者。",
+      "conditions": "按第21(2)条申报上一日历年的相应资料。",
+      "exceptions": "第21(6)条：已按第22或24条提交的信息不必重复提交。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-674-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L674",
+      "pinpoint": "reg. 21(1)(c)",
+      "quote": "(c) executive summaries of any market surveys the producer carries out when launching a new product. &#xD;",
+      "statement": "烟草制品生产者须向国务大臣（Secretary of State）报送其推出新产品时开展的任何市场调查的执行摘要。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "烟草制品生产者须向国务大臣（Secretary of State）报送其推出新产品时开展的任何市场调查的执行摘要。",
+      "conditions": "按第21(2)条申报上一日历年的相应资料。",
+      "exceptions": "第21(6)条：已按第22或24条提交的信息不必重复提交。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-675-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L675",
+      "pinpoint": "reg. 21(2)",
+      "quote": "(2) The information listed in paragraph (1)(a) to (c) must be submitted annually on or before 20th May each year and must relate to sales conducted, market research data that became available, and surveys carried out, during the preceding calendar year.&#xD;",
+      "statement": "每年5月20日或之前，生产者须报送上一日历年的销量、该年新可获得的市场研究资料和该年开展的调查。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "每年5月20日或之前，生产者须报送上一日历年的销量、该年新可获得的市场研究资料和该年开展的调查。",
+      "conditions": "限于本条所指的产品、行为和信息。",
+      "exceptions": "第21(6)条：已按第22或24条提交的信息不必重复提交。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-676-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L676",
+      "pinpoint": "reg. 21(3)",
+      "quote": "(3) The first submission under paragraph (2) must be made on or before 20th May 2018 in respect of the calendar year 2017.&#xD;",
+      "statement": "第(2)款下的首次年度报送须在2018年5月20日或之前完成，涵盖2017日历年。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2018-05-20",
+      "actor": "该产品的生产者",
+      "action": "第(2)款下的首次年度报送须在2018年5月20日或之前完成，涵盖2017日历年。",
+      "conditions": "限于本条所指的产品、行为和信息。",
+      "exceptions": "第21(6)条：已按第22或24条提交的信息不必重复提交。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-677-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L677",
+      "pinpoint": "reg. 21(4)",
+      "quote": "(4) Sales volume data relating to sales conducted during the period beginning with 20th May 2016 and ending with 31st December 2016, and any market research data and market surveys relating to the same period must be submitted on or before 20th May 2017.&#xD;",
+      "statement": "2016年5月20日至12月31日的销量及同期市场研究资料、调查须于2017年5月20日或之前报送。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2017-05-20",
+      "actor": "该产品的生产者",
+      "action": "2016年5月20日至12月31日的销量及同期市场研究资料、调查须于2017年5月20日或之前报送。",
+      "conditions": "限于本条所指的产品、行为和信息。",
+      "exceptions": "第21(6)条：已按第22或24条提交的信息不必重复提交。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-678-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L678-L679",
+      "pinpoint": "reg. 21(5)(a)",
+      "quote": "(5) So far as the information is available to a producer of a tobacco product—&#xD;\n(a) sales volume data relating to sales conducted during the calendar year 2015, and any market research data and market surveys relating to the same period, must be submitted on or before 19th November 2016; and &#xD;",
+      "statement": "在生产者可获得信息的范围内，2015日历年的销量及同期市场研究资料、调查须于2016年11月19日或之前报送。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2016-11-19",
+      "actor": "该产品的生产者",
+      "action": "在生产者可获得信息的范围内，2015日历年的销量及同期市场研究资料、调查须于2016年11月19日或之前报送。",
+      "conditions": "限于本条所指的产品、行为和信息。",
+      "exceptions": "第21(6)条：已按第22或24条提交的信息不必重复提交。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-678-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L678-L680",
+      "pinpoint": "reg. 21(5)(b)",
+      "quote": "(5) So far as the information is available to a producer of a tobacco product—&#xD;\n(a) sales volume data relating to sales conducted during the calendar year 2015, and any market research data and market surveys relating to the same period, must be submitted on or before 19th November 2016; and &#xD;\n(b) sales volume data relating to sales conducted during the period beginning with 1st January 2016 and ending with 19th May 2016, and any market research data and market surveys relating to the same period, must be submitted on or before 20th May 2017. &#xD;",
+      "statement": "在生产者可获得信息的范围内，2016年1月1日至5月19日的销量及同期市场研究资料、调查须于2017年5月20日或之前报送。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2017-05-20",
+      "actor": "该产品的生产者",
+      "action": "在生产者可获得信息的范围内，2016年1月1日至5月19日的销量及同期市场研究资料、调查须于2017年5月20日或之前报送。",
+      "conditions": "限于本条所指的产品、行为和信息。",
+      "exceptions": "第21(6)条：已按第22或24条提交的信息不必重复提交。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-681-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L681",
+      "pinpoint": "reg. 21(6)",
+      "quote": "(6) A producer is not required by this regulation to re-submit information which the producer has submitted under regulation 22 or 24 (notification of novel tobacco products).&#xD;",
+      "statement": "生产者无需根据第21条重复提交其已按第22或24条提交的信息。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "生产者无需根据第21条重复提交其已按第22或24条提交的信息。",
+      "conditions": "限于本条所指的产品、行为和信息。",
+      "exceptions": "第21(6)条：已按第22或24条提交的信息不必重复提交。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-682-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L682-L683",
+      "pinpoint": "reg. 21(7)(a)",
+      "quote": "[ F45 (7)   In this regulation “the relevant part of the United Kingdom”— &#xD;\n(a) in relation to a tobacco product which is a GB tobacco product, means Great Britain; &#xD;",
+      "statement": "第21条对GB tobacco product所称的英国相关地区指大不列颠（Great Britain）。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "the relevant part of the United Kingdom"
+    },
+    {
+      "fact_id": "TRPR26-682-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L682-L684",
+      "pinpoint": "reg. 21(7)(b)",
+      "quote": "[ F45 (7)   In this regulation “the relevant part of the United Kingdom”— &#xD;\n(a) in relation to a tobacco product which is a GB tobacco product, means Great Britain; &#xD;\n(b) in relation to a tobacco product which is an NI tobacco product, means Northern Ireland. ] &#xD;",
+      "statement": "第21条对NI tobacco product所称的英国相关地区指北爱尔兰（Northern Ireland）。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "the relevant part of the United Kingdom"
+    },
+    {
+      "fact_id": "TRPR26-691-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L691",
+      "pinpoint": "reg. 22(1)",
+      "quote": "22. —(1) A producer who supplies or intends to supply a novel tobacco product must notify the Secretary of State in accordance with this regulation.&#xD;",
+      "statement": "供应或拟供应新型烟草制品的生产者须依本条通知国务大臣（Secretary of State）。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "供应或拟供应新型烟草制品的生产者须依本条通知国务大臣（Secretary of State）。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-692-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L692-L693",
+      "pinpoint": "reg. 22(2)(a)",
+      "quote": "(2) The notification must be accompanied by the following information regarding the product—&#xD;\n(a) a detailed description of the product; &#xD;",
+      "statement": "新型烟草制品通知须附产品的详细描述。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附产品的详细描述。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-694-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L694",
+      "pinpoint": "reg. 22(2)(b)",
+      "quote": "(b) instructions for the use of the product; &#xD;",
+      "statement": "新型烟草制品通知须附产品使用说明。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附产品使用说明。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-695-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L695",
+      "pinpoint": "reg. 22(2)(c)",
+      "quote": "(c) the ingredients information specified in regulation 19; &#xD;",
+      "statement": "新型烟草制品通知须附第19条规定的成分信息。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附第19条规定的成分信息。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-696-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L696",
+      "pinpoint": "reg. 22(2)(d)",
+      "quote": "(d) the emissions information specified in regulation 20; &#xD;",
+      "statement": "新型烟草制品通知须附第20条规定的排放信息。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附第20条规定的排放信息。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-697-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L697",
+      "pinpoint": "reg. 22(2)(e)",
+      "quote": "(e) available studies on the toxicity, addictiveness and attractiveness of the product, in particular as regards its ingredients and emissions; &#xD;",
+      "statement": "新型烟草制品通知须附现有的产品毒性、成瘾性及吸引力研究，尤其涉及成分和排放的研究。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附现有的产品毒性、成瘾性及吸引力研究，尤其涉及成分和排放的研究。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-698-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L698",
+      "pinpoint": "reg. 22(2)(f)",
+      "quote": "(f) any available studies, executive summaries or market research on the preferences of consumer groups, including young people and current smokers, in respect of the product; &#xD;",
+      "statement": "新型烟草制品通知须附关于消费者群体（包括年轻人和现有吸烟者）对该产品偏好的任何可获得的研究、执行摘要或市场研究。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附关于消费者群体（包括年轻人和现有吸烟者）对该产品偏好的任何可获得的研究、执行摘要或市场研究。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-699-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L699",
+      "pinpoint": "reg. 22(2)(g)",
+      "quote": "(g) any other available information relating to the product, including— &#xD;",
+      "statement": "新型烟草制品通知须附关于产品的其他可获得信息。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附关于产品的其他可获得信息。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-699-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L699-L700",
+      "pinpoint": "reg. 22(2)(g)(i)",
+      "quote": "(g) any other available information relating to the product, including— &#xD;\n(i) the risks and benefits of the product, &#xD;",
+      "statement": "新型烟草制品通知须附可获得的产品风险与收益信息。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附可获得的产品风险与收益信息。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-701-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L701",
+      "pinpoint": "reg. 22(2)(g)(ii)",
+      "quote": "(ii) the expected effects of the product on the cessation of tobacco consumption, &#xD;",
+      "statement": "新型烟草制品通知须附可获得的有关产品对停止消费烟草之预期影响的信息。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附可获得的有关产品对停止消费烟草之预期影响的信息。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-702-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L702",
+      "pinpoint": "reg. 22(2)(g)(iii)",
+      "quote": "(iii) the expected effects of the product on the initiation of tobacco consumption, &#xD;",
+      "statement": "新型烟草制品通知须附可获得的有关产品对开始消费烟草之预期影响的信息。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附可获得的有关产品对开始消费烟草之预期影响的信息。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-703-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L703",
+      "pinpoint": "reg. 22(2)(g)(iv)",
+      "quote": "(iv) the predicted perception of the product by consumers and potential consumers. &#xD;",
+      "statement": "新型烟草制品通知须附可获得的有关消费者及潜在消费者对产品之预期看法的信息。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附可获得的有关消费者及潜在消费者对产品之预期看法的信息。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-704-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L704-L705",
+      "pinpoint": "reg. 22(3)(a)",
+      "quote": "(3) The detailed description required by paragraph (2)(a) must include, but is not limited to, a description of—&#xD;\n(a) the components of the product; &#xD;",
+      "statement": "新型烟草制品通知须附产品详细描述中的组成部件说明。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附产品详细描述中的组成部件说明。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。详细描述的列举并非穷尽。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-706-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L706",
+      "pinpoint": "reg. 22(3)(b)",
+      "quote": "(b) the mechanism by which any emission or vapour is generated; and &#xD;",
+      "statement": "新型烟草制品通知须附产品详细描述中有关产生任何排放物或蒸气的机制说明。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附产品详细描述中有关产生任何排放物或蒸气的机制说明。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。详细描述的列举并非穷尽。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-707-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L707",
+      "pinpoint": "reg. 22(3)(c)",
+      "quote": "(c) the means by which nicotine is absorbed by the consumer. &#xD;",
+      "statement": "新型烟草制品通知须附产品详细描述中有关消费者吸收尼古丁方式的说明。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品通知须附产品详细描述中有关消费者吸收尼古丁方式的说明。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。详细描述的列举并非穷尽。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-709-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L709",
+      "pinpoint": "reg. 23(1)",
+      "quote": "23. —(1) Notification under regulation 22(1) must be given at least six months before the date on which a producer intends to first supply the product concerned, unless paragraph (2) or (3) applies.&#xD;",
+      "statement": "第22(1)条通知须至少在拟首次供应该产品之日前六个月作出。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "第22(1)条通知须至少在拟首次供应该产品之日前六个月作出。",
+      "conditions": "生产者供应或拟供应新型烟草制品，依第22条向国务大臣提交通知。",
+      "exceptions": "第23(2)或(3)款适用时除外：2016年5月20日前首次供应且当日或其后继续供应，或拟于2016年5月20日至11月19日期间首次供应。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-710-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L710-L712",
+      "pinpoint": "reg. 23(2)–(4)",
+      "quote": "(2) This paragraph applies where a producer first supplied a novel tobacco product before 20th May 2016 and continues to supply it on or after that date.&#xD;\n(3) This paragraph applies where a producer intends to first supply a novel tobacco product during the period beginning with 20th May 2016 and ending with 19th November 2016.&#xD;\n(4) Where paragraph (2) or (3) applies, notification under regulation 22(1) must be given on 20th May 2016.&#xD;",
+      "statement": "适用两种过渡情形之一时，生产者须在2016年5月20日当天履行第22(1)条通知义务。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2016-05-20",
+      "actor": "该产品的生产者",
+      "action": "适用两种过渡情形之一时，生产者须在2016年5月20日当天履行第22(1)条通知义务。",
+      "conditions": "2016年5月20日前首次供应且当日或其后继续供应，或拟于2016年5月20日至11月19日期间首次供应。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-713-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L713",
+      "pinpoint": "reg. 23(5)",
+      "quote": "[ F46 (5)   If a fee which is payable under regulation 3 of the Tobacco Products and Herbal Products for Smoking (Fees) Regulations 2017 in respect of a notification under regulation 22 of these Regulations is not paid by the date specified in the invoice for that fee, for the purposes of regulation 48(b) (offences), the notification is to be regarded as not having been given in accordance with paragraph (1) until the fee has been paid. ] &#xD;",
+      "statement": "如未在发票指定日或之前支付第22条通知的应付费用，仅就第48(b)条罪行而言，付款前视为尚未依第23(1)条作出通知。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "如未在发票指定日或之前支付第22条通知的应付费用，仅就第48(b)条罪行而言，付款前视为尚未依第23(1)条作出通知。",
+      "conditions": "费用须依Tobacco Products and Herbal Products for Smoking (Fees) Regulations 2017第3条就该通知应付。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-718-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L718-L719",
+      "pinpoint": "reg. 24(a)",
+      "quote": "24.   A producer of a novel tobacco product must—&#xD;\n(a) carry out such additional studies or tests as the Secretary of State may reasonably require; &#xD;",
+      "statement": "新型烟草制品生产者须开展国务大臣合理要求的额外研究或测试。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品生产者须开展国务大臣合理要求的额外研究或测试。",
+      "conditions": "限于本条所指的产品、行为和信息。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-720-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L720",
+      "pinpoint": "reg. 24(b)",
+      "quote": "(b) report the results of such studies or tests to the Secretary of State by the deadline reasonably required by the Secretary of State; and &#xD;",
+      "statement": "新型烟草制品生产者须在国务大臣合理要求的期限内向其报告这些研究或测试的结果。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品生产者须在国务大臣合理要求的期限内向其报告这些研究或测试的结果。",
+      "conditions": "限于本条所指的产品、行为和信息。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-721-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L721",
+      "pinpoint": "reg. 24(c)",
+      "quote": "(c) submit to the Secretary of State any new or updated information on the matters referred to in regulation 22(2)(e) to (g), which becomes available to the producer after the producer has notified a novel product, and must make such a submission on or before the 20th May that follows such new or updated information becoming available. &#xD;",
+      "statement": "新型烟草制品生产者须将通知产品后新可获得的关于第22(2)(e)至(g)项的新信息或更新信息报送国务大臣；期限为信息可获得之后的首个5月20日或之前。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该产品的生产者",
+      "action": "新型烟草制品生产者须将通知产品后新可获得的关于第22(2)(e)至(g)项的新信息或更新信息报送国务大臣；期限为信息可获得之后的首个5月20日或之前。",
+      "conditions": "限于本条所指的产品、行为和信息。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-724-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L724-L725",
+      "pinpoint": "reg. 25(1A)(a)",
+      "quote": "[ F47 (1A)   Information which relates to a GB tobacco product must be submitted— &#xD;\n(a) in electronic form, and &#xD;",
+      "statement": "向国务大臣提交本部分规定的信息时，与GB tobacco product有关的信息须以电子形式提交。",
+      "jurisdiction": "UK",
+      "product": "GB tobacco product",
+      "family": "信息提交方式",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "按本部分向国务大臣提交信息的人（第25(1)条）",
+      "action": "向国务大臣提交本部分规定的信息时，与GB tobacco product有关的信息须以电子形式提交。",
+      "conditions": "信息涉及GB tobacco product。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-724-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L724-L726",
+      "pinpoint": "reg. 25(1A)(b)",
+      "quote": "[ F47 (1A)   Information which relates to a GB tobacco product must be submitted— &#xD;\n(a) in electronic form, and &#xD;\n(b) having regard to such technical requirements and procedures as may be specified in guidance issued by the Secretary of State. ] &#xD;",
+      "statement": "向国务大臣提交本部分规定的信息时，与GB tobacco product有关的信息须顾及国务大臣发布的指南可能指定的技术要求与程序。",
+      "jurisdiction": "UK",
+      "product": "GB tobacco product",
+      "family": "信息提交方式",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "按本部分向国务大臣提交信息的人（第25(1)条）",
+      "action": "向国务大臣提交本部分规定的信息时，与GB tobacco product有关的信息须顾及国务大臣发布的指南可能指定的技术要求与程序。",
+      "conditions": "信息涉及GB tobacco product。",
+      "exceptions": "本段未列其他例外；未核全文。",
+      "legal_status": "所给2026-10-29版本所载；截至2026-12-22的效力未独立核实。"
+    },
+    {
+      "fact_id": "TRPR26-594-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L594",
+      "pinpoint": "reg. 19(c)；F35",
+      "quote": "F35 Words in reg. 19(c) inserted (31.12.2020) by S.I. 2019/41, reg. 6(15A)(a) (as inserted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(18) (with reg. 5 ))",
+      "statement": "2020-12-31，S.I. 2019/41（相关修订见引文）对第19(c)条增补文字。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "成分与排放信息",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2020-12-31",
+      "event_type": "增补文字",
+      "legal_status": "文本修订注所载的历史修订；不代表整部文书同日生效。"
+    },
+    {
+      "fact_id": "TRPR26-596-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L596",
+      "pinpoint": "reg. 19(d)；F36",
+      "quote": "F36 Words in reg. 19(d) inserted (31.12.2020) by S.I. 2019/41, reg. 6(15A)(b) (as inserted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(18) (with reg. 5 ))",
+      "statement": "2020-12-31，S.I. 2019/41（相关修订见引文）对第19(d)条增补文字。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "成分与排放信息",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2020-12-31",
+      "event_type": "增补文字",
+      "legal_status": "文本修订注所载的历史修订；不代表整部文书同日生效。"
+    },
+    {
+      "fact_id": "TRPR26-640-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L640",
+      "pinpoint": "reg. 20A、20B；F37",
+      "quote": "F37 Regs. 20A, 20B inserted (1.1.2017) by The Tobacco and Related Products (Amendment) Regulations 2016 (S.I. 2016/1127) , reg. 2(2) (3)",
+      "statement": "2017-01-01，S.I. 2016/1127对第20A、20B条增设条款。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2017-01-01",
+      "event_type": "增设条款",
+      "legal_status": "文本修订注所载的历史修订；不代表整部文书同日生效。"
+    },
+    {
+      "fact_id": "TRPR26-642-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L642",
+      "pinpoint": "reg. 20A(1)(b)；F38",
+      "quote": "F38 Words in reg. 20A(1)(b) substituted (31.12.2020) by S.I. 2019/41, reg. 6(16)(a) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(19) (with reg. 5 ))",
+      "statement": "2020-12-31，S.I. 2019/41（相关修订见引文）对第20A(1)(b)条替换文字。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2020-12-31",
+      "event_type": "替换文字",
+      "legal_status": "文本修订注所载的历史修订；不代表整部文书同日生效。"
+    },
+    {
+      "fact_id": "TRPR26-644-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L644",
+      "pinpoint": "reg. 20A(2)(c)；F39",
+      "quote": "F39 Words in reg. 20A(2)(c) substituted (31.12.2020) by S.I. 2019/41, reg. 6(16)(b) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(19) (with reg. 5 ))",
+      "statement": "2020-12-31，S.I. 2019/41（相关修订见引文）对第20A(2)(c)条替换文字。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2020-12-31",
+      "event_type": "替换文字",
+      "legal_status": "文本修订注所载的历史修订；不代表整部文书同日生效。"
+    },
+    {
+      "fact_id": "TRPR26-646-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L646",
+      "pinpoint": "reg. 20A(4)；F40",
+      "quote": "F40 Words in reg. 20A(4) substituted (31.12.2020) by S.I. 2019/41, reg. 6(16)(c) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(19) (with reg. 5 ))",
+      "statement": "2020-12-31，S.I. 2019/41（相关修订见引文）对第20A(4)条替换文字。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2020-12-31",
+      "event_type": "替换文字",
+      "legal_status": "文本修订注所载的历史修订；不代表整部文书同日生效。"
+    },
+    {
+      "fact_id": "TRPR26-648-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L648",
+      "pinpoint": "reg. 20A(5)(a)；F41",
+      "quote": "F41 Words in reg. 20A(5)(a) inserted (31.12.2020) by S.I. 2019/41, reg. 6(16)(d)(i) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(19) (with reg. 5 ))",
+      "statement": "2020-12-31，S.I. 2019/41（相关修订见引文）对第20A(5)(a)条增补文字。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2020-12-31",
+      "event_type": "增补文字",
+      "legal_status": "文本修订注所载的历史修订；不代表整部文书同日生效。"
+    },
+    {
+      "fact_id": "TRPR26-650-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L650",
+      "pinpoint": "reg. 20A(5)(b)；F42",
+      "quote": "F42 Words in reg. 20A(5)(b) substituted (31.12.2020) by S.I. 2019/41, reg. 6(16)(d)(ii) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(19) (with reg. 5 ))",
+      "statement": "2020-12-31，S.I. 2019/41（相关修订见引文）对第20A(5)(b)条替换文字。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2020-12-31",
+      "event_type": "替换文字",
+      "legal_status": "文本修订注所载的历史修订；不代表整部文书同日生效。"
+    },
+    {
+      "fact_id": "TRPR26-652-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L652",
+      "pinpoint": "reg. 20A(6)–(8)；F43",
+      "quote": "F43 Reg. 20A(6)-(8) inserted (31.12.2020) by S.I. 2019/41 , reg. 6(16)(e) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(19) (with reg. 5 ))",
+      "statement": "2020-12-31，S.I. 2019/41（相关修订见引文）对第20A(6)–(8)条增设条款。",
+      "jurisdiction": "UK",
+      "product": "卷烟或手卷烟草（cigarettes or hand rolling tobacco）",
+      "family": "添加剂强化报告",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2020-12-31",
+      "event_type": "增设条款",
+      "legal_status": "文本修订注所载的历史修订；不代表整部文书同日生效。"
+    },
+    {
+      "fact_id": "TRPR26-686-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L686",
+      "pinpoint": "reg. 21(1)(a)；F44",
+      "quote": "F44 Words in reg. 21(1)(a) substituted (31.12.2020) by S.I. 2019/41, reg. 6(16A)(a) (as inserted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(20) (with reg. 5 ))",
+      "statement": "2020-12-31，S.I. 2019/41（相关修订见引文）对第21(1)(a)条替换文字。",
+      "jurisdiction": "UK",
+      "product": "烟草制品（tobacco product）",
+      "family": "销售及市场资料报告",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2020-12-31",
+      "event_type": "替换文字",
+      "legal_status": "文本修订注所载的历史修订；不代表整部文书同日生效。"
+    },
+    {
+      "fact_id": "TRPR26-715-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L715",
+      "pinpoint": "reg. 23(5)；F46",
+      "quote": "F46 Reg. 23(5) inserted (6.4.2017) by The Tobacco Products and Herbal Products for Smoking (Fees) Regulations 2017 (S.I. 2017/409) , regs. 1(1) , 8(3)",
+      "statement": "2017-04-06，S.I. 2017/409对第23(5)条增设条款。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco product）",
+      "family": "新型烟草制品通知",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2017-04-06",
+      "event_type": "增设条款",
+      "legal_status": "文本修订注所载的历史修订；不代表整部文书同日生效。"
+    }
+  ],
+  "origin_id": "UK-legislation.gov.uk-uksi-2016-507",
+  "version_status": "uncertain",
+  "version_basis": "来源TRPR26（S69）的官方链接路径为/uksi/2016/507/2026-10-29，输入标注该版日期为2026-10-29，快照标识为afe1eec677bc1cdbccdf92e3e4d31522288b7d0a8fd73d4c36a5b012d9464ff5。修订注能定位部分历史修订，不能据此确认至研究截点2026-12-22无后续修改。",
+  "dataset_id": null,
+  "gap": "已读L594–L727：第19条末尾修订注、第20至24条及第25条开头。抽取排放口径、添加剂研究、报送、过渡、通知、费用后果和提交方式；这些是烟草制品规则，不能仅据“vapour”推及所有雾化产品。F37重复注（L668）只计一次；F45（L688）记第21(7)条由S.I. 2019/41插入但未给日期，不推定其启动日。第25(2)条在NI提交要求的引导语处截断，未推断其形式。未取得第14、18、19、48(b)条完整正文、产品分类定义、附表2、欧委会建议附件、收费规章、技术指南及后续版本；不能确认具体清单、费用、处罚或实际报送情况。"
+}

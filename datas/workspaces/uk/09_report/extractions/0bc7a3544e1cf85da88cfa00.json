@@ -1,0 +1,133 @@
+{
+  "Facts": [
+    {
+      "fact_id": "SI338C-F01",
+      "source_id": "SI338C",
+      "instrument_id": "UK-SI-2026-338-as-made",
+      "locator": "L23-L27",
+      "pinpoint": "页标题及 You are here 路径",
+      "quote": "The Vaping Duty Stamps (Requirements, Reviews and Appeals) Regulations 2026\n You are here:\n UK Statutory Instruments \n 2026 No. 338 \n Table of contents",
+      "statement": "英国法规库将《The Vaping Duty Stamps (Requirements, Reviews and Appeals) Regulations 2026》列为英国法定文书 2026 No. 338。",
+      "jurisdiction": "UK（文书归类；具体地域适用范围未载）",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对同一目录页的正式题名、文书类别及编号；题名不是复核或上诉程序的正文。"
+    },
+    {
+      "fact_id": "SI338C-F02",
+      "source_id": "SI338C",
+      "instrument_id": "UK-SI-2026-338-as-made",
+      "locator": "L52",
+      "pinpoint": "Status",
+      "quote": "This is the original version (as it was originally made). This item of legislation is currently only available in its original format.",
+      "statement": "法规库将本页标为制定时原版（as originally made），并说明该文书在该页仅提供原始格式。",
+      "jurisdiction": "UK（文书归类；具体地域适用范围未载）",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "读取本页专属版本说明；未将通用版本菜单解释为存在修订本。"
+    },
+    {
+      "fact_id": "SI338C-F03",
+      "source_id": "SI338C",
+      "instrument_id": "UK-SI-2026-338-as-made",
+      "locator": "L56",
+      "pinpoint": "目录，第1条",
+      "quote": "1. Citation and commencement",
+      "statement": "目录将第1条列为引称与生效（Citation and commencement），未在目录中给出生效日。",
+      "jurisdiction": "UK（文书归类；具体地域适用范围未载）",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项读取制定时版本的目录标题；未取得该条正文。"
+    },
+    {
+      "fact_id": "SI338C-F04",
+      "source_id": "SI338C",
+      "instrument_id": "UK-SI-2026-338-as-made",
+      "locator": "L58",
+      "pinpoint": "目录，第2条",
+      "quote": "2. Vaping products - stamping requirements",
+      "statement": "目录将雾化产品的贴花要求（stamping requirements）列在第2条。",
+      "jurisdiction": "UK（文书归类；具体地域适用范围未载）",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项读取制定时版本的目录标题；未取得该条正文。"
+    },
+    {
+      "fact_id": "SI338C-F05",
+      "source_id": "SI338C",
+      "instrument_id": "UK-SI-2026-338-as-made",
+      "locator": "L60",
+      "pinpoint": "目录，第3条",
+      "quote": "3. Vaping products - amendment of FA 1994",
+      "statement": "目录将雾化产品涉及的 FA 1994 修订列在第3条，未指明被修订条款。",
+      "jurisdiction": "UK（文书归类；具体地域适用范围未载）",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项读取制定时版本的目录标题；未取得该条正文。"
+    }
+  ],
+  "origin_id": "legislation.gov.uk:uksi/2026/338",
+  "version_status": "uncertain",
+  "version_basis": "L23–L27 确认题名及编号，L51–L52 明示为制定时版本。L85–L87 说明原版不纳入后续变更。未取得生效条文或后续变更记录，不能据此确认截至 2026-12-22 的适用状态。",
+  "dataset_id": null,
+  "gap": "已读 L1–L132。本批仅有目录，已提取文书身份、版本标记及第1至3条标题。导航、打印选项和网站通用说明不作实体规则；L54、L62、L64 只列引言、签署及解释注，不证明授权依据、制定日期或政策效果。待核第1条的启动日期及分条安排、第2条的贴花主体、产品范围、条件和例外，以及第3条对 FA 1994 的具体改文及其与复核、上诉的关系。附表未见目录列项，未核附件；另需核对地域范围及截至截点的修订、废止或过渡文书。"
+}

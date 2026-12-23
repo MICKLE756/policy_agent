@@ -1,0 +1,49 @@
+{
+  "Facts": [
+    {
+      "fact_id": "SFPL-L1463",
+      "source_id": "SFPL",
+      "kind": "observation",
+      "family": "咨询数据保护",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers"
+      ],
+      "jurisdiction": "England（本咨询的地域范围）",
+      "product": "非产品特定；涉及英格兰无烟、无加热烟草及无雾化场所咨询的数据处理",
+      "date": null,
+      "locator": "L1463",
+      "pinpoint": "DHSC Data Protection Officer 联系地址之后、Information Commissioner’s Office 邮寄地址之前",
+      "quote": "If you have contacted the DHSC Data Protection Officer and are not satisfied with your response you can further raise this with the Information Commissioner’s Office.",
+      "statement": "本咨询的数据保护说明指出：已联系 DHSC 数据保护官（Data Protection Officer）且对答复不满意的人，可进一步向信息专员办公室（Information Commissioner’s Office）反映问题。",
+      "method": "逐句核对咨询页的数据保护说明；记录发布方对程序的表述，不作为实际处理个案或场所监管规则的证据。"
+    },
+    {
+      "fact_id": "SFPL-L1476",
+      "source_id": "SFPL",
+      "kind": "observation",
+      "family": "咨询数据保护",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers"
+      ],
+      "jurisdiction": "England（本咨询的地域范围）",
+      "product": "非产品特定；涉及英格兰无烟、无加热烟草及无雾化场所咨询的数据处理",
+      "date": null,
+      "locator": "L1476",
+      "pinpoint": "Automated decision making or profiling",
+      "quote": "No decision will be made about you solely based on automated decision making (where a decision is taken about a person using an electronic system without human involvement) which has a significant impact on them.",
+      "statement": "本咨询的数据保护说明承诺，不会仅依据无人参与的电子系统自动决策，对当事人作出有重大影响的决定。",
+      "method": "逐句核对咨询页的数据保护说明；记录发布方对程序的表述，不作为实际处理个案或场所监管规则的证据。"
+    }
+  ],
+  "origin_id": "DHSC:smoke-free-heated-tobacco-free-and-vape-free-places-in-england",
+  "version_status": "uncertain",
+  "version_basis": "来源 URL 标识 GOV.UK 上的英格兰场所咨询，L1463 指向 DHSC。本批为所给快照的末段，无发布日期、更新日期或后续决定，不能确认截至 2026-12-22 的适用状态。",
+  "dataset_id": null,
+  "gap": "已核 L1457–L1585，仅提取咨询数据保护程序。L1457–L1461、L1465–L1472 为邮寄地址；L1478–L1585 为全站反馈控件、导航及版权页脚，不作为咨询意见或政策事实。本批未含咨询方案、场所定义、例外、咨询期限、结果或实施文书，不能据此判断哪些场所拟受限或已有禁令生效。"
+}

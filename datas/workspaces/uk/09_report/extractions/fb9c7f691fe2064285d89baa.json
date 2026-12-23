@@ -1,0 +1,243 @@
+{
+  "Facts": [
+    {
+      "fact_id": "WD-01",
+      "source_id": "WD",
+      "locator": "L36-L38",
+      "pinpoint": "Part of",
+      "quote": "Part of:\n\n Recycling, waste and the circular economy (Sub-topic)",
+      "statement": "GOV.WALES 将该页面归入“回收、废弃物与循环经济”（Recycling, waste and the circular economy）专题。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "disposable",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "structure",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "读取发布页的专题分类；分类不是法律定义。"
+    },
+    {
+      "fact_id": "WD-02",
+      "source_id": "WD",
+      "locator": "L50",
+      "pinpoint": "Documents，HTML 文书题名",
+      "quote": "Environmental Protection Act 1990: The Environmental Protection (Single-use Vapes) (Wales) Direction 2025",
+      "statement": "Documents 栏所列文书为《The Environmental Protection (Single-use Vapes) (Wales) Direction 2025》，条目题名前列有 Environmental Protection Act 1990。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "disposable",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对文书列表题名；未取得链接所指正文，不据此认定具体授权条款。",
+      "instrument_id": "Wales | The Environmental Protection (Single-use Vapes) (Wales) Direction 2025 | 2025年发布版（正式序号未载）"
+    },
+    {
+      "fact_id": "WD-03",
+      "source_id": "WD",
+      "locator": "L32",
+      "pinpoint": "标题下导语",
+      "quote": "The Deputy First Minister and Cabinet Secretary for Climate Change and Rural Affairs has issued a direction to local authorities.",
+      "statement": "网页记载，副首席部长兼气候变化与农村事务内阁大臣（Deputy First Minister and Cabinet Secretary for Climate Change and Rural Affairs）已向地方当局发出该指令。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "disposable",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "读取发布者导语；未载签发日，不能以页面日期替代。",
+      "instrument_id": "Wales | The Environmental Protection (Single-use Vapes) (Wales) Direction 2025 | 2025年发布版（正式序号未载）"
+    },
+    {
+      "fact_id": "WD-04",
+      "source_id": "WD",
+      "locator": "L40-L42",
+      "pinpoint": "First published",
+      "quote": "First published:\n\n 19 June 2025",
+      "statement": "该网页所列首次发布日为2025年6月19日。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "disposable",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "sources",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2025-06-19",
+      "event_type": "网页首次发布",
+      "legal_status": "不适用：页面元数据，不是指令效力日期。"
+    },
+    {
+      "fact_id": "WD-05",
+      "source_id": "WD",
+      "locator": "L44-L46",
+      "pinpoint": "Last updated",
+      "quote": "Last updated:\n\n 19 June 2025",
+      "statement": "该网页所列最后更新日为2025年6月19日。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "disposable",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "sources",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2025-06-19",
+      "event_type": "网页最后更新",
+      "legal_status": "不适用：页面元数据，不是指令效力日期。"
+    },
+    {
+      "fact_id": "WD-06",
+      "source_id": "WD",
+      "locator": "L60",
+      "pinpoint": "Details，第1句",
+      "quote": "The direction will require local authorities to treat single-use vapes as waste and ensure they are disposed of using the best disposal route. Published and in force from 20 June 2025.",
+      "statement": "据指令发布页，威尔士地方当局须将一次性电子烟作为废弃物处理。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "disposable",
+      "topics": [
+        "single-use",
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "features"
+      ],
+      "kind": "rule",
+      "date": "2025-06-20",
+      "actor": "地方当局（local authorities）",
+      "action": "将一次性电子烟作为废弃物处理",
+      "conditions": "对象为 single-use vapes；适用情形及取得产品的方式在摘要中未细列。",
+      "exceptions": "摘要未列；未核指令正文，不能认定无例外。",
+      "legal_status": "据网页摘要，自2025-06-20生效；截至2026-12-22是否仍适用未核实。",
+      "event_type": "义务起效",
+      "instrument_id": "Wales | The Environmental Protection (Single-use Vapes) (Wales) Direction 2025 | 2025年发布版（正式序号未载）"
+    },
+    {
+      "fact_id": "WD-07",
+      "source_id": "WD",
+      "locator": "L60",
+      "pinpoint": "Details，第1句",
+      "quote": "The direction will require local authorities to treat single-use vapes as waste and ensure they are disposed of using the best disposal route. Published and in force from 20 June 2025.",
+      "statement": "据指令发布页，威尔士地方当局须确保以最佳处置途径（best disposal route）处置一次性电子烟。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "disposable",
+      "topics": [
+        "single-use",
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": "2025-06-20",
+      "actor": "地方当局（local authorities）",
+      "action": "确保以最佳处置途径（best disposal route）处置一次性电子烟",
+      "conditions": "对象为 single-use vapes；适用情形及取得产品的方式在摘要中未细列。",
+      "exceptions": "摘要未列；未核指令正文，不能认定无例外。",
+      "legal_status": "据网页摘要，自2025-06-20生效；截至2026-12-22是否仍适用未核实。",
+      "event_type": "义务起效",
+      "instrument_id": "Wales | The Environmental Protection (Single-use Vapes) (Wales) Direction 2025 | 2025年发布版（正式序号未载）"
+    },
+    {
+      "fact_id": "WD-08",
+      "source_id": "WD",
+      "locator": "L60",
+      "pinpoint": "Details，第2句",
+      "quote": "The direction will require local authorities to treat single-use vapes as waste and ensure they are disposed of using the best disposal route. Published and in force from 20 June 2025.",
+      "statement": "发布页将指令的公布日期列为2025年6月20日。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "disposable",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2025-06-20",
+      "event_type": "指令公布",
+      "legal_status": "据网页摘要，自2025-06-20生效；截至2026-12-22是否仍适用未核实。",
+      "instrument_id": "Wales | The Environmental Protection (Single-use Vapes) (Wales) Direction 2025 | 2025年发布版（正式序号未载）"
+    },
+    {
+      "fact_id": "WD-09",
+      "source_id": "WD",
+      "locator": "L60",
+      "pinpoint": "Details，第2句",
+      "quote": "The direction will require local authorities to treat single-use vapes as waste and ensure they are disposed of using the best disposal route. Published and in force from 20 June 2025.",
+      "statement": "发布页记载，该指令自2025年6月20日起生效。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "disposable",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2025-06-20",
+      "event_type": "指令生效",
+      "legal_status": "据网页摘要，自2025-06-20生效；截至2026-12-22是否仍适用未核实。",
+      "instrument_id": "Wales | The Environmental Protection (Single-use Vapes) (Wales) Direction 2025 | 2025年发布版（正式序号未载）"
+    }
+  ],
+  "origin_id": "GOV.WALES | Single-use vapes ban: direction to local authorities",
+  "version_status": "uncertain",
+  "version_basis": "L40–L46标明页面首发及更新均为19 June 2025；L48–L56仅列出HTML指令题名，L60为官方摘要并注明20 June 2025公布及生效。快照不能证明截至2026-12-22的修订、撤销或持续适用状态。",
+  "dataset_id": null,
+  "gap": "已通读L1–L101，提取页面元数据、发布主体、文书题名、处置义务摘要与公布及生效信息；重复题名、重复日期、导航和站务文字不重复提取。未取得Documents所列指令全文，具体条款、正式序号（如有）、适用情形、例外及最佳处置途径的判定标准待核。页面不能证明实际处置成效，也不能证明销售禁令的范围或生效日。"
+}

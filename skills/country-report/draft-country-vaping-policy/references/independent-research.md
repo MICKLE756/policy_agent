@@ -34,4 +34,4 @@ pass 表示报告措辞忠实反映证据，允许有明确争议和缺口。未
 
 ## 第五轮 输出与增量更新
 
-运行 `python scripts/render_report.py OUT/国家_截点.html`。执行 [对照评测](benchmark.md) 和 [质量复核](quality-review.md)。旧文件更新时先备份，修改原始来源、事实或计划后重新分包。按 revision 和 study_hash 定位失效环节，重读受影响的原文和判断，复审后重建章节。不能仅复制新哈希过检。不同截点另开工作目录。历史的单文件 claims.json 模式可按原工作流继续运行。
+运行 `python scripts/render_report.py OUT/国家_截点.html`。执行 [对照评测](benchmark.md)，发布评分按 [发布总审](publication-review.md)，再用 [质量复核](quality-review.md) 反查。旧文件更新时先备份，修改原始来源、事实或计划后重新分包。按 revision 和 study_hash 定位失效环节，重读受影响的原文和判断，复审后重建章节。不能仅复制新哈希过检。不同截点另开工作目录。历史的单文件 claims.json 模式可按原工作流继续运行。

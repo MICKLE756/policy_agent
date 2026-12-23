@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """law_families 归族覆盖补全（policy-world 阶段的 post 钩子，method.md 第 6 步）。
 
-模型只见截断后的版图输入，转录几十个政策 ID 必漏尾部；而归族覆盖是机械可算量——
+主持阶段读取完整版图；政策输入只在事实打包超过 100000 字符时才筛选。归族覆盖是机械可算量——
 版图 inventory.json 每条政策本有 policy_family_id 与 business_stages（第 3 步模型判断）。
 本脚本把「版图 ∪ 快照」中漏归族的 ID 按版图既有判断补进对应族，不引入新判断。
 只增不改：已在族内的成员保持原样；无法复用版图判断的 ID 留待 QA 门禁报出。
@@ -12,20 +12,25 @@ from pathlib import Path
 
 import yaml
 
-# inventory business_stages 自由文本 → law_families stages 1—8 环节编号（子串命中即收录）
+# inventory business_stages 自由文本 → law_families.yaml 环节编号（子串命中即收录）
+# 1 准入；2 制造与灌装；3 进口；4 批发与分销；5 零售、线上与邮寄；
+# 6 产品设计与营销；7 消费者与年龄；8 执法、税与废弃
 STAGE_KEYWORDS = {
-    1: ("准入", "通知", "注册", "上市"),
-    2: ("设计", "成分", "结构", "技术"),
-    3: ("制造", "进口", "生产", "跨境"),
-    4: ("包装", "标识", "标签", "说明书"),
-    5: ("批发", "库存", "分销"),
-    6: ("零售", "线上", "供应", "销售", "售卖"),
-    7: ("广告", "陈列", "促销", "展示", "使用"),
-    8: ("执法", "税", "废弃", "处置", "回收", "扣留", "处罚"),
+    1: ("准入", "通知", "注册", "上市", "admission", "authori", "registration"),
+    2: ("制造", "灌装", "生产", "成分", "manufactur", "filling"),
+    3: ("进口", "跨境", "关税", "import", "tariff"),
+    4: ("批发", "库存", "分销", "wholesale", "distribut"),
+    5: ("零售", "线上", "邮寄", "供应", "销售", "售卖", "retail", "online", "mail"),
+    6: ("设计", "营销", "广告", "陈列", "促销", "展示", "包装", "标识", "标签", "说明书", "结构",
+        "design", "marketing", "advertis", "packag", "label"),
+    7: ("消费者", "年龄", "未成年", "使用", "consumer", "age", "youth"),
+    8: ("执法", "税", "废弃", "处置", "回收", "扣留", "处罚", "enforce", "tax", "waste"),
 }
 
 
-def stages_of(labels: list, policy_id: str) -> list[int]:
+def stages_of(labels, policy_id: str) -> list[int]:
+    if isinstance(labels, str):
+        labels = [labels]
     out = set()
     for text in labels or []:
         for n, words in STAGE_KEYWORDS.items():

@@ -1,0 +1,2582 @@
+{
+  "Facts": [
+    {
+      "fact_id": "FP1-001",
+      "source_id": "FP",
+      "locator": "L107-L118",
+      "pinpoint": "Guidance / Published",
+      "quote": "Guidance\n\n Tobacco, vaping and nicotine products: fixed penalty notices\n\n Information about changes to fixed penalty notices for offences related to tobacco, vaping and nicotine products from 29 October 2026 and 1 January 2027.\n\n From: \n\n Department of Health and Social Care \n\n Published: \n 11 August 2026",
+      "statement": "英国卫生与社会保健部（Department of Health and Social Care）于2026年8月11日发布《Tobacco, vaping and nicotine products: fixed penalty notices》。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "发布与实施",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "timeline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-08-11",
+      "event_type": "指南发布",
+      "legal_status": "已发布；非生效日"
+    },
+    {
+      "fact_id": "FP1-002",
+      "source_id": "FP",
+      "locator": "L162",
+      "pinpoint": "Summary",
+      "quote": "An FPN is a financial penalty. It gives the person the opportunity to avoid prosecution for an offence, if they pay the fine within a specified time period. FPNs already exist for a range of offences, from littering to parking.",
+      "statement": "定额罚款通知书（FPN）是一种金钱处罚。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features",
+        "sources",
+        "summary"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "fixed penalty notice (FPN)"
+    },
+    {
+      "fact_id": "FP1-003",
+      "source_id": "FP",
+      "locator": "L162",
+      "pinpoint": "Summary",
+      "quote": "An FPN is a financial penalty. It gives the person the opportunity to avoid prosecution for an offence, if they pay the fine within a specified time period. FPNs already exist for a range of offences, from littering to parking.",
+      "statement": "收到FPN的人如在指定期限内缴清罚款，有机会避免因该项违法行为被起诉。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "sources",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "收到FPN的人",
+      "action": "在规定期限内缴纳罚款",
+      "conditions": "须在指定期限内支付；本段未载具体期限",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南的一般说明，未核法条",
+      "event_type": "指南所述规则"
+    },
+    {
+      "fact_id": "FP1-004",
+      "source_id": "FP",
+      "locator": "L164",
+      "pinpoint": "Summary",
+      "quote": "From 29 October 2026, enforcement authorities across the UK will be able to issue FPNs for a range of offences relating to tobacco products, herbal smoking products, cigarette papers and vaping and nicotine products.",
+      "statement": "指南称，自2026年10月29日起，全英国执法机关可就五类产品的多种违法行为开具FPN。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "发布与实施",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "timeline",
+        "sources",
+        "summary"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "执法权限适用节点",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动"
+    },
+    {
+      "fact_id": "FP1-005",
+      "source_id": "FP",
+      "locator": "L164-L166",
+      "pinpoint": "Summary",
+      "quote": "From 29 October 2026, enforcement authorities across the UK will be able to issue FPNs for a range of offences relating to tobacco products, herbal smoking products, cigarette papers and vaping and nicotine products.\n\n Enforcement authorities in Scotland will also be able to issue FPNs for offences relating to other smoking-related products.",
+      "statement": "指南称苏格兰执法机关还可就其他吸烟相关产品的违法行为开具FPN。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "吸烟相关产品（smoking-related products）",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "sources",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "苏格兰执法机关",
+      "action": "可开具FPN",
+      "conditions": "自2026年10月29日起，涉及其他吸烟相关产品的违法行为",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "指南所述规则"
+    },
+    {
+      "fact_id": "FP1-006",
+      "source_id": "FP",
+      "locator": "L168",
+      "pinpoint": "Summary",
+      "quote": "In Scotland and Northern Ireland, enforcement authorities are already able to issue FPNs for a range of offences relating to some of these products. These existing FPN regimes are being extended to cover new and expanded offences.",
+      "statement": "苏格兰（Scotland）的执法机关在指南发布时已有权对部分产品的多种违法行为开具FPN。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品中的部分产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项核读英国卫生与社会保健部（Department of Health and Social Care）指南，仅反映页面说明，不代表执法样本或法条核验。"
+    },
+    {
+      "fact_id": "FP1-007",
+      "source_id": "FP",
+      "locator": "L168",
+      "pinpoint": "Summary",
+      "quote": "In Scotland and Northern Ireland, enforcement authorities are already able to issue FPNs for a range of offences relating to some of these products. These existing FPN regimes are being extended to cover new and expanded offences.",
+      "statement": "苏格兰（Scotland）已有FPN制度正在扩展，以涵盖新增或扩大范围的违法行为。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品中的部分产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项核读英国卫生与社会保健部（Department of Health and Social Care）指南，仅反映页面说明，不代表执法样本或法条核验。"
+    },
+    {
+      "fact_id": "FP1-008",
+      "source_id": "FP",
+      "locator": "L168",
+      "pinpoint": "Summary",
+      "quote": "In Scotland and Northern Ireland, enforcement authorities are already able to issue FPNs for a range of offences relating to some of these products. These existing FPN regimes are being extended to cover new and expanded offences.",
+      "statement": "北爱尔兰（Northern Ireland）的执法机关在指南发布时已有权对部分产品的多种违法行为开具FPN。",
+      "jurisdiction": "北爱尔兰（Northern Ireland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品中的部分产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项核读英国卫生与社会保健部（Department of Health and Social Care）指南，仅反映页面说明，不代表执法样本或法条核验。"
+    },
+    {
+      "fact_id": "FP1-009",
+      "source_id": "FP",
+      "locator": "L168",
+      "pinpoint": "Summary",
+      "quote": "In Scotland and Northern Ireland, enforcement authorities are already able to issue FPNs for a range of offences relating to some of these products. These existing FPN regimes are being extended to cover new and expanded offences.",
+      "statement": "北爱尔兰（Northern Ireland）已有FPN制度正在扩展，以涵盖新增或扩大范围的违法行为。",
+      "jurisdiction": "北爱尔兰（Northern Ireland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品中的部分产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项核读英国卫生与社会保健部（Department of Health and Social Care）指南，仅反映页面说明，不代表执法样本或法条核验。"
+    },
+    {
+      "fact_id": "FP1-010",
+      "source_id": "FP",
+      "locator": "L170-L178",
+      "pinpoint": "Summary",
+      "quote": "This guidance is mainly for retailers, who will need to understand the changes in the law. It may also be useful for:\n\n wholesalers\n\n business owners\n\n enforcement authorities\n\n people who use these products",
+      "statement": "指南主要面向零售商（retailers），也列出批发商、企业主、执法机关及产品使用者等读者。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项核读英国卫生与社会保健部（Department of Health and Social Care）指南，仅反映页面说明，不代表执法样本或法条核验。"
+    },
+    {
+      "fact_id": "FP1-011",
+      "source_id": "FP",
+      "locator": "L180-L186",
+      "pinpoint": "Summary",
+      "quote": "This guidance should be read along with the guidance on other measures in the Tobacco and Vapes Act 2026, which provide further details on the offences for which FPNs will apply. These are:\n\n Selling tobacco, herbal smoking products and cigarette papers \n\n Selling vaping and nicotine products \n\n Tobacco and vaping product vending machine ban",
+      "statement": "指南建议结合《Tobacco and Vapes Act 2026》有关烟草等销售、雾化及尼古丁产品销售、自动售货机禁令的三份指南核对具体违法行为。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项核读英国卫生与社会保健部（Department of Health and Social Care）指南，仅反映页面说明，不代表执法样本或法条核验。"
+    },
+    {
+      "fact_id": "FP1-012",
+      "source_id": "FP",
+      "locator": "L190",
+      "pinpoint": "Nations in scope",
+      "quote": "This guidance applies to England, Wales, Scotland and Northern Ireland. The offences for which FPNs can be issued and the FPN amounts may differ across jurisdictions.",
+      "statement": "指南适用于英国四地，但可开具FPN的违法行为和罚款金额可能因辖区而异。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "sources",
+        "summary"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项核读英国卫生与社会保健部（Department of Health and Social Care）指南，仅反映页面说明，不代表执法样本或法条核验。"
+    },
+    {
+      "fact_id": "FP1-013",
+      "source_id": "FP",
+      "locator": "L194-L204",
+      "pinpoint": "Products in scope",
+      "quote": "The products in scope of the FPNs are:\n\n tobacco products\n\n herbal smoking products\n\n cigarette papers\n\n vaping products\n\n nicotine products",
+      "statement": "指南列出的FPN产品范围为烟草产品、草本吸烟产品、卷烟纸、雾化产品和尼古丁产品。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features",
+        "summary"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "products in scope of the FPNs"
+    },
+    {
+      "fact_id": "FP1-014",
+      "source_id": "FP",
+      "locator": "L206",
+      "pinpoint": "Products in scope",
+      "quote": "In Scotland, smoking-related products are also in scope (see below).",
+      "statement": "苏格兰另将吸烟相关产品纳入FPN范围。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "吸烟相关产品（smoking-related products）",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "smoking-related products"
+    },
+    {
+      "fact_id": "FP1-015",
+      "source_id": "FP",
+      "locator": "L208-L228",
+      "pinpoint": "Products in scope",
+      "quote": "For tobacco products, this includes but is not limited to:\n\n cigarettes\n\n hand rolling tobacco\n\n cigars\n\n cigarillos\n\n pipe tobacco\n\n waterpipe tobacco, such as shisha\n\n nasal tobacco, commonly known as snuff\n\n chewing tobacco\n\n heated tobacco\n\n tobacco blunts",
+      "statement": "指南的烟草产品非穷尽示例包括卷烟、手卷烟草、雪茄、小雪茄、烟斗烟草、水烟烟草、鼻烟、嚼烟、加热烟草（heated tobacco）及tobacco blunts。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "烟草产品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "tobacco products"
+    },
+    {
+      "fact_id": "FP1-016",
+      "source_id": "FP",
+      "locator": "L230-L236",
+      "pinpoint": "Products in scope",
+      "quote": "For herbal smoking products, this includes but is not limited to:\n\n herbal blunts\n\n herbal cigarettes\n\n herbal shisha",
+      "statement": "草本吸烟产品包括但不限于herbal blunts、草本卷烟（herbal cigarettes）和草本水烟（herbal shisha）。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "草本吸烟产品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "herbal smoking products"
+    },
+    {
+      "fact_id": "FP1-017",
+      "source_id": "FP",
+      "locator": "L238-L240",
+      "pinpoint": "Products in scope",
+      "quote": "For vaping products, this includes but is not limited to:\n\n vape devices, such as vape pens",
+      "statement": "指南将雾化设备（vape devices），如雾化笔（vape pens）列为雾化产品的非穷尽示例。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "雾化产品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features",
+        "summary"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "vaping products"
+    },
+    {
+      "fact_id": "FP1-018",
+      "source_id": "FP",
+      "locator": "L238-L242",
+      "pinpoint": "Products in scope",
+      "quote": "For vaping products, this includes but is not limited to:\n\n vape devices, such as vape pens\n\n substances to be vaped, such as e-liquid",
+      "statement": "指南将供雾化的物质（substances to be vaped），如雾化液（e-liquid）列为雾化产品的非穷尽示例。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "雾化产品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features",
+        "summary"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "vaping products"
+    },
+    {
+      "fact_id": "FP1-019",
+      "source_id": "FP",
+      "locator": "L238-L244",
+      "pinpoint": "Products in scope",
+      "quote": "For vaping products, this includes but is not limited to:\n\n vape devices, such as vape pens\n\n substances to be vaped, such as e-liquid\n\n related components, such as coils and vape pods",
+      "statement": "指南将相关组件（related components），如线圈（coils）及雾化弹（vape pods）列为雾化产品的非穷尽示例。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "雾化产品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features",
+        "summary"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "vaping products"
+    },
+    {
+      "fact_id": "FP1-020",
+      "source_id": "FP",
+      "locator": "L246-L248",
+      "pinpoint": "Products in scope",
+      "quote": "For nicotine products, this includes but is not limited to:\n\n nicotine pouches (tobacco-free pouches containing nicotine powder that are placed between the gum and lip)",
+      "statement": "指南列举的尼古丁产品包括尼古丁袋：不含烟草，内含尼古丁粉末，置于牙龈与嘴唇之间。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "尼古丁产品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "nicotine pouches"
+    },
+    {
+      "fact_id": "FP1-021",
+      "source_id": "FP",
+      "locator": "L246-L250",
+      "pinpoint": "Products in scope",
+      "quote": "For nicotine products, this includes but is not limited to:\n\n nicotine pouches (tobacco-free pouches containing nicotine powder that are placed between the gum and lip)\n\n nicotine strips (dissolvable films containing nicotine that are placed on the tongue or between the gum and lip)",
+      "statement": "指南列举的尼古丁产品包括尼古丁条：含尼古丁的可溶薄膜，置于舌面或牙龈与嘴唇之间。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "尼古丁产品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "nicotine strips"
+    },
+    {
+      "fact_id": "FP1-022",
+      "source_id": "FP",
+      "locator": "L246-L252",
+      "pinpoint": "Products in scope",
+      "quote": "For nicotine products, this includes but is not limited to:\n\n nicotine pouches (tobacco-free pouches containing nicotine powder that are placed between the gum and lip)\n\n nicotine strips (dissolvable films containing nicotine that are placed on the tongue or between the gum and lip)\n\n nicotine pearls (small dissolvable balls containing nicotine that dissolve under the tongue)",
+      "statement": "指南列举的尼古丁产品包括尼古丁珠：含尼古丁、在舌下溶解的小球。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "尼古丁产品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "nicotine pearls"
+    },
+    {
+      "fact_id": "FP1-023",
+      "source_id": "FP",
+      "locator": "L254",
+      "pinpoint": "Products in scope",
+      "quote": "All types of nicotine are included in the scope, including synthetic nicotine produced in a lab, rather than extracted from plants.",
+      "statement": "所有类型的尼古丁均在范围内，包括实验室合成而非从植物提取的尼古丁（synthetic nicotine）。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "尼古丁产品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "all types of nicotine"
+    },
+    {
+      "fact_id": "FP1-024",
+      "source_id": "FP",
+      "locator": "L256-L258",
+      "pinpoint": "Products in scope",
+      "quote": "Offences outlined in this guidance do not apply to:\n\n components such as batteries, charging devices and electrical leads (these products are covered by wider consumer protection and safety legislation)",
+      "statement": "指南所列违法行为不适用于电池、充电设备和电线等组件。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "电池、充电设备和电线等组件",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features",
+        "summary"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "components"
+    },
+    {
+      "fact_id": "FP1-025",
+      "source_id": "FP",
+      "locator": "L256-L260",
+      "pinpoint": "Products in scope",
+      "quote": "Offences outlined in this guidance do not apply to:\n\n components such as batteries, charging devices and electrical leads (these products are covered by wider consumer protection and safety legislation)\n\n medical devices",
+      "statement": "指南所列违法行为不适用于医疗器械。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "医疗器械",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features",
+        "summary"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "medical devices"
+    },
+    {
+      "fact_id": "FP1-026",
+      "source_id": "FP",
+      "locator": "L256-L262",
+      "pinpoint": "Products in scope",
+      "quote": "Offences outlined in this guidance do not apply to:\n\n components such as batteries, charging devices and electrical leads (these products are covered by wider consumer protection and safety legislation)\n\n medical devices\n\n medicinal products",
+      "statement": "指南所列违法行为不适用于药品。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "药品",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features",
+        "summary"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "medicinal products"
+    },
+    {
+      "fact_id": "FP1-027",
+      "source_id": "FP",
+      "locator": "L258",
+      "pinpoint": "Products in scope",
+      "quote": "components such as batteries, charging devices and electrical leads (these products are covered by wider consumer protection and safety legislation)",
+      "statement": "指南指出电池、充电设备和电线等仍受更广泛的消费者保护及安全立法覆盖。",
+      "jurisdiction": "英国（England、Wales、Scotland、Northern Ireland）",
+      "product": "电池、充电设备和电线等组件",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项核读英国卫生与社会保健部（Department of Health and Social Care）指南，仅反映页面说明，不代表执法样本或法条核验。"
+    },
+    {
+      "fact_id": "FP1-028",
+      "source_id": "FP",
+      "locator": "L264-L266",
+      "pinpoint": "Products in scope",
+      "quote": "For smoking-related products (Scotland only) this includes:\n\n cigarette papers",
+      "statement": "苏格兰的吸烟相关产品包括卷烟纸。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "吸烟相关产品（smoking-related products）",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "smoking-related products (Scotland only)"
+    },
+    {
+      "fact_id": "FP1-029",
+      "source_id": "FP",
+      "locator": "L264-L268",
+      "pinpoint": "Products in scope",
+      "quote": "For smoking-related products (Scotland only) this includes:\n\n cigarette papers\n\n cigarette tubes",
+      "statement": "苏格兰的吸烟相关产品包括卷烟筒（cigarette tubes）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "吸烟相关产品（smoking-related products）",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "smoking-related products (Scotland only)"
+    },
+    {
+      "fact_id": "FP1-030",
+      "source_id": "FP",
+      "locator": "L264-L270",
+      "pinpoint": "Products in scope",
+      "quote": "For smoking-related products (Scotland only) this includes:\n\n cigarette papers\n\n cigarette tubes\n\n filters that do not form part of a tobacco product or herbal smoking product",
+      "statement": "苏格兰的吸烟相关产品包括不构成烟草产品或草本吸烟产品一部分的过滤嘴（filters）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "吸烟相关产品（smoking-related products）",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "smoking-related products (Scotland only)"
+    },
+    {
+      "fact_id": "FP1-031",
+      "source_id": "FP",
+      "locator": "L264-L272",
+      "pinpoint": "Products in scope",
+      "quote": "For smoking-related products (Scotland only) this includes:\n\n cigarette papers\n\n cigarette tubes\n\n filters that do not form part of a tobacco product or herbal smoking product\n\n apparatus for making cigarettes, such as cigarette rolling machines",
+      "statement": "苏格兰的吸烟相关产品包括制作卷烟的器具，如卷烟机。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "吸烟相关产品（smoking-related products）",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "smoking-related products (Scotland only)"
+    },
+    {
+      "fact_id": "FP1-032",
+      "source_id": "FP",
+      "locator": "L264-L274",
+      "pinpoint": "Products in scope",
+      "quote": "For smoking-related products (Scotland only) this includes:\n\n cigarette papers\n\n cigarette tubes\n\n filters that do not form part of a tobacco product or herbal smoking product\n\n apparatus for making cigarettes, such as cigarette rolling machines\n\n cigarette holders",
+      "statement": "苏格兰的吸烟相关产品包括烟嘴（cigarette holders）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "吸烟相关产品（smoking-related products）",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "smoking-related products (Scotland only)"
+    },
+    {
+      "fact_id": "FP1-033",
+      "source_id": "FP",
+      "locator": "L264-L276",
+      "pinpoint": "Products in scope",
+      "quote": "For smoking-related products (Scotland only) this includes:\n\n cigarette papers\n\n cigarette tubes\n\n filters that do not form part of a tobacco product or herbal smoking product\n\n apparatus for making cigarettes, such as cigarette rolling machines\n\n cigarette holders\n\n pipes for smoking tobacco products (which would include waterpipes like shishas)",
+      "statement": "苏格兰的吸烟相关产品包括吸食烟草产品的烟斗，包括水烟壶（shishas）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "吸烟相关产品（smoking-related products）",
+      "family": "定义与范围",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "smoking-related products (Scotland only)"
+    },
+    {
+      "fact_id": "FP1-034",
+      "source_id": "FP",
+      "locator": "L280",
+      "pinpoint": "England and Wales",
+      "quote": "In England and Wales, trading standards will be able to issue FPNs for a range of offences from 29 October 2026. This will replace the existing FPN regime for proxy purchasing offences. Proxy purchasing is when someone aged 18 years or over buys, or attempts to buy, any product for a person under the age of sale.",
+      "statement": "英格兰和威尔士的交易标准部门（trading standards）自2026年10月29日起可对多种违法行为开具FPN。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "发布与实施",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "timeline",
+        "summary"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "开罚权限启动",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动"
+    },
+    {
+      "fact_id": "FP1-035",
+      "source_id": "FP",
+      "locator": "L280",
+      "pinpoint": "England and Wales",
+      "quote": "In England and Wales, trading standards will be able to issue FPNs for a range of offences from 29 October 2026. This will replace the existing FPN regime for proxy purchasing offences. Proxy purchasing is when someone aged 18 years or over buys, or attempts to buy, any product for a person under the age of sale.",
+      "statement": "指南称英格兰和威尔士原有的代购违法FPN制度将由2026年10月29日起的新制度取代。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "发布与实施",
+      "topics": [
+        "enforcement",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "timeline",
+        "summary"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "制度替换",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动"
+    },
+    {
+      "fact_id": "FP1-036",
+      "source_id": "FP",
+      "locator": "L280",
+      "pinpoint": "England and Wales",
+      "quote": "In England and Wales, trading standards will be able to issue FPNs for a range of offences from 29 October 2026. This will replace the existing FPN regime for proxy purchasing offences. Proxy purchasing is when someone aged 18 years or over buys, or attempts to buy, any product for a person under the age of sale.",
+      "statement": "英格兰和威尔士部分所称代购，是指年满18岁的人为未达到法定购买年龄者购买或试图购买任何产品。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "classification",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "features",
+        "summary"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "proxy purchasing"
+    },
+    {
+      "fact_id": "FP1-037",
+      "source_id": "FP",
+      "locator": "L284-L286",
+      "pinpoint": "England and Wales / Fixed penalty notices from 29 October 2026",
+      "quote": "In England and Wales, from 29 October 2026, a person may be issued with an FPN if they:\n\n sell tobacco (which includes herbal products for smoking) or cigarette papers to anyone under the age of 18 (that is, people aged 17 and under) (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)",
+      "statement": "英格兰和威尔士（England and Wales）：自2026年10月29日起，至2026年12月31日止，销售者如向未满18岁者销售烟草（含供吸食的草本产品）或卷烟纸，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草（含供吸食的草本产品）或卷烟纸",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "销售者",
+      "action": "向未满18岁者销售烟草（含供吸食的草本产品）或卷烟纸",
+      "conditions": "自2026年10月29日起，至2026年12月31日止",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-038",
+      "source_id": "FP",
+      "locator": "L284-L288",
+      "pinpoint": "England and Wales / Fixed penalty notices from 29 October 2026",
+      "quote": "In England and Wales, from 29 October 2026, a person may be issued with an FPN if they:\n\n sell tobacco (which includes herbal products for smoking) or cigarette papers to anyone under the age of 18 (that is, people aged 17 and under) (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n proxy purchase tobacco or cigarette papers on behalf of anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)",
+      "statement": "英格兰和威尔士（England and Wales）：自2026年10月29日起，至2026年12月31日止，年满18岁者如为未满18岁者购买或试图购买烟草或卷烟纸，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草或卷烟纸",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "年满18岁者",
+      "action": "为未满18岁者购买或试图购买烟草或卷烟纸",
+      "conditions": "自2026年10月29日起，至2026年12月31日止",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-039",
+      "source_id": "FP",
+      "locator": "L284-L290",
+      "pinpoint": "England and Wales / Fixed penalty notices from 29 October 2026",
+      "quote": "In England and Wales, from 29 October 2026, a person may be issued with an FPN if they:\n\n sell tobacco (which includes herbal products for smoking) or cigarette papers to anyone under the age of 18 (that is, people aged 17 and under) (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n proxy purchase tobacco or cigarette papers on behalf of anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n sell vaping or nicotine products to anyone under the age of 18",
+      "statement": "英格兰和威尔士（England and Wales）：自2026年10月29日起，销售者如向未满18岁者销售雾化产品或尼古丁产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "销售者",
+      "action": "向未满18岁者销售雾化产品或尼古丁产品",
+      "conditions": "自2026年10月29日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-040",
+      "source_id": "FP",
+      "locator": "L284-L292",
+      "pinpoint": "England and Wales / Fixed penalty notices from 29 October 2026",
+      "quote": "In England and Wales, from 29 October 2026, a person may be issued with an FPN if they:\n\n sell tobacco (which includes herbal products for smoking) or cigarette papers to anyone under the age of 18 (that is, people aged 17 and under) (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n proxy purchase tobacco or cigarette papers on behalf of anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n sell vaping or nicotine products to anyone under the age of 18\n\n proxy purchase vaping or nicotine products on behalf of anyone under the age of 18",
+      "statement": "英格兰和威尔士（England and Wales）：自2026年10月29日起，年满18岁者如为未满18岁者购买或试图购买雾化产品或尼古丁产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "年满18岁者",
+      "action": "为未满18岁者购买或试图购买雾化产品或尼古丁产品",
+      "conditions": "自2026年10月29日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-041",
+      "source_id": "FP",
+      "locator": "L284-L294",
+      "pinpoint": "England and Wales / Fixed penalty notices from 29 October 2026",
+      "quote": "In England and Wales, from 29 October 2026, a person may be issued with an FPN if they:\n\n sell tobacco (which includes herbal products for smoking) or cigarette papers to anyone under the age of 18 (that is, people aged 17 and under) (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n proxy purchase tobacco or cigarette papers on behalf of anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n sell vaping or nicotine products to anyone under the age of 18\n\n proxy purchase vaping or nicotine products on behalf of anyone under the age of 18\n\n give away any product or coupon to a member of the public where the purpose is or the effect will be to promote a tobacco product, herbal smoking product, cigarette paper, vaping product or nicotine product",
+      "statement": "英格兰和威尔士（England and Wales）：自2026年10月29日起，行为目的在于或效果将是推广烟草产品、草本吸烟产品、卷烟纸、雾化产品或尼古丁产品，赠送者如向公众成员免费赠送任何产品或优惠券，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "促销与执法",
+      "topics": [
+        "enforcement",
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "赠送者",
+      "action": "向公众成员免费赠送任何产品或优惠券",
+      "conditions": "自2026年10月29日起，行为目的在于或效果将是推广烟草产品、草本吸烟产品、卷烟纸、雾化产品或尼古丁产品",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-042",
+      "source_id": "FP",
+      "locator": "L284-L296",
+      "pinpoint": "England and Wales / Fixed penalty notices from 29 October 2026",
+      "quote": "In England and Wales, from 29 October 2026, a person may be issued with an FPN if they:\n\n sell tobacco (which includes herbal products for smoking) or cigarette papers to anyone under the age of 18 (that is, people aged 17 and under) (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n proxy purchase tobacco or cigarette papers on behalf of anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n sell vaping or nicotine products to anyone under the age of 18\n\n proxy purchase vaping or nicotine products on behalf of anyone under the age of 18\n\n give away any product or coupon to a member of the public where the purpose is or the effect will be to promote a tobacco product, herbal smoking product, cigarette paper, vaping product or nicotine product\n\n sell any product or coupon at a substantial discount where the purpose is or the effect will be to promote a tobacco product, herbal smoking product, cigarette paper, vaping product or nicotine product",
+      "statement": "英格兰和威尔士（England and Wales）：自2026年10月29日起，行为目的在于或效果将是推广烟草产品、草本吸烟产品、卷烟纸、雾化产品或尼古丁产品，销售者如以大幅折扣出售任何产品或优惠券，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "促销与执法",
+      "topics": [
+        "enforcement",
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "销售者",
+      "action": "以大幅折扣出售任何产品或优惠券",
+      "conditions": "自2026年10月29日起，行为目的在于或效果将是推广烟草产品、草本吸烟产品、卷烟纸、雾化产品或尼古丁产品",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-043",
+      "source_id": "FP",
+      "locator": "L300-L302",
+      "pinpoint": "England and Wales / Fixed penalty notices from 1 January 2027",
+      "quote": "In England and Wales, from 1 January 2027, a person may be issued with an FPN if they:\n\n sell tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009",
+      "statement": "英格兰和威尔士（England and Wales）：自2027年1月1日起，销售者如向2009年1月1日或之后出生者销售烟草产品、草本吸烟产品或卷烟纸，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草产品、草本吸烟产品或卷烟纸",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "销售者",
+      "action": "向2009年1月1日或之后出生者销售烟草产品、草本吸烟产品或卷烟纸",
+      "conditions": "自2027年1月1日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南预告2027-01-01起适用，截点尚未到期",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-044",
+      "source_id": "FP",
+      "locator": "L300-L304",
+      "pinpoint": "England and Wales / Fixed penalty notices from 1 January 2027",
+      "quote": "In England and Wales, from 1 January 2027, a person may be issued with an FPN if they:\n\n sell tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009\n\n proxy purchase tobacco products, herbal smoking products or cigarette papers on behalf of anyone born on or after 1 January 2009",
+      "statement": "英格兰和威尔士（England and Wales）：自2027年1月1日起，年满18岁者如为2009年1月1日或之后出生者购买或试图购买烟草产品、草本吸烟产品或卷烟纸，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草产品、草本吸烟产品或卷烟纸",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "年满18岁者",
+      "action": "为2009年1月1日或之后出生者购买或试图购买烟草产品、草本吸烟产品或卷烟纸",
+      "conditions": "自2027年1月1日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南预告2027-01-01起适用，截点尚未到期",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-045",
+      "source_id": "FP",
+      "locator": "L306",
+      "pinpoint": "England and Wales / Fixed penalty notices from 1 January 2027",
+      "quote": "From 1 January 2027, tobacco retailers in England and Wales may be issued with an FPN if they fail to display a tobacco age of sale sign in a prominent place that is visible at each point of sale of tobacco products. This sign must meet minimum size requirements, set out in the guidance ‘Selling tobacco, herbal smoking products and cigarette papers’.",
+      "statement": "英格兰和威尔士（England and Wales）：自2027年1月1日起，烟草零售商如未在显眼位置展示每个烟草销售点均可看见的烟草销售年龄标牌，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "烟草零售商",
+      "action": "未在显眼位置展示每个烟草销售点均可看见的烟草销售年龄标牌",
+      "conditions": "自2027年1月1日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南预告2027-01-01起适用，截点尚未到期",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-046",
+      "source_id": "FP",
+      "locator": "L306",
+      "pinpoint": "England and Wales / Fixed penalty notices from 1 January 2027",
+      "quote": "From 1 January 2027, tobacco retailers in England and Wales may be issued with an FPN if they fail to display a tobacco age of sale sign in a prominent place that is visible at each point of sale of tobacco products. This sign must meet minimum size requirements, set out in the guidance ‘Selling tobacco, herbal smoking products and cigarette papers’.",
+      "statement": "英格兰和威尔士（England and Wales）的烟草销售年龄标牌须符合最低尺寸要求。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "烟草零售商",
+      "action": "须使标牌达到最低尺寸",
+      "conditions": "自2027年1月1日起，具体尺寸见另份销售指南，本段未载",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南预告2027-01-01起适用，截点尚未到期",
+      "event_type": "指南所述规则"
+    },
+    {
+      "fact_id": "FP1-047",
+      "source_id": "FP",
+      "locator": "L308-L310",
+      "pinpoint": "England and Wales / Fixed penalty notices from 1 January 2027",
+      "quote": "In England, the sign must state:\n\n It is illegal to sell tobacco products to anyone born on or after 1 January 2009",
+      "statement": "英格兰（England）的烟草销售年龄标牌须以指定英文文字说明向2009年1月1日或之后出生者出售烟草产品属违法。",
+      "jurisdiction": "英格兰（England）",
+      "product": "烟草产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "烟草零售商",
+      "action": "按指定文字标示",
+      "conditions": "自2027年1月1日起，烟草销售年龄标牌",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南预告2027-01-01起适用，截点尚未到期",
+      "event_type": "指南所述规则"
+    },
+    {
+      "fact_id": "FP1-048",
+      "source_id": "FP",
+      "locator": "L312-L316",
+      "pinpoint": "England and Wales / Fixed penalty notices from 1 January 2027",
+      "quote": "In Wales, the sign must include both Welsh and English text:\n\n Mae’n anghyfreithlon gwerthu cynhyrchion tybaco i unrhyw un a anwyd ar neu ar ôl 1 Ionawr 2009\n\n It is illegal to sell tobacco products to anyone born on or after 1 January 2009",
+      "statement": "威尔士（Wales）的烟草销售年龄标牌须以指定威尔士文和英文双语文字说明向2009年1月1日或之后出生者出售烟草产品属违法。",
+      "jurisdiction": "威尔士（Wales）",
+      "product": "烟草产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "烟草零售商",
+      "action": "按指定文字标示",
+      "conditions": "自2027年1月1日起，烟草销售年龄标牌",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南预告2027-01-01起适用，截点尚未到期",
+      "event_type": "指南所述规则"
+    },
+    {
+      "fact_id": "FP1-049",
+      "source_id": "FP",
+      "locator": "L320",
+      "pinpoint": "England and Wales / Persistent offenders",
+      "quote": "In England and Wales, retailers who commit relevant offences on at least 3 occasions within 2 years can receive a restricted sale order or a restricted premises order. These orders ban a person or a premises from selling certain products for up to 12 months.",
+      "statement": "英格兰和威尔士零售商在两年内至少三次实施相关违法行为，可能收到限制销售令（restricted sale order）或限制场所令（restricted premises order）。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "特定产品（未列明）",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "可能收到限制销售令或限制场所令",
+      "conditions": "两年内至少三次实施相关违法行为；相关违法清单未载",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南陈述，起始日未载，截点待核",
+      "event_type": "指南所述规则",
+      "value": 3,
+      "unit": "次（两年内最低次数）"
+    },
+    {
+      "fact_id": "FP1-050",
+      "source_id": "FP",
+      "locator": "L320",
+      "pinpoint": "England and Wales / Persistent offenders",
+      "quote": "In England and Wales, retailers who commit relevant offences on at least 3 occasions within 2 years can receive a restricted sale order or a restricted premises order. These orders ban a person or a premises from selling certain products for up to 12 months.",
+      "statement": "限制销售令或限制场所令可禁止个人或场所销售特定产品，期限最长12个月。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "特定产品（未列明）",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "受令个人或受令场所",
+      "action": "不得销售特定产品",
+      "conditions": "适用限制销售令或限制场所令，最长12个月",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南陈述，起始日未载，截点待核",
+      "event_type": "指南所述规则",
+      "value": 12,
+      "unit": "个月（上限）"
+    },
+    {
+      "fact_id": "FP1-051",
+      "source_id": "FP",
+      "locator": "L324-L328",
+      "pinpoint": "England and Wales / Further information",
+      "quote": "For more information on FPNs in England and Wales, see:\n\n section 37 of the Tobacco and Vapes Act 2026 \n\n section 40 of the Tobacco and Vapes Act 2026",
+      "statement": "指南将《Tobacco and Vapes Act 2026》第37和40条列为英格兰和威尔士FPN的进一步查阅依据。",
+      "jurisdiction": "英格兰和威尔士（England and Wales）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "sources",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项核读英国卫生与社会保健部（Department of Health and Social Care）指南，仅反映页面说明，不代表执法样本或法条核验。"
+    },
+    {
+      "fact_id": "FP1-052",
+      "source_id": "FP",
+      "locator": "L334",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "In Scotland, trading standards can already issue FPNs for a range of tobacco and vaping offences, including:",
+      "statement": "苏格兰交易标准部门在指南发布时已可对多种烟草及雾化产品违法行为开具FPN。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草或雾化产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "交易标准部门（trading standards）",
+      "action": "可开具FPN",
+      "conditions": "按指南发布时已有制度，限相关违法行为",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "指南所述规则"
+    },
+    {
+      "fact_id": "FP1-053",
+      "source_id": "FP",
+      "locator": "L334-L336",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "In Scotland, trading standards can already issue FPNs for a range of tobacco and vaping offences, including:\n\n failing to operate an age verification policy",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度，年龄核验政策执行义务人（未细列）如未执行年龄核验政策，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草或雾化产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "年龄核验政策执行义务人（未细列）",
+      "action": "未执行年龄核验政策",
+      "conditions": "按指南发布时已有制度",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-054",
+      "source_id": "FP",
+      "locator": "L334-L338",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "In Scotland, trading standards can already issue FPNs for a range of tobacco and vaping offences, including:\n\n failing to operate an age verification policy\n\n selling tobacco products, cigarette papers and vaping products to anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度（该项原文标注适用至2026年12月31日止），销售者如向未满18岁者销售烟草产品、卷烟纸或雾化产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品、卷烟纸或雾化产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "向未满18岁者销售烟草产品、卷烟纸或雾化产品",
+      "conditions": "按指南发布时已有制度（该项原文标注适用至2026年12月31日止）",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-055",
+      "source_id": "FP",
+      "locator": "L334-L340",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "In Scotland, trading standards can already issue FPNs for a range of tobacco and vaping offences, including:\n\n failing to operate an age verification policy\n\n selling tobacco products, cigarette papers and vaping products to anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n failing to display a tobacco age of sale sign that states “It is illegal to sell tobacco products to anyone under the age of 18” in a prominent place and visible at the points of sale of tobacco products (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度（该项原文标注适用至2026年12月31日止），标牌展示义务人如未在显眼且烟草销售点可见的位置展示注明向未满18岁者出售烟草产品违法的标牌，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "标牌展示义务人",
+      "action": "未在显眼且烟草销售点可见的位置展示注明向未满18岁者出售烟草产品违法的标牌",
+      "conditions": "按指南发布时已有制度（该项原文标注适用至2026年12月31日止）",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-056",
+      "source_id": "FP",
+      "locator": "L334-L342",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "In Scotland, trading standards can already issue FPNs for a range of tobacco and vaping offences, including:\n\n failing to operate an age verification policy\n\n selling tobacco products, cigarette papers and vaping products to anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n failing to display a tobacco age of sale sign that states “It is illegal to sell tobacco products to anyone under the age of 18” in a prominent place and visible at the points of sale of tobacco products (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n proxy purchasing tobacco products, cigarette papers or vaping products on behalf of anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度（该项原文标注适用至2026年12月31日止），代购者如为未满18岁者代购烟草产品、卷烟纸或雾化产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品、卷烟纸或雾化产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "代购者",
+      "action": "为未满18岁者代购烟草产品、卷烟纸或雾化产品",
+      "conditions": "按指南发布时已有制度（该项原文标注适用至2026年12月31日止）",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-057",
+      "source_id": "FP",
+      "locator": "L334-L344",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "In Scotland, trading standards can already issue FPNs for a range of tobacco and vaping offences, including:\n\n failing to operate an age verification policy\n\n selling tobacco products, cigarette papers and vaping products to anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n failing to display a tobacco age of sale sign that states “It is illegal to sell tobacco products to anyone under the age of 18” in a prominent place and visible at the points of sale of tobacco products (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n proxy purchasing tobacco products, cigarette papers or vaping products on behalf of anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n a ‘responsible person’ allowing the sale of tobacco products, cigarette papers or vaping products by a person under the age of 18 without the authorisation of the ‘registered person’ - see section 4C of the Tobacco and Primary Medical Services (Scotland) Act 2010 for further information on ‘responsible person’, ‘registered person’ and ‘authorisation’.",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度，责任人（responsible person）如未经登记人（registered person）授权，允许未满18岁者销售烟草产品、卷烟纸或雾化产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品、卷烟纸或雾化产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "责任人（responsible person）",
+      "action": "未经登记人（registered person）授权，允许未满18岁者销售烟草产品、卷烟纸或雾化产品",
+      "conditions": "按指南发布时已有制度",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载；登记人已授权者不属本项情形",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-058",
+      "source_id": "FP",
+      "locator": "L334-L346",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "In Scotland, trading standards can already issue FPNs for a range of tobacco and vaping offences, including:\n\n failing to operate an age verification policy\n\n selling tobacco products, cigarette papers and vaping products to anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n failing to display a tobacco age of sale sign that states “It is illegal to sell tobacco products to anyone under the age of 18” in a prominent place and visible at the points of sale of tobacco products (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n proxy purchasing tobacco products, cigarette papers or vaping products on behalf of anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n a ‘responsible person’ allowing the sale of tobacco products, cigarette papers or vaping products by a person under the age of 18 without the authorisation of the ‘registered person’ - see section 4C of the Tobacco and Primary Medical Services (Scotland) Act 2010 for further information on ‘responsible person’, ‘registered person’ and ‘authorisation’.\n\n having management or control of premises where a vending machine selling tobacco or vaping products is available for use",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度，场所管理者或控制者如管理或控制设有可供使用的自动售货机的场所，且该机出售烟草或雾化产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草或雾化产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "场所管理者或控制者",
+      "action": "管理或控制设有可供使用的自动售货机的场所，且该机出售烟草或雾化产品",
+      "conditions": "按指南发布时已有制度",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-059",
+      "source_id": "FP",
+      "locator": "L334-L348",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "In Scotland, trading standards can already issue FPNs for a range of tobacco and vaping offences, including:\n\n failing to operate an age verification policy\n\n selling tobacco products, cigarette papers and vaping products to anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n failing to display a tobacco age of sale sign that states “It is illegal to sell tobacco products to anyone under the age of 18” in a prominent place and visible at the points of sale of tobacco products (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n proxy purchasing tobacco products, cigarette papers or vaping products on behalf of anyone under the age of 18 (applies until 31 December 2026 - see section below for offences applying from 1 January 2027)\n\n a ‘responsible person’ allowing the sale of tobacco products, cigarette papers or vaping products by a person under the age of 18 without the authorisation of the ‘registered person’ - see section 4C of the Tobacco and Primary Medical Services (Scotland) Act 2010 for further information on ‘responsible person’, ‘registered person’ and ‘authorisation’.\n\n having management or control of premises where a vending machine selling tobacco or vaping products is available for use\n\n displaying tobacco or smoking-related products other than for the reasons permitted in legislation",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度，展示者如出于立法准许的事由以外的原因展示烟草或吸烟相关产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草或吸烟相关产品",
+      "family": "促销与执法",
+      "topics": [
+        "enforcement",
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "展示者",
+      "action": "出于立法准许的事由以外的原因展示烟草或吸烟相关产品",
+      "conditions": "按指南发布时已有制度",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载；立法准许的展示事由除外，未列明",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-060",
+      "source_id": "FP",
+      "locator": "L344",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "a ‘responsible person’ allowing the sale of tobacco products, cigarette papers or vaping products by a person under the age of 18 without the authorisation of the ‘registered person’ - see section 4C of the Tobacco and Primary Medical Services (Scotland) Act 2010 for further information on ‘responsible person’, ‘registered person’ and ‘authorisation’.",
+      "statement": "苏格兰部分将责任人、登记人和授权（authorisation）的具体含义指向《Tobacco and Primary Medical Services (Scotland) Act 2010》第4C条。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品、卷烟纸或雾化产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "逐项核读英国卫生与社会保健部（Department of Health and Social Care）指南，仅反映页面说明，不代表执法样本或法条核验。"
+    },
+    {
+      "fact_id": "FP1-061",
+      "source_id": "FP",
+      "locator": "L350",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "Trading standards can also already issue FPNs for any offence related to the register of tobacco and vaping product retailers. Offences include:",
+      "statement": "苏格兰交易标准部门已可对与烟草及雾化产品零售商登记册有关的任何违法行为开具FPN。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草或雾化产品",
+      "family": "零售登记与执法",
+      "topics": [
+        "enforcement",
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "交易标准部门（trading standards）",
+      "action": "可就零售商登记相关违法开具FPN",
+      "conditions": "按指南发布时已有制度",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "指南所述规则"
+    },
+    {
+      "fact_id": "FP1-062",
+      "source_id": "FP",
+      "locator": "L350-L352",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "Trading standards can also already issue FPNs for any offence related to the register of tobacco and vaping product retailers. Offences include:\n\n running a tobacco or vaping product business without being registered in the register of tobacco and vaping product retailers",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度，涉及烟草及雾化产品零售商登记册，经营者如未在烟草及雾化产品零售商登记册登记即经营烟草或雾化产品业务，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草或雾化产品",
+      "family": "零售登记与执法",
+      "topics": [
+        "enforcement",
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者",
+      "action": "未在烟草及雾化产品零售商登记册登记即经营烟草或雾化产品业务",
+      "conditions": "按指南发布时已有制度，涉及烟草及雾化产品零售商登记册",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-063",
+      "source_id": "FP",
+      "locator": "L350-L354",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "Trading standards can also already issue FPNs for any offence related to the register of tobacco and vaping product retailers. Offences include:\n\n running a tobacco or vaping product business without being registered in the register of tobacco and vaping product retailers\n\n running a tobacco or vaping product business at premises other than those noted in a person’s entry in the register",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度，涉及烟草及雾化产品零售商登记册，经营者如在本人登记条目所列场所以外经营烟草或雾化产品业务，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草或雾化产品",
+      "family": "零售登记与执法",
+      "topics": [
+        "enforcement",
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者",
+      "action": "在本人登记条目所列场所以外经营烟草或雾化产品业务",
+      "conditions": "按指南发布时已有制度，涉及烟草及雾化产品零售商登记册",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-064",
+      "source_id": "FP",
+      "locator": "L350-L356",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "Trading standards can also already issue FPNs for any offence related to the register of tobacco and vaping product retailers. Offences include:\n\n running a tobacco or vaping product business without being registered in the register of tobacco and vaping product retailers\n\n running a tobacco or vaping product business at premises other than those noted in a person’s entry in the register\n\n failing to notify certain changes relevant to a person’s entry into the register without reasonable excuse",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度，涉及烟草及雾化产品零售商登记册，登记变更通知义务人如无合理理由未通知与本人登记条目有关的特定变更，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草或雾化产品",
+      "family": "零售登记与执法",
+      "topics": [
+        "enforcement",
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "登记变更通知义务人",
+      "action": "无合理理由未通知与本人登记条目有关的特定变更",
+      "conditions": "按指南发布时已有制度，涉及烟草及雾化产品零售商登记册",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载；有合理理由者除外",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-065",
+      "source_id": "FP",
+      "locator": "L350-L358",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "Trading standards can also already issue FPNs for any offence related to the register of tobacco and vaping product retailers. Offences include:\n\n running a tobacco or vaping product business without being registered in the register of tobacco and vaping product retailers\n\n running a tobacco or vaping product business at premises other than those noted in a person’s entry in the register\n\n failing to notify certain changes relevant to a person’s entry into the register without reasonable excuse\n\n breaching a banning order",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度，涉及烟草及雾化产品零售商登记册，禁令约束对象如违反禁令（banning order），可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草或雾化产品",
+      "family": "零售登记与执法",
+      "topics": [
+        "enforcement",
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "禁令约束对象",
+      "action": "违反禁令（banning order）",
+      "conditions": "按指南发布时已有制度，涉及烟草及雾化产品零售商登记册",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-066",
+      "source_id": "FP",
+      "locator": "L350-L360",
+      "pinpoint": "Scotland / Current fixed penalty notices",
+      "quote": "Trading standards can also already issue FPNs for any offence related to the register of tobacco and vaping product retailers. Offences include:\n\n running a tobacco or vaping product business without being registered in the register of tobacco and vaping product retailers\n\n running a tobacco or vaping product business at premises other than those noted in a person’s entry in the register\n\n failing to notify certain changes relevant to a person’s entry into the register without reasonable excuse\n\n breaching a banning order\n\n failing to display a notice stating that premises have been specified in a banning order",
+      "statement": "苏格兰（Scotland）：按指南发布时已有制度，涉及烟草及雾化产品零售商登记册，公告展示义务人如未展示说明场所已被列入禁令的公告，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草或雾化产品",
+      "family": "零售登记与执法",
+      "topics": [
+        "enforcement",
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "公告展示义务人",
+      "action": "未展示说明场所已被列入禁令的公告",
+      "conditions": "按指南发布时已有制度，涉及烟草及雾化产品零售商登记册",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南称发布时已有；截点效力未独立核实",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-067",
+      "source_id": "FP",
+      "locator": "L364-L366",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the existing FPN regime will be extended to capture new and expanded offences.\n\n Offences that already apply to tobacco and vaping products (and for which an FPN may be issued) will be expanded to include herbal smoking products and nicotine products, including:",
+      "statement": "指南称苏格兰自2026年10月29日起扩展既有FPN制度，将草本吸烟产品和尼古丁产品纳入多项既有违法行为的适用范围。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "草本吸烟产品及尼古丁产品",
+      "family": "发布与实施",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "timeline",
+        "summary"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "既有制度扩围",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动"
+    },
+    {
+      "fact_id": "FP1-068",
+      "source_id": "FP",
+      "locator": "L364-L368",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the existing FPN regime will be extended to capture new and expanded offences.\n\n Offences that already apply to tobacco and vaping products (and for which an FPN may be issued) will be expanded to include herbal smoking products and nicotine products, including:\n\n failing to operate an age verification policy",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，原有违法行为范围扩至草本吸烟产品和尼古丁产品，年龄核验政策执行义务人（未细列）如未执行年龄核验政策，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "草本吸烟产品或尼古丁产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "年龄核验政策执行义务人（未细列）",
+      "action": "未执行年龄核验政策",
+      "conditions": "自2026年10月29日起，原有违法行为范围扩至草本吸烟产品和尼古丁产品",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-069",
+      "source_id": "FP",
+      "locator": "L364-L370",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the existing FPN regime will be extended to capture new and expanded offences.\n\n Offences that already apply to tobacco and vaping products (and for which an FPN may be issued) will be expanded to include herbal smoking products and nicotine products, including:\n\n failing to operate an age verification policy\n\n selling products in scope to anyone under the age of 18",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，原有违法行为范围扩至草本吸烟产品和尼古丁产品，销售者如向未满18岁者销售草本吸烟产品或尼古丁产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "草本吸烟产品或尼古丁产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "销售者",
+      "action": "向未满18岁者销售草本吸烟产品或尼古丁产品",
+      "conditions": "自2026年10月29日起，原有违法行为范围扩至草本吸烟产品和尼古丁产品",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-070",
+      "source_id": "FP",
+      "locator": "L364-L372",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the existing FPN regime will be extended to capture new and expanded offences.\n\n Offences that already apply to tobacco and vaping products (and for which an FPN may be issued) will be expanded to include herbal smoking products and nicotine products, including:\n\n failing to operate an age verification policy\n\n selling products in scope to anyone under the age of 18\n\n a responsible person allowing the sale of a tobacco product, herbal smoking product, cigarette papers, vaping product or nicotine product by someone under the age of 18 without authorisation of the registered person",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，原有违法行为范围扩至草本吸烟产品和尼古丁产品，责任人（responsible person）如未经登记人（registered person）授权，允许未满18岁者销售烟草产品、草本吸烟产品、卷烟纸、雾化产品或尼古丁产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品、草本吸烟产品、卷烟纸、雾化产品及尼古丁产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "责任人（responsible person）",
+      "action": "未经登记人（registered person）授权，允许未满18岁者销售烟草产品、草本吸烟产品、卷烟纸、雾化产品或尼古丁产品",
+      "conditions": "自2026年10月29日起，原有违法行为范围扩至草本吸烟产品和尼古丁产品",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载；登记人已授权者不属本项情形",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-071",
+      "source_id": "FP",
+      "locator": "L364-L374",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the existing FPN regime will be extended to capture new and expanded offences.\n\n Offences that already apply to tobacco and vaping products (and for which an FPN may be issued) will be expanded to include herbal smoking products and nicotine products, including:\n\n failing to operate an age verification policy\n\n selling products in scope to anyone under the age of 18\n\n a responsible person allowing the sale of a tobacco product, herbal smoking product, cigarette papers, vaping product or nicotine product by someone under the age of 18 without authorisation of the registered person\n\n proxy purchasing products in scope for a person under the age of 18",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，原有违法行为范围扩至草本吸烟产品和尼古丁产品，代购者如为未满18岁者代购草本吸烟产品或尼古丁产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "草本吸烟产品或尼古丁产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "代购者",
+      "action": "为未满18岁者代购草本吸烟产品或尼古丁产品",
+      "conditions": "自2026年10月29日起，原有违法行为范围扩至草本吸烟产品和尼古丁产品",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-072",
+      "source_id": "FP",
+      "locator": "L364-L376",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the existing FPN regime will be extended to capture new and expanded offences.\n\n Offences that already apply to tobacco and vaping products (and for which an FPN may be issued) will be expanded to include herbal smoking products and nicotine products, including:\n\n failing to operate an age verification policy\n\n selling products in scope to anyone under the age of 18\n\n a responsible person allowing the sale of a tobacco product, herbal smoking product, cigarette papers, vaping product or nicotine product by someone under the age of 18 without authorisation of the registered person\n\n proxy purchasing products in scope for a person under the age of 18\n\n having management or control of a premises where a vending machine selling products in scope is available for use",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，原有违法行为范围扩至草本吸烟产品和尼古丁产品，场所管理者或控制者如管理或控制设有可供使用的自动售货机的场所，且该机出售草本吸烟产品或尼古丁产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "草本吸烟产品或尼古丁产品",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "场所管理者或控制者",
+      "action": "管理或控制设有可供使用的自动售货机的场所，且该机出售草本吸烟产品或尼古丁产品",
+      "conditions": "自2026年10月29日起，原有违法行为范围扩至草本吸烟产品和尼古丁产品",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-073",
+      "source_id": "FP",
+      "locator": "L378-L380",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the FPN regime will also cover the offences of:\n\n selling unpackaged cigarettes",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，销售者如销售未包装卷烟，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "卷烟",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "retail",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "销售者",
+      "action": "销售未包装卷烟",
+      "conditions": "自2026年10月29日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-074",
+      "source_id": "FP",
+      "locator": "L378-L382",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the FPN regime will also cover the offences of:\n\n selling unpackaged cigarettes\n\n the free distribution and substantial discount of tobacco products, herbal smoking products, smoking-related products, vaping products and nicotine products",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，分发者如免费分发烟草产品、草本吸烟产品、吸烟相关产品、雾化产品或尼古丁产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品、草本吸烟产品、吸烟相关产品、雾化产品或尼古丁产品",
+      "family": "促销与执法",
+      "topics": [
+        "enforcement",
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "分发者",
+      "action": "免费分发烟草产品、草本吸烟产品、吸烟相关产品、雾化产品或尼古丁产品",
+      "conditions": "自2026年10月29日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-075",
+      "source_id": "FP",
+      "locator": "L378-L382",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the FPN regime will also cover the offences of:\n\n selling unpackaged cigarettes\n\n the free distribution and substantial discount of tobacco products, herbal smoking products, smoking-related products, vaping products and nicotine products",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，销售者如大幅折价销售烟草产品、草本吸烟产品、吸烟相关产品、雾化产品或尼古丁产品，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品、草本吸烟产品、吸烟相关产品、雾化产品或尼古丁产品",
+      "family": "促销与执法",
+      "topics": [
+        "enforcement",
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "销售者",
+      "action": "大幅折价销售烟草产品、草本吸烟产品、吸烟相关产品、雾化产品或尼古丁产品",
+      "conditions": "自2026年10月29日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-076",
+      "source_id": "FP",
+      "locator": "L378-L384",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the FPN regime will also cover the offences of:\n\n selling unpackaged cigarettes\n\n the free distribution and substantial discount of tobacco products, herbal smoking products, smoking-related products, vaping products and nicotine products\n\n manufacture, sale, exposure for sale or possession with intent to supply a relevant oral tobacco product, such as snus",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，制造者如制造相关口用烟草产品（如snus），可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "相关口用烟草产品（如snus）",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "制造者",
+      "action": "制造相关口用烟草产品（如snus）",
+      "conditions": "自2026年10月29日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-077",
+      "source_id": "FP",
+      "locator": "L378-L384",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the FPN regime will also cover the offences of:\n\n selling unpackaged cigarettes\n\n the free distribution and substantial discount of tobacco products, herbal smoking products, smoking-related products, vaping products and nicotine products\n\n manufacture, sale, exposure for sale or possession with intent to supply a relevant oral tobacco product, such as snus",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，销售者如销售相关口用烟草产品（如snus），可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "相关口用烟草产品（如snus）",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "销售者",
+      "action": "销售相关口用烟草产品（如snus）",
+      "conditions": "自2026年10月29日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-078",
+      "source_id": "FP",
+      "locator": "L378-L384",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the FPN regime will also cover the offences of:\n\n selling unpackaged cigarettes\n\n the free distribution and substantial discount of tobacco products, herbal smoking products, smoking-related products, vaping products and nicotine products\n\n manufacture, sale, exposure for sale or possession with intent to supply a relevant oral tobacco product, such as snus",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，陈列者如陈列待售相关口用烟草产品（如snus），可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "相关口用烟草产品（如snus）",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "陈列者",
+      "action": "陈列待售相关口用烟草产品（如snus）",
+      "conditions": "自2026年10月29日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-079",
+      "source_id": "FP",
+      "locator": "L378-L384",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "From 29 October 2026, the FPN regime will also cover the offences of:\n\n selling unpackaged cigarettes\n\n the free distribution and substantial discount of tobacco products, herbal smoking products, smoking-related products, vaping products and nicotine products\n\n manufacture, sale, exposure for sale or possession with intent to supply a relevant oral tobacco product, such as snus",
+      "statement": "苏格兰（Scotland）：自2026年10月29日起，持有人如以供应为目的持有相关口用烟草产品（如snus），可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "相关口用烟草产品（如snus）",
+      "family": "执法与处罚",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "持有人",
+      "action": "以供应为目的持有相关口用烟草产品（如snus）",
+      "conditions": "自2026年10月29日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南列明自2026-10-29适用；未核实际启动",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-080",
+      "source_id": "FP",
+      "locator": "L386",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "The offences relating to the register of tobacco and vaping product retailers will be extended to cover herbal smoking products and nicotine products. Those changes will be commenced by regulations and when those offences are fully in force, the FPN regime will also apply to them. The regulations are The Tobacco and Vapes Act 2026 (Commencement No.1, Transitional and Saving Provisions) (Scotland) Regulations 2026 .",
+      "statement": "苏格兰烟草及雾化产品零售商登记相关违法行为的范围将扩至草本吸烟产品和尼古丁产品，须由规例启动。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "草本吸烟产品或尼古丁产品",
+      "family": "零售登记与执法",
+      "topics": [
+        "enforcement",
+        "access",
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "涉及新增产品的零售登记相关义务人",
+      "action": "登记相关违法范围扩展",
+      "conditions": "须依The Tobacco and Vapes Act 2026 (Commencement No.1, Transitional and Saving Provisions) (Scotland) Regulations 2026启动",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "依规例启动，完全生效日期及截点状态未核",
+      "event_type": "指南所述规则"
+    },
+    {
+      "fact_id": "FP1-081",
+      "source_id": "FP",
+      "locator": "L386",
+      "pinpoint": "Scotland / Fixed penalty notices from 29 October 2026",
+      "quote": "The offences relating to the register of tobacco and vaping product retailers will be extended to cover herbal smoking products and nicotine products. Those changes will be commenced by regulations and when those offences are fully in force, the FPN regime will also apply to them. The regulations are The Tobacco and Vapes Act 2026 (Commencement No.1, Transitional and Saving Provisions) (Scotland) Regulations 2026 .",
+      "statement": "苏格兰登记相关违法行为扩围后，须待相应违法规定完全生效，FPN制度才适用于这些新增情形。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "草本吸烟产品或尼古丁产品",
+      "family": "零售登记与执法",
+      "topics": [
+        "enforcement",
+        "access",
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "涉及新增产品的零售登记相关义务人",
+      "action": "新增登记违法可适用FPN",
+      "conditions": "相应违法规定完全生效后",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "依规例启动，完全生效日期及截点状态未核",
+      "event_type": "指南所述规则"
+    },
+    {
+      "fact_id": "FP1-082",
+      "source_id": "FP",
+      "locator": "L390-L392",
+      "pinpoint": "Scotland / Fixed penalty notices from 1 January 2027",
+      "quote": "From 1 January 2027, a person may be issued with an FPN if they:\n\n sell tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009",
+      "statement": "苏格兰（Scotland）：自2027年1月1日起，销售者如向2009年1月1日或之后出生者销售烟草产品、草本吸烟产品或卷烟纸，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品、草本吸烟产品或卷烟纸",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "销售者",
+      "action": "向2009年1月1日或之后出生者销售烟草产品、草本吸烟产品或卷烟纸",
+      "conditions": "自2027年1月1日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南预告2027-01-01起适用，截点尚未到期",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-083",
+      "source_id": "FP",
+      "locator": "L390-L394",
+      "pinpoint": "Scotland / Fixed penalty notices from 1 January 2027",
+      "quote": "From 1 January 2027, a person may be issued with an FPN if they:\n\n sell tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009\n\n proxy purchase tobacco products, herbal smoking products or cigarette papers on behalf of anyone born on or after 1 January 2009",
+      "statement": "苏格兰（Scotland）：自2027年1月1日起，代购者（苏格兰段未单列年龄）如为2009年1月1日或之后出生者代购烟草产品、草本吸烟产品或卷烟纸，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品、草本吸烟产品或卷烟纸",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "代购者（苏格兰段未单列年龄）",
+      "action": "为2009年1月1日或之后出生者代购烟草产品、草本吸烟产品或卷烟纸",
+      "conditions": "自2027年1月1日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南预告2027-01-01起适用，截点尚未到期",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-084",
+      "source_id": "FP",
+      "locator": "L396",
+      "pinpoint": "Scotland / Fixed penalty notices from 1 January 2027",
+      "quote": "From 1 January 2027, tobacco retailers in Scotland may be issued with an FPN if they fail to display a tobacco age of sale sign in a prominent place that is visible at each point of sale of tobacco products. This sign must meet minimum size requirements, set out in the guidance ‘Selling tobacco, herbal smoking products and cigarette papers’.",
+      "statement": "苏格兰（Scotland）：自2027年1月1日起，烟草零售商如未在显眼位置展示每个烟草销售点均可看见的烟草销售年龄标牌，可被开具定额罚款通知书（FPN）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "烟草零售商",
+      "action": "未在显眼位置展示每个烟草销售点均可看见的烟草销售年龄标牌",
+      "conditions": "自2027年1月1日起",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南预告2027-01-01起适用，截点尚未到期",
+      "event_type": "FPN适用规则"
+    },
+    {
+      "fact_id": "FP1-085",
+      "source_id": "FP",
+      "locator": "L396",
+      "pinpoint": "Scotland / Fixed penalty notices from 1 January 2027",
+      "quote": "From 1 January 2027, tobacco retailers in Scotland may be issued with an FPN if they fail to display a tobacco age of sale sign in a prominent place that is visible at each point of sale of tobacco products. This sign must meet minimum size requirements, set out in the guidance ‘Selling tobacco, herbal smoking products and cigarette papers’.",
+      "statement": "苏格兰（Scotland）的烟草销售年龄标牌须符合最低尺寸要求。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "烟草零售商",
+      "action": "须使标牌达到最低尺寸",
+      "conditions": "自2027年1月1日起，具体尺寸见另份销售指南，本段未载",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南预告2027-01-01起适用，截点尚未到期",
+      "event_type": "指南所述规则"
+    },
+    {
+      "fact_id": "FP1-086",
+      "source_id": "FP",
+      "locator": "L398-L400",
+      "pinpoint": "Scotland / Fixed penalty notices from 1 January 2027",
+      "quote": "In Scotland, the sign must state:\n\n It is illegal to sell tobacco products to anyone born on or after 1 January 2009",
+      "statement": "苏格兰（Scotland）的烟草销售年龄标牌须以指定英文文字说明向2009年1月1日或之后出生者出售烟草产品属违法。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草产品",
+      "family": "年龄限制与执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "execution",
+        "structure",
+        "duty",
+        "important-laws",
+        "timeline",
+        "outlook",
+        "needs"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "烟草零售商",
+      "action": "按指定文字标示",
+      "conditions": "自2027年1月1日起，烟草销售年龄标牌",
+      "exceptions": "不适用于电池、充电设备、电线等组件、医疗器械及药品（L256-L262）；其他例外原文未载",
+      "legal_status": "指南预告2027-01-01起适用，截点尚未到期",
+      "event_type": "指南所述规则"
+    }
+  ],
+  "origin_id": "Department of Health and Social Care|GOV.UK|tobacco-vaping-and-nicotine-products-fixed-penalty-notices",
+  "version_status": "uncertain",
+  "version_basis": "L107-L118标明文种Guidance、英国卫生与社会保健部及发布日期11 August 2026。L164、L280、L364和L390等以将来时说明制度节点，不能证明2026-12-22实际启动及后续修订情况；无抓取日或截点版本记录，且快照截断。仅按指南抽取，非正式法规原文。",
+  "dataset_id": null,
+  "gap": "已读本批L1-L403；排除Cookie、导航、打印订阅及重复目录。提取L107-L400的发布信息、地域产品范围、英格兰和威尔士及苏格兰FPN事由与日期等。L402仅见苏格兰Persistent offenders标题，未见后文。目录所列北爱尔兰具体事由、责任主体、金额、缴纳、异议及英威既有代购FPN处理等未提供。待核L180-L186三份指南、L326-L328第37和40条、L344第4C条、L386苏格兰启动及过渡保留规例和对应截点法条；标牌尺寸、具体例外及登记扩围完全生效日未核。L338、L342的期限原样保留，L390-L394未列雾化产品，不据此推定其年龄限制终止或改用出生日期门槛。未取得附件或执法数据。"
+}

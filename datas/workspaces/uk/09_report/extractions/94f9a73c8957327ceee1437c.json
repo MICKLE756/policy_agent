@@ -1,0 +1,1097 @@
+{
+  "Facts": [
+    {
+      "fact_id": "SELLVAP-346-1",
+      "source_id": "SELLVAP",
+      "locator": "L346",
+      "pinpoint": "Substantial discounts / L346",
+      "quote": "A substantial discount is a price reduction that significantly lowers the cost of a product compared with its standard selling price.",
+      "statement": "指南把相对通常售价显著降低产品成本的降价称为大幅折扣（substantial discount）。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "substantial discount"
+    },
+    {
+      "fact_id": "SELLVAP-346-2",
+      "source_id": "SELLVAP",
+      "locator": "L346",
+      "pinpoint": "Substantial discounts / L346",
+      "quote": "Whether a discount is substantial can vary depending on the product and the type of promotion.",
+      "statement": "判断折扣是否属大幅折扣，要考虑产品和促销类型；指南未给统一百分比。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "读取指南对 substantial discount 的定性说明。"
+    },
+    {
+      "fact_id": "SELLVAP-346-3",
+      "source_id": "SELLVAP",
+      "locator": "L346",
+      "pinpoint": "Substantial discounts / L346",
+      "quote": "Selling products or coupons at a substantial discount is being banned to stop businesses trying to find a way round the free distribution offence.",
+      "statement": "指南称将禁止以大幅折扣出售产品或优惠券，以防变相免费分发。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "有关产品或优惠券",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "商家",
+      "action": "指南称将禁止以大幅折扣出售产品或优惠券，以防变相免费分发。",
+      "conditions": "限本条所述产品及交易",
+      "exceptions": "正常商业折扣不受影响（L350）；戒烟服务另见 L382–L386。",
+      "legal_status": "指南称正在引入禁令，未载具体启动日"
+    },
+    {
+      "fact_id": "SELLVAP-346-4",
+      "source_id": "SELLVAP",
+      "locator": "L346",
+      "pinpoint": "Substantial discounts / L346",
+      "quote": "Selling e-liquid, vape devices or nicotine products to customers in-store or through online promotions at a nominal sum, such as 10p, would likely be an offence.",
+      "statement": "在店内或网络促销中以象征性价格（如 10p）向顾客出售烟液、雾化设备或尼古丁产品，很可能构成违法；10p 不是法定界线。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "指南的假设示例，并非定罪记录。"
+    },
+    {
+      "fact_id": "SELLVAP-348-1",
+      "source_id": "SELLVAP",
+      "locator": "L348",
+      "pinpoint": "Substantial discounts / L348",
+      "quote": "The substantial discount offence also applies to products that have the purpose or effect of promoting a vaping or nicotine product without being one of these products. For example, a vape charger with vaping product branding.",
+      "statement": "即使商品本身并非雾化或尼古丁产品，只要其目的或效果是推广这类产品，大幅折扣罪也适用，例如带雾化产品品牌的充电器。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "推广雾化或尼古丁产品的其他商品",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "即使商品本身并非雾化或尼古丁产品，只要其目的或效果是推广这类产品，大幅折扣罪也适用，例如带雾化产品品牌的充电器。",
+      "conditions": "大幅折扣销售；推广目的或推广效果，二者择一",
+      "exceptions": "正常商业折扣不受影响（L350）；戒烟服务另见 L382–L386。",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-350-1",
+      "source_id": "SELLVAP",
+      "locator": "L350",
+      "pinpoint": "Substantial discounts / L350",
+      "quote": "Retailers can continue to sell unsold stock at a reduced price as part of normal business.",
+      "statement": "零售商可在正常经营中降价出售未售库存。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "零售商可在正常经营中降价出售未售库存。",
+      "conditions": "正常商业折扣，适用于未售库存",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-350-2",
+      "source_id": "SELLVAP",
+      "locator": "L350",
+      "pinpoint": "Substantial discounts / L350",
+      "quote": "Bulk and trade discounts may still apply.",
+      "statement": "正常经营中，批量折扣和贸易折扣仍可能适用。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者",
+      "action": "正常经营中，批量折扣和贸易折扣仍可能适用。",
+      "conditions": "属于正常折扣惯例",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-350-3",
+      "source_id": "SELLVAP",
+      "locator": "L350",
+      "pinpoint": "Substantial discounts / L350",
+      "quote": "These restrictions do not affect normal discounting practices.",
+      "statement": "指南说明，这些限制不影响正常折扣做法。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "指南说明，这些限制不影响正常折扣做法。",
+      "conditions": "属于正常商业折扣",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-352-1",
+      "source_id": "SELLVAP",
+      "locator": "L352",
+      "pinpoint": "Substantial discounts / L352",
+      "quote": "Businesses must follow existing advertising and promotion rules, outlined in part 7 of the Tobacco and Related Products Regulations 2016, when discounting products until these are replaced by the Tobacco and Vapes Act 2026.",
+      "statement": "企业打折时，在旧规则被 Tobacco and Vapes Act 2026 取代之前，仍须遵守 Tobacco and Related Products Regulations 2016 第7部分的广告与促销规则。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "企业",
+      "action": "企业打折时，在旧规则被 Tobacco and Vapes Act 2026 取代之前，仍须遵守 Tobacco and Related Products Regulations 2016 第7部分的广告与促销规则。",
+      "conditions": "产品打折且旧规则尚未被取代",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实",
+      "instrument_id": "UK:Tobacco and Related Products Regulations 2016:版本待核"
+    },
+    {
+      "fact_id": "SELLVAP-358-1",
+      "source_id": "SELLVAP",
+      "locator": "L358",
+      "pinpoint": "Substantial discounts / L358",
+      "quote": "section 15 of the Tobacco and Vapes Act 2026 for England and Wales",
+      "statement": "指南将Tobacco and Vapes Act 2026 第15条列为英格兰及威尔士免费分发和大幅折扣问题的查询依据。",
+      "jurisdiction": "英格兰及威尔士",
+      "product": "雾化产品或尼古丁产品",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对 L356 引介与本行地区对应关系；未取得被引条文。",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:版本待核"
+    },
+    {
+      "fact_id": "SELLVAP-360-1",
+      "source_id": "SELLVAP",
+      "locator": "L360",
+      "pinpoint": "Substantial discounts / L360",
+      "quote": "sections 8A and 8B of the Tobacco and Primary Medical Services (Scotland) Act 2010 for Scotland",
+      "statement": "指南将Tobacco and Primary Medical Services (Scotland) Act 2010 第8A及8B条列为苏格兰免费分发和大幅折扣问题的查询依据。",
+      "jurisdiction": "苏格兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对 L356 引介与本行地区对应关系；未取得被引条文。",
+      "instrument_id": "Scotland:Tobacco and Primary Medical Services (Scotland) Act 2010:版本待核"
+    },
+    {
+      "fact_id": "SELLVAP-362-1",
+      "source_id": "SELLVAP",
+      "locator": "L362",
+      "pinpoint": "Substantial discounts / L362",
+      "quote": "article 4L of the ‘Health and Personal Social Services (Northern Ireland) Order 1978’ for Northern Ireland (available from 29 October 2026)",
+      "statement": "指南将Health and Personal Social Services (Northern Ireland) Order 1978 第4L条列为北爱尔兰免费分发和大幅折扣问题的查询依据。括注为自2026年10月29日起可查，不能据此确定生效日。",
+      "jurisdiction": "北爱尔兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "折扣促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对 L356 引介与本行地区对应关系；未取得被引条文。",
+      "instrument_id": "Northern Ireland:Health and Personal Social Services (Northern Ireland) Order 1978:版本待核"
+    },
+    {
+      "fact_id": "SELLVAP-368-1",
+      "source_id": "SELLVAP",
+      "locator": "L368",
+      "pinpoint": "Penalties for free distribution and substantial discount offences / L368",
+      "quote": "A person who commits an offence of freely distributing a product or selling a product at a substantial discount may receive an FPN of £200 in England, Wales and Scotland.",
+      "statement": "英格兰、威尔士及苏格兰对免费分发或大幅折扣销售违法者可发出 £200 的定额罚款通知（FPN）。",
+      "jurisdiction": "英格兰、威尔士及苏格兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "违法处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "value": 200,
+      "unit": "GBP",
+      "actor": "实施上述违法行为的人",
+      "action": "英格兰、威尔士及苏格兰对免费分发或大幅折扣销售违法者可发出 £200 的定额罚款通知（FPN）。",
+      "conditions": "免费分发产品或以大幅折扣出售产品，构成相应违法行为",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-368-2",
+      "source_id": "SELLVAP",
+      "locator": "L368",
+      "pinpoint": "Penalties for free distribution and substantial discount offences / L368",
+      "quote": "In Northern Ireland, subject to approval by the Northern Ireland Assembly, a person can receive a £250 FPN for committing this offence.",
+      "statement": "北爱尔兰对免费分发或大幅折扣销售违法者可发出 £250 的定额罚款通知（FPN）。该安排以北爱尔兰议会批准为条件。",
+      "jurisdiction": "北爱尔兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "违法处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "value": 250,
+      "unit": "GBP",
+      "actor": "实施上述违法行为的人",
+      "action": "北爱尔兰对免费分发或大幅折扣销售违法者可发出 £250 的定额罚款通知（FPN）。该安排以北爱尔兰议会批准为条件。",
+      "conditions": "免费分发产品或以大幅折扣出售产品，构成相应违法行为，且须北爱尔兰议会批准",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "有待 Northern Ireland Assembly 批准；本段未证已批准"
+    },
+    {
+      "fact_id": "SELLVAP-372-1",
+      "source_id": "SELLVAP",
+      "locator": "L372",
+      "pinpoint": "Penalties for free distribution and substantial discount offences / L372",
+      "quote": "Alternatively, a person can receive a summary conviction or conviction on indictment.",
+      "statement": "对免费分发或大幅折扣销售的违法行为，除定额罚款途径外，也可循简易程序或公诉程序定罪。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "违法处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "实施上述违法行为的人",
+      "action": "对免费分发或大幅折扣销售的违法行为，除定额罚款途径外，也可循简易程序或公诉程序定罪。",
+      "conditions": "免费分发产品或以大幅折扣出售产品，构成相应违法行为",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-372-2",
+      "source_id": "SELLVAP",
+      "locator": "L372",
+      "pinpoint": "Penalties for free distribution and substantial discount offences / L372",
+      "quote": "Conviction on indictment is a finding or plea of guilt in the Crown Court in England, Wales and Northern Ireland or in solemn proceedings before the sheriff court or the High Court in Scotland.",
+      "statement": "指南所称公诉定罪，在英格兰、威尔士、北爱尔兰指在 Crown Court 被判有罪或认罪；在苏格兰指在 sheriff court 或 High Court 的 solemn proceedings 中被判有罪或认罪。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "违法处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Conviction on indictment"
+    },
+    {
+      "fact_id": "SELLVAP-374-1",
+      "source_id": "SELLVAP",
+      "locator": "L374",
+      "pinpoint": "Penalties for free distribution and substantial discount offences / L374",
+      "quote": "In England and Wales, on summary conviction, the maximum punishment is 12 months in prison, a fine not exceeding the statutory maximum, or both.",
+      "statement": "英格兰及威尔士对免费分发或大幅折扣销售违法者，简易程序定罪可处最长12个月监禁、不超过法定最高额（statutory maximum）的罚金，或两者并处。",
+      "jurisdiction": "英格兰及威尔士",
+      "product": "雾化产品或尼古丁产品",
+      "family": "违法处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "被定罪者",
+      "action": "英格兰及威尔士对免费分发或大幅折扣销售违法者，简易程序定罪可处最长12个月监禁、不超过法定最高额（statutory maximum）的罚金，或两者并处。",
+      "conditions": "免费分发产品或以大幅折扣出售产品，构成相应违法行为；简易程序定罪（summary conviction）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-374-2",
+      "source_id": "SELLVAP",
+      "locator": "L374",
+      "pinpoint": "Penalties for free distribution and substantial discount offences / L374",
+      "quote": "On conviction on indictment, a person may receive an unlimited fine, or imprisonment for a term of up to 2 years, or both.",
+      "statement": "英格兰及威尔士对免费分发或大幅折扣销售违法者，公诉定罪可处无上限罚金、最长2年监禁，或两者并处。",
+      "jurisdiction": "英格兰及威尔士",
+      "product": "雾化产品或尼古丁产品",
+      "family": "违法处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "被定罪者",
+      "action": "英格兰及威尔士对免费分发或大幅折扣销售违法者，公诉定罪可处无上限罚金、最长2年监禁，或两者并处。",
+      "conditions": "免费分发产品或以大幅折扣出售产品，构成相应违法行为；公诉定罪（conviction on indictment）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-376-1",
+      "source_id": "SELLVAP",
+      "locator": "L376",
+      "pinpoint": "Penalties for free distribution and substantial discount offences / L376",
+      "quote": "In Scotland, a person found guilty of an offence on summary conviction may receive a fine of up to £10,000 or imprisonment for a term of up to 12 months, or both.",
+      "statement": "苏格兰对免费分发或大幅折扣销售违法者，简易程序定罪可处最长12个月监禁、最高 £10,000 罚金，或两者并处。",
+      "jurisdiction": "苏格兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "违法处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "被定罪者",
+      "action": "苏格兰对免费分发或大幅折扣销售违法者，简易程序定罪可处最长12个月监禁、最高 £10,000 罚金，或两者并处。",
+      "conditions": "免费分发产品或以大幅折扣出售产品，构成相应违法行为；简易程序定罪（summary conviction）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-376-2",
+      "source_id": "SELLVAP",
+      "locator": "L376",
+      "pinpoint": "Penalties for free distribution and substantial discount offences / L376",
+      "quote": "On indictment, they may receive an unlimited fine, or imprisonment for a term of up to 2 years, or both.",
+      "statement": "苏格兰对免费分发或大幅折扣销售违法者，公诉定罪可处无上限罚金、最长2年监禁，或两者并处。",
+      "jurisdiction": "苏格兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "违法处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "被定罪者",
+      "action": "苏格兰对免费分发或大幅折扣销售违法者，公诉定罪可处无上限罚金、最长2年监禁，或两者并处。",
+      "conditions": "免费分发产品或以大幅折扣出售产品，构成相应违法行为；公诉定罪（conviction on indictment）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-378-1",
+      "source_id": "SELLVAP",
+      "locator": "L378",
+      "pinpoint": "Penalties for free distribution and substantial discount offences / L378",
+      "quote": "In Northern Ireland, on summary conviction, the maximum punishment is 6 months in prison, a fine not exceeding the statutory limit, or both.",
+      "statement": "北爱尔兰对免费分发或大幅折扣销售违法者，简易程序定罪可处最长6个月监禁、不超过法定限额（statutory limit）的罚金，或两者并处。",
+      "jurisdiction": "北爱尔兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "违法处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "被定罪者",
+      "action": "北爱尔兰对免费分发或大幅折扣销售违法者，简易程序定罪可处最长6个月监禁、不超过法定限额（statutory limit）的罚金，或两者并处。",
+      "conditions": "免费分发产品或以大幅折扣出售产品，构成相应违法行为；简易程序定罪（summary conviction）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-378-2",
+      "source_id": "SELLVAP",
+      "locator": "L378",
+      "pinpoint": "Penalties for free distribution and substantial discount offences / L378",
+      "quote": "A person found guilty on conviction on indictment can be sentenced to imprisonment for up to 2 years and they may also receive an unlimited fine or face both penalties.",
+      "statement": "北爱尔兰对免费分发或大幅折扣销售违法者，公诉定罪可处无上限罚金、最长2年监禁，或两者并处。",
+      "jurisdiction": "北爱尔兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "违法处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "被定罪者",
+      "action": "北爱尔兰对免费分发或大幅折扣销售违法者，公诉定罪可处无上限罚金、最长2年监禁，或两者并处。",
+      "conditions": "免费分发产品或以大幅折扣出售产品，构成相应违法行为；公诉定罪（conviction on indictment）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-382-1",
+      "source_id": "SELLVAP",
+      "locator": "L382",
+      "pinpoint": "What this means for stop smoking services / L382",
+      "quote": "The new rules do not prevent a stop smoking service providing a vaping product, nicotine product or coupon for these products if it is done in accordance with arrangements made by a public authority.",
+      "statement": "戒烟服务按公共机关所作安排提供雾化产品、尼古丁产品或对应优惠券，不受新规则阻止。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品或其优惠券",
+      "family": "戒烟服务",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "戒烟服务",
+      "action": "戒烟服务按公共机关所作安排提供雾化产品、尼古丁产品或对应优惠券，不受新规则阻止。",
+      "conditions": "按公共机关所作安排提供",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-384-1",
+      "source_id": "SELLVAP",
+      "locator": "L384",
+      "pinpoint": "What this means for stop smoking services / L384",
+      "quote": "For example, this could apply to a local council that funds a smoking cessation programme, or an NHS body that commissions or provides stop smoking services, where vapes are provided for free as a cessation tool.",
+      "statement": "指南以地方议会资助戒烟项目、或 NHS 机构委托或提供戒烟服务为例，说明何种公共安排可能涵盖免费提供雾化产品作为戒烟工具。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "戒烟服务",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "指南举例，非项目实际运行记录。"
+    },
+    {
+      "fact_id": "SELLVAP-386-1",
+      "source_id": "SELLVAP",
+      "locator": "L386",
+      "pinpoint": "What this means for stop smoking services / L386",
+      "quote": "A stop smoking service can continue to offer coupons in exchange for vapes provided by a local vape store or online, so long as an agreement with a public authority is in place.",
+      "statement": "戒烟服务与公共机关已有协议时，可继续提供优惠券，用于兑换当地雾化产品商店或线上提供的雾化产品。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品兑换券",
+      "family": "戒烟服务",
+      "topics": [
+        "access",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "戒烟服务",
+      "action": "戒烟服务与公共机关已有协议时，可继续提供优惠券，用于兑换当地雾化产品商店或线上提供的雾化产品。",
+      "conditions": "有与公共机关的协议",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-390-1",
+      "source_id": "SELLVAP",
+      "locator": "L390",
+      "pinpoint": "Who can sell vaping and nicotine products / L390",
+      "quote": "In England, Wales and Northern Ireland, there are no additional restrictions on the age a person must be to sell vaping and nicotine products beyond the restrictions for child employment generally.",
+      "statement": "英格兰、威尔士及北爱尔兰不另设雾化及尼古丁产品销售人员年龄限制，但一般童工就业限制仍适用。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "售货人员年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售人员",
+      "action": "英格兰、威尔士及北爱尔兰不另设雾化及尼古丁产品销售人员年龄限制，但一般童工就业限制仍适用。",
+      "conditions": "指卖方人员年龄，不指购买者年龄",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-392-1",
+      "source_id": "SELLVAP",
+      "locator": "L392",
+      "pinpoint": "Who can sell vaping and nicotine products / L392",
+      "quote": "In Scotland, anyone under the age of 18 must have written authorisation from the registered person for the premises to sell vaping products or nicotine products.",
+      "statement": "苏格兰未满18岁的人员要销售雾化或尼古丁产品，须获该场所登记人书面授权。",
+      "jurisdiction": "苏格兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "售货人员年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "未满18岁的销售人员",
+      "action": "苏格兰未满18岁的人员要销售雾化或尼古丁产品，须获该场所登记人书面授权。",
+      "conditions": "在所涉场所出售产品",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-392-2",
+      "source_id": "SELLVAP",
+      "locator": "L392",
+      "pinpoint": "Who can sell vaping and nicotine products / L392",
+      "quote": "This authorisation must be recorded and kept at the premises where any sales are made.",
+      "statement": "苏格兰未满18岁人员的售货授权必须有记录。",
+      "jurisdiction": "苏格兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "售货人员年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "授权记录责任主体（该句未指明）",
+      "action": "苏格兰未满18岁人员的售货授权必须有记录。",
+      "conditions": "涉及未满18岁人员售货",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-392-3",
+      "source_id": "SELLVAP",
+      "locator": "L392",
+      "pinpoint": "Who can sell vaping and nicotine products / L392",
+      "quote": "This authorisation must be recorded and kept at the premises where any sales are made.",
+      "statement": "苏格兰须在发生销售的场所保存未满18岁人员的售货授权。",
+      "jurisdiction": "苏格兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "售货人员年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "授权保管责任主体（该句未指明）",
+      "action": "苏格兰须在发生销售的场所保存未满18岁人员的售货授权。",
+      "conditions": "涉及未满18岁人员售货",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-392-4",
+      "source_id": "SELLVAP",
+      "locator": "L392",
+      "pinpoint": "Who can sell vaping and nicotine products / L392",
+      "quote": "A responsible person who breaches these requirements commits an offence.",
+      "statement": "苏格兰的责任人违反上述未满18岁售货授权要求构成违法。",
+      "jurisdiction": "苏格兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "售货人员年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "responsible person",
+      "action": "苏格兰的责任人违反上述未满18岁售货授权要求构成违法。",
+      "conditions": "违反书面授权、记录或现场保存要求",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-392-5",
+      "source_id": "SELLVAP",
+      "locator": "L392",
+      "pinpoint": "Who can sell vaping and nicotine products / L392",
+      "quote": "The responsible person is defined in section 4C(2) of the Tobacco and Primary Medical Services (Scotland) Act 2010 .",
+      "statement": "指南指向苏格兰2010年法第4C(2)条以确定责任人（responsible person）；未引述定义内容。",
+      "jurisdiction": "苏格兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "售货人员年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "指南交叉引用。",
+      "instrument_id": "Scotland:Tobacco and Primary Medical Services (Scotland) Act 2010:版本待核"
+    },
+    {
+      "fact_id": "SELLVAP-392-6",
+      "source_id": "SELLVAP",
+      "locator": "L392",
+      "pinpoint": "Who can sell vaping and nicotine products / L392",
+      "quote": "For more information on the information that must be included in an authorisation in Scotland, see The Sale of Tobacco and Nicotine Vapour Products by Persons Under 18 (Scotland) Regulations 2017 .",
+      "statement": "指南将苏格兰2017年未满18岁人员售货条例列为查询授权必载信息的依据。",
+      "jurisdiction": "苏格兰",
+      "product": "雾化产品或尼古丁产品",
+      "family": "售货人员年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "指南交叉引用，未核授权信息清单。",
+      "instrument_id": "Scotland:The Sale of Tobacco and Nicotine Vapour Products by Persons Under 18 (Scotland) Regulations 2017:版本待核"
+    },
+    {
+      "fact_id": "SELLVAP-398-1",
+      "source_id": "SELLVAP",
+      "locator": "L398",
+      "pinpoint": "Non-retail sales / L398",
+      "quote": "The new age of sale restriction applies to retail sales only. It does not apply to business-to-business sales (wholesale) or sales to an organisation.",
+      "statement": "新的购买年龄限制只适用于零售，不适用于企业间批发或向组织销售。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "非零售交易",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售方",
+      "action": "新的购买年龄限制只适用于零售，不适用于企业间批发或向组织销售。",
+      "conditions": "新的零售购买年龄限制",
+      "exceptions": "企业间批发或向组织销售不在范围内",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-402-1",
+      "source_id": "SELLVAP",
+      "locator": "L400-L402",
+      "pinpoint": "Non-retail sales / L402",
+      "quote": "For example, someone under the age of 18 can: \n\nwork in a retail business and buy vaping and nicotine product stock from a wholesaler",
+      "statement": "未满18岁者在零售企业工作时，可从批发商为企业采购雾化及尼古丁产品库存。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "非零售交易",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "L398 的非零售范围说明及 L400 引出的未满18岁人员示例。"
+    },
+    {
+      "fact_id": "SELLVAP-404-1",
+      "source_id": "SELLVAP",
+      "locator": "L400-L404",
+      "pinpoint": "Non-retail sales / L404",
+      "quote": "For example, someone under the age of 18 can: \n\nwork in a retail business and buy vaping and nicotine product stock from a wholesaler\n\nwork for a research organisation and buy vaping and nicotine products for scientific purposes",
+      "statement": "未满18岁者为研究机构工作时，可为科学目的采购雾化及尼古丁产品。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "非零售交易",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "L398 的非零售范围说明及 L400 引出的未满18岁人员示例。"
+    },
+    {
+      "fact_id": "SELLVAP-406-1",
+      "source_id": "SELLVAP",
+      "locator": "L406",
+      "pinpoint": "Non-retail sales / L406",
+      "quote": "However, a retailer cannot sell to someone underage for their personal use.",
+      "statement": "零售商不得向未达购买年龄者销售供其个人使用的产品。",
+      "jurisdiction": "英国（本段未细分法域）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "非零售交易",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "零售商不得向未达购买年龄者销售供其个人使用的产品。",
+      "conditions": "未达购买年龄者为个人使用而购买",
+      "exceptions": "非零售交易的排除不涵盖个人自用",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-410-1",
+      "source_id": "SELLVAP",
+      "locator": "L410",
+      "pinpoint": "Enforcement for persistent offenders / L410",
+      "quote": "In England and Wales, retailers who commit relevant offences on at least 3 occasions within 2 years can receive a restricted sale order or a restricted premises order.",
+      "statement": "英格兰及威尔士零售商2年内至少3次实施相关违法行为，可能受到限制销售令（restricted sale order）或限制场所令（restricted premises order）。",
+      "jurisdiction": "英格兰及威尔士",
+      "product": "相关产品（本段未列清单）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "英格兰及威尔士零售商2年内至少3次实施相关违法行为，可能受到限制销售令（restricted sale order）或限制场所令（restricted premises order）。",
+      "conditions": "2年内至少3次实施相关违法行为",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-410-2",
+      "source_id": "SELLVAP",
+      "locator": "L410",
+      "pinpoint": "Enforcement for persistent offenders / L410",
+      "quote": "These orders ban a person or a premises from selling certain products for up to 12 months.",
+      "statement": "英格兰及威尔士对重复违法零售商发出上述命令时，该命令可禁止特定人员或场所销售特定产品，最长12个月。",
+      "jurisdiction": "英格兰及威尔士",
+      "product": "相关产品（本段未列清单）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "受令零售商或场所",
+      "action": "英格兰及威尔士对重复违法零售商发出上述命令时，该命令可禁止特定人员或场所销售特定产品，最长12个月。",
+      "conditions": "2年内至少3次实施相关违法行为并已发出限制销售令（restricted sale order）或限制场所令（restricted premises order）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-412-1",
+      "source_id": "SELLVAP",
+      "locator": "L412",
+      "pinpoint": "Enforcement for persistent offenders / L412",
+      "quote": "In Northern Ireland, retailers may be subject to a restricted premises order or restricted sales order if they commit 3 relevant offences within a 5-year period.",
+      "statement": "北爱尔兰零售商5年内实施3项相关违法行为，可能受到限制场所令（restricted premises order）或限制销售令（restricted sales order）。",
+      "jurisdiction": "北爱尔兰",
+      "product": "相关产品（本段未列清单）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "北爱尔兰零售商5年内实施3项相关违法行为，可能受到限制场所令（restricted premises order）或限制销售令（restricted sales order）。",
+      "conditions": "5年内实施3项相关违法行为",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-412-2",
+      "source_id": "SELLVAP",
+      "locator": "L412",
+      "pinpoint": "Enforcement for persistent offenders / L412",
+      "quote": "These orders last for a period specified in the order, which must not be less than 28 days or more than 3 years.",
+      "statement": "北爱尔兰对重复违法零售商发出上述命令时，期限由命令指定，不得少于28天或超过3年。",
+      "jurisdiction": "北爱尔兰",
+      "product": "相关产品（本段未列清单）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "受令零售商或场所",
+      "action": "北爱尔兰对重复违法零售商发出上述命令时，期限由命令指定，不得少于28天或超过3年。",
+      "conditions": "5年内实施3项相关违法行为并已发出限制场所令（restricted premises order）或限制销售令（restricted sales order）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-414-1",
+      "source_id": "SELLVAP",
+      "locator": "L414",
+      "pinpoint": "Enforcement for persistent offenders / L414",
+      "quote": "In Scotland, retailers who commit relevant offences on at least 3 occasions within 2 years from specified premises may be made subject to a banning order.",
+      "statement": "苏格兰零售商2年内至少3次从指定场所实施相关违法行为，可能受到禁售令（banning order）。",
+      "jurisdiction": "苏格兰",
+      "product": "相关产品（本段未列清单）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "苏格兰零售商2年内至少3次从指定场所实施相关违法行为，可能受到禁售令（banning order）。",
+      "conditions": "2年内至少3次从指定场所实施相关违法行为",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    },
+    {
+      "fact_id": "SELLVAP-414-2",
+      "source_id": "SELLVAP",
+      "locator": "L414",
+      "pinpoint": "Enforcement for persistent offenders / L414",
+      "quote": "This bans them from selling relevant products from the specified premises for up to 2 years.",
+      "statement": "苏格兰对重复违法零售商发出上述命令时，命令禁止该零售商从指定场所销售相关产品，最长2年。",
+      "jurisdiction": "苏格兰",
+      "product": "相关产品（本段未列清单）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "受令零售商",
+      "action": "苏格兰对重复违法零售商发出上述命令时，命令禁止该零售商从指定场所销售相关产品，最长2年。",
+      "conditions": "2年内至少3次从指定场所实施相关违法行为并已发出禁售令（banning order）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所述口径；截点法效未独立核实"
+    }
+  ],
+  "origin_id": "GOV.UK:selling-vaping-and-nicotine-products",
+  "version_status": "uncertain",
+  "version_basis": "S59 为 GOV.UK 销售指南快照（SHA-256 4eed184ed4709620241b91172222cc92ba5ba863aacf79685a95ce3f69c83221）。摘录无发布或修订日期；L352 有替代条件，L362 仅载北爱尔兰条文可查日期，L368 的罚款安排附议会批准条件。无法确认截至 2026-12-22 各项安排的适用状态。",
+  "dataset_id": null,
+  "gap": "本批已读 L346–L541；L346–L414 提取指南的折扣、处罚、戒烟安排、年龄及重复违法命令。L354、L370、L390、L394 的外部指南链接不作为独立规则；L416–L541 是页面控件、导航及版权信息。不含 L346 前文或被引法规、启动文书、附件；尚需核实各法域条文版本、过渡日期、北爱尔兰议会批准情况、责任人的定义、授权必载信息及相关违法行为和产品的法定范围。"
+}

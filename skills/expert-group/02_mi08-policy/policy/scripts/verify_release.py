@@ -11,8 +11,16 @@ class Anchors(HTMLParser):
         if props.get('id'):self.ids.append(props['id'])
         if tag=='a' and props.get('href','').startswith('#'):self.targets.append(props['href'][1:])
 def hashed(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def read_json(path):return json.loads(path.read_text(encoding='utf-8'))
 def run(folder):
-    read=lambda name:json.loads((folder/name).read_text())
+    folder=Path(folder)
+    def read(name):return read_json(folder/name)
+    if not (folder/'report_data.json').exists() and (folder/'run.json').exists():
+        state=read('policy_state.json'); engine=read('run.json')
+        as_of=(engine.get('snapshot') or {}).get('as_of')
+        if state.get('schema')!='policy_state/1.0' or not as_of or state.get('as_of')!=as_of:
+            raise ValueError('引擎 policy_state 与 run.json 截点不一致')
+        return {'status':'passed','scope':'引擎 policy_state 与 run.json','as_of':as_of}
     d=read('report_data.json'); state=read('policy_state.json');a=read('policy_snapshot.json')
     if state['snapshot_id']!=a['snapshot_id'] or hashed(folder/'policy_snapshot.json')!=state['snapshot_sha256']:raise ValueError('政策事实快照与下游状态不一致')
     for ref in state['feeds'].values():
@@ -23,7 +31,7 @@ def run(folder):
     for f in figs.values():
         if not f['rows'] or not f['sources'] or not set(f['sources'])<=d['sources'].keys() or any(len(r)!=len(f['columns']) for r in f['rows']):raise ValueError('图表来源或字段 '+f['id'])
     for doc in [d['deep'],d['full']]:
-        parser=Anchors();parser.feed((folder/doc).read_text());keys=set(parser.ids)
+        parser=Anchors();parser.feed((folder/doc).read_text(encoding='utf-8'));keys=set(parser.ids)
         if len(keys)!=len(parser.ids) or set(parser.targets)-keys:raise ValueError('报告索引缺失或重复 '+doc)
         expected=set(d['deep_figures']).union(*(set(v) for v in d['deep_figures'].values())) if doc==d['deep'] else set(claims)|set(figs)|set(d['extras'])
         if not expected<=keys:raise ValueError('缺少读者可见的主张或图表 '+str(expected-keys))

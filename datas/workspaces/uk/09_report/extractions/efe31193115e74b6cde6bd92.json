@@ -1,0 +1,2450 @@
+{
+  "Facts": [
+    {
+      "fact_id": "UKIA-17-001",
+      "source_id": "UKIA",
+      "locator": "L3777-L3779",
+      "pinpoint": "EANDCB calculation 前段（段首缺）",
+      "quote": "equipment to produce alternative items. As there is no evidence of domestic manufacturers, \nfrom an illustrative perspective we feel it would be more likely that manufacturers would \nswitch to producing alternative items. Therefore, one-off capital investment would be",
+      "statement": "在缺少本土制造商证据的情况下，评估用转产其他产品作为较可能的示例情景。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-002",
+      "source_id": "UKIA",
+      "locator": "L3779-L3781",
+      "pinpoint": "EANDCB calculation 前段",
+      "quote": "switch to producing alternative items. Therefore, one-off capital investment would be \nrequired to ensure new products are compliant with the new regulations (i.e. not considered \ndisposable vapes under the definition in legislation).",
+      "statement": "转产情景假设制造商需要一次性资本投入，使新产品不落入法规中的一次性电子烟定义。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-003",
+      "source_id": "UKIA",
+      "locator": "L3783-L3784",
+      "pinpoint": "Table 34 表头",
+      "quote": "Table 34: EANDCB estimate (2023 prices) \nGroup Affected Direct Impact NPV Estimate   (to 1 decimal place)",
+      "statement": "表34按2023年价格列示各组直接影响的净现值（NPV），保留一位小数。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "读取表题及列头；金额列未标数量级。"
+    },
+    {
+      "fact_id": "UKIA-17-004",
+      "source_id": "UKIA",
+      "locator": "L3785-L3787",
+      "pinpoint": "Table 34 · 进口商／贴牌商 · 熟悉规定成本",
+      "quote": "Importers/re-\nbranders  \nFamiliarisation costs £0.0",
+      "statement": "表34所列进口商／贴牌商的熟悉规定成本为 £0.0（按表列精度；表头未明示金额倍数）。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "2023年价格；净现值，表34未列起讫年",
+      "population": "进口商／贴牌商",
+      "denominator": "不适用（绝对量）",
+      "value": 0.0,
+      "unit": "£（表列数，金额倍数未标）",
+      "method": "表34直接影响模型，保留一位小数；£0.0 不证明未舍入值为零。"
+    },
+    {
+      "fact_id": "UKIA-17-005",
+      "source_id": "UKIA",
+      "locator": "L3785-L3788",
+      "pinpoint": "Table 34 · 进口商／贴牌商 · 一次性电子烟销售利润损失",
+      "quote": "Importers/re-\nbranders  \nFamiliarisation costs £0.0 \nLoss of profit from sales of disposable vapes £2,651.2",
+      "statement": "表34所列进口商／贴牌商的一次性电子烟销售利润损失为 £2,651.2（按表列精度；表头未明示金额倍数）。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "2023年价格；净现值，表34未列起讫年",
+      "population": "进口商／贴牌商",
+      "denominator": "不适用（绝对量）",
+      "value": 2651.2,
+      "unit": "£（表列数，金额倍数未标）",
+      "method": "表34直接影响模型，保留一位小数；£0.0 不证明未舍入值为零。"
+    },
+    {
+      "fact_id": "UKIA-17-006",
+      "source_id": "UKIA",
+      "locator": "L3789",
+      "pinpoint": "Table 34 · 批发商 · 熟悉规定成本",
+      "quote": "Wholesalers  Familiarisation costs £0.0 Loss of profit from sales of disposable vapes £2,410.2",
+      "statement": "表34所列批发商的熟悉规定成本为 £0.0（按表列精度；表头未明示金额倍数）。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "2023年价格；净现值，表34未列起讫年",
+      "population": "批发商",
+      "denominator": "不适用（绝对量）",
+      "value": 0.0,
+      "unit": "£（表列数，金额倍数未标）",
+      "method": "表34直接影响模型，保留一位小数；£0.0 不证明未舍入值为零。"
+    },
+    {
+      "fact_id": "UKIA-17-007",
+      "source_id": "UKIA",
+      "locator": "L3789",
+      "pinpoint": "Table 34 · 批发商 · 一次性电子烟销售利润损失",
+      "quote": "Wholesalers  Familiarisation costs £0.0 Loss of profit from sales of disposable vapes £2,410.2",
+      "statement": "表34所列批发商的一次性电子烟销售利润损失为 £2,410.2（按表列精度；表头未明示金额倍数）。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "2023年价格；净现值，表34未列起讫年",
+      "population": "批发商",
+      "denominator": "不适用（绝对量）",
+      "value": 2410.2,
+      "unit": "£（表列数，金额倍数未标）",
+      "method": "表34直接影响模型，保留一位小数；£0.0 不证明未舍入值为零。"
+    },
+    {
+      "fact_id": "UKIA-17-008",
+      "source_id": "UKIA",
+      "locator": "L3790",
+      "pinpoint": "Table 34 · 零售商 · 熟悉规定成本",
+      "quote": "Retailers  Familiarisation costs £0.3 Loss of profit from sales of disposable vapes £16,432.9",
+      "statement": "表34所列零售商的熟悉规定成本为 £0.3（按表列精度；表头未明示金额倍数）。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "2023年价格；净现值，表34未列起讫年",
+      "population": "零售商",
+      "denominator": "不适用（绝对量）",
+      "value": 0.3,
+      "unit": "£（表列数，金额倍数未标）",
+      "method": "表34直接影响模型，保留一位小数；£0.0 不证明未舍入值为零。"
+    },
+    {
+      "fact_id": "UKIA-17-009",
+      "source_id": "UKIA",
+      "locator": "L3790",
+      "pinpoint": "Table 34 · 零售商 · 一次性电子烟销售利润损失",
+      "quote": "Retailers  Familiarisation costs £0.3 Loss of profit from sales of disposable vapes £16,432.9",
+      "statement": "表34所列零售商的一次性电子烟销售利润损失为 £16,432.9（按表列精度；表头未明示金额倍数）。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "2023年价格；净现值，表34未列起讫年",
+      "population": "零售商",
+      "denominator": "不适用（绝对量）",
+      "value": 16432.9,
+      "unit": "£（表列数，金额倍数未标）",
+      "method": "表34直接影响模型，保留一位小数；£0.0 不证明未舍入值为零。"
+    },
+    {
+      "fact_id": "UKIA-17-010",
+      "source_id": "UKIA",
+      "locator": "L3791",
+      "pinpoint": "Table 34 · 合计 · 总成本",
+      "quote": "Total Costs £21,494.4",
+      "statement": "表34所列合计的总成本为 £21,494.4（按表列精度；表头未明示金额倍数）。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "2023年价格；净现值，表34未列起讫年",
+      "population": "合计",
+      "denominator": "不适用（绝对量）",
+      "value": 21494.4,
+      "unit": "£（表列数，金额倍数未标）",
+      "method": "表34直接影响模型，保留一位小数；£0.0 不证明未舍入值为零。"
+    },
+    {
+      "fact_id": "UKIA-17-011",
+      "source_id": "UKIA",
+      "locator": "L3792",
+      "pinpoint": "Table 34 · 合计 · 总收益",
+      "quote": "Total Benefits £0.0",
+      "statement": "表34所列合计的总收益为 £0.0（按表列精度；表头未明示金额倍数）。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "2023年价格；净现值，表34未列起讫年",
+      "population": "合计",
+      "denominator": "不适用（绝对量）",
+      "value": 0.0,
+      "unit": "£（表列数，金额倍数未标）",
+      "method": "表34直接影响模型，保留一位小数；£0.0 不证明未舍入值为零。"
+    },
+    {
+      "fact_id": "UKIA-17-012",
+      "source_id": "UKIA",
+      "locator": "L3793",
+      "pinpoint": "Table 34 · 合计 · 净成本",
+      "quote": "Net Costs £21,494.4",
+      "statement": "表34所列合计的净成本为 £21,494.4（按表列精度；表头未明示金额倍数）。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "2023年价格；净现值，表34未列起讫年",
+      "population": "合计",
+      "denominator": "不适用（绝对量）",
+      "value": 21494.4,
+      "unit": "£（表列数，金额倍数未标）",
+      "method": "表34直接影响模型，保留一位小数；£0.0 不证明未舍入值为零。"
+    },
+    {
+      "fact_id": "UKIA-17-013",
+      "source_id": "UKIA",
+      "locator": "L3794",
+      "pinpoint": "Table 34 · 合计 · 年化EANDCB",
+      "quote": "EANDCB (annualised) £2,497.1",
+      "statement": "表34所列合计的年化EANDCB为 £2,497.1（按表列精度；表头未明示金额倍数）。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "2023年价格；年化",
+      "population": "合计",
+      "denominator": "不适用（绝对量）",
+      "value": 2497.1,
+      "unit": "£（表列数，金额倍数未标）",
+      "method": "表34直接影响模型，保留一位小数；£0.0 不证明未舍入值为零。"
+    },
+    {
+      "fact_id": "UKIA-17-014",
+      "source_id": "UKIA",
+      "locator": "L3802-L3807",
+      "pinpoint": "§264",
+      "quote": "264. Decrease in price of alternative product (i.e. reusable vapes).  Although it could be \nargued that there may be an increase in the price of reusable vapes due to a potential \ndecrease in competition in the overall vape market with a ban on disposables, a decrease or \nno change in their price is more likely. This is because there are enough competitors, and \nsince there will be an increase in demand for these products as some current users of \ndisposable vapes will switch to these products. There is a risk here that consumers could",
+      "statement": "评估认为，尽管竞争减少可能推高可重复使用电子烟价格，但市场仍有足够竞争者，且部分需求会转向这类产品，价格下降或不变更有可能。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-015",
+      "source_id": "UKIA",
+      "locator": "L3807-L3810",
+      "pinpoint": "§264",
+      "quote": "disposable vapes will switch to these products. There is a risk here that consumers could \nthen treat reusable vapes like disposable vapes (i.e. throwing them away after use instead of \nrefilling and recharging them as intended) meaning the original environmental problems with \ndisposable vapes could persist. However, this is considered unlikely due to their higher initial",
+      "statement": "评估提示，若消费者用后丢弃可重复使用设备而非补液充电，原有环境问题可能持续。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-016",
+      "source_id": "UKIA",
+      "locator": "L3810-L3816",
+      "pinpoint": "§264",
+      "quote": "disposable vapes could persist. However, this is considered unlikely due to their higher initial \n \n65  \n \n \nprice and the refill components being cheaper than purchasing a new device, so they should \nnot be disposed of at the same frequency as disposable vapes.",
+      "statement": "评估认为可重复使用设备首次购置较贵，补充耗材比另购设备便宜，因此不太可能像一次性产品那样频繁被丢弃。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-017",
+      "source_id": "UKIA",
+      "locator": "L3818-L3819",
+      "pinpoint": "§265",
+      "quote": "265. Excess stock . There is a potential for excess stock after a ban with retailers, especially \nsince sales/usage of disposable vapers are growing at an exponential rate. Prior to",
+      "statement": "评估指出，随着一次性电子烟销量或使用增长，零售商在禁令后可能留有余货。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-018",
+      "source_id": "UKIA",
+      "locator": "L3819-L3822",
+      "pinpoint": "§265",
+      "quote": "since sales/usage of disposable vapers are growing at an exponential rate. Prior to \nenforcement of the legislation, there will be a transition period of at least 6 months to act as \na grace period. This will balance the need to allow businesses time to run-down stocks whilst \nalso being able to address the problem under consideration.",
+      "statement": "评估预计执法前至少留出6个月过渡期，以便企业消化库存；这不是法定起止日期的证据。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-019",
+      "source_id": "UKIA",
+      "locator": "L3824-L3826",
+      "pinpoint": "§266",
+      "quote": "266. Stockpiling of disposable vapes by members of the public. There is a risk that \nconsumers may stockpile disposable vapes in response to a ban, which could increase \nsales in the short-term and mean that the number of these items being consumed after the",
+      "statement": "评估认为消费者为应对禁令囤货可能推高短期销售。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-020",
+      "source_id": "UKIA",
+      "locator": "L3824-L3827",
+      "pinpoint": "§266",
+      "quote": "266. Stockpiling of disposable vapes by members of the public. There is a risk that \nconsumers may stockpile disposable vapes in response to a ban, which could increase \nsales in the short-term and mean that the number of these items being consumed after the \nban is underestimated.",
+      "statement": "评估认为消费者囤货可能使禁令后的消费量被低估。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-021",
+      "source_id": "UKIA",
+      "locator": "L3829-L3831",
+      "pinpoint": "§267",
+      "quote": "267. Black market or illicit sales for disposable vapes. Although it is assumed that there will \nbe 100% business compliance with regulations, there is the potential for an unintended \nconsequence in the form of a black market developing. The illegal vape market already",
+      "statement": "即使分析假设企业完全合规，评估仍将一次性电子烟转入黑市列为风险。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "enforcement"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-022",
+      "source_id": "UKIA",
+      "locator": "L3831-L3833",
+      "pinpoint": "§267",
+      "quote": "consequence in the form of a black market developing. The illegal vape market already \nposes concern with issues such as banned ingredients, oversized tank sizes and exceeding \nlegal nicotine strengths. It has been suggested that the illegal vape market could be",
+      "statement": "评估列举非法电子烟市场的产品问题：禁用成分、烟仓容量超限、尼古丁浓度超限。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "enforcement",
+        "technical"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-023",
+      "source_id": "UKIA",
+      "locator": "L3833-L3834",
+      "pinpoint": "§267",
+      "quote": "legal nicotine strengths. It has been suggested that the illegal vape market could be \ncomparable in size to the legal vape market 156 . In order to mitigate this risk from also",
+      "statement": "评估援引脚注156称非法电子烟市场规模可能与合法市场相当，并非两者规模已测得相等。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "enforcement",
+        "market"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-024",
+      "source_id": "UKIA",
+      "locator": "L3834-L3836",
+      "pinpoint": "§267",
+      "quote": "comparable in size to the legal vape market 156 . In order to mitigate this risk from also \nincluding banned disposable vapes in the illegal market, powers will be granted to Trading \nStandards for increased enforcement.",
+      "statement": "评估预期将向 Trading Standards 授予加强执法的权限，以应对被禁产品进入非法市场的风险；未证明权限已授予。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "enforcement"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-025",
+      "source_id": "UKIA",
+      "locator": "L3838-L3840",
+      "pinpoint": "§268",
+      "quote": "268. Continued purchase of disposable vapes from overseas online market places \n(OMPs). This is a risk given that a meaningful proportion of sales of disposable vapes are \nonline. Local and national trading standards will be responsible for online compliance. There",
+      "statement": "评估认为禁令后继续通过海外网络平台（OMPs）购买一次性电子烟是一项风险。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "online"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-026",
+      "source_id": "UKIA",
+      "locator": "L3840-L3841",
+      "pinpoint": "§268",
+      "quote": "online. Local and national trading standards will be responsible for online compliance. There \nwill be a range of measures to mitigate against illegal trading online. For example, take-",
+      "statement": "评估预期地方和全国层面的 trading standards 将负责线上合规。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-027",
+      "source_id": "UKIA",
+      "locator": "L3841-L3843",
+      "pinpoint": "§268",
+      "quote": "will be a range of measures to mitigate against illegal trading online. For example, take-\ndown procedures of these products by large platforms and pre-implementation engagement \nwith online platforms.",
+      "statement": "评估将大型平台下架产品列为拟用于应对线上非法交易的措施。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-028",
+      "source_id": "UKIA",
+      "locator": "L3841-L3843",
+      "pinpoint": "§268",
+      "quote": "will be a range of measures to mitigate against illegal trading online. For example, take-\ndown procedures of these products by large platforms and pre-implementation engagement \nwith online platforms.",
+      "statement": "评估将实施前与线上平台沟通列为应对线上非法交易的措施。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-029",
+      "source_id": "UKIA",
+      "locator": "L3845-L3848",
+      "pinpoint": "§269",
+      "quote": "269. Inadequate provision of exemptions. The importance of disposable vapes has been \nhighlighted for certain groups, including older users, people with dexterity issues and those \nin in-patient mental health settings. This would impose welfare costs on those who rely on \nusing disposable vapes as they are easier to use than reusable alternatives. Often, the",
+      "statement": "评估提示，老年用户、手部操作困难者及精神科住院者中，依赖更易操作的一次性设备的人可能承受福利损失。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "access"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-030",
+      "source_id": "UKIA",
+      "locator": "L3848-L3851",
+      "pinpoint": "§269",
+      "quote": "using disposable vapes as they are easier to use than reusable alternatives. Often, the \nprovision of cables for charging reusable vapes is not permitted for safety reasons, but this \ncan be worked around by having pre-charged non-disposable vapes which practitioners can \ngive to patients. No exemptions are currently being considered as other vape devices and",
+      "statement": "评估指出，出于安全原因，住院场景往往不允许提供充电线；医护人员可改为向患者提供预先充电的非一次性设备。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "access"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-031",
+      "source_id": "UKIA",
+      "locator": "L3851-L3852",
+      "pinpoint": "§269",
+      "quote": "give to patients. No exemptions are currently being considered as other vape devices and \nother smoking cessation aids will still be available. Refillable and reusable devices have",
+      "statement": "评估编制时未考虑为有关用户设豁免，所给理由是仍有其他电子烟设备及戒烟辅助品可用。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "access"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-032",
+      "source_id": "UKIA",
+      "locator": "L3852-L3855",
+      "pinpoint": "§269",
+      "quote": "other smoking cessation aids will still be available. Refillable and reusable devices have \ndeveloped significantly towards increased convenience and ease-of-use and industry \ncontinue to develop them further, which will likely mitigate against the risk of particular users \nneeding disposable vapes as there will be an accessible alternative for vulnerable groups.",
+      "statement": "评估预期可补液和可重复使用设备的易用性改善可减轻特定使用者依赖一次性产品的风险。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-033",
+      "source_id": "UKIA",
+      "locator": "L3857-L3859",
+      "pinpoint": "§270",
+      "quote": "270. Negative implications for those looking to quit smoking . When smokers switch to \nvaping, they tend to switch to disposable vapes first as reusable vapes are more expensive, \nthough they can end up being cheaper in the long run. A current ex-smoker could return to",
+      "statement": "评估称吸烟者改用电子烟时往往先选一次性产品，可重复使用设备初始价格较高但长期可能更便宜。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-034",
+      "source_id": "UKIA",
+      "locator": "L3859-L3860",
+      "pinpoint": "§270",
+      "quote": "though they can end up being cheaper in the long run. A current ex-smoker could return to \nsmoking, because disposable vapes are also more convenient to use than reusable vapes.",
+      "statement": "评估将一次性设备更便利列为禁令后已戒烟者可能复吸的原因。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-035",
+      "source_id": "UKIA",
+      "locator": "L3861-L3862",
+      "pinpoint": "§270",
+      "quote": "Since reusable vapes are more expensive, greater price competition with vapes may actually \nincrease smoking uptake. However, refillable and reusable devices have developed",
+      "statement": "评估认为可重复使用电子烟较高的价格可能使价格竞争有利于吸烟，从而增加吸烟行为。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-036",
+      "source_id": "UKIA",
+      "locator": "L3862-L3864",
+      "pinpoint": "§270",
+      "quote": "increase smoking uptake. However, refillable and reusable devices have developed \nsignificantly towards increased convenience and industry will continue to develop them \nfurther, which will likely mitigate against the risk.",
+      "statement": "评估预期可补液和可重复使用设备便利性的持续改善可能降低上述风险。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "outlook",
+        "technical"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-037",
+      "source_id": "UKIA",
+      "locator": "L3829-L3831",
+      "pinpoint": "§267",
+      "quote": "267. Black market or illicit sales for disposable vapes. Although it is assumed that there will \nbe 100% business compliance with regulations, there is the potential for an unintended \nconsequence in the form of a black market developing. The illegal vape market already",
+      "statement": "影响评估将企业合规率设为100%，不是实际合规率。",
+      "date": null,
+      "jurisdiction": "英国；本段未单列地域",
+      "product": "一次性电子烟（disposable vapes）及可重复使用电子烟（reusable vapes）",
+      "family": "禁令影响评估",
+      "topics": [
+        "single-use",
+        "enforcement"
+      ],
+      "chapters": [
+        "outlook",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "禁令实施情景",
+      "population": "受规管企业",
+      "denominator": "受规管企业总数",
+      "value": 100,
+      "unit": "百分比",
+      "method": "模型输入假设"
+    },
+    {
+      "fact_id": "UKIA-17-038",
+      "source_id": "UKIA",
+      "locator": "L3876-L3877",
+      "pinpoint": "§271",
+      "quote": "271. Only costs incurred by retailers and wholesalers are quantified for this SaMBA. There is no \nevidence of there being any domestic manufacturers of disposable vapes, and so any",
+      "statement": "小微企业评估（SaMBA）只量化零售商和批发商的成本。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-039",
+      "source_id": "UKIA",
+      "locator": "L3877-L3878",
+      "pinpoint": "§271",
+      "quote": "evidence of there being any domestic manufacturers of disposable vapes, and so any \nimpacts on overseas manufacturers are out of scope for this assessment. For importers and",
+      "statement": "评估未找到本土一次性电子烟制造商存在的证据；海外制造商影响不在本次评估范围内。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-040",
+      "source_id": "UKIA",
+      "locator": "L3878-L3881",
+      "pinpoint": "§271",
+      "quote": "impacts on overseas manufacturers are out of scope for this assessment. For importers and \nre-branders, we deemed it appropriate to assume that there are around 40 importers and re-\nbranders (around 20 main and 20 less specialised) of disposable vapes in England based on \nfigures provided through stakeholder engagement. With the main importers and re-branders",
+      "statement": "利益相关方提供的数字被用于假定英格兰进口商／贴牌商合计约40家。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "进口商／贴牌商合计",
+      "denominator": "不适用（绝对量）",
+      "value": 40,
+      "unit": "家",
+      "method": "利益相关方沟通所得约数，非企业普查。"
+    },
+    {
+      "fact_id": "UKIA-17-041",
+      "source_id": "UKIA",
+      "locator": "L3878-L3881",
+      "pinpoint": "§271",
+      "quote": "impacts on overseas manufacturers are out of scope for this assessment. For importers and \nre-branders, we deemed it appropriate to assume that there are around 40 importers and re-\nbranders (around 20 main and 20 less specialised) of disposable vapes in England based on \nfigures provided through stakeholder engagement. With the main importers and re-branders",
+      "statement": "利益相关方提供的数字被用于假定英格兰主要进口商／贴牌商约20家。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "主要进口商／贴牌商",
+      "denominator": "不适用（绝对量）",
+      "value": 20,
+      "unit": "家",
+      "method": "利益相关方沟通所得约数，非企业普查。"
+    },
+    {
+      "fact_id": "UKIA-17-042",
+      "source_id": "UKIA",
+      "locator": "L3878-L3881",
+      "pinpoint": "§271",
+      "quote": "impacts on overseas manufacturers are out of scope for this assessment. For importers and \nre-branders, we deemed it appropriate to assume that there are around 40 importers and re-\nbranders (around 20 main and 20 less specialised) of disposable vapes in England based on \nfigures provided through stakeholder engagement. With the main importers and re-branders",
+      "statement": "利益相关方提供的数字被用于假定英格兰专业化程度较低的进口商／贴牌商约20家。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "专业化程度较低的进口商／贴牌商",
+      "denominator": "不适用（绝对量）",
+      "value": 20,
+      "unit": "家",
+      "method": "利益相关方沟通所得约数，非企业普查。"
+    },
+    {
+      "fact_id": "UKIA-17-043",
+      "source_id": "UKIA",
+      "locator": "L3881-L3883",
+      "pinpoint": "§271",
+      "quote": "figures provided through stakeholder engagement. With the main importers and re-branders \nof disposable vapes, stakeholder engagement confirmed that these are medium and large \nbusinesses. With the additional importers that are less specialised, stakeholders highlighted",
+      "statement": "据利益相关方反馈，主要进口商／贴牌商属于中型或大型企业。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-044",
+      "source_id": "UKIA",
+      "locator": "L3883-L3887",
+      "pinpoint": "§271",
+      "quote": "businesses. With the additional importers that are less specialised, stakeholders highlighted \nthat given their diverse nature it was difficult to say how many would be SMBs, but that that \nthey were also more likely to be medium and large enterprises, and so it would be fair to \nassume that no importers and re-branders of disposable vapes in England are considered \nSMBs.",
+      "statement": "专业化程度较低的进口商中有多少是小微企业难以确定；评估按英格兰进口商／贴牌商中无小微企业建模，并非实际计数。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-045",
+      "source_id": "UKIA",
+      "locator": "L3889-L3892",
+      "pinpoint": "§272",
+      "quote": "272. As we have had difficulty in ascertaining the exact size of the retail sector for disposable \nvapes, we have mainly used ONS data along with some figures from stakeholder \nengagement. For SIC codes, we use the number of enterprises (businesses) from ONS \ndata 157 . For the number of specialist vape shops, stakeholder engagement highlighted that",
+      "statement": "因一次性电子烟零售业规模难以确定，评估对SIC行业类别采用英国国家统计局（ONS）的企业数，另以利益相关方数据补充。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-046",
+      "source_id": "UKIA",
+      "locator": "L3892-L3894",
+      "pinpoint": "§272",
+      "quote": "data 157 . For the number of specialist vape shops, stakeholder engagement highlighted that \n75% of the total number of stores would be small and micro businesses (SMBs), whilst the \nremainder would most likely be made up of larger chains. Stakeholders also estimated that",
+      "statement": "利益相关方估计，专业电子烟门店中75%属于小微企业，其余很可能属于较大连锁企业。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "专业电子烟门店",
+      "denominator": "专业电子烟门店总数",
+      "value": 75,
+      "unit": "%",
+      "method": "利益相关方估算，非门店普查；样本量及加权未载。"
+    },
+    {
+      "fact_id": "UKIA-17-047",
+      "source_id": "UKIA",
+      "locator": "L3894-L3896",
+      "pinpoint": "§272",
+      "quote": "remainder would most likely be made up of larger chains. Stakeholders also estimated that \naround 80% of online vape retailers would be small and micro businesses. This is \nsummarised in Table 35.",
+      "statement": "利益相关方估计线上电子烟零售商约80%为小微企业。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "线上电子烟零售商",
+      "denominator": "线上电子烟零售商总数",
+      "value": 80,
+      "unit": "%",
+      "method": "利益相关方估算，非门店普查；样本量及加权未载。"
+    },
+    {
+      "fact_id": "UKIA-17-048",
+      "source_id": "UKIA",
+      "locator": "L3898-L3899",
+      "pinpoint": "Table 35 表头",
+      "quote": "Table 35: Number of small and micro retailers of disposable vapes in England  \nSIC Code/Source Number of SMBs  (1 -49 employees) Total businesses",
+      "statement": "表35对比英格兰各零售类别的小微企业数与全部企业数；小微企业口径为1至49名雇员。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "表题和列头。"
+    },
+    {
+      "fact_id": "UKIA-17-049",
+      "source_id": "UKIA",
+      "locator": "L3900-L3903",
+      "pinpoint": "Table 35 · SIC 4711（以食品、饮料或烟草为主的非专门店） · 小微企业",
+      "quote": "4711: Retail sale in non-specialised \nstores with food; beverages or \ntobacco predominating \n27,431 27,617",
+      "statement": "英格兰SIC 4711（以食品、饮料或烟草为主的非专门店）的小微企业数估为27,431。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "SIC 4711（以食品、饮料或烟草为主的非专门店）／小微企业",
+      "denominator": "不适用（绝对量）",
+      "value": 27431,
+      "unit": "家",
+      "method": "ONS企业数（脚注157，2023）；行业分类代理值，不是逐店核实售货。 小微口径：1–49名雇员。"
+    },
+    {
+      "fact_id": "UKIA-17-050",
+      "source_id": "UKIA",
+      "locator": "L3900-L3903",
+      "pinpoint": "Table 35 · SIC 4711（以食品、饮料或烟草为主的非专门店） · 全部企业",
+      "quote": "4711: Retail sale in non-specialised \nstores with food; beverages or \ntobacco predominating \n27,431 27,617",
+      "statement": "英格兰SIC 4711（以食品、饮料或烟草为主的非专门店）的全部企业数估为27,617。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "SIC 4711（以食品、饮料或烟草为主的非专门店）／全部企业",
+      "denominator": "不适用（绝对量）",
+      "value": 27617,
+      "unit": "家",
+      "method": "ONS企业数（脚注157，2023）；行业分类代理值，不是逐店核实售货。 小微口径：1–49名雇员。"
+    },
+    {
+      "fact_id": "UKIA-17-051",
+      "source_id": "UKIA",
+      "locator": "L3904-L3905",
+      "pinpoint": "Table 35 · SIC 4730（车用燃料专门零售） · 小微企业",
+      "quote": "4730: Retail sale of automotive fuel in \nspecialised stores 1,825 1,926",
+      "statement": "英格兰SIC 4730（车用燃料专门零售）的小微企业数估为1,825。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "SIC 4730（车用燃料专门零售）／小微企业",
+      "denominator": "不适用（绝对量）",
+      "value": 1825,
+      "unit": "家",
+      "method": "ONS企业数（脚注157，2023）；行业分类代理值，不是逐店核实售货。 小微口径：1–49名雇员。"
+    },
+    {
+      "fact_id": "UKIA-17-052",
+      "source_id": "UKIA",
+      "locator": "L3904-L3905",
+      "pinpoint": "Table 35 · SIC 4730（车用燃料专门零售） · 全部企业",
+      "quote": "4730: Retail sale of automotive fuel in \nspecialised stores 1,825 1,926",
+      "statement": "英格兰SIC 4730（车用燃料专门零售）的全部企业数估为1,926。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "SIC 4730（车用燃料专门零售）／全部企业",
+      "denominator": "不适用（绝对量）",
+      "value": 1926,
+      "unit": "家",
+      "method": "ONS企业数（脚注157，2023）；行业分类代理值，不是逐店核实售货。 小微口径：1–49名雇员。"
+    },
+    {
+      "fact_id": "UKIA-17-053",
+      "source_id": "UKIA",
+      "locator": "L3906-L3909",
+      "pinpoint": "Table 35 · 专业电子烟门店 · 小微企业",
+      "quote": "Specialist vape shops – number from \nLocal Data Company (3,573 in the \nUK, adjusted to 3,019 in England) \n2,264 3,019 158",
+      "statement": "英格兰专业电子烟门店的小微企业数估为2,264。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "专业电子烟门店／小微企业",
+      "denominator": "不适用（绝对量）",
+      "value": 2264,
+      "unit": "家",
+      "method": "Local Data Company门店数；企业口径为最高估计，因连锁企业可有多处营业场所（脚注158）。 小微口径：1–49名雇员。"
+    },
+    {
+      "fact_id": "UKIA-17-054",
+      "source_id": "UKIA",
+      "locator": "L3906-L3909",
+      "pinpoint": "Table 35 · 专业电子烟门店 · 全部企业",
+      "quote": "Specialist vape shops – number from \nLocal Data Company (3,573 in the \nUK, adjusted to 3,019 in England) \n2,264 3,019 158",
+      "statement": "英格兰专业电子烟门店的全部企业数估为3,019。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "专业电子烟门店／全部企业",
+      "denominator": "不适用（绝对量）",
+      "value": 3019,
+      "unit": "家",
+      "method": "Local Data Company门店数；企业口径为最高估计，因连锁企业可有多处营业场所（脚注158）。 小微口径：1–49名雇员。"
+    },
+    {
+      "fact_id": "UKIA-17-055",
+      "source_id": "UKIA",
+      "locator": "L3910",
+      "pinpoint": "Table 35 · 线上电子烟零售商 · 小微企业",
+      "quote": "Online vape retailers 160 200",
+      "statement": "英格兰线上电子烟零售商的小微企业数估为160。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "线上电子烟零售商／小微企业",
+      "denominator": "不适用（绝对量）",
+      "value": 160,
+      "unit": "家",
+      "method": "评估按线上企业数及利益相关方估计编表。 小微口径：1–49名雇员。"
+    },
+    {
+      "fact_id": "UKIA-17-056",
+      "source_id": "UKIA",
+      "locator": "L3910",
+      "pinpoint": "Table 35 · 线上电子烟零售商 · 全部企业",
+      "quote": "Online vape retailers 160 200",
+      "statement": "英格兰线上电子烟零售商的全部企业数估为200。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "线上电子烟零售商／全部企业",
+      "denominator": "不适用（绝对量）",
+      "value": 200,
+      "unit": "家",
+      "method": "评估按线上企业数及利益相关方估计编表。 小微口径：1–49名雇员。"
+    },
+    {
+      "fact_id": "UKIA-17-057",
+      "source_id": "UKIA",
+      "locator": "L3911",
+      "pinpoint": "Table 35 · 表35零售类别合计 · 小微企业",
+      "quote": "Total  31,680  32 ,762",
+      "statement": "英格兰表35零售类别合计的小微企业数估为31,680。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "表35零售类别合计／小微企业",
+      "denominator": "不适用（绝对量）",
+      "value": 31680,
+      "unit": "家",
+      "method": "表35四类相加的基准估计，含门店代理值。 小微口径：1–49名雇员。"
+    },
+    {
+      "fact_id": "UKIA-17-058",
+      "source_id": "UKIA",
+      "locator": "L3911",
+      "pinpoint": "Table 35 · 表35零售类别合计 · 全部企业",
+      "quote": "Total  31,680  32 ,762",
+      "statement": "英格兰表35零售类别合计的全部企业数估为32,762。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "表35零售类别合计／全部企业",
+      "denominator": "不适用（绝对量）",
+      "value": 32762,
+      "unit": "家",
+      "method": "表35四类相加的基准估计，含门店代理值。 小微口径：1–49名雇员。"
+    },
+    {
+      "fact_id": "UKIA-17-059",
+      "source_id": "UKIA",
+      "locator": "L3906-L3909",
+      "pinpoint": "Table 35 · Local Data Company",
+      "quote": "Specialist vape shops – number from \nLocal Data Company (3,573 in the \nUK, adjusted to 3,019 in England) \n2,264 3,019 158",
+      "statement": "表35引用的英国专业电子烟门店数为3,573，作为调整至英格兰口径的起点。",
+      "date": null,
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "英国专业电子烟门店",
+      "denominator": "不适用（绝对量）",
+      "value": 3573,
+      "unit": "间",
+      "method": "Local Data Company门店数，不等同于独立企业数。"
+    },
+    {
+      "fact_id": "UKIA-17-060",
+      "source_id": "UKIA",
+      "locator": "L3921-L3922",
+      "pinpoint": "Table 35 脚注158",
+      "quote": "158  To note, this would be a maximum estimate for the number of businesses that are specialist vape shops as there is uncertainty as to how \nmany premises would be attributed to the remaining businesses that are larger chains.",
+      "statement": "较大连锁企业对应的场所数不确定，因而以专业电子烟门店数估算企业数只能作为上限。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "脚注158的口径限定。"
+    },
+    {
+      "fact_id": "UKIA-17-061",
+      "source_id": "UKIA",
+      "locator": "L3915-L3917",
+      "pinpoint": "§273 · 小微企业",
+      "quote": "Additionally, as we undertook some sensitivity analysis around the number of retailers for \nsome impacts, with the additional four SIC codes used (4742, 5630, 6190 and 9602) for the \nextreme scenario, 77,423 of these businesses are SMBs out of 78,099, using the same ONS",
+      "statement": "极端情景额外纳入的SIC 4742、5630、6190、9602四类企业中，小微企业估为77,423家。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "零售商数量高情景；起讫年未载",
+      "population": "极端情景额外纳入的SIC 4742、5630、6190、9602四类企业／小微企业",
+      "denominator": "不适用（绝对量）",
+      "value": 77423,
+      "unit": "家",
+      "method": "评估零售商数量敏感性分析，额外行业使用与中央情景相同的ONS数据集（脚注159）。"
+    },
+    {
+      "fact_id": "UKIA-17-062",
+      "source_id": "UKIA",
+      "locator": "L3915-L3917",
+      "pinpoint": "§273 · 全部企业",
+      "quote": "Additionally, as we undertook some sensitivity analysis around the number of retailers for \nsome impacts, with the additional four SIC codes used (4742, 5630, 6190 and 9602) for the \nextreme scenario, 77,423 of these businesses are SMBs out of 78,099, using the same ONS",
+      "statement": "极端情景额外纳入的SIC 4742、5630、6190、9602四类企业中，全部企业估为78,099家。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "零售商数量高情景；起讫年未载",
+      "population": "极端情景额外纳入的SIC 4742、5630、6190、9602四类企业／全部企业",
+      "denominator": "不适用（绝对量）",
+      "value": 78099,
+      "unit": "家",
+      "method": "评估零售商数量敏感性分析，额外行业使用与中央情景相同的ONS数据集（脚注159）。"
+    },
+    {
+      "fact_id": "UKIA-17-063",
+      "source_id": "UKIA",
+      "locator": "L3928-L3930",
+      "pinpoint": "§273 · 小微企业",
+      "quote": "dataset 159  for the central scenario. In total for this high scenario (i.e. adding the total number \nto the previous 4 sources in Table 35), 109,103 businesses are SMBs out of 110,861 in \nEngland, which is around 98%.",
+      "statement": "高情景合并表35与额外四行业的企业中，小微企业估为109,103家。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "零售商数量高情景；起讫年未载",
+      "population": "高情景合并表35与额外四行业的企业／小微企业",
+      "denominator": "不适用（绝对量）",
+      "value": 109103,
+      "unit": "家",
+      "method": "评估零售商数量敏感性分析，额外行业使用与中央情景相同的ONS数据集（脚注159）。"
+    },
+    {
+      "fact_id": "UKIA-17-064",
+      "source_id": "UKIA",
+      "locator": "L3928-L3930",
+      "pinpoint": "§273 · 全部企业",
+      "quote": "dataset 159  for the central scenario. In total for this high scenario (i.e. adding the total number \nto the previous 4 sources in Table 35), 109,103 businesses are SMBs out of 110,861 in \nEngland, which is around 98%.",
+      "statement": "高情景合并表35与额外四行业的企业中，全部企业估为110,861家。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "零售商数量高情景；起讫年未载",
+      "population": "高情景合并表35与额外四行业的企业／全部企业",
+      "denominator": "不适用（绝对量）",
+      "value": 110861,
+      "unit": "家",
+      "method": "评估零售商数量敏感性分析，额外行业使用与中央情景相同的ONS数据集（脚注159）。"
+    },
+    {
+      "fact_id": "UKIA-17-065",
+      "source_id": "UKIA",
+      "locator": "L3928-L3930",
+      "pinpoint": "§273",
+      "quote": "dataset 159  for the central scenario. In total for this high scenario (i.e. adding the total number \nto the previous 4 sources in Table 35), 109,103 businesses are SMBs out of 110,861 in \nEngland, which is around 98%.",
+      "statement": "英格兰高情景下，零售企业中约98%为小微企业。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "高情景小微零售企业",
+      "denominator": "高情景110,861家企业",
+      "value": 98,
+      "unit": "%",
+      "method": "109,103家小微企业占合并口径的约数。"
+    },
+    {
+      "fact_id": "UKIA-17-066",
+      "source_id": "UKIA",
+      "locator": "L3932-L3936",
+      "pinpoint": "§274 · 下限",
+      "quote": "274. For wholesalers, we have used figures from stakeholder engagement as these were more \nreliable than using ONS SIC codes. For the number of disposable vape wholesalers in \nEngland, stakeholders estimated that there are between 50-100 (and for certain impacts in \nthe cost-benefit analysis we took the mid-point of this range to assume that there are 75 \nwholesalers), and that around 75% of these wholesalers would be considered SMBs.",
+      "statement": "利益相关方估计英格兰一次性电子烟批发商共50–100家，该区间的下限为50家。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "一次性电子烟批发商",
+      "denominator": "不适用（绝对量）",
+      "value": 50,
+      "unit": "家",
+      "method": "利益相关方估计区间的下限，不是实际计数。"
+    },
+    {
+      "fact_id": "UKIA-17-067",
+      "source_id": "UKIA",
+      "locator": "L3932-L3936",
+      "pinpoint": "§274 · 上限",
+      "quote": "274. For wholesalers, we have used figures from stakeholder engagement as these were more \nreliable than using ONS SIC codes. For the number of disposable vape wholesalers in \nEngland, stakeholders estimated that there are between 50-100 (and for certain impacts in \nthe cost-benefit analysis we took the mid-point of this range to assume that there are 75 \nwholesalers), and that around 75% of these wholesalers would be considered SMBs.",
+      "statement": "利益相关方估计英格兰一次性电子烟批发商共50–100家，该区间的上限为100家。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "一次性电子烟批发商",
+      "denominator": "不适用（绝对量）",
+      "value": 100,
+      "unit": "家",
+      "method": "利益相关方估计区间的上限，不是实际计数。"
+    },
+    {
+      "fact_id": "UKIA-17-068",
+      "source_id": "UKIA",
+      "locator": "L3934-L3936",
+      "pinpoint": "§274",
+      "quote": "England, stakeholders estimated that there are between 50-100 (and for certain impacts in \nthe cost-benefit analysis we took the mid-point of this range to assume that there are 75 \nwholesalers), and that around 75% of these wholesalers would be considered SMBs.",
+      "statement": "成本效益分析对部分影响采用75家批发商的假设。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "一次性电子烟批发商",
+      "denominator": "不适用（绝对量）",
+      "value": 75,
+      "unit": "家",
+      "method": "取利益相关方给出的50–100家区间中点。"
+    },
+    {
+      "fact_id": "UKIA-17-069",
+      "source_id": "UKIA",
+      "locator": "L3941-L3942",
+      "pinpoint": "Table 36 表头",
+      "quote": "Table 36: Share of businesses that are small and micro by affected business group \nGroup Affected Proportion that are SMBs (1 -49 employees)",
+      "statement": "表36按受影响企业组列示小微企业占比，小微口径为1至49名雇员。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "读取表题、列头。"
+    },
+    {
+      "fact_id": "UKIA-17-070",
+      "source_id": "UKIA",
+      "locator": "L3943",
+      "pinpoint": "Table 36 · 零售商",
+      "quote": "Retailers 97%",
+      "statement": "评估中零售商按企业数计的小微企业占比约为97%。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "零售商",
+      "denominator": "表35基准32,762家",
+      "value": 97,
+      "unit": "%",
+      "method": "基于表35及§273，约数。"
+    },
+    {
+      "fact_id": "UKIA-17-071",
+      "source_id": "UKIA",
+      "locator": "L3944",
+      "pinpoint": "Table 36 · 批发商",
+      "quote": "Wholesalers 75%",
+      "statement": "评估中批发商按企业数计的小微企业占比约为75%。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "批发商",
+      "denominator": "英格兰一次性电子烟批发商总数",
+      "value": 75,
+      "unit": "%",
+      "method": "§274利益相关方估计，约数。"
+    },
+    {
+      "fact_id": "UKIA-17-072",
+      "source_id": "UKIA",
+      "locator": "L3946-L3947",
+      "pinpoint": "§276",
+      "quote": "276. The main costs that SMBs would incur because of the ban are familiarisation costs and the \nloss of profit from sales of disposable vapes.",
+      "statement": "评估认为小微企业的主要成本是熟悉规定的成本及失去一次性电子烟销售利润。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-073",
+      "source_id": "UKIA",
+      "locator": "L3949-L3950",
+      "pinpoint": "§277",
+      "quote": "277. For the retail sector, SMBs make up around 69% of total turnover of disposable vapes, as \nhighlighted through stakeholder engagement. Therefore, we estimate that 69% of the costs",
+      "statement": "小微零售商约占一次性电子烟零售营业额的69%。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "小微零售商",
+      "denominator": "一次性电子烟零售总营业额",
+      "value": 69,
+      "unit": "%",
+      "method": "利益相关方沟通估计。"
+    },
+    {
+      "fact_id": "UKIA-17-074",
+      "source_id": "UKIA",
+      "locator": "L3949-L3951",
+      "pinpoint": "§277",
+      "quote": "277. For the retail sector, SMBs make up around 69% of total turnover of disposable vapes, as \nhighlighted through stakeholder engagement. Therefore, we estimate that 69% of the costs \nof the policy will be borne by small and micro retailers.",
+      "statement": "§277按营业额估计小微零售商承担零售环节69%的政策成本；§279–280将销售相关分摊用于利润损失，熟悉成本另按企业数分摊。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "小微零售商",
+      "denominator": "零售环节政策成本（分摊时须区分成本类型）",
+      "value": 69,
+      "unit": "%",
+      "method": "按营业额份额估计，非事后损失。"
+    },
+    {
+      "fact_id": "UKIA-17-075",
+      "source_id": "UKIA",
+      "locator": "L3953-L3957",
+      "pinpoint": "§278",
+      "quote": "278. For disposable vape wholesalers, although the majority of these businesses are small and \nmicro, the vast majority of actual revenue will be attributed to medium/large businesses. \nThrough stakeholder engagement, it is estimated that around 90% of the actual revenue is \nattributed to medium/large businesses, and so the remaining 10% is made up by small and \nmicro businesses.",
+      "statement": "利益相关方估计中大型批发商约占一次性电子烟批发收入的90%。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "中大型批发商",
+      "denominator": "一次性电子烟批发商总收入",
+      "value": 90,
+      "unit": "%",
+      "method": "利益相关方沟通。"
+    },
+    {
+      "fact_id": "UKIA-17-076",
+      "source_id": "UKIA",
+      "locator": "L3955-L3957",
+      "pinpoint": "§278",
+      "quote": "Through stakeholder engagement, it is estimated that around 90% of the actual revenue is \nattributed to medium/large businesses, and so the remaining 10% is made up by small and \nmicro businesses.",
+      "statement": "评估把批发收入中剩余的10%归于小微企业。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "评估基准情景；观测年份未载",
+      "population": "小微批发商",
+      "denominator": "一次性电子烟批发商总收入",
+      "value": 10,
+      "unit": "%",
+      "method": "由中大型批发商约90%收入份额取余。"
+    },
+    {
+      "fact_id": "UKIA-17-077",
+      "source_id": "UKIA",
+      "locator": "L3959-L3963",
+      "pinpoint": "§279",
+      "quote": "279. The only cost incurred by these businesses which is directly related to sales of disposable \nvapes is the loss of profit. Table 37 shows this estimated cost to all businesses and to SMBs \nby affected business group based on the proportions of the costs of the policy being borne \nby these groups. The costs are the total cost over the 10-year appraisal period and are \ndiscounted at a rate of 3.5%.",
+      "statement": "评估只将利润损失视为与一次性电子烟销售直接相关的企业成本，并按各组成本份额分摊。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-078",
+      "source_id": "UKIA",
+      "locator": "L3970-L3974",
+      "pinpoint": "§280",
+      "quote": "280. Familiarisation costs are not directly linked to the sales of disposable vapes. To apportion \nout the costs incurred by SMBs, we use the distributional split of small and micro businesses \nfor each affected group from Table 36. Tables 38 shows the estimated cost to all businesses \nand to small and micro businesses by affected group. These are the total costs over the 10-\nyear appraisal period and are discounted at a rate of 3.5%.",
+      "statement": "熟悉规定的成本不直接随销量变化，评估按表36各行业小微企业的数量占比分摊，而非按营业额分摊。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-079",
+      "source_id": "UKIA",
+      "locator": "L3965-L3966",
+      "pinpoint": "Table 37 表头",
+      "quote": "Table 37: 10-year NPV of loss of profit from disposable vapes, all and SMBs (to 1 decimal place) \nGroup affected Costs for all businesses in group (£ millions) Costs for SMBs  in group (£  millions)",
+      "statement": "表37以百万英镑分别列示各组全部企业及其中小微企业的一次性电子烟销售利润损失十年净现值。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "表题及列头。"
+    },
+    {
+      "fact_id": "UKIA-17-080",
+      "source_id": "UKIA",
+      "locator": "L3967",
+      "pinpoint": "Table 37 · 零售商 · 全部",
+      "quote": "Retailers  £16,432.9m £11,338.7m",
+      "statement": "评估估计全部零售商的一次性电子烟销售利润损失十年净现值为16,432.9百万英镑。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "10年评估期；起讫年未载",
+      "population": "全部零售商",
+      "denominator": "不适用（绝对量）",
+      "value": 16432.9,
+      "unit": "百万英镑",
+      "method": "折现率3.5%；利润损失按营业额／收入份额分摊（§279）。"
+    },
+    {
+      "fact_id": "UKIA-17-081",
+      "source_id": "UKIA",
+      "locator": "L3967",
+      "pinpoint": "Table 37 · 零售商 · 小微",
+      "quote": "Retailers  £16,432.9m £11,338.7m",
+      "statement": "评估估计小微零售商的一次性电子烟销售利润损失十年净现值为11,338.7百万英镑。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "10年评估期；起讫年未载",
+      "population": "小微零售商",
+      "denominator": "不适用（绝对量）",
+      "value": 11338.7,
+      "unit": "百万英镑",
+      "method": "折现率3.5%；利润损失按营业额／收入份额分摊（§279）。"
+    },
+    {
+      "fact_id": "UKIA-17-082",
+      "source_id": "UKIA",
+      "locator": "L3968",
+      "pinpoint": "Table 37 · 批发商 · 全部",
+      "quote": "Wholesalers  £2,410.2m £241.0m",
+      "statement": "评估估计全部批发商的一次性电子烟销售利润损失十年净现值为2,410.2百万英镑。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "10年评估期；起讫年未载",
+      "population": "全部批发商",
+      "denominator": "不适用（绝对量）",
+      "value": 2410.2,
+      "unit": "百万英镑",
+      "method": "折现率3.5%；利润损失按营业额／收入份额分摊（§279）。"
+    },
+    {
+      "fact_id": "UKIA-17-083",
+      "source_id": "UKIA",
+      "locator": "L3968",
+      "pinpoint": "Table 37 · 批发商 · 小微",
+      "quote": "Wholesalers  £2,410.2m £241.0m",
+      "statement": "评估估计小微批发商的一次性电子烟销售利润损失十年净现值为241.0百万英镑。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "10年评估期；起讫年未载",
+      "population": "小微批发商",
+      "denominator": "不适用（绝对量）",
+      "value": 241.0,
+      "unit": "百万英镑",
+      "method": "折现率3.5%；利润损失按营业额／收入份额分摊（§279）。"
+    },
+    {
+      "fact_id": "UKIA-17-084",
+      "source_id": "UKIA",
+      "locator": "L3988-L3989",
+      "pinpoint": "Table 38 表头",
+      "quote": "Table 38: 10-year NPV of familiarisation costs, all and small and micro businesses \nGroup affected Costs for all businesses in group (£ millions) Costs for SMBs  in group (£ millions)",
+      "statement": "表38以百万英镑分别列示各组全部企业及其中小微企业的熟悉规定成本十年净现值。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "表题及列头。"
+    },
+    {
+      "fact_id": "UKIA-17-085",
+      "source_id": "UKIA",
+      "locator": "L3990",
+      "pinpoint": "Table 38 · 零售商 · 全部",
+      "quote": "Retailers  £0.335m £0.324m",
+      "statement": "评估估计全部零售商的熟悉规定成本十年净现值为0.335百万英镑。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "10年评估期；起讫年未载",
+      "population": "全部零售商",
+      "denominator": "不适用（绝对量）",
+      "value": 0.335,
+      "unit": "百万英镑",
+      "method": "折现率3.5%；熟悉成本按表36企业数份额分摊（§280）。"
+    },
+    {
+      "fact_id": "UKIA-17-086",
+      "source_id": "UKIA",
+      "locator": "L3990",
+      "pinpoint": "Table 38 · 零售商 · 小微",
+      "quote": "Retailers  £0.335m £0.324m",
+      "statement": "评估估计小微零售商的熟悉规定成本十年净现值为0.324百万英镑。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "10年评估期；起讫年未载",
+      "population": "小微零售商",
+      "denominator": "不适用（绝对量）",
+      "value": 0.324,
+      "unit": "百万英镑",
+      "method": "折现率3.5%；熟悉成本按表36企业数份额分摊（§280）。"
+    },
+    {
+      "fact_id": "UKIA-17-087",
+      "source_id": "UKIA",
+      "locator": "L3991",
+      "pinpoint": "Table 38 · 批发商 · 全部",
+      "quote": "Wholesalers  £0.0005m £0.0004m",
+      "statement": "评估估计全部批发商的熟悉规定成本十年净现值为0.0005百万英镑。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "10年评估期；起讫年未载",
+      "population": "全部批发商",
+      "denominator": "不适用（绝对量）",
+      "value": 0.0005,
+      "unit": "百万英镑",
+      "method": "折现率3.5%；熟悉成本按表36企业数份额分摊（§280）。"
+    },
+    {
+      "fact_id": "UKIA-17-088",
+      "source_id": "UKIA",
+      "locator": "L3991",
+      "pinpoint": "Table 38 · 批发商 · 小微",
+      "quote": "Wholesalers  £0.0005m £0.0004m",
+      "statement": "评估估计小微批发商的熟悉规定成本十年净现值为0.0004百万英镑。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "period": "10年评估期；起讫年未载",
+      "population": "小微批发商",
+      "denominator": "不适用（绝对量）",
+      "value": 0.0004,
+      "unit": "百万英镑",
+      "method": "折现率3.5%；熟悉成本按表36企业数份额分摊（§280）。"
+    },
+    {
+      "fact_id": "UKIA-17-089",
+      "source_id": "UKIA",
+      "locator": "L3993-L3997",
+      "pinpoint": "§281",
+      "quote": "281. Given the high number of businesses that are small and micro, it is highly likely that they \nwill bear a significant proportion of the cost (as demonstrated above). Other than helping to \nprovide tailored information, no other exemptions or mitigations will be provided for these \nbusinesses as this will undermine the policy objectives. Discussion around considerations for \nthese is provided in Table 39.",
+      "statement": "评估方案除提供面向小微企业的信息外，不拟另设豁免或缓解措施，理由是这会削弱政策目标。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "enforcement",
+        "market"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-090",
+      "source_id": "UKIA",
+      "locator": "L4001-L4005",
+      "pinpoint": "Table 39 · Full exemption",
+      "quote": "Full exemption  A full exemption from the regulation would not be appropriate as the \npresence of SMBs in the affected sectors is too high (over 90% of \nretailers and around 75% of wholesalers) and so the majority of the \nban’s benefits would be lost, thereby not helping to meet the policy \nobjectives.",
+      "statement": "评估反对给小微企业完全豁免：它们占零售商逾90%、批发商约75%，完全豁免会损失大部分禁令收益。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "enforcement",
+        "market"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-091",
+      "source_id": "UKIA",
+      "locator": "L4006-L4009",
+      "pinpoint": "Table 39 · Partial exemption",
+      "quote": "Partial exemption  As with a full exemption, a partial exemption from the regulation would \nalso not be appropriate as the presence of SMBs in the affected sectors \nis too high and so the majority of the ban’s benefits would be lost, \nthereby not helping to meet the policy objectives.",
+      "statement": "评估反对部分豁免，认为小微企业占比过高，部分豁免也会损失大部分禁令收益。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "enforcement",
+        "market"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-092",
+      "source_id": "UKIA",
+      "locator": "L4010-L4014",
+      "pinpoint": "Table 39 · Extended transition period",
+      "quote": "Extended transition \nperiod \nAn extended transition period would not result in lower transition costs \nfor SMBs as they would still incur transition costs in the form of \nfamiliarisation costs.",
+      "statement": "评估认为延长过渡期不会降低小微企业的过渡成本，因为企业仍要承担熟悉规定的成本。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "enforcement",
+        "market"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-093",
+      "source_id": "UKIA",
+      "locator": "L4015-L4018",
+      "pinpoint": "Table 39 · Temporary exemption",
+      "quote": "Temporary exemption  Temporary measures would only be appropriate to alleviate any excess \nstock costs but the implementation period of at least 6 months will be \nenough time for businesses to sell existing stock, as supported by \nconsultation responses 160 .",
+      "statement": "评估认为临时豁免仅适合缓解余货成本；据其引用的咨询答复，至少6个月的实施准备期已足够企业出售现有库存。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "enforcement",
+        "market"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    },
+    {
+      "fact_id": "UKIA-17-094",
+      "source_id": "UKIA",
+      "locator": "L4019-L4022",
+      "pinpoint": "Table 39 · Different requirements by firm size",
+      "quote": "Different requirements \nby firm size \nThere are no appropriate different requirements by firm size that could \nbe introduced. Compliant businesses are not expected to face any",
+      "statement": "评估未找到适合按企业规模设置的差别要求。",
+      "date": null,
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "中小微企业影响评估（SaMBA）",
+      "topics": [
+        "single-use",
+        "enforcement",
+        "market"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "method": "影响评估对禁令情景的分析，不是实施后的观测。"
+    }
+  ],
+  "origin_id": "Defra:UKIA-2024-176",
+  "version_status": "uncertain",
+  "version_basis": "输入底账标为2024年UKIA 2024/176影响评估；核对范围仅为该快照L3777–L4022。该材料可证明评估采用的估计、假设与拟议安排，未提供版本修订链或截至2026-12-22的法规效力依据。",
+  "dataset_id": null,
+  "gap": "已读段首残句、表34、§263–281、表35–39及脚注156–159；L4022在表39行中截断。未把预测、预期授权或豁免方案作为实定法，亦未据残句补写合规后果。未提供表40、完整封面、法规定义、生效条文、脚注160正文及咨询原件。表34表头未明示金额数量级；表37、38另有明确单位和精度。脚注157、159同指ONS (2023) UK business: activity, size and location，不视作两个独立数据源；Eunomia (2023)、Local Data Company及利益相关方原始材料未核，研究期间、抽样及权重信息不完整。"
+}

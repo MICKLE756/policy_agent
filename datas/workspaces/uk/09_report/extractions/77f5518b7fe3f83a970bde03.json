@@ -1,0 +1,1553 @@
+{
+  "Facts": [
+    {
+      "fact_id": "HERBAL-2-001",
+      "source_id": "HERBAL",
+      "locator": "L368-L370",
+      "pinpoint": "销售年龄告示：处罚",
+      "quote": "From 1 January 2027, retailers who fail to display the required age of sale notice outlined in the sections above may receive:\n\nan FPN of £200 in England, Wales and Scotland, or £100 in Northern Ireland",
+      "statement": "英格兰、威尔士和苏格兰零售商未按要求展示销售年龄告示，可能收到£200定额罚款通知（FPN）。",
+      "jurisdiction": "英格兰、威尔士和苏格兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "销售年龄告示",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "零售商",
+      "action": "可能收到£200 FPN",
+      "conditions": "自2027年1月1日起，零售商未展示前文要求的销售年龄告示",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未到该日"
+    },
+    {
+      "fact_id": "HERBAL-2-002",
+      "source_id": "HERBAL",
+      "locator": "L368-L370",
+      "pinpoint": "销售年龄告示：处罚",
+      "quote": "From 1 January 2027, retailers who fail to display the required age of sale notice outlined in the sections above may receive:\n\nan FPN of £200 in England, Wales and Scotland, or £100 in Northern Ireland",
+      "statement": "北爱尔兰零售商未按要求展示销售年龄告示，可能收到£100定额罚款通知（FPN）。",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "销售年龄告示",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "零售商",
+      "action": "可能收到£100 FPN",
+      "conditions": "自2027年1月1日起，零售商未展示前文要求的销售年龄告示",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未到该日"
+    },
+    {
+      "fact_id": "HERBAL-2-003",
+      "source_id": "HERBAL",
+      "locator": "L368-L372",
+      "pinpoint": "销售年龄告示：处罚",
+      "quote": "From 1 January 2027, retailers who fail to display the required age of sale notice outlined in the sections above may receive:\n\nan FPN of £200 in England, Wales and Scotland, or £100 in Northern Ireland\n\na larger fine on summary conviction up to level 3 on the standard scale (currently £1,000) in England, Wales, Scotland and Northern Ireland",
+      "statement": "英国四地零售商未按要求展示告示，经简易程序定罪，罚款最高为标准量表第3级（指南列为£1,000）。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "销售年龄告示",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "零售商",
+      "action": "英国四地零售商未按要求展示告示，经简易程序定罪，罚款最高为标准量表第3级（指南列为£1,000）。",
+      "conditions": "自2027年1月1日起，零售商未展示前文要求的销售年龄告示，经简易程序定罪",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未到该日"
+    },
+    {
+      "fact_id": "HERBAL-2-004",
+      "source_id": "HERBAL",
+      "locator": "L378",
+      "pinpoint": "Proxy purchasing",
+      "quote": "From 1 January 2027, it will be an offence for anyone aged 18 or over to buy, or attempt to buy, tobacco products, herbal smoking products or cigarette papers on behalf of someone who was born on or after 1 January 2009. This is known as proxy purchasing.",
+      "statement": "年满18岁者不得为2009年1月1日或以后出生者购买或试图购买所列产品。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "代购",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "年满18岁者",
+      "action": "不得代购或尝试代购",
+      "conditions": "年满18岁，为2009年1月1日或以后出生者购买或试图购买所列产品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未到该日"
+    },
+    {
+      "fact_id": "HERBAL-2-005",
+      "source_id": "HERBAL",
+      "locator": "L378",
+      "pinpoint": "Proxy purchasing",
+      "quote": "From 1 January 2027, it will be an offence for anyone aged 18 or over to buy, or attempt to buy, tobacco products, herbal smoking products or cigarette papers on behalf of someone who was born on or after 1 January 2009. This is known as proxy purchasing.",
+      "statement": "指南将代购罪的起始日列为2027年1月1日：年满18岁者为2009年1月1日或以后出生者购买或试图购买所列产品即构成该罪。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "代购",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2027-01-01",
+      "event_type": "新罪行开始适用",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未到该日"
+    },
+    {
+      "fact_id": "HERBAL-2-006",
+      "source_id": "HERBAL",
+      "locator": "L380",
+      "pinpoint": "Proxy purchasing",
+      "quote": "All retail staff should be alert to prevent proxy purchasing. Staff should be trained to identify situations where a customer may be attempting to buy these products for someone who is underage.",
+      "statement": "指南建议全体零售人员留意并防止代购。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "代购",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售人员",
+      "action": "指南建议全体零售人员留意并防止代购。",
+      "conditions": "零售所列产品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南建议，非本段明示的法定义务"
+    },
+    {
+      "fact_id": "HERBAL-2-007",
+      "source_id": "HERBAL",
+      "locator": "L380",
+      "pinpoint": "Proxy purchasing",
+      "quote": "All retail staff should be alert to prevent proxy purchasing. Staff should be trained to identify situations where a customer may be attempting to buy these products for someone who is underage.",
+      "statement": "指南建议对零售人员进行培训，使其能识别顾客可能为未达销售年龄者代购的情形。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "代购",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售人员",
+      "action": "指南建议对零售人员进行培训，使其能识别顾客可能为未达销售年龄者代购的情形。",
+      "conditions": "零售所列产品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南建议，非本段明示的法定义务"
+    },
+    {
+      "fact_id": "HERBAL-2-008",
+      "source_id": "HERBAL",
+      "locator": "L382",
+      "pinpoint": "Proxy purchasing",
+      "quote": "If staff suspect proxy purchasing, they should refuse the sale.",
+      "statement": "店员怀疑顾客代购时，应拒绝销售。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "代购",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售人员",
+      "action": "店员怀疑顾客代购时，应拒绝销售。",
+      "conditions": "怀疑顾客代购",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南建议，非本段明示的法定义务"
+    },
+    {
+      "fact_id": "HERBAL-2-009",
+      "source_id": "HERBAL",
+      "locator": "L394",
+      "pinpoint": "Enforcement of proxy purchasing",
+      "quote": "A person who commits a proxy purchasing offence may receive an FPN of £200 in England, Wales and Scotland. In Northern Ireland, subject to approval by the Northern Ireland Assembly, a person can receive a £250 FPN for committing this offence.",
+      "statement": "英格兰、威尔士和苏格兰的代购违法者可能收到£200 FPN。",
+      "jurisdiction": "英格兰、威尔士和苏格兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "代购执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "代购违法者",
+      "action": "英格兰、威尔士和苏格兰的代购违法者可能收到£200 FPN。",
+      "conditions": "年满18岁，为2009年1月1日或以后出生者购买或试图购买所列产品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未到该日"
+    },
+    {
+      "fact_id": "HERBAL-2-010",
+      "source_id": "HERBAL",
+      "locator": "L394",
+      "pinpoint": "Enforcement of proxy purchasing",
+      "quote": "A person who commits a proxy purchasing offence may receive an FPN of £200 in England, Wales and Scotland. In Northern Ireland, subject to approval by the Northern Ireland Assembly, a person can receive a £250 FPN for committing this offence.",
+      "statement": "北爱尔兰的代购违法者可能收到£250 FPN。此项须经北爱尔兰议会批准。",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "代购执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "代购违法者",
+      "action": "北爱尔兰的代购违法者可能收到£250 FPN。此项须经北爱尔兰议会批准。",
+      "conditions": "年满18岁，为2009年1月1日或以后出生者购买或试图购买所列产品；须经北爱尔兰议会批准",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南列为有条件措施；北爱尔兰议会是否批准未载"
+    },
+    {
+      "fact_id": "HERBAL-2-011",
+      "source_id": "HERBAL",
+      "locator": "L396",
+      "pinpoint": "Enforcement of proxy purchasing",
+      "quote": "Alternatively, a person may receive a larger fine on summary conviction. This can be up to level 4 on the standard scale (currently £2,500) in England and Wales. In Scotland and Northern Ireland, this can be up to level 5 on the standard scale (currently £5,000).",
+      "statement": "作为FPN以外的处理方式，英格兰和威尔士代购违法者经简易程序定罪，罚款最高为标准量表第4级（指南列为£2,500）。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "代购执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "代购违法者",
+      "action": "作为FPN以外的处理方式，英格兰和威尔士代购违法者经简易程序定罪，罚款最高为标准量表第4级（指南列为£2,500）。",
+      "conditions": "年满18岁，为2009年1月1日或以后出生者购买或试图购买所列产品；简易程序定罪",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未到该日"
+    },
+    {
+      "fact_id": "HERBAL-2-012",
+      "source_id": "HERBAL",
+      "locator": "L396",
+      "pinpoint": "Enforcement of proxy purchasing",
+      "quote": "Alternatively, a person may receive a larger fine on summary conviction. This can be up to level 4 on the standard scale (currently £2,500) in England and Wales. In Scotland and Northern Ireland, this can be up to level 5 on the standard scale (currently £5,000).",
+      "statement": "作为FPN以外的处理方式，苏格兰和北爱尔兰代购违法者经简易程序定罪，罚款最高为标准量表第5级（指南列为£5,000）。",
+      "jurisdiction": "苏格兰和北爱尔兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "代购执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "代购违法者",
+      "action": "作为FPN以外的处理方式，苏格兰和北爱尔兰代购违法者经简易程序定罪，罚款最高为标准量表第5级（指南列为£5,000）。",
+      "conditions": "年满18岁，为2009年1月1日或以后出生者购买或试图购买所列产品；简易程序定罪",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未到该日"
+    },
+    {
+      "fact_id": "HERBAL-2-013",
+      "source_id": "HERBAL",
+      "locator": "L398",
+      "pinpoint": "Enforcement of proxy purchasing",
+      "quote": "For proxy purchases, it is the person who buys (or attempts to buy) the product on behalf of someone under the age of sale that commits the offence.",
+      "statement": "代购罪由代未达销售年龄者购买或试图购买产品的人实施。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "代购执法",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "代购者",
+      "action": "代购罪由代未达销售年龄者购买或试图购买产品的人实施。",
+      "conditions": "年满18岁，为2009年1月1日或以后出生者购买或试图购买所列产品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南列为2027年1月1日起适用；截点尚未到该日"
+    },
+    {
+      "fact_id": "HERBAL-2-014",
+      "source_id": "HERBAL",
+      "locator": "L404",
+      "pinpoint": "Free distribution",
+      "quote": "It is already an offence to give away any tobacco product, or coupon, to a member of the public. This offence applies if the purpose is or effect will be to promote a tobacco product.",
+      "statement": "以推广烟草制品为目的或将产生该效果时，向公众免费赠送烟草制品或兑换券已属违法。",
+      "jurisdiction": "英国",
+      "product": "烟草制品或兑换券",
+      "family": "免费分发",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "赠送者",
+      "action": "以推广烟草制品为目的或将产生该效果时，向公众免费赠送烟草制品或兑换券已属违法。",
+      "conditions": "向公众赠送；目的在于或效果将是推广有关产品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南称已属违法，原始起始日未载"
+    },
+    {
+      "fact_id": "HERBAL-2-015",
+      "source_id": "HERBAL",
+      "locator": "L406",
+      "pinpoint": "Free distribution",
+      "quote": "A coupon is defined as anything that can be redeemed for a product, service, cash or any other benefit. This includes both physical and electronic forms. It can be redeemed either by itself or along with something else, such as an emailed code.",
+      "statement": "此处兑换券（coupon）是可兑换产品、服务、现金或其他利益的任何事物；可为实体或电子形式，也可单独或与其他事物一同兑换。",
+      "jurisdiction": "英国",
+      "product": "兑换券",
+      "family": "免费分发",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "coupon"
+    },
+    {
+      "fact_id": "HERBAL-2-016",
+      "source_id": "HERBAL",
+      "locator": "L408",
+      "pinpoint": "Free distribution",
+      "quote": "From 29 October 2026, the ban on free distribution will also apply to herbal smoking products and cigarette papers. The ban will also cover all smoking-related products in Scotland, which include:",
+      "statement": "指南将免费分发禁令扩及草本吸烟制品及卷烟纸的日期列为2026年10月29日。",
+      "jurisdiction": "英国",
+      "product": "草本吸烟制品、卷烟纸",
+      "family": "免费分发",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "适用范围扩展",
+      "legal_status": "指南所列日期在截点前，未核实后续变动"
+    },
+    {
+      "fact_id": "HERBAL-2-017",
+      "source_id": "HERBAL",
+      "locator": "L408",
+      "pinpoint": "Free distribution",
+      "quote": "From 29 October 2026, the ban on free distribution will also apply to herbal smoking products and cigarette papers. The ban will also cover all smoking-related products in Scotland, which include:",
+      "statement": "草本吸烟制品和卷烟纸亦不得为促销向公众免费分发。",
+      "jurisdiction": "英国",
+      "product": "草本吸烟制品、卷烟纸",
+      "family": "免费分发",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "分发者",
+      "action": "草本吸烟制品和卷烟纸亦不得为促销向公众免费分发。",
+      "conditions": "向公众免费分发；目的在于或效果将是推广有关产品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-018",
+      "source_id": "HERBAL",
+      "locator": "L408-L418",
+      "pinpoint": "Free distribution",
+      "quote": "From 29 October 2026, the ban on free distribution will also apply to herbal smoking products and cigarette papers. The ban will also cover all smoking-related products in Scotland, which include:\n\ncigarette papers and tubes\n\nfilters\n\napparatus for making cigarettes, such as cigarette rolling machines\n\ncigarette holders\n\npipes for smoking tobacco products",
+      "statement": "苏格兰禁令还覆盖所有吸烟相关产品；列举的产品包括卷烟纸和纸管、过滤嘴、制烟器具（如卷烟机）、烟嘴和吸烟草用的烟斗。",
+      "jurisdiction": "苏格兰",
+      "product": "所有吸烟相关产品（smoking-related products）",
+      "family": "免费分发",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "分发者",
+      "action": "苏格兰禁令还覆盖所有吸烟相关产品；列举的产品包括卷烟纸和纸管、过滤嘴、制烟器具（如卷烟机）、烟嘴和吸烟草用的烟斗。",
+      "conditions": "促销性免费分发",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-019",
+      "source_id": "HERBAL",
+      "locator": "L420",
+      "pinpoint": "Free distribution",
+      "quote": "The ban on free distribution also applies to products that have the purpose or effect of promoting a tobacco product, herbal smoking product or cigarette papers, without being one of these products. For example, a lighter with tobacco product branding.",
+      "statement": "即使物品本身不是所列三类产品，其目的或效果是推广其中任一类产品，免费分发也受禁令约束，例如带烟草品牌的打火机。",
+      "jurisdiction": "英国",
+      "product": "具有促销目的或效果的其他产品",
+      "family": "免费分发",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者",
+      "action": "即使物品本身不是所列三类产品，其目的或效果是推广其中任一类产品，免费分发也受禁令约束，例如带烟草品牌的打火机。",
+      "conditions": "目的在于或效果将是推广有关产品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-020",
+      "source_id": "HERBAL",
+      "locator": "L422",
+      "pinpoint": "Free distribution",
+      "quote": "Businesses must not offer free samples or promotional product giveaways to members of the public. This applies whether in-store, online or through third-party promotions.",
+      "statement": "企业不得向公众提供免费样品或促销赠品；店内、网上或通过第三方促销均适用。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "免费分发",
+      "topics": [
+        "advertising",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者",
+      "action": "企业不得向公众提供免费样品或促销赠品；店内、网上或通过第三方促销均适用。",
+      "conditions": "向公众提供样品或开展促销赠送",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-021",
+      "source_id": "HERBAL",
+      "locator": "L424-L426",
+      "pinpoint": "Free distribution",
+      "quote": "Example scenarios that would constitute an offence include:\n\ngiving away cigarette papers as a free gift",
+      "statement": "指南将把卷烟纸作为免费礼品赠送列为免费分发违法示例。",
+      "jurisdiction": "英国",
+      "product": "卷烟纸",
+      "family": "免费分发",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者",
+      "action": "指南将把卷烟纸作为免费礼品赠送列为免费分发违法示例。",
+      "conditions": "向公众促销",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-022",
+      "source_id": "HERBAL",
+      "locator": "L424-L428",
+      "pinpoint": "Free distribution",
+      "quote": "Example scenarios that would constitute an offence include:\n\ngiving away cigarette papers as a free gift\n\ngiving free samples to customers to try",
+      "statement": "指南将向顾客提供免费试用样品列为免费分发违法示例。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "免费分发",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者",
+      "action": "指南将向顾客提供免费试用样品列为免费分发违法示例。",
+      "conditions": "向公众促销",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-023",
+      "source_id": "HERBAL",
+      "locator": "L434",
+      "pinpoint": "Substantial discounts",
+      "quote": "From 29 October 2026, it will be an offence to sell tobacco products, herbal smoking products, cigarette papers or coupons for these products at a substantial discount. This offence applies if the purpose is or effect will be to promote any of these products.",
+      "statement": "以推广有关产品为目的或将产生该效果时，大幅折价出售所列三类产品或其兑换券属违法。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸或这些产品的兑换券",
+      "family": "折价促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "经营者",
+      "action": "以推广有关产品为目的或将产生该效果时，大幅折价出售所列三类产品或其兑换券属违法。",
+      "conditions": "目的在于或效果将是推广有关产品",
+      "exceptions": "正常商业折扣见L440",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-024",
+      "source_id": "HERBAL",
+      "locator": "L436",
+      "pinpoint": "Substantial discounts",
+      "quote": "A substantial discount is a price reduction that significantly lowers the cost of a product compared with its standard selling price. Whether a discount is substantial can vary depending on the product and the type of promotion. Selling products, or coupons, at a substantial discount is being banned to stop businesses trying to find a way round the free distribution offence. Selling tobacco products, herbal smoking products or cigarette papers to customers in-store or through online promotions at a nominal sum, such as 10p, would likely be an offence.",
+      "statement": "大幅折扣（substantial discount）指相对标准售价显著降低产品成本的降价；判断取决于产品及促销类型。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "折价促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "substantial discount"
+    },
+    {
+      "fact_id": "HERBAL-2-025",
+      "source_id": "HERBAL",
+      "locator": "L436",
+      "pinpoint": "Substantial discounts",
+      "quote": "A substantial discount is a price reduction that significantly lowers the cost of a product compared with its standard selling price. Whether a discount is substantial can vary depending on the product and the type of promotion. Selling products, or coupons, at a substantial discount is being banned to stop businesses trying to find a way round the free distribution offence. Selling tobacco products, herbal smoking products or cigarette papers to customers in-store or through online promotions at a nominal sum, such as 10p, would likely be an offence.",
+      "statement": "在店内或通过线上促销以象征性金额（如10便士）销售所列产品，指南认为很可能违法；10便士不是统一门槛。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "折价促销",
+      "topics": [
+        "advertising",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者",
+      "action": "在店内或通过线上促销以象征性金额（如10便士）销售所列产品，指南认为很可能违法；10便士不是统一门槛。",
+      "conditions": "店内销售或网上促销，以象征性价格出售；目的在于或效果将是推广有关产品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-026",
+      "source_id": "HERBAL",
+      "locator": "L438",
+      "pinpoint": "Substantial discounts",
+      "quote": "The substantial discount offence also applies to products that have the purpose or effect of promoting a tobacco product, herbal smoking product or cigarette papers, without being one of these products. For example, a lighter with tobacco product branding.",
+      "statement": "具有推广所列产品之目的或效果的其他物品也适用大幅折价销售罪，例如带烟草品牌的打火机。",
+      "jurisdiction": "英国",
+      "product": "具有相关促销目的或效果的其他产品",
+      "family": "折价促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者",
+      "action": "具有推广所列产品之目的或效果的其他物品也适用大幅折价销售罪，例如带烟草品牌的打火机。",
+      "conditions": "目的在于或效果将是推广有关产品",
+      "exceptions": "正常商业折扣见L440",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-027",
+      "source_id": "HERBAL",
+      "locator": "L440",
+      "pinpoint": "Substantial discounts",
+      "quote": "These restrictions do not affect normal discounting practices. Retailers can continue to sell unsold stock at a reduced price as part of normal business. Bulk and trade discounts may still apply.",
+      "statement": "零售商可在正常经营中降价销售未售出的存货。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "折价促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "零售商可在正常经营中降价销售未售出的存货。",
+      "conditions": "正常经营，处理未售存货",
+      "exceptions": "不构成对促销性大幅折价的普遍豁免",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-028",
+      "source_id": "HERBAL",
+      "locator": "L440",
+      "pinpoint": "Substantial discounts",
+      "quote": "These restrictions do not affect normal discounting practices. Retailers can continue to sell unsold stock at a reduced price as part of normal business. Bulk and trade discounts may still apply.",
+      "statement": "批量折扣和贸易折扣仍可能适用。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "折价促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "批量折扣和贸易折扣仍可能适用。",
+      "conditions": "正常折扣做法",
+      "exceptions": "不构成对促销性大幅折价的普遍豁免",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-029",
+      "source_id": "HERBAL",
+      "locator": "L442",
+      "pinpoint": "Substantial discounts",
+      "quote": "Businesses must follow existing advertising and promotion rules when discounting products. These are outlined in the Tobacco Advertising and Promotion Act 2002 and its subsequent regulations, until these are replaced by the Tobacco and Vapes Act 2026.",
+      "statement": "经营者折价时仍须遵守《Tobacco Advertising and Promotion Act 2002》及后续法规的广告促销规则，直至这些规则被《Tobacco and Vapes Act 2026》取代。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "折价促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者",
+      "action": "经营者折价时仍须遵守《Tobacco Advertising and Promotion Act 2002》及后续法规的广告促销规则，直至这些规则被《Tobacco and Vapes Act 2026》取代。",
+      "conditions": "产品折价；在有关规则被取代前",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-030",
+      "source_id": "HERBAL",
+      "locator": "L456",
+      "pinpoint": "Enforcement of free distribution and substantial discounts",
+      "quote": "A person who commits an offence of freely distributing a product or selling a product at a substantial discount may receive an FPN of £200 in England, Wales and Scotland. In Northern Ireland, subject to approval by the Northern Ireland Assembly, a person can receive a £250 FPN for committing this offence.",
+      "statement": "英格兰、威尔士和苏格兰违法免费分发或违法大幅折价销售者可能收到£200 FPN。",
+      "jurisdiction": "英格兰、威尔士和苏格兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "促销执法",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "违法者",
+      "action": "英格兰、威尔士和苏格兰违法免费分发或违法大幅折价销售者可能收到£200 FPN。",
+      "conditions": "实施违法免费分发或违法大幅折价销售",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-031",
+      "source_id": "HERBAL",
+      "locator": "L456",
+      "pinpoint": "Enforcement of free distribution and substantial discounts",
+      "quote": "A person who commits an offence of freely distributing a product or selling a product at a substantial discount may receive an FPN of £200 in England, Wales and Scotland. In Northern Ireland, subject to approval by the Northern Ireland Assembly, a person can receive a £250 FPN for committing this offence.",
+      "statement": "北爱尔兰违法免费分发或违法大幅折价销售者可能收到£250 FPN。此项须经北爱尔兰议会批准。",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "促销执法",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "违法者",
+      "action": "北爱尔兰违法免费分发或违法大幅折价销售者可能收到£250 FPN。此项须经北爱尔兰议会批准。",
+      "conditions": "实施违法免费分发或违法大幅折价销售；须经北爱尔兰议会批准",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南列为有条件措施；北爱尔兰议会是否批准未载"
+    },
+    {
+      "fact_id": "HERBAL-2-032",
+      "source_id": "HERBAL",
+      "locator": "L460",
+      "pinpoint": "Enforcement of free distribution and substantial discounts",
+      "quote": "Alternatively, a person can receive a summary conviction or conviction on indictment. Conviction on indictment is a finding or plea of guilt in the Crown Court in England, Wales and Northern Ireland or in solemn proceedings before the sheriff court or the High Court in Scotland.",
+      "statement": "除FPN外，免费分发或大幅折价违法者还可能经简易程序或公诉程序定罪。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "促销执法",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "违法者",
+      "action": "除FPN外，免费分发或大幅折价违法者还可能经简易程序或公诉程序定罪。",
+      "conditions": "实施违法免费分发或违法大幅折价销售",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-033",
+      "source_id": "HERBAL",
+      "locator": "L460",
+      "pinpoint": "Enforcement of free distribution and substantial discounts",
+      "quote": "Alternatively, a person can receive a summary conviction or conviction on indictment. Conviction on indictment is a finding or plea of guilt in the Crown Court in England, Wales and Northern Ireland or in solemn proceedings before the sheriff court or the High Court in Scotland.",
+      "statement": "本指南所称公诉定罪，在英格兰、威尔士和北爱尔兰指在 Crown Court 被判有罪或认罪；在苏格兰指在 sheriff court 或 High Court 的 solemn proceedings 中被判有罪或认罪。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "促销执法",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Conviction on indictment"
+    },
+    {
+      "fact_id": "HERBAL-2-034",
+      "source_id": "HERBAL",
+      "locator": "L462",
+      "pinpoint": "Enforcement of free distribution and substantial discounts",
+      "quote": "In England and Wales, on summary conviction, the maximum punishment is 12 months in prison, a fine not exceeding the statutory maximum, or both. On conviction on indictment, a person may receive an unlimited fine, or imprisonment for a term of up to 2 years, or both.",
+      "statement": "英格兰和威尔士违法免费分发或违法大幅折价销售者经简易程序定罪，可处最高12个月监禁、不超过法定最高额的罚款，或两者并处。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "促销执法",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "违法者",
+      "action": "英格兰和威尔士违法免费分发或违法大幅折价销售者经简易程序定罪，可处最高12个月监禁、不超过法定最高额的罚款，或两者并处。",
+      "conditions": "实施违法免费分发或违法大幅折价销售；经简易程序定罪",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-035",
+      "source_id": "HERBAL",
+      "locator": "L462",
+      "pinpoint": "Enforcement of free distribution and substantial discounts",
+      "quote": "In England and Wales, on summary conviction, the maximum punishment is 12 months in prison, a fine not exceeding the statutory maximum, or both. On conviction on indictment, a person may receive an unlimited fine, or imprisonment for a term of up to 2 years, or both.",
+      "statement": "英格兰和威尔士违法免费分发或违法大幅折价销售者经公诉程序定罪，可处最高2年监禁、无上限罚款，或两者并处。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "促销执法",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "违法者",
+      "action": "英格兰和威尔士违法免费分发或违法大幅折价销售者经公诉程序定罪，可处最高2年监禁、无上限罚款，或两者并处。",
+      "conditions": "实施违法免费分发或违法大幅折价销售；经公诉程序定罪",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-036",
+      "source_id": "HERBAL",
+      "locator": "L464",
+      "pinpoint": "Enforcement of free distribution and substantial discounts",
+      "quote": "In Scotland, a person found guilty of an offence on summary conviction may receive a fine of up to £10,000 or imprisonment for a term of up to 12 months, or both. On indictment, they may receive an unlimited fine, or imprisonment for a term of up to 2 years, or both.",
+      "statement": "苏格兰违法免费分发或违法大幅折价销售者经简易程序定罪，可处最高12个月监禁、最高£10,000罚款，或两者并处。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "促销执法",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "违法者",
+      "action": "苏格兰违法免费分发或违法大幅折价销售者经简易程序定罪，可处最高12个月监禁、最高£10,000罚款，或两者并处。",
+      "conditions": "实施违法免费分发或违法大幅折价销售；经简易程序定罪",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-037",
+      "source_id": "HERBAL",
+      "locator": "L464",
+      "pinpoint": "Enforcement of free distribution and substantial discounts",
+      "quote": "In Scotland, a person found guilty of an offence on summary conviction may receive a fine of up to £10,000 or imprisonment for a term of up to 12 months, or both. On indictment, they may receive an unlimited fine, or imprisonment for a term of up to 2 years, or both.",
+      "statement": "苏格兰违法免费分发或违法大幅折价销售者经公诉程序定罪，可处最高2年监禁、无上限罚款，或两者并处。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "促销执法",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "违法者",
+      "action": "苏格兰违法免费分发或违法大幅折价销售者经公诉程序定罪，可处最高2年监禁、无上限罚款，或两者并处。",
+      "conditions": "实施违法免费分发或违法大幅折价销售；经公诉程序定罪",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-038",
+      "source_id": "HERBAL",
+      "locator": "L466",
+      "pinpoint": "Enforcement of free distribution and substantial discounts",
+      "quote": "In Northern Ireland, on summary conviction, the maximum punishment is 6 months in prison, a fine not exceeding the statutory limit, or both. A person found guilty on conviction on indictment can be sentenced to imprisonment for up to 2 years and they may also receive an unlimited fine or face both penalties.",
+      "statement": "北爱尔兰违法免费分发或违法大幅折价销售者经简易程序定罪，可处最高6个月监禁、不超过法定限额的罚款，或两者并处。",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "促销执法",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "违法者",
+      "action": "北爱尔兰违法免费分发或违法大幅折价销售者经简易程序定罪，可处最高6个月监禁、不超过法定限额的罚款，或两者并处。",
+      "conditions": "实施违法免费分发或违法大幅折价销售；经简易程序定罪",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-039",
+      "source_id": "HERBAL",
+      "locator": "L466",
+      "pinpoint": "Enforcement of free distribution and substantial discounts",
+      "quote": "In Northern Ireland, on summary conviction, the maximum punishment is 6 months in prison, a fine not exceeding the statutory limit, or both. A person found guilty on conviction on indictment can be sentenced to imprisonment for up to 2 years and they may also receive an unlimited fine or face both penalties.",
+      "statement": "北爱尔兰违法免费分发或违法大幅折价销售者经公诉程序定罪，可处最高2年监禁、无上限罚款，或两者并处。",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、相应兑换券及具有相关促销目的或效果的其他产品",
+      "family": "促销执法",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "违法者",
+      "action": "北爱尔兰违法免费分发或违法大幅折价销售者经公诉程序定罪，可处最高2年监禁、无上限罚款，或两者并处。",
+      "conditions": "实施违法免费分发或违法大幅折价销售；经公诉程序定罪",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-040",
+      "source_id": "HERBAL",
+      "locator": "L470",
+      "pinpoint": "Who can sell tobacco products, herbal smoking products and cigarette papers",
+      "quote": "In England, Wales and Northern Ireland, there are no additional restrictions on the age a person must be to sell tobacco products, herbal smoking products or cigarette papers beyond the restrictions for child employment generally. For more information, see Child employment: minimum ages children can work .",
+      "statement": "在英格兰、威尔士和北爱尔兰，除一般童工雇用规则外，出售所列产品的人员没有额外年龄限制。",
+      "jurisdiction": "英格兰、威尔士和北爱尔兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "销售人员资格",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售人员",
+      "action": "在英格兰、威尔士和北爱尔兰，除一般童工雇用规则外，出售所列产品的人员没有额外年龄限制。",
+      "conditions": "作为销售方出售所列产品",
+      "exceptions": "仍受一般童工雇用规则约束",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-041",
+      "source_id": "HERBAL",
+      "locator": "L472",
+      "pinpoint": "Who can sell tobacco products, herbal smoking products and cigarette papers",
+      "quote": "In Scotland, anyone under the age of 18 must have written authorisation from the registered person for the premises to sell tobacco products and cigarette papers. From 29 October 2026, this will include herbal smoking products. The authorisation must be recorded and kept at the premises where sales are made. A responsible person who breaches these requirements commits an offence. The responsible person is defined in section 4C(2) of the Tobacco and Primary Medical Services (Scotland) Act 2010 .",
+      "statement": "在苏格兰，未满18岁者出售烟草制品和卷烟纸须取得该场所登记人的书面授权。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品、卷烟纸",
+      "family": "销售人员资格",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "未满18岁销售人员",
+      "action": "在苏格兰，未满18岁者出售烟草制品和卷烟纸须取得该场所登记人的书面授权。",
+      "conditions": "在该场所销售",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-042",
+      "source_id": "HERBAL",
+      "locator": "L472",
+      "pinpoint": "Who can sell tobacco products, herbal smoking products and cigarette papers",
+      "quote": "In Scotland, anyone under the age of 18 must have written authorisation from the registered person for the premises to sell tobacco products and cigarette papers. From 29 October 2026, this will include herbal smoking products. The authorisation must be recorded and kept at the premises where sales are made. A responsible person who breaches these requirements commits an offence. The responsible person is defined in section 4C(2) of the Tobacco and Primary Medical Services (Scotland) Act 2010 .",
+      "statement": "苏格兰未满18岁销售人员的书面授权要求自2026年10月29日起扩及草本吸烟制品。",
+      "jurisdiction": "苏格兰",
+      "product": "草本吸烟制品",
+      "family": "销售人员资格",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "适用范围扩展",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-043",
+      "source_id": "HERBAL",
+      "locator": "L472",
+      "pinpoint": "Who can sell tobacco products, herbal smoking products and cigarette papers",
+      "quote": "In Scotland, anyone under the age of 18 must have written authorisation from the registered person for the premises to sell tobacco products and cigarette papers. From 29 October 2026, this will include herbal smoking products. The authorisation must be recorded and kept at the premises where sales are made. A responsible person who breaches these requirements commits an offence. The responsible person is defined in section 4C(2) of the Tobacco and Primary Medical Services (Scotland) Act 2010 .",
+      "statement": "在苏格兰，未满18岁者出售草本吸烟制品须取得该场所登记人的书面授权。",
+      "jurisdiction": "苏格兰",
+      "product": "草本吸烟制品",
+      "family": "销售人员资格",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "未满18岁销售人员",
+      "action": "在苏格兰，未满18岁者出售草本吸烟制品须取得该场所登记人的书面授权。",
+      "conditions": "在该场所销售",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-044",
+      "source_id": "HERBAL",
+      "locator": "L472",
+      "pinpoint": "Who can sell tobacco products, herbal smoking products and cigarette papers",
+      "quote": "In Scotland, anyone under the age of 18 must have written authorisation from the registered person for the premises to sell tobacco products and cigarette papers. From 29 October 2026, this will include herbal smoking products. The authorisation must be recorded and kept at the premises where sales are made. A responsible person who breaches these requirements commits an offence. The responsible person is defined in section 4C(2) of the Tobacco and Primary Medical Services (Scotland) Act 2010 .",
+      "statement": "苏格兰责任人须记录授权。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "销售人员资格",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "责任人（responsible person）；定义见指南所引section 4C(2)",
+      "action": "苏格兰责任人须记录授权。",
+      "conditions": "未满18岁者销售烟草制品或卷烟纸；自2026年10月29日起亦含草本吸烟制品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-045",
+      "source_id": "HERBAL",
+      "locator": "L472",
+      "pinpoint": "Who can sell tobacco products, herbal smoking products and cigarette papers",
+      "quote": "In Scotland, anyone under the age of 18 must have written authorisation from the registered person for the premises to sell tobacco products and cigarette papers. From 29 October 2026, this will include herbal smoking products. The authorisation must be recorded and kept at the premises where sales are made. A responsible person who breaches these requirements commits an offence. The responsible person is defined in section 4C(2) of the Tobacco and Primary Medical Services (Scotland) Act 2010 .",
+      "statement": "苏格兰责任人须在发生销售的场所保存授权。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "销售人员资格",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "责任人（responsible person）；定义见指南所引section 4C(2)",
+      "action": "苏格兰责任人须在发生销售的场所保存授权。",
+      "conditions": "未满18岁者销售烟草制品或卷烟纸；自2026年10月29日起亦含草本吸烟制品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-046",
+      "source_id": "HERBAL",
+      "locator": "L472",
+      "pinpoint": "Who can sell tobacco products, herbal smoking products and cigarette papers",
+      "quote": "In Scotland, anyone under the age of 18 must have written authorisation from the registered person for the premises to sell tobacco products and cigarette papers. From 29 October 2026, this will include herbal smoking products. The authorisation must be recorded and kept at the premises where sales are made. A responsible person who breaches these requirements commits an offence. The responsible person is defined in section 4C(2) of the Tobacco and Primary Medical Services (Scotland) Act 2010 .",
+      "statement": "苏格兰责任人违反上述授权要求即构成犯罪。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "销售人员资格",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "责任人（responsible person）；定义见指南所引section 4C(2)",
+      "action": "苏格兰责任人违反上述授权要求即构成犯罪。",
+      "conditions": "未满18岁者销售烟草制品或卷烟纸；自2026年10月29日起亦含草本吸烟制品",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-047",
+      "source_id": "HERBAL",
+      "locator": "L480",
+      "pinpoint": "Non-retail sales",
+      "quote": "The new age of sale restriction applies to retail sales only. It does not apply to business-to-business sales (wholesale) or sales to an organisation.",
+      "statement": "新的销售年龄限制仅适用于零售，不适用于企业间批发或向组织销售。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "年龄限制适用范围",
+      "topics": [
+        "age",
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售方",
+      "action": "新的销售年龄限制仅适用于零售，不适用于企业间批发或向组织销售。",
+      "conditions": "适用新销售年龄限制时",
+      "exceptions": "企业间批发或向组织销售",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-048",
+      "source_id": "HERBAL",
+      "locator": "L482-L484",
+      "pinpoint": "Non-retail sales",
+      "quote": "For example, someone born on or after 1 January 2009 can:\n\nwork in a retail business and buy tobacco products, herbal smoking products and cigarette paper stock from a wholesaler",
+      "statement": "指南举例：2009年1月1日或以后出生者可以为零售企业工作并向批发商采购库存。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "年龄限制适用范围",
+      "topics": [
+        "age",
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "2009年1月1日或以后出生者",
+      "action": "指南举例：2009年1月1日或以后出生者可以为零售企业工作并向批发商采购库存。",
+      "conditions": "为零售企业购入库存",
+      "exceptions": "不包括零售给未达销售年龄者自用（L488）",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-049",
+      "source_id": "HERBAL",
+      "locator": "L482-L486",
+      "pinpoint": "Non-retail sales",
+      "quote": "For example, someone born on or after 1 January 2009 can:\n\nwork in a retail business and buy tobacco products, herbal smoking products and cigarette paper stock from a wholesaler\n\nwork for a research organisation and buy tobacco products, herbal smoking products and cigarette papers for scientific purposes",
+      "statement": "指南举例：2009年1月1日或以后出生者可以为研究机构工作并为科学目的采购所列产品。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "年龄限制适用范围",
+      "topics": [
+        "age",
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "2009年1月1日或以后出生者",
+      "action": "指南举例：2009年1月1日或以后出生者可以为研究机构工作并为科学目的采购所列产品。",
+      "conditions": "为研究机构的科学目的采购",
+      "exceptions": "不包括零售给未达销售年龄者自用（L488）",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-050",
+      "source_id": "HERBAL",
+      "locator": "L488",
+      "pinpoint": "Non-retail sales",
+      "quote": "However, a retailer cannot sell to someone underage for their personal use.",
+      "statement": "零售商不得向未达销售年龄者出售供其自用的产品。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "年龄限制适用范围",
+      "topics": [
+        "age",
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "零售商不得向未达销售年龄者出售供其自用的产品。",
+      "conditions": "购买者未达适用销售年龄且为自用",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-051",
+      "source_id": "HERBAL",
+      "locator": "L492",
+      "pinpoint": "Duty free",
+      "quote": "Duty free sales in the UK are subject to UK age of sale restrictions.",
+      "statement": "英国境内免税销售仍适用英国销售年龄限制。",
+      "jurisdiction": "英国",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "免税销售",
+      "topics": [
+        "age",
+        "customs",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "免税销售方",
+      "action": "英国境内免税销售仍适用英国销售年龄限制。",
+      "conditions": "在英国境内免税销售",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-052",
+      "source_id": "HERBAL",
+      "locator": "L494",
+      "pinpoint": "Duty free",
+      "quote": "If tobacco products, herbal smoking products or cigarette papers are bought outside the UK, the local age of sale applies.",
+      "statement": "在英国境外购买所列产品时适用购买地的销售年龄。",
+      "jurisdiction": "英国境外购买地",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "免税销售",
+      "topics": [
+        "age",
+        "customs",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "当地销售方",
+      "action": "在英国境外购买所列产品时适用购买地的销售年龄。",
+      "conditions": "购买行为发生在英国境外",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-053",
+      "source_id": "HERBAL",
+      "locator": "L506",
+      "pinpoint": "Enforcement for persistent offenders",
+      "quote": "In England and Wales, retailers who commit relevant offences on at least 3 occasions within 2 years can receive a restricted sale order or a restricted premises order. These orders ban a person or a premises from selling certain products for up to 12 months.",
+      "statement": "英格兰和威尔士零售商若两年内至少三次实施相关违法行为，可能受到限制销售令（restricted sale order）或限制场所令（restricted premises order）。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "有关命令涵盖的产品（具体清单本段未载）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "英格兰和威尔士零售商若两年内至少三次实施相关违法行为，可能受到限制销售令（restricted sale order）或限制场所令（restricted premises order）。",
+      "conditions": "两年内至少三次实施相关违法行为",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-054",
+      "source_id": "HERBAL",
+      "locator": "L506",
+      "pinpoint": "Enforcement for persistent offenders",
+      "quote": "In England and Wales, retailers who commit relevant offences on at least 3 occasions within 2 years can receive a restricted sale order or a restricted premises order. These orders ban a person or a premises from selling certain products for up to 12 months.",
+      "statement": "英格兰和威尔士的限制销售令（restricted sale order）或限制场所令（restricted premises order）可禁止特定个人或场所销售某些产品，最长12个月。",
+      "jurisdiction": "英格兰和威尔士",
+      "product": "有关命令涵盖的产品（具体清单本段未载）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "受到命令的零售商或场所",
+      "action": "英格兰和威尔士的限制销售令（restricted sale order）或限制场所令（restricted premises order）可禁止特定个人或场所销售某些产品，最长12个月。",
+      "conditions": "两年内至少三次实施相关违法行为且已作出相应命令",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-055",
+      "source_id": "HERBAL",
+      "locator": "L508",
+      "pinpoint": "Enforcement for persistent offenders",
+      "quote": "In Northern Ireland, retailers may be subject to a restricted premises order or restricted sales order if they commit 3 relevant offences within a 5-year period. These orders last for a period specified in the order, which must not be less than 28 days or more than 3 years.",
+      "statement": "北爱尔兰零售商若五年内实施三次相关违法行为，可能受到限制场所令（restricted premises order）或限制销售令（restricted sales order）。",
+      "jurisdiction": "北爱尔兰",
+      "product": "有关命令涵盖的产品（具体清单本段未载）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "北爱尔兰零售商若五年内实施三次相关违法行为，可能受到限制场所令（restricted premises order）或限制销售令（restricted sales order）。",
+      "conditions": "五年内实施三次相关违法行为",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-056",
+      "source_id": "HERBAL",
+      "locator": "L508",
+      "pinpoint": "Enforcement for persistent offenders",
+      "quote": "In Northern Ireland, retailers may be subject to a restricted premises order or restricted sales order if they commit 3 relevant offences within a 5-year period. These orders last for a period specified in the order, which must not be less than 28 days or more than 3 years.",
+      "statement": "北爱尔兰的限制场所令（restricted premises order）或限制销售令（restricted sales order）期限由命令指定，不得短于28天或长于3年。",
+      "jurisdiction": "北爱尔兰",
+      "product": "有关命令涵盖的产品（具体清单本段未载）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "受到命令的零售商或场所",
+      "action": "北爱尔兰的限制场所令（restricted premises order）或限制销售令（restricted sales order）期限由命令指定，不得短于28天或长于3年。",
+      "conditions": "五年内实施三次相关违法行为且已作出相应命令",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-057",
+      "source_id": "HERBAL",
+      "locator": "L510",
+      "pinpoint": "Enforcement for persistent offenders",
+      "quote": "In Scotland, retailers who commit relevant offences on at least 3 occasions within 2 years from specified premises may be made subject to a banning order. This bans them from selling relevant products from the specified premises for up to 2 years.",
+      "statement": "苏格兰零售商若两年内至少三次在指定场所实施相关违法行为，可能受到禁售令（banning order）。",
+      "jurisdiction": "苏格兰",
+      "product": "有关命令涵盖的产品（具体清单本段未载）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "苏格兰零售商若两年内至少三次在指定场所实施相关违法行为，可能受到禁售令（banning order）。",
+      "conditions": "两年内至少三次在指定场所实施相关违法行为",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    },
+    {
+      "fact_id": "HERBAL-2-058",
+      "source_id": "HERBAL",
+      "locator": "L510",
+      "pinpoint": "Enforcement for persistent offenders",
+      "quote": "In Scotland, retailers who commit relevant offences on at least 3 occasions within 2 years from specified premises may be made subject to a banning order. This bans them from selling relevant products from the specified premises for up to 2 years.",
+      "statement": "苏格兰的禁售令（banning order）可禁止该零售商在指定场所销售相关产品，最长2年。",
+      "jurisdiction": "苏格兰",
+      "product": "有关命令涵盖的产品（具体清单本段未载）",
+      "family": "重复违法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "受到命令的零售商",
+      "action": "苏格兰的禁售令（banning order）可禁止该零售商在指定场所销售相关产品，最长2年。",
+      "conditions": "两年内至少三次在指定场所实施相关违法行为且已作出相应命令",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "指南所述规则；未独立核实截点法源版本"
+    }
+  ],
+  "origin_id": "GOV.UK/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+  "version_status": "uncertain",
+  "version_basis": "输入为GOV.UK指南的编号摘录，快照哈希为b720585434c6273c0222922dc5a5312c644dbb18d53f7962adbc03594dd3979c。L378、L408、L434等给出措施日期而非页面版本日期。材料未载发布日期、修订日期或截至2026-12-22的版本沿革；北爱尔兰部分FPN明确以议会批准为条件。不能据此确认截点的法定版本或批准结果。",
+  "dataset_id": null,
+  "gap": "已核读L368–L637，抽取政策正文至L510；L512起为网页界面、导航和版权，不作为政策事实。前文未提供，告示的内容、展示规格和例外等无法核定。L386–390、L448–452、L472–474给出分法域条款及授权记录规定的追索线索，未取得所引法令正文、修订及启动文书。另须核定北爱尔兰议会批准状态、FPN程序和重复违法所含罪名。L430、L444、L476将雾化和尼古丁产品转至另篇指南，不能直接套用本篇规则；L496–502仅列个人携入指南，未证明通关数量或税率。无实际处罚统计。"
+}

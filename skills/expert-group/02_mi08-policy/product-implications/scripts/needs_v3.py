@@ -12,7 +12,12 @@ def validate_v3(d, cons):
     covered = {cid_fam[c] for c in swept if c in cid_fam}
     for f in sorted(set(cid_fam.values()) - covered):
         e.append(f'trigger sweep missing family {f}')
-    nids = {n['id'] for n in d['needs']} | {h['id'] for h in d['held_signals']}
+    if 'held_signals' not in d:
+        e.append('missing held_signals')
+        held = []
+    else:
+        held = d.get('held_signals') or []
+    nids = {n['id'] for n in d['needs']} | {h['id'] for h in held}
     for x in v3.get('trigger_sweep', []):
         if not x.get('result'): e.append(f'sweep {x.get("family")} has no disposition')
         for c in x.get('constraints', []):

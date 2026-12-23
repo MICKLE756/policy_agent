@@ -32,11 +32,11 @@
     "SX"
   ],
   "inactive_experts": {
-    "note": "2026-12-15 摘键：技能包实体在 policyAgent 与 policyAgent_old 均不存在，无从迁移；补回实体时按 method.md 第 8 节重新登记。state_paths/context_documents/dependencies 中的同名条目保留为历史上下文。",
-    "MI05": "14_MI05_竞争者战略与能力/1_Skill/mi05-expert/skills/mi05-competitor-strategy/SKILL.md",
-    "MI07": "16_MI07_渠道与商业生态/1_Skill/mi07-expert/skills/mi07-channel-ecosystem/SKILL.md",
-    "MI09": "18_MI09_宏观趋势/1_Skill/mi09-expert/skills/mi09-trend-expert/SKILL.md",
-    "MV": "22_MV_监控与验证中枢/1_Skill/monitor-and-validate/skills/monitor-and-validate/SKILL.md"
+    "note": "2026-12-15 摘键：技能包实体在 policyAgent 与 policyAgent_old 均不存在，无从迁移；补回实体时改本文件 active_order 与 primary_skills。method.md 没有登记章节。state_paths/context_documents/dependencies 中的同名条目保留为历史上下文。",
+    "MI05": "未安装：本仓库没有该技能包",
+    "MI07": "未安装：本仓库没有该技能包",
+    "MI09": "未安装：本仓库没有该技能包",
+    "MV": "未安装：本仓库没有该技能包"
   },
   "primary_skills": {
     "MI01": "skills/expert-group/methods/analyze-people-contexts-product-choice/SKILL.md",
@@ -52,9 +52,22 @@
   },
   "skill_package_status": {
     "note": "2026-12-15：标注包完整度。method_only 只有 SKILL.md 纲，无 references/scripts，主持 AI 按纲执行并注明无程序校验；archived_legacy 路径存在但包内仍指向旧 core/shared 等旧仓库，封存不执行，回归验收后才可迁入 expert-group/；executable 为 references/scripts 齐全的现役包。",
-    "method_only": ["MI01", "MI03", "MI10", "MI11"],
-    "archived_legacy": ["MI02", "MI04", "MI06", "LN"],
-    "executable": ["A1", "MI08"]
+    "method_only": [
+      "MI01",
+      "MI03",
+      "MI10",
+      "MI11"
+    ],
+    "archived_legacy": [
+      "MI02",
+      "MI04",
+      "MI06",
+      "LN"
+    ],
+    "executable": [
+      "A1",
+      "MI08"
+    ]
   },
   "SX": {
     "entry": "skills/expert-group/00_k0-industry-core/references/SX_综合认知更新协议.md",
@@ -69,17 +82,7 @@
   },
   "legacy_dependencies": "expert-group/shared/tools/dependencies.yaml",
   "state_paths": {
-    "MI02": "10_DN_需求发现/1_Skill/discover-needs/skills/discover-needs/discovery_v35/run/need_state_v35.json",
-    "MI03": "12_MI03_价值权衡与选择/4_跨对话发布/价值权衡_R2/MI03_价值权衡_20261204/final/value_state.json",
-    "MI05": "14_MI05_竞争者战略与能力/3_报告与证据包/运行文件/competitor_state.json",
-    "MI06": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v27/run/market_state_v27.json",
-    "MI07": "16_MI07_渠道与商业生态/4_本轮研究/channel_state.json",
-    "MI10": "19_MI10_品牌认知与信息传播/4_跨对话发布/品牌认知_R2/mi10_work/release/brand_state.json",
-    "MI11": "20_MI11_细分市场与定位机会/4_跨对话发布/全维图解_R2/mi11_v19/output/segment_state.json",
-    "MI04": "13_MI04_产品服务与供给演进/1_Skill/run_v34/mi04_state.json",
-    "A1": "skills/expert-group/01_a1-product-structure/references/market-bridge/统一产品平台合约_v1.0_跨品类审阅版.json",
-    "MI01": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/behavior_v22/run/mi01_state_v22.json",
-    "MI08": "17_MI08_法规政策/4_本轮研究/policy_state.json"
+    "A1": "skills/expert-group/01_a1-product-structure/references/market-bridge/统一产品平台合约_v1.0_跨品类审阅版.json"
   },
   "additional_inputs": {
     "A1": [],
@@ -213,49 +216,49 @@
         "industry-base": {
           "owner": "K0",
           "label": "行业基础情况",
-          "path": "01_行业基线与综合报告/美国电子烟行业基础情况.html",
+          "path": "",
           "as_of": "2026-11-21",
           "role": "行业起点"
         },
         "industry-report": {
           "owner": "K0",
           "label": "行业综合报告",
-          "path": "01_行业基线与综合报告/美国电子烟行业综合报告.html",
+          "path": "",
           "as_of": "2026-11-21",
           "role": "跨专家判断"
         },
         "supply-claims": {
           "owner": "MI04",
           "label": "供给当前研究主张",
-          "path": "13_MI04_产品服务与供给演进/1_Skill/run_v38/claims.json",
+          "path": "",
           "as_of": "2026-12-03",
           "role": "与既有结构状态配合使用"
         },
         "market-latest": {
           "owner": "MI06",
           "label": "12 月 3 日市场重跑主张",
-          "path": "15_MI06_市场规模结构与演变/3_报告与证据包/2026-12-03重跑/audit/claims.json",
+          "path": "",
           "as_of": "2026-12-03",
           "role": "最新重跑；另保留原市场状态"
         },
         "policy-report": {
           "owner": "MI08",
           "label": "法规地图与逐法卡草稿",
-          "path": "17_MI08_法规政策/3_报告与证据包/MI08_US_政策与产品含义报告_20261121（v17 草稿：法规地图＋法规卡）.html",
+          "path": "",
           "as_of": "2026-11-21",
           "role": "仅政策背景；与独立结构化状态分开"
         },
         "MI04-handoff-20261204": {
           "owner": "MI04",
           "label": "供给双路审阅台账",
-          "path": "13_MI04_产品服务与供给演进/4_跨对话发布/双路全维与深度/MI04_双路研究与审阅台账.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI06-handoff-20261204": {
           "owner": "MI06",
           "label": "市场双路主张",
-          "path": "15_MI06_市场规模结构与演变/4_跨对话发布/市场双路_v2.8/reports/claims_v28.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         }
@@ -270,35 +273,35 @@
         "MI01-handoff-20261204": {
           "owner": "MI01",
           "label": "逐图研究证据",
-          "path": "11_MI01_人群场景与产品选择/4_跨对话发布/人群与品牌_行业洞察/MI01_行业洞察_证据与逐图审核.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI03-handoff-20261204": {
           "owner": "MI03",
           "label": "价值权衡共享状态",
-          "path": "12_MI03_价值权衡与选择/4_跨对话发布/价值权衡_R2/MI03_价值权衡_20261204/final/value_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI04-handoff-20261204": {
           "owner": "MI04",
           "label": "供给双路审阅台账",
-          "path": "13_MI04_产品服务与供给演进/4_跨对话发布/双路全维与深度/MI04_双路研究与审阅台账.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI06-handoff-20261204": {
           "owner": "MI06",
           "label": "市场双路主张",
-          "path": "15_MI06_市场规模结构与演变/4_跨对话发布/市场双路_v2.8/reports/claims_v28.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "LN-handoff-20261204": {
           "owner": "LN",
           "label": "逐卡联合需求账本",
-          "path": "10_DN_需求发现/4_跨对话发布/MI02与LN联合研究/联合报告与账本/LN_潜在需求联合账本.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         }
@@ -313,28 +316,28 @@
         "MI01-handoff-20261204": {
           "owner": "MI01",
           "label": "逐图研究证据",
-          "path": "11_MI01_人群场景与产品选择/4_跨对话发布/人群与品牌_行业洞察/MI01_行业洞察_证据与逐图审核.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI04-handoff-20261204": {
           "owner": "MI04",
           "label": "供给双路审阅台账",
-          "path": "13_MI04_产品服务与供给演进/4_跨对话发布/双路全维与深度/MI04_双路研究与审阅台账.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI06-handoff-20261204": {
           "owner": "MI06",
           "label": "市场双路主张",
-          "path": "15_MI06_市场规模结构与演变/4_跨对话发布/市场双路_v2.8/reports/claims_v28.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI11-handoff-20261204": {
           "owner": "MI11",
           "label": "细分市场状态",
-          "path": "20_MI11_细分市场与定位机会/4_跨对话发布/全维图解_R2/mi11_v19/output/segment_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         }
@@ -349,21 +352,21 @@
         "MI01-handoff-20261204": {
           "owner": "MI01",
           "label": "逐图研究证据",
-          "path": "11_MI01_人群场景与产品选择/4_跨对话发布/人群与品牌_行业洞察/MI01_行业洞察_证据与逐图审核.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI06-handoff-20261204": {
           "owner": "MI06",
           "label": "市场双路主张",
-          "path": "15_MI06_市场规模结构与演变/4_跨对话发布/市场双路_v2.8/reports/claims_v28.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI10-handoff-20261204": {
           "owner": "MI10",
           "label": "品牌认知状态",
-          "path": "19_MI10_品牌认知与信息传播/4_跨对话发布/品牌认知_R2/mi10_work/release/brand_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         }
@@ -378,14 +381,14 @@
         "MI01-handoff-20261204": {
           "owner": "MI01",
           "label": "逐图研究证据",
-          "path": "11_MI01_人群场景与产品选择/4_跨对话发布/人群与品牌_行业洞察/MI01_行业洞察_证据与逐图审核.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI04-handoff-20261204": {
           "owner": "MI04",
           "label": "供给双路审阅台账",
-          "path": "13_MI04_产品服务与供给演进/4_跨对话发布/双路全维与深度/MI04_双路研究与审阅台账.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         }
@@ -400,35 +403,35 @@
         "MI01-handoff-20261204": {
           "owner": "MI01",
           "label": "逐图研究证据",
-          "path": "11_MI01_人群场景与产品选择/4_跨对话发布/人群与品牌_行业洞察/MI01_行业洞察_证据与逐图审核.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI03-handoff-20261204": {
           "owner": "MI03",
           "label": "价值权衡共享状态",
-          "path": "12_MI03_价值权衡与选择/4_跨对话发布/价值权衡_R2/MI03_价值权衡_20261204/final/value_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI04-handoff-20261204": {
           "owner": "MI04",
           "label": "供给双路审阅台账",
-          "path": "13_MI04_产品服务与供给演进/4_跨对话发布/双路全维与深度/MI04_双路研究与审阅台账.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI06-handoff-20261204": {
           "owner": "MI06",
           "label": "市场双路主张",
-          "path": "15_MI06_市场规模结构与演变/4_跨对话发布/市场双路_v2.8/reports/claims_v28.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI02-handoff-20261204": {
           "owner": "MI02",
           "label": "需求研究交接",
-          "path": "10_DN_需求发现/4_跨对话发布/量化恢复_v3.8/MI02_研究交接包.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         }
@@ -443,49 +446,49 @@
         "MI01-handoff-20261204": {
           "owner": "MI01",
           "label": "逐图研究证据",
-          "path": "11_MI01_人群场景与产品选择/4_跨对话发布/人群与品牌_行业洞察/MI01_行业洞察_证据与逐图审核.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI02-handoff-20261204": {
           "owner": "MI02",
           "label": "需求研究交接",
-          "path": "10_DN_需求发现/4_跨对话发布/量化恢复_v3.8/MI02_研究交接包.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI03-handoff-20261204": {
           "owner": "MI03",
           "label": "价值权衡共享状态",
-          "path": "12_MI03_价值权衡与选择/4_跨对话发布/价值权衡_R2/MI03_价值权衡_20261204/final/value_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI04-handoff-20261204": {
           "owner": "MI04",
           "label": "供给双路审阅台账",
-          "path": "13_MI04_产品服务与供给演进/4_跨对话发布/双路全维与深度/MI04_双路研究与审阅台账.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI06-handoff-20261204": {
           "owner": "MI06",
           "label": "市场双路主张",
-          "path": "15_MI06_市场规模结构与演变/4_跨对话发布/市场双路_v2.8/reports/claims_v28.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI11-handoff-20261204": {
           "owner": "MI11",
           "label": "细分市场状态",
-          "path": "20_MI11_细分市场与定位机会/4_跨对话发布/全维图解_R2/mi11_v19/output/segment_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "LN-handoff-20261204": {
           "owner": "LN",
           "label": "逐卡联合需求账本",
-          "path": "10_DN_需求发现/4_跨对话发布/MI02与LN联合研究/联合报告与账本/LN_潜在需求联合账本.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         }
@@ -500,21 +503,21 @@
         "MI01-handoff-20261204": {
           "owner": "MI01",
           "label": "逐图研究证据",
-          "path": "11_MI01_人群场景与产品选择/4_跨对话发布/人群与品牌_行业洞察/MI01_行业洞察_证据与逐图审核.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI02-handoff-20261204": {
           "owner": "MI02",
           "label": "需求研究交接",
-          "path": "10_DN_需求发现/4_跨对话发布/量化恢复_v3.8/MI02_研究交接包.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI03-handoff-20261204": {
           "owner": "MI03",
           "label": "价值权衡共享状态",
-          "path": "12_MI03_价值权衡与选择/4_跨对话发布/价值权衡_R2/MI03_价值权衡_20261204/final/value_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         }
@@ -529,56 +532,56 @@
         "MI01-handoff-20261204": {
           "owner": "MI01",
           "label": "逐图研究证据",
-          "path": "11_MI01_人群场景与产品选择/4_跨对话发布/人群与品牌_行业洞察/MI01_行业洞察_证据与逐图审核.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI02-handoff-20261204": {
           "owner": "MI02",
           "label": "需求研究交接",
-          "path": "10_DN_需求发现/4_跨对话发布/量化恢复_v3.8/MI02_研究交接包.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI03-handoff-20261204": {
           "owner": "MI03",
           "label": "价值权衡共享状态",
-          "path": "12_MI03_价值权衡与选择/4_跨对话发布/价值权衡_R2/MI03_价值权衡_20261204/final/value_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI04-handoff-20261204": {
           "owner": "MI04",
           "label": "供给双路审阅台账",
-          "path": "13_MI04_产品服务与供给演进/4_跨对话发布/双路全维与深度/MI04_双路研究与审阅台账.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI06-handoff-20261204": {
           "owner": "MI06",
           "label": "市场双路主张",
-          "path": "15_MI06_市场规模结构与演变/4_跨对话发布/市场双路_v2.8/reports/claims_v28.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI10-handoff-20261204": {
           "owner": "MI10",
           "label": "品牌认知状态",
-          "path": "19_MI10_品牌认知与信息传播/4_跨对话发布/品牌认知_R2/mi10_work/release/brand_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "MI11-handoff-20261204": {
           "owner": "MI11",
           "label": "细分市场状态",
-          "path": "20_MI11_细分市场与定位机会/4_跨对话发布/全维图解_R2/mi11_v19/output/segment_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         },
         "LN-handoff-20261204": {
           "owner": "LN",
           "label": "逐卡联合需求账本",
-          "path": "10_DN_需求发现/4_跨对话发布/MI02与LN联合研究/联合报告与账本/LN_潜在需求联合账本.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "已随包提供。实际研究消费以各轮回执为准。"
         }
@@ -600,70 +603,70 @@
         "MI01-MI07-source": {
           "owner": "MI01",
           "label": "人群与购买任务",
-          "path": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/behavior_v22/run/mi01_state_v22.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "接入参考；逐条消费见研究底稿"
         },
         "MI03-MI07-source": {
           "owner": "MI03",
           "label": "价值选择与真实替代",
-          "path": "12_MI03_价值权衡与选择/4_跨对话发布/价值权衡_R2/MI03_价值权衡_20261204/final/value_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "接入参考；逐条消费见研究底稿"
         },
         "MI04-MI07-source": {
           "owner": "MI04",
           "label": "平台与型号",
-          "path": "13_MI04_产品服务与供给演进/1_Skill/run_v34/mi04_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "接入参考；逐条消费见研究底稿"
         },
         "MI05-MI07-source": {
           "owner": "MI05",
           "label": "企业与伙伴关系",
-          "path": "14_MI05_竞争者战略与能力/3_报告与证据包/运行文件/competitor_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "接入参考；逐条消费见研究底稿"
         },
         "MI06-MI07-source": {
           "owner": "MI06",
           "label": "市场覆盖与分母",
-          "path": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v27/run/market_state_v27.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "接入参考；逐条消费见研究底稿"
         },
         "MI10-MI07-source": {
           "owner": "MI10",
           "label": "真实卖家与品牌后续行动",
-          "path": "19_MI10_品牌认知与信息传播/4_跨对话发布/品牌认知_R2/mi10_work/release/brand_state.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "接入参考；逐条消费见研究底稿"
         },
         "MI08-MI07-source": {
           "owner": "MI08",
           "label": "历史规则卡及适用地域",
-          "path": "17_MI08_法规政策/3_报告与证据包/MI08_US_政策与产品含义报告_20261121（v17 草稿：法规地图＋法规卡）.html",
+          "path": "",
           "as_of": "2026-11-21",
           "role": "历史法规身份及限定，不断言目前实施状态"
         },
         "MI01-scene": {
           "owner": "MI01",
           "label": "MI01-scene",
-          "path": "11_MI01_人群场景与产品选择/4_跨对话发布/人群与品牌_行业洞察/MI01_行业洞察_证据与逐图审核.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "审查平台差异、对照与证据"
         },
         "MI06-insights": {
           "owner": "MI06",
           "label": "MI06-insights",
-          "path": "15_MI06_市场规模结构与演变/4_跨对话发布/市场双路_v2.8/reports/claims_v28.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "审查平台差异、对照与证据"
         },
         "MI04-insights": {
           "owner": "MI04",
           "label": "MI04-insights",
-          "path": "13_MI04_产品服务与供给演进/4_跨对话发布/双路全维与深度/MI04_双路研究与审阅台账.json",
+          "path": "",
           "as_of": "2026-12-04",
           "role": "审查平台差异、对照与证据"
         }
@@ -680,36 +683,36 @@
           "label": "美国电子烟行业基础情况",
           "as_of": "2026-11-21",
           "role": "历史行业先验，相关判断回到主责来源",
-          "path": "00_总体架构/共享参考/美国电子烟行业基础情况.html"
+          "path": ""
         },
         "SX": {
           "owner": "SX",
           "label": "美国电子烟行业综合报告",
           "as_of": "2026-11-21",
           "role": "历史行业先验，相关判断回到主责来源",
-          "path": "00_总体架构/共享参考/美国电子烟行业综合报告.html"
+          "path": ""
         },
         "MI02-4.1": {
           "owner": "MI02",
           "label": "完整需求研究候选 v4.1",
           "as_of": "2026-12-05",
           "role": "核对成熟需求、潜在需求与政策归因的边界",
-          "path": "17_MI08_法规政策/4_本轮研究/inputs/MI02_v4.1_完整需求研究报告.html"
+          "path": ""
         }
       }
     }
   },
   "shared_services": {
     "Library": {
-      "status": "local_executable_candidate; host scheduler/external adapters required",
+      "status": "not_installed_in_this_checkout",
       "entry": "skills/legacy/library-expert/library_cli.py",
       "skill": "skills/legacy/library-expert/SKILL.md",
-      "database": "04_Library_共享数据与知识工程/2_知识库/library_v12_candidate.sqlite",
+      "database": "",
       "scope": {
         "industry_id": "e-cigarette",
         "region": "US"
       },
-      "note": "GLOBAL_REVIEW records context only; scope checks are not RBAC",
+      "note": "脚本在 skills/legacy/library-expert。sqlite、04_Library 目录和历史种子不在本仓库。国家报告不打开 Library。",
       "mode": "local synchronous submit + host-dispatched field jobs + pullable notification outbox",
       "version": "1.2.0-candidate",
       "request_entry": "skills/legacy/library-expert/library_service.py",
@@ -728,7 +731,7 @@
         "consume-response",
         "setup"
       ],
-      "baseline_database": "04_Library_共享数据与知识工程/2_知识库/library.sqlite",
+      "baseline_database": "",
       "source_pipeline_entry": "skills/legacy/library-expert/library_pipeline.py",
       "source_pipeline_protocol": "expert-group/shared/Library/信息处理与补证流水线_v1.2.md",
       "source_pipeline_commands": [
@@ -741,72 +744,75 @@
       ],
       "product_dossier": {
         "status": "local_dossier_extension_candidate",
-        "entry": "04_Library_共享数据与知识工程/1_Skill/library-expert/library_product_dossier.py",
-        "protocol": "04_Library_共享数据与知识工程/产品档案输出契约.md",
-        "report": "04_Library_共享数据与知识工程/3_运行与审核/产品档案审阅/Library_产品全维度打标与样本覆盖报告.html",
-        "review_database": "04_Library_共享数据与知识工程/2_知识库/library_dossier_candidate.sqlite",
+        "entry": "",
+        "protocol": "",
+        "report": "",
+        "review_database": "",
         "default_database_unchanged": true,
         "data_period": "2026-09"
       },
-      "input_audit_gate": "04_Library_共享数据与知识工程/4_跨对话发布/原始输入优先_v1.3/library-expert/input_audit_gate.py",
-      "research_database_r13b": "04_Library_共享数据与知识工程/4_跨对话发布/R13B冻结快照/Library_R13B_统一数据快照.sqlite"
+      "input_audit_gate": "",
+      "research_database_r13b": ""
     }
   },
   "mi01_current": {
     "version": "2.2.0-candidate",
-    "entry": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/behavior_v22/prepare.py",
-    "measure": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/behavior_v22/measure.py",
-    "render": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/behavior_v22/publish.py",
-    "report": "11_MI01_人群场景与产品选择/3_报告与证据包/MI01_当前业务研究报告_行为演变.html",
-    "state": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/behavior_v22/run/mi01_state_v22.json",
+    "entry": "",
+    "measure": "",
+    "render": "",
+    "report": "",
+    "state": "",
     "state_schema": "mi01-people-behavior/2.2-candidate",
-    "contract": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/references/mi01/behavior-question-driven-v22.md",
-    "focus_contract": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/spec/insight_directions_v22.json",
-    "dag": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/spec/dag_behavior_v22.yaml",
-    "research_audit": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/behavior_v22/run/research_audit.json",
-    "context_receipt": "11_MI01_人群场景与产品选择/1_Skill/mi01-expert/skills/mi01-people-contexts/behavior_v22/run/context/MI01_receipt.json",
-    "status": "scoped_host_reviewed_not_production_approved",
-    "legacy_note": "不继承旧画像、原声关键词统计与跨源联合推断。"
+    "contract": "",
+    "focus_contract": "",
+    "dag": "",
+    "research_audit": "",
+    "context_receipt": "",
+    "status": "not_installed_in_this_checkout",
+    "legacy_note": "不继承旧画像、原声关键词统计与跨源联合推断。",
+    "note": "历史当前态路径不在本仓库。国家报告不读取这些文件。"
   },
   "mi02_current": {
     "version": "3.5.0-candidate",
-    "entry": "10_DN_需求发现/1_Skill/discover-needs/skills/discover-needs/discovery_v35/prepare.py",
-    "render": "10_DN_需求发现/1_Skill/discover-needs/skills/discover-needs/discovery_v35/publish.py",
-    "report": "10_DN_需求发现/3_报告与证据包/MI02_当前业务研究报告_问题驱动.html",
-    "state": "10_DN_需求发现/1_Skill/discover-needs/skills/discover-needs/discovery_v35/run/need_state_v35.json",
+    "entry": "",
+    "render": "",
+    "report": "",
+    "state": "",
     "state_schema": "mi02-need-state/3.5-candidate",
-    "contract": "10_DN_需求发现/1_Skill/discover-needs/skills/discover-needs/references/v35-question-driven.md",
-    "focus_contract": "10_DN_需求发现/1_Skill/discover-needs/skills/discover-needs/spec/insight_directions_v35.json",
-    "dag": "10_DN_需求发现/1_Skill/discover-needs/skills/discover-needs/spec/dag_v35.json",
-    "review": "10_DN_需求发现/1_Skill/discover-needs/skills/discover-needs/discovery_v35/run/host_review.json",
-    "research_audit": "10_DN_需求发现/1_Skill/discover-needs/skills/discover-needs/discovery_v35/run/research_audit.json",
-    "context_receipt": "10_DN_需求发现/1_Skill/discover-needs/skills/discover-needs/discovery_v35/run/context/MI02_receipt.json",
-    "status": "scoped_host_reviewed_not_production_approved",
-    "legacy_note": "旧queue/floors和深评排序仅历史；其他消费者需适配。"
+    "contract": "",
+    "focus_contract": "",
+    "dag": "",
+    "review": "",
+    "research_audit": "",
+    "context_receipt": "",
+    "status": "not_installed_in_this_checkout",
+    "legacy_note": "旧queue/floors和深评排序仅历史；其他消费者需适配。",
+    "note": "历史当前态路径不在本仓库。国家报告不读取这些文件。"
   },
   "mi06_current": {
     "version": "2.7.0-candidate",
-    "entry": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v27/prepare.py",
-    "render": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v27/publish.py",
-    "report": "15_MI06_市场规模结构与演变/3_报告与证据包/MI06_当前业务研究报告_问题驱动.html",
-    "state": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v27/run/market_state_v27.json",
-    "claims": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v27/run/claims.json",
-    "review": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v27/run/host_review.json",
-    "contract": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/spec/macro_contract_v27.yaml",
-    "dag": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/spec/dag_macro_v27.yaml",
+    "entry": "",
+    "render": "",
+    "report": "",
+    "state": "",
+    "claims": "",
+    "review": "",
+    "contract": "",
+    "dag": "",
     "data_period": "2026-09",
     "state_schema": "mi06-market-state/2.7-candidate",
-    "status": "host_reviewed_candidate_not_production_approved",
+    "status": "not_installed_in_this_checkout",
     "legacy_note": "standard_metrics保留v2.6标准测量；claims为v2.7问题驱动的新审阅；旧annual/joint字段仅历史兼容；v2.5输入/工单未新增调度；下游适配待完成。",
-    "research_audit": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v27/run/research_audit.json",
-    "publication_protocol": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/references/mi06/question-driven-v27.md",
+    "research_audit": "",
+    "publication_protocol": "",
     "mode": "annual_ytd",
-    "focus_contract": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/spec/focus_contract_v24.json",
-    "expert_audit": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v25/run/expert_audit.json",
-    "context_receipt": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v25/run/context/MI06_receipt.json",
-    "upstream_entry": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v26/prepare.py",
-    "question_directions": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/spec/insight_questions_v27.json",
-    "study_plan": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v27/study_plan.json",
-    "input_entry": "15_MI06_市场规模结构与演变/1_Skill/mi06-expert/skills/mi06-market-structure/macro_v25/prepare.py"
+    "focus_contract": "",
+    "expert_audit": "",
+    "context_receipt": "",
+    "upstream_entry": "",
+    "question_directions": "",
+    "study_plan": "",
+    "input_entry": "",
+    "note": "历史当前态路径不在本仓库。国家报告不读取这些文件。"
   }
 }

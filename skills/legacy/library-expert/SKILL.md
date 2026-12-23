@@ -5,6 +5,8 @@ description: 共享数据、按需补证、事实抽取与知识资产构建专�
 ---
 # Library 共享数据与知识工程专家
 
+本检出脚本在 `skills/legacy/library-expert`。`04_Library_共享数据与知识工程` 目录、sqlite 和历史种子不在本仓库。国家报告不打开 Library。
+
 ## 当前 v1.2 执行契约（优先）
 
 专家负责研究问题、专业语义、判断及审核。Library负责来源登记、解析、字段处理计划、确定性抽取、候选语义抽取的组织与证据治理。紧急请求优先返回已有可用字段；同对象同证据要求的重复请求共享任务。获得新来源后评估所有适用字段，而不是重复按专家阅读。未获得信息不能置零。历史编码不是重新核读一手来源。
@@ -48,7 +50,7 @@ plan 对当前字典所有字段返回动作：not_supported_by_source（本来�
 ## 运行接口（Python 3.10+；SQLite JSON1）
 从完整专家群包根目录运行：
 ```bash
-LIB=04_Library_共享数据与知识工程/1_Skill/library-expert
+LIB=skills/legacy/library-expert
 DB=04_Library_共享数据与知识工程/2_知识库/library.sqlite
 python "$LIB/library_cli.py" --db "$DB" seed
 python "$LIB/library_cli.py" --db "$DB" status
@@ -91,7 +93,7 @@ Library 是共享数据工程服务。各专业专家在任何 DAG 节点发现�
 
 ## 接口与调度
 ```bash
-LIB=04_Library_共享数据与知识工程/1_Skill/library-expert
+LIB=skills/legacy/library-expert
 DB=04_Library_共享数据与知识工程/2_知识库/library.sqlite
 python "$LIB/library_service.py" --db "$DB" submit --input request.json
 python "$LIB/library_service.py" --db "$DB" dispatch --industry e-cigarette --region GLOBAL_REVIEW --worker host

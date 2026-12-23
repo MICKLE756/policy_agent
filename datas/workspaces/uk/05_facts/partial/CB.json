@@ -1,0 +1,1091 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F501ff8cb87d5-1-1",
+      "source_id": "CB",
+      "locator": "L117",
+      "pinpoint": "Cross-border distance sales of tobacco and e-cigarettes: registration guide",
+      "quote": "Updated 27 October 2026",
+      "statement": "OHID跨境远程销售登记指南标注于2026年10月27日更新。",
+      "kind": "event",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": "2026-10-27",
+      "event_type": "指南更新",
+      "legal_status": "网页更新标记，不是法规生效日"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-2",
+      "source_id": "CB",
+      "locator": "L143",
+      "pinpoint": "Changes to the requirement to register",
+      "quote": "The requirement to register for cross-border distance sales ( CBDS ) to and from the UK changed after the UK’s transition period with the EU ended on 31 December 2020.",
+      "statement": "英国与欧盟（EU）的过渡期于2020年12月31日结束。",
+      "kind": "event",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "structure",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": "2020-12-31",
+      "event_type": "过渡期结束",
+      "legal_status": "指南回述的历史节点"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-4",
+      "source_id": "CB",
+      "locator": "L145",
+      "pinpoint": "Changes to the requirement to register",
+      "quote": "Under the Northern Ireland Protocol, the EU ’s Tobacco Products Directive will continue to apply in Northern Ireland. This means retailers making cross-border distance sales into or out of Northern Ireland are required to register to supply tobacco products and e-cigarettes (including e-liquids, refill containers, devices and components).",
+      "statement": "指南称，根据《北爱尔兰议定书》（Northern Ireland Protocol），欧盟《烟草制品指令》（Tobacco Products Directive）继续适用于北爱尔兰。",
+      "kind": "observation",
+      "jurisdiction": "UK / Northern Ireland",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "method": "按OHID指南正文记录，未独立核验法规或实际执行。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-7",
+      "source_id": "CB",
+      "locator": "L147",
+      "pinpoint": "Changes to the requirement to register",
+      "quote": "This includes retailers in Great Britain (England, Wales and Scotland) selling to customers in Northern Ireland and retailers in Northern Ireland selling to customers in EU member states.",
+      "statement": "本指南所称大不列颠（Great Britain）包括英格兰（England）、威尔士（Wales）和苏格兰（Scotland）。",
+      "kind": "definition",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "term": "Great Britain"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-8",
+      "source_id": "CB",
+      "locator": "L149",
+      "pinpoint": "Changes to the requirement to register",
+      "quote": "Retailers located outside of Northern Ireland (including those based in Great Britain) who want to sell to customers in Northern Ireland must also register with the Office for Health Improvement and Disparities ( OHID ). Retailers located in Great Britain who want to sell to customers in other EU member states must register with that member state’s relevant competent authority.",
+      "statement": "所有位于北爱尔兰以外、拟向北爱尔兰顾客远程销售的零售商，包括大不列颠零售商，均须向OHID登记。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "summary",
+        "execution"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "北爱尔兰以外零售商",
+      "action": "向健康改善与差异办公室（Office for Health Improvement and Disparities，OHID）登记",
+      "conditions": "拟向北爱尔兰顾客开展CBDS",
+      "exceptions": "仅与其他零售商交易者无需登记（L175）",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-9",
+      "source_id": "CB",
+      "locator": "L153",
+      "pinpoint": "Registration criteria",
+      "quote": "Registration is a requirement under Part 8 of the Tobacco and Related Products Regulations 2016 ( TRPR ).",
+      "statement": "指南将登记要求的依据指向《2016年烟草及相关产品条例》（Tobacco and Related Products Regulations 2016，TRPR）第8部分（Part 8）。",
+      "kind": "observation",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "method": "按OHID指南正文记录，未独立核验法规或实际执行。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-10",
+      "source_id": "CB",
+      "locator": "L155",
+      "pinpoint": "Registration criteria",
+      "quote": "Whether a retailer needs to register for CBDS depends on the location of the retailer and their customers. Retailers located in Northern Ireland must continue to complete the registration process with OHID before making CBDS to customers in EU member states. Retailers based anywhere outside of Northern Ireland selling to customers in Northern Ireland must also register with OHID , the UK competent authority.",
+      "statement": "指南以零售商所在地和顾客所在地共同判断是否需要办理CBDS登记。",
+      "kind": "observation",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "method": "按OHID指南正文记录，未独立核验法规或实际执行。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-13",
+      "source_id": "CB",
+      "locator": "L157",
+      "pinpoint": "Registration criteria",
+      "quote": "Retailers located in Great Britain are no longer required by the TRPR to register with OHID for CBDS into EU member states or countries in the European Economic Area ( EEA ), but they must register if they intend to make CBDS into Northern Ireland. However, retailers in Great Britain must register their intention to sell into any EU member state or state in the EEA with that relevant country’s competent authority.",
+      "statement": "大不列颠零售商向欧盟成员国或欧洲经济区（EEA）国家开展CBDS，TRPR不再要求其向OHID登记。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "summary"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "大不列颠（Great Britain）零售商",
+      "action": "无需按TRPR向OHID登记",
+      "conditions": "向EU或EEA国家开展CBDS",
+      "exceptions": "不适用于向北爱尔兰销售，也不免除目的国登记要求",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-15",
+      "source_id": "CB",
+      "locator": "L159-L161",
+      "pinpoint": "Registration criteria",
+      "quote": "Retailers do not need to complete the OHID registration form if they are located in:\n\n Great Britain and selling to customers outside Northern Ireland",
+      "statement": "大不列颠（Great Britain）零售商向北爱尔兰以外的顾客销售时无需填写OHID登记表。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "大不列颠（Great Britain）零售商",
+      "action": "无需填写OHID登记表",
+      "conditions": "向北爱尔兰以外的顾客销售",
+      "exceptions": "仅涉及OHID表格，不说明其他机关是否要求登记",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-16",
+      "source_id": "CB",
+      "locator": "L159-L163",
+      "pinpoint": "Registration criteria",
+      "quote": "Retailers do not need to complete the OHID registration form if they are located in:\n\n Great Britain and selling to customers outside Northern Ireland\n\n Northern Ireland and selling only to customers in Northern Ireland",
+      "statement": "北爱尔兰（Northern Ireland）零售商仅向北爱尔兰顾客销售时无需填写OHID登记表。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "北爱尔兰（Northern Ireland）零售商",
+      "action": "无需填写OHID登记表",
+      "conditions": "仅向北爱尔兰顾客销售",
+      "exceptions": "仅涉及OHID表格，不说明其他机关是否要求登记",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-17",
+      "source_id": "CB",
+      "locator": "L159-L165",
+      "pinpoint": "Registration criteria",
+      "quote": "Retailers do not need to complete the OHID registration form if they are located in:\n\n Great Britain and selling to customers outside Northern Ireland\n\n Northern Ireland and selling only to customers in Northern Ireland\n\n Northern Ireland and selling only to customers in Great Britain or other countries that are not in the EU",
+      "statement": "北爱尔兰（Northern Ireland）零售商仅向大不列颠或其他非欧盟国家的顾客销售时无需填写OHID登记表。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "北爱尔兰（Northern Ireland）零售商",
+      "action": "无需填写OHID登记表",
+      "conditions": "仅向大不列颠或其他非欧盟国家的顾客销售",
+      "exceptions": "仅涉及OHID表格，不说明其他机关是否要求登记",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-18",
+      "source_id": "CB",
+      "locator": "L167",
+      "pinpoint": "Registration criteria",
+      "quote": "Where retailers are required to register with OHID (the UK’s competent authority), they must complete the registration form. This will submit their information to OHID .",
+      "statement": "须向OHID登记的零售商必须填写登记表，以向OHID提交资料。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "零售商",
+      "action": "填写登记表并提交资料",
+      "conditions": "属于OHID登记范围",
+      "exceptions": "仅与其他零售商交易者无需登记（L175）；免填表情形见L159-L165",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-19",
+      "source_id": "CB",
+      "locator": "L169",
+      "pinpoint": "Registration criteria",
+      "quote": "Complete the registration form, available on the Tobacco products and e-cigarette cross-border sales page",
+      "statement": "指南指明登记表可在“Tobacco products and e-cigarette cross-border sales”页面取得。",
+      "kind": "observation",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "method": "按OHID指南正文记录，未独立核验法规或实际执行。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-20",
+      "source_id": "CB",
+      "locator": "L171",
+      "pinpoint": "Registration criteria",
+      "quote": "OHID will review registrations for compliance with the regulations. This includes the description of the electronic age verification system used to confirm their customers’ age is above the minimum age for buying these products in the state where the customer is located.",
+      "statement": "OHID将审查登记是否符合法规。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "健康改善与差异办公室（Office for Health Improvement and Disparities，OHID）",
+      "action": "开展合规审查",
+      "conditions": "收到登记申请",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-22",
+      "source_id": "CB",
+      "locator": "L173",
+      "pinpoint": "Registration criteria",
+      "quote": "Retailers must not make CBDS to a customer located in an EU member state or a state in the EEA where CBDS are banned.",
+      "statement": "零售商不得向禁止CBDS的欧盟成员国或欧洲经济区国家的顾客开展此类销售。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "execution",
+        "summary"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "零售商",
+      "action": "不得开展CBDS",
+      "conditions": "顾客所在EU或EEA国家禁止CBDS",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-23",
+      "source_id": "CB",
+      "locator": "L175",
+      "pinpoint": "Registration criteria",
+      "quote": "Registration is not required by retailers that trade exclusively with other retailers.",
+      "statement": "只与其他零售商交易的零售商无需办理指南所述登记。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "execution"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "零售商",
+      "action": "免于登记",
+      "conditions": "交易对象全部为其他零售商",
+      "exceptions": "未说明目的国另行要求",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-24",
+      "source_id": "CB",
+      "locator": "L179-L183",
+      "pinpoint": "Registration requirements / 表头",
+      "quote": "The table below shows whether a retailer needs to register with OHID for CBDS , depending on where they and their customers are based.\n\n Retailer’s location | \n Customer’s location | \n Is CBDS registration required? |",
+      "statement": "登记要求表以零售商所在地和顾客所在地为前两列，第三列表示是否需要向OHID登记。",
+      "kind": "observation",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "execution"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "method": "按OHID指南正文记录，未独立核验法规或实际执行。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-25",
+      "source_id": "CB",
+      "locator": "L185-L187",
+      "pinpoint": "Registration requirements / 表行 Great Britain",
+      "quote": "Great Britain | \n Northern Ireland | \n Yes |",
+      "statement": "OHID登记表将“大不列颠（Great Britain）零售商向北爱尔兰（Northern Ireland）顾客销售”列为须登记（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "execution"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "method": "按L179-L183的列序读取登记路径，适用L175纯零售商间交易豁免；为正文对应表项，不另计独立义务。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-26",
+      "source_id": "CB",
+      "locator": "L189-L192",
+      "pinpoint": "Registration requirements / 表行 Northern Ireland",
+      "quote": "Northern Ireland | \n\n EU member state | \n Yes |",
+      "statement": "OHID登记表将“北爱尔兰（Northern Ireland）零售商向欧盟成员国顾客销售”列为须登记（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "execution"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "method": "按L179-L183的列序读取登记路径，适用L175纯零售商间交易豁免；为正文对应表项，不另计独立义务。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-27",
+      "source_id": "CB",
+      "locator": "L194-L196",
+      "pinpoint": "Registration requirements / 表行 EU member state, EEA state and third country",
+      "quote": "EU member state, EEA state and third country | \n Northern Ireland | \n Yes |",
+      "statement": "OHID登记表将“欧盟成员国、欧洲经济区国家或第三国零售商向北爱尔兰（Northern Ireland）顾客销售”列为须登记（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "execution"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "method": "按L179-L183的列序读取登记路径，适用L175纯零售商间交易豁免；为正文对应表项，不另计独立义务。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-28",
+      "source_id": "CB",
+      "locator": "L200",
+      "pinpoint": "Confirmation of registration",
+      "quote": "OHID will send retailers an email within 30 days of submitting the CBDS registration form. If the retailer is registering to sell products in EU member states, OHID will confirm this initial registration. OHID will then send a final confirmation once the EU member states approve the registration.",
+      "statement": "OHID将在零售商提交CBDS登记表后30天内向其发送电子邮件。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "健康改善与差异办公室（Office for Health Improvement and Disparities，OHID）",
+      "action": "发送电子邮件",
+      "conditions": "自提交登记表起30天内；未说明工作日或自然日，也未承诺此期限内最终批准",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核",
+      "value": 30,
+      "unit": "天"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-31",
+      "source_id": "CB",
+      "locator": "L202",
+      "pinpoint": "Confirmation of registration",
+      "quote": "OHID  is required to publish compliant registered retailers’ trading names and website addresses. See the list of registered retailers, available on the Tobacco products and e-cigarette cross-border sales page .",
+      "statement": "OHID须公布合规已登记零售商的营业名称（trading names）。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "健康改善与差异办公室（Office for Health Improvement and Disparities，OHID）",
+      "action": "公布营业名称（trading names）",
+      "conditions": "零售商已登记且合规",
+      "exceptions": "无需登记者提交的表格不公布（L204）",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-34",
+      "source_id": "CB",
+      "locator": "L204",
+      "pinpoint": "Confirmation of registration",
+      "quote": "Registration forms submitted by retailers who are not required to do so will be rejected and not published.",
+      "statement": "对无需登记的零售商提交的登记表，指南说明将拒收。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "OHID登记受理方（本句为被动表述）",
+      "action": "拒收登记表",
+      "conditions": "提交者不属于须登记的零售商",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-36",
+      "source_id": "CB",
+      "locator": "L206",
+      "pinpoint": "Confirmation of registration",
+      "quote": "If the submitted information does not comply with the TRPR , OHID will contact the retailer to resolve any issues.",
+      "statement": "提交信息不符合TRPR时，OHID将联系零售商解决问题。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "健康改善与差异办公室（Office for Health Improvement and Disparities，OHID）",
+      "action": "联系零售商处理问题",
+      "conditions": "提交资料不符合TRPR",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-37",
+      "source_id": "CB",
+      "locator": "L210",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products",
+      "quote": "Retailers in the UK who want to make CBDS to EU member states or countries in the EEA should contact the competent authority for that state before selling to customers located there.",
+      "statement": "指南建议英国零售商在向欧盟或欧洲经济区国家的顾客销售前联系该国主管机关。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "英国零售商",
+      "action": "建议售前联系目的国主管机关（should）",
+      "conditions": "拟向EU或EEA国家开展CBDS",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-38",
+      "source_id": "CB",
+      "locator": "L214",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products",
+      "quote": "Retailers who intend to trade in countries where the sales confirmation, registration website or contact details are yet to be confirmed in the table below should contact the relevant national authorities before supplying their products.",
+      "statement": "若表中销售许可情况、登记网站或联系方式有待确认，指南建议零售商在供货前联系有关国家机关。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers",
+        "needs"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "零售商",
+      "action": "建议供货前联系相关国家机关（should）",
+      "conditions": "销售许可情况、登记网站或联系方式任一待确认",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-39",
+      "source_id": "CB",
+      "locator": "L216-L218",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products",
+      "quote": "Where states have not permitted CBDS , it will break the law to sell tobacco and e-cigarette products to customers in those countries.\n\n It’s illegal to sell tobacco and e-cigarette products to customers in countries where they do not allow CBDS .",
+      "statement": "指南称，向不允许CBDS的国家的顾客跨境远程销售烟草制品或电子烟属违法行为。",
+      "kind": "rule",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "execution"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "actor": "零售商",
+      "action": "不得向禁售国顾客开展CBDS",
+      "conditions": "目的国不允许CBDS",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "OHID指南口径，非独立法源；截点效力待核"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-40",
+      "source_id": "CB",
+      "locator": "L212",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表格说明",
+      "quote": "The table below shows the EU member states and EEA countries that have confirmed whether they allow CBDS of tobacco and e-cigarette products. It also shows the website or contact details for those countries for retailers to register for CBDS , where this is known.",
+      "statement": "指南国别表依次列出国家、烟草CBDS、电子烟CBDS和已知的登记网站或联系方式。",
+      "kind": "observation",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "structure",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "method": "按OHID指南正文记录，未独立核验法规或实际执行。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-41",
+      "source_id": "CB",
+      "locator": "L220-L225",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表头",
+      "quote": "EU  member state or  EEA  country | \n\n CBDS  of tobacco | \n\n CBDS  of e-cigarettes | \n Website for registration or contact details |",
+      "statement": "国别表将烟草与电子烟的跨境远程销售许可状态分列，第四列为登记网站或联系方式。",
+      "kind": "observation",
+      "jurisdiction": "UK",
+      "product": "烟草制品与电子烟（包括烟液、补充容器、设备及部件）",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "structure",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售登记",
+      "date": null,
+      "method": "按OHID指南正文记录，未独立核验法规或实际执行。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-42",
+      "source_id": "CB",
+      "locator": "L227-L230",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 Czech Republic",
+      "quote": "Czech Republic | \n Yes | \n Yes | \n Unknown |",
+      "statement": "OHID表中，捷克（Czech Republic）的烟草跨境远程销售状态为允许（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "Czech Republic",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-45",
+      "source_id": "CB",
+      "locator": "L232-L235",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 Denmark",
+      "quote": "Denmark | \n Yes | \n Yes | \n Danish Safety Technology Authority: Cross-border distance sales of tobacco products",
+      "statement": "OHID表中，丹麦（Denmark）的烟草跨境远程销售状态为允许（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "Denmark",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-48",
+      "source_id": "CB",
+      "locator": "L238-L241",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 France",
+      "quote": "France | \n No | \n Yes | \n Unknown |",
+      "statement": "OHID表中，法国（France）的烟草跨境远程销售状态为不允许（No）。",
+      "kind": "observation",
+      "jurisdiction": "France",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-51",
+      "source_id": "CB",
+      "locator": "L243-L246",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 Germany",
+      "quote": "Germany | \n Yes | \n Yes | \n Federal Office of Consumer Protection and Food Safety: Cross-border distance sales registration",
+      "statement": "OHID表中，德国（Germany）的烟草跨境远程销售状态为允许（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "Germany",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-54",
+      "source_id": "CB",
+      "locator": "L249-L252",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 Ireland",
+      "quote": "Ireland | \n Yes | \n Yes | \n Unknown |",
+      "statement": "OHID表中，爱尔兰（Ireland）的烟草跨境远程销售状态为允许（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "Ireland",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-57",
+      "source_id": "CB",
+      "locator": "L254-L257",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 Malta",
+      "quote": "Malta | \n Yes | \n Yes | \n Unknown |",
+      "statement": "OHID表中，马耳他（Malta）的烟草跨境远程销售状态为允许（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "Malta",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-60",
+      "source_id": "CB",
+      "locator": "L259-L262",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 Netherlands",
+      "quote": "Netherlands | \n Yes | \n Yes | \n Netherlands Enterprise Agency: Remote sales of smoking products",
+      "statement": "OHID表中，荷兰（Netherlands）的烟草跨境远程销售状态为允许（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "Netherlands",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-63",
+      "source_id": "CB",
+      "locator": "L265-L268",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 Norway",
+      "quote": "Norway | \n Yes | \n Yes | \n Unknown |",
+      "statement": "OHID表中，挪威（Norway）的烟草跨境远程销售状态为允许（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "Norway",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-66",
+      "source_id": "CB",
+      "locator": "L270-L273",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 Slovakia",
+      "quote": "Slovakia | \n Yes | \n Yes | \n Slovak Trade Inspection: Cross-border sales of tobacco, electronic cigarettes and refill containers",
+      "statement": "OHID表中，斯洛伐克（Slovakia）的烟草跨境远程销售状态为允许（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "Slovakia",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-69",
+      "source_id": "CB",
+      "locator": "L276-L279",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 Slovenia",
+      "quote": "Slovenia | \n Unknown | \n Unknown | \n Financial Administration of the Republic of Slovenia: Products subject to excise duty in distance sales",
+      "statement": "OHID表中，斯洛文尼亚（Slovenia）的烟草跨境远程销售状态为未知（Unknown）。",
+      "kind": "observation",
+      "jurisdiction": "Slovenia",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-72",
+      "source_id": "CB",
+      "locator": "L282-L285",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 Sweden",
+      "quote": "Sweden | \n Yes | \n Yes | \n Unknown |",
+      "statement": "OHID表中，瑞典（Sweden）的烟草跨境远程销售状态为允许（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "Sweden",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    },
+    {
+      "fact_id": "F501ff8cb87d5-1-75",
+      "source_id": "CB",
+      "locator": "L287-L290",
+      "pinpoint": "Countries that allow cross-border distance sales of tobacco and e-cigarette products / 表行 UK (Great Britain and Northern Ireland)",
+      "quote": "UK (Great Britain and Northern Ireland) | \n Yes | \n Yes | \n Office for Health Improvement and Disparities: Tobacco products and e-cigarette cross-border sales",
+      "statement": "OHID表中，英国（UK (Great Britain and Northern Ireland)）的烟草跨境远程销售状态为允许（Yes）。",
+      "kind": "observation",
+      "jurisdiction": "UK",
+      "product": "烟草",
+      "topics": [
+        "access",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "family": "跨境远程销售国别表",
+      "date": null,
+      "method": "依L220-L225表头逐列读取OHID汇总，未核目的国法律；Unknown不等于禁止，Yes不表示免登记。"
+    }
+  ]
+}

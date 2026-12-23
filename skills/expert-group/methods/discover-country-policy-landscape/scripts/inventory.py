@@ -39,7 +39,7 @@ def validate(d):
   if c.get('status') in ['not_searched','inaccessible'] and not c.get('next_action'):e.append('unresolved coverage needs next_action')
  return e
 def main():
- p=argparse.ArgumentParser();p.add_argument('command',choices=['seal','validate']);p.add_argument('input');a=p.parse_args();f=Path(a.input);d=json.loads(f.read_text())
- if a.command=='seal':d['snapshot']['content_hash']=digest(d);f.write_text(json.dumps(d,ensure_ascii=False,indent=2));return
+ p=argparse.ArgumentParser();p.add_argument('command',choices=['seal','validate']);p.add_argument('input');a=p.parse_args();f=Path(a.input);d=json.loads(f.read_text(encoding='utf-8'))
+ if a.command=='seal':d['snapshot']['content_hash']=digest(d);f.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf-8');return
  errors=validate(d);print(json.dumps({'ok':not errors,'errors':errors},ensure_ascii=False));raise SystemExit(bool(errors))
 if __name__=='__main__':main()

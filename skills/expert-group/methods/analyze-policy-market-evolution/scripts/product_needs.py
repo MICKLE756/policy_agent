@@ -159,10 +159,10 @@ def render(d):
     return '\n'.join(o)
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('action',choices=['validate','render']);p.add_argument('input');p.add_argument('--out');a=p.parse_args();d=json.loads(Path(a.input).read_text());errors=validate(d)
+    p=argparse.ArgumentParser();p.add_argument('action',choices=['validate','render']);p.add_argument('input');p.add_argument('--out');a=p.parse_args();d=json.loads(Path(a.input).read_text(encoding='utf-8'));errors=validate(d)
     if errors:print(json.dumps({'valid':False,'errors':errors},ensure_ascii=False));raise SystemExit(1)
     if a.action=='render':
         if not a.out:p.error('--out required')
-        Path(a.out).parent.mkdir(parents=True,exist_ok=True);Path(a.out).write_text(render(d))
+        Path(a.out).parent.mkdir(parents=True,exist_ok=True);Path(a.out).write_text(render(d), encoding='utf-8')
     print(json.dumps({'valid':True,'policies':len(d['policy_coverage']),'needs':len(d['needs']),'scenarios':len(d['future_scenarios']),'held_signals':len(d.get('held_signals',[])),'validation_scope':'structure_and_references_only','legacy':d.get('schema_version')!='policy-product-needs/2.2'},ensure_ascii=False))
 if __name__=='__main__':main()

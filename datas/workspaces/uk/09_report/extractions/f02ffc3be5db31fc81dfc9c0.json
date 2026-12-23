@@ -1,0 +1,8 @@
+{
+  "Facts": [],
+  "origin_id": "UK-OPSS-product-safety-alerts-reports-recalls",
+  "version_status": "uncertain",
+  "version_basis": "来源 OP 提供了 GOV.UK 产品安全索引的快照片段及哈希，但未载抓取日期或页面更新日期。条目中的 Recall/alert date 是个案日期，不能用来确认该动态索引在研究截点 2026-12-22 的版本。",
+  "dataset_id": null,
+  "gap": "已逐项核对 L647-L862 的18条产品记录，无一指向雾化产品。例：L779-L789 的 2610-0214 明确涉及电动滑板车充电器（UMIQI Electric Scooter Chargers），不能作为雾化设备进口被拒的证据。L863-L974 为分页、订阅、反馈及页脚，未作政策事实抽取。L863 标有 ‘Next page : 2 of 79’，本批未提供后续页或雾化产品个案原文；不能据此认定英国截至截点没有相关警报或召回。若需核实，须取得明确标识雾化产品的同期条目及对应通报。"
+}

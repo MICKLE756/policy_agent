@@ -7,13 +7,14 @@ from pathlib import Path
 import library_cli as l
 import library_service as s
 import library_pipeline as p
-ROOT=l.ROOT; LIB=ROOT/'04_Library_共享数据与知识工程'; OUT=LIB/'3_运行与审核/v12'; SRC=OUT/'sources'; SRC.mkdir(parents=True,exist_ok=True)
+ROOT=l.ROOT; LIB=ROOT/'04_Library_共享数据与知识工程'; OUT=LIB/'3_运行与审核/v12'; SRC=OUT/'sources'
 DB=LIB/'2_知识库/library.sqlite'
 FDA='https://www.accessdata.fda.gov/Static/searchtobacco/juul/JUUL2%20PMTA%20Marketing%20Granted%20Letter%20OCC%20Clearance%20R3%208.17_Updated%208.21%20OCCrev_Redacted.pdf'
 NEWS='https://www.fda.gov/tobacco-products/ctp-newsroom/fda-authorizes-marketing-juul2-e-cigarette-device-and-tobacco-and-menthol-flavored-pods'
 CPSC='https://www.cpsc.gov/Recalls/2026/Coffeemakers-Recalled-Due-to-Risk-of-Serious-Injury-from-Burn-Hazard-Imported-by-Kidisle'
 
 def make_sources():
+    SRC.mkdir(parents=True,exist_ok=True)
     common={'record_type':'fda_appendix_a','brand':'JUUL','applicant':'JUUL Labs Inc.','decision':'MARKETING GRANTED ORDERS','order_date':'2026-08-27','publication_date':'2026-08-28','publication_date_source':NEWS,'capture_note':'Host transcribed selected cells from rendered PDF pages, not original full PDF. Formal order p.1; posting date on cover and announcement. No GTIN assertion.'}
     rows=[{**common,'configuration':'PM0007393.PD1','model':'JUUL2 Virginia Tobacco 2-pack 18 mg/mL nicotine','subcategory':'Closed E-Liquid','package_quantity':'2 Cartridges','liquid_volume_ml':1.2,'source_locator':'Order printed p.6 (PDF page 7), Appendix A, STN.PD PM0007393.PD1; order date printed p.1'},
           {**common,'configuration':'PM0007393.PD2','model':'JUUL2 Device','subcategory':'Closed E-Cigarette','package_quantity':'1 Device','liquid_volume_ml':0,'source_locator':'Order printed p.6 (PDF page 7), Appendix A, STN.PD PM0007393.PD2; order date printed p.1'},

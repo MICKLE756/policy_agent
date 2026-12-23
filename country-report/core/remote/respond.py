@@ -57,6 +57,7 @@ def poll_response(api: Api, response_id: str, max_idle_failures: int = 8) -> dic
     :param max_idle_failures: 连续多少次查询失败才放弃
     """
     deadline = time.time() + 170 * 60
+    started = time.time()
     failures = 0
     backoff = 5
 
@@ -89,7 +90,7 @@ def poll_response(api: Api, response_id: str, max_idle_failures: int = 8) -> dic
             return body
         if time.time() > deadline:
             raise ApiError(0, f"超过 170 分钟仍未结束：{response_id}")
-        time.sleep(15)
+        time.sleep(3 if time.time() - started < 30 else 15)
 
 
 def output_text(body: dict) -> str:
@@ -140,8 +141,9 @@ def search_only(api: Api, text: str, background: bool = True) -> dict:
 def research_text(api, stage, prompt):
     """Host research can search. Evidence-only tasks never enable this tool."""
     if getattr(api, "report_backend", "direct") == "container":
-        result = api.container_runner.execute(
+        result = retry_network(lambda: api.container_runner.execute(
             "host/" + stage, "读取输入文件中的 prompt 字段，按其中的专家协议和输出契约进行联网研究。",
-            json.dumps({"prompt": prompt}, ensure_ascii=False), allow_search=True)
+            json.dumps({"prompt": prompt}, ensure_ascii=False), allow_search=True),
+            label="host/" + stage)
         return json.dumps(result, ensure_ascii=False)
     return output_text(search_only(api, prompt, background=False))

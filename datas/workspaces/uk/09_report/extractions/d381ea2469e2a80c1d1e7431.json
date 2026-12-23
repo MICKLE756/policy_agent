@@ -1,0 +1,1900 @@
+{
+  "Facts": [
+    {
+      "fact_id": "LOCAL-F001",
+      "source_id": "LOCAL",
+      "kind": "observation",
+      "locator": "L148",
+      "pinpoint": "Trading standards guidance 280809 / Tobacco and vapes",
+      "quote": "In this guide, the words 'must' or 'must not' are used where there is a legal requirement to do (or not do) something. The word 'should' is used where there is established legal guidance or best practice that is likely to help you avoid breaking the law.",
+      "statement": "指引用 must / must not 表示法律要求，用 should 表示既有法律指引或最佳实践。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "来源口径",
+      "topics": [
+        "source"
+      ],
+      "chapters": [
+        "sources"
+      ],
+      "date": null,
+      "method": "核对地方政府交易标准指引文字；不是执法或市场观测数据。"
+    },
+    {
+      "fact_id": "LOCAL-F002",
+      "source_id": "LOCAL",
+      "kind": "observation",
+      "locator": "L150",
+      "pinpoint": "Trading standards guidance 280809 / Tobacco and vapes",
+      "quote": "This guidance is for Wales",
+      "statement": "本指引明确面向威尔士。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "来源口径",
+      "topics": [
+        "source"
+      ],
+      "chapters": [
+        "sources"
+      ],
+      "date": null,
+      "method": "核对地方政府交易标准指引文字；不是执法或市场观测数据。"
+    },
+    {
+      "fact_id": "LOCAL-F003",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L146",
+      "pinpoint": "Trading standards guidance 280809 / Tobacco and vapes",
+      "quote": "--> Tobacco and vapes must not be sold to under-18s (and from 2027 to anyone born on or after 1 January 2009), and single-use vapes are banned regardless of the buyer's age; the law also prohibits the in-store display of tobacco products",
+      "statement": "页首称一次性雾化产品（single-use vapes）不论买方年龄均被禁。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "一次性雾化产品",
+      "family": "一次性产品",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "features",
+        "dossiers",
+        "structure",
+        "execution"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "不得销售",
+      "conditions": "不分买方年龄",
+      "exceptions": "未提供定义、豁免或禁令正文",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F004",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L146",
+      "pinpoint": "Trading standards guidance 280809 / Tobacco and vapes",
+      "quote": "--> Tobacco and vapes must not be sold to under-18s (and from 2027 to anyone born on or after 1 January 2009), and single-use vapes are banned regardless of the buyer's age; the law also prohibits the in-store display of tobacco products",
+      "statement": "页首称法律禁止在店内展示烟草制品。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "零售",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "不得店内展示",
+      "conditions": "在店内",
+      "exceptions": "快照止于展示章节标题，未核例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F005",
+      "source_id": "LOCAL",
+      "kind": "observation",
+      "locator": "L152",
+      "pinpoint": "Trading standards guidance 280809 / Tobacco and vapes",
+      "quote": "The Tobacco and Vapes Act 2026 (the T&amp;V Act) introduces phased restrictions with the aim of reducing smoking-related harm, preventing young people from becoming addicted to nicotine and supporting public health objectives. The T&amp;V Act makes it an offence to sell tobacco products to anyone born on or after 1 January 2009, meaning that the legal age for purchasing tobacco will increase by one year, every year. It also strengthens controls on vaping and nicotine products by restricting sales to under-18s.",
+      "statement": "指引称《2026年烟草与雾化产品法》（Tobacco and Vapes Act 2026）分阶段引入限制，目标包括减少吸烟危害、防止青少年尼古丁成瘾及支持公共卫生。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "来源口径",
+      "topics": [
+        "source"
+      ],
+      "chapters": [
+        "sources"
+      ],
+      "date": null,
+      "method": "核对地方政府交易标准指引文字；不是执法或市场观测数据。",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F006",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L158",
+      "pinpoint": "Trading standards guidance 280809 / Tobacco and vapes",
+      "quote": "Young people should always be asked for proof of their age.",
+      "statement": "指引建议向年轻顾客索取年龄证明。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "索取年龄证明",
+      "conditions": "顾客为年轻人，未界定其年龄",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引建议，非强制要求"
+    },
+    {
+      "fact_id": "LOCAL-F007",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L162",
+      "pinpoint": "Trading standards guidance 280809 / VAPING AND NICOTINE PRODUCTS",
+      "quote": "You must not sell a vaping or nicotine product to a person under the age of 18. If you do so, you commit an offence.",
+      "statement": "向未满18岁者销售雾化或尼古丁产品构成违法。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "雾化或尼古丁产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "不得销售",
+      "conditions": "买方未满18岁",
+      "exceptions": "被控者可证明已遵循年龄核验程序，或已采取一切合理措施避免违法。",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F008",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L164",
+      "pinpoint": "Trading standards guidance 280809 / VAPING AND NICOTINE PRODUCTS",
+      "quote": "If you are charged with an offence, you have a defence if you can prove that you followed age-verification procedures to verify the buyer was at least 18 years old or you took all reasonable steps to avoid committing the offence.",
+      "statement": "被控向未满18岁者销售时，两项抗辩路径择一即可：证明已依程序核实买方至少18岁，或已采取一切合理措施避免违法。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "雾化或尼古丁产品",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement",
+        "age"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "summary",
+        "inventory"
+      ],
+      "date": null,
+      "actor": "被控销售者",
+      "action": "可提出抗辩",
+      "conditions": "被控上述年龄销售违法；须证明其中一项",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F009",
+      "source_id": "LOCAL",
+      "kind": "definition",
+      "locator": "L166-L172",
+      "pinpoint": "Trading standards guidance 280809 / VAPING AND NICOTINE PRODUCTS",
+      "quote": "Vaping product means:\n\nA vape device (pod, pen, etc)\n\nAny item intended to form part of a vape device (coil, refill container, etc)\n\nA vaping substance (e-liquid, nicotine salt, etc)",
+      "statement": "指引所称雾化产品包括雾化装置（如 pod、pen）、拟构成装置一部分的物品（如线圈、补充容器），或雾化物质（如烟液、尼古丁盐）。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "雾化产品",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "date": null,
+      "term": "Vaping product"
+    },
+    {
+      "fact_id": "LOCAL-F010",
+      "source_id": "LOCAL",
+      "kind": "definition",
+      "locator": "L176-L180",
+      "pinpoint": "Trading standards guidance 280809 / VAPING AND NICOTINE PRODUCTS",
+      "quote": "Nicotine product means:\n\nA device, including any component forming part of that device, intended to enable the delivery of nicotine into the body\n\nNicotine, or any nicotine-containing substance, intended to be delivered into the body",
+      "statement": "指引所称尼古丁产品包括旨在将尼古丁送入人体的装置及其组成部件，或拟送入人体的尼古丁或含尼古丁物质。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "尼古丁产品",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "date": null,
+      "term": "Nicotine product"
+    },
+    {
+      "fact_id": "LOCAL-F011",
+      "source_id": "LOCAL",
+      "kind": "observation",
+      "locator": "L182-L190",
+      "pinpoint": "Trading standards guidance 280809 / VAPING AND NICOTINE PRODUCTS",
+      "quote": "Nicotine products are evolving rapidly and currently include:\n\nNicotine pouches\n\nNicotine strips\n\nNicotine pearls\n\nSynthetic nicotine products",
+      "statement": "列举的尼古丁产品实例有尼古丁袋、薄片、珠粒和合成尼古丁产品。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "尼古丁产品",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "date": null,
+      "method": "核对地方政府交易标准指引文字；不是执法或市场观测数据。"
+    },
+    {
+      "fact_id": "LOCAL-F012",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L174",
+      "pinpoint": "Trading standards guidance 280809 / VAPING AND NICOTINE PRODUCTS",
+      "quote": "Nicotine products were not always covered by older legislation. The T&amp;V Act updates the law so that all nicotine products are subject to the same age restrictions as vapes, regardless of how the nicotine is produced.",
+      "statement": "指引称所有尼古丁产品均受与雾化产品相同的销售年龄限制，不分尼古丁生产方式。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "尼古丁产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "classification"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "遵守相同年龄限制",
+      "conditions": "不分尼古丁生产方式",
+      "exceptions": "被控者可证明已遵循年龄核验程序，或已采取一切合理措施避免违法。",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F013",
+      "source_id": "LOCAL",
+      "kind": "observation",
+      "locator": "L174",
+      "pinpoint": "Trading standards guidance 280809 / VAPING AND NICOTINE PRODUCTS",
+      "quote": "Nicotine products were not always covered by older legislation. The T&amp;V Act updates the law so that all nicotine products are subject to the same age restrictions as vapes, regardless of how the nicotine is produced.",
+      "statement": "指引称旧立法并非一贯涵盖尼古丁产品，未指明各旧法的范围。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "尼古丁产品",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "date": null,
+      "method": "核对地方政府交易标准指引文字；不是执法或市场观测数据。"
+    },
+    {
+      "fact_id": "LOCAL-F014",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L196-L202",
+      "pinpoint": "Trading standards guidance 280809 / TOBACCO PRODUCTS, HERBAL PRODUCTS FOR SMOKING AND CIGARETTE PAPERS",
+      "quote": "From 1 January 2027, you must not sell any of the following to anyone born on or after 1 January 2009:\n\nA tobacco product\n\nA herbal smoking product\n\nCigarette papers",
+      "statement": "自2027年1月1日起，不得向2009年1月1日或以后出生者销售烟草制品、草本吸烟制品或卷烟纸。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2027-01-01",
+      "actor": "销售者",
+      "action": "不得销售",
+      "conditions": "买方出生于2009-01-01或之后",
+      "exceptions": "被控者可证明已遵循年龄核验程序，或已采取一切合理措施避免违法。",
+      "legal_status": "指引列明自2027-01-01适用；截至截点尚未到所列日期",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F015",
+      "source_id": "LOCAL",
+      "kind": "event",
+      "locator": "L196-L202",
+      "pinpoint": "Trading standards guidance 280809 / TOBACCO PRODUCTS, HERBAL PRODUCTS FOR SMOKING AND CIGARETTE PAPERS",
+      "quote": "From 1 January 2027, you must not sell any of the following to anyone born on or after 1 January 2009:\n\nA tobacco product\n\nA herbal smoking product\n\nCigarette papers",
+      "statement": "上述三类产品的出生日期销售门槛自2027年1月1日起启动。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "销售年龄",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2027-01-01",
+      "event_type": "出生日期销售限制启动",
+      "legal_status": "指引列明自2027-01-01适用；截至截点尚未到所列日期",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F016",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L204",
+      "pinpoint": "Trading standards guidance 280809 / TOBACCO PRODUCTS, HERBAL PRODUCTS FOR SMOKING AND CIGARETTE PAPERS",
+      "quote": "If you are charged with an offence, you have a defence if you can prove that you followed age-verification procedures or took all reasonable steps to avoid committing the offence.",
+      "statement": "被控违反出生日期销售限制者，可证明已遵循年龄核验程序或已采取一切合理措施避免违法，以作抗辩。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement",
+        "age"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "summary",
+        "inventory",
+        "timeline"
+      ],
+      "date": "2027-01-01",
+      "actor": "被控销售者",
+      "action": "可抗辩",
+      "conditions": "被控违反出生日期销售限制",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引列明自2027-01-01适用；截至截点尚未到所列日期",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F017",
+      "source_id": "LOCAL",
+      "kind": "definition",
+      "locator": "L206-L220",
+      "pinpoint": "Trading standards guidance 280809 / TOBACCO PRODUCTS, HERBAL PRODUCTS FOR SMOKING AND CIGARETTE PAPERS",
+      "quote": "Tobacco products covered include:\n\nCigarettes\n\nHand-rolling tobacco\n\nCigars and cigarillos\n\nPipe tobacco\n\nShisha (flavoured tobacco product smoked through a waterpipe)\n\nTobacco blunts (tobacco leaf smoking wrap)\n\nNasal, chewing and heated tobacco",
+      "statement": "指引在销售年龄章节列举卷烟、手卷烟草、雪茄及小雪茄、烟斗烟草、水烟烟草、烟叶卷皮、鼻烟、嚼烟及加热烟草。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "date": null,
+      "term": "Tobacco products covered"
+    },
+    {
+      "fact_id": "LOCAL-F018",
+      "source_id": "LOCAL",
+      "kind": "definition",
+      "locator": "L222-L228",
+      "pinpoint": "Trading standards guidance 280809 / TOBACCO PRODUCTS, HERBAL PRODUCTS FOR SMOKING AND CIGARETTE PAPERS",
+      "quote": "Herbal smoking products include:\n\nHerbal shisha (nicotine and tobacco-free flavoured plant-based materials used for smoking through a waterpipe)\n\nHerbal cigarettes\n\nHerbal blunts (tobacco-free smoking wrap)",
+      "statement": "所列实例包括不含尼古丁及烟草的草本水烟料、草本卷烟及无烟草的草本卷皮。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "草本吸烟制品",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "date": null,
+      "term": "Herbal smoking products"
+    },
+    {
+      "fact_id": "LOCAL-F019",
+      "source_id": "LOCAL",
+      "kind": "definition",
+      "locator": "L230",
+      "pinpoint": "Trading standards guidance 280809 / TOBACCO PRODUCTS, HERBAL PRODUCTS FOR SMOKING AND CIGARETTE PAPERS",
+      "quote": "Cigarette papers include anything used for wrapping round tobacco products or herbal smoking products so they can be smoked.",
+      "statement": "卷烟纸包括用于包裹烟草或草本吸烟制品以供吸食的任何物品。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "卷烟纸",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "date": null,
+      "term": "Cigarette papers"
+    },
+    {
+      "fact_id": "LOCAL-F020",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L234",
+      "pinpoint": "Trading standards guidance 280809 / PERSISTENT SALES",
+      "quote": "If you are convicted of an offence involving the sale of tobacco to a person born on or after 1 January 2009, the sale of a vaping or nicotine product to a person under the age of 18, or an offence relating to a vending machine for those products, and at least two similar offences have been committed at the same premises within the previous two years, Trading Standards may apply to the Magistrates' Court for a Restricted Premises Order.",
+      "statement": "在所列违法被定罪且同一场所此前两年内至少另发生两起类似违法时，交易标准部门可向治安法院申请场所限制令（Restricted Premises Order）。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "Trading Standards",
+      "action": "可向 Magistrates' Court 申请场所限制令",
+      "conditions": "因向2009-01-01或以后出生者售烟、向未满18岁者销售雾化或尼古丁产品，或涉及这些产品的自动售货机违法而被定罪，且同一场所此前两年内至少另发生两起类似违法",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F021",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L236",
+      "pinpoint": "Trading standards guidance 280809 / PERSISTENT SALES",
+      "quote": "If such an application is made, you will have the opportunity to make representations to the Court as to why the Order should not be granted.",
+      "statement": "场所限制令申请提出后，当事人有机会向法院陈述不应颁令的理由。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "申请所涉当事人",
+      "action": "可向法院陈述理由",
+      "conditions": "已提出场所限制令申请",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F022",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L238",
+      "pinpoint": "Trading standards guidance 280809 / PERSISTENT SALES",
+      "quote": "A Restricted Premises Order prohibits the sale from the premises of tobacco products, herbal smoking products, cigarette papers, vaping and nicotine products. The Order applies to sales whether made by you or anyone else on the premises so it can have an impact on your business even if staff or management arrangements change. The length of the Order is set by the Court but may not exceed one year.",
+      "statement": "场所限制令禁止任何人在受令场所销售所列五类产品，人员或管理变动不改变限制。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "inventory"
+      ],
+      "date": null,
+      "actor": "在受令场所销售的任何人",
+      "action": "不得在受令场所销售",
+      "conditions": "场所限制令有效期间",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F023",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L238",
+      "pinpoint": "Trading standards guidance 280809 / PERSISTENT SALES",
+      "quote": "A Restricted Premises Order prohibits the sale from the premises of tobacco products, herbal smoking products, cigarette papers, vaping and nicotine products. The Order applies to sales whether made by you or anyone else on the premises so it can have an impact on your business even if staff or management arrangements change. The length of the Order is set by the Court but may not exceed one year.",
+      "statement": "场所限制令的期限由法院决定，最长一年。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "法院",
+      "action": "设定期限，不得超过一年",
+      "conditions": "法院颁发场所限制令",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F024",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L240",
+      "pinpoint": "Trading standards guidance 280809 / PERSISTENT SALES",
+      "quote": "If you are convicted of an offence described above and you are a persistent offender (that is, you have been convicted of similar offences on two other occasions within two years), you may be subject to a Restricted Sales Order. This Order prohibits you from selling tobacco products, herbal smoking products, cigarette papers, vaping and nicotine products for a period up to one year. You have the right to appeal an Order.",
+      "statement": "因所列违法被定罪者，如两年内另有两次类似违法定罪，可被施以个人销售限制令（Restricted Sales Order）。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "反复违法的被定罪者",
+      "action": "可受个人销售限制令",
+      "conditions": "因向2009-01-01或以后出生者售烟、向未满18岁者销售雾化或尼古丁产品，或涉及这些产品的自动售货机违法而被定罪，且两年内另有两次类似违法定罪",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F025",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L240",
+      "pinpoint": "Trading standards guidance 280809 / PERSISTENT SALES",
+      "quote": "If you are convicted of an offence described above and you are a persistent offender (that is, you have been convicted of similar offences on two other occasions within two years), you may be subject to a Restricted Sales Order. This Order prohibits you from selling tobacco products, herbal smoking products, cigarette papers, vaping and nicotine products for a period up to one year. You have the right to appeal an Order.",
+      "statement": "个人销售限制令禁止受令者销售所列五类产品，期限最长一年。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "inventory"
+      ],
+      "date": null,
+      "actor": "个人销售限制令受令者",
+      "action": "不得销售",
+      "conditions": "个人销售限制令有效期间",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F026",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L240",
+      "pinpoint": "Trading standards guidance 280809 / PERSISTENT SALES",
+      "quote": "If you are convicted of an offence described above and you are a persistent offender (that is, you have been convicted of similar offences on two other occasions within two years), you may be subject to a Restricted Sales Order. This Order prohibits you from selling tobacco products, herbal smoking products, cigarette papers, vaping and nicotine products for a period up to one year. You have the right to appeal an Order.",
+      "statement": "指引在个人销售限制令段落说明，当事人有权上诉。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "受令者",
+      "action": "可上诉",
+      "conditions": "已被颁令",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F027",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L242",
+      "pinpoint": "Trading standards guidance 280809 / PERSISTENT SALES",
+      "quote": "An offence is committed if you or anyone else sells products when a Restricted Premises Order in in place or if you fail to comply with a Restricted Sales Order.",
+      "statement": "在场所限制令生效期间销售受限产品构成违法。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "任何销售者",
+      "action": "不得违反场所限制令销售",
+      "conditions": "受令场所、命令有效期间",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F028",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L242",
+      "pinpoint": "Trading standards guidance 280809 / PERSISTENT SALES",
+      "quote": "An offence is committed if you or anyone else sells products when a Restricted Premises Order in in place or if you fail to comply with a Restricted Sales Order.",
+      "statement": "不遵守个人销售限制令构成违法。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "受令者",
+      "action": "须遵守个人销售限制令",
+      "conditions": "命令有效期间",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F029",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L246",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "The law states that it is an offence for any person to sell any tobacco products (including cigarette papers) to a person under the age of 18, whether or not it was for their own use. This is a strict liability offence, which means that the owner of the business can be held responsible, as well as the member of staff who made the sale. If you are charged with this offence, you have the defence that you took all reasonable precautions and exercised all due diligence to avoid committing the offence. This is commonly known as the 'due diligence' defence. The 'Keeping within the law' section of this guide includes steps that can be taken to provide a 'due diligence' defence.",
+      "statement": "向未满18岁者销售烟草制品（本段包括卷烟纸）构成违法，无论是否由买方自用。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品（本段包括卷烟纸）",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "任何销售者",
+      "action": "不得销售",
+      "conditions": "买方未满18岁；不限自用",
+      "exceptions": "可证明已采取一切合理预防措施并尽到一切应有注意（due diligence）。",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F030",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L246",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "The law states that it is an offence for any person to sell any tobacco products (including cigarette papers) to a person under the age of 18, whether or not it was for their own use. This is a strict liability offence, which means that the owner of the business can be held responsible, as well as the member of staff who made the sale. If you are charged with this offence, you have the defence that you took all reasonable precautions and exercised all due diligence to avoid committing the offence. This is commonly known as the 'due diligence' defence. The 'Keeping within the law' section of this guide includes steps that can be taken to provide a 'due diligence' defence.",
+      "statement": "指引将上述向未满18岁者销售定性为严格责任违法；除售货员工外，业主也可能承担责任。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品（本段包括卷烟纸）",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement",
+        "age"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "summary",
+        "inventory"
+      ],
+      "date": null,
+      "actor": "业主及经手员工",
+      "action": "可能承担责任",
+      "conditions": "员工向未满18岁者销售",
+      "exceptions": "可证明已采取一切合理预防措施并尽到一切应有注意（due diligence）。",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F031",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L246",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "The law states that it is an offence for any person to sell any tobacco products (including cigarette papers) to a person under the age of 18, whether or not it was for their own use. This is a strict liability offence, which means that the owner of the business can be held responsible, as well as the member of staff who made the sale. If you are charged with this offence, you have the defence that you took all reasonable precautions and exercised all due diligence to avoid committing the offence. This is commonly known as the 'due diligence' defence. The 'Keeping within the law' section of this guide includes steps that can be taken to provide a 'due diligence' defence.",
+      "statement": "被控上述销售违法者可援引应有注意抗辩，须同时证明采取一切合理预防措施并尽到一切应有注意。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品（本段包括卷烟纸）",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "被控者",
+      "action": "可提出 due diligence 抗辩",
+      "conditions": "被控向未满18岁者销售",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F032",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L248-L250",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "You must display a notice that states:\n\nIT IS ILLEGAL TO SELL TOBACCO PRODUCTS TO ANYONE UNDER THE AGE OF 18",
+      "statement": "烟草销售者须展示指明向未满18岁者出售烟草制品违法的指定告示。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "展示指定英文告示",
+      "conditions": "旧告示适用期间",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F033",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L252",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "The notice must be displayed in a prominent position and be easily visible at the point of sale. The notice must be no less than 297 mm x 420 mm (A3) and the characters must be no less than 36 mm in height. Your local Trading Standards Service or your tobacco supplier may be able to provide a notice for you to use. It is an offence if you do not have the required notice on display, although the 'due diligence' defence is available to you. The sign must be displayed until midnight on 31 December, at which point it must be replaced by the new sign (see below).",
+      "statement": "旧告示须在销售点显著且容易看见的位置展示。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "在销售点显著展示",
+      "conditions": "旧告示适用期间；换牌句本身未写年份",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F034",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L252",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "The notice must be displayed in a prominent position and be easily visible at the point of sale. The notice must be no less than 297 mm x 420 mm (A3) and the characters must be no less than 36 mm in height. Your local Trading Standards Service or your tobacco supplier may be able to provide a notice for you to use. It is an offence if you do not have the required notice on display, although the 'due diligence' defence is available to you. The sign must be displayed until midnight on 31 December, at which point it must be replaced by the new sign (see below).",
+      "statement": "旧告示尺寸不得小于297 mm × 420 mm（A3）。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "满足告示最小尺寸",
+      "conditions": "旧告示适用期间；换牌句本身未写年份",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F035",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L252",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "The notice must be displayed in a prominent position and be easily visible at the point of sale. The notice must be no less than 297 mm x 420 mm (A3) and the characters must be no less than 36 mm in height. Your local Trading Standards Service or your tobacco supplier may be able to provide a notice for you to use. It is an offence if you do not have the required notice on display, although the 'due diligence' defence is available to you. The sign must be displayed until midnight on 31 December, at which point it must be replaced by the new sign (see below).",
+      "statement": "旧告示字符高度不得低于36 mm。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "满足字符高度要求",
+      "conditions": "旧告示适用期间；换牌句本身未写年份",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F036",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L252",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "The notice must be displayed in a prominent position and be easily visible at the point of sale. The notice must be no less than 297 mm x 420 mm (A3) and the characters must be no less than 36 mm in height. Your local Trading Standards Service or your tobacco supplier may be able to provide a notice for you to use. It is an offence if you do not have the required notice on display, although the 'due diligence' defence is available to you. The sign must be displayed until midnight on 31 December, at which point it must be replaced by the new sign (see below).",
+      "statement": "未展示所需旧告示构成违法，但可援引应有注意抗辩。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "不得不展示告示",
+      "conditions": "旧告示适用期间；换牌句本身未写年份",
+      "exceptions": "可证明已采取一切合理预防措施并尽到一切应有注意（due diligence）。",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F037",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L252",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "The notice must be displayed in a prominent position and be easily visible at the point of sale. The notice must be no less than 297 mm x 420 mm (A3) and the characters must be no less than 36 mm in height. Your local Trading Standards Service or your tobacco supplier may be able to provide a notice for you to use. It is an offence if you do not have the required notice on display, although the 'due diligence' defence is available to you. The sign must be displayed until midnight on 31 December, at which point it must be replaced by the new sign (see below).",
+      "statement": "旧告示须展示至12月31日午夜，届时更换新告示。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "在所述时点更换告示",
+      "conditions": "旧告示适用期间；换牌句本身未写年份",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F038",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L254-L258",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "If you sell vaping or nicotine products, you may wish to display a poster advising customers that you will not sell to under-18s:\n\nVaping and nicotine products 18+ only. If you look 25 or under, we'll ask for proof of age \n\nNote:  unlike the tobacco poster, this is not a legal requirement and is simply suggested wording.",
+      "statement": "雾化及尼古丁产品的18+海报告示属自愿；“看起来25岁或以下将核验年龄”仅是建议措辞。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "雾化或尼古丁产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "可选择展示建议海报",
+      "conditions": "销售雾化或尼古丁产品",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引建议，非强制要求"
+    },
+    {
+      "fact_id": "LOCAL-F039",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L260-L264",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "From 1 January 2027, you must display a notice in a prominent position, at each point of sale on the premises, stating:\n\nIt is illegal to sell tobacco products to anyone born on or after 1 January 2009 \n\nMae'n anghyfreithlon gwerthu cynhyrchion tybaco i unrhyw un a anwyd ar neu ar ôl 1 Ionawr 2009",
+      "statement": "自2027年1月1日起，每个销售点均须在显著位置展示所引英、威双语出生日期限制告示。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2027-01-01",
+      "actor": "销售者",
+      "action": "展示指定新告示",
+      "conditions": "场所内每个销售点",
+      "exceptions": "可证明已采取一切合理措施避免违法。",
+      "legal_status": "指引列明自2027-01-01适用；截至截点尚未到所列日期"
+    },
+    {
+      "fact_id": "LOCAL-F040",
+      "source_id": "LOCAL",
+      "kind": "event",
+      "locator": "L260-L264",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "From 1 January 2027, you must display a notice in a prominent position, at each point of sale on the premises, stating:\n\nIt is illegal to sell tobacco products to anyone born on or after 1 January 2009 \n\nMae'n anghyfreithlon gwerthu cynhyrchion tybaco i unrhyw un a anwyd ar neu ar ôl 1 Ionawr 2009",
+      "statement": "新烟草销售告示要求于2027年1月1日启动。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2027-01-01",
+      "event_type": "新告示启用",
+      "legal_status": "指引列明自2027-01-01适用；截至截点尚未到所列日期",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F041",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L266",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "Each notice must be a minimum of 297 mm by 420 mm, and each character within the notice must be a minimum of 12 mm high.",
+      "statement": "新告示尺寸至少为297 mm × 420 mm。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2027-01-01",
+      "actor": "销售者",
+      "action": "满足告示最小尺寸",
+      "conditions": "新告示适用期间",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引列明自2027-01-01适用；截至截点尚未到所列日期"
+    },
+    {
+      "fact_id": "LOCAL-F042",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L266",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "Each notice must be a minimum of 297 mm by 420 mm, and each character within the notice must be a minimum of 12 mm high.",
+      "statement": "新告示每个字符至少高12 mm。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2027-01-01",
+      "actor": "销售者",
+      "action": "满足最小字符高度",
+      "conditions": "新告示适用期间",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引列明自2027-01-01适用；截至截点尚未到所列日期"
+    },
+    {
+      "fact_id": "LOCAL-F043",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L268",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF SALE NOTICES",
+      "quote": "It is an offence not to display the required notice, unless you can demonstrate that you took all reasonable steps to avoid committing the offence.",
+      "statement": "不展示所需新告示构成违法，除非能证明已采取一切合理措施避免违法。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "执法与抗辩",
+      "topics": [
+        "enforcement",
+        "age"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "summary",
+        "inventory",
+        "timeline"
+      ],
+      "date": "2027-01-01",
+      "actor": "销售者",
+      "action": "须展示新告示",
+      "conditions": "新告示适用期间",
+      "exceptions": "能证明已采取一切合理措施避免违法。",
+      "legal_status": "指引列明自2027-01-01适用；截至截点尚未到所列日期"
+    },
+    {
+      "fact_id": "LOCAL-F044",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L272",
+      "pinpoint": "Trading standards guidance 280809 / PROXY PURCHASING",
+      "quote": "Anyone aged 18 or over who buys, or attempts to buy, a vaping or nicotine product on behalf of a person under 18 commits an offence.",
+      "statement": "年满18岁者替未满18岁者购买或试图购买雾化或尼古丁产品构成违法。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "雾化或尼古丁产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "成年购买者",
+      "action": "不得代购或试图代购",
+      "conditions": "代购者年满18岁、受益人未满18岁",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F045",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L274",
+      "pinpoint": "Trading standards guidance 280809 / PROXY PURCHASING",
+      "quote": "From 1 January 2027, anyone aged 18 or over who buys, or attempts to buy, a tobacco product, a herbal smoking product or cigarette papers on behalf of someone who was born on or after 1 January 2009 commits an offence.",
+      "statement": "自2027年1月1日起，年满18岁者替2009年1月1日或以后出生者购买或试图购买所列三类产品构成违法。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2027-01-01",
+      "actor": "成年购买者",
+      "action": "不得代购或试图代购",
+      "conditions": "代购者年满18岁、受益人出生于2009-01-01或之后",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引列明自2027-01-01适用；截至截点尚未到所列日期"
+    },
+    {
+      "fact_id": "LOCAL-F046",
+      "source_id": "LOCAL",
+      "kind": "event",
+      "locator": "L274",
+      "pinpoint": "Trading standards guidance 280809 / PROXY PURCHASING",
+      "quote": "From 1 January 2027, anyone aged 18 or over who buys, or attempts to buy, a tobacco product, a herbal smoking product or cigarette papers on behalf of someone who was born on or after 1 January 2009 commits an offence.",
+      "statement": "按受益人出生日期判断的成年代购限制自2027年1月1日起启动。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸",
+      "family": "销售年龄",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2027-01-01",
+      "event_type": "代购限制启动",
+      "legal_status": "指引列明自2027-01-01适用；截至截点尚未到所列日期",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F047",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L278",
+      "pinpoint": "Trading standards guidance 280809 / PROXY PURCHASING",
+      "quote": "It is the buyer (and not you as the trader) who commits an offence under these circumstances. However, be aware of young people loitering outside your premises; they may ask adult customers to buy these products for them. It is advisable to refuse such sales.",
+      "statement": "就上述代购行为，构成该项违法的是买方而非交易商。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "成年代购者",
+      "action": "承担代购违法责任",
+      "conditions": "符合对应产品的成年代购条件",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F048",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L278",
+      "pinpoint": "Trading standards guidance 280809 / PROXY PURCHASING",
+      "quote": "It is the buyer (and not you as the trader) who commits an offence under these circumstances. However, be aware of young people loitering outside your premises; they may ask adult customers to buy these products for them. It is advisable to refuse such sales.",
+      "statement": "指引建议商家拒绝涉嫌由成年人替受限年轻人购买的交易。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "建议拒售",
+      "conditions": "有代购迹象",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引建议，非强制要求"
+    },
+    {
+      "fact_id": "LOCAL-F049",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L282",
+      "pinpoint": "Trading standards guidance 280809 / IS IT LEGAL TO SELL SINGLE CIGARETTES?",
+      "quote": "No. A packet of cigarettes must contain a minimum of 20 cigarettes. It is an offence to sell cigarettes to any person other than in their original packaging (that is, in the retail packaging in which they were supplied to you). This means you must not split a pack and sell in lesser quantities.",
+      "statement": "每包卷烟至少须含20支。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "卷烟",
+      "family": "包装",
+      "topics": [
+        "packaging",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers",
+        "structure",
+        "execution"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "每包至少20支",
+      "conditions": "卷烟零售",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F050",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L282",
+      "pinpoint": "Trading standards guidance 280809 / IS IT LEGAL TO SELL SINGLE CIGARETTES?",
+      "quote": "No. A packet of cigarettes must contain a minimum of 20 cigarettes. It is an offence to sell cigarettes to any person other than in their original packaging (that is, in the retail packaging in which they were supplied to you). This means you must not split a pack and sell in lesser quantities.",
+      "statement": "卷烟仅可按供给零售商的原零售包装出售，不得拆包少量或单支销售。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "卷烟",
+      "family": "包装",
+      "topics": [
+        "packaging",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers",
+        "structure",
+        "execution"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "只按原包装销售",
+      "conditions": "售予任何人",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F051",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L286",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF THE PERSON MAKING THE SALE",
+      "quote": "If you employ young people under the age of 18 in your business and comply with child employment legal requirements, they are not restricted from selling tobacco products, herbal smoking products, cigarette papers, vaping or nicotine products, provided that the customer is over the minimum legal age to buy.",
+      "statement": "如雇主符合童工雇用要求且顾客超过法定最低购买年龄，未满18岁雇员不因自身年龄而被禁止销售所列产品。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "未满18岁雇员",
+      "action": "可以销售",
+      "conditions": "合法雇用；顾客 over the minimum legal age to buy",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F052",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L288",
+      "pinpoint": "Trading standards guidance 280809 / AGE OF THE PERSON MAKING THE SALE",
+      "quote": "However, leaving unsupervised young people to sell these products is not recommended as they may find it difficult to refuse customers in their own age group.",
+      "statement": "指引不建议让年轻雇员在无人监督时销售这些产品。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "雇主",
+      "action": "建议监督年轻雇员销售",
+      "conditions": "雇用年轻人售卖所列产品",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引建议，非强制要求"
+    },
+    {
+      "fact_id": "LOCAL-F053",
+      "source_id": "LOCAL",
+      "kind": "definition",
+      "locator": "L292",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "The T&amp;V Act sets out the legal consequences of using free distribution or substantial discounts as means to promote a tobacco product, a herbal smoking product, cigarette papers a vaping or a nicotine product; these are collectively called 'relevant products'.",
+      "statement": "指引在促销部分将烟草制品、草本吸烟制品、卷烟纸、雾化或尼古丁产品合称 relevant products。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "date": null,
+      "term": "relevant products"
+    },
+    {
+      "fact_id": "LOCAL-F054",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L294-L296",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "You must not:\n\nGive away a relevant product free of charge where the purpose or effect is to promote that product",
+      "statement": "免费赠送相关产品的目的或效果是推广该产品时，不得赠送。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "促销",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "赠送者",
+      "action": "不得免费赠送",
+      "conditions": "目的或效果是推广该产品",
+      "exceptions": "就免费赠送雾化或尼古丁产品或其优惠券的指控，按与公共机构的正式协议或合同办事可抗辩。",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F055",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L298",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "Give away a coupon with a view to promoting a relevant product. A coupon means any item, whether physical or electronic, that can be redeemed (on its own or in combination with another item) for a product, service, cash, or any other benefit",
+      "statement": "不得为推广相关产品而免费赠送优惠券。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "促销",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "赠券者",
+      "action": "不得免费赠券",
+      "conditions": "旨在推广相关产品",
+      "exceptions": "就免费赠送雾化或尼古丁产品或其优惠券的指控，按与公共机构的正式协议或合同办事可抗辩。",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F056",
+      "source_id": "LOCAL",
+      "kind": "definition",
+      "locator": "L298",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "Give away a coupon with a view to promoting a relevant product. A coupon means any item, whether physical or electronic, that can be redeemed (on its own or in combination with another item) for a product, service, cash, or any other benefit",
+      "statement": "优惠券包括可单独或与其他物品合用以换取产品、服务、现金或其他利益的实物或电子物品。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "date": null,
+      "term": "coupon"
+    },
+    {
+      "fact_id": "LOCAL-F057",
+      "source_id": "LOCAL",
+      "kind": "observation",
+      "locator": "L300-L302",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "Examples of promotional practices that are effectively no longer permitted include:\n\nHanding out free vape samples in a shopping centre",
+      "statement": "指引将“在购物中心派发免费雾化样品”列为不再允许的促销实例，并非执法个案。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "雾化产品",
+      "family": "促销",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "method": "核对地方政府交易标准指引文字；不是执法或市场观测数据。"
+    },
+    {
+      "fact_id": "LOCAL-F058",
+      "source_id": "LOCAL",
+      "kind": "observation",
+      "locator": "L300-L304",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "Examples of promotional practices that are effectively no longer permitted include:\n\nHanding out free vape samples in a shopping centre\n\nDistributing free nicotine pouches to attract new customers",
+      "statement": "指引将“为吸引新顾客免费派发尼古丁袋”列为不再允许的促销实例，并非执法个案。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "尼古丁袋",
+      "family": "促销",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "method": "核对地方政府交易标准指引文字；不是执法或市场观测数据。"
+    },
+    {
+      "fact_id": "LOCAL-F059",
+      "source_id": "LOCAL",
+      "kind": "observation",
+      "locator": "L300-L306",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "Examples of promotional practices that are effectively no longer permitted include:\n\nHanding out free vape samples in a shopping centre\n\nDistributing free nicotine pouches to attract new customers\n\nGiving away cigarette papers as a free gift to promote other relevant products",
+      "statement": "指引将“赠送卷烟纸以推广其他相关产品”列为不再允许的促销实例，并非执法个案。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "卷烟纸",
+      "family": "促销",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "method": "核对地方政府交易标准指引文字；不是执法或市场观测数据。"
+    },
+    {
+      "fact_id": "LOCAL-F060",
+      "source_id": "LOCAL",
+      "kind": "observation",
+      "locator": "L300-L308",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "Examples of promotional practices that are effectively no longer permitted include:\n\nHanding out free vape samples in a shopping centre\n\nDistributing free nicotine pouches to attract new customers\n\nGiving away cigarette papers as a free gift to promote other relevant products\n\nPromotions such as 'Buy a vape and get a free e-liquid'",
+      "statement": "指引将“买雾化产品送烟液”列为不再允许的促销实例，并非执法个案。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "雾化产品、烟液",
+      "family": "促销",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "method": "核对地方政府交易标准指引文字；不是执法或市场观测数据。"
+    },
+    {
+      "fact_id": "LOCAL-F061",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L310",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "If you are charged with an offence of giving away a vaping or nicotine product or a coupon for one of these products, you have a defence available that you were acting in accordance with a formal agreement or contract you had with a public authority. For example, free distribution within a smoking cessation service to support individuals to quit smoking tobacco products.",
+      "statement": "被控赠送雾化或尼古丁产品或其优惠券时，可依据与公共机构订立并依约履行的正式协议或合同抗辩；戒烟服务是例子而非一般豁免。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "雾化或尼古丁产品",
+      "family": "促销",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "date": null,
+      "actor": "被控赠送者",
+      "action": "可援引协议或合同抗辩",
+      "conditions": "所控行为为赠送产品或其券；按正式协议或合同办事",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F062",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L312-L314",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "It is also an offence to:\n\nSell a relevant product at a substantial discount where the purpose or effect is to promote that product",
+      "statement": "以大幅折扣销售相关产品且目的或效果是推广该产品，构成违法。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "不得以大幅折扣促销",
+      "conditions": "目的或效果是推广该产品",
+      "exceptions": "正常交易与真实折扣的判断见L318。",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F063",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L312-L316",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "It is also an offence to:\n\nSell a relevant product at a substantial discount where the purpose or effect is to promote that product\n\nSell or provide a coupon at a substantial discount for the purchase of relevant products",
+      "statement": "以大幅折扣出售或提供用于购买相关产品的优惠券构成违法。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "date": null,
+      "actor": "销售者",
+      "action": "不得以大幅折扣售券或供券",
+      "conditions": "优惠券用于购买相关产品",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F064",
+      "source_id": "LOCAL",
+      "kind": "observation",
+      "locator": "L318",
+      "pinpoint": "Trading standards guidance 280809 / FREE DISTRIBUTION AND PRODUCT DISCOUNTS",
+      "quote": "The T&amp;V Act does not specify a particular percentage that automatically amounts to a 'substantial discount'. However, a price that is much lower than your normal selling price, and could not reasonably be regarded as a genuine discount or part of normal trading practice (such as a genuine stock clearance reduction), is likely to be caught by the offence.",
+      "statement": "指引称法律未规定自动构成 substantial discount 的固定百分比；远低于通常售价且无法合理视为真实折扣或正常交易的价格很可能落入禁令，真实清仓降价是正常交易的例子。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "促销",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "method": "核对地方政府交易标准指引文字；不是执法或市场观测数据。",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F065",
+      "source_id": "LOCAL",
+      "kind": "observation",
+      "locator": "L322",
+      "pinpoint": "Trading standards guidance 280809 / VENDING MACHINES",
+      "quote": "Previous legislation already banned the sale of tobacco from vending machines. The T&amp;V Act replaces that legislation and now covers a wider range of products that must not be sold from vending machines.",
+      "statement": "指引称旧立法已禁止通过自动售货机售烟，2026年法取代该立法并扩大产品范围；未指明旧法编号。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品",
+      "family": "渠道准入",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "method": "核对地方政府交易标准指引文字；不是执法或市场观测数据。",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F066",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L324-L334",
+      "pinpoint": "Trading standards guidance 280809 / VENDING MACHINES",
+      "quote": "If you manage or control premises and you allow a vending machine to be used to sell or dispense relevant products to customers, you commit an offence. You must not, therefore, allow customers to obtain the following products from a vending machine on your premises:\n\nTobacco products\n\nHerbal smoking products\n\nCigarette papers\n\nVaping products\n\nNicotine products",
+      "statement": "管理或控制场所的人若允许顾客通过场内自动售货机购买或领取所列产品，即构成违法。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "渠道准入",
+      "topics": [
+        "access",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "场所管理者或控制者",
+      "action": "不得允许向顾客售卖或分发",
+      "conditions": "管理或控制场所；顾客从机器购买或领取",
+      "exceptions": "仅明示雾化产品机器例外：精神健康医院内全部或主要供住院患者使用的区域。",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    },
+    {
+      "fact_id": "LOCAL-F067",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L336",
+      "pinpoint": "Trading standards guidance 280809 / VENDING MACHINES",
+      "quote": "You can use a vending machine to store these products, but customers must not be able to access it to buy or receive them.",
+      "statement": "可使用自动售货机储存所列产品，条件是顾客不能使用机器购买或领取产品。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸、雾化或尼古丁产品",
+      "family": "渠道准入",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "actor": "场所管理者或控制者",
+      "action": "可用机器储存",
+      "conditions": "顾客无法使用机器购买或领取产品",
+      "exceptions": "所给材料未载其他例外",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核"
+    },
+    {
+      "fact_id": "LOCAL-F068",
+      "source_id": "LOCAL",
+      "kind": "rule",
+      "locator": "L338",
+      "pinpoint": "Trading standards guidance 280809 / VENDING MACHINES",
+      "quote": "This offence does not apply to vaping product vending machines in areas of mental health hospitals that are intended wholly or mainly for inpatients.",
+      "statement": "雾化产品自动售货机设在精神健康医院内全部或主要供住院患者使用的区域时，不适用上述售货机违法规定。",
+      "jurisdiction": "Wales（威尔士）",
+      "product": "雾化产品",
+      "family": "渠道准入",
+      "topics": [
+        "access",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "actor": "场所管理者或控制者",
+      "action": "该机器不适用上述违法规定",
+      "conditions": "精神健康医院；区域全部或主要供住院患者使用",
+      "exceptions": "未说明该例外覆盖其他产品或医院其他区域。",
+      "legal_status": "指引作为适用规则陈述；截至截点的法定效力未核",
+      "instrument_id": "UK | Tobacco and Vapes Act 2026 | 2026（指引所引版本，正式章号未载）"
+    }
+  ],
+  "origin_id": "Isle of Anglesey County Council | Trading standards guidance 280809 | Tobacco and vapes",
+  "version_status": "uncertain",
+  "version_basis": "快照L61、L120–126、L144及L150标明发布页面、编号、标题和地域。来源无发布日期或修订日，L196、L260及L274仅标明特定规则的启动日。未提供法规原文、分条启动文书或截至2026-12-22的网页版本记录，不能据此确认截点效力。",
+  "dataset_id": null,
+  "gap": "已读L1–L341。排除Cookie、导航、分享等页面元素；未将指引示例当作执法统计。L146页首括注可能被读作2027年出生日期限制亦及雾化产品，L162、L196–202与L272–274分别列出不同产品的门槛，故未据摘要将出生日期限制扩及雾化产品。L340仅有展示及标价章节标题；缺展示例外、标价正文及后续章节。一次性产品仅有总述。应核对正式文书编号、适用定义、分条生效、过渡及处罚条文；所载法院命令系制度而非实际案件。无法由材料查明是否另有上游指引发布者。"
+}

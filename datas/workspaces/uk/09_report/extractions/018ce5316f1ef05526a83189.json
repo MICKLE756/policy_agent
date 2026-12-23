@@ -1,0 +1,2090 @@
+{
+  "Facts": [
+    {
+      "fact_id": "VPDINTRO-F001",
+      "source_id": "VPDINTRO",
+      "locator": "L114",
+      "pinpoint": "Policy paper",
+      "quote": "Published 26 November 2025",
+      "statement": "HMRC于2025年11月26日发布本政策文件。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "event",
+      "date": "2025-11-26",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "timeline",
+        "sources"
+      ],
+      "event_type": "政策文件发布",
+      "legal_status": "已发布"
+    },
+    {
+      "fact_id": "VPDINTRO-F002",
+      "source_id": "VPDINTRO",
+      "locator": "L146",
+      "pinpoint": "Who is likely to be affected",
+      "quote": "UK manufacturers of vaping products, importers of vaping products, retailers and wholesalers selling vaping products, packagers and distributors, stakeholders in the nicotine supply chain and consumers who buy and or use vaping products.",
+      "statement": "HMRC列出的可能受影响者包括英国制造商、进口商、销售雾化产品的零售商和批发商、包装商、分销商、尼古丁供应链相关方，以及购买或使用产品的消费者。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "market",
+        "retail",
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline",
+        "structure"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F003",
+      "source_id": "VPDINTRO",
+      "locator": "L150",
+      "pinpoint": "General description of the measure",
+      "quote": "Vaping Products Duty ( VPD ) is a new excise duty on vaping products.",
+      "statement": "文件将Vaping Products Duty（VPD）界定为针对雾化产品的新消费税。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "definition",
+      "date": null,
+      "topics": [
+        "tax",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "summary",
+        "inventory"
+      ],
+      "term": "Vaping Products Duty ( VPD )"
+    },
+    {
+      "fact_id": "VPDINTRO-F004",
+      "source_id": "VPDINTRO",
+      "locator": "L152",
+      "pinpoint": "General description of the measure",
+      "quote": "The duty will apply to vaping liquid which contains nicotine and either or both glycerine and glycol or any liquid that is intended to be vapourised by a vape and is not a medical or tobacco product.",
+      "statement": "拟议VPD覆盖两类液体：含尼古丁且含甘油、二醇或两者的雾化液；或拟用雾化器汽化且不属于医疗产品或烟草制品的液体。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "rule",
+      "date": null,
+      "topics": [
+        "tax",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "summary",
+        "inventory",
+        "features"
+      ],
+      "actor": "VPD征税机关",
+      "action": "按液体范围征税",
+      "conditions": "符合任一分支，且产品在英国生产或进口英国",
+      "exceptions": "第二分支排除医疗产品和烟草制品；不将此限定外推至第一分支",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F005",
+      "source_id": "VPDINTRO",
+      "locator": "L154",
+      "pinpoint": "General description of the measure",
+      "quote": "It will be charged on vaping products that are produced in, or imported into, the United Kingdom.",
+      "statement": "拟议VPD针对在英国生产或进口英国的应税雾化产品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "rule",
+      "date": null,
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "summary",
+        "inventory"
+      ],
+      "actor": "VPD征税机关",
+      "action": "按生产地或进口行为征税",
+      "conditions": "英国生产或进口英国；液体范围见L152",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F006",
+      "source_id": "VPDINTRO",
+      "locator": "L156",
+      "pinpoint": "General description of the measure",
+      "quote": "VPD will be charged a flat rate of £2.20 per 10 millilitres of vaping liquid, regardless of how much nicotine is contained in the product.",
+      "statement": "拟议统一税率为每10毫升雾化液£2.20，不按尼古丁含量分档。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "rule",
+      "date": null,
+      "topics": [
+        "tax",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "summary",
+        "inventory",
+        "features"
+      ],
+      "actor": "VPD征税机关",
+      "action": "对雾化液按体积计税",
+      "conditions": "L152所述液体，在英国生产或进口英国",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实",
+      "value": 2.2,
+      "unit": "GBP/10 mL"
+    },
+    {
+      "fact_id": "VPDINTRO-F007",
+      "source_id": "VPDINTRO",
+      "locator": "L160",
+      "pinpoint": "Policy objective",
+      "quote": "The government is committed to reducing the affordability and appeal of vaping products, particularly among young people and non-smokers, while maintaining the financial incentive for smokers to switch to less harmful alternatives.",
+      "statement": "政府希望降低雾化产品的可负担性及吸引力，特别是对年轻人和非吸烟者。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "age"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "features"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F008",
+      "source_id": "VPDINTRO",
+      "locator": "L160",
+      "pinpoint": "Policy objective",
+      "quote": "The government is committed to reducing the affordability and appeal of vaping products, particularly among young people and non-smokers, while maintaining the financial incentive for smokers to switch to less harmful alternatives.",
+      "statement": "政府希望保留吸烟者改用危害较低替代品的经济激励。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "features"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F009",
+      "source_id": "VPDINTRO",
+      "locator": "L162",
+      "pinpoint": "Policy objective",
+      "quote": "VPD is being introduced to reduce the number of people taking up vaping, particularly non-smokers and young people, by reducing affordability.",
+      "statement": "VPD旨在通过降低可负担性减少开始使用雾化产品的人，尤其是非吸烟者和年轻人。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "age"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "features"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F010",
+      "source_id": "VPDINTRO",
+      "locator": "L164",
+      "pinpoint": "Policy objective",
+      "quote": "The flat rate is intended to simplify calculations, reporting, and compliance for both businesses and HMRC, alongside reducing the risk of errors or disputes over product classification based on nicotine content.",
+      "statement": "政府采用统一税率，意在简化企业和HMRC的计算、申报与合规工作。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "features"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F011",
+      "source_id": "VPDINTRO",
+      "locator": "L164",
+      "pinpoint": "Policy objective",
+      "quote": "The flat rate is intended to simplify calculations, reporting, and compliance for both businesses and HMRC, alongside reducing the risk of errors or disputes over product classification based on nicotine content.",
+      "statement": "统一税率意在降低按尼古丁含量分类所致错误或争议的风险。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "features"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F012",
+      "source_id": "VPDINTRO",
+      "locator": "L168",
+      "pinpoint": "Background to the measure",
+      "quote": "At Spring Budget 2024, the introduction of a new excise duty on vaping products was announced and a consultation was held on the design and structure of the duty. This was then confirmed at Autumn Budget 2024.",
+      "statement": "英国在2024年春季预算中宣布引入雾化产品消费税。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "event",
+      "date": "Spring Budget 2024",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "timeline"
+      ],
+      "event_type": "预算宣布",
+      "legal_status": "已宣布"
+    },
+    {
+      "fact_id": "VPDINTRO-F013",
+      "source_id": "VPDINTRO",
+      "locator": "L168",
+      "pinpoint": "Background to the measure",
+      "quote": "At Spring Budget 2024, the introduction of a new excise duty on vaping products was announced and a consultation was held on the design and structure of the duty. This was then confirmed at Autumn Budget 2024.",
+      "statement": "英国就拟征消费税的设计和结构举行了咨询。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "feedback"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "timeline"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F014",
+      "source_id": "VPDINTRO",
+      "locator": "L168",
+      "pinpoint": "Background to the measure",
+      "quote": "At Spring Budget 2024, the introduction of a new excise duty on vaping products was announced and a consultation was held on the design and structure of the duty. This was then confirmed at Autumn Budget 2024.",
+      "statement": "英国在2024年秋季预算中确认了引入新税的安排。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "event",
+      "date": "Autumn Budget 2024",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "timeline"
+      ],
+      "event_type": "预算确认",
+      "legal_status": "已确认政策，不等于立法生效"
+    },
+    {
+      "fact_id": "VPDINTRO-F015",
+      "source_id": "VPDINTRO",
+      "locator": "L170",
+      "pinpoint": "Background to the measure",
+      "quote": "Following feedback gathered during the consultation, the previous tiered rates structure were replaced with a flat rate, to align with the majority of international counterparts and make VPD simpler to administer.",
+      "statement": "咨询反馈后，税制设计由分档改为统一税率，理由是与多数国际同类安排一致并简化征管。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "feedback",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "timeline",
+        "features"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F016",
+      "source_id": "VPDINTRO",
+      "locator": "L172",
+      "pinpoint": "Background to the measure",
+      "quote": "Primary legislation is included in Finance Bill 2025-26. Secondary legislation is anticipated to be laid in March 2026 to set out further details.",
+      "statement": "政策文件称，一级立法内容已纳入Finance Bill 2025-26（财政法案草案）。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "timeline",
+        "inventory",
+        "important-laws"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F017",
+      "source_id": "VPDINTRO",
+      "locator": "L172",
+      "pinpoint": "Background to the measure",
+      "quote": "Primary legislation is included in Finance Bill 2025-26. Secondary legislation is anticipated to be laid in March 2026 to set out further details.",
+      "statement": "HMRC预计将在2026年3月提交载明细节的二级立法。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "event",
+      "date": "2026-03",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "timeline",
+        "outlook"
+      ],
+      "event_type": "预计提交",
+      "legal_status": "预计，未证实已提交"
+    },
+    {
+      "fact_id": "VPDINTRO-F018",
+      "source_id": "VPDINTRO",
+      "locator": "L178",
+      "pinpoint": "Operative date",
+      "quote": "The duty will take effect from 1 October 2026, with registrations opening on 1 April 2026.",
+      "statement": "文件将VPD登记开放日列为2026年4月1日。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "event",
+      "date": "2026-04-01",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "timeline",
+        "summary",
+        "execution"
+      ],
+      "event_type": "计划开放登记",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F019",
+      "source_id": "VPDINTRO",
+      "locator": "L178",
+      "pinpoint": "Operative date",
+      "quote": "The duty will take effect from 1 October 2026, with registrations opening on 1 April 2026.",
+      "statement": "文件将VPD起征日列为2026年10月1日。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "event",
+      "date": "2026-10-01",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "timeline",
+        "summary",
+        "inventory"
+      ],
+      "event_type": "计划起征",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F020",
+      "source_id": "VPDINTRO",
+      "locator": "L182",
+      "pinpoint": "Current law",
+      "quote": "There is currently no excise duty levied on vaping products — this is a new excise duty.",
+      "statement": "文件发布时，英国未对雾化产品征收消费税。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": "2025-11-26",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "timeline",
+        "inventory"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F021",
+      "source_id": "VPDINTRO",
+      "locator": "L184",
+      "pinpoint": "Current law",
+      "quote": "VPD will become part of the existing excise regime set out in the Customs and Excise Management Act 1979 ( CEMA ).",
+      "statement": "HMRC称，VPD将纳入Customs and Excise Management Act 1979（CEMA）所规定的现有消费税体系。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "structure",
+        "important-laws"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F022",
+      "source_id": "VPDINTRO",
+      "locator": "L188",
+      "pinpoint": "Proposed revisions",
+      "quote": "There are no proposed revisions as this is a new excise duty.",
+      "statement": "文件因VPD属于新税，在“Proposed revisions”小节称没有拟修订的既有税项。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "inventory"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F023",
+      "source_id": "VPDINTRO",
+      "locator": "L190",
+      "pinpoint": "Proposed revisions",
+      "quote": "Amendments will be made to various sections contained in CEMA and Finance Acts to recognise VPD as an excise duty and to give HMRC officers enforcement powers. Full details can be found in the schedules accompanying the VPD clauses.",
+      "statement": "政府拟修改CEMA及Finance Acts的若干条文，以承认VPD为消费税。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F024",
+      "source_id": "VPDINTRO",
+      "locator": "L190",
+      "pinpoint": "Proposed revisions",
+      "quote": "Amendments will be made to various sections contained in CEMA and Finance Acts to recognise VPD as an excise duty and to give HMRC officers enforcement powers. Full details can be found in the schedules accompanying the VPD clauses.",
+      "statement": "政府拟通过修法赋予HMRC人员执法权，具体内容指向VPD条款随附的附表。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution",
+        "important-laws",
+        "needs"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F025",
+      "source_id": "VPDINTRO",
+      "locator": "L194-L201",
+      "pinpoint": "Exchequer impact (£ million)",
+      "quote": "Exchequer impact (£ million)\n\n 2025 to 2026 | \n 2026 to 2027 | \n 2027 to 2028 | \n 2028 to 2029 | \n 2029 to 2030 | \n 2030 to 2031 |",
+      "statement": "国库影响表以百万英镑为单位，按2025至2026至2030至2031六个财政年度依次列示。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook",
+        "sources"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F026",
+      "source_id": "VPDINTRO",
+      "locator": "L194-L208",
+      "pinpoint": "Exchequer impact (£ million)",
+      "quote": "Exchequer impact (£ million)\n\n 2025 to 2026 | \n 2026 to 2027 | \n 2027 to 2028 | \n 2028 to 2029 | \n 2029 to 2030 | \n 2030 to 2031 | \n\n -50 | \n +135 | \n +400 | \n +465 | \n +530 | \n +565 |",
+      "statement": "2025 to 2026财政年度，VPD对国库的预计影响为-50百万英镑。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "value": -50,
+      "unit": "百万英镑",
+      "population": "英国国库",
+      "denominator": "不适用：绝对量",
+      "period": "2025 to 2026",
+      "method": "按表头与数值的原序第1列配对；Budget 2025表4.2预测，经Office for Budget Responsibility认证，非实收。"
+    },
+    {
+      "fact_id": "VPDINTRO-F027",
+      "source_id": "VPDINTRO",
+      "locator": "L194-L208",
+      "pinpoint": "Exchequer impact (£ million)",
+      "quote": "Exchequer impact (£ million)\n\n 2025 to 2026 | \n 2026 to 2027 | \n 2027 to 2028 | \n 2028 to 2029 | \n 2029 to 2030 | \n 2030 to 2031 | \n\n -50 | \n +135 | \n +400 | \n +465 | \n +530 | \n +565 |",
+      "statement": "2026 to 2027财政年度，VPD对国库的预计影响为+135百万英镑。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "value": 135,
+      "unit": "百万英镑",
+      "population": "英国国库",
+      "denominator": "不适用：绝对量",
+      "period": "2026 to 2027",
+      "method": "按表头与数值的原序第2列配对；Budget 2025表4.2预测，经Office for Budget Responsibility认证，非实收。"
+    },
+    {
+      "fact_id": "VPDINTRO-F028",
+      "source_id": "VPDINTRO",
+      "locator": "L194-L208",
+      "pinpoint": "Exchequer impact (£ million)",
+      "quote": "Exchequer impact (£ million)\n\n 2025 to 2026 | \n 2026 to 2027 | \n 2027 to 2028 | \n 2028 to 2029 | \n 2029 to 2030 | \n 2030 to 2031 | \n\n -50 | \n +135 | \n +400 | \n +465 | \n +530 | \n +565 |",
+      "statement": "2027 to 2028财政年度，VPD对国库的预计影响为+400百万英镑。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "value": 400,
+      "unit": "百万英镑",
+      "population": "英国国库",
+      "denominator": "不适用：绝对量",
+      "period": "2027 to 2028",
+      "method": "按表头与数值的原序第3列配对；Budget 2025表4.2预测，经Office for Budget Responsibility认证，非实收。"
+    },
+    {
+      "fact_id": "VPDINTRO-F029",
+      "source_id": "VPDINTRO",
+      "locator": "L194-L208",
+      "pinpoint": "Exchequer impact (£ million)",
+      "quote": "Exchequer impact (£ million)\n\n 2025 to 2026 | \n 2026 to 2027 | \n 2027 to 2028 | \n 2028 to 2029 | \n 2029 to 2030 | \n 2030 to 2031 | \n\n -50 | \n +135 | \n +400 | \n +465 | \n +530 | \n +565 |",
+      "statement": "2028 to 2029财政年度，VPD对国库的预计影响为+465百万英镑。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "value": 465,
+      "unit": "百万英镑",
+      "population": "英国国库",
+      "denominator": "不适用：绝对量",
+      "period": "2028 to 2029",
+      "method": "按表头与数值的原序第4列配对；Budget 2025表4.2预测，经Office for Budget Responsibility认证，非实收。"
+    },
+    {
+      "fact_id": "VPDINTRO-F030",
+      "source_id": "VPDINTRO",
+      "locator": "L194-L208",
+      "pinpoint": "Exchequer impact (£ million)",
+      "quote": "Exchequer impact (£ million)\n\n 2025 to 2026 | \n 2026 to 2027 | \n 2027 to 2028 | \n 2028 to 2029 | \n 2029 to 2030 | \n 2030 to 2031 | \n\n -50 | \n +135 | \n +400 | \n +465 | \n +530 | \n +565 |",
+      "statement": "2029 to 2030财政年度，VPD对国库的预计影响为+530百万英镑。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "value": 530,
+      "unit": "百万英镑",
+      "population": "英国国库",
+      "denominator": "不适用：绝对量",
+      "period": "2029 to 2030",
+      "method": "按表头与数值的原序第5列配对；Budget 2025表4.2预测，经Office for Budget Responsibility认证，非实收。"
+    },
+    {
+      "fact_id": "VPDINTRO-F031",
+      "source_id": "VPDINTRO",
+      "locator": "L194-L208",
+      "pinpoint": "Exchequer impact (£ million)",
+      "quote": "Exchequer impact (£ million)\n\n 2025 to 2026 | \n 2026 to 2027 | \n 2027 to 2028 | \n 2028 to 2029 | \n 2029 to 2030 | \n 2030 to 2031 | \n\n -50 | \n +135 | \n +400 | \n +465 | \n +530 | \n +565 |",
+      "statement": "2030 to 2031财政年度，VPD对国库的预计影响为+565百万英镑。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "value": 565,
+      "unit": "百万英镑",
+      "population": "英国国库",
+      "denominator": "不适用：绝对量",
+      "period": "2030 to 2031",
+      "method": "按表头与数值的原序第6列配对；Budget 2025表4.2预测，经Office for Budget Responsibility认证，非实收。"
+    },
+    {
+      "fact_id": "VPDINTRO-F032",
+      "source_id": "VPDINTRO",
+      "locator": "L210",
+      "pinpoint": "Exchequer impact (£ million)",
+      "quote": "These figures are set out in Table 4.2 of Budget 2025 and have been certified by the Office for Budget Responsibility. More details can be found in the policy costings document published alongside Budget 2025.",
+      "statement": "上述财政影响数字列于Budget 2025表4.2，并经Office for Budget Responsibility（预算责任办公室）认证。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "sources"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F033",
+      "source_id": "VPDINTRO",
+      "locator": "L214",
+      "pinpoint": "Macroeconomic impact",
+      "quote": "This measure is not expected to have any significant macroeconomic impacts.",
+      "statement": "HMRC预计该措施不会产生显著宏观经济影响。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F034",
+      "source_id": "VPDINTRO",
+      "locator": "L218",
+      "pinpoint": "Impact on individuals, households and families",
+      "quote": "This measure will have an impact on an estimated 5.1 million individuals who vape by increasing the price of vaping products. Heavy vapers will face the highest burden from this measure. Another possible response is that individuals will respond to higher prices by moving to tobacco products. The government has announced a commensurate increase to tobacco duties that will take place when VPD is introduced.",
+      "statement": "HMRC估计，雾化产品涨价将影响510万名使用者。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline",
+        "outlook"
+      ],
+      "value": 5100000,
+      "unit": "人",
+      "population": "预计受价格上升影响的雾化产品使用者",
+      "denominator": "不适用：绝对量",
+      "period": "原文未载",
+      "method": "原文5.1 million乘以1,000,000；估算方法未载。"
+    },
+    {
+      "fact_id": "VPDINTRO-F035",
+      "source_id": "VPDINTRO",
+      "locator": "L218",
+      "pinpoint": "Impact on individuals, households and families",
+      "quote": "This measure will have an impact on an estimated 5.1 million individuals who vape by increasing the price of vaping products. Heavy vapers will face the highest burden from this measure. Another possible response is that individuals will respond to higher prices by moving to tobacco products. The government has announced a commensurate increase to tobacco duties that will take place when VPD is introduced.",
+      "statement": "HMRC预计重度雾化产品使用者承担的负担最大。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F036",
+      "source_id": "VPDINTRO",
+      "locator": "L218",
+      "pinpoint": "Impact on individuals, households and families",
+      "quote": "This measure will have an impact on an estimated 5.1 million individuals who vape by increasing the price of vaping products. Heavy vapers will face the highest burden from this measure. Another possible response is that individuals will respond to higher prices by moving to tobacco products. The government has announced a commensurate increase to tobacco duties that will take place when VPD is introduced.",
+      "statement": "HMRC认为，转用烟草制品是消费者对雾化产品涨价的一种可能反应。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F037",
+      "source_id": "VPDINTRO",
+      "locator": "L218",
+      "pinpoint": "Impact on individuals, households and families",
+      "quote": "This measure will have an impact on an estimated 5.1 million individuals who vape by increasing the price of vaping products. Heavy vapers will face the highest burden from this measure. Another possible response is that individuals will respond to higher prices by moving to tobacco products. The government has announced a commensurate increase to tobacco duties that will take place when VPD is introduced.",
+      "statement": "政府已宣布，拟在引入VPD时相应上调烟草税。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "event",
+      "date": "when VPD is introduced",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "timeline",
+        "outlook"
+      ],
+      "event_type": "计划同步上调烟草税",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F038",
+      "source_id": "VPDINTRO",
+      "locator": "L220",
+      "pinpoint": "Impact on individuals, households and families",
+      "quote": "This measure is not expected to impact on family formation, stability or breakdown.",
+      "statement": "HMRC预计该税不会影响家庭组建、稳定或解体。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F039",
+      "source_id": "VPDINTRO",
+      "locator": "L222",
+      "pinpoint": "Impact on individuals, households and families",
+      "quote": "This measure is not expected to impact individuals’ experience of dealing with HMRC, as it does not change any processes or tax administration obligations for individuals.",
+      "statement": "HMRC预计个人与其打交道的体验不变，因为措施不改变个人办税流程或税务管理义务。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F040",
+      "source_id": "VPDINTRO",
+      "locator": "L226",
+      "pinpoint": "Equalities impacts",
+      "quote": "An individual may be affected by this measure regardless of their protected characteristics. Individuals from all protected groups are likely to be represented in the consumers of vaping products. If a protected group is overrepresented in this population, then it will be disproportionately impacted.",
+      "statement": "HMRC预计，若某受保护群体在雾化消费者中占比偏高，该群体将受到不成比例的影响。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F041",
+      "source_id": "VPDINTRO",
+      "locator": "L228",
+      "pinpoint": "Equalities impacts",
+      "quote": "Males are estimated to be slightly overrepresented (55%) in the population that uses e-cigarettes on a daily or occasional basis, compared to their prevalence in the UK adult population (50%). People aged between 16 to 24, 25 to 34, and 35 to 49 are estimated to account for 20%, 22% and 25% of the daily or occasional e-cigarette user population and are overrepresented compared to the UK adult population (10%, 16% and 17% respectively).",
+      "statement": "HMRC比较所用估计中，男性占每日或偶尔使用电子烟的人群的55%。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "value": 55,
+      "unit": "%",
+      "population": "男性",
+      "denominator": "每日或偶尔使用电子烟的人群",
+      "period": "原文未载",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F042",
+      "source_id": "VPDINTRO",
+      "locator": "L228",
+      "pinpoint": "Equalities impacts",
+      "quote": "Males are estimated to be slightly overrepresented (55%) in the population that uses e-cigarettes on a daily or occasional basis, compared to their prevalence in the UK adult population (50%). People aged between 16 to 24, 25 to 34, and 35 to 49 are estimated to account for 20%, 22% and 25% of the daily or occasional e-cigarette user population and are overrepresented compared to the UK adult population (10%, 16% and 17% respectively).",
+      "statement": "HMRC比较所用估计中，男性占英国成年人口的50%。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "value": 50,
+      "unit": "%",
+      "population": "男性",
+      "denominator": "英国成年人口",
+      "period": "原文未载",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F043",
+      "source_id": "VPDINTRO",
+      "locator": "L228",
+      "pinpoint": "Equalities impacts",
+      "quote": "Males are estimated to be slightly overrepresented (55%) in the population that uses e-cigarettes on a daily or occasional basis, compared to their prevalence in the UK adult population (50%). People aged between 16 to 24, 25 to 34, and 35 to 49 are estimated to account for 20%, 22% and 25% of the daily or occasional e-cigarette user population and are overrepresented compared to the UK adult population (10%, 16% and 17% respectively).",
+      "statement": "HMRC比较所用估计中，16至24岁者占每日或偶尔使用电子烟的人群的20%。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "value": 20,
+      "unit": "%",
+      "population": "16至24岁者",
+      "denominator": "每日或偶尔使用电子烟的人群",
+      "period": "原文未载",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F044",
+      "source_id": "VPDINTRO",
+      "locator": "L228",
+      "pinpoint": "Equalities impacts",
+      "quote": "Males are estimated to be slightly overrepresented (55%) in the population that uses e-cigarettes on a daily or occasional basis, compared to their prevalence in the UK adult population (50%). People aged between 16 to 24, 25 to 34, and 35 to 49 are estimated to account for 20%, 22% and 25% of the daily or occasional e-cigarette user population and are overrepresented compared to the UK adult population (10%, 16% and 17% respectively).",
+      "statement": "HMRC比较所用估计中，16至24岁者占英国成年人口的10%。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "value": 10,
+      "unit": "%",
+      "population": "16至24岁者",
+      "denominator": "英国成年人口",
+      "period": "原文未载",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F045",
+      "source_id": "VPDINTRO",
+      "locator": "L228",
+      "pinpoint": "Equalities impacts",
+      "quote": "Males are estimated to be slightly overrepresented (55%) in the population that uses e-cigarettes on a daily or occasional basis, compared to their prevalence in the UK adult population (50%). People aged between 16 to 24, 25 to 34, and 35 to 49 are estimated to account for 20%, 22% and 25% of the daily or occasional e-cigarette user population and are overrepresented compared to the UK adult population (10%, 16% and 17% respectively).",
+      "statement": "HMRC比较所用估计中，25至34岁者占每日或偶尔使用电子烟的人群的22%。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "value": 22,
+      "unit": "%",
+      "population": "25至34岁者",
+      "denominator": "每日或偶尔使用电子烟的人群",
+      "period": "原文未载",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F046",
+      "source_id": "VPDINTRO",
+      "locator": "L228",
+      "pinpoint": "Equalities impacts",
+      "quote": "Males are estimated to be slightly overrepresented (55%) in the population that uses e-cigarettes on a daily or occasional basis, compared to their prevalence in the UK adult population (50%). People aged between 16 to 24, 25 to 34, and 35 to 49 are estimated to account for 20%, 22% and 25% of the daily or occasional e-cigarette user population and are overrepresented compared to the UK adult population (10%, 16% and 17% respectively).",
+      "statement": "HMRC比较所用估计中，25至34岁者占英国成年人口的16%。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "value": 16,
+      "unit": "%",
+      "population": "25至34岁者",
+      "denominator": "英国成年人口",
+      "period": "原文未载",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F047",
+      "source_id": "VPDINTRO",
+      "locator": "L228",
+      "pinpoint": "Equalities impacts",
+      "quote": "Males are estimated to be slightly overrepresented (55%) in the population that uses e-cigarettes on a daily or occasional basis, compared to their prevalence in the UK adult population (50%). People aged between 16 to 24, 25 to 34, and 35 to 49 are estimated to account for 20%, 22% and 25% of the daily or occasional e-cigarette user population and are overrepresented compared to the UK adult population (10%, 16% and 17% respectively).",
+      "statement": "HMRC比较所用估计中，35至49岁者占每日或偶尔使用电子烟的人群的25%。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "value": 25,
+      "unit": "%",
+      "population": "35至49岁者",
+      "denominator": "每日或偶尔使用电子烟的人群",
+      "period": "原文未载",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F048",
+      "source_id": "VPDINTRO",
+      "locator": "L228",
+      "pinpoint": "Equalities impacts",
+      "quote": "Males are estimated to be slightly overrepresented (55%) in the population that uses e-cigarettes on a daily or occasional basis, compared to their prevalence in the UK adult population (50%). People aged between 16 to 24, 25 to 34, and 35 to 49 are estimated to account for 20%, 22% and 25% of the daily or occasional e-cigarette user population and are overrepresented compared to the UK adult population (10%, 16% and 17% respectively).",
+      "statement": "HMRC比较所用估计中，35至49岁者占英国成年人口的17%。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "value": 17,
+      "unit": "%",
+      "population": "35至49岁者",
+      "denominator": "英国成年人口",
+      "period": "原文未载",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F049",
+      "source_id": "VPDINTRO",
+      "locator": "L230",
+      "pinpoint": "Equalities impacts",
+      "quote": "HMRC does not currently hold data on other protected characteristics of individuals impacted by this measure and so cannot make an assessment of the impacts on those with shared protected characteristics.",
+      "statement": "文件发布时，HMRC没有受影响个人其他受保护特征的数据，无法评估这些特征所对应的影响。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "needs"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F050",
+      "source_id": "VPDINTRO",
+      "locator": "L232",
+      "pinpoint": "Equalities impacts",
+      "quote": "By improving the traceability and legitimacy of products, the measure may indirectly support broader public health objectives aimed at reducing youth access to illicit vaping products.",
+      "statement": "HMRC认为，提高产品可追溯性与合法性可能间接帮助减少年轻人接触非法雾化产品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "enforcement",
+        "age"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F051",
+      "source_id": "VPDINTRO",
+      "locator": "L236",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "The measure is expected to have a negligible administrative impact on an estimated population of 200 vaping product manufacturers and up to 750 importers and warehousekeepers who will now have to pay an excise duty on the products they make or import into the United Kingdom.",
+      "statement": "HMRC估计涉及200家雾化产品制造商。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "value": 200,
+      "unit": "家",
+      "population": "雾化产品制造商",
+      "denominator": "不适用：绝对量",
+      "period": "原文未载",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F052",
+      "source_id": "VPDINTRO",
+      "locator": "L236",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "The measure is expected to have a negligible administrative impact on an estimated population of 200 vaping product manufacturers and up to 750 importers and warehousekeepers who will now have to pay an excise duty on the products they make or import into the United Kingdom.",
+      "statement": "HMRC估计涉及的进口商和仓储经营者合计最多750家，并非分别750家。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "market",
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "value": 750,
+      "unit": "家（估计上限）",
+      "population": "进口商和仓储经营者合计",
+      "denominator": "不适用：绝对量",
+      "period": "原文未载",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F053",
+      "source_id": "VPDINTRO",
+      "locator": "L236",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "The measure is expected to have a negligible administrative impact on an estimated population of 200 vaping product manufacturers and up to 750 importers and warehousekeepers who will now have to pay an excise duty on the products they make or import into the United Kingdom.",
+      "statement": "HMRC预计单就VPD而言，对所估制造商、进口商和仓储经营者的行政影响可忽略。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F054",
+      "source_id": "VPDINTRO",
+      "locator": "L238",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "As this is a new duty, there is some uncertainty about the size of the taxpayer population. While the duty will increase their costs, it will be a decision for business if they pass these on to consumers, or if they absorb these costs themselves.",
+      "statement": "HMRC指出，由于是新税，纳税主体规模尚不确定。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "needs",
+        "industry-baseline"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F055",
+      "source_id": "VPDINTRO",
+      "locator": "L238",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "As this is a new duty, there is some uncertainty about the size of the taxpayer population. While the duty will increase their costs, it will be a decision for business if they pass these on to consumers, or if they absorb these costs themselves.",
+      "statement": "HMRC认为，企业可自行决定将增加的成本转嫁给消费者还是自行吸收。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F056",
+      "source_id": "VPDINTRO",
+      "locator": "L240",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "One-off costs will include businesses needing to familiarise themselves with their new obligations under the duty, businesses needing to register for the new duty and training staff as a result of the change.",
+      "statement": "HMRC将企业熟悉新义务列为一次性成本。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F057",
+      "source_id": "VPDINTRO",
+      "locator": "L240",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "One-off costs will include businesses needing to familiarise themselves with their new obligations under the duty, businesses needing to register for the new duty and training staff as a result of the change.",
+      "statement": "HMRC将企业为新税登记列为一次性成本。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F058",
+      "source_id": "VPDINTRO",
+      "locator": "L240",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "One-off costs will include businesses needing to familiarise themselves with their new obligations under the duty, businesses needing to register for the new duty and training staff as a result of the change.",
+      "statement": "HMRC将企业因新税培训员工列为一次性成本。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F059",
+      "source_id": "VPDINTRO",
+      "locator": "L242",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "Continuing costs will include businesses having to input the number of vaping products released for consumption to allow for the duty to be calculated.",
+      "statement": "企业须持续录入放行供消费的雾化产品数量，以供计税。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "rule",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution"
+      ],
+      "actor": "相关企业",
+      "action": "录入放行数量",
+      "conditions": "产品放行供消费时",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F060",
+      "source_id": "VPDINTRO",
+      "locator": "L244",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "It should be noted that the combined effect of VPD and the associated Vaping Duty Stamps ( VDS ) scheme is expected to be significant. Further information can be found in the VDS Tax Information and Impact Note.",
+      "statement": "HMRC预计VPD与相关Vaping Duty Stamps（VDS，雾化税票）制度的合并影响显著；详情另见VDS影响说明。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "packaging",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution",
+        "needs"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F061",
+      "source_id": "VPDINTRO",
+      "locator": "L246",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "This measure is expected overall to impact businesses’ experience of dealing with HMRC as the new duty requires additional tax administration tasks to be completed, for example seeking approval from HMRC and submitting regular monthly returns. To mitigate this, HMRC will provide clear guidance and communications to advise of the changes and support businesses with the new requirements.",
+      "statement": "文件将向HMRC申请批准列为新税下企业需办理的额外事务。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "rule",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution"
+      ],
+      "actor": "负有新税管理义务的企业",
+      "action": "向HMRC申请批准",
+      "conditions": "新税实施后；具体主体界限未载",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F062",
+      "source_id": "VPDINTRO",
+      "locator": "L246",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "This measure is expected overall to impact businesses’ experience of dealing with HMRC as the new duty requires additional tax administration tasks to be completed, for example seeking approval from HMRC and submitting regular monthly returns. To mitigate this, HMRC will provide clear guidance and communications to advise of the changes and support businesses with the new requirements.",
+      "statement": "文件将提交定期月度申报列为新税下企业需办理的额外事务。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "rule",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution"
+      ],
+      "actor": "负有新税管理义务的企业",
+      "action": "提交定期月度申报",
+      "conditions": "新税实施后；具体主体界限未载",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F063",
+      "source_id": "VPDINTRO",
+      "locator": "L246",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "This measure is expected overall to impact businesses’ experience of dealing with HMRC as the new duty requires additional tax administration tasks to be completed, for example seeking approval from HMRC and submitting regular monthly returns. To mitigate this, HMRC will provide clear guidance and communications to advise of the changes and support businesses with the new requirements.",
+      "statement": "HMRC拟通过指南和沟通帮助企业履行新要求。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F064",
+      "source_id": "VPDINTRO",
+      "locator": "L248",
+      "pinpoint": "Administrative impact on business including civil society organisations",
+      "quote": "This measure is not expected to impact civil society organisations.",
+      "statement": "HMRC预计该措施不会影响民间社会组织。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F065",
+      "source_id": "VPDINTRO",
+      "locator": "L252",
+      "pinpoint": "Operational impact (£ million) (HMRC or other)",
+      "quote": "HMRC will incur estimated costs of £140 million to deliver this measure. This includes an estimated £20 million capital costs to develop an IT system for collecting the duty, and £120 million on resourcing and staffing costs between 2025 to 2026 to 2029 to 2030. This will support implementation of the change, monitor compliance and meet customer service needs.",
+      "statement": "HMRC估计，HMRC实施该措施的总成本为140百万英镑。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution"
+      ],
+      "value": 140,
+      "unit": "百万英镑",
+      "population": "HMRC实施该措施的总成本",
+      "denominator": "不适用：绝对量",
+      "period": "原文未单列总成本期间",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F066",
+      "source_id": "VPDINTRO",
+      "locator": "L252",
+      "pinpoint": "Operational impact (£ million) (HMRC or other)",
+      "quote": "HMRC will incur estimated costs of £140 million to deliver this measure. This includes an estimated £20 million capital costs to develop an IT system for collecting the duty, and £120 million on resourcing and staffing costs between 2025 to 2026 to 2029 to 2030. This will support implementation of the change, monitor compliance and meet customer service needs.",
+      "statement": "HMRC估计，开发征税IT系统的资本成本为20百万英镑。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution"
+      ],
+      "value": 20,
+      "unit": "百万英镑",
+      "population": "开发征税IT系统的资本成本",
+      "denominator": "不适用：绝对量",
+      "period": "原文未单列IT开发期间",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F067",
+      "source_id": "VPDINTRO",
+      "locator": "L252",
+      "pinpoint": "Operational impact (£ million) (HMRC or other)",
+      "quote": "HMRC will incur estimated costs of £140 million to deliver this measure. This includes an estimated £20 million capital costs to develop an IT system for collecting the duty, and £120 million on resourcing and staffing costs between 2025 to 2026 to 2029 to 2030. This will support implementation of the change, monitor compliance and meet customer service needs.",
+      "statement": "HMRC估计，资源及人员成本为120百万英镑。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution"
+      ],
+      "value": 120,
+      "unit": "百万英镑",
+      "population": "资源及人员成本",
+      "denominator": "不适用：绝对量",
+      "period": "2025 to 2026 to 2029 to 2030",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F068",
+      "source_id": "VPDINTRO",
+      "locator": "L254",
+      "pinpoint": "Operational impact (£ million) (HMRC or other)",
+      "quote": "There will also be up to £10 million available to Border Force, from existing HMRC budgets, to support preparation for VPD and to conduct a ‘test and learn’ exercise in the early months of the new duty. This will inform the future compliance approach at the border and associated funding requirements.",
+      "statement": "拟从HMRC现有预算中向Border Force（边境部队）提供最多10百万英镑，用于VPD准备工作及开征初期的试行评估。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "tax",
+        "customs",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution",
+        "outlook"
+      ],
+      "value": 10,
+      "unit": "百万英镑（可用额度上限）",
+      "population": "Border Force准备及试行评估经费",
+      "denominator": "不适用：绝对量",
+      "period": "准备期及新税实施最初数月",
+      "method": "HMRC事前估计；未提供样本、权重或计算细节。"
+    },
+    {
+      "fact_id": "VPDINTRO-F069",
+      "source_id": "VPDINTRO",
+      "locator": "L254",
+      "pinpoint": "Operational impact (£ million) (HMRC or other)",
+      "quote": "There will also be up to £10 million available to Border Force, from existing HMRC budgets, to support preparation for VPD and to conduct a ‘test and learn’ exercise in the early months of the new duty. This will inform the future compliance approach at the border and associated funding requirements.",
+      "statement": "边境试行评估将为未来边境合规方式和经费需求提供依据。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "customs",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F070",
+      "source_id": "VPDINTRO",
+      "locator": "L260",
+      "pinpoint": "Justice Impact Test",
+      "quote": "In line with other excise duties, there will be civil penalties for failing to comply with VPD , including penalties for failure to register, failure to file returns and failure to pay the duty.",
+      "statement": "文件将未登记列为拟适用民事处罚的VPD违规行为。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "rule",
+      "date": null,
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution",
+        "inventory"
+      ],
+      "actor": "负有相应VPD义务者",
+      "action": "面临民事处罚",
+      "conditions": "未登记；处罚幅度未载",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F071",
+      "source_id": "VPDINTRO",
+      "locator": "L260",
+      "pinpoint": "Justice Impact Test",
+      "quote": "In line with other excise duties, there will be civil penalties for failing to comply with VPD , including penalties for failure to register, failure to file returns and failure to pay the duty.",
+      "statement": "文件将未申报列为拟适用民事处罚的VPD违规行为。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "rule",
+      "date": null,
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution",
+        "inventory"
+      ],
+      "actor": "负有相应VPD义务者",
+      "action": "面临民事处罚",
+      "conditions": "未申报；处罚幅度未载",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F072",
+      "source_id": "VPDINTRO",
+      "locator": "L260",
+      "pinpoint": "Justice Impact Test",
+      "quote": "In line with other excise duties, there will be civil penalties for failing to comply with VPD , including penalties for failure to register, failure to file returns and failure to pay the duty.",
+      "statement": "文件将未缴税列为拟适用民事处罚的VPD违规行为。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "rule",
+      "date": null,
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution",
+        "inventory"
+      ],
+      "actor": "负有相应VPD义务者",
+      "action": "面临民事处罚",
+      "conditions": "未缴税；处罚幅度未载",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F073",
+      "source_id": "VPDINTRO",
+      "locator": "L262",
+      "pinpoint": "Justice Impact Test",
+      "quote": "VPD will introduce several criminal offences with possible custodial sentences for non-compliance. The criminal offences in existing legislation for excise evasion and other fraudulent activity will apply as they do in other excise duties. A full Justice Impact Test has been completed, with the overall impact likely to be minimal.",
+      "statement": "文件预计将就VPD违规设立若干刑事罪名，定罪可能判处监禁。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "rule",
+      "date": null,
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution",
+        "inventory"
+      ],
+      "actor": "触犯拟设VPD罪名者",
+      "action": "可能面临监禁",
+      "conditions": "构成要件与刑期未载",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F074",
+      "source_id": "VPDINTRO",
+      "locator": "L262",
+      "pinpoint": "Justice Impact Test",
+      "quote": "VPD will introduce several criminal offences with possible custodial sentences for non-compliance. The criminal offences in existing legislation for excise evasion and other fraudulent activity will apply as they do in other excise duties. A full Justice Impact Test has been completed, with the overall impact likely to be minimal.",
+      "statement": "文件称，现行消费税逃税和其他欺诈行为的刑事罪名也将适用于VPD。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "rule",
+      "date": null,
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution",
+        "inventory"
+      ],
+      "actor": "涉及消费税逃税或其他欺诈的行为人",
+      "action": "适用既有消费税刑事罪名",
+      "conditions": "VPD实施后；具体罪名条文未载",
+      "exceptions": "原文未载其他例外",
+      "legal_status": "2025-11-26政策文件所述拟实施安排；截点效力未核实"
+    },
+    {
+      "fact_id": "VPDINTRO-F075",
+      "source_id": "VPDINTRO",
+      "locator": "L262",
+      "pinpoint": "Justice Impact Test",
+      "quote": "VPD will introduce several criminal offences with possible custodial sentences for non-compliance. The criminal offences in existing legislation for excise evasion and other fraudulent activity will apply as they do in other excise duties. A full Justice Impact Test has been completed, with the overall impact likely to be minimal.",
+      "statement": "文件称已完成完整的司法影响测试（Justice Impact Test），预计总体影响很小。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "execution"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F076",
+      "source_id": "VPDINTRO",
+      "locator": "L266",
+      "pinpoint": "Environmental",
+      "quote": "The introduction of the VPD is not expected to have significant direct environmental impacts. However compliance activity associated with the excise duty will cut down on illicit vapes, which are more associated with environmental harm.",
+      "statement": "HMRC预计VPD不会产生显著的直接环境影响。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "environment"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F077",
+      "source_id": "VPDINTRO",
+      "locator": "L266",
+      "pinpoint": "Environmental",
+      "quote": "The introduction of the VPD is not expected to have significant direct environmental impacts. However compliance activity associated with the excise duty will cut down on illicit vapes, which are more associated with environmental harm.",
+      "statement": "HMRC预计相关合规行动将减少非法雾化产品，并指出这类产品与环境危害的关联较大。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F078",
+      "source_id": "VPDINTRO",
+      "locator": "L268",
+      "pinpoint": "Environmental",
+      "quote": "Other impacts have been considered and none have been identified.",
+      "statement": "文件称，评估未识别出其他影响。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F079",
+      "source_id": "VPDINTRO",
+      "locator": "L272",
+      "pinpoint": "Health Impact",
+      "quote": "We expect Vaping Products Duty to have a significant positive effect on health outcomes. The Chief Medical Officer has been clear that those who do not already vape or smoke should not start.",
+      "statement": "HMRC预计VPD对健康结果有显著正面影响。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F080",
+      "source_id": "VPDINTRO",
+      "locator": "L272",
+      "pinpoint": "Health Impact",
+      "quote": "We expect Vaping Products Duty to have a significant positive effect on health outcomes. The Chief Medical Officer has been clear that those who do not already vape or smoke should not start.",
+      "statement": "文件引述首席医疗官（Chief Medical Officer）的意见：尚不吸烟或使用雾化产品者不应开始。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "features"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F081",
+      "source_id": "VPDINTRO",
+      "locator": "L274-L276",
+      "pinpoint": "Health Impact",
+      "quote": "This measure will increase the price of vaping products to reduce their affordability to young people and non-smokers. Recognising that vaping may play a role in helping smokers give up cigarettes, the duty on tobacco will be raised by an equivalent amount.\n\n This ensures the incentive to switch is maintained. We expect the heaviest vapers to carry the largest burden, encouraging them to reduce their consumption and eventually quit.",
+      "statement": "HMRC解释，同等幅度上调烟草税旨在保留吸烟者转用雾化产品的经济激励。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "features",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F082",
+      "source_id": "VPDINTRO",
+      "locator": "L276",
+      "pinpoint": "Health Impact",
+      "quote": "This ensures the incentive to switch is maintained. We expect the heaviest vapers to carry the largest burden, encouraging them to reduce their consumption and eventually quit.",
+      "statement": "HMRC预计，较重的税负将促使使用最频繁者减少消费并最终停止使用。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    },
+    {
+      "fact_id": "VPDINTRO-F083",
+      "source_id": "VPDINTRO",
+      "locator": "L280",
+      "pinpoint": "Monitoring and evaluation",
+      "quote": "Consideration will be given to evaluating the impact and effectiveness of the Vaping Products Duty once sufficient data has been collected, particularly among young people and non-smokers. This will be in line with policy objectives and wider government aims of “Creating a Smoke-Free Generation.”",
+      "statement": "在收集充分数据后，政府将考虑评估VPD的影响与成效，尤其关注年轻人和非吸烟者；文件未承诺固定评估日。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "tax",
+        "feedback",
+        "age",
+        "outlook"
+      ],
+      "chapters": [
+        "duty",
+        "dossiers",
+        "needs",
+        "outlook"
+      ],
+      "method": "HM Revenue & Customs（HMRC）政策文件的说明或事前评估，非实施后观测。"
+    }
+  ],
+  "origin_id": "HMRC:Introduction-of-Vaping-Products-Duty-from-1-October-2026",
+  "version_status": "uncertain",
+  "version_basis": "L107-L114标明HMRC、Policy paper及发布日期2025-11-26。该版能证明当时的政策设计、预计日期与预测；L172及L178为前瞻表述，不能确认截至2026-12-22已经立法、登记开放或实际征收。",
+  "dataset_id": "UK-Budget-2025-Table-4.2",
+  "gap": "已读L1-L393；抽取发布信息、适用范围、立法路径、税率、时间表、各项影响及评估安排。排除网站导航、版权、联系方式及页尾表单。dataset_id仅指L194-L210财政预测；人口和企业估计的底层数据、统计期与方法未载。未核Finance Bill 2025-26所附VPD条款及附表、最终法律和启动文本、二级立法、VDS影响说明、Budget 2025表4.2及配套成本测算原件；不能由此确认实际执行、实收或政策效果。"
+}

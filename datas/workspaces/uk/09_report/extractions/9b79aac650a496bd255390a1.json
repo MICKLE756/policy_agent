@@ -1,0 +1,4677 @@
+{
+  "Facts": [
+    {
+      "fact_id": "BUY-001",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Design",
+      "quote": "The study uses a hybrid of random probability and simple quota sampling tO select a new sample Of approximately 1700 adults each month.",
+      "statement": "母调查每月新抽取约1700名成年人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "研究设计所述常规月份",
+      "population": "英格兰成年人",
+      "denominator": "不适用：近似抽样人数",
+      "value": 1700,
+      "unit": "人/月",
+      "method": "随机概率抽样结合简单配额抽样，并非每月雾化使用者人数。"
+    },
+    {
+      "fact_id": "BUY-002",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Participants",
+      "quote": "Participants: A total of 6507 adults 18 years) wh0 reported current vaping.",
+      "statement": "研究纳入6507名自报当前使用电子烟的成年人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "不适用：分析样本总人数",
+      "value": 6507,
+      "unit": "人",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1列为未加权人数。"
+    },
+    {
+      "fact_id": "BUY-003",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Pre-registration",
+      "quote": "The study protocol and analysis plan were pre-registered on Open Science Framework (osf.io/85tk3/).",
+      "statement": "研究方案和分析计划在 Open Science Framework（osf.io/85tk3/）预注册。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-004",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Pre-registration",
+      "quote": "The first wa S tO include 'dO not know' as an additional catego 吖 for nico- tine concentration in the regression analyses.",
+      "statement": "研究修改预注册计划，在回归中将不知道尼古丁浓度单列一类。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-005",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Pre-registration",
+      "quote": "The second was tO test interactions between each user and device characteristic and survey month without adjust- ment fO r other characteristics, as we encountered issues With model convergence.",
+      "statement": "因模型收敛问题，研究改为分别检验各用户或设备特征与调查月份的交互作用，不调整其他特征。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-006",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Design",
+      "quote": "Data were drawn from the ongoing Smoking TooIkit Study, a monthly cross-sectional survey Of a representative sample Of adults in England [ 4 ]",
+      "statement": "数据来自英格兰成人代表性月度横断面调查 Smoking Toolkit Study。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-007",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Design",
+      "quote": "Data were initially collected through face-to-face €'?lnouter- assisted interviews.",
+      "statement": "研究初期采用面对面访谈。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-008",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Design",
+      "quote": "social distancing restrictions under COVlD-19 pandemic meant that no data were collected in March 2020",
+      "statement": "受疫情期间社交距离限制影响，2020年3月未采集数据。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-009",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Design",
+      "quote": "and data from ApriI 2020 onwards have been collected via tele- phone.",
+      "statement": "自2020年4月起改用电话调查。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-010",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Design",
+      "quote": "The telephone-based data collection uses broadly the same combination Of random location and quota sampling and weighting approach as the face-to-face interviews",
+      "statement": "电话调查的随机地点抽样、配额抽样与加权方式大体沿用面访做法。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-011",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Design",
+      "quote": "Since ApriI 2022 ， questions regarding source Of purchase and device characteristics have only been assessed quarterly ()n April, July, October and January)",
+      "statement": "自2022年4月起，购买来源与设备特征仅在4、7、10、1月调查。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-012",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Design",
+      "quote": "For the present study, we used aggregated data from respondents tO the survey during the period from JuIy 2016 (the fi rst wave in which detailed e-cigarette usage characteristics were fi rst recorded) tO April 2023 (the most recent wave tO assess source Of purchase available at the time Of snalysis).",
+      "statement": "研究汇总2016年7月至2023年4月的调查资料。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-013",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Design",
+      "quote": "Waves in which source Of purchase wa S not assesseQ (May/June/August/September/ November/December 2022 ， February/i\\ 如 · 厂 h 2023L since the switch from monthly tO quarterly assessment 酣 ',h,ese variables, were excluded.",
+      "statement": "未询问购买来源的波次不纳入分析。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-014",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Design",
+      "quote": "We restricted our sample tO those ageo 18 yea rs whO reported current vaping (i.e. reported currently using e-cigarettes tO cut down on the amount they smoke, in situations when they a re n Ot allowed tO smoke, tO help them stO p smoking or fO r any other reason).",
+      "statement": "本研究当前使用涵盖为减少吸烟、在禁烟情境使用、帮助戒烟或其他任何原因而当前使用电子烟。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "current vaping"
+    },
+    {
+      "fact_id": "BUY-015",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Source of purchase",
+      "quote": "Participants whO vape were asked: From where dO YO u usually buy your disposable e ． ci ga rette or vaping device, pre-filled cartridges, e-liquids or electronic cigarette?",
+      "statement": "购买来源题涵盖一次性电子烟或雾化设备、预填充烟弹、烟液或电子烟。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-016",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Source of purchase",
+      "quote": "Participants could select one option, reflecting where they usually bought their vaping products.",
+      "statement": "受访者只能选一个通常购买渠道。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-017",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Source of purchase",
+      "quote": "The question did n Ot specify a time frame fO r usual source Of purchase.",
+      "statement": "通常购买来源题未规定回忆期限。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-018",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Source of purchase",
+      "quote": "For our analyses, we classified the responses intO four categories: ． Vape shop (response a) ． Supermarket/convenience stO re (d ． On-line (b and c) ． Other (g and h)",
+      "statement": "分析采用专卖店、超市或便利店、线上、其他四类；线上合并b和c，其他合并g和h。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-019",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Source of purchase",
+      "quote": "a. Vape shop— specialist vape/electronic cigarette retailer—not on- line",
+      "statement": "本调查专卖店指线下电子烟专门零售商。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Vape shop"
+    },
+    {
+      "fact_id": "BUY-020",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Source of purchase",
+      "quote": "On-line vape retailer—'specialist vape/electronic cigarette b. retailer—on-line' Other on-line retailer— 'other on-line retailer'",
+      "statement": "线上选项包括电子烟专业网商与其他网商。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "On-line"
+    },
+    {
+      "fact_id": "BUY-021",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Source of purchase",
+      "quote": "d. Newsagent— 'newsagent/off licence/corner shop Petrol station— 'petrol garage shop e. f. Supermarket— 'supermarket'",
+      "statement": "问卷另列报刊亭或酒类零售店或街角商店、加油站商店和超市三个选项。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-022",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Source of purchase",
+      "quote": "g. Friend— buy them cheap from friends' h. Other—'other",
+      "statement": "其他来源选项包括从朋友处低价购买或其他。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Other"
+    },
+    {
+      "fact_id": "BUY-023",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Main type",
+      "quote": "DisposabIe—'a disposable e-cigarette or vaping device (non rechargeable)",
+      "statement": "调查中一次性设备指不可充电的一次性电子烟或雾化设备。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Disposable"
+    },
+    {
+      "fact_id": "BUY-024",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Main type",
+      "quote": "Refillable—'an e-cigarettc r vaping device with a tank that YO u refill with liquids (rechargeablé) or 'a modular system that YO u refill with liquids ()O u use your own combination Of separate devices: batteries, atomizers, etc.)'",
+      "statement": "调查中可注液设备指可重新注液的充电式储液罐设备或自行组合的可注液模块系统。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Refillable"
+    },
+    {
+      "fact_id": "BUY-025",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Main type",
+      "quote": "Pod— an e-cigarette or vaping device that uses replaceable p re filled cartridges (rechargeable)'",
+      "statement": "调查中换弹式设备指使用可替换预填充烟弹的可充电设备。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Pod"
+    },
+    {
+      "fact_id": "BUY-026",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Vaping frequency",
+      "quote": "Peo- ple whO reported vaping at least once a day we re considered tO be vaping daily (versus non-daily).",
+      "statement": "日均至少使用一次归为每日使用。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "daily vaping"
+    },
+    {
+      "fact_id": "BUY-027",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Smoking status",
+      "quote": "Responses (a-c) were considered current smoking, (d) or (e) former smoking and (f) never (regular) smoking.",
+      "statement": "回答a至c归为目前吸烟，d或e归为曾经吸烟，f归为从未规律吸烟。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Smoking status"
+    },
+    {
+      "fact_id": "BUY-028",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Socio-demographic characteristics",
+      "quote": "Occupational social grade wa S categorized as ABCI (managerial, professional and LlPPer supervisory occupations) and C2DE (manual routine ， semi-routine ， lower supervisory and long term unemployed).",
+      "statement": "职业社会等级分为管理、专业及较高监督岗位组和包括体力、常规、半常规、较低监督岗位及长期失业者的C2DE组。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Occupational social grade"
+    },
+    {
+      "fact_id": "BUY-029",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Age",
+      "quote": "with groups collapsed to 18 一 34 (younger), 35 一 64 (middle-aged) and 65 (older) fo r tests of interactions.",
+      "statement": "方法部分将交互分析的年轻组列为18至34岁，中年组为35至64岁；老年组仅显示65。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-030",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Age",
+      "quote": "the youngest a ge group wa S used as the reference cate gory.",
+      "statement": "年龄分析以最年轻组为参照。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-031",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Gender",
+      "quote": "Gender was self-reported as man ， woman or in another way. The latter category wa S excluded fro m regression analyses due tO IOW numbers.",
+      "statement": "因人数少，回归排除自报性别为其他方式者。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-032",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Usual nicotine concentration",
+      "quote": "For regression models, we categorized these as 19 mg/ml or less, 20 mg/ml or more O r dO not know.",
+      "statement": "尼古丁浓度回归分组为不高于19 mg/ml、至少20 mg/ml或不知道。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-033",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Vaping frequency",
+      "quote": "Those wh0 responded 'do n ot know' were excluded.",
+      "statement": "使用频率分析排除回答不知道者。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-034",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Time variables",
+      "quote": "We checked fO r sea- sonal differences in SOLIICZ Qf purchase using the Osborn, Chui Smith & Birchenhall (OCSB) test. We did not d etect any significant seasonality, SO did not adjust fO r this 0 our models.",
+      "statement": "OCSB检验未发现显著季节性，模型未进行季节性调整。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-035",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Time variables",
+      "quote": "We did not test fo r autocorrelation.",
+      "statement": "研究未检验自相关。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-036",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · 表头",
+      "quote": "T A B L E 1 Descriptive data on source Of purchase, overall and by user and device characteristics (across all SUrvey waves; n = 6507 ） · UsuaI source Of purchase Of vaping products Overall Age (yea rs) 65 + Gender Men Women ln another way Social grade C2DE ABCI C2DE Smoking status Never smoking Former smoking Current smoking Device type Disposable Refillable Pod Nicotine conce.rd,'Ttion NO nicotine 6 mg/ml 0 r less 7 一 11 mg/ml 12 一 19 mg/ml 20 mg/ml or more Do not know Frequency Of vaping Non-daily DaiIy Unweighted n 6507 1020 1453 1160 1219 980 675 3514 2962 30 3500 3007 408 2577 3522 591 4827 1025 815 2617 746 1458 455 357 1362 4453",
+      "statement": "表1汇总所有纳入波次，按使用者与设备特征列出通常购买来源，n为未加权人数。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-037",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Notes",
+      "quote": "Notes: Data shown a re weighted row percentages. NOte that there were missing data for some variables (gender n = 1 ； device type n = 64 ； nicotine concentration n = 59 ； frequency Of vaping n = 692 ） ， so numbers dO not sum tO the tOta 《 sample size fo r these variables. VaIid percentages a re shown for ease Of interpretation.",
+      "statement": "表1列出加权行百分比；有缺失的变量仅按有效回答计算。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "论文自述调查设计或分析方法，仅限本研究。"
+    },
+    {
+      "fact_id": "BUY-038",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Notes",
+      "quote": "Notes: Data shown a re weighted row percentages. NOte that there were missing data for some variables (gender n = 1 ； device type n = 64 ； nicotine concentration n = 59 ； frequency Of vaping n = 692 ） ， so numbers dO not sum tO the tOta 《 sample size fo r these variables. VaIid percentages a re shown for ease Of interpretation.",
+      "statement": "性别变量缺失1人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "6507名分析样本",
+      "value": 1,
+      "unit": "人",
+      "method": "表1脚注所列缺失人数。"
+    },
+    {
+      "fact_id": "BUY-039",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Notes",
+      "quote": "Notes: Data shown a re weighted row percentages. NOte that there were missing data for some variables (gender n = 1 ； device type n = 64 ； nicotine concentration n = 59 ； frequency Of vaping n = 692 ） ， so numbers dO not sum tO the tOta 《 sample size fo r these variables. VaIid percentages a re shown for ease Of interpretation.",
+      "statement": "设备类型变量缺失64人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "6507名分析样本",
+      "value": 64,
+      "unit": "人",
+      "method": "表1脚注所列缺失人数。"
+    },
+    {
+      "fact_id": "BUY-040",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Notes",
+      "quote": "Notes: Data shown a re weighted row percentages. NOte that there were missing data for some variables (gender n = 1 ； device type n = 64 ； nicotine concentration n = 59 ； frequency Of vaping n = 692 ） ， so numbers dO not sum tO the tOta 《 sample size fo r these variables. VaIid percentages a re shown for ease Of interpretation.",
+      "statement": "尼古丁浓度变量缺失59人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "6507名分析样本",
+      "value": 59,
+      "unit": "人",
+      "method": "表1脚注所列缺失人数。"
+    },
+    {
+      "fact_id": "BUY-041",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Notes",
+      "quote": "Notes: Data shown a re weighted row percentages. NOte that there were missing data for some variables (gender n = 1 ； device type n = 64 ； nicotine concentration n = 59 ； frequency Of vaping n = 692 ） ， so numbers dO not sum tO the tOta 《 sample size fo r these variables. VaIid percentages a re shown for ease Of interpretation.",
+      "statement": "使用频率变量缺失692人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "6507名分析样本",
+      "value": 692,
+      "unit": "人",
+      "method": "表1脚注所列缺失人数。"
+    },
+    {
+      "fact_id": "BUY-042",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第1项（含总体）总体",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，总体中通常从电子烟专卖店购买雾化产品的加权比例为37.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：总体",
+      "denominator": "该行有效回答者（未加权n=6507，加权基数未列）",
+      "value": 37.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "37 ， 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-043",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第3项（含总体）25–34岁",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，25–34岁中通常从电子烟专卖店购买雾化产品的加权比例为40.1%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：25–34岁",
+      "denominator": "该行有效回答者（未加权n=1453，加权基数未列）",
+      "value": 40.1,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "40 · 1 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-044",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第4项（含总体）35–44岁",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，35–44岁中通常从电子烟专卖店购买雾化产品的加权比例为36.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：35–44岁",
+      "denominator": "该行有效回答者（未加权n=1160，加权基数未列）",
+      "value": 36.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "36 ． 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-045",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第5项（含总体）45–54岁",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，45–54岁中通常从电子烟专卖店购买雾化产品的加权比例为36.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：45–54岁",
+      "denominator": "该行有效回答者（未加权n=1219，加权基数未列）",
+      "value": 36.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "36 ． 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-046",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第6项（含总体）55–64岁",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，55–64岁中通常从电子烟专卖店购买雾化产品的加权比例为34.6%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：55–64岁",
+      "denominator": "该行有效回答者（未加权n=980，加权基数未列）",
+      "value": 34.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "34 ． 6 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-047",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第7项（含总体）65岁及以上",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，65岁及以上中通常从电子烟专卖店购买雾化产品的加权比例为30.6%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：65岁及以上",
+      "denominator": "该行有效回答者（未加权n=675，加权基数未列）",
+      "value": 30.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "30 ． 6 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-048",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第8项（含总体）男性",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，男性中通常从电子烟专卖店购买雾化产品的加权比例为36.6%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：男性",
+      "denominator": "该行有效回答者（未加权n=3514，加权基数未列）",
+      "value": 36.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "36 · 6 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-049",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第9项（含总体）女性",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，女性中通常从电子烟专卖店购买雾化产品的加权比例为38.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：女性",
+      "denominator": "该行有效回答者（未加权n=2962，加权基数未列）",
+      "value": 38.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "38 · 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-050",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第10项（含总体）其他性别回答",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，其他性别回答中通常从电子烟专卖店购买雾化产品的加权比例为27.1%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：其他性别回答",
+      "denominator": "该行有效回答者（未加权n=30，加权基数未列）",
+      "value": 27.1,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "27 ． 1 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-051",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第12项（含总体）职业社会等级第二组（标签待核）",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，职业社会等级第二组（标签待核）中通常从电子烟专卖店购买雾化产品的加权比例为39.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：职业社会等级第二组（标签待核）",
+      "denominator": "该行有效回答者（未加权n=3007，加权基数未列）",
+      "value": 39.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "39 ． 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-052",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第13项（含总体）从未规律吸烟者",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，从未规律吸烟者中通常从电子烟专卖店购买雾化产品的加权比例为29.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：从未规律吸烟者",
+      "denominator": "该行有效回答者（未加权n=408，加权基数未列）",
+      "value": 29.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "29 ． 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-053",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第14项（含总体）曾经吸烟者",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，曾经吸烟者中通常从电子烟专卖店购买雾化产品的加权比例为35.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：曾经吸烟者",
+      "denominator": "该行有效回答者（未加权n=2577，加权基数未列）",
+      "value": 35.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "35 · 5 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-054",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第15项（含总体）目前吸烟者",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，目前吸烟者中通常从电子烟专卖店购买雾化产品的加权比例为39.6%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：目前吸烟者",
+      "denominator": "该行有效回答者（未加权n=3522，加权基数未列）",
+      "value": 39.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "39 · 6 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-055",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第16项（含总体）主要使用一次性设备者",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，主要使用一次性设备者中通常从电子烟专卖店购买雾化产品的加权比例为16.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "classification",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：主要使用一次性设备者",
+      "denominator": "该行有效回答者（未加权n=591，加权基数未列）",
+      "value": 16.7,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "16 · 7 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-056",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第17项（含总体）主要使用可注液设备者",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，主要使用可注液设备者中通常从电子烟专卖店购买雾化产品的加权比例为42.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：主要使用可注液设备者",
+      "denominator": "该行有效回答者（未加权n=4827，加权基数未列）",
+      "value": 42.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "42 · 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-057",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第18项（含总体）主要使用换弹式设备者",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，主要使用换弹式设备者中通常从电子烟专卖店购买雾化产品的加权比例为26.1%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：主要使用换弹式设备者",
+      "denominator": "该行有效回答者（未加权n=1025，加权基数未列）",
+      "value": 26.1,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "26 ． 1 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-058",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第19项（含总体）无尼古丁",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，无尼古丁中通常从电子烟专卖店购买雾化产品的加权比例为35.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：无尼古丁",
+      "denominator": "该行有效回答者（未加权n=815，加权基数未列）",
+      "value": 35.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "35 · 5 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-059",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第20项（含总体）6mg/ml及以下",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，6mg/ml及以下中通常从电子烟专卖店购买雾化产品的加权比例为43.1%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：6mg/ml及以下",
+      "denominator": "该行有效回答者（未加权n=2617，加权基数未列）",
+      "value": 43.1,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "43 ． 1 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-060",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第21项（含总体）7–11mg/ml",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，7–11mg/ml中通常从电子烟专卖店购买雾化产品的加权比例为31.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：7–11mg/ml",
+      "denominator": "该行有效回答者（未加权n=746，加权基数未列）",
+      "value": 31.8,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "31 ． 8 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-061",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第22项（含总体）12–19mg/ml",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，12–19mg/ml中通常从电子烟专卖店购买雾化产品的加权比例为36.6%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：12–19mg/ml",
+      "denominator": "该行有效回答者（未加权n=1458，加权基数未列）",
+      "value": 36.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "36 · 6 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-062",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第23项（含总体）20mg/ml及以上",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，20mg/ml及以上中通常从电子烟专卖店购买雾化产品的加权比例为29.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：20mg/ml及以上",
+      "denominator": "该行有效回答者（未加权n=455，加权基数未列）",
+      "value": 29.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "29 ． 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-063",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第24项（含总体）浓度未知",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，浓度未知中通常从电子烟专卖店购买雾化产品的加权比例为22.4%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：浓度未知",
+      "denominator": "该行有效回答者（未加权n=357，加权基数未列）",
+      "value": 22.4,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "22 ． 4 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-064",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Vape shop · 第25项（含总体）非每日使用者",
+      "quote": "Vape shop 37 ， 3 ％ 41 ℃ ％ 40 · 1 ％ 36 ． 3 ％ 36 ． 2 ％ 34 ． 6 ％ 30 ． 6 ％ 36 · 6 ％ 38 · 3 ％ 27 ． 1 ％ 35 ℃ ％ 39 ． 2 ％ 29 ． 3 ％ 35 · 5 ％ 39 · 6 ％ 16 · 7 ％ 42 · 2 ％ 26 ． 1 ％ 35 · 5 ％ 43 ． 1 ％ 31 ． 8 ％ 36 · 6 ％ 29 ． 2 ％ 22 ． 4 ％ 35 · 2 ％ 387 ％",
+      "statement": "合并各波次，非每日使用者中通常从电子烟专卖店购买雾化产品的加权比例为35.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：非每日使用者",
+      "denominator": "该行有效回答者（未加权n=1362，加权基数未列）",
+      "value": 35.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "35 · 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-065",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第1项（含总体）总体",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，总体中通常从超市或便利店购买雾化产品的加权比例为32.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：总体",
+      "denominator": "该行有效回答者（未加权n=6507，加权基数未列）",
+      "value": 32.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "32 ， 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-066",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第2项（含总体）18–24岁",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，18–24岁中通常从超市或便利店购买雾化产品的加权比例为31.9%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：18–24岁",
+      "denominator": "该行有效回答者（未加权n=1020，加权基数未列）",
+      "value": 31.9,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "31 · 9 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-067",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第3项（含总体）25–34岁",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，25–34岁中通常从超市或便利店购买雾化产品的加权比例为30.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：25–34岁",
+      "denominator": "该行有效回答者（未加权n=1453，加权基数未列）",
+      "value": 30.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "30 · 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-068",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第4项（含总体）35–44岁",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，35–44岁中通常从超市或便利店购买雾化产品的加权比例为30.9%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：35–44岁",
+      "denominator": "该行有效回答者（未加权n=1160，加权基数未列）",
+      "value": 30.9,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "30 ． 9 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-069",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第5项（含总体）45–54岁",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，45–54岁中通常从超市或便利店购买雾化产品的加权比例为33.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：45–54岁",
+      "denominator": "该行有效回答者（未加权n=1219，加权基数未列）",
+      "value": 33.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "33 ． 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-070",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第6项（含总体）55–64岁",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，55–64岁中通常从超市或便利店购买雾化产品的加权比例为34.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：55–64岁",
+      "denominator": "该行有效回答者（未加权n=980，加权基数未列）",
+      "value": 34.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "34 ． 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-071",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第7项（含总体）65岁及以上",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，65岁及以上中通常从超市或便利店购买雾化产品的加权比例为38.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：65岁及以上",
+      "denominator": "该行有效回答者（未加权n=675，加权基数未列）",
+      "value": 38.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "38 ． 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-072",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第8项（含总体）男性",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，男性中通常从超市或便利店购买雾化产品的加权比例为30.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：男性",
+      "denominator": "该行有效回答者（未加权n=3514，加权基数未列）",
+      "value": 30.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "30 · 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-073",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第9项（含总体）女性",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，女性中通常从超市或便利店购买雾化产品的加权比例为34.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：女性",
+      "denominator": "该行有效回答者（未加权n=2962，加权基数未列）",
+      "value": 34.8,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "34 ， 8 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-074",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第10项（含总体）其他性别回答",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，其他性别回答中通常从超市或便利店购买雾化产品的加权比例为52.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：其他性别回答",
+      "denominator": "该行有效回答者（未加权n=30，加权基数未列）",
+      "value": 52.8,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "52 ． 8 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-075",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第11项（含总体）职业社会等级第一组（标签待核）",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，职业社会等级第一组（标签待核）中通常从超市或便利店购买雾化产品的加权比例为31.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：职业社会等级第一组（标签待核）",
+      "denominator": "该行有效回答者（未加权n=3500，加权基数未列）",
+      "value": 31.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "31 · 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-076",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第12项（含总体）职业社会等级第二组（标签待核）",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，职业社会等级第二组（标签待核）中通常从超市或便利店购买雾化产品的加权比例为33.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：职业社会等级第二组（标签待核）",
+      "denominator": "该行有效回答者（未加权n=3007，加权基数未列）",
+      "value": 33.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "33 ． 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-077",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第13项（含总体）从未规律吸烟者",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，从未规律吸烟者中通常从超市或便利店购买雾化产品的加权比例为34.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：从未规律吸烟者",
+      "denominator": "该行有效回答者（未加权n=408，加权基数未列）",
+      "value": 34.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "34 · 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-078",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第14项（含总体）曾经吸烟者",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，曾经吸烟者中通常从超市或便利店购买雾化产品的加权比例为28.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：曾经吸烟者",
+      "denominator": "该行有效回答者（未加权n=2577，加权基数未列）",
+      "value": 28.7,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "28 · 7 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-079",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第15项（含总体）目前吸烟者",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，目前吸烟者中通常从超市或便利店购买雾化产品的加权比例为34.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：目前吸烟者",
+      "denominator": "该行有效回答者（未加权n=3522，加权基数未列）",
+      "value": 34.8,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "34 ， 8 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-080",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第16项（含总体）主要使用一次性设备者",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，主要使用一次性设备者中通常从超市或便利店购买雾化产品的加权比例为64.4%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "classification",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：主要使用一次性设备者",
+      "denominator": "该行有效回答者（未加权n=591，加权基数未列）",
+      "value": 64.4,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "64 · 4 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-081",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第17项（含总体）主要使用可注液设备者",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，主要使用可注液设备者中通常从超市或便利店购买雾化产品的加权比例为25.4%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：主要使用可注液设备者",
+      "denominator": "该行有效回答者（未加权n=4827，加权基数未列）",
+      "value": 25.4,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "25 ． 4 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-082",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第18项（含总体）主要使用换弹式设备者",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，主要使用换弹式设备者中通常从超市或便利店购买雾化产品的加权比例为46.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：主要使用换弹式设备者",
+      "denominator": "该行有效回答者（未加权n=1025，加权基数未列）",
+      "value": 46.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "46 ． 5 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-083",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第19项（含总体）无尼古丁",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，无尼古丁中通常从超市或便利店购买雾化产品的加权比例为30.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：无尼古丁",
+      "denominator": "该行有效回答者（未加权n=815，加权基数未列）",
+      "value": 30.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "30 · 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-084",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第20项（含总体）6mg/ml及以下",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，6mg/ml及以下中通常从超市或便利店购买雾化产品的加权比例为24.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：6mg/ml及以下",
+      "denominator": "该行有效回答者（未加权n=2617，加权基数未列）",
+      "value": 24.7,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "24 ． 7 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-085",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第21项（含总体）7–11mg/ml",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，7–11mg/ml中通常从超市或便利店购买雾化产品的加权比例为41.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：7–11mg/ml",
+      "denominator": "该行有效回答者（未加权n=746，加权基数未列）",
+      "value": 41.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "41 ． 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-086",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第22项（含总体）12–19mg/ml",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，12–19mg/ml中通常从超市或便利店购买雾化产品的加权比例为35.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：12–19mg/ml",
+      "denominator": "该行有效回答者（未加权n=1458，加权基数未列）",
+      "value": 35.7,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "35 · 7 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-087",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第23项（含总体）20mg/ml及以上",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，20mg/ml及以上中通常从超市或便利店购买雾化产品的加权比例为42.1%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：20mg/ml及以上",
+      "denominator": "该行有效回答者（未加权n=455，加权基数未列）",
+      "value": 42.1,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "42 ． 1 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-088",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第24项（含总体）浓度未知",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，浓度未知中通常从超市或便利店购买雾化产品的加权比例为48.6%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：浓度未知",
+      "denominator": "该行有效回答者（未加权n=357，加权基数未列）",
+      "value": 48.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "48 ． 6 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-089",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第25项（含总体）非每日使用者",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，非每日使用者中通常从超市或便利店购买雾化产品的加权比例为36.9%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：非每日使用者",
+      "denominator": "该行有效回答者（未加权n=1362，加权基数未列）",
+      "value": 36.9,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "36 · 9 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-090",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Supermarket/convenience StO re · 第26项（含总体）每日使用者",
+      "quote": "Supermarket/convenience StO re 32 ， 3 ％ 31 · 9 ％ 30 · 3 ％ 30 ． 9 ％ 33 ． 2 ％ 34 ． 3 ％ 38 ． 2 ％ 30 · 2 ％ 34 ， 8 ％ 52 ． 8 ％ 31 · 2 ％ 33 ． 3 ％ 34 · 2 ％ 28 · 7 ％ 34 ， 8 ％ 64 · 4 ％ 25 ． 4 ％ 46 ． 5 ％ 30 · 3 ％ 24 ． 7 ％ 41 ． 3 ％ 35 · 7 ％ 42 ． 1 ％ 48 ． 6 ％ 36 · 9 ％ 31 ． 0 ％",
+      "statement": "合并各波次，每日使用者中通常从超市或便利店购买雾化产品的加权比例为31.0%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：每日使用者",
+      "denominator": "该行有效回答者（未加权n=4453，加权基数未列）",
+      "value": 31.0,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "31 ． 0 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-091",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第1项（含总体）总体",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，总体中通常从线上购买雾化产品的加权比例为24.4%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：总体",
+      "denominator": "该行有效回答者（未加权n=6507，加权基数未列）",
+      "value": 24.4,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "24 ． 4 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-092",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第2项（含总体）18–24岁",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，18–24岁中通常从线上购买雾化产品的加权比例为22.6%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：18–24岁",
+      "denominator": "该行有效回答者（未加权n=1020，加权基数未列）",
+      "value": 22.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "22 ． 6 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-093",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第3项（含总体）25–34岁",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，25–34岁中通常从线上购买雾化产品的加权比例为24.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：25–34岁",
+      "denominator": "该行有效回答者（未加权n=1453，加权基数未列）",
+      "value": 24.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "24 ． 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-094",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第4项（含总体）35–44岁",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，35–44岁中通常从线上购买雾化产品的加权比例为27.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：35–44岁",
+      "denominator": "该行有效回答者（未加权n=1160，加权基数未列）",
+      "value": 27.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "27 ． 5 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-095",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第5项（含总体）45–54岁",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，45–54岁中通常从线上购买雾化产品的加权比例为24.1%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：45–54岁",
+      "denominator": "该行有效回答者（未加权n=1219，加权基数未列）",
+      "value": 24.1,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "24 ． 1 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-096",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第6项（含总体）55–64岁",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，55–64岁中通常从线上购买雾化产品的加权比例为24.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：55–64岁",
+      "denominator": "该行有效回答者（未加权n=980，加权基数未列）",
+      "value": 24.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "24 ． 5 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-097",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第7项（含总体）65岁及以上",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，65岁及以上中通常从线上购买雾化产品的加权比例为21.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：65岁及以上",
+      "denominator": "该行有效回答者（未加权n=675，加权基数未列）",
+      "value": 21.7,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "21 ． 7 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-098",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第8项（含总体）男性",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，男性中通常从线上购买雾化产品的加权比例为27.0%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：男性",
+      "denominator": "该行有效回答者（未加权n=3514，加权基数未列）",
+      "value": 27.0,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "27 ． 0 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-099",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第9项（含总体）女性",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，女性中通常从线上购买雾化产品的加权比例为21.4%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：女性",
+      "denominator": "该行有效回答者（未加权n=2962，加权基数未列）",
+      "value": 21.4,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "21 ， 4 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-100",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第10项（含总体）其他性别回答",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，其他性别回答中通常从线上购买雾化产品的加权比例为16.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：其他性别回答",
+      "denominator": "该行有效回答者（未加权n=30，加权基数未列）",
+      "value": 16.7,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "16 ． 7 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-101",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第11项（含总体）职业社会等级第一组（标签待核）",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，职业社会等级第一组（标签待核）中通常从线上购买雾化产品的加权比例为28.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：职业社会等级第一组（标签待核）",
+      "denominator": "该行有效回答者（未加权n=3500，加权基数未列）",
+      "value": 28.8,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "28 · 8 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-102",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第12项（含总体）职业社会等级第二组（标签待核）",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，职业社会等级第二组（标签待核）中通常从线上购买雾化产品的加权比例为20.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：职业社会等级第二组（标签待核）",
+      "denominator": "该行有效回答者（未加权n=3007，加权基数未列）",
+      "value": 20.7,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "20 ． 7 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-103",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第13项（含总体）从未规律吸烟者",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，从未规律吸烟者中通常从线上购买雾化产品的加权比例为30.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：从未规律吸烟者",
+      "denominator": "该行有效回答者（未加权n=408，加权基数未列）",
+      "value": 30.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "30 ． 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-104",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第14项（含总体）曾经吸烟者",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，曾经吸烟者中通常从线上购买雾化产品的加权比例为30.0%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：曾经吸烟者",
+      "denominator": "该行有效回答者（未加权n=2577，加权基数未列）",
+      "value": 30.0,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "30 · 0 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-105",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第15项（含总体）目前吸烟者",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，目前吸烟者中通常从线上购买雾化产品的加权比例为19.6%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：目前吸烟者",
+      "denominator": "该行有效回答者（未加权n=3522，加权基数未列）",
+      "value": 19.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "19 ． 6 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-106",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第16项（含总体）主要使用一次性设备者",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，主要使用一次性设备者中通常从线上购买雾化产品的加权比例为11.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "classification",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：主要使用一次性设备者",
+      "denominator": "该行有效回答者（未加权n=591，加权基数未列）",
+      "value": 11.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "11 ． 5 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-107",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第17项（含总体）主要使用可注液设备者",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，主要使用可注液设备者中通常从线上购买雾化产品的加权比例为26.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：主要使用可注液设备者",
+      "denominator": "该行有效回答者（未加权n=4827，加权基数未列）",
+      "value": 26.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "26 ． 5 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-108",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第18项（含总体）主要使用换弹式设备者",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，主要使用换弹式设备者中通常从线上购买雾化产品的加权比例为22.4%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：主要使用换弹式设备者",
+      "denominator": "该行有效回答者（未加权n=1025，加权基数未列）",
+      "value": 22.4,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "22 ． 4 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-109",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第19项（含总体）无尼古丁",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，无尼古丁中通常从线上购买雾化产品的加权比例为26.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：无尼古丁",
+      "denominator": "该行有效回答者（未加权n=815，加权基数未列）",
+      "value": 26.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "26 ． 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-110",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第20项（含总体）6mg/ml及以下",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，6mg/ml及以下中通常从线上购买雾化产品的加权比例为27.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：6mg/ml及以下",
+      "denominator": "该行有效回答者（未加权n=2617，加权基数未列）",
+      "value": 27.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "27 ． 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-111",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第21项（含总体）7–11mg/ml",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，7–11mg/ml中通常从线上购买雾化产品的加权比例为21.0%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：7–11mg/ml",
+      "denominator": "该行有效回答者（未加权n=746，加权基数未列）",
+      "value": 21.0,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "21 ． 0 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-112",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第22项（含总体）12–19mg/ml",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，12–19mg/ml中通常从线上购买雾化产品的加权比例为21.9%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：12–19mg/ml",
+      "denominator": "该行有效回答者（未加权n=1458，加权基数未列）",
+      "value": 21.9,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "21 ． 9 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-113",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第24项（含总体）浓度未知",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，浓度未知中通常从线上购买雾化产品的加权比例为20.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：浓度未知",
+      "denominator": "该行有效回答者（未加权n=357，加权基数未列）",
+      "value": 20.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "20 ． 5 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-114",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第25项（含总体）非每日使用者",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，非每日使用者中通常从线上购买雾化产品的加权比例为21.1%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：非每日使用者",
+      "denominator": "该行有效回答者（未加权n=1362，加权基数未列）",
+      "value": 21.1,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "21 · 1 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-115",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · On-Iine · 第26项（含总体）每日使用者",
+      "quote": "On-Iine 24 ． 4 ％ 22 ． 6 ％ 24 ． 3 ％ 27 ． 5 ％ 24 ． 1 ％ 24 ． 5 ％ 21 ． 7 ％ 27 ． 0 ％ 21 ， 4 ％ 16 ． 7 ％ 28 · 8 ％ 20 ． 7 ％ 30 ． 3 ％ 30 · 0 ％ 19 ． 6 ％ 11 ． 5 ％ 26 ． 5 ％ 22 ． 4 ％ 26 ． 3 ％ 27 ． 3 ％ 21 ． 0 ％ 21 ． 9 ％ 220 ％ 20 ． 5 ％ 21 · 1 ％ 24 ． 9 ％",
+      "statement": "合并各波次，每日使用者中通常从线上购买雾化产品的加权比例为24.9%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：每日使用者",
+      "denominator": "该行有效回答者（未加权n=4453，加权基数未列）",
+      "value": 24.9,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "24 ． 9 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-116",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第1项（含总体）总体",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，总体中通常从其他来源购买雾化产品的加权比例为5.9%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：总体",
+      "denominator": "该行有效回答者（未加权n=6507，加权基数未列）",
+      "value": 5.9,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "5 ． 9 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-117",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第2项（含总体）18–24岁",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，18–24岁中通常从其他来源购买雾化产品的加权比例为4.6%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：18–24岁",
+      "denominator": "该行有效回答者（未加权n=1020，加权基数未列）",
+      "value": 4.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "4 · 6 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-118",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第3项（含总体）25–34岁",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，25–34岁中通常从其他来源购买雾化产品的加权比例为5.4%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：25–34岁",
+      "denominator": "该行有效回答者（未加权n=1453，加权基数未列）",
+      "value": 5.4,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "5 ． 4 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-119",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第4项（含总体）35–44岁",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，35–44岁中通常从其他来源购买雾化产品的加权比例为5.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：35–44岁",
+      "denominator": "该行有效回答者（未加权n=1160，加权基数未列）",
+      "value": 5.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "5 ． 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-120",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第5项（含总体）45–54岁",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，45–54岁中通常从其他来源购买雾化产品的加权比例为6.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：45–54岁",
+      "denominator": "该行有效回答者（未加权n=1219，加权基数未列）",
+      "value": 6.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "6 · 5 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-121",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第6项（含总体）55–64岁",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，55–64岁中通常从其他来源购买雾化产品的加权比例为6.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：55–64岁",
+      "denominator": "该行有效回答者（未加权n=980，加权基数未列）",
+      "value": 6.7,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "6 ． 7 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-122",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第7项（含总体）65岁及以上",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，65岁及以上中通常从其他来源购买雾化产品的加权比例为9.4%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：65岁及以上",
+      "denominator": "该行有效回答者（未加权n=675，加权基数未列）",
+      "value": 9.4,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "9 ． 4 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-123",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第8项（含总体）男性",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，男性中通常从其他来源购买雾化产品的加权比例为6.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：男性",
+      "denominator": "该行有效回答者（未加权n=3514，加权基数未列）",
+      "value": 6.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "6 · 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-124",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第9项（含总体）女性",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，女性中通常从其他来源购买雾化产品的加权比例为5.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：女性",
+      "denominator": "该行有效回答者（未加权n=2962，加权基数未列）",
+      "value": 5.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "5.5%",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-125",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第10项（含总体）其他性别回答",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，其他性别回答中通常从其他来源购买雾化产品的加权比例为3.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：其他性别回答",
+      "denominator": "该行有效回答者（未加权n=30，加权基数未列）",
+      "value": 3.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "3 ． 3 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-126",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第11项（含总体）职业社会等级第一组（标签待核）",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，职业社会等级第一组（标签待核）中通常从其他来源购买雾化产品的加权比例为4.9%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：职业社会等级第一组（标签待核）",
+      "denominator": "该行有效回答者（未加权n=3500，加权基数未列）",
+      "value": 4.9,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "4 · 9 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-127",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第12项（含总体）职业社会等级第二组（标签待核）",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，职业社会等级第二组（标签待核）中通常从其他来源购买雾化产品的加权比例为6.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：职业社会等级第二组（标签待核）",
+      "denominator": "该行有效回答者（未加权n=3007，加权基数未列）",
+      "value": 6.8,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "6 ． 8 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-128",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第13项（含总体）从未规律吸烟者",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，从未规律吸烟者中通常从其他来源购买雾化产品的加权比例为6.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：从未规律吸烟者",
+      "denominator": "该行有效回答者（未加权n=408，加权基数未列）",
+      "value": 6.2,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "6 · 2 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-129",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第14项（含总体）曾经吸烟者",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，曾经吸烟者中通常从其他来源购买雾化产品的加权比例为5.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：曾经吸烟者",
+      "denominator": "该行有效回答者（未加权n=2577，加权基数未列）",
+      "value": 5.8,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "5 · 8 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-130",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第16项（含总体）主要使用一次性设备者",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，主要使用一次性设备者中通常从其他来源购买雾化产品的加权比例为7.4%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "classification",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：主要使用一次性设备者",
+      "denominator": "该行有效回答者（未加权n=591，加权基数未列）",
+      "value": 7.4,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "7 · 4 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-131",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第18项（含总体）主要使用换弹式设备者",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，主要使用换弹式设备者中通常从其他来源购买雾化产品的加权比例为5.1%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：主要使用换弹式设备者",
+      "denominator": "该行有效回答者（未加权n=1025，加权基数未列）",
+      "value": 5.1,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "5 ． 1 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-132",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第19项（含总体）无尼古丁",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，无尼古丁中通常从其他来源购买雾化产品的加权比例为7.9%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：无尼古丁",
+      "denominator": "该行有效回答者（未加权n=815，加权基数未列）",
+      "value": 7.9,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "7 ． 9 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-133",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第20项（含总体）6mg/ml及以下",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，6mg/ml及以下中通常从其他来源购买雾化产品的加权比例为4.9%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：6mg/ml及以下",
+      "denominator": "该行有效回答者（未加权n=2617，加权基数未列）",
+      "value": 4.9,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "4 ． 9 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-134",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第21项（含总体）7–11mg/ml",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，7–11mg/ml中通常从其他来源购买雾化产品的加权比例为5.9%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：7–11mg/ml",
+      "denominator": "该行有效回答者（未加权n=746，加权基数未列）",
+      "value": 5.9,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "5 ． 9 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-135",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第22项（含总体）12–19mg/ml",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，12–19mg/ml中通常从其他来源购买雾化产品的加权比例为5.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：12–19mg/ml",
+      "denominator": "该行有效回答者（未加权n=1458，加权基数未列）",
+      "value": 5.8,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "5 · 8 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-136",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第23项（含总体）20mg/ml及以上",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，20mg/ml及以上中通常从其他来源购买雾化产品的加权比例为6.6%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：20mg/ml及以上",
+      "denominator": "该行有效回答者（未加权n=455，加权基数未列）",
+      "value": 6.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "6 ． 6 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-137",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第24项（含总体）浓度未知",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，浓度未知中通常从其他来源购买雾化产品的加权比例为8.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：浓度未知",
+      "denominator": "该行有效回答者（未加权n=357，加权基数未列）",
+      "value": 8.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "8 ． 5 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-138",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第25项（含总体）非每日使用者",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，非每日使用者中通常从其他来源购买雾化产品的加权比例为6.9%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：非每日使用者",
+      "denominator": "该行有效回答者（未加权n=1362，加权基数未列）",
+      "value": 6.9,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "6 · 9 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-139",
+      "source_id": "BUY",
+      "locator": "L8",
+      "pinpoint": "第541页 Table 1 · Other · 第26项（含总体）每日使用者",
+      "quote": "Other 5 ． 9 ％ 4 · 6 ％ 5 ． 4 ％ 5 ． 2 ％ 6 · 5 ％ 6 ． 7 ％ 9 ． 4 ％ 6 · 3 ％ 5.5% 3 ． 3 ％ 4 · 9 ％ 6 ． 8 ％ 6 · 2 ％ 5 · 8 ％ 6 ℃ ％ 7 · 4 ％ 8 ％ 5 ． 1 ％ 7 ． 9 ％ 4 ． 9 ％ 5 ． 9 ％ 5 · 8 ％ 6 ． 6 ％ 8 ． 5 ％ 6 · 9 ％ 5 ． 4 ％",
+      "statement": "合并各波次，每日使用者中通常从其他来源购买雾化产品的加权比例为5.4%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07至2023-04（有购买渠道题的波次）",
+      "population": "英格兰自报当前使用电子烟的成年人：每日使用者",
+      "denominator": "该行有效回答者（未加权n=4453，加权基数未列）",
+      "value": 5.4,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。表1按列展开，依表头行序读取加权有效行百分比；小数分隔符统一为点，不换算为销量。",
+      "raw_value": "5 ． 4 ％",
+      "header_fact_id": "BUY-036",
+      "note_fact_id": "BUY-037"
+    },
+    {
+      "fact_id": "BUY-140",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "Up tO 2020 ， vape shops were the most common source Of purchase monthly proportion = 43 · 3 ％ ） ， followed by supermarkets/convenience stores （ 29 · 7 ％ ） and on-line retailers （ 20 · 5 ％ ）",
+      "statement": "摘要所称截至2020年的时期内，通常从电子烟专卖店购买的月度比例为43.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "Up tO 2020（起始波次2016-07，界月未载）",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "对应时段有效受访者，分期人数未载",
+      "value": 43.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所报比例，分期加权与模型细节未完整取得；小数点按原文间隔点规范化。"
+    },
+    {
+      "fact_id": "BUY-141",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "Up tO 2020 ， vape shops were the most common source Of purchase monthly proportion = 43 · 3 ％ ） ， followed by supermarkets/convenience stores （ 29 · 7 ％ ） and on-line retailers （ 20 · 5 ％ ）",
+      "statement": "摘要所称截至2020年的时期内，通常从超市或便利店购买的月度比例为29.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "Up tO 2020（起始波次2016-07，界月未载）",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "对应时段有效受访者，分期人数未载",
+      "value": 29.7,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所报比例，分期加权与模型细节未完整取得；小数点按原文间隔点规范化。"
+    },
+    {
+      "fact_id": "BUY-142",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "Up tO 2020 ， vape shops were the most common source Of purchase monthly proportion = 43 · 3 ％ ） ， followed by supermarkets/convenience stores （ 29 · 7 ％ ） and on-line retailers （ 20 · 5 ％ ）",
+      "statement": "摘要所称截至2020年的时期内，通常从线上零售商购买的月度比例为20.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "Up tO 2020（起始波次2016-07，界月未载）",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "对应时段有效受访者，分期人数未载",
+      "value": 20.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所报比例，分期加权与模型细节未完整取得；小数点按原文间隔点规范化。"
+    },
+    {
+      "fact_id": "BUY-143",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "ln 2020 ， these purchasing patterns shifted: on-line purchas- ing increased and vape-shop purchasing fell.",
+      "statement": "2020年通常在线购买的比例上升。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所述总体或分组趋势，不是个体追踪；交互检验未调整其他特征。"
+    },
+    {
+      "fact_id": "BUY-144",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "ln 2020 ， these purchasing patterns shifted: on-line purchas- ing increased and vape-shop purchasing fell.",
+      "statement": "2020年通常在专卖店购买的比例下降。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所述总体或分组趋势，不是个体追踪；交互检验未调整其他特征。"
+    },
+    {
+      "fact_id": "BUY-145",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "The rise in on-line purchasing was short- lived, peaking at 33 · 6 ％ [ 95 ％ confidence interval (CI) = 31 ℃ 一 36 · 5 ％ ] in JuIy 2021 ， and soon returned tO baseline levels.",
+      "statement": "线上购买比例在2021年7月见顶后不久回到基线水平。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所述总体或分组趋势，不是个体追踪；交互检验未调整其他特征。"
+    },
+    {
+      "fact_id": "BUY-146",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "This rise wa s most pro- nounced among younger adults (aged 18 一 35 years• P• < 0 · 001 ）",
+      "statement": "摘要报告超市或便利店购买比例的升幅在年轻成人中尤为明显；摘要年龄18至35岁与方法段不一致。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所述总体或分组趋势，不是个体追踪；交互检验未调整其他特征。"
+    },
+    {
+      "fact_id": "BUY-147",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "This rise wa s most pro- nounced among younger adults (aged 18 一 35 years• P• < 0 · 001 ） and those mainly ， lnteraction using disposable devices (P = 0 · 013 ）",
+      "statement": "摘要报告超市或便利店购买比例在主要使用一次性设备者中升幅尤为明显。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所述总体或分组趋势，不是个体追踪；交互检验未调整其他特征。"
+    },
+    {
+      "fact_id": "BUY-148",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Conclusions",
+      "quote": "Supermarkets and convenience StC' res have recently overtaken vape ShOPS tO become the most popular places tO buy vaping vroducts in EngIand.",
+      "statement": "作者认为研究后期超市或便利店已超过专卖店，成为英格兰成人最常报告的购买渠道。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所述总体或分组趋势，不是个体追踪；交互检验未调整其他特征。"
+    },
+    {
+      "fact_id": "BUY-149",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Conclusions",
+      "quote": "This change appears tO have been driven by the rising popularity Of 0 disposable e-cigarettes among younger adults, whO tend tO buy these products from super;qarkets/convenience stores.",
+      "statement": "作者推测渠道变化与年轻成人中一次性电子烟日渐流行有关，未证明因果关系。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "age"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所述总体或分组趋势，不是个体追踪；交互检验未调整其他特征。"
+    },
+    {
+      "fact_id": "BUY-150",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "The rise in on-line purchasing was short- lived, peaking at 33 · 6 ％ [ 95 ％ confidence interval (CI) = 31 ℃ 一 36 · 5 ％ ] in JuIy 2021",
+      "statement": "2021-07通常购买渠道为线上（峰值）的比例为33.6%（95%置信区间：下限OCR为31 ℃，上限36.5%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2021-07",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "对应时段有效受访者，分期人数未载",
+      "value": 33.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所报比例，分期加权与模型细节未完整取得；小数点按原文间隔点规范化。",
+      "ci95": "下限OCR为31 ℃，上限36.5%"
+    },
+    {
+      "fact_id": "BUY-151",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "a rapid rise in purchasing from supermarkets and convenience stores from 31 · 6 ％ （ 95 ％ CI = 29 · 6 一 33 · 7 ％ ） in January 2021",
+      "statement": "2021-01通常购买渠道为超市或便利店的比例为31.6%（95%置信区间：29.6%–33.7%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2021-01",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "对应时段有效受访者，分期人数未载",
+      "value": 31.6,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所报比例，分期加权与模型细节未完整取得；小数点按原文间隔点规范化。",
+      "ci95": "29.6%–33.7%"
+    },
+    {
+      "fact_id": "BUY-152",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "a rapid rise in purchasing from supermarkets and convenience stores from 31 · 6 ％ （ 95 ％ CI = 29 · 6 一 33 · 7 ％ ） in January 2021 to 48 · 5 ％ （ 95 ％ CI = 42 · 9 一 54 · 8 ％ ） by ApriI 2023",
+      "statement": "2023-04通常购买渠道为超市或便利店的比例为48.5%（95%置信区间：42.9%–54.8%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023-04",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "对应时段有效受访者，分期人数未载",
+      "value": 48.5,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所报比例，分期加权与模型细节未完整取得；小数点按原文间隔点规范化。",
+      "ci95": "42.9%–54.8%"
+    },
+    {
+      "fact_id": "BUY-153",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "Purchasing from other sources was rela- interaction tively ra re ， and declined from 9 · 1 ％ （ 95 ％ CI = 6 ． 6 一 12 · 7 ％ ） in JuIy 2016",
+      "statement": "2016-07通常购买渠道为其他来源的比例为9.1%（95%置信区间：6.6%–12.7%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-07",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "对应时段有效受访者，分期人数未载",
+      "value": 9.1,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所报比例，分期加权与模型细节未完整取得；小数点按原文间隔点规范化。",
+      "ci95": "6.6%–12.7%"
+    },
+    {
+      "fact_id": "BUY-154",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "Purchasing from other sources was rela- interaction tively ra re ， and declined from 9 · 1 ％ （ 95 ％ CI = 6 ． 6 一 12 · 7 ％ ） in JuIy 2016 to 4 · 3 ％ （ 95 ％ CI = 2 · 6 一 7 · 1 ％ ） in ApriI 2023",
+      "statement": "2023-04通常购买渠道为其他来源的比例为4.3%（95%置信区间：2.6%–7.1%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023-04",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "对应时段有效受访者，分期人数未载",
+      "value": 4.3,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所报比例，分期加权与模型细节未完整取得；小数点按原文间隔点规范化。",
+      "ci95": "2.6%–7.1%"
+    },
+    {
+      "fact_id": "BUY-155",
+      "source_id": "BUY",
+      "locator": "L2",
+      "pinpoint": "第539页 Abstract · Findings",
+      "quote": "the fall in vape-shop purchasing persisted, remaining below 31 ％ from JuIy 2021 onwards",
+      "statement": "从2021年7月至研究期末，通常在专卖店购买的比例保持在31%以下。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2021-07至2023-04（已调查波次）",
+      "population": "英格兰自报当前使用电子烟的成年人",
+      "denominator": "对应时段有效受访者，分期人数未载",
+      "value": 31,
+      "unit": "%",
+      "method": "Smoking Toolkit Study 重复横断面调查；通常购买渠道为单选，未设回忆期限。摘要所报比例，分期加权与模型细节未完整取得；小数点按原文间隔点规范化。31为严格上界而非点估计。",
+      "operator": "<"
+    },
+    {
+      "fact_id": "BUY-156",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Introduction · International Tobacco Control Four Country Smoking and Vaping Survey [2]",
+      "quote": "ln the ？ 016 lnter- national Tobacco Control Four Country Smoking and Vaping Survey (n = 667 ） ， the preferred location fO r purchasing vaping products ana supplies was fairly even y distributed among vape shops （ 30 · 2 ％ ), on- line （ 321 ％ ） and other retailers （ 37 · 7 ％ ； including supermarkets, con- venience stores, cross-border purchases and other sources) [2].",
+      "statement": "引言转述International Tobacco Control Four Country Smoking and Vaping Survey [2]：专卖店占首选购买地点的30.2%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "年份OCR为？ 016，待核",
+      "population": "引言所述英格兰成人雾化产品购买来源调查对象，细分条件未核",
+      "denominator": "n=667",
+      "value": 30.2,
+      "unit": "%",
+      "method": "二手转引，未核原调查的分母、加权及缺失处理；小数间隔符规范为点。与本研究分类不同，不并表或视为独立验证。"
+    },
+    {
+      "fact_id": "BUY-157",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Introduction · International Tobacco Control Four Country Smoking and Vaping Survey [2]",
+      "quote": "ln the ？ 016 lnter- national Tobacco Control Four Country Smoking and Vaping Survey (n = 667 ） ， the preferred location fO r purchasing vaping products ana supplies was fairly even y distributed among vape shops （ 30 · 2 ％ ), on- line （ 321 ％ ） and other retailers （ 37 · 7 ％ ； including supermarkets, con- venience stores, cross-border purchases and other sources) [2].",
+      "statement": "引言转述International Tobacco Control Four Country Smoking and Vaping Survey [2]：其他零售来源（含超市、便利店、跨境购买等）占首选购买地点的37.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "customs"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "年份OCR为？ 016，待核",
+      "population": "引言所述英格兰成人雾化产品购买来源调查对象，细分条件未核",
+      "denominator": "n=667",
+      "value": 37.7,
+      "unit": "%",
+      "method": "二手转引，未核原调查的分母、加权及缺失处理；小数间隔符规范为点。与本研究分类不同，不并表或视为独立验证。"
+    },
+    {
+      "fact_id": "BUY-158",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Introduction · Smoking Toolkit Study [3]",
+      "quote": "ln the Smoking T001kit Study between 2016 and 2020 = 3786L vape shops were the most co m m 0 n source of purchase （ 42 ． 1 ％ ), followed by supermarkets （ 16 ． 8 ％ ） ， on-line vaping retailers （ 13 ℃ ％ ） ， newsagents （ 11 · 8 ％ ） ， other on-line retailers （ 6 ． 8 ％ ） ， petrol stations （ 2 ． 0 ％ ） and friends （ 1 ． 8 ％ ） [ 3 ]",
+      "statement": "引言转述Smoking Toolkit Study [3]：专卖店占购买来源的42.1%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016至2020年",
+      "population": "引言所述英格兰成人雾化产品购买来源调查对象，细分条件未核",
+      "denominator": "样本数字OCR为3786L，待核",
+      "value": 42.1,
+      "unit": "%",
+      "method": "二手转引，未核原调查的分母、加权及缺失处理；小数间隔符规范为点。与本研究分类不同，不并表或视为独立验证。"
+    },
+    {
+      "fact_id": "BUY-159",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Introduction · Smoking Toolkit Study [3]",
+      "quote": "ln the Smoking T001kit Study between 2016 and 2020 = 3786L vape shops were the most co m m 0 n source of purchase （ 42 ． 1 ％ ), followed by supermarkets （ 16 ． 8 ％ ） ， on-line vaping retailers （ 13 ℃ ％ ） ， newsagents （ 11 · 8 ％ ） ， other on-line retailers （ 6 ． 8 ％ ） ， petrol stations （ 2 ． 0 ％ ） and friends （ 1 ． 8 ％ ） [ 3 ]",
+      "statement": "引言转述Smoking Toolkit Study [3]：超市占购买来源的16.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016至2020年",
+      "population": "引言所述英格兰成人雾化产品购买来源调查对象，细分条件未核",
+      "denominator": "样本数字OCR为3786L，待核",
+      "value": 16.8,
+      "unit": "%",
+      "method": "二手转引，未核原调查的分母、加权及缺失处理；小数间隔符规范为点。与本研究分类不同，不并表或视为独立验证。"
+    },
+    {
+      "fact_id": "BUY-160",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Introduction · Smoking Toolkit Study [3]",
+      "quote": "ln the Smoking T001kit Study between 2016 and 2020 = 3786L vape shops were the most co m m 0 n source of purchase （ 42 ． 1 ％ ), followed by supermarkets （ 16 ． 8 ％ ） ， on-line vaping retailers （ 13 ℃ ％ ） ， newsagents （ 11 · 8 ％ ） ， other on-line retailers （ 6 ． 8 ％ ） ， petrol stations （ 2 ． 0 ％ ） and friends （ 1 ． 8 ％ ） [ 3 ]",
+      "statement": "引言转述Smoking Toolkit Study [3]：报刊亭占购买来源的11.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016至2020年",
+      "population": "引言所述英格兰成人雾化产品购买来源调查对象，细分条件未核",
+      "denominator": "样本数字OCR为3786L，待核",
+      "value": 11.8,
+      "unit": "%",
+      "method": "二手转引，未核原调查的分母、加权及缺失处理；小数间隔符规范为点。与本研究分类不同，不并表或视为独立验证。"
+    },
+    {
+      "fact_id": "BUY-161",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Introduction · Smoking Toolkit Study [3]",
+      "quote": "ln the Smoking T001kit Study between 2016 and 2020 = 3786L vape shops were the most co m m 0 n source of purchase （ 42 ． 1 ％ ), followed by supermarkets （ 16 ． 8 ％ ） ， on-line vaping retailers （ 13 ℃ ％ ） ， newsagents （ 11 · 8 ％ ） ， other on-line retailers （ 6 ． 8 ％ ） ， petrol stations （ 2 ． 0 ％ ） and friends （ 1 ． 8 ％ ） [ 3 ]",
+      "statement": "引言转述Smoking Toolkit Study [3]：其他线上零售商占购买来源的6.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016至2020年",
+      "population": "引言所述英格兰成人雾化产品购买来源调查对象，细分条件未核",
+      "denominator": "样本数字OCR为3786L，待核",
+      "value": 6.8,
+      "unit": "%",
+      "method": "二手转引，未核原调查的分母、加权及缺失处理；小数间隔符规范为点。与本研究分类不同，不并表或视为独立验证。"
+    },
+    {
+      "fact_id": "BUY-162",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Introduction · Smoking Toolkit Study [3]",
+      "quote": "ln the Smoking T001kit Study between 2016 and 2020 = 3786L vape shops were the most co m m 0 n source of purchase （ 42 ． 1 ％ ), followed by supermarkets （ 16 ． 8 ％ ） ， on-line vaping retailers （ 13 ℃ ％ ） ， newsagents （ 11 · 8 ％ ） ， other on-line retailers （ 6 ． 8 ％ ） ， petrol stations （ 2 ． 0 ％ ） and friends （ 1 ． 8 ％ ） [ 3 ]",
+      "statement": "引言转述Smoking Toolkit Study [3]：加油站占购买来源的2.0%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016至2020年",
+      "population": "引言所述英格兰成人雾化产品购买来源调查对象，细分条件未核",
+      "denominator": "样本数字OCR为3786L，待核",
+      "value": 2.0,
+      "unit": "%",
+      "method": "二手转引，未核原调查的分母、加权及缺失处理；小数间隔符规范为点。与本研究分类不同，不并表或视为独立验证。"
+    },
+    {
+      "fact_id": "BUY-163",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Introduction · Smoking Toolkit Study [3]",
+      "quote": "ln the Smoking T001kit Study between 2016 and 2020 = 3786L vape shops were the most co m m 0 n source of purchase （ 42 ． 1 ％ ), followed by supermarkets （ 16 ． 8 ％ ） ， on-line vaping retailers （ 13 ℃ ％ ） ， newsagents （ 11 · 8 ％ ） ， other on-line retailers （ 6 ． 8 ％ ） ， petrol stations （ 2 ． 0 ％ ） and friends （ 1 ． 8 ％ ） [ 3 ]",
+      "statement": "引言转述Smoking Toolkit Study [3]：朋友占购买来源的1.8%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016至2020年",
+      "population": "引言所述英格兰成人雾化产品购买来源调查对象，细分条件未核",
+      "denominator": "样本数字OCR为3786L，待核",
+      "value": 1.8,
+      "unit": "%",
+      "method": "二手转引，未核原调查的分母、加权及缺失处理；小数间隔符规范为点。与本研究分类不同，不并表或视为独立验证。"
+    },
+    {
+      "fact_id": "BUY-164",
+      "source_id": "BUY",
+      "locator": "L5",
+      "pinpoint": "第540页 Introduction · [3]",
+      "quote": "ln the latter study, there was some indication that this pattern was changing, with supermarkets cutting intO vape shops' share of the market [ 3 ]",
+      "statement": "引言转述早期调查称，有迹象表明超市正在分流专卖店的购买者。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "二手转述，未核原研究，不能解释为销售额变化。"
+    },
+    {
+      "fact_id": "BUY-165",
+      "source_id": "BUY",
+      "locator": "L11",
+      "pinpoint": "第542页 Statistical analysis",
+      "quote": "The data used fO r these analyses a re available on Open Science Framework (osf.io/85tk3/).",
+      "statement": "文中给出分析数据的 Open Science Framework 地址 osf.io/85tk3/。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（e-cigarettes/vaping products）",
+      "family": "购买渠道调查",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "只记录论文提供的数据线索，未访问链接。"
+    }
+  ],
+  "origin_id": "John Wiley & Sons Ltd / Society for the Study of Addiction | Addiction | 10.1111/add.16387",
+  "version_status": "uncertain",
+  "version_basis": "L2题名与输入一致，DOI可规范为10.1111/add.16387，载明2023年10月9日接受、©2023及Addiction 2025;120:539–548。L5设计段界定观察期2016年7月至2023年4月。快照仅有前四页正文且OCR损坏，未能核对截至2026-12-22的完整出版版本及更正情况，不代表截点市场状况。",
+  "dataset_id": "Smoking Toolkit Study | England",
+  "gap": "已读L1–L13：第539–542页摘要、引言、设计、表1及脚注、测量和统计分析开头；L13仅第5页标志。已提取自报通常购买渠道、时间变化、分组及方法；引言[2][3]仅为转述，[3]与主研究同调查且时期重叠。未取得543–548页、分年附表S2–S5、原问卷及OSF分析材料。待核加权、模型、每期分母、年龄交互界值（摘要18–35，方法18–34）、L11模型月份截至January 2023与摘要及设计截至April 2023的差别、超市或便利店选项合并范围。表1职业等级标签错位，仅按行序报告；未数值化专卖店18–24岁、职业等级首组、每日使用者，线上20 mg/ml及以上，其他来源目前吸烟者及可注液设备者等损坏或疑似缺位单元格。未修补其他来源脚注、线上峰值区间下限、引言网购异常值或错位交互P值。不能据此推断英国全境、未成年人、实际销量或法规效力。"
+}

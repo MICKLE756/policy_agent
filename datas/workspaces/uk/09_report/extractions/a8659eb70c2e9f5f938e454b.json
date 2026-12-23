@@ -1,0 +1,127 @@
+{
+  "Facts": [
+    {
+      "fact_id": "A26-6-F1",
+      "source_id": "A26",
+      "locator": "L1530",
+      "pinpoint": "Related > Press Release > Disposable vape use falls sharply during the first year of the ban (May 2026)",
+      "quote": "One year after the government introduced a ban on disposable vapes, new data shows a dramatic decline in their use among both children and adults.",
+      "statement": "ASH 关联新闻稿摘要称，政府推出一次性电子烟禁令一年后，儿童使用一次性电子烟的情况大幅减少。",
+      "family": "禁令后使用变化",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "英国（UK）网站背景；摘要未载数据覆盖地区",
+      "product": "一次性电子烟（disposable vapes）",
+      "topics": [
+        "single-use",
+        "feedback",
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "method": "仅据 ASH 关联新闻稿摘要（May 2026，非调查日期）。摘要称依据新数据，未列年龄界限、样本、比较基期、使用指标、降幅或加权方法；不能据此认定因果关系或法定生效日。"
+    },
+    {
+      "fact_id": "A26-6-F2",
+      "source_id": "A26",
+      "locator": "L1530",
+      "pinpoint": "Related > Press Release > Disposable vape use falls sharply during the first year of the ban (May 2026)",
+      "quote": "One year after the government introduced a ban on disposable vapes, new data shows a dramatic decline in their use among both children and adults.",
+      "statement": "ASH 关联新闻稿摘要称，政府推出一次性电子烟禁令一年后，成年人使用一次性电子烟的情况大幅减少。",
+      "family": "禁令后使用变化",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "英国（UK）网站背景；摘要未载数据覆盖地区",
+      "product": "一次性电子烟（disposable vapes）",
+      "topics": [
+        "single-use",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "method": "仅据 ASH 关联新闻稿摘要（May 2026，非调查日期）。摘要称依据新数据，未列年龄界限、样本、比较基期、使用指标、降幅或加权方法；不能据此认定因果关系或法定生效日。"
+    },
+    {
+      "fact_id": "A26-6-F3",
+      "source_id": "A26",
+      "locator": "L1542",
+      "pinpoint": "Related > Article > Vaping: what you need to know (Jun 2025)",
+      "quote": "Vapes are the most popular stop smoking aid in Britain, but there’s also growing concern about youth vaping and illegal products. This page explains the facts about vaping – its benefits for people who smoke, potential risks, and the latest regulations.",
+      "statement": "ASH 关联文章摘要称，电子烟是英国（Britain）最受欢迎的戒烟辅助用品。",
+      "family": "戒烟辅助用品",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "英国（原文 Britain，统计边界未载）",
+      "product": "电子烟（vapes）",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "仅据 ASH 关联文章摘要（Jun 2025，非观测日期）。未见原始调查、样本、指标定义、观测期或比较方法。"
+    },
+    {
+      "fact_id": "A26-6-F4",
+      "source_id": "A26",
+      "locator": "L1542",
+      "pinpoint": "Related > Article > Vaping: what you need to know (Jun 2025)",
+      "quote": "Vapes are the most popular stop smoking aid in Britain, but there’s also growing concern about youth vaping and illegal products. This page explains the facts about vaping – its benefits for people who smoke, potential risks, and the latest regulations.",
+      "statement": "ASH 关联文章摘要称，对青少年使用电子烟（youth vaping）的担忧在增加。",
+      "family": "公众关切",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "英国（UK）网站背景；摘要未载数据覆盖地区",
+      "product": "电子烟（vapes）",
+      "topics": [
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "needs",
+        "sources"
+      ],
+      "method": "仅据 ASH 关联文章摘要（Jun 2025，非观测日期）。未见原始调查、样本、指标定义、观测期或比较方法。"
+    },
+    {
+      "fact_id": "A26-6-F5",
+      "source_id": "A26",
+      "locator": "L1542",
+      "pinpoint": "Related > Article > Vaping: what you need to know (Jun 2025)",
+      "quote": "Vapes are the most popular stop smoking aid in Britain, but there’s also growing concern about youth vaping and illegal products. This page explains the facts about vaping – its benefits for people who smoke, potential risks, and the latest regulations.",
+      "statement": "ASH 关联文章摘要称，对非法产品（illegal products）的担忧在增加。",
+      "family": "公众关切",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "英国（UK）网站背景；摘要未载数据覆盖地区",
+      "product": "电子烟语境中的非法产品（illegal products，范围未载）",
+      "topics": [
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "execution",
+        "needs",
+        "sources"
+      ],
+      "method": "仅据 ASH 关联文章摘要（Jun 2025，非观测日期）。未见原始调查、样本、指标定义、观测期或比较方法。"
+    }
+  ],
+  "origin_id": "Action on Smoking and Health (ASH) | Use of vapes and other novel tobacco and nicotine products among adults in Great Britain",
+  "version_status": "uncertain",
+  "version_basis": "A26 的网址、题名及 L1571 可识别 ASH 成人专题页。来源日期为空；L1524、L1534、L1546 为关联条目月份，L1594 为版权年份，均不能确定主文版本或其截至 2026-12-22 的适用状态。",
+  "dataset_id": null,
+  "gap": "已读 L1508-L1626。本段仅提取 Related 中新闻稿及文章摘要的定性说法，不作为 A26 成人调查结果或独立数据验证。L1508 为参考文献 [29]，L1510-L1524 仅介绍大不列颠青少年资料页的研究范围，L1548-L1626 为网站页脚及 Cookie 信息，均未提取为政策或调查结果。未见主文、统计表或附件；待核 [29] 英格兰证据更新、青少年资料页、新闻稿及底层数据、关联文章依据和禁令正式文本。"
+}

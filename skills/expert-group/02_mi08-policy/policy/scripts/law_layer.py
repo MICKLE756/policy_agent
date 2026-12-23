@@ -33,11 +33,19 @@ def lifecycle(pid, level, status, six, cons, today):
     if re.search(r'待核|未核|待终核|另核', status or ''): flags.append('部分信息待核')
     return dict(stage=st, label=LIFE[st], flags=list(dict.fromkeys(flags)), next=nxt, six=six or None)
 
+def _jurisdiction(member_id, country):
+    parts = str(member_id).split('-')
+    if country in ('', 'US') and len(parts) >= 2 and len(parts[1]) == 2 and parts[1].isalpha():
+        return parts[1]
+    return country or '未标辖区'
+
+
 def build(R, inventory, spec_dir, research=None, snapshot=None):
     spec = yaml.safe_load(open(f'{spec_dir}/law_families.yaml', encoding='utf-8'))
     cat = {p['政策ID']: p for p in inventory['政策目录']}
     new = {x.get('id'): x for x in (research or {}).get('new_items', []) if isinstance(x, dict)}
     C = R['constraints']; cons = C['constraints']; P = C['population']; tot = sum(P.values())
+    country = (C.get('scope') or {}).get('country') or ''
     arcs = R['archetypes']['archetypes']; days = R['sellability']['days']; today, last = days[0], days[-1]
     rec = R.get('recursion') or {}
     six = {p['policy_id']: (p.get('states') if isinstance(p.get('states'), dict) and 'states' not in p.get('states', {}) else (p.get('states') or {}).get('states')) for p in (snapshot or {}).get('policies', [])}
@@ -47,7 +55,7 @@ def build(R, inventory, spec_dir, research=None, snapshot=None):
         for m in f['members']:
             p = cat.get(m['id']); n = new.get(m['id'], {})
             mem.append(dict(id=m['id'], name=(p or {}).get('名称') or n.get('title') or n.get('name') or m['id'], level=LEVEL.get((p or {}).get('类型'), '新增检索项'),
-                            jurisdiction=(p or {}).get('辖区') or m['id'].split('-')[1], status=(p or {}).get('当前状态') or n.get('status', '本轮新增检索'), stages=m['stages'], phase=m.get('phase', '未标'), litigation=bool(m.get('litigation')),
+                            jurisdiction=(p or {}).get('辖区') or _jurisdiction(m['id'], country), status=(p or {}).get('当前状态') or n.get('status', '本轮新增检索'), stages=m['stages'], phase=m.get('phase', '未标'), litigation=bool(m.get('litigation')),
                             dates=sorted({c['effective_from'] for c in cons if m['id'] in (c.get('refs') or '') and c.get('effective_from') not in (None, 'current')})))
         fc = [c for c in cons if c['family'] in f.get('constraint_families', [])]
         for x in mem:   # 六状态（深研法规）与补充标记；进程阶段以 spec 的 phase 为准

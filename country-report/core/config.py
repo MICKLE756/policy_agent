@@ -43,6 +43,16 @@ def intake_dir(country: str) -> Path:
     return stage_dir(country, "04_intake")
 
 
+def snapshot_dir(country: str) -> Path:
+    """当前下载快照 ``datas/raw-data/<国家>/``。截止日写在底账里，不作为目录名。"""
+    return RAW_ROOT / country.upper()
+
+
+def report_work_dir(country: str) -> Path:
+    """当前报告工作目录 ``datas/workspaces/<国家>/09_report/``。"""
+    return workspace_for(country) / "09_report"
+
+
 def report_dir(country: str) -> Path:
     """成品目录 ``reports/<国家>/``：只放给人看的产物（method.md 3.1）。"""
     return OUT_ROOT / country.lower()

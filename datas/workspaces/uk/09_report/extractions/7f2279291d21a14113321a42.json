@@ -1,0 +1,489 @@
+{
+  "Facts": [
+    {
+      "fact_id": "STAMPS-L402-1",
+      "source_id": "STAMPS",
+      "locator": "L402",
+      "pinpoint": "More information 前的包装与扫描说明，L402",
+      "quote": "Testing carried out by the supplier indicates that a minimum curvature radius of 10mm can be scanned.",
+      "statement": "供应商测试表明，最小曲率半径为 10 mm 时税标可被扫描。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical",
+        "packaging"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "指南转述供应商测试；未给出设备、表面材质、样本量或成功率，不据此认定法定包装尺寸。",
+      "value": 10,
+      "unit": "mm"
+    },
+    {
+      "fact_id": "STAMPS-L404-1",
+      "source_id": "STAMPS",
+      "locator": "L404",
+      "pinpoint": "More information 前的包装与扫描说明，L404",
+      "quote": "The additional security features on the stamp should not impose further constraints on label placement or orientation.",
+      "statement": "按指南的技术说明，税标上的附加安全特征预计不会进一步限制标签的位置或朝向。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "指南使用 should not，未报告按包装类型验证的结果。"
+    },
+    {
+      "fact_id": "STAMPS-L406-1",
+      "source_id": "STAMPS",
+      "locator": "L406",
+      "pinpoint": "More information 前的包装与扫描说明，L406",
+      "quote": "The supplier cannot confirm requirements for every possible surface type, because there are many different packaging types in the vaping market.",
+      "statement": "由于雾化产品包装种类繁多，供应商无法确认每一种可能的表面类型所需满足的要求。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "指南记述供应商确认范围的局限。"
+    },
+    {
+      "fact_id": "STAMPS-L406-2",
+      "source_id": "STAMPS",
+      "locator": "L406",
+      "pinpoint": "More information 前的包装与扫描说明，L406",
+      "quote": "The proposed stamp specification has been designed to be compatible with all packaging types the supplier is aware of.",
+      "statement": "拟议税标规格的设计目标是兼容供应商已知的所有包装类型。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "指南描述设计目标，并非全市场兼容性测试结论。"
+    },
+    {
+      "fact_id": "STAMPS-L410-1",
+      "source_id": "STAMPS",
+      "locator": "L410",
+      "pinpoint": "More information，L410",
+      "quote": "Scanning events can be recorded using an API .",
+      "statement": "扫描事件可以通过应用程序接口（API）记录。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "指南说明系统能力，不表明必须使用 API。"
+    },
+    {
+      "fact_id": "STAMPS-L410-2",
+      "source_id": "STAMPS",
+      "locator": "L410",
+      "pinpoint": "More information，L410",
+      "quote": "Scanning events can be recorded using an API . This enables integration with your existing systems and applications, allowing you to automate the process.",
+      "statement": "API 可与使用者现有系统和应用程序集成，使扫描事件记录自动化。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "指南说明可能用途，未提供企业采用率。"
+    },
+    {
+      "fact_id": "STAMPS-L410-3",
+      "source_id": "STAMPS",
+      "locator": "L410",
+      "pinpoint": "More information，L410",
+      "quote": "For information on technical details of the API from the appointed supplier, contact vds-support@cartor.com .",
+      "statement": "指南将 vds-support@cartor.com 列为向指定供应商查询 API 技术细节的联系地址。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核对指南所列的技术联系渠道。"
+    },
+    {
+      "fact_id": "STAMPS-L414-1",
+      "source_id": "STAMPS",
+      "locator": "L414",
+      "pinpoint": "More information，L414",
+      "quote": "the vaping duty stamps, including stamp prices in the Vaping Products Duty and Vaping Duty Stamps: Force of Law Notice",
+      "statement": "指南将《Vaping Products Duty and Vaping Duty Stamps: Force of Law Notice》列为查询税标价格的出处。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access"
+      ],
+      "chapters": [
+        "duty",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对 More information 指向的文书；未取得文书中的价格。"
+    },
+    {
+      "fact_id": "STAMPS-L416-1",
+      "source_id": "STAMPS",
+      "locator": "L416",
+      "pinpoint": "More information，L416",
+      "quote": "penalties HMRC may charge if you do not comply with the regulations for the Vaping Duty Stamps Scheme in the Compliance checks: vaping duty stamps – penalties and sanctions — CC/FS87",
+      "statement": "指南将《Compliance checks: vaping duty stamps – penalties and sanctions — CC/FS87》列为查询 HMRC 可对违反税标计划规定者施加何种处罚的出处。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对指南中的交叉引用，不能据此认定已实施处罚。"
+    },
+    {
+      "fact_id": "STAMPS-L426-1",
+      "source_id": "STAMPS",
+      "locator": "L426-L427",
+      "pinpoint": "Updates to this page › 30 November 2026",
+      "quote": "30 November 2026\nThe dates for buying and affixing transitional vaping duty stamps have been updated. Details on how digital vaping duty stamps are used to trace products through the supply chain have also been added.",
+      "statement": "指南更新了购买过渡税标（transitional vaping duty stamps）的日期。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2026-11-30",
+      "event_type": "指南修订",
+      "legal_status": "指南发布记录，非法规生效事件"
+    },
+    {
+      "fact_id": "STAMPS-L426-2",
+      "source_id": "STAMPS",
+      "locator": "L426-L427",
+      "pinpoint": "Updates to this page › 30 November 2026",
+      "quote": "30 November 2026\nThe dates for buying and affixing transitional vaping duty stamps have been updated. Details on how digital vaping duty stamps are used to trace products through the supply chain have also been added.",
+      "statement": "指南更新了加贴过渡税标的日期。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "packaging"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2026-11-30",
+      "event_type": "指南修订",
+      "legal_status": "指南发布记录，非法规生效事件"
+    },
+    {
+      "fact_id": "STAMPS-L426-3",
+      "source_id": "STAMPS",
+      "locator": "L426-L427",
+      "pinpoint": "Updates to this page › 30 November 2026",
+      "quote": "30 November 2026\nThe dates for buying and affixing transitional vaping duty stamps have been updated. Details on how digital vaping duty stamps are used to trace products through the supply chain have also been added.",
+      "statement": "指南增加了使用数字税标（digital vaping duty stamps）沿供应链追踪产品的说明。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2026-11-30",
+      "event_type": "指南修订",
+      "legal_status": "指南发布记录，非法规生效事件"
+    },
+    {
+      "fact_id": "STAMPS-L429-1",
+      "source_id": "STAMPS",
+      "locator": "L429-L430",
+      "pinpoint": "Updates to this page › 26 August 2026",
+      "quote": "26 August 2026\nGuidance has been updated to clarify the data fields that will be required when businesses add product stock keeping units (SKUs) to the system.",
+      "statement": "指南澄清了企业向系统添加产品库存单位（stock keeping units，SKUs）时将需要填写的数据字段。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2026-08-26",
+      "event_type": "指南修订",
+      "legal_status": "指南发布记录，非法规生效事件"
+    },
+    {
+      "fact_id": "STAMPS-L432-1",
+      "source_id": "STAMPS",
+      "locator": "L432-L433",
+      "pinpoint": "Updates to this page › 9 July 2026",
+      "quote": "9 July 2026\nThis page has been updated to reflect a change in restrictions on the use of transitional stamps.",
+      "statement": "指南作了修订，以反映过渡税标使用限制的变化。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2026-07-09",
+      "event_type": "指南修订",
+      "legal_status": "指南发布记录，非法规生效事件"
+    },
+    {
+      "fact_id": "STAMPS-L435-1",
+      "source_id": "STAMPS",
+      "locator": "L435-L436",
+      "pinpoint": "Updates to this page › 11 June 2026",
+      "quote": "11 June 2026\nGuidance has been updated to explain how much UK manufacturers and UK representatives may exceed their purchasing limit. We have also added guidance about how to add product and aggregation data to the supplier system, and an email address contact for the supplier in order to request detailed technical information.",
+      "statement": "指南增加了解释，说明英国制造商及英国代表（UK manufacturers and UK representatives）的采购量可超出各自采购限额多少。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2026-06-11",
+      "event_type": "指南修订",
+      "legal_status": "指南发布记录，非法规生效事件"
+    },
+    {
+      "fact_id": "STAMPS-L435-2",
+      "source_id": "STAMPS",
+      "locator": "L435-L436",
+      "pinpoint": "Updates to this page › 11 June 2026",
+      "quote": "11 June 2026\nGuidance has been updated to explain how much UK manufacturers and UK representatives may exceed their purchasing limit. We have also added guidance about how to add product and aggregation data to the supplier system, and an email address contact for the supplier in order to request detailed technical information.",
+      "statement": "指南增加了向供应商系统添加产品数据的操作说明。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2026-06-11",
+      "event_type": "指南修订",
+      "legal_status": "指南发布记录，非法规生效事件"
+    },
+    {
+      "fact_id": "STAMPS-L435-3",
+      "source_id": "STAMPS",
+      "locator": "L435-L436",
+      "pinpoint": "Updates to this page › 11 June 2026",
+      "quote": "11 June 2026\nGuidance has been updated to explain how much UK manufacturers and UK representatives may exceed their purchasing limit. We have also added guidance about how to add product and aggregation data to the supplier system, and an email address contact for the supplier in order to request detailed technical information.",
+      "statement": "指南增加了向供应商系统添加聚合数据（aggregation data）的操作说明。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2026-06-11",
+      "event_type": "指南修订",
+      "legal_status": "指南发布记录，非法规生效事件"
+    },
+    {
+      "fact_id": "STAMPS-L435-4",
+      "source_id": "STAMPS",
+      "locator": "L435-L436",
+      "pinpoint": "Updates to this page › 11 June 2026",
+      "quote": "11 June 2026\nGuidance has been updated to explain how much UK manufacturers and UK representatives may exceed their purchasing limit. We have also added guidance about how to add product and aggregation data to the supplier system, and an email address contact for the supplier in order to request detailed technical information.",
+      "statement": "指南新增供应商电子邮件地址，供查询详细技术信息。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2026-06-11",
+      "event_type": "指南修订",
+      "legal_status": "指南发布记录，非法规生效事件"
+    },
+    {
+      "fact_id": "STAMPS-L438-1",
+      "source_id": "STAMPS",
+      "locator": "L438-L439",
+      "pinpoint": "Updates to this page › 1 April 2026",
+      "quote": "1 April 2026\nFirst published.",
+      "statement": "该税标运作指南首次发布。",
+      "jurisdiction": "UK",
+      "product": "雾化产品税标（vaping duty stamps）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-04-01",
+      "event_type": "指南首次发布",
+      "legal_status": "指南发布记录，非法规生效事件"
+    }
+  ],
+  "origin_id": "GOV.UK/how-vaping-duty-stamps-work",
+  "version_status": "uncertain",
+  "version_basis": "L420–L422 标明最后更新为 30 November 2026，L426–L439 给出自 1 April 2026 首发以来的修订记录。可核实网页所记的修订日期，但没有截至 2026-12-22 的取证日期或该日版本确认，不能据此确认届时的适用状态。",
+  "dataset_id": null,
+  "gap": "已读 L402–L564。L402–L416 支持供应商测试与设计说明、API 使用方式及两项文书线索；L418–L439 支持网页发布和修订事件。L441–L564 为订阅、相关链接、反馈及站点页脚等，不作政策证据。L1–L401 不在本批，未核测试条件、实际过渡日期、具体使用限制、超限幅度、SKU 字段及追踪操作细则。Force of Law Notice 与 CC/FS87 正文未提供，不能从链接说明推定具体价格、罚额或执法个案。"
+}

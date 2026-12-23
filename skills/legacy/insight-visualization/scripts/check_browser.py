@@ -6,7 +6,10 @@ from playwright.sync_api import sync_playwright
 def check(p,sizes):
  rows=[]
  with sync_playwright() as pw:
-  b=pw.chromium.launch(headless=True,executable_path='/usr/bin/chromium',args=['--no-sandbox','--disable-dev-shm-usage'])
+  launch={'headless':True,'args':['--no-sandbox','--disable-dev-shm-usage']}
+  chrome=__import__('os').environ.get('CHROMIUM_PATH') or ('/usr/bin/chromium' if Path('/usr/bin/chromium').is_file() else None)
+  if chrome: launch['executable_path']=chrome
+  b=pw.chromium.launch(**launch)
   for w,h in sizes:
    page=b.new_page(viewport={'width':w,'height':h},device_scale_factor=1);errors=[];network=[]
    page.on('pageerror',lambda err:errors.append(str(err)))

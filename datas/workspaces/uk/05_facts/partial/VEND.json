@@ -1,0 +1,929 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F247cfa1a897b-1-1",
+      "source_id": "VEND",
+      "statement": "英国卫生和社会保健部（Department of Health and Social Care）于2026年8月11日发布自动售货机禁令指南。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "dossiers"
+      ],
+      "kind": "event",
+      "locator": "L109-L118",
+      "quote": "Tobacco and vaping product vending machine ban\n\n New restrictions on vending machines selling tobacco, herbal smoking products and cigarette papers, and vaping and nicotine products from 29 October 2026.\n\n From: \n\n Department of Health and Social Care \n\n Published: \n 11 August 2026",
+      "date": "2026-08-11",
+      "pinpoint": "Guidance / From / Published",
+      "event_type": "指南发布",
+      "legal_status": "行政指南，非立法公布"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-2",
+      "source_id": "VEND",
+      "statement": "指南将2026年10月29日列为新禁令取代既有相关自动售货机限制的日期。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "locator": "L244",
+      "quote": "From 29 October 2026, the ban replaces existing restrictions on vending machines selling products in scope. The UK already bans tobacco vending machines. Scotland already bans vaping product vending machines.",
+      "date": "2026-10-29",
+      "pinpoint": "Products in scope",
+      "event_type": "新规取代既有限制",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-3",
+      "source_id": "VEND",
+      "statement": "自2026年10月29日起，管理或控制场所的人不得在场所内设置顾客可直接购买受限产品的机器；符合条件的成人精神卫生住院区域另有例外。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L142-L144",
+      "quote": "From 29 October 2026, it will be an offence for a person with management or control of premises in the UK to have a vending machine on the premises:\n\n from which customers can buy any of the products in scope",
+      "date": "2026-10-29",
+      "pinpoint": "Summary",
+      "actor": "管理或控制场所的人",
+      "action": "不得在场所内设置顾客可直接购买受限产品的机器",
+      "conditions": "顾客可从机器购买",
+      "exceptions": "英格兰和威尔士成人精神卫生医院特定住院区域的雾化产品机器除外（L270–L282）；产品排除见 L236–L242。",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-4",
+      "source_id": "VEND",
+      "statement": "自2026年10月29日起，管理或控制场所的人不得在场所内设置在销售过程中直接向顾客发放受限产品的机器；符合条件的成人精神卫生住院区域另有例外。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L142-L146",
+      "quote": "From 29 October 2026, it will be an offence for a person with management or control of premises in the UK to have a vending machine on the premises:\n\n from which customers can buy any of the products in scope\n\n that dispenses any of these products to a customer as part of a sale, even if payment does not take place at the machine",
+      "date": "2026-10-29",
+      "pinpoint": "Summary",
+      "actor": "管理或控制场所的人",
+      "action": "不得在场所内设置在销售过程中直接向顾客发放受限产品的机器",
+      "conditions": "机器在销售过程中向顾客发货，即使顾客不在机器上付款",
+      "exceptions": "英格兰和威尔士成人精神卫生医院特定住院区域的雾化产品机器除外（L270–L282）；产品排除见 L236–L242。",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-5",
+      "source_id": "VEND",
+      "statement": "指南覆盖英国四个法域，并提示不同法域的处罚可能不同。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "locator": "L172",
+      "quote": "This guidance applies to England, Wales, Scotland and Northern Ireland. The penalties for committing an offence may differ across jurisdictions.",
+      "date": null,
+      "pinpoint": "Nations in scope",
+      "method": "核对 DHSC 指南快照的表述；不作为实际执行或效果的观测。"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-6",
+      "source_id": "VEND",
+      "statement": "自2026年10月29日起，烟草制品属于该指南列出的自动售货机违法行为所涉产品类别。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品",
+      "family": "适用范围",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "locator": "L176-L186",
+      "quote": "The products in scope of the vending machine offences from 29 October 2026 are:\n\n tobacco products\n\n herbal smoking products\n\n cigarette papers\n\n vaping products\n\n nicotine products",
+      "date": "2026-10-29",
+      "pinpoint": "Products in scope",
+      "term": "products in scope"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-11",
+      "source_id": "VEND",
+      "statement": "指南将卷烟列为烟草制品的非穷尽示例。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品",
+      "family": "适用范围",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "locator": "L188-L208",
+      "quote": "For tobacco products, this includes but is not limited to:\n\n cigarettes\n\n hand rolling tobacco\n\n cigars\n\n cigarillos\n\n pipe tobacco\n\n waterpipe tobacco, such as shisha\n\n nasal tobacco, commonly known as snuff\n\n chewing tobacco\n\n heated tobacco\n\n tobacco blunts",
+      "date": null,
+      "pinpoint": "Products in scope",
+      "term": "tobacco products"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-21",
+      "source_id": "VEND",
+      "statement": "指南将草本 blunt（herbal blunts）列为草本吸烟制品的非穷尽示例。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "草本吸烟制品",
+      "family": "适用范围",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "locator": "L210-L216",
+      "quote": "For herbal smoking products, this includes but is not limited to:\n\n herbal blunts\n\n herbal cigarettes\n\n herbal shisha",
+      "date": null,
+      "pinpoint": "Products in scope",
+      "term": "herbal smoking products"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-24",
+      "source_id": "VEND",
+      "statement": "指南将雾化设备（如 vape pens）列为雾化产品的非穷尽示例。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "雾化产品",
+      "family": "适用范围",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "locator": "L218-L224",
+      "quote": "For vaping products, this includes but is not limited to:\n\n vape devices, such as vape pens\n\n substances to be vaped, such as e-liquid\n\n related components, such as coils",
+      "date": null,
+      "pinpoint": "Products in scope",
+      "term": "vaping products"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-27",
+      "source_id": "VEND",
+      "statement": "指南将尼古丁袋（含尼古丁粉、不含烟草，置于牙龈与嘴唇之间）列为尼古丁产品的非穷尽示例。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "尼古丁产品",
+      "family": "适用范围",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "locator": "L226-L232",
+      "quote": "For nicotine products, this includes but is not limited to:\n\n nicotine pouches (tobacco-free pouches containing a nicotine powder that are placed between the gum and lip)\n\n nicotine strips (dissolvable films containing nicotine that are placed on the tongue or between the gum and lip)\n\n nicotine pearls (small dissolvable balls containing nicotine that dissolve under the tongue)",
+      "date": null,
+      "pinpoint": "Products in scope",
+      "term": "nicotine products"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-30",
+      "source_id": "VEND",
+      "statement": "范围涵盖各类尼古丁，包括实验室合成而非从植物提取的尼古丁。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "尼古丁",
+      "family": "适用范围",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "locator": "L234",
+      "quote": "All types of nicotine are included in the scope, including synthetic nicotine produced in a lab, rather than extracted from plants.",
+      "date": null,
+      "pinpoint": "Products in scope",
+      "term": "all types of nicotine"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-31",
+      "source_id": "VEND",
+      "statement": "电池、充电设备和电线等部件不适用本指南所述自动售货机限制。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "电池、充电设备和电线等部件",
+      "family": "适用范围",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "locator": "L236-L242",
+      "quote": "The restrictions do not apply to:\n\n components such as batteries, charging devices and electrical leads (these products are covered by wider consumer protection and safety legislation)\n\n medical devices\n\n medicinal products",
+      "date": null,
+      "pinpoint": "Products in scope",
+      "term": "restrictions do not apply"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-34",
+      "source_id": "VEND",
+      "statement": "指南指出，电池、充电设备和电线等部件受其他消费者保护和安全立法规管。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "电池、充电设备和电线等部件",
+      "family": "零售渠道",
+      "topics": [
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "structure",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "locator": "L238",
+      "quote": "components such as batteries, charging devices and electrical leads (these products are covered by wider consumer protection and safety legislation)",
+      "date": null,
+      "pinpoint": "Products in scope",
+      "method": "核对 DHSC 指南快照的表述；不作为实际执行或效果的观测。"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-37",
+      "source_id": "VEND",
+      "statement": "机器可以用作安全储存设施，但不得用来向顾客销售或发放产品。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L254",
+      "quote": "This means that a vending machine can be used as secure storage, as long as it is not used to sell or dispense products to customers.",
+      "date": null,
+      "pinpoint": "Machines in scope",
+      "actor": "管理或控制场所的人",
+      "action": "可用作安全储存",
+      "conditions": "不向顾客销售，也不向顾客发货",
+      "exceptions": "英格兰和威尔士成人精神卫生医院特定住院区域的雾化产品机器除外（L270–L282）；产品排除见 L236–L242。",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-38",
+      "source_id": "VEND",
+      "statement": "员工代顾客办理销售时，可由机器仅向员工出货。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L256",
+      "quote": "For example, a vending machine would be allowed if it is used to dispense products to a staff member only (not directly to the customer) where they are handling a sale to a customer (not for the staff member’s personal use).",
+      "date": null,
+      "pinpoint": "Machines in scope",
+      "actor": "管理或控制场所的人",
+      "action": "可让机器仅向经办员工出货",
+      "conditions": "不直接向顾客出货，且员工不是为自用而取货",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-39",
+      "source_id": "VEND",
+      "statement": "就英格兰、威尔士的烟草、草本吸烟制品和卷烟纸自动售货机禁令，指南指向 Tobacco and Vapes Act 2026, section 3。",
+      "jurisdiction": "英格兰、威尔士",
+      "product": "烟草、草本吸烟制品和卷烟纸",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "important-laws",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L258",
+      "quote": "For further information on the tobacco, herbal smoking products and cigarette paper vending machine ban in England and Wales, see section 3 of the Tobacco and Vapes Act 2026 .",
+      "date": null,
+      "pinpoint": "Machines in scope",
+      "method": "核对 DHSC 指南快照的表述；不作为实际执行或效果的观测。",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:2026-10-29-guidance-cited"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-40",
+      "source_id": "VEND",
+      "statement": "就英格兰、威尔士的雾化和尼古丁产品自动售货机禁令，指南指向 Tobacco and Vapes Act 2026, section 12。",
+      "jurisdiction": "英格兰、威尔士",
+      "product": "雾化和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "important-laws",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L260",
+      "quote": "For further information on the vaping and nicotine product vending machine ban in England and Wales, see section 12 of the Tobacco and Vapes Act 2026 .",
+      "date": null,
+      "pinpoint": "Machines in scope",
+      "method": "核对 DHSC 指南快照的表述；不作为实际执行或效果的观测。",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:2026-10-29-guidance-cited"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-41",
+      "source_id": "VEND",
+      "statement": "就苏格兰的烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品自动售货机禁令，指南指向 Tobacco and Primary Medical Services (Scotland) Act 2010, section 9。指南注明该条自2026年10月29日起可查。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "important-laws",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L262",
+      "quote": "For further information on the tobacco, vaping, nicotine and herbal smoking products and cigarette paper vending machine ban in Scotland, see section 9 of the Tobacco and Primary Medical Services (Scotland) Act 2010 (available from 29 October 2026).",
+      "date": null,
+      "pinpoint": "Machines in scope",
+      "method": "核对 DHSC 指南快照的表述；不作为实际执行或效果的观测。",
+      "instrument_id": "UK:Tobacco and Primary Medical Services (Scotland) Act 2010:2026-10-29-guidance-cited"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-42",
+      "source_id": "VEND",
+      "statement": "就北爱尔兰的烟草、草本吸烟制品和卷烟纸自动售货机禁令，指南指向 Health and Personal Social Services (Northern Ireland) Order 1978, article 4B。指南注明该条自2026年10月29日起可查。",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草、草本吸烟制品和卷烟纸",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "important-laws",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L264",
+      "quote": "For further information on the tobacco, and herbal smoking products and cigarette paper vending machine ban in Northern Ireland, see article 4B of the Health and Personal Social Services (Northern Ireland) Order 1978 (available from 29 October 2026).",
+      "date": null,
+      "pinpoint": "Machines in scope",
+      "method": "核对 DHSC 指南快照的表述；不作为实际执行或效果的观测。",
+      "instrument_id": "UK:Health and Personal Social Services (Northern Ireland) Order 1978:2026-10-29-guidance-cited"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-43",
+      "source_id": "VEND",
+      "statement": "就北爱尔兰的雾化和尼古丁产品自动售货机禁令，指南指向 Health and Personal Social Services (Northern Ireland) Order 1978, article 4J。指南注明该条自2026年10月29日起可查。",
+      "jurisdiction": "北爱尔兰",
+      "product": "雾化和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "important-laws",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L266",
+      "quote": "For further information on the vaping and nicotine product vending machine ban in Northern Ireland, see article 4J of the ‘Health and Personal Social Services (Northern Ireland) Order 1978’ (available from 29 October 2026).",
+      "date": null,
+      "pinpoint": "Machines in scope",
+      "method": "核对 DHSC 指南快照的表述；不作为实际执行或效果的观测。",
+      "instrument_id": "UK:Health and Personal Social Services (Northern Ireland) Order 1978:2026-10-29-guidance-cited"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-44",
+      "source_id": "VEND",
+      "statement": "在英格兰和威尔士，成人精神卫生医院全部或主要供住院患者使用的区域可继续设置雾化产品自动售货机。",
+      "jurisdiction": "英格兰、威尔士",
+      "product": "雾化产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L270",
+      "quote": "Vending machines for vaping products will continue to be allowed in adult mental health inpatient settings in England and Wales. This is as long as they are situated in an area of a mental health hospital which is intended wholly or mainly for inpatients.",
+      "date": null,
+      "pinpoint": "Adult mental health hospitals in England and Wales",
+      "actor": "管理或控制场所的人",
+      "action": "可继续设置雾化产品机器",
+      "conditions": "机器所在区域全部或主要供住院患者使用；医院定义见 L274–L276",
+      "exceptions": "不扩展至其他临床场所",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-45",
+      "source_id": "VEND",
+      "statement": "指南解释，豁免旨在使这些住院患者能继续取得雾化产品，以辅助戒烟或应对尼古丁依赖；未提供疗效数据。",
+      "jurisdiction": "英格兰、威尔士",
+      "product": "雾化产品",
+      "family": "零售渠道",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "locator": "L272",
+      "quote": "This ensures that inpatients in these settings can continue to access vaping products to support smoking cessation or to help manage nicotine addiction.",
+      "date": null,
+      "pinpoint": "Adult mental health hospitals in England and Wales",
+      "method": "核对 DHSC 指南快照的表述；不作为实际执行或效果的观测。"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-46",
+      "source_id": "VEND",
+      "statement": "就该豁免而言，精神卫生医院是全部或主要用于接收和治疗住院患者的机构或机构的一部分；这些患者须年满18岁，且患有 Mental Health Act 1983 所指的精神障碍。",
+      "jurisdiction": "英格兰、威尔士",
+      "product": "雾化产品",
+      "family": "适用范围",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "locator": "L274-L276",
+      "quote": "For these purposes, the Tobacco and Vapes Act 2026 defines a mental health hospital as:\n\n an institution (or part of an institution) maintained wholly or mainly for the reception and treatment of inpatients who (a) are aged 18 or over, and (b) are suffering from mental disorder (within the meaning of the Mental Health Act 1983).",
+      "date": null,
+      "pinpoint": "Adult mental health hospitals in England and Wales",
+      "term": "mental health hospital",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:2026-10-29-guidance-cited"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-47",
+      "source_id": "VEND",
+      "statement": "住院区域豁免不适用于北爱尔兰、苏格兰的精神卫生设施。",
+      "jurisdiction": "北爱尔兰、苏格兰",
+      "product": "雾化产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L278-L280",
+      "quote": "This exemption does not apply to:\n\n mental health facilities in Northern Ireland or Scotland",
+      "date": null,
+      "pinpoint": "Adult mental health hospitals in England and Wales",
+      "actor": "管理或控制场所的人",
+      "action": "不得援引该豁免",
+      "conditions": "精神卫生设施",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-48",
+      "source_id": "VEND",
+      "statement": "住院区域豁免不适用于英国（英格兰、威尔士、苏格兰、北爱尔兰）的其他任何临床场所。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "雾化产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L278-L282",
+      "quote": "This exemption does not apply to:\n\n mental health facilities in Northern Ireland or Scotland\n\n any other clinical settings in England, Wales, Northern Ireland or Scotland",
+      "date": null,
+      "pinpoint": "Adult mental health hospitals in England and Wales",
+      "actor": "管理或控制场所的人",
+      "action": "不得援引该豁免",
+      "conditions": "其他任何临床场所",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-49",
+      "source_id": "VEND",
+      "statement": "遵守禁令的责任由管理或控制场所的人承担。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L286",
+      "quote": "The person with management or control of the premises is responsible for complying with the vending machine ban. The owner of the machine is not responsible for compliance, unless they also have management or control of the premises.",
+      "date": null,
+      "pinpoint": "Responsibility for vending machine compliance",
+      "actor": "管理或控制场所的人",
+      "action": "对场所合规负责",
+      "conditions": "管理或控制有关场所",
+      "exceptions": "英格兰和威尔士成人精神卫生医院特定住院区域的雾化产品机器除外（L270–L282）；产品排除见 L236–L242。",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-51",
+      "source_id": "VEND",
+      "statement": "如拟移除机器，指南建议场所管理或控制者联系机器所有人或运营者商定安排。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L288",
+      "quote": "If the person with management or control of a premises wants to remove a vending machine, they should contact the machine’s owner or operator to agree appropriate arrangements.",
+      "date": null,
+      "pinpoint": "Responsibility for vending machine compliance",
+      "actor": "管理或控制场所的人",
+      "action": "宜联系所有人或运营者",
+      "conditions": "拟移除机器",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南建议，并非强制移除令"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-52",
+      "source_id": "VEND",
+      "statement": "作为移除的替代做法，场所管理或控制者可以将受禁机器移至顾客无法进入的区域。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L290",
+      "quote": "Alternatively, the person with management or control of a premises may relocate a banned vending machine to an area that is inaccessible to customers. For more information, see the ‘Machines in scope’ section.",
+      "date": null,
+      "pinpoint": "Responsibility for vending machine compliance",
+      "actor": "管理或控制场所的人",
+      "action": "可迁移机器",
+      "conditions": "迁入顾客无法进入的区域；机器用途仍见 L248–L256",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-53",
+      "source_id": "VEND",
+      "statement": "犯自动售货机相关罪行的人经简易程序定罪后可处罚金。",
+      "jurisdiction": "英国（英格兰、威尔士、苏格兰、北爱尔兰）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "零售渠道",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L294",
+      "quote": "A person who commits a vending machine offence can receive a fine on summary conviction. A summary conviction is a finding or plea of guilt for a crime in a magistrates’ court in England, Wales and Northern Ireland or in a justice of the peace court or the sheriff court in Scotland.",
+      "date": null,
+      "pinpoint": "Enforcement",
+      "actor": "犯自动售货机相关罪行的人",
+      "action": "可能被处罚金",
+      "conditions": "经简易程序定罪（summary conviction）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-56",
+      "source_id": "VEND",
+      "statement": "英格兰、威尔士、苏格兰的简易程序罚金最高为标准等级4级，指南所报金额为£2,500。",
+      "jurisdiction": "英格兰、威尔士、苏格兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L296",
+      "quote": "Any fine that is issued can be up to level 4 on the standard scale for summary offences (currently £2,500) in England, Wales and Scotland. In Northern Ireland, the fine can be up to level 5 on the standard scale (currently £5,000). For more information about standard scales, see:",
+      "date": null,
+      "pinpoint": "Enforcement",
+      "actor": "裁判法院",
+      "action": "可处罚金",
+      "conditions": "自动售货机违法行为经简易程序定罪",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本",
+      "value": 2500,
+      "unit": "GBP（上限）"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-58",
+      "source_id": "VEND",
+      "statement": "就英格兰、威尔士的标准罚金等级，指南指向 Sentencing Act 2020 section 122。",
+      "jurisdiction": "英格兰、威尔士",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L296-L298",
+      "quote": "Any fine that is issued can be up to level 4 on the standard scale for summary offences (currently £2,500) in England, Wales and Scotland. In Northern Ireland, the fine can be up to level 5 on the standard scale (currently £5,000). For more information about standard scales, see:\n\n section 122 of the Sentencing Act 2020 for England and Wales",
+      "date": null,
+      "pinpoint": "Enforcement",
+      "method": "核对 DHSC 指南快照的表述；不作为实际执行或效果的观测。",
+      "instrument_id": "UK:Sentencing Act 2020:guidance-cited-version-unknown"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-59",
+      "source_id": "VEND",
+      "statement": "就苏格兰的标准罚金等级，指南指向 Criminal Procedure (Scotland) Act 1995 section 225。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L296-L300",
+      "quote": "Any fine that is issued can be up to level 4 on the standard scale for summary offences (currently £2,500) in England, Wales and Scotland. In Northern Ireland, the fine can be up to level 5 on the standard scale (currently £5,000). For more information about standard scales, see:\n\n section 122 of the Sentencing Act 2020 for England and Wales\n\n section 225 of the Criminal Procedure (Scotland) Act 1995",
+      "date": null,
+      "pinpoint": "Enforcement",
+      "method": "核对 DHSC 指南快照的表述；不作为实际执行或效果的观测。",
+      "instrument_id": "UK:Criminal Procedure (Scotland) Act 1995:guidance-cited-version-unknown"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-60",
+      "source_id": "VEND",
+      "statement": "就北爱尔兰的标准罚金等级，指南指向 The Fines and Penalties (Northern Ireland) Order 1984。",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L296-L302",
+      "quote": "Any fine that is issued can be up to level 4 on the standard scale for summary offences (currently £2,500) in England, Wales and Scotland. In Northern Ireland, the fine can be up to level 5 on the standard scale (currently £5,000). For more information about standard scales, see:\n\n section 122 of the Sentencing Act 2020 for England and Wales\n\n section 225 of the Criminal Procedure (Scotland) Act 1995 \n\n The Fines and Penalties (Northern Ireland) Order 1984",
+      "date": null,
+      "pinpoint": "Enforcement",
+      "method": "核对 DHSC 指南快照的表述；不作为实际执行或效果的观测。",
+      "instrument_id": "UK:The Fines and Penalties (Northern Ireland) Order 1984:guidance-cited-version-unknown"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-61",
+      "source_id": "VEND",
+      "statement": "苏格兰的违法者可能收到£200的定额罚款通知（fixed penalty notice, FPN），作为替代处理方式。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "处罚",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L304",
+      "quote": "Alternatively, in Scotland, a person who commits a vending machine offence may receive a fixed penalty notice ( FPN ) of £200. In Northern Ireland, subject to approval by the Northern Ireland Assembly, a person can receive a £250 FPN for committing this offence.",
+      "date": null,
+      "pinpoint": "Enforcement",
+      "actor": "犯自动售货机相关罪行的人",
+      "action": "可能收到定额罚款通知",
+      "conditions": "作为其他处罚程序的替代",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本",
+      "value": 200,
+      "unit": "GBP（FPN面额）"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-63",
+      "source_id": "VEND",
+      "statement": "指南指定英格兰、威尔士、苏格兰由地方交易标准部门（local trading standards services）执行禁令。",
+      "jurisdiction": "英格兰、威尔士、苏格兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L308",
+      "quote": "In England, Wales and Scotland, local trading standards services will enforce this ban. In Northern Ireland, local councils will enforce it. If you suspect that a premises is operating with a vending machine that dispenses any of the listed products, contact your:",
+      "date": null,
+      "pinpoint": "Enforcement",
+      "actor": "地方交易标准部门（local trading standards services）",
+      "action": "执行禁令",
+      "conditions": "在相应法域内",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南称自2026-10-29适用；未独立核实截点法条版本"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-64",
+      "source_id": "VEND",
+      "statement": "在英格兰、威尔士、苏格兰，如怀疑某场所使用机器发放列明的产品，指南建议联系当地交易标准办公室（local trading standards office）。",
+      "jurisdiction": "英格兰、威尔士、苏格兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L308-L310",
+      "quote": "In England, Wales and Scotland, local trading standards services will enforce this ban. In Northern Ireland, local councils will enforce it. If you suspect that a premises is operating with a vending machine that dispenses any of the listed products, contact your:\n\n local trading standards office in England, Wales and Scotland",
+      "date": null,
+      "pinpoint": "Enforcement",
+      "actor": "怀疑存在违规行为的人",
+      "action": "联系当地交易标准办公室（local trading standards office）",
+      "conditions": "怀疑场所使用机器发放列明产品",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所列举报渠道"
+    },
+    {
+      "fact_id": "F247cfa1a897b-1-66",
+      "source_id": "VEND",
+      "statement": "在北爱尔兰，如怀疑某场所使用机器发放列明的产品，指南建议联系当地议会（local council）。",
+      "jurisdiction": "北爱尔兰",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "locator": "L308-L312",
+      "quote": "In England, Wales and Scotland, local trading standards services will enforce this ban. In Northern Ireland, local councils will enforce it. If you suspect that a premises is operating with a vending machine that dispenses any of the listed products, contact your:\n\n local trading standards office in England, Wales and Scotland \n\n local council in Northern Ireland",
+      "date": null,
+      "pinpoint": "Enforcement",
+      "actor": "怀疑存在违规行为的人",
+      "action": "联系当地议会（local council）",
+      "conditions": "怀疑场所使用机器发放列明产品",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "指南所列举报渠道"
+    }
+  ]
+}

@@ -1,0 +1,3056 @@
+{
+  "Facts": [
+    {
+      "fact_id": "BUY_3_001",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·表头",
+      "quote": "18 一 24 25 一 34 35 一 44 45 一 54 55 一 64 SSA T A B L E 2 lndependent associations Of usual source Of purchase with socio-demographic character13-lc.c and smoking status. Characteristic Age (years) 65 + Gender Men Women Social grade ABCI C2DE Smoking status Current smoking Former smoking Never smoking Vape shop RRadj （ 95 ％ CI)",
+      "statement": "表2分析通常购买渠道与年龄、性别、社会等级及吸烟状态的独立关联。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "读取表头及分组；年龄标签部分移至表名前，原表参照行标记不可见。"
+    },
+    {
+      "fact_id": "BUY_3_002",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·表注",
+      "quote": "Note: See Supporting information, Table S6 fO r unadjusted associations. = relative risk adjusted for characteristics in the table and survey month (modelled non-linearly using Abbreviations: CI = confidence interval• RR adj ， restricted cubic splines with five knots).",
+      "statement": "表2的相对风险按表列特征和调查月份调整，月份采用五节点限制性三次样条；未调整结果另见表S6。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "表注OCR顺序错位；未核表S6。"
+    },
+    {
+      "fact_id": "BUY_3_003",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·表头",
+      "quote": "T A B L E 3 lndependent associations Of usual source Of purchase with e-cigarette device characteristics and vaping frequency. Characteristic Device type Disposable Refillable Pod Nicotine concentration 19 mg/mL or less 20 mg/mL or more Do not know Frequency Of vaping Non-daily Daily Vape shop RRadj （ 95 ％ CI)",
+      "statement": "表3按设备类型（Disposable、Refillable、Pod）、尼古丁浓度（≤19 mg/mL、≥20 mg/mL、不知道）及使用频率（非每日、每日）分析通常购买渠道。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "technical",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究分组，不是法律限值；参照行标记不可见。"
+    },
+    {
+      "fact_id": "BUY_3_004",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·表注",
+      "quote": "Notes: See Supporting information, Table S7 fo r unadjusted associations. Abbreviations: CI confidence interval; RRadj, relative risk adjusted for characteristics in the table, age ， gender, sociai grade, smoking status and survey month (modelled non-linearly using restri cted cubic splines with five knots).",
+      "statement": "表3的相对风险按表列特征、年龄、性别、社会等级、吸烟状态及调查月份调整，月份采用五节点限制性三次样条；未调整结果另见表S7。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age",
+        "online",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据表注，未核表S7。"
+    },
+    {
+      "fact_id": "BUY_3_005",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·雾化专卖店列·第1个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 0 ． 95 （ 0 · 86 ， 1 ． 05 ） 084 （ 075 ， 0 ． 94 ） 0 ． 82 （ 0 ． 73 ， 0 ． 92 ） 0 ． 79 （ 0 ． 70 ， 0 ． 89 ） 0 ． 69 （ 0 ． 60 ， 0 ． 80 ） 1 ． 06 （ 0 · 99 ， 1 ． 13 ） 1 ． 10 （ 1 ℃ 3 ， 1 ． 18 ） 0 ． 97 （ 0 ． 90 ， 1 ℃ 4 ） 0 ． 78 （ 0 · 67 ， 0 ． 93 ）",
+      "statement": "表2中，通常从雾化专卖店购买的年龄第1项调整后相对风险为0.95（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.95,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_006",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·雾化专卖店列·第3个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 0 ． 95 （ 0 · 86 ， 1 ． 05 ） 084 （ 075 ， 0 ． 94 ） 0 ． 82 （ 0 ． 73 ， 0 ． 92 ） 0 ． 79 （ 0 ． 70 ， 0 ． 89 ） 0 ． 69 （ 0 ． 60 ， 0 ． 80 ） 1 ． 06 （ 0 · 99 ， 1 ． 13 ） 1 ． 10 （ 1 ℃ 3 ， 1 ． 18 ） 0 ． 97 （ 0 ． 90 ， 1 ℃ 4 ） 0 ． 78 （ 0 · 67 ， 0 ． 93 ）",
+      "statement": "表2中，通常从雾化专卖店购买的年龄第3项调整后相对风险为0.82（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.82,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_007",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·雾化专卖店列·第4个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 0 ． 95 （ 0 · 86 ， 1 ． 05 ） 084 （ 075 ， 0 ． 94 ） 0 ． 82 （ 0 ． 73 ， 0 ． 92 ） 0 ． 79 （ 0 ． 70 ， 0 ． 89 ） 0 ． 69 （ 0 ． 60 ， 0 ． 80 ） 1 ． 06 （ 0 · 99 ， 1 ． 13 ） 1 ． 10 （ 1 ℃ 3 ， 1 ． 18 ） 0 ． 97 （ 0 ． 90 ， 1 ℃ 4 ） 0 ． 78 （ 0 · 67 ， 0 ． 93 ）",
+      "statement": "表2中，通常从雾化专卖店购买的年龄第4项调整后相对风险为0.79（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.79,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_008",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·雾化专卖店列·第5个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 0 ． 95 （ 0 · 86 ， 1 ． 05 ） 084 （ 075 ， 0 ． 94 ） 0 ． 82 （ 0 ． 73 ， 0 ． 92 ） 0 ． 79 （ 0 ． 70 ， 0 ． 89 ） 0 ． 69 （ 0 ． 60 ， 0 ． 80 ） 1 ． 06 （ 0 · 99 ， 1 ． 13 ） 1 ． 10 （ 1 ℃ 3 ， 1 ． 18 ） 0 ． 97 （ 0 ． 90 ， 1 ℃ 4 ） 0 ． 78 （ 0 · 67 ， 0 ． 93 ）",
+      "statement": "表2中，通常从雾化专卖店购买的年龄第5项调整后相对风险为0.69（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.69,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_009",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·雾化专卖店列·第6个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 0 ． 95 （ 0 · 86 ， 1 ． 05 ） 084 （ 075 ， 0 ． 94 ） 0 ． 82 （ 0 ． 73 ， 0 ． 92 ） 0 ． 79 （ 0 ． 70 ， 0 ． 89 ） 0 ． 69 （ 0 ． 60 ， 0 ． 80 ） 1 ． 06 （ 0 · 99 ， 1 ． 13 ） 1 ． 10 （ 1 ℃ 3 ， 1 ． 18 ） 0 ． 97 （ 0 ． 90 ， 1 ℃ 4 ） 0 ． 78 （ 0 · 67 ， 0 ． 93 ）",
+      "statement": "表2中，通常从雾化专卖店购买的性别第1项调整后相对风险为1.06（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.06,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_010",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·雾化专卖店列·第7个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 0 ． 95 （ 0 · 86 ， 1 ． 05 ） 084 （ 075 ， 0 ． 94 ） 0 ． 82 （ 0 ． 73 ， 0 ． 92 ） 0 ． 79 （ 0 ． 70 ， 0 ． 89 ） 0 ． 69 （ 0 ． 60 ， 0 ． 80 ） 1 ． 06 （ 0 · 99 ， 1 ． 13 ） 1 ． 10 （ 1 ℃ 3 ， 1 ． 18 ） 0 ． 97 （ 0 ． 90 ， 1 ℃ 4 ） 0 ． 78 （ 0 · 67 ， 0 ． 93 ）",
+      "statement": "表2中，通常从雾化专卖店购买的社会等级第1项调整后相对风险为1.10（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.1,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_011",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·雾化专卖店列·第8个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 0 ． 95 （ 0 · 86 ， 1 ． 05 ） 084 （ 075 ， 0 ． 94 ） 0 ． 82 （ 0 ． 73 ， 0 ． 92 ） 0 ． 79 （ 0 ． 70 ， 0 ． 89 ） 0 ． 69 （ 0 ． 60 ， 0 ． 80 ） 1 ． 06 （ 0 · 99 ， 1 ． 13 ） 1 ． 10 （ 1 ℃ 3 ， 1 ． 18 ） 0 ． 97 （ 0 ． 90 ， 1 ℃ 4 ） 0 ． 78 （ 0 · 67 ， 0 ． 93 ）",
+      "statement": "表2中，通常从雾化专卖店购买的吸烟状态第1项调整后相对风险为0.97（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.97,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_012",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·雾化专卖店列·第9个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 0 ． 95 （ 0 · 86 ， 1 ． 05 ） 084 （ 075 ， 0 ． 94 ） 0 ． 82 （ 0 ． 73 ， 0 ． 92 ） 0 ． 79 （ 0 ． 70 ， 0 ． 89 ） 0 ． 69 （ 0 ． 60 ， 0 ． 80 ） 1 ． 06 （ 0 · 99 ， 1 ． 13 ） 1 ． 10 （ 1 ℃ 3 ， 1 ． 18 ） 0 ． 97 （ 0 ． 90 ， 1 ℃ 4 ） 0 ． 78 （ 0 · 67 ， 0 ． 93 ）",
+      "statement": "表2中，通常从雾化专卖店购买的吸烟状态第2项调整后相对风险为0.78（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.78,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_013",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·超市或便利店列·第3个RRadj位置",
+      "quote": "Supermarket/convenience StO re RRadj 《 95 ％ CI) 0 ． 306 0 ． 003 < 0 ． 001 < 0 ． 001 < 0 ． 001 0 ． 099 0 ． 004 0 ． 333 0 ． 004 1 ℃ 0 （ 0 · 88 ， 1 · 13 ） 1 ℃ 4 （ 091 ， 1 · 19 ） 1 · 12 （ 0 ． 99 ， 1 · 2 刀 1 · 11 （ 0 ． 97 ， 1 · 28 ） 1 · 26 （ 1 ℃ 9 ， 1 ． 46 ） 2 ℃ 4 ， 1 · 21 ） 1 ℃ 5 （ 0 · 97 ， 1 · 13 ） 0 · 79 （ 0 ． 73 ， 0 ． 86 ） 0 · 96 （ 0 · 83 ， 1 · 12 ） 0 ． 965 0 ， 566 0 ℃ 84 0 ． 120 0 ℃ 01 0 ． 003 u219 < 0 ℃ 01 0 ． 637",
+      "statement": "表2中，通常从超市或便利店购买的年龄第3项调整后相对风险为1.12（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.12,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_014",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·超市或便利店列·第4个RRadj位置",
+      "quote": "Supermarket/convenience StO re RRadj 《 95 ％ CI) 0 ． 306 0 ． 003 < 0 ． 001 < 0 ． 001 < 0 ． 001 0 ． 099 0 ． 004 0 ． 333 0 ． 004 1 ℃ 0 （ 0 · 88 ， 1 · 13 ） 1 ℃ 4 （ 091 ， 1 · 19 ） 1 · 12 （ 0 ． 99 ， 1 · 2 刀 1 · 11 （ 0 ． 97 ， 1 · 28 ） 1 · 26 （ 1 ℃ 9 ， 1 ． 46 ） 2 ℃ 4 ， 1 · 21 ） 1 ℃ 5 （ 0 · 97 ， 1 · 13 ） 0 · 79 （ 0 ． 73 ， 0 ． 86 ） 0 · 96 （ 0 · 83 ， 1 · 12 ） 0 ． 965 0 ， 566 0 ℃ 84 0 ． 120 0 ℃ 01 0 ． 003 u219 < 0 ℃ 01 0 ． 637",
+      "statement": "表2中，通常从超市或便利店购买的年龄第4项调整后相对风险为1.11（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.11,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_015",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·超市或便利店列·第5个RRadj位置",
+      "quote": "Supermarket/convenience StO re RRadj 《 95 ％ CI) 0 ． 306 0 ． 003 < 0 ． 001 < 0 ． 001 < 0 ． 001 0 ． 099 0 ． 004 0 ． 333 0 ． 004 1 ℃ 0 （ 0 · 88 ， 1 · 13 ） 1 ℃ 4 （ 091 ， 1 · 19 ） 1 · 12 （ 0 ． 99 ， 1 · 2 刀 1 · 11 （ 0 ． 97 ， 1 · 28 ） 1 · 26 （ 1 ℃ 9 ， 1 ． 46 ） 2 ℃ 4 ， 1 · 21 ） 1 ℃ 5 （ 0 · 97 ， 1 · 13 ） 0 · 79 （ 0 ． 73 ， 0 ． 86 ） 0 · 96 （ 0 · 83 ， 1 · 12 ） 0 ． 965 0 ， 566 0 ℃ 84 0 ． 120 0 ℃ 01 0 ． 003 u219 < 0 ℃ 01 0 ． 637",
+      "statement": "表2中，通常从超市或便利店购买的年龄第5项调整后相对风险为1.26（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.26,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_016",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·超市或便利店列·第8个RRadj位置",
+      "quote": "Supermarket/convenience StO re RRadj 《 95 ％ CI) 0 ． 306 0 ． 003 < 0 ． 001 < 0 ． 001 < 0 ． 001 0 ． 099 0 ． 004 0 ． 333 0 ． 004 1 ℃ 0 （ 0 · 88 ， 1 · 13 ） 1 ℃ 4 （ 091 ， 1 · 19 ） 1 · 12 （ 0 ． 99 ， 1 · 2 刀 1 · 11 （ 0 ． 97 ， 1 · 28 ） 1 · 26 （ 1 ℃ 9 ， 1 ． 46 ） 2 ℃ 4 ， 1 · 21 ） 1 ℃ 5 （ 0 · 97 ， 1 · 13 ） 0 · 79 （ 0 ． 73 ， 0 ． 86 ） 0 · 96 （ 0 · 83 ， 1 · 12 ） 0 ． 965 0 ， 566 0 ℃ 84 0 ． 120 0 ℃ 01 0 ． 003 u219 < 0 ℃ 01 0 ． 637",
+      "statement": "表2中，通常从超市或便利店购买的吸烟状态第1项调整后相对风险为0.79（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.79,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_017",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·超市或便利店列·第9个RRadj位置",
+      "quote": "Supermarket/convenience StO re RRadj 《 95 ％ CI) 0 ． 306 0 ． 003 < 0 ． 001 < 0 ． 001 < 0 ． 001 0 ． 099 0 ． 004 0 ． 333 0 ． 004 1 ℃ 0 （ 0 · 88 ， 1 · 13 ） 1 ℃ 4 （ 091 ， 1 · 19 ） 1 · 12 （ 0 ． 99 ， 1 · 2 刀 1 · 11 （ 0 ． 97 ， 1 · 28 ） 1 · 26 （ 1 ℃ 9 ， 1 ． 46 ） 2 ℃ 4 ， 1 · 21 ） 1 ℃ 5 （ 0 · 97 ， 1 · 13 ） 0 · 79 （ 0 ． 73 ， 0 ． 86 ） 0 · 96 （ 0 · 83 ， 1 · 12 ） 0 ． 965 0 ， 566 0 ℃ 84 0 ． 120 0 ℃ 01 0 ． 003 u219 < 0 ℃ 01 0 ． 637",
+      "statement": "表2中，通常从超市或便利店购买的吸烟状态第2项调整后相对风险为0.96（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.96,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_018",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·线上列·第2个RRadj位置",
+      "quote": "On-Iine RRadj （ 95 ％ CI) 1 ℃ 5 （ 0 · 90 ， 1 · 23 ） 1 · 16 （ 0 ， 99 ， 1 · 36 ） 1 ℃ 5 〈 0 ． 89 ， 1 · 23 ） 1 ℃ 8 091 ， 1 · 29 ） 0 ． 98 （ 0 ． 80 ， 1 ． 19 ） 0 · 82 075 ， 0 · 89 ） 0 ． 75 （ 0 ． 68 ， 0 · 82 ） 1 ． 44 〈 1 ． 31 ， 1 · 59 ） 1 · 46 〈 1 ． 22 ， 1 · 74 ） 0 · 526 0 · 075 0 · 557 0 · 353 0 ． 833 < 0 · 001 < 0 ℃ 01 < 0 ℃ 01 < 0 · 001",
+      "statement": "表2中，通常从线上购买的年龄第2项调整后相对风险为1.16（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.16,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_019",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·线上列·第5个RRadj位置",
+      "quote": "On-Iine RRadj （ 95 ％ CI) 1 ℃ 5 （ 0 · 90 ， 1 · 23 ） 1 · 16 （ 0 ， 99 ， 1 · 36 ） 1 ℃ 5 〈 0 ． 89 ， 1 · 23 ） 1 ℃ 8 091 ， 1 · 29 ） 0 ． 98 （ 0 ． 80 ， 1 ． 19 ） 0 · 82 075 ， 0 · 89 ） 0 ． 75 （ 0 ． 68 ， 0 · 82 ） 1 ． 44 〈 1 ． 31 ， 1 · 59 ） 1 · 46 〈 1 ． 22 ， 1 · 74 ） 0 · 526 0 · 075 0 · 557 0 · 353 0 ． 833 < 0 · 001 < 0 ℃ 01 < 0 ℃ 01 < 0 · 001",
+      "statement": "表2中，通常从线上购买的年龄第5项调整后相对风险为0.98（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.98,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_020",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·线上列·第6个RRadj位置",
+      "quote": "On-Iine RRadj （ 95 ％ CI) 1 ℃ 5 （ 0 · 90 ， 1 · 23 ） 1 · 16 （ 0 ， 99 ， 1 · 36 ） 1 ℃ 5 〈 0 ． 89 ， 1 · 23 ） 1 ℃ 8 091 ， 1 · 29 ） 0 ． 98 （ 0 ． 80 ， 1 ． 19 ） 0 · 82 075 ， 0 · 89 ） 0 ． 75 （ 0 ． 68 ， 0 · 82 ） 1 ． 44 〈 1 ． 31 ， 1 · 59 ） 1 · 46 〈 1 ． 22 ， 1 · 74 ） 0 · 526 0 · 075 0 · 557 0 · 353 0 ． 833 < 0 · 001 < 0 ℃ 01 < 0 ℃ 01 < 0 · 001",
+      "statement": "表2中，通常从线上购买的性别第1项调整后相对风险为0.82（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.82,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_021",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·线上列·第7个RRadj位置",
+      "quote": "On-Iine RRadj （ 95 ％ CI) 1 ℃ 5 （ 0 · 90 ， 1 · 23 ） 1 · 16 （ 0 ， 99 ， 1 · 36 ） 1 ℃ 5 〈 0 ． 89 ， 1 · 23 ） 1 ℃ 8 091 ， 1 · 29 ） 0 ． 98 （ 0 ． 80 ， 1 ． 19 ） 0 · 82 075 ， 0 · 89 ） 0 ． 75 （ 0 ． 68 ， 0 · 82 ） 1 ． 44 〈 1 ． 31 ， 1 · 59 ） 1 · 46 〈 1 ． 22 ， 1 · 74 ） 0 · 526 0 · 075 0 · 557 0 · 353 0 ． 833 < 0 · 001 < 0 ℃ 01 < 0 ℃ 01 < 0 · 001",
+      "statement": "表2中，通常从线上购买的社会等级第1项调整后相对风险为0.75（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.75,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_022",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·线上列·第8个RRadj位置",
+      "quote": "On-Iine RRadj （ 95 ％ CI) 1 ℃ 5 （ 0 · 90 ， 1 · 23 ） 1 · 16 （ 0 ， 99 ， 1 · 36 ） 1 ℃ 5 〈 0 ． 89 ， 1 · 23 ） 1 ℃ 8 091 ， 1 · 29 ） 0 ． 98 （ 0 ． 80 ， 1 ． 19 ） 0 · 82 075 ， 0 · 89 ） 0 ． 75 （ 0 ． 68 ， 0 · 82 ） 1 ． 44 〈 1 ． 31 ， 1 · 59 ） 1 · 46 〈 1 ． 22 ， 1 · 74 ） 0 · 526 0 · 075 0 · 557 0 · 353 0 ． 833 < 0 · 001 < 0 ℃ 01 < 0 ℃ 01 < 0 · 001",
+      "statement": "表2中，通常从线上购买的吸烟状态第1项调整后相对风险为1.44（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.44,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_023",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·线上列·第9个RRadj位置",
+      "quote": "On-Iine RRadj （ 95 ％ CI) 1 ℃ 5 （ 0 · 90 ， 1 · 23 ） 1 · 16 （ 0 ， 99 ， 1 · 36 ） 1 ℃ 5 〈 0 ． 89 ， 1 · 23 ） 1 ℃ 8 091 ， 1 · 29 ） 0 ． 98 （ 0 ． 80 ， 1 ． 19 ） 0 · 82 075 ， 0 · 89 ） 0 ． 75 （ 0 ． 68 ， 0 · 82 ） 1 ． 44 〈 1 ． 31 ， 1 · 59 ） 1 · 46 〈 1 ． 22 ， 1 · 74 ） 0 · 526 0 · 075 0 · 557 0 · 353 0 ． 833 < 0 · 001 < 0 ℃ 01 < 0 ℃ 01 < 0 · 001",
+      "statement": "表2中，通常从线上购买的吸烟状态第2项调整后相对风险为1.46（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.46,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_024",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·其他来源列·第1个RRadj位置",
+      "quote": "Other RRadj （ 95 ％ CI) 1 ． 20 （ 0 ． 82 ， 1 ． 7 刀 1 ， 16 〔 0 · 77 ， 175 ） 1 ． 45 〔 0 ． 99 ， 2 ． 13 ） 1 ． 49 （ 1 ℃ 0 ， 2 ． 22 ） 2 ℃ 8 〔 1 ． 40 ， 3 ℃ 9 ） 0 · 85 （ 0 ． 69 ， 1 ℃ 5 ） 1 ． 38 （ 1 ． 12 ， 1 ． 70 ） 0 ． 98 〔 0 ． 78 ， 1 ． 23 ） 1 ． 15 〔 0 ． 74 ， 1 · 77 ） 0 ． 351 0 · 476 0 ． 055 0 ℃ 49 < 0 · 001 0 · 129 0 ℃ 03 0 ． 845 0 ． 529",
+      "statement": "表2中，通常从其他来源购买的年龄第1项调整后相对风险为1.20（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.2,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_025",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·其他来源列·第2个RRadj位置",
+      "quote": "Other RRadj （ 95 ％ CI) 1 ． 20 （ 0 ． 82 ， 1 ． 7 刀 1 ， 16 〔 0 · 77 ， 175 ） 1 ． 45 〔 0 ． 99 ， 2 ． 13 ） 1 ． 49 （ 1 ℃ 0 ， 2 ． 22 ） 2 ℃ 8 〔 1 ． 40 ， 3 ℃ 9 ） 0 · 85 （ 0 ． 69 ， 1 ℃ 5 ） 1 ． 38 （ 1 ． 12 ， 1 ． 70 ） 0 ． 98 〔 0 ． 78 ， 1 ． 23 ） 1 ． 15 〔 0 ． 74 ， 1 · 77 ） 0 ． 351 0 · 476 0 ． 055 0 ℃ 49 < 0 · 001 0 · 129 0 ℃ 03 0 ． 845 0 ． 529",
+      "statement": "表2中，通常从其他来源购买的年龄第2项调整后相对风险为1.16（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.16,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_026",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·其他来源列·第3个RRadj位置",
+      "quote": "Other RRadj （ 95 ％ CI) 1 ． 20 （ 0 ． 82 ， 1 ． 7 刀 1 ， 16 〔 0 · 77 ， 175 ） 1 ． 45 〔 0 ． 99 ， 2 ． 13 ） 1 ． 49 （ 1 ℃ 0 ， 2 ． 22 ） 2 ℃ 8 〔 1 ． 40 ， 3 ℃ 9 ） 0 · 85 （ 0 ． 69 ， 1 ℃ 5 ） 1 ． 38 （ 1 ． 12 ， 1 ． 70 ） 0 ． 98 〔 0 ． 78 ， 1 ． 23 ） 1 ． 15 〔 0 ． 74 ， 1 · 77 ） 0 ． 351 0 · 476 0 ． 055 0 ℃ 49 < 0 · 001 0 · 129 0 ℃ 03 0 ． 845 0 ． 529",
+      "statement": "表2中，通常从其他来源购买的年龄第3项调整后相对风险为1.45（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.45,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_027",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·其他来源列·第4个RRadj位置",
+      "quote": "Other RRadj （ 95 ％ CI) 1 ． 20 （ 0 ． 82 ， 1 ． 7 刀 1 ， 16 〔 0 · 77 ， 175 ） 1 ． 45 〔 0 ． 99 ， 2 ． 13 ） 1 ． 49 （ 1 ℃ 0 ， 2 ． 22 ） 2 ℃ 8 〔 1 ． 40 ， 3 ℃ 9 ） 0 · 85 （ 0 ． 69 ， 1 ℃ 5 ） 1 ． 38 （ 1 ． 12 ， 1 ． 70 ） 0 ． 98 〔 0 ． 78 ， 1 ． 23 ） 1 ． 15 〔 0 ． 74 ， 1 · 77 ） 0 ． 351 0 · 476 0 ． 055 0 ℃ 49 < 0 · 001 0 · 129 0 ℃ 03 0 ． 845 0 ． 529",
+      "statement": "表2中，通常从其他来源购买的年龄第4项调整后相对风险为1.49（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.49,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_028",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·其他来源列·第6个RRadj位置",
+      "quote": "Other RRadj （ 95 ％ CI) 1 ． 20 （ 0 ． 82 ， 1 ． 7 刀 1 ， 16 〔 0 · 77 ， 175 ） 1 ． 45 〔 0 ． 99 ， 2 ． 13 ） 1 ． 49 （ 1 ℃ 0 ， 2 ． 22 ） 2 ℃ 8 〔 1 ． 40 ， 3 ℃ 9 ） 0 · 85 （ 0 ． 69 ， 1 ℃ 5 ） 1 ． 38 （ 1 ． 12 ， 1 ． 70 ） 0 ． 98 〔 0 ． 78 ， 1 ． 23 ） 1 ． 15 〔 0 ． 74 ， 1 · 77 ） 0 ． 351 0 · 476 0 ． 055 0 ℃ 49 < 0 · 001 0 · 129 0 ℃ 03 0 ． 845 0 ． 529",
+      "statement": "表2中，通常从其他来源购买的性别第1项调整后相对风险为0.85（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.85,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_029",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·其他来源列·第7个RRadj位置",
+      "quote": "Other RRadj （ 95 ％ CI) 1 ． 20 （ 0 ． 82 ， 1 ． 7 刀 1 ， 16 〔 0 · 77 ， 175 ） 1 ． 45 〔 0 ． 99 ， 2 ． 13 ） 1 ． 49 （ 1 ℃ 0 ， 2 ． 22 ） 2 ℃ 8 〔 1 ． 40 ， 3 ℃ 9 ） 0 · 85 （ 0 ． 69 ， 1 ℃ 5 ） 1 ． 38 （ 1 ． 12 ， 1 ． 70 ） 0 ． 98 〔 0 ． 78 ， 1 ． 23 ） 1 ． 15 〔 0 ． 74 ， 1 · 77 ） 0 ． 351 0 · 476 0 ． 055 0 ℃ 49 < 0 · 001 0 · 129 0 ℃ 03 0 ． 845 0 ． 529",
+      "statement": "表2中，通常从其他来源购买的社会等级第1项调整后相对风险为1.38（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.38,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_030",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·其他来源列·第8个RRadj位置",
+      "quote": "Other RRadj （ 95 ％ CI) 1 ． 20 （ 0 ． 82 ， 1 ． 7 刀 1 ， 16 〔 0 · 77 ， 175 ） 1 ． 45 〔 0 ． 99 ， 2 ． 13 ） 1 ． 49 （ 1 ℃ 0 ， 2 ． 22 ） 2 ℃ 8 〔 1 ． 40 ， 3 ℃ 9 ） 0 · 85 （ 0 ． 69 ， 1 ℃ 5 ） 1 ． 38 （ 1 ． 12 ， 1 ． 70 ） 0 ． 98 〔 0 ． 78 ， 1 ． 23 ） 1 ． 15 〔 0 ． 74 ， 1 · 77 ） 0 ． 351 0 · 476 0 ． 055 0 ℃ 49 < 0 · 001 0 · 129 0 ℃ 03 0 ． 845 0 ． 529",
+      "statement": "表2中，通常从其他来源购买的吸烟状态第1项调整后相对风险为0.98（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.98,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_031",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表2·其他来源列·第9个RRadj位置",
+      "quote": "Other RRadj （ 95 ％ CI) 1 ． 20 （ 0 ． 82 ， 1 ． 7 刀 1 ， 16 〔 0 · 77 ， 175 ） 1 ． 45 〔 0 ． 99 ， 2 ． 13 ） 1 ． 49 （ 1 ℃ 0 ， 2 ． 22 ） 2 ℃ 8 〔 1 ． 40 ， 3 ℃ 9 ） 0 · 85 （ 0 ． 69 ， 1 ℃ 5 ） 1 ． 38 （ 1 ． 12 ， 1 ． 70 ） 0 ． 98 〔 0 ． 78 ， 1 ． 23 ） 1 ． 15 〔 0 ． 74 ， 1 · 77 ） 0 ． 351 0 · 476 0 ． 055 0 ℃ 49 < 0 · 001 0 · 129 0 ℃ 03 0 ． 845 0 ． 529",
+      "statement": "表2中，通常从其他来源购买的吸烟状态第2项调整后相对风险为1.15（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_001",
+        "BUY_3_002"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.15,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_032",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·雾化专卖店列·第1个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 2 ． 37 （ 1 · 92 ， 2 ． 93 冫 1 ， 52 （ 1 · 20 ， 1 · 92 ） 0 ． 99 （ 0 · 84 ， 1 ． 16 ） 079 （ 0 · 63 ， 0 ， 99 ） 1 ， 10 （ 1 · 01 ， 1 ， 20 ）",
+      "statement": "表3中，通常从雾化专卖店购买的设备类型第1项调整后相对风险为2.37（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 2.37,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_033",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·雾化专卖店列·第2个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 2 ． 37 （ 1 · 92 ， 2 ． 93 冫 1 ， 52 （ 1 · 20 ， 1 · 92 ） 0 ． 99 （ 0 · 84 ， 1 ． 16 ） 079 （ 0 · 63 ， 0 ， 99 ） 1 ， 10 （ 1 · 01 ， 1 ， 20 ）",
+      "statement": "表3中，通常从雾化专卖店购买的设备类型第2项调整后相对风险为1.52（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.52,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_034",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·雾化专卖店列·第3个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 2 ． 37 （ 1 · 92 ， 2 ． 93 冫 1 ， 52 （ 1 · 20 ， 1 · 92 ） 0 ． 99 （ 0 · 84 ， 1 ． 16 ） 079 （ 0 · 63 ， 0 ， 99 ） 1 ， 10 （ 1 · 01 ， 1 ， 20 ）",
+      "statement": "表3中，通常从雾化专卖店购买的尼古丁浓度第1项调整后相对风险为0.99（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.99,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_035",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·雾化专卖店列·第5个RRadj位置",
+      "quote": "Vape shop RRadj （ 95 ％ CI) 2 ． 37 （ 1 · 92 ， 2 ． 93 冫 1 ， 52 （ 1 · 20 ， 1 · 92 ） 0 ． 99 （ 0 · 84 ， 1 ． 16 ） 079 （ 0 · 63 ， 0 ， 99 ） 1 ， 10 （ 1 · 01 ， 1 ， 20 ）",
+      "statement": "表3中，通常从雾化专卖店购买的使用频率第1项调整后相对风险为1.10（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.1,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_036",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·超市或便利店列·第1个RRadj位置",
+      "quote": "Supermarket/convenience StO re RRadj （ 95 ％ CI) < 0 ℃ 01 < 0 ℃ 01 0 · 889 0 ℃ 43 0 ℃ 31 0 ． 43 （ 0 ． 39 ， 0 ． 48 ） 0 ， 78 （ 0 ． 69 ， 0 · 8 刀 0 ． 98 （ 0 ． 85 ， 1 ． 12 ） 1 ℃ 8 （ 0 ． 94 ， 1 · 24 ） 0 ， 94 （ 0 ． 86 ， 1 ℃ 2 ） < 0 ℃ 01 < 0 ℃ 01 0 · 730 0 · 277 0 · 153",
+      "statement": "表3中，通常从超市或便利店购买的设备类型第1项调整后相对风险为0.43（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.43,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_037",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·超市或便利店列·第2个RRadj位置",
+      "quote": "Supermarket/convenience StO re RRadj （ 95 ％ CI) < 0 ℃ 01 < 0 ℃ 01 0 · 889 0 ℃ 43 0 ℃ 31 0 ． 43 （ 0 ． 39 ， 0 ． 48 ） 0 ， 78 （ 0 ． 69 ， 0 · 8 刀 0 ． 98 （ 0 ． 85 ， 1 ． 12 ） 1 ℃ 8 （ 0 ． 94 ， 1 · 24 ） 0 ， 94 （ 0 ． 86 ， 1 ℃ 2 ） < 0 ℃ 01 < 0 ℃ 01 0 · 730 0 · 277 0 · 153",
+      "statement": "表3中，通常从超市或便利店购买的设备类型第2项调整后相对风险为0.78（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.78,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_038",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·超市或便利店列·第3个RRadj位置",
+      "quote": "Supermarket/convenience StO re RRadj （ 95 ％ CI) < 0 ℃ 01 < 0 ℃ 01 0 · 889 0 ℃ 43 0 ℃ 31 0 ． 43 （ 0 ． 39 ， 0 ． 48 ） 0 ， 78 （ 0 ． 69 ， 0 · 8 刀 0 ． 98 （ 0 ． 85 ， 1 ． 12 ） 1 ℃ 8 （ 0 ． 94 ， 1 · 24 ） 0 ， 94 （ 0 ． 86 ， 1 ℃ 2 ） < 0 ℃ 01 < 0 ℃ 01 0 · 730 0 · 277 0 · 153",
+      "statement": "表3中，通常从超市或便利店购买的尼古丁浓度第1项调整后相对风险为0.98（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.98,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_039",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·超市或便利店列·第5个RRadj位置",
+      "quote": "Supermarket/convenience StO re RRadj （ 95 ％ CI) < 0 ℃ 01 < 0 ℃ 01 0 · 889 0 ℃ 43 0 ℃ 31 0 ． 43 （ 0 ． 39 ， 0 ． 48 ） 0 ， 78 （ 0 ． 69 ， 0 · 8 刀 0 ． 98 （ 0 ． 85 ， 1 ． 12 ） 1 ℃ 8 （ 0 ． 94 ， 1 · 24 ） 0 ， 94 （ 0 ． 86 ， 1 ℃ 2 ） < 0 ℃ 01 < 0 ℃ 01 0 · 730 0 · 277 0 · 153",
+      "statement": "表3中，通常从超市或便利店购买的使用频率第1项调整后相对风险为0.94（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.94,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_040",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·线上列·第1个RRadj位置",
+      "quote": "On-Iine R Radj （ 95 ％ CI) 2 ． 21 〔 1 · 67 ， 2 ． 93 ） 2 ℃ 1 〔 1 · 48 ， 2 · 72 ） 098 〔 0 · 79 ， 1 ． 21 ） 086 〔 0 · 66 ， 1 过 3 ） 0 · 99 〔 0 · 88 ， 1 · 13 ） < 0 ℃ 01 < 0 ℃ 01 0 ． 827 0278 0 ． 924",
+      "statement": "表3中，通常从线上购买的设备类型第1项调整后相对风险为2.21（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 2.21,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_041",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·线上列·第5个RRadj位置",
+      "quote": "On-Iine R Radj （ 95 ％ CI) 2 ． 21 〔 1 · 67 ， 2 ． 93 ） 2 ℃ 1 〔 1 · 48 ， 2 · 72 ） 098 〔 0 · 79 ， 1 ． 21 ） 086 〔 0 · 66 ， 1 过 3 ） 0 · 99 〔 0 · 88 ， 1 · 13 ） < 0 ℃ 01 < 0 ℃ 01 0 ． 827 0278 0 ． 924",
+      "statement": "表3中，通常从线上购买的使用频率第1项调整后相对风险为0.99（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.99,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_042",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·其他来源列·第1个RRadj位置",
+      "quote": "Other R Radj （ 95 ％ CI) 0 ． 67 （ 0 ． 45 ， 1 ℃ 0 ） 0 · 52 032 ， 083 ） 1 ． 32 （ 0 ． 82 ， 2 ． 13 ） 1 · 58 （ 1 ℃ 5 ， 238 ） 0 · 80 （ 0 · 62 ， 1 ℃ 3 ） 0 ℃ 49 0 ． 006 0 ． 259 0 · 029 0 ． 084",
+      "statement": "表3中，通常从其他来源购买的设备类型第1项调整后相对风险为0.67（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.67,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_043",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·其他来源列·第2个RRadj位置",
+      "quote": "Other R Radj （ 95 ％ CI) 0 ． 67 （ 0 ． 45 ， 1 ℃ 0 ） 0 · 52 032 ， 083 ） 1 ． 32 （ 0 ． 82 ， 2 ． 13 ） 1 · 58 （ 1 ℃ 5 ， 238 ） 0 · 80 （ 0 · 62 ， 1 ℃ 3 ） 0 ℃ 49 0 ． 006 0 ． 259 0 · 029 0 ． 084",
+      "statement": "表3中，通常从其他来源购买的设备类型第2项调整后相对风险为0.52（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.52,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_044",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·其他来源列·第3个RRadj位置",
+      "quote": "Other R Radj （ 95 ％ CI) 0 ． 67 （ 0 ． 45 ， 1 ℃ 0 ） 0 · 52 032 ， 083 ） 1 ． 32 （ 0 ． 82 ， 2 ． 13 ） 1 · 58 （ 1 ℃ 5 ， 238 ） 0 · 80 （ 0 · 62 ， 1 ℃ 3 ） 0 ℃ 49 0 ． 006 0 ． 259 0 · 029 0 ． 084",
+      "statement": "表3中，通常从其他来源购买的尼古丁浓度第1项调整后相对风险为1.32（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.32,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_045",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·其他来源列·第4个RRadj位置",
+      "quote": "Other R Radj （ 95 ％ CI) 0 ． 67 （ 0 ． 45 ， 1 ℃ 0 ） 0 · 52 032 ， 083 ） 1 ． 32 （ 0 ． 82 ， 2 ． 13 ） 1 · 58 （ 1 ℃ 5 ， 238 ） 0 · 80 （ 0 · 62 ， 1 ℃ 3 ） 0 ℃ 49 0 ． 006 0 ． 259 0 · 029 0 ． 084",
+      "statement": "表3中，通常从其他来源购买的尼古丁浓度第2项调整后相对风险为1.58（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 1.58,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_046",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3·其他来源列·第5个RRadj位置",
+      "quote": "Other R Radj （ 95 ％ CI) 0 ． 67 （ 0 ． 45 ， 1 ℃ 0 ） 0 · 52 032 ， 083 ） 1 ． 32 （ 0 ． 82 ， 2 ． 13 ） 1 · 58 （ 1 ℃ 5 ， 238 ） 0 · 80 （ 0 · 62 ， 1 ℃ 3 ） 0 ℃ 49 0 ． 006 0 ． 259 0 · 029 0 ． 084",
+      "statement": "表3中，通常从其他来源购买的使用频率第1项调整后相对风险为0.80（按列内顺序，具体比较组待核）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "按表头变量层数与列内估计顺序记录可辨点值，不按推测指定参照组。调整项见同表表注；95% CI保留在原文，OCR错列或残损，不据此判断显著性。加权及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_003",
+        "BUY_3_004"
+      ],
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "参照组通常从该渠道购买的风险；参照标记及人数未能核实",
+      "value": 0.8,
+      "unit": "RRadj（倍）",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_047",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表1结果转述·尼古丁浓度",
+      "quote": "',vho did n Ot know their nicotine concentration wa S twi ce as high amoti?. those buying from supermarkets/convenience stores （ 48 · 6 ％ ） than those buying from vape shops or on-line （ 22 · 4 and 20 · 5 ％ ， respectively; Table 1).",
+      "statement": "通常从超市或便利店购买者中，48.6%不知道所用产品的尼古丁浓度。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "正文回述表1，句首残缺；加权、缺失处理和分组人数未载。",
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人中通常从超市或便利店购买者",
+      "denominator": "英格兰自报使用雾化产品的成年人中通常从超市或便利店购买者中纳入该期渠道分析者（人数未载）",
+      "value": 48.6,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_048",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表1结果转述·尼古丁浓度",
+      "quote": "',vho did n Ot know their nicotine concentration wa S twi ce as high amoti?. those buying from supermarkets/convenience stores （ 48 · 6 ％ ） than those buying from vape shops or on-line （ 22 · 4 and 20 · 5 ％ ， respectively; Table 1).",
+      "statement": "通常从雾化专卖店购买者中，22.4%不知道所用产品的尼古丁浓度。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "正文回述表1，句首残缺；加权、缺失处理和分组人数未载。",
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人中通常从雾化专卖店购买者",
+      "denominator": "英格兰自报使用雾化产品的成年人中通常从雾化专卖店购买者中纳入该期渠道分析者（人数未载）",
+      "value": 22.4,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_049",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表1结果转述·尼古丁浓度",
+      "quote": "',vho did n Ot know their nicotine concentration wa S twi ce as high amoti?. those buying from supermarkets/convenience stores （ 48 · 6 ％ ） than those buying from vape shops or on-line （ 22 · 4 and 20 · 5 ％ ， respectively; Table 1).",
+      "statement": "通常从线上购买者中，20.5%不知道所用产品的尼古丁浓度。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "technical",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "正文回述表1，句首残缺；加权、缺失处理和分组人数未载。",
+      "period": "2016-07至2023-04（研究窗口）",
+      "population": "英格兰自报使用雾化产品的成年人中通常从线上购买者",
+      "denominator": "英格兰自报使用雾化产品的成年人中通常从线上购买者中纳入该期渠道分析者（人数未载）",
+      "value": 20.5,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_050",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "表3结果转述",
+      "quote": "These differences were attenuated when we mutually adjusted fO r e 一 c iga rette and socio-demographic character- istics (TabIe 3 ） ·",
+      "statement": "同时调整电子烟及社会人口特征后，各渠道购买者不知道尼古丁浓度的比例差异减弱。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "technical",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_051",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "时间趋势·问题4",
+      "quote": "There we re significant changes over time regarding where people reported buying their vaping products from (Figure 1 ） ·",
+      "statement": "受访者报告的通常购买渠道随时间发生显著变化。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_052",
+      "source_id": "BUY",
+      "locator": "L17",
+      "pinpoint": "时间趋势·问题4·跨页句前半",
+      "quote": "Up tO the sta rt of 2020 ， vape shops were consistently the most common source Of purchase (mean modelled monthly proportion, JuIy 2016-December",
+      "statement": "2020年初以前，雾化专卖店一直是最常见的购买渠道；下文统计口径为从2016年7月开始的模型月比例均值。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "跨页句，结束年份和数值见L20图1图注后。"
+    },
+    {
+      "fact_id": "BUY_3_053",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "第545页·图1图注",
+      "quote": "F 《 G U R E 1 Usual source Of purchase Of vaping products among adults in England, by yea r. Data represent unadjusted weighted propcrh.ions. * 2016 includes data from July to December only and 2023 includes data from January to April only.",
+      "statement": "图1按年展示未经调整的加权比例；2016年仅含7至12月，2023年仅含1至4月。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "读取图注，不从残缺图形估读年度数值。"
+    },
+    {
+      "fact_id": "BUY_3_054",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·图2图注",
+      "quote": "臼 G U R E 2 0 0 伟 Time tre•ödq in the proportion Of adults in EngIand whO vape reporting usually buying their vaping products from (a) vape shops, (b) supermarkets/convenience st0 res ， (c) on-line and (d) other sources ， 」 曰 y 2016 一 Apri 《 2023 · Lines represent modelled weighted prevalence by S u rvey month, modelled non-linear!'/ UISing restricted cubic splines (five knots). Shaded bands represent standard errors. Points represent observed weighted prevalence by monti 、",
+      "statement": "图2按月展示英格兰成年雾化产品使用者通常购买渠道：曲线是五节点限制性三次样条拟合的加权比例，阴影为标准误，点为加权观测比例。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "图注区分模型值与观测点；起止月份结合图1脚注。"
+    },
+    {
+      "fact_id": "BUY_3_055",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "第545页·时间趋势·图1图注后跨页续句",
+      "quote": "2019 = 43 · 3 ％ ), foIIowc'3 by supermarkets/convenience stores （ 29 · 7 ％ ), on-line retailers （ 20 · 5 ％ 〕 and other sources （ 6 ． 6 ％ ） ·",
+      "statement": "2016年7月至2019年12月，通常从雾化专卖店购买的模型月比例均值为43.3%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。均值口径及首个渠道见L17末，非图1年度观测值。",
+      "context_fact_ids": [
+        "BUY_3_052",
+        "BUY_3_054"
+      ],
+      "period": "2016-07至2019-12",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 43.3,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_056",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "第545页·时间趋势·图1图注后跨页续句",
+      "quote": "2019 = 43 · 3 ％ ), foIIowc'3 by supermarkets/convenience stores （ 29 · 7 ％ ), on-line retailers （ 20 · 5 ％ 〕 and other sources （ 6 ． 6 ％ ） ·",
+      "statement": "2016年7月至2019年12月，通常从超市或便利店购买的模型月比例均值为29.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。均值口径及首个渠道见L17末，非图1年度观测值。",
+      "context_fact_ids": [
+        "BUY_3_052",
+        "BUY_3_054"
+      ],
+      "period": "2016-07至2019-12",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 29.7,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_057",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "第545页·时间趋势·图1图注后跨页续句",
+      "quote": "2019 = 43 · 3 ％ ), foIIowc'3 by supermarkets/convenience stores （ 29 · 7 ％ ), on-line retailers （ 20 · 5 ％ 〕 and other sources （ 6 ． 6 ％ ） ·",
+      "statement": "2016年7月至2019年12月，通常从线上购买的模型月比例均值为20.5%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。均值口径及首个渠道见L17末，非图1年度观测值。",
+      "context_fact_ids": [
+        "BUY_3_052",
+        "BUY_3_054"
+      ],
+      "period": "2016-07至2019-12",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 20.5,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_058",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "第545页·时间趋势·图1图注后跨页续句",
+      "quote": "2019 = 43 · 3 ％ ), foIIowc'3 by supermarkets/convenience stores （ 29 · 7 ％ ), on-line retailers （ 20 · 5 ％ 〕 and other sources （ 6 ． 6 ％ ） ·",
+      "statement": "2016年7月至2019年12月，通常从其他来源购买的模型月比例均值为6.6%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。均值口径及首个渠道见L17末，非图1年度观测值。",
+      "context_fact_ids": [
+        "BUY_3_052",
+        "BUY_3_054"
+      ],
+      "period": "2016-07至2019-12",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 6.6,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_059",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·图2a正文",
+      "quote": "ModeIs indicated that the proportion buying their vaping prod- u cts from vape shops peaked in August 2018 ， at 45 ． 8 ％ （ 95 ％ CI = 43 · 3 一 48 · 5 ） and has been roughly stable at approximately 28 ％ (with UPPer CI consistently less than 31 ％ ） since mid 一 2021 (Figure 2a).",
+      "statement": "通常从雾化专卖店购买的比例在2018年8月达到峰值45.8%（95% CI 43.3%至48.5%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_054",
+        "BUY_3_053"
+      ],
+      "period": "2018-08",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 45.8,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_060",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·图2a正文",
+      "quote": "ModeIs indicated that the proportion buying their vaping prod- u cts from vape shops peaked in August 2018 ， at 45 ． 8 ％ （ 95 ％ CI = 43 · 3 一 48 · 5 ） and has been roughly stable at approximately 28 ％ (with UPPer CI consistently less than 31 ％ ） since mid 一 2021 (Figure 2a).",
+      "statement": "自2021年中起，通常从雾化专卖店购买的比例大致稳定在约28%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_054",
+        "BUY_3_053"
+      ],
+      "period": "2021年中至2023-04",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 28,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。",
+      "operator": "≈"
+    },
+    {
+      "fact_id": "BUY_3_061",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·图2a正文",
+      "quote": "ModeIs indicated that the proportion buying their vaping prod- u cts from vape shops peaked in August 2018 ， at 45 ． 8 ％ （ 95 ％ CI = 43 · 3 一 48 · 5 ） and has been roughly stable at approximately 28 ％ (with UPPer CI consistently less than 31 ％ ） since mid 一 2021 (Figure 2a).",
+      "statement": "自2021年中起，雾化专卖店购买比例的置信区间上限始终低于31%（阈值，非点估计）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_054",
+        "BUY_3_053"
+      ],
+      "period": "2021年中至2023-04",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 31,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。",
+      "operator": "<"
+    },
+    {
+      "fact_id": "BUY_3_062",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·图2b正文",
+      "quote": "The proportion buying their vaping products from supermarkets/ convenience stores rose significantly during 2021 一 23 ， from 31 ， 6 ％ 〔 29 · 6 一 33 · 7 ％ ） in January 2021 to 48 · 5 ％ （ 42 · 9 一 54 · 8 ％ ） in ApriI 2023 (Figure (b).",
+      "statement": "2021年1月通常从超市或便利店购买者占31.6%（区间29.6%至33.7%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_054",
+        "BUY_3_053"
+      ],
+      "period": "2021-01",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 31.6,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_063",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·图2b正文",
+      "quote": "The proportion buying their vaping products from supermarkets/ convenience stores rose significantly during 2021 一 23 ， from 31 ， 6 ％ 〔 29 · 6 一 33 · 7 ％ ） in January 2021 to 48 · 5 ％ （ 42 · 9 一 54 · 8 ％ ） in ApriI 2023 (Figure (b).",
+      "statement": "2023年4月通常从超市或便利店购买者占48.5%（区间42.9%至54.8%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_054",
+        "BUY_3_053"
+      ],
+      "period": "2023-04",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 48.5,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_064",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·图2b分组正文",
+      "quote": "By Ap ri 《 2023 ， 59 ． 6 ％ （ 50 · 7 一 70 ． 1 ％ ） of 18 一 35-year-01ds and 77 ． 5 ％ （ 68 · 9 一 87 ． 1 ％ ） of those mainly using dispos- ables reported usually buying their vaping products from supermar- kets/convenience stores.",
+      "statement": "2023年4月，正文标为18至35岁的人群中，59.6%通常从超市或便利店购买（区间50.7%至70.1%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_054",
+        "BUY_3_053"
+      ],
+      "period": "2023-04",
+      "population": "英格兰自报使用雾化产品的成年人中的18至35岁组（OCR年龄上限待核）",
+      "denominator": "英格兰自报使用雾化产品的成年人中的18至35岁组（OCR年龄上限待核）中纳入该期渠道分析者（人数未载）",
+      "value": 59.6,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_065",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·图2b分组正文",
+      "quote": "By Ap ri 《 2023 ， 59 ． 6 ％ （ 50 · 7 一 70 ． 1 ％ ） of 18 一 35-year-01ds and 77 ． 5 ％ （ 68 · 9 一 87 ． 1 ％ ） of those mainly using dispos- ables reported usually buying their vaping products from supermar- kets/convenience stores.",
+      "statement": "2023年4月，主要使用一次性设备者中，77.5%通常从超市或便利店购买（区间68.9%至87.1%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_054",
+        "BUY_3_053"
+      ],
+      "period": "2023-04",
+      "population": "英格兰自报使用雾化产品的成年人中主要使用一次性设备者",
+      "denominator": "英格兰自报使用雾化产品的成年人中主要使用一次性设备者中纳入该期渠道分析者（人数未载）",
+      "value": 77.5,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_066",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·图2c正文",
+      "quote": "The proportion buying their vaping QdUCtS on-line rose signifi- cantly to 33 ， 6 ％ （ 31 ℃ 一 36 ， 5 ％ ） in July 2021 L• 可 0 re falling to 18 ． 1 ％ （ 14 ， 4 一 22 ， 7 ％ ） by ApriI 2023 (Figure (c).",
+      "statement": "2021年7月，通常在线购买者占33.6%（区间下限损坏，上限36.5%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_054",
+        "BUY_3_053"
+      ],
+      "period": "2021-07",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 33.6,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_067",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·图2c正文",
+      "quote": "The proportion buying their vaping QdUCtS on-line rose signifi- cantly to 33 ， 6 ％ （ 31 ℃ 一 36 ， 5 ％ ） in July 2021 L• 可 0 re falling to 18 ． 1 ％ （ 14 ， 4 一 22 ， 7 ％ ） by ApriI 2023 (Figure (c).",
+      "statement": "2023年4月，通常在线购买者占18.1%（区间14.4%至22.7%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_054",
+        "BUY_3_053"
+      ],
+      "period": "2023-04",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 18.1,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_068",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "时间趋势·图2d正文",
+      "quote": "Finally, the proportion buying their vaping products from other sources declined steadily ove r time ， from 9 ． 1 ％ （ 6 · 6 一 12 · 7 ％ ） in 」 y 2016 to 4 · 3 ％ （ 2 · 6 一 7 · 1 ％ ） in ApriI 2023 (Figure (d), with no notable differences in trends by user or device characteristics (Supporting information, Figure S4).",
+      "statement": "研究起点通常从其他来源购买者占9.1%（区间6.6%至12.7%；月份据图1脚注）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_054",
+        "BUY_3_053"
+      ],
+      "period": "2016-07",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 9.1,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_069",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "时间趋势·图2d正文",
+      "quote": "Finally, the proportion buying their vaping products from other sources declined steadily ove r time ， from 9 ． 1 ％ （ 6 · 6 一 12 · 7 ％ ） in 」 y 2016 to 4 · 3 ％ （ 2 · 6 一 7 · 1 ％ ） in ApriI 2023 (Figure (d), with no notable differences in trends by user or device characteristics (Supporting information, Figure S4).",
+      "statement": "2023年4月通常从其他来源购买者占4.3%（区间2.6%至7.1%）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报通常购买渠道；图2按调查月以五节点限制性三次样条拟合加权比例。样本量、权重构造及缺失处理本段未载。",
+      "context_fact_ids": [
+        "BUY_3_054",
+        "BUY_3_053"
+      ],
+      "period": "2023-04",
+      "population": "英格兰自报使用雾化产品的成年人",
+      "denominator": "英格兰自报使用雾化产品的成年人中纳入该期渠道分析者（人数未载）",
+      "value": 4.3,
+      "unit": "%",
+      "normalization": "将可辨的全角点、中点或小数逗号统一为十进制小数点；百分数不除以100。"
+    },
+    {
+      "fact_id": "BUY_3_070",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·专卖店",
+      "quote": "The rise and subsequent fall in the proportion purchasing from vape shops up tO and since mid 一 2018 was most pronounced among youn- ger adults （ 18 一 34 years) (Supporting information, Figure (I).",
+      "statement": "专卖店购买比例在2018年中前后的先升后降以18至34岁组最明显。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_071",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·专卖店分组",
+      "quote": "There alSO appeared tO be a rise since mid 一 2021 in the proportion buying from vape shops among those whO had formerly or never smoked and those whO mainly used refillable or pod devices, while rates continued tO fall among those wh0 currently smoked and those wh0 mainly used disposable e c iga rettes ， although these interactions we re not statisti- cally significant (Supporting information ， Figure SI).",
+      "statement": "自2021年中起，曾吸烟或从未吸烟者的专卖店购买比例似有回升，但交互作用无统计学显著性。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_072",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·专卖店分组",
+      "quote": "There alSO appeared tO be a rise since mid 一 2021 in the proportion buying from vape shops among those whO had formerly or never smoked and those whO mainly used refillable or pod devices, while rates continued tO fall among those wh0 currently smoked and those wh0 mainly used disposable e c iga rettes ， although these interactions we re not statisti- cally significant (Supporting information ， Figure SI).",
+      "statement": "自2021年中起，主要使用可注油或烟弹设备者的专卖店购买比例似有回升，但交互作用无统计学显著性。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_073",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·专卖店分组",
+      "quote": "There alSO appeared tO be a rise since mid 一 2021 in the proportion buying from vape shops among those whO had formerly or never smoked and those whO mainly used refillable or pod devices, while rates continued tO fall among those wh0 currently smoked and those wh0 mainly used disposable e c iga rettes ， although these interactions we re not statisti- cally significant (Supporting information ， Figure SI).",
+      "statement": "自2021年中起，当前吸烟者的专卖店购买比例继续下降，但交互作用无统计学显著性。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_074",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·专卖店分组",
+      "quote": "There alSO appeared tO be a rise since mid 一 2021 in the proportion buying from vape shops among those whO had formerly or never smoked and those whO mainly used refillable or pod devices, while rates continued tO fall among those wh0 currently smoked and those wh0 mainly used disposable e c iga rettes ， although these interactions we re not statisti- cally significant (Supporting information ， Figure SI).",
+      "statement": "自2021年中起，主要使用一次性电子烟者的专卖店购买比例继续下降，但交互作用无统计学显著性。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_075",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·超市或便利店",
+      "quote": "The proportion buying their vaping products from supermarkets/ convenience stores rose significantly during 2021 一 23 ， from 31 ， 6 ％ 〔 29 · 6 一 33 · 7 ％ ） in January 2021 to 48 · 5 ％ （ 42 · 9 一 54 · 8 ％ ） in ApriI 2023 (Figure (b).",
+      "statement": "2021至2023年，通常从超市或便利店购买的比例显著上升。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_076",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·超市或便利店",
+      "quote": "This saw supermarkets/convenience stores overtake vape shops in February 2021 tO become the most popular source Of pur- chase.",
+      "statement": "2021年2月，超市或便利店超过雾化专卖店，成为最常见购买渠道。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_077",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·超市或便利店分组",
+      "quote": "The rise was most pronounced among younger adults （ 18 一 35 years)—who went from the age group least likely tO buy from supermarkets/convenience stores tO the a ge group most likely tO— and among those mainly using disposable devices (Supporting information, Figure (2).",
+      "statement": "正文标为18至35岁的年轻组增幅突出，从最少通过超市或便利店购买的年龄组变为最多的年龄组。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_078",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·超市或便利店分组",
+      "quote": "The rise was most pronounced among younger adults （ 18 一 35 years)—who went from the age group least likely tO buy from supermarkets/convenience stores tO the a ge group most likely tO— and among those mainly using disposable devices (Supporting information, Figure (2).",
+      "statement": "主要使用一次性设备者是超市或便利店购买比例增幅最突出的群体之一。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_079",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·超市或便利店分组",
+      "quote": "By contrast ， the proportion Of people mainly using pod devices buying from supermarkets/convenience stO res fell from mid 一 2021 (Supporting information ， Figure (2), which m ay reflect a change in product choice from pods tO disposables among people buying from these stores.",
+      "statement": "自2021年中起，主要使用烟弹设备（pod devices）者从超市或便利店购买的比例下降。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_080",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·超市或便利店分组",
+      "quote": "There alSO appeared tO be a more pro- nounced rise in the proportion whO reported current smoking, using high-strength nicotine e-cigarettes 20 mg/ml) and potentially vap- ing non-daily, buying their products from supermarkets/convenience stores—although interact10P13 were not statistically significant (Supporting information, Figure S2.•.",
+      "statement": "当前吸烟者的超市或便利店购买比例可能上升更明显，但交互作用无统计学显著性。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_081",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·超市或便利店分组",
+      "quote": "There alSO appeared tO be a more pro- nounced rise in the proportion whO reported current smoking, using high-strength nicotine e-cigarettes 20 mg/ml) and potentially vap- ing non-daily, buying their products from supermarkets/convenience stores—although interact10P13 were not statistically significant (Supporting information, Figure S2.•.",
+      "statement": "高浓度尼古丁电子烟使用者（浓度比较符号未能核实）的超市或便利店购买比例可能上升更明显，但交互作用无统计学显著性。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "technical"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_082",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·超市或便利店分组",
+      "quote": "There alSO appeared tO be a more pro- nounced rise in the proportion whO reported current smoking, using high-strength nicotine e-cigarettes 20 mg/ml) and potentially vap- ing non-daily, buying their products from supermarkets/convenience stores—although interact10P13 were not statistically significant (Supporting information, Figure S2.•.",
+      "statement": "非每日使用者的超市或便利店购买比例可能上升更明显，但交互作用无统计学显著性。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_083",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·线上",
+      "quote": "The proportion buying their vaping QdUCtS on-line rose signifi- cantly to 33 ， 6 ％ （ 31 ℃ 一 36 ， 5 ％ ） in July 2021 L• 可 0 re falling to 18 ． 1 ％ （ 14 ， 4 一 22 ， 7 ％ ） by ApriI 2023 (Figure (c).",
+      "statement": "线上购买比例显著上升至2021年7月所报水平，随后到2023年4月回落。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_084",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·线上分组",
+      "quote": "The rise most pro- nounced among 01der adults 65 years) and men ， and the fall occurred soonest among younger adults （ 18 一 34 years; Supporting information, Figure (3).",
+      "statement": "线上购买比例升幅在较高年龄组尤为明显（原文可见65 years，界限符号缺失）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_085",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·线上分组",
+      "quote": "The rise most pro- nounced among 01der adults 65 years) and men ， and the fall occurred soonest among younger adults （ 18 一 34 years; Supporting information, Figure (3).",
+      "statement": "男性的线上购买比例升幅尤为明显。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_086",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·线上分组",
+      "quote": "The rise most pro- nounced among 01der adults 65 years) and men ， and the fall occurred soonest among younger adults （ 18 一 34 years; Supporting information, Figure (3).",
+      "statement": "18至34岁组的线上购买比例最早开始下降。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "age",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_087",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·线上分组",
+      "quote": "Men were initially more likely tO buy on-line, and the rise and then decline was alSO more pronounced than among women and among those purchasing refillable devices (Supporting information, Figure S3).",
+      "statement": "研究初期男性比女性更可能在线购买。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_088",
+      "source_id": "BUY",
+      "locator": "L20",
+      "pinpoint": "时间趋势·线上分组",
+      "quote": "Men were initially more likely tO buy on-line, and the rise and then decline was alSO more pronounced than among women and among those purchasing refillable devices (Supporting information, Figure S3).",
+      "statement": "男性线上购买比例的先升后降比女性更明显。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_089",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "时间趋势·其他来源",
+      "quote": "Finally, the proportion buying their vaping products from other sources declined steadily ove r time ， from 9 ． 1 ％ （ 6 · 6 一 12 · 7 ％ ） in 」 y 2016 to 4 · 3 ％ （ 2 · 6 一 7 · 1 ％ ） in ApriI 2023 (Figure (d), with no notable differences in trends by user or device characteristics (Supporting information, Figure S4).",
+      "statement": "从其他来源购买的比例随时间稳步下降。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_090",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "时间趋势·其他来源",
+      "quote": "Finally, the proportion buying their vaping products from other sources declined steadily ove r time ， from 9 ． 1 ％ （ 6 · 6 一 12 · 7 ％ ） in 」 y 2016 to 4 · 3 ％ （ 2 · 6 一 7 · 1 ％ ） in ApriI 2023 (Figure (d), with no notable differences in trends by user or device characteristics (Supporting information, Figure S4).",
+      "statement": "作者未发现其他来源购买趋势随使用者或设备特征有明显差异。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究结果正文对自报通常购买渠道的描述；仅限英格兰成年使用者，不代表销售额或因果效应，补充图未核。"
+    },
+    {
+      "fact_id": "BUY_3_091",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·讨论·渠道变化",
+      "quote": "ln 2020 ， these purchas- ing patterns shifted: on-line purchasing increased and vape-shop pur- chasing fell. The rise in on-line purchasing wa s short-lived and soon returned tO baseline levels. However, the fall in vape-shop purchasing persisted, displaced by a rapid rise in purchasing from supermarkets and convenience stores from 2021 ·",
+      "statement": "2020年线上购买增加。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "讨论部分转述，未核引文原件，不能据此确认法律效力或因果关系。"
+    },
+    {
+      "fact_id": "BUY_3_092",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·讨论·渠道变化",
+      "quote": "ln 2020 ， these purchas- ing patterns shifted: on-line purchasing increased and vape-shop pur- chasing fell. The rise in on-line purchasing wa s short-lived and soon returned tO baseline levels. However, the fall in vape-shop purchasing persisted, displaced by a rapid rise in purchasing from supermarkets and convenience stores from 2021 ·",
+      "statement": "2020年雾化专卖店购买减少，随后降势持续。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "讨论部分转述，未核引文原件，不能据此确认法律效力或因果关系。"
+    },
+    {
+      "fact_id": "BUY_3_093",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·讨论·渠道变化",
+      "quote": "ln 2020 ， these purchas- ing patterns shifted: on-line purchasing increased and vape-shop pur- chasing fell. The rise in on-line purchasing wa s short-lived and soon returned tO baseline levels. However, the fall in vape-shop purchasing persisted, displaced by a rapid rise in purchasing from supermarkets and convenience stores from 2021 ·",
+      "statement": "线上购买增加只持续了较短时间，随后回到基线水平。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "讨论部分转述，未核引文原件，不能据此确认法律效力或因果关系。"
+    },
+    {
+      "fact_id": "BUY_3_094",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·讨论·渠道变化",
+      "quote": "ln 2020 ， these purchas- ing patterns shifted: on-line purchasing increased and vape-shop pur- chasing fell. The rise in on-line purchasing wa s short-lived and soon returned tO baseline levels. However, the fall in vape-shop purchasing persisted, displaced by a rapid rise in purchasing from supermarkets and convenience stores from 2021 ·",
+      "statement": "自2021年起超市和便利店购买迅速增加。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "讨论部分转述，未核引文原件，不能据此确认法律效力或因果关系。"
+    },
+    {
+      "fact_id": "BUY_3_095",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·讨论·其他来源",
+      "quote": "Purchasing from other sources (e.g. cheap from friends) remains relatively rare (fewer than one in 10 ） and has declined over recent years.",
+      "statement": "作者列举的其他购买来源包括从朋友处低价购买。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "讨论部分转述，未核引文原件，不能据此确认法律效力或因果关系。"
+    },
+    {
+      "fact_id": "BUY_3_096",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·讨论·文献[9,10]",
+      "quote": "Social distancing measures introduced in 2020 tO control the spread Of the virus saw bricks and-mortar vape shops forced tO close under social distancing mea- sures tO control the spreac 弓 the virus, while on-line retailers were able tO operate as usual [ 9 ， 10 ] ， 1 s likely explains the fall in vape shop purchasing and rise in on-line we observed in 2020 with on-line purchasing returning tO pre-panae;n.jc levels a fte r restric tions on vape shops were lifted.",
+      "statement": "论文称2020年为控制疫情采取的社交距离措施迫使实体雾化专卖店关闭。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "讨论部分转述，未核引文原件，不能据此确认法律效力或因果关系。"
+    },
+    {
+      "fact_id": "BUY_3_097",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·讨论·文献[9,10]",
+      "quote": "Social distancing measures introduced in 2020 tO control the spread Of the virus saw bricks and-mortar vape shops forced tO close under social distancing mea- sures tO control the spreac 弓 the virus, while on-line retailers were able tO operate as usual [ 9 ， 10 ] ， 1 s likely explains the fall in vape shop purchasing and rise in on-line we observed in 2020 with on-line purchasing returning tO pre-panae;n.jc levels a fte r restric tions on vape shops were lifted.",
+      "statement": "论文称同期线上零售商仍可照常经营。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "讨论部分转述，未核引文原件，不能据此确认法律效力或因果关系。"
+    },
+    {
+      "fact_id": "BUY_3_098",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·讨论·文献[9,10]",
+      "quote": "Social distancing measures introduced in 2020 tO control the spread Of the virus saw bricks and-mortar vape shops forced tO close under social distancing mea- sures tO control the spreac 弓 the virus, while on-line retailers were able tO operate as usual [ 9 ， 10 ] ， 1 s likely explains the fall in vape shop purchasing and rise in on-line we observed in 2020 with on-line purchasing returning tO pre-panae;n.jc levels a fte r restric tions on vape shops were lifted.",
+      "statement": "论文称针对雾化专卖店的限制解除后，线上购买回到疫情前水平。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "讨论部分转述，未核引文原件，不能据此确认法律效力或因果关系。"
+    },
+    {
+      "fact_id": "BUY_3_099",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·讨论·一次性产品",
+      "quote": "Th e second factor is the growing popularity Of a new fO rm Of dis- posable e-cigarette SOId under brand names including 'Puff Bar' ， 'Elf Bar' or ' LOSt Mary'.",
+      "statement": "作者列举的新型一次性电子烟品牌包括 Puff Bar、Elf Bar 和 LOSt Mary。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "讨论部分转述，未核引文原件，不能据此确认法律效力或因果关系。"
+    },
+    {
+      "fact_id": "BUY_3_100",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·讨论·文献[11,12]",
+      "quote": "Between 2021 and 2022 ， use Of disposable vapes rose sharply in EngIand as th ese new products rapidly became POPUlar among young people [ 11 ， 12 ] ·",
+      "statement": "论文援引文献称2021至2022年英格兰一次性雾化产品使用量迅速上升。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "讨论部分转述，未核引文原件，不能据此确认法律效力或因果关系。"
+    },
+    {
+      "fact_id": "BUY_3_101",
+      "source_id": "BUY",
+      "locator": "L23",
+      "pinpoint": "第546页·讨论·文献[11,12]",
+      "quote": "Between 2021 and 2022 ， use Of disposable vapes rose sharply in EngIand as th ese new products rapidly became POPUlar among young people [ 11 ， 12 ] ·",
+      "statement": "论文援引文献称这类一次性产品迅速在年轻人中流行，未给出年龄界限。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "雾化产品（vaping products）",
+      "family": "购买渠道与使用者特征",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "讨论部分转述，未核引文原件，不能据此确认法律效力或因果关系。"
+    }
+  ],
+  "origin_id": "Addiction:PMC11813730",
+  "version_status": "uncertain",
+  "version_basis": "来源BUY题名及PMC11813730与L17、L20、L23的Addiction页眉、研究内容和调查期相符；仅取得指定OCR片段，来源日期为空，未能核实出版版本、勘误或截至2026-12-22的更新情况。研究数据止于2023年4月。",
+  "dataset_id": null,
+  "gap": "已读L17至L25，正文仅L17、L20、L23，L25仅第9页分隔符。抽取表2、3表头表注及可辨RR位置、表1回述、图1、2口径与趋势、讨论中的历史描述。表格扁平化使参照行与单元格对应关系不确定，位置值不可直接作组间比较；未还原残损小数、P值和错列区间。18至35与18至34两种标记按原段保留。未从图形残字推读数值，未将讨论中的因果猜测、L23末未完句或封店描述作为法规证据。待核完整方法、表1至3版面、补表S6/S7、补图S1至S4、文献[9–12]、样本量、抽样权重和缺失处理；本批未提供其他版本或独立数据集标识。"
+}

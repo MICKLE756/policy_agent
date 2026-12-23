@@ -1,0 +1,2053 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F0cd931f9187b-1-1",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L5",
+      "pinpoint": "文首 Made",
+      "quote": "Made - - - - 18th April 2016",
+      "statement": "《2016年烟草及相关产品条例》（The Tobacco and Related Products Regulations 2016）于2016-04-18制定。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2016-04-18",
+      "event_type": "制定",
+      "legal_status": "原始文书载明的历史节点；截点效力待核"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-2",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L6",
+      "pinpoint": "文首 Laid",
+      "quote": "Laid before Parliament 22nd April 2016",
+      "statement": "《2016年烟草及相关产品条例》（The Tobacco and Related Products Regulations 2016）于2016-04-22提交议会。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2016-04-22",
+      "event_type": "提交议会",
+      "legal_status": "原始文书载明的历史节点；截点效力待核"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-3",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L123",
+      "pinpoint": "Regulation 1(2)",
+      "quote": "(2)  These Regulations come into force on 20th May 2016.",
+      "statement": "《2016年烟草及相关产品条例》（The Tobacco and Related Products Regulations 2016）于2016-05-20生效。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2016-05-20",
+      "event_type": "生效",
+      "legal_status": "原始文书载明的历史节点；截点效力待核"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-4",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L188-L193",
+      "pinpoint": "Regulation 2(1) — electronic cigarette",
+      "quote": "“electronic cigarette” means a product that— \n(a)  can be used for the consumption of nicotine-containing vapour via a mouth piece, or any \ncomponent of that product, including a cartridge, a tank and the device without cartridge \nor tank (regardless of whether the product is disposable or refillable by means of a refill \ncontainer and a tank, or rechargeable with single use cartridges); and \n(b)  is not a medicinal product or medical device;",
+      "statement": "本条例中，电子烟（electronic cigarette）指可通过吸嘴吸用含尼古丁蒸气的产品或其任何部件，包括烟弹、储液罐及不带烟弹或储液罐的装置；无论一次性、可用补充容器和储液罐再填充，还是可用一次性烟弹重新装填，均须不属于药品或医疗器械。",
+      "jurisdiction": "UK",
+      "product": "电子烟及部件",
+      "family": "分类与范围",
+      "topics": [
+        "classification",
+        "single-use",
+        "technical",
+        "access"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "duty",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "electronic cigarette"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-5",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L238-L241",
+      "pinpoint": "Regulation 2(1) — refill container",
+      "quote": "“refill container” means a receptacle that— \n(a)  contains a nicotine-containing liquid, which can be used to refill an electronic cigarette; \nand \n(b)  is not a medicinal product or medical device;",
+      "statement": "本条例中，补充容器（refill container）须装有可用于补充电子烟的含尼古丁液体，且不属于药品或医疗器械。",
+      "jurisdiction": "UK",
+      "product": "电子烟补充容器",
+      "family": "分类与范围",
+      "topics": [
+        "classification",
+        "technical",
+        "access"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "duty",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "refill container"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-6",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L242-L243",
+      "pinpoint": "Regulation 2(1) — related product",
+      "quote": "“related product” means a herbal product for smoking, an electronic cigarette or a refill \ncontainer;",
+      "statement": "本条例中，相关产品（related product）指供吸用的草本产品、电子烟或补充容器。",
+      "jurisdiction": "UK",
+      "product": "相关产品",
+      "family": "分类与范围",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "related product"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-7",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L136-L137",
+      "pinpoint": "Regulation 2(1) — the 2002 Regulations",
+      "quote": "“the 2002 Regulations” means the Tobacco Products (Manufacture, Presentation and Sale) \n(Safety) Regulations 2002(a);",
+      "statement": "本条例中，“the 2002 Regulations”指《Tobacco Products (Manufacture, Presentation and Sale) (Safety) Regulations 2002》。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "the 2002 Regulations"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-8",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L138-L141",
+      "pinpoint": "Regulation 2(1) — addictiveness",
+      "quote": "“addictiveness” means the pharmacological potential of a substance to cause addiction, that is, \na state which affects an individual’s ability to control his or her behaviour, typically by \ninstilling a reward or a relief from withdrawal symptoms, or both, and “addictive” is to be \nconstrued accordingly;",
+      "statement": "本条例中，成瘾性指物质引起依赖的药理潜力；依赖影响个人控制行为的能力，通常通过产生奖赏感、缓解戒断症状或两者兼有而形成，addictive 依此解释。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "技术要求",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "addictiveness"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-9",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L142-L143",
+      "pinpoint": "Regulation 2(1) — additive",
+      "quote": "“additive” means a substance, other than tobacco, that is added to a tobacco product, unit pack \nor container pack;",
+      "statement": "本条例中，添加剂是加入烟草制品、单位包装或外包装的非烟草物质。",
+      "jurisdiction": "UK",
+      "product": "烟草制品及包装",
+      "family": "技术要求",
+      "topics": [
+        "technical",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "additive"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-10",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L144-L145",
+      "pinpoint": "Regulation 2(1) — brand name",
+      "quote": "“brand name”, in relation to a particular product, means the primary name by which the \nproduct is known;",
+      "statement": "本条例中，品牌名指特定产品为人所知的主要名称。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "包装与标识",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "brand name"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-11",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L146-L147",
+      "pinpoint": "Regulation 2(1) — calendar year",
+      "quote": "“calendar year” means a period of 12 months beginning with 1st January and ending with 31st  \nDecember;",
+      "statement": "本条例中，日历年为1月1日至12月31日的12个月。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "监测与报告",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "calendar year"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-12",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L148-L151",
+      "pinpoint": "Regulation 2(1) — characterising flavour",
+      "quote": "“characterising flavour” means a smell or taste other than one of tobacco which— \n(a)  is clearly noticeable before or during consumption of the product; and \n(b)  results from an additive or a combination of additives, \nincluding, but not limited to, fruit, spice, herbs, alcohol, candy, menthol or vanilla;",
+      "statement": "本条例中，特征口味须为消费前或消费时可明显察觉且由一种或多种添加剂产生的非烟草气味或味道，示例包括但不限于水果、香料、草本、酒精、糖果、薄荷醇或香草。",
+      "jurisdiction": "UK",
+      "product": "条例术语，适用产品须查具体条款",
+      "family": "口味",
+      "topics": [
+        "flavour"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "characterising flavour"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-13",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L152-L159",
+      "pinpoint": "Regulation 2(1) — cigarette",
+      "quote": "“cigarette” means a tobacco product that can be consumed by means of a combustion process \nand which is either— \n(a)  a roll of tobacco (or of tobacco and another substance) capable of being smoked as it is, \nbut which is not a cigar; or \n(b)  a roll of tobacco (or of tobacco and another substance) which is designed to be, by simple \nnon-industrial handling— \n(i)  wrapped in cigarette paper, or \n(ii)  inserted into a cigarette-paper tube;",
+      "statement": "本条例中，卷烟是可燃烧消费的烟草制品，须为可直接吸用而非雪茄的烟卷，或设计为通过简单非工业操作即可用卷烟纸包裹或插入卷烟纸管的烟卷；烟卷可混有其他物质。",
+      "jurisdiction": "UK",
+      "product": "卷烟",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "cigarette"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-14",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L160-L175",
+      "pinpoint": "Regulation 2(1) — cigar",
+      "quote": "“cigar” means a tobacco product that can be consumed by means of a combustion process and, \ngiven its properties and normal consumer expectations, is exclusively intended to be smoked \nas it is, and which is either— \n(a)  a roll of tobacco (or of tobacco and another substance) which has an outer wrapper of \nnatural tobacco; or \n(b)  a roll of tobacco (or of tobacco and another substance) which— \n(i)  has an outer wrapper— \n(aa)  of the normal colour of a cigar, \n(bb)  made of reconstituted tobacco, and \n(cc)  covering the product in full (including the filter but not, in the case of a cigar \nwith a mouthpiece, the mouthpiece), \n(ii)  is filled with a threshed blend of tobacco (or of tobacco and another substance), \n(iii)  has a unit weight, not including any filter or mouthpiece, of not less than 2.3 grams \nand not more than 10 grams, and \n(iv)  has a circumference, over at least one third of its length, of not less than 34 \nmillimetres;",
+      "statement": "本条例中，雪茄须可燃烧消费且依属性及消费者通常预期仅供原样吸用；烟卷可混其他物质，须以天然烟叶外包，或同时满足：常规雪茄色再造烟草外包层覆盖全品（含滤嘴、不含吸嘴），填充脱粒烟草混合料（可混其他物质），不计滤嘴或吸嘴单重2.3至10克，至少三分之一长度的周长不小于34毫米。",
+      "jurisdiction": "UK",
+      "product": "雪茄",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "cigar"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-15",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L176",
+      "pinpoint": "Regulation 2(1) — cigarillo",
+      "quote": "“cigarillo” means a cigar with a unit weight of not more than 3 grams;",
+      "statement": "本条例中，小雪茄是单重不超过3克的雪茄。",
+      "jurisdiction": "UK",
+      "product": "小雪茄",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "cigarillo"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-16",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L177-L178",
+      "pinpoint": "Regulation 2(1) — chewing tobacco",
+      "quote": "“chewing tobacco” means a smokeless tobacco product which is exclusively intended for the \npurpose of chewing;",
+      "statement": "本条例中，嚼烟是专供咀嚼的无烟烟草制品。",
+      "jurisdiction": "UK",
+      "product": "嚼烟",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "chewing tobacco"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-17",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L182-L183",
+      "pinpoint": "Regulation 2(1) — CMR properties",
+      "quote": "“CMR properties” means properties which are carcinogenic, mutagenic or toxic for \nreproduction;",
+      "statement": "本条例中，CMR 特性指致癌、致突变或生殖毒性中的任一种。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "技术要求",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "CMR properties"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-18",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L184-L185",
+      "pinpoint": "Regulation 2(1) — consumer",
+      "quote": "“consumer” means a natural person who is acting for purposes which are outside that person’s \ntrade, business, craft or profession;",
+      "statement": "本条例中，消费者是为自身贸易、经营、手艺或职业以外的目的行事的自然人。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "consumer"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-19",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L186",
+      "pinpoint": "Regulation 2(1) — container pack",
+      "quote": "“container pack” has the meaning given to it in regulation 4(2);",
+      "statement": "本条例中，外包装的含义见第4(2)条。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "包装与标识",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "container pack"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-20",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L187",
+      "pinpoint": "Regulation 2(1) — cross border distance sale",
+      "quote": "“cross border distance sale” has the meaning given to it in regulation 3(4);",
+      "statement": "本条例中，跨境远程销售的含义见第3(4)条。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "远程销售",
+      "topics": [
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "cross border distance sale"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-21",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L194-L195",
+      "pinpoint": "Regulation 2(1) — emissions",
+      "quote": "“emissions” means substances that are released when a tobacco product or related product is \nconsumed as intended;",
+      "statement": "本条例中，释放物指烟草制品或相关产品按预定方式消费时释放的物质。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "技术要求",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "emissions"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-22",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L196-L197",
+      "pinpoint": "Regulation 2(1) — hand rolling tobacco",
+      "quote": "“hand rolling tobacco” means a tobacco product which is not a cigarette and can be used after \nretail sale for making cigarettes;",
+      "statement": "本条例中，手卷烟丝指不是卷烟且可在零售后用于制作卷烟的烟草制品。",
+      "jurisdiction": "UK",
+      "product": "手卷烟丝",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "hand rolling tobacco"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-23",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L198-L199",
+      "pinpoint": "Regulation 2(1) — herbal product for smoking",
+      "quote": "“herbal product for smoking” means a product based on plants, herbs or fruits which contains \nno tobacco and that can be consumed via a combustion process;",
+      "statement": "本条例中，供吸用的草本产品须以植物、草本或水果为基础，不含烟草且可燃烧消费。",
+      "jurisdiction": "UK",
+      "product": "草本产品",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "herbal product for smoking"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-24",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L200-L202",
+      "pinpoint": "Regulation 2(1) — ingredient",
+      "quote": "“ingredient” means the tobacco, any additive, as well as any other substance or element \npresent in a finished tobacco product or related product, including paper, filter, ink, capsules \nand adhesives;",
+      "statement": "本条例中，成分包括烟草、任何添加剂及成品烟草制品或相关产品中的其他物质或元素，包括纸、滤嘴、油墨、胶囊及黏合剂。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "技术要求",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "ingredient"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-25",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L218-L219",
+      "pinpoint": "Regulation 2(1) — medical device",
+      "quote": "“medical device” has the meaning given to it by regulation 2 of the Medical Devices \nRegulations 2002( a);",
+      "statement": "本条例中，医疗器械的含义取自《Medical Devices Regulations 2002》第2条。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "分类与范围",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "medical device"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-26",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L220-L221",
+      "pinpoint": "Regulation 2(1) — medicinal product",
+      "quote": "“medicinal product” has the meaning given to it by regulation 2 of the Human Medicines \nRegulations 2012( b);",
+      "statement": "本条例中，药品的含义取自《Human Medicines Regulations 2012》第2条。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "分类与范围",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "medicinal product"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-27",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L222",
+      "pinpoint": "Regulation 2(1) — nasal tobacco",
+      "quote": "“nasal tobacco” means a smokeless tobacco product that can be consumed via the nose;",
+      "statement": "本条例中，鼻烟是可经鼻使用的无烟烟草制品。",
+      "jurisdiction": "UK",
+      "product": "鼻烟",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "nasal tobacco"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-28",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L223",
+      "pinpoint": "Regulation 2(1) — nicotine",
+      "quote": "“nicotine” means nicotinic alkaloids;",
+      "statement": "本条例中，尼古丁指 nicotinic alkaloids（尼古丁类生物碱）。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "分类与范围",
+      "topics": [
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "nicotine"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-29",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L224-L227",
+      "pinpoint": "Regulation 2(1) — novel tobacco product",
+      "quote": "“novel tobacco product” means a tobacco product which— \n(a)  is not a cigarette, hand rolling tobacco, pipe tobacco, waterpipe tobacco, a cigar, a \ncigarillo, chewing tobacco, nasal tobacco or tobacco for oral use; and \n(b)  is first supplied by the producer after 19th May 2014;",
+      "statement": "本条例中，新型烟草制品须由生产者在2014年5月19日之后首次供应，且不属于卷烟、手卷烟丝、斗烟、水烟、雪茄、小雪茄、嚼烟、鼻烟或口用烟草。",
+      "jurisdiction": "UK",
+      "product": "新型烟草制品",
+      "family": "分类与范围",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "novel tobacco product"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-30",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L232-L234",
+      "pinpoint": "Regulation 2(1) — pipe tobacco",
+      "quote": "“pipe tobacco” means tobacco that— \n(a)  can be consumed by means of a combustion process; and \n(b)  is exclusively intended for use in a pipe;",
+      "statement": "本条例中，斗烟须可燃烧消费且专供烟斗使用。",
+      "jurisdiction": "UK",
+      "product": "斗烟",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "pipe tobacco"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-31",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L235-L236",
+      "pinpoint": "Regulation 2(1) — pouch",
+      "quote": "“pouch” means a unit pack of hand rolling tobacco either in the form of a rectangular pocket \nwith a flap that covers the opening or in the form of a standing pouch;",
+      "statement": "本条例中，烟袋指带覆盖开口翻盖的长方形袋或自立袋形式的手卷烟丝单位包装。",
+      "jurisdiction": "UK",
+      "product": "手卷烟丝",
+      "family": "包装与标识",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "pouch"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-32",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L237",
+      "pinpoint": "Regulation 2(1) — produce / producer",
+      "quote": "“produce” and “producer” have the meaning given to them by regulation 3(1);",
+      "statement": "本条例中，生产和生产者的含义见第3(1)条。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "市场准入",
+      "topics": [
+        "access",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "produce / producer"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-33",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L244",
+      "pinpoint": "Regulation 2(1) — retailer",
+      "quote": "“retailer” has the meaning given to it by regulation 3(4);",
+      "statement": "本条例中，零售商的含义见第3(4)条。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "零售",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "retailer"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-34",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L245",
+      "pinpoint": "Regulation 2(1) — retail sale",
+      "quote": "“retail sale” means sale to a consumer;",
+      "statement": "本条例中，零售指向消费者销售。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "retail sale"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-35",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L246-L248",
+      "pinpoint": "Regulation 2(1) — smokeless tobacco product",
+      "quote": "“smokeless tobacco product” means a tobacco product that is consumed in a way which does \nnot involve a combustion process (including chewing tobacco, nasal tobacco and tobacco for \noral use);",
+      "statement": "本条例中，无烟烟草制品指消费方式不涉及燃烧的烟草制品，包括嚼烟、鼻烟和口用烟草。",
+      "jurisdiction": "UK",
+      "product": "无烟烟草制品",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "smokeless tobacco product"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-36",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L249",
+      "pinpoint": "Regulation 2(1) — supply / supplier",
+      "quote": "“supply” and “supplier” have the meaning given to them by regulation 3(2);",
+      "statement": "本条例中，供应和供应者的含义见第3(2)条。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "市场准入",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "supply / supplier"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-37",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L250",
+      "pinpoint": "Regulation 2(1) — tar",
+      "quote": "“tar” means the raw anhydrous nicotine-free condensate of smoke;",
+      "statement": "本条例中，焦油指烟雾中无水且不含尼古丁的原冷凝物。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "技术要求",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "tar"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-38",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L251-L252",
+      "pinpoint": "Regulation 2(1) — tobacco",
+      "quote": "“tobacco” means leaves and other natural processed or unprocessed parts of tobacco plants, \nincluding expanded and reconstituted tobacco;",
+      "statement": "本条例中，烟草包括烟草植物叶片及其他经加工或未经加工的天然部分，包括膨胀烟草和再造烟草。",
+      "jurisdiction": "UK",
+      "product": "烟草",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "tobacco"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-39",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L253-L256",
+      "pinpoint": "Regulation 2(1) — tobacco for oral use",
+      "quote": "“tobacco for oral use” means a tobacco product which is— \n(a)  intended for oral use, unless it is intended to be inhaled or chewed; and \n(b)  in powder or particulate form or any combination of these forms, whether presented in a \nsachet portion or a porous sachet, or in any other way;",
+      "statement": "本条例中，口用烟草须为供口用但非供吸入或咀嚼的烟草制品，呈粉末、颗粒或二者混合形式，不限于分装袋或多孔袋等呈现方式。",
+      "jurisdiction": "UK",
+      "product": "口用烟草",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "tobacco for oral use"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-40",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L257-L258",
+      "pinpoint": "Regulation 2(1) — tobacco product",
+      "quote": "“tobacco product” means a product that can be consumed and consists, even partly, of \ntobacco;",
+      "statement": "本条例中，烟草制品指可供消费且至少部分由烟草组成的产品。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "tobacco product"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-41",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L259-L260",
+      "pinpoint": "Regulation 2(1) — tobacco product for smoking",
+      "quote": "“tobacco product for smoking” means a tobacco product other than a smokeless tobacco \nproduct;",
+      "statement": "本条例中，吸用烟草制品是无烟烟草制品以外的烟草制品。",
+      "jurisdiction": "UK",
+      "product": "吸用烟草制品",
+      "family": "分类与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "tobacco product for smoking"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-42",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L261-L264",
+      "pinpoint": "Regulation 2(1) — Tobacco Products Directive",
+      "quote": "“Tobacco Products Directive” means Directive 2014/40/EU of the European Parliament and \nthe Council on the approximation of the laws, regulations and administrative provisions of the \nMember States concerning the manufacture, presentation and sale of tobacco and related \nproducts(a);",
+      "statement": "本条例中，《烟草制品指令》（Tobacco Products Directive）指欧洲议会和理事会关于协调成员国烟草及相关产品制造、呈现和销售规定的 Directive 2014/40/EU。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Tobacco Products Directive"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-43",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L265-L267",
+      "pinpoint": "Regulation 2(1) — toxicity",
+      "quote": "“toxicity” means the degree to which a substance can cause harmful effects in the human \norganism, including effects occurring over time, usually through repeated or continuous \nconsumption or exposure, and “toxic” is to be construed accordingly;",
+      "statement": "本条例中，毒性指物质对人体产生有害影响的程度，包括通常经反复或持续消费或暴露而随时间产生的影响，toxic 依此解释。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "技术要求",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "toxicity"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-44",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L268-L270",
+      "pinpoint": "Regulation 2(1) — travel retail sector",
+      "quote": "“travel retail sector” means retail outlets in the United Kingdom at which tobacco products or \nrelated products may be purchased only by people travelling on journeys to destinations \noutside the United Kingdom;",
+      "statement": "本条例中，旅行零售业指英国境内仅限目的地在英国以外的旅客购买烟草制品或相关产品的零售网点。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "travel retail sector"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-45",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L271",
+      "pinpoint": "Regulation 2(1) — unit pack",
+      "quote": "“unit pack” has the meaning given to it in regulation 4(1);",
+      "statement": "本条例中，单位包装的含义见第4(1)条。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "包装与标识",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "unit pack"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-46",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L272-L273",
+      "pinpoint": "Regulation 2(1) — variant name",
+      "quote": "“variant name”, in relation to a particular product, means any name by which that product is \ndistinguished from other products under the same brand name;",
+      "statement": "本条例中，款型名称指用于区别同一品牌下其他产品的任何名称。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及相关产品",
+      "family": "包装与标识",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "variant name"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-47",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L1-L4",
+      "pinpoint": "文首",
+      "quote": "S T A T U T O R Y  I N S T R U M E N T S  \n2016 No. 507 \nCONSUMER PROTECTION \nThe Tobacco and Related Products Regulations 2016",
+      "statement": "文书编号为 S.I. 2016 No. 507，标题为 The Tobacco and Related Products Regulations 2016。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读制定文本的标题、序言、脚注或引称条款；不据此判断后续修订。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-48",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L114-L115",
+      "pinpoint": "序言第1段",
+      "quote": "The Secretary of State makes these Regulations in exercise of the powers conferred by section \n2(2) of the European Communities Act 1972( a).",
+      "statement": "国务大臣（Secretary of State）援引《European Communities Act 1972》第2(2)条的授权制定本条例。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读制定文本的标题、序言、脚注或引称条款；不据此判断后续修订。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-49",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L116-L118",
+      "pinpoint": "序言第2段",
+      "quote": "The Secretary of State has been designated for the purposes of section 2(2) of the European \nCommunities Act 1972 (“the 1972 Act”) in relation to tobacco, tobacco products, nicotine, \nnicotine products and herbal products for smoking( b).",
+      "statement": "序言载明国务大臣就烟草、烟草制品、尼古丁、尼古丁产品及供吸用的草本产品获指定行使1972年法第2(2)条相关职能。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读制定文本的标题、序言、脚注或引称条款；不据此判断后续修订。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-50",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L128-L131",
+      "pinpoint": "序言脚注(a)",
+      "quote": "Schedule to the European Union (Amendment) Act 2008.  Under section 57(1) of the Scotland Act 1998 (c.46), despite the \ntransfer to Scottish Ministers of functions in relation to implementing obligations under Community law in relation to \ndevolved matters, the functions of the Secretary of State in relation to implementing these obligations continues to be \nexercisable by him as regards Scotland.",
+      "statement": "脚注援引《Scotland Act 1998》第57(1)条，说明相关下放事务的共同体法义务实施职能虽移交苏格兰部长，国务大臣仍可就苏格兰行使这些职能。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读制定文本的标题、序言、脚注或引称条款；不据此判断后续修订。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-51",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L132",
+      "pinpoint": "序言脚注(b)",
+      "quote": "(b) S.I. 2014/2705.",
+      "statement": "指定依据的脚注列出 S.I. 2014/2705。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读制定文本的标题、序言、脚注或引称条款；不据此判断后续修订。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-52",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L122",
+      "pinpoint": "Regulation 1(1)",
+      "quote": "1. —(1) These Regulations may be cited as the Tobacco and Related Products Regulations 2016.",
+      "statement": "第1(1)条规定本条例可引称为 The Tobacco and Related Products Regulations 2016。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读制定文本的标题、序言、脚注或引称条款；不据此判断后续修订。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-53",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L64",
+      "pinpoint": "CONTENTS — 第31条",
+      "quote": "31. Notification about electronic cigarettes and refill containers",
+      "statement": "目录将电子烟和补充容器通知列于第31条。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器",
+      "family": "市场准入",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-54",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L65",
+      "pinpoint": "CONTENTS — 第32条",
+      "quote": "32. Annual reporting requirement",
+      "statement": "目录将年度报告列于第32条。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器",
+      "family": "监测与报告",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-55",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L66",
+      "pinpoint": "CONTENTS — 第33条",
+      "quote": "33. Submission of information",
+      "statement": "目录将资料提交列于第33条。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器",
+      "family": "市场准入",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-56",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L67",
+      "pinpoint": "CONTENTS — 第34条",
+      "quote": "34. Secretary of State duty to publish notifications etc.",
+      "statement": "目录将国务大臣公布通知等职责列于第34条。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器",
+      "family": "市场准入",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-57",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L68",
+      "pinpoint": "CONTENTS — 第35条",
+      "quote": "35. No supply of product where notification not complied with",
+      "statement": "目录将不符合通知要求时的供应禁令列于第35条。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器",
+      "family": "市场准入",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-58",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L69",
+      "pinpoint": "CONTENTS — 第36条",
+      "quote": "36. Product requirements",
+      "statement": "目录将产品要求列于第36条。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器",
+      "family": "技术要求",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-59",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L70",
+      "pinpoint": "CONTENTS — 第37条",
+      "quote": "37. Product information and labelling requirements",
+      "statement": "目录将产品信息与标签要求列于第37条。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器",
+      "family": "包装与标识",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-60",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L71",
+      "pinpoint": "CONTENTS — 第38条",
+      "quote": "38. Product presentation requirement",
+      "statement": "目录将产品呈现要求列于第38条。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器",
+      "family": "包装与标识",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-61",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L72",
+      "pinpoint": "CONTENTS — 第39条",
+      "quote": "39. Vigilance requirements",
+      "statement": "目录将警戒要求列于第39条。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器",
+      "family": "监测与报告",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-62",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L73",
+      "pinpoint": "CONTENTS — 第40条",
+      "quote": "40. Action to protect human health",
+      "statement": "目录将保护人体健康的行动列于第40条。",
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器",
+      "family": "执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-63",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L78",
+      "pinpoint": "CONTENTS — 第41条",
+      "quote": "41. Interpretation of Part 7",
+      "statement": "目录将第7部分释义列于第41条。",
+      "jurisdiction": "UK",
+      "product": "电子烟",
+      "family": "广告",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-64",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L79",
+      "pinpoint": "CONTENTS — 第42条",
+      "quote": "42. No advertising of electronic cigarettes in the press etc.",
+      "statement": "目录将报刊等电子烟广告禁令列于第42条。",
+      "jurisdiction": "UK",
+      "product": "电子烟",
+      "family": "广告",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-65",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L80",
+      "pinpoint": "CONTENTS — 第43条",
+      "quote": "43. No advertising of electronic cigarettes in information society services",
+      "statement": "目录将信息社会服务中的电子烟广告禁令列于第43条。",
+      "jurisdiction": "UK",
+      "product": "电子烟",
+      "family": "广告",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-66",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L81",
+      "pinpoint": "CONTENTS — 第44条",
+      "quote": "44. Sponsorship of events etc.",
+      "statement": "目录将活动等赞助列于第44条。",
+      "jurisdiction": "UK",
+      "product": "电子烟",
+      "family": "广告",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-67",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L82-L83",
+      "pinpoint": "CONTENTS — 第45条",
+      "quote": "45. Amendment of section 319 of and Schedule 11A to the Communications Act 2003 \n(product placement of electronic cigarettes on television)",
+      "statement": "目录将就电视电子烟植入修改《Communications Act 2003》第319条和附表11A列于第45条。",
+      "jurisdiction": "UK",
+      "product": "电子烟",
+      "family": "广告",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-68",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L84-L85",
+      "pinpoint": "CONTENTS — 第46条",
+      "quote": "46. Amendment of Part 4A of the Communications Act 2003 (on-demand programme \nservices)",
+      "statement": "目录将就点播节目服务修改《Communications Act 2003》第4A部分列于第46条。",
+      "jurisdiction": "UK",
+      "product": "电子烟",
+      "family": "广告",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-69",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L91",
+      "pinpoint": "CONTENTS — 第47条",
+      "quote": "47. Cross-border distance sales of tobacco products and electronic cigarettes etc.",
+      "statement": "目录将烟草制品和电子烟等的跨境远程销售列于第47条。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品（具体范围待核）",
+      "family": "远程销售",
+      "topics": [
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-70",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L96",
+      "pinpoint": "CONTENTS — 第48条",
+      "quote": "48. Offences",
+      "statement": "目录将违法行为列于第48条。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品（具体范围待核）",
+      "family": "执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-71",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L97",
+      "pinpoint": "CONTENTS — 第49条",
+      "quote": "49. False or misleading information",
+      "statement": "目录将虚假或误导性信息列于第49条。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品（具体范围待核）",
+      "family": "执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-72",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L98",
+      "pinpoint": "CONTENTS — 第50条",
+      "quote": "50. Defences",
+      "statement": "目录将抗辩列于第50条。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品（具体范围待核）",
+      "family": "执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-73",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L99",
+      "pinpoint": "CONTENTS — 第51条",
+      "quote": "51. Penalties",
+      "statement": "目录将处罚列于第51条。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品（具体范围待核）",
+      "family": "执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-74",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L100",
+      "pinpoint": "CONTENTS — 第52条",
+      "quote": "52. Offences by bodies corporate and Scottish partnerships",
+      "statement": "目录将法人及苏格兰合伙组织的违法行为列于第52条。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品（具体范围待核）",
+      "family": "执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-75",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L101",
+      "pinpoint": "CONTENTS — 第53条",
+      "quote": "53. Enforcement",
+      "statement": "目录将执法列于第53条。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品（具体范围待核）",
+      "family": "执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-76",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L106",
+      "pinpoint": "CONTENTS — 第54条",
+      "quote": "54. Revocation",
+      "statement": "目录将撤销列于第54条。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品（具体范围待核）",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-77",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L107",
+      "pinpoint": "CONTENTS — 第55条",
+      "quote": "55. Saving for tobacco product identification marking",
+      "statement": "目录将烟草制品识别标记保留规定列于第55条。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "文书与效力",
+      "topics": [
+        "law",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-78",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L108",
+      "pinpoint": "CONTENTS — 第56条",
+      "quote": "56. Transitional provisions",
+      "statement": "目录将过渡规定列于第56条。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品（具体范围待核）",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-79",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L109-L110",
+      "pinpoint": "CONTENTS — 第57条",
+      "quote": "57. Saving for product placement of electronic cigarettes in television programmes the \nproduction of which began before 20th May 2016",
+      "statement": "目录将2016年5月20日前开始制作的电视节目中电子烟植入的保留规定列于第57条。",
+      "jurisdiction": "UK",
+      "product": "电子烟",
+      "family": "广告",
+      "topics": [
+        "advertising",
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-80",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L111",
+      "pinpoint": "CONTENTS — 第58条",
+      "quote": "58. Review",
+      "statement": "目录将复审列于第58条。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品（具体范围待核）",
+      "family": "文书与效力",
+      "topics": [
+        "law"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    },
+    {
+      "fact_id": "F0cd931f9187b-1-81",
+      "source_id": "TR",
+      "instrument_id": "UK-SI-2016-507-as-made",
+      "locator": "L113",
+      "pinpoint": "CONTENTS — 附表",
+      "quote": "SCHEDULE — Liability of intermediary information society service providers",
+      "statement": "目录将信息社会服务中介提供者责任列于附表。",
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品（具体范围待核）",
+      "family": "远程销售",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核目录标题，未见相应正文，不能确定具体义务、适用条件或例外。"
+    }
+  ],
+  "origin_id": "UK-Secretary-of-State-SI-2016-507",
+  "version_status": "uncertain",
+  "version_basis": "TR 的 legislation.gov.uk 制定版 PDF 快照（SHA-256：13af53e03cbe8b3a2f30c0b54ed5a6c1c2ffdbe70f183f027e39ec79894c884d）L1-L7载文号、标题及制定、提交和生效日期，L122-L123确认引称及生效日。未提供截至2026-12-22的修订沿革或适用地域分版，不能确认原条文在截点的效力。",
+  "dataset_id": null,
+  "gap": "已读L1-L277，抽取文首事件、序言依据、第1条及第2(1)条相关定义；第6至10部分与附表仅记目录线索。未将第2至5部分目录当作电子烟规则，未抽取L203-L217卷烟检测标准；L274-L276水烟定义在and处截断。待补第2条余文、第3至4条主体与包装定义、第31至58条及附表全文，核查通知期限、技术参数、标签、广告例外、远程销售、抗辩处罚、撤销和过渡；另需核对指定文书、医疗器械和药品法规第2条、欧盟指令及截点修订版本。"
+}

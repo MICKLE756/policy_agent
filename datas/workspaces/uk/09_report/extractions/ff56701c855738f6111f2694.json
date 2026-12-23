@@ -1,0 +1,753 @@
+{
+  "Facts": [
+    {
+      "fact_id": "HAN2-17-001",
+      "source_id": "HAN2",
+      "locator": "L2083-L2087",
+      "pinpoint": "Amendment 66, p.36 l.2",
+      "quote": "Amendment 66, page 36, line 2, at end insert—\n\n“(2A) Regulations under paragraph (2)(a) are subject to negative resolution.”\n\nThis is consequential to Amendment 65.",
+      "statement": "第66号修正案文本规定，依第(2)(a)段所订规章适用否决决议程序（negative resolution）；说明将其列为第65号的配套修改。",
+      "jurisdiction": "英国（下议院）",
+      "product": "产品范围未见于本段",
+      "family": "授权及议会程序",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "修正案文本记录（本段未见该组处理标题）",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-002",
+      "source_id": "HAN2",
+      "locator": "L2089-L2091",
+      "pinpoint": "Amendment 67, p.36 ll.3–10",
+      "quote": "Amendment 67, page 36, leave out lines 3 to 10.—(Ashley Dalton.)\n\nThis is consequential to Amendment 65.",
+      "statement": "第67号修正案要求删除第36页第3至10行，以配合第65号修正案。",
+      "jurisdiction": "英国（下议院）",
+      "product": "产品范围未见于本段",
+      "family": "授权及议会程序",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "修正案文本记录（本段未见该组处理标题）",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-003",
+      "source_id": "HAN2",
+      "locator": "L2093-L2099",
+      "pinpoint": "Clause 70 / Amendment 68, p.37 l.3",
+      "quote": "Clause 70\n\nTobacco vending machines\n\nAmendment made: 68, page 37, line 3, leave out from “means” to end of line 4 and insert—\n\n“a machine from which any of the following products may be bought or from which they are dispensed to a customer in connection with a sale”.—(Ashley Dalton.)",
+      "statement": "第68号修正案将第70条的烟草自动售货机界定为可从中购买所列产品，或在销售过程中由其向顾客分配所列产品的机器。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "烟草产品（具体清单未附）",
+      "family": "自动售货机定义",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "features"
+      ],
+      "kind": "definition",
+      "date": "2025-03-26",
+      "term": "Tobacco vending machines"
+    },
+    {
+      "fact_id": "HAN2-17-004",
+      "source_id": "HAN2",
+      "locator": "L2105-L2111",
+      "pinpoint": "Clause 76 / Amendment 69, p.39 ll.32–34 / new Article 4H(2)",
+      "quote": "Sale of vaping or nicotine products to under 18s\n\nAmendments made: 69, page 39, leave out lines 32 to 34 and insert—\n\n“(a) that they took such steps as may be specified in regulations made by the Department to verify that the customer was at least 18 years old, or”.\n\nThis amendment allows regulations to specify steps that a seller may take to benefit from the defence in new Article 4H(2). The provision currently focusses on paper documents. The purpose of the new power is to accommodate digital methods of verification as well as methods involving paper documents.",
+      "statement": "第69号修正案允许主管部门（Department）用规章指定验龄步骤；卖方按规定步骤核实顾客已满18岁，是援用新第4H(2)条抗辩的一种路径。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "验龄抗辩",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": "2025-03-26",
+      "actor": "Department",
+      "action": "可用规章指定核验步骤",
+      "conditions": "针对向未满18岁者销售的抗辩；不是唯一抗辩路径。",
+      "exceptions": "引文以 or 结尾，另一分支未附。",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-005",
+      "source_id": "HAN2",
+      "locator": "L2111",
+      "pinpoint": "Clause 76 / Amendment 69, p.39 ll.32–34 / new Article 4H(2)",
+      "quote": "This amendment allows regulations to specify steps that a seller may take to benefit from the defence in new Article 4H(2). The provision currently focusses on paper documents. The purpose of the new power is to accommodate digital methods of verification as well as methods involving paper documents.",
+      "statement": "第69号修正案说明称，原条文侧重纸质文件，新授权旨在兼容数字与纸质验龄方式，并未指定某一技术。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "验龄抗辩",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "据本次下议院 Hansard 所载说明或发言；仅记录其表述。"
+    },
+    {
+      "fact_id": "HAN2-17-006",
+      "source_id": "HAN2",
+      "locator": "L2113-L2117",
+      "pinpoint": "Clause 76 / Amendment 70, p.39 l.36",
+      "quote": "Amendment 70, page 39, line 36, at end insert—\n\n“(2A) Regulations under paragraph (2)(a) are subject to negative resolution.”\n\nThis is consequential to amendment 69.",
+      "statement": "第70号修正案将第(2)(a)段下的规章置于否决决议程序（negative resolution）之下，系第69号的配套修改。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "验龄抗辩",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "下议院修正案",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-007",
+      "source_id": "HAN2",
+      "locator": "L2119-L2121",
+      "pinpoint": "Clause 76 / Amendment 71, p.39 l.37–p.40 l.7",
+      "quote": "Amendment 71, page 39, line 37, leave out from beginning to end of line 7 on page 40.—(Ashley Dalton.)\n\nThis is consequential to amendment 69.",
+      "statement": "第71号修正案配合第69号，删除自第39页第37行开头至第40页第7行末的文字。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "雾化产品或尼古丁产品",
+      "family": "验龄抗辩",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "下议院修正案",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-008",
+      "source_id": "HAN2",
+      "locator": "L2127-L2133",
+      "pinpoint": "Clause 78 / Amendment 72, p.41",
+      "quote": "Amendments made: 72, page 41, line 1, leave out from “means” to end of line 2 and insert\n\n“a machine—\n\n(a) from which nicotine products may be bought, or\n\n(b) from which they are dispensed to a customer in connection with a sale;”.",
+      "statement": "第72号修正案把尼古丁产品自动售货机界定为可从中购买该类产品，或在销售过程中由其向顾客分配该类产品的机器。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "尼古丁产品",
+      "family": "自动售货机定义",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "features"
+      ],
+      "kind": "definition",
+      "date": "2025-03-26",
+      "term": "nicotine product vending machine"
+    },
+    {
+      "fact_id": "HAN2-17-009",
+      "source_id": "HAN2",
+      "locator": "L2137-L2141",
+      "pinpoint": "Clause 78 / Amendment 73, p.41",
+      "quote": "Amendment 73, page 41, line 3, leave out from “means” to end of line 4 and insert “a machine—\n\n(a) from which vaping products may be bought, or\n\n(b) from which they are dispensed to a customer in connection with a sale.”—(Ashley Dalton.)",
+      "statement": "第73号修正案把雾化产品自动售货机界定为可从中购买该类产品，或在销售过程中由其向顾客分配该类产品的机器。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "雾化产品",
+      "family": "自动售货机定义",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "features"
+      ],
+      "kind": "definition",
+      "date": "2025-03-26",
+      "term": "vaping product vending machine"
+    },
+    {
+      "fact_id": "HAN2-17-010",
+      "source_id": "HAN2",
+      "locator": "L2147-L2153",
+      "pinpoint": "Clause 79 / Amendment 74, p.41 l.21",
+      "quote": "Displays of products and prices in Northern Ireland\n\nAmendment made: 74, page 41, line 21, at end insert—\n\n“(aa) tobacco related devices,”.—(Ashley Dalton.)\n\nClause 79 confers a regulation-making power to impose prohibitions, requirements or limitations in relation to the display of products and prices in Northern Ireland. The amendment extends the power to cover tobacco related devices (which would include things like heated tobacco devices and pipes and bongs that enable tobacco to be consumed.",
+      "statement": "第74号修正案把烟草相关装置纳入北爱尔兰第79条展示规章的授权范围；可就产品及价格展示设置禁止、要求或限制。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "烟草相关装置（tobacco related devices）",
+      "family": "展示授权",
+      "topics": [
+        "advertising",
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": "2025-03-26",
+      "actor": "获授权的规章制定机关（本段未具名）",
+      "action": "可就展示制定规章",
+      "conditions": "限北爱尔兰；须经规章具体规定，非直接禁止展示。",
+      "exceptions": "本段未列明其他例外。",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-011",
+      "source_id": "HAN2",
+      "locator": "L2155-L2161",
+      "pinpoint": "Clause 82 / Amendment 75, p.43 l.24",
+      "quote": "Clause 82\n\nPower to amend lists of identity documents\n\nAmendment made: 75, page 43, line 24, leave out clause 82.—(Ashley Dalton.)\n\nThis leaves out the power to amend lists of identity documents in Articles 3 and 4H since the lists are being removed (and replaced with enabling powers to accommodate digital methods of verification as well as methods involving paper documents).",
+      "statement": "第75号修正案删除第82条，取消原拟修改第3条及第4H条身份证件清单的权力。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "烟草、雾化或尼古丁产品（各条完整范围未附）",
+      "family": "验龄授权",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "下议院修正案",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-012",
+      "source_id": "HAN2",
+      "locator": "L2161",
+      "pinpoint": "Clause 82 / Amendment 75, p.43 l.24",
+      "quote": "This leaves out the power to amend lists of identity documents in Articles 3 and 4H since the lists are being removed (and replaced with enabling powers to accommodate digital methods of verification as well as methods involving paper documents).",
+      "statement": "第75号修正案说明称，证件清单将由兼容数字及纸质核验方式的授权条款取代。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "烟草、雾化或尼古丁产品（各条完整范围未附）",
+      "family": "验龄授权",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "据本次下议院 Hansard 所载说明或发言；仅记录其表述。"
+    },
+    {
+      "fact_id": "HAN2-17-013",
+      "source_id": "HAN2",
+      "locator": "L2167-L2173",
+      "pinpoint": "Clause 83 / Amendment 76, p.44 l.26 / Interpretation of 1978 order",
+      "quote": "Amendments made: 76, page 44, line 26, at end insert—\n\n“‘tobacco related device’ means—\n\n(a) a device, other than a vape, which enables a tobacco product to be consumed (for example, a heated tobacco device or pipe), or\n\n(b) an item which is intended to form part of such a device;”.",
+      "statement": "适用于1978年命令的拟议定义包括两类：非雾化器（other than a vape）且可供消费烟草产品的装置（例如加热烟草装置或烟斗），或预定构成该类装置一部分的物件。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "烟草相关装置及其部件",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "features"
+      ],
+      "kind": "definition",
+      "date": "2025-03-26",
+      "term": "tobacco related device"
+    },
+    {
+      "fact_id": "HAN2-17-014",
+      "source_id": "HAN2",
+      "locator": "L2175",
+      "pinpoint": "Clause 83 / Amendment 76, p.44 l.26 / Interpretation of 1978 order",
+      "quote": "This is consequential to Amendment 74.",
+      "statement": "第76号定义修正被列为第74号展示授权修正的配套修改。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "烟草相关装置及其部件",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "features"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "据本次下议院 Hansard 所载说明或发言；仅记录其表述。"
+    },
+    {
+      "fact_id": "HAN2-17-015",
+      "source_id": "HAN2",
+      "locator": "L2177-L2179",
+      "pinpoint": "Clause 83 / Amendment 77, p.44 ll.29–33",
+      "quote": "Amendment 77, page 44, line 29, leave out from beginning to end of line 33.—(Ashley Dalton.)\n\nThis is consequential to Amendments 65 and 69.",
+      "statement": "第77号修正案删除第44页第29至33行，以配合第65号和第69号修正案。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "具体删除对象未见于本段",
+      "family": "产品分类",
+      "topics": [
+        "classification",
+        "age"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "features"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "下议院修正案",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-016",
+      "source_id": "HAN2",
+      "locator": "L2181-L2187",
+      "pinpoint": "Clause 86 / Amendment 78, p.48 ll.19–23",
+      "quote": "Clause 86\n\nPower to extend legislation to other products\n\nAmendment made: 78, page 48, line 19, leave out from “to” to end of line 23 and insert “a tobacco related device”.—(Ashley Dalton.)\n\nThis amendment changes the wording to reflect the new definition inserted by Amendment 76, but does not change the effect of clause 86.",
+      "statement": "第78号修正案在将立法扩展至其他产品的授权条款中改用“a tobacco related device”；说明称措辞衔接第76号定义，不改变第86条效力。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "烟草相关装置",
+      "family": "产品分类",
+      "topics": [
+        "classification",
+        "age"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "features"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "下议院修正案",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-017",
+      "source_id": "HAN2",
+      "locator": "L2189-L2195",
+      "pinpoint": "Clause 88 / Amendment 79, p.49 l.19",
+      "quote": "Clause 88\n\nTransitional provision\n\nAmendment made: 79, page 49, line 19, leave out subsection (2). —(Ashley Dalton.)\n\nThis is consequential to Amendment 75.",
+      "statement": "第79号修正案配合第75号修正案，删除第88条过渡规定的第(2)款，而非删除整条。",
+      "jurisdiction": "英国（北爱尔兰条款）",
+      "product": "第75号修正案相关产品（本款未列）",
+      "family": "过渡条款",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "features"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "下议院修正案",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-018",
+      "source_id": "HAN2",
+      "locator": "L2197-L2205",
+      "pinpoint": "Clause 112 / Amendment 80, p.62 l.12",
+      "quote": "Clause 112\n\nInterpretation of part 5\n\nAmendment made: 80, page 62, line 12, after “consumed” insert—\n\n“(for example, a heated tobacco device or pipe)”.—(Ashley Dalton.)\n\nThis amendment brings the wording of the definition of “tobacco related device” in clause 112 into line with that inserted by Amendments 62 and 76 but does not change the legal effect.",
+      "statement": "第80号修正案在第五部分的烟草相关装置定义中增列加热烟草装置或烟斗作为例子；说明称与第62、76号修正案统一措辞，不改变法律效果。",
+      "jurisdiction": "英国（下议院）",
+      "product": "烟草相关装置",
+      "family": "产品分类",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "features"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "下议院修正案",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-019",
+      "source_id": "HAN2",
+      "locator": "L2211-L2219",
+      "pinpoint": "Clause 136 / Amendment 85, p.77 ll.8–15",
+      "quote": "Amendment proposed: 85, page 77, line 8, leave out from “smoke-free” to end of line 15 and insert\n\n“a place in England that is—\n\n(a) an NHS property or hospital building,\n\n(b) a children’s playground, or\n\n(c) a nursery, school, college or higher education premises.” —(Dr Caroline Johnson.)",
+      "statement": "Dr Caroline Johnson 提议把英格兰场所限定为NHS物业或医院建筑、儿童游乐场，或托儿所、学校、学院或高等教育场所。",
+      "jurisdiction": "英国（英格兰）",
+      "product": "吸烟（非雾化使用条款）",
+      "family": "无烟场所",
+      "topics": [
+        "smoke-free"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "structure"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "修正案提出",
+      "legal_status": "已提出，后被否决"
+    },
+    {
+      "fact_id": "HAN2-17-020",
+      "source_id": "HAN2",
+      "locator": "L2221",
+      "pinpoint": "Clause 136 / Amendment 85, p.77 ll.8–15",
+      "quote": "This amendment restricts the Secretary of State to only being able to designate open or unenclosed spaces outside a hospital, children’s playground, nursery, school, college or higher education premises as smoke-free areas.",
+      "statement": "第85号修正案的说明将其效果描述为：国务大臣只能把医院、儿童游乐场或所列教育及托育场所外的开放或非围闭空间指定为无烟区。",
+      "jurisdiction": "英国（英格兰）",
+      "product": "吸烟（非雾化使用条款）",
+      "family": "无烟场所",
+      "topics": [
+        "smoke-free"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "据本次下议院 Hansard 所载说明或发言；仅记录其表述。"
+    },
+    {
+      "fact_id": "HAN2-17-021",
+      "source_id": "HAN2",
+      "locator": "L2223-L2230",
+      "pinpoint": "Clause 136 / Amendment 85 / Division 154",
+      "quote": "Question put, That the amendment be made.\n\nDivision 154\n26/03/2025 18:38:00\nThe House divided:\nAyes: 92\nNoes: 303\nQuestion accordingly negatived.",
+      "statement": "下议院于18:38就第85号修正案分组表决，修正案被否决，未据此限制指定权。",
+      "jurisdiction": "英国（英格兰）",
+      "product": "吸烟（非雾化使用条款）",
+      "family": "无烟场所",
+      "topics": [
+        "smoke-free"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "structure"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "修正案表决",
+      "legal_status": "否决"
+    },
+    {
+      "fact_id": "HAN2-17-022",
+      "source_id": "HAN2",
+      "locator": "L2225-L2229",
+      "pinpoint": "Clause 136 / Amendment 85 / Division 154",
+      "quote": "Division 154\n26/03/2025 18:38:00\nThe House divided:\nAyes: 92\nNoes: 303",
+      "statement": "下议院第154次分组表决（第85号修正案）的赞成票为92票。",
+      "jurisdiction": "英国（英格兰）",
+      "product": "吸烟（非雾化使用条款）",
+      "family": "无烟场所",
+      "topics": [
+        "smoke-free"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "structure"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "period": "2025-03-26",
+      "population": "下议院第154次分组表决（第85号修正案）",
+      "denominator": "不适用：分列票数，非比例。",
+      "value": 92,
+      "unit": "票",
+      "method": "Hansard 分组表决记录，Ayes 与 Noes 分列；不推算弃权或缺席。"
+    },
+    {
+      "fact_id": "HAN2-17-023",
+      "source_id": "HAN2",
+      "locator": "L2225-L2229",
+      "pinpoint": "Clause 136 / Amendment 85 / Division 154",
+      "quote": "Division 154\n26/03/2025 18:38:00\nThe House divided:\nAyes: 92\nNoes: 303",
+      "statement": "下议院第154次分组表决（第85号修正案）的反对票为303票。",
+      "jurisdiction": "英国（英格兰）",
+      "product": "吸烟（非雾化使用条款）",
+      "family": "无烟场所",
+      "topics": [
+        "smoke-free"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "structure"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "period": "2025-03-26",
+      "population": "下议院第154次分组表决（第85号修正案）",
+      "denominator": "不适用：分列票数，非比例。",
+      "value": 303,
+      "unit": "票",
+      "method": "Hansard 分组表决记录，Ayes 与 Noes 分列；不推算弃权或缺席。"
+    },
+    {
+      "fact_id": "HAN2-17-024",
+      "source_id": "HAN2",
+      "locator": "L2236-L2244",
+      "pinpoint": "Clause 168(7)(a) / Amendment 81, p.121 l.10 / NC11",
+      "quote": "Amendment made: 81, page 121, line 10, leave out subsection (7) and insert—\n\n“(7) The following provisions come into force (so far as not in force by virtue of subsection (2)) on such day as the Scottish Ministers may by regulations appoint—\n\n(a) section (Age verification in relation to tobacco and vaping products etc) (age verification in relation to tobacco and vaping products etc);\n\n(b) section 65 and Schedule 9 (extension of retailer register etc in Scotland).”—(Ashley Dalton.)\n\nThis amendment produces the effect that NC11 will come into force on such day as the Scottish Ministers may by regulations appoint.",
+      "statement": "第81号修正案规定，验龄条款（NC11）尚未依据第(2)款生效的部分，在苏格兰部长以规章指定之日生效。",
+      "jurisdiction": "英国（苏格兰）",
+      "product": "烟草、雾化产品等",
+      "family": "分项生效授权",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": "2025-03-26",
+      "actor": "苏格兰部长（Scottish Ministers）",
+      "action": "可用规章指定验龄条款生效日",
+      "conditions": "限未依第(2)款生效的部分；未载指定日。",
+      "exceptions": "已依第(2)款生效的部分不适用。",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-025",
+      "source_id": "HAN2",
+      "locator": "L2236-L2242",
+      "pinpoint": "Clause 168(7)(b) / Amendment 81 / section 65 and Schedule 9",
+      "quote": "Amendment made: 81, page 121, line 10, leave out subsection (7) and insert—\n\n“(7) The following provisions come into force (so far as not in force by virtue of subsection (2)) on such day as the Scottish Ministers may by regulations appoint—\n\n(a) section (Age verification in relation to tobacco and vaping products etc) (age verification in relation to tobacco and vaping products etc);\n\n(b) section 65 and Schedule 9 (extension of retailer register etc in Scotland).”—(Ashley Dalton.)",
+      "statement": "第81号修正案将第65条及附表9（扩展苏格兰零售商登记等）尚未依第(2)款生效的部分，交由苏格兰部长以规章指定生效日。",
+      "jurisdiction": "英国（苏格兰）",
+      "product": "苏格兰零售商登记所涉产品（完整范围未附）",
+      "family": "分项生效授权",
+      "topics": [
+        "access",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "timeline",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": "2025-03-26",
+      "actor": "苏格兰部长（Scottish Ministers）",
+      "action": "可用规章指定登记相关条款生效日",
+      "conditions": "限第65条及附表9；未载指定日。",
+      "exceptions": "已依第(2)款生效的部分不适用。",
+      "legal_status": "2025-03-26下议院法案审议阶段；非现行法规的证明"
+    },
+    {
+      "fact_id": "HAN2-17-026",
+      "source_id": "HAN2",
+      "locator": "L2246-L2251",
+      "pinpoint": "Third Reading / Ashley Dalton / 18:51",
+      "quote": "Third Reading\n\n18:51:00\n\nAshley Dalton\nI beg to move, That the Bill be now read the Third time.",
+      "statement": "Ashley Dalton 于18:51动议将《Tobacco and Vapes Bill》付诸三读。",
+      "jurisdiction": "英国（下议院）",
+      "product": "烟草与雾化产品",
+      "family": "法案审议",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "summary",
+        "outlook"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "三读动议",
+      "legal_status": "已提出"
+    },
+    {
+      "fact_id": "HAN2-17-027",
+      "source_id": "HAN2",
+      "locator": "L2259",
+      "pinpoint": "Third Reading / Ashley Dalton / 18:51",
+      "quote": "When this Government took office, we promised to create a smokefree generation. Today we are delivering on that promise. By creating a smokefree UK, we are investing in a healthier society for all. The Bill will tackle the concerning rise in youth vaping and reduce the immense burden that tobacco-related illnesses place on our society and our NHS. I consider it a great privilege to have overseen these last parts of scrutiny of the Bill, and I urge all right hon. and hon. Members to support it to proceed to the other place.",
+      "statement": "Ashley Dalton 在三读发言中将遏制青少年雾化使用增加列为法案目标；这是对法案作用的预期，并非成效测量。",
+      "jurisdiction": "英国（下议院）",
+      "product": "烟草与雾化产品",
+      "family": "法案审议",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "summary",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "据本次下议院 Hansard 所载说明或发言；仅记录其表述。"
+    },
+    {
+      "fact_id": "HAN2-17-028",
+      "source_id": "HAN2",
+      "locator": "L2268-L2277",
+      "pinpoint": "Third Reading / Division 155",
+      "quote": "Question put, That the Bill be now read the Third time.\n\nDivision 155\n26/03/2025 18:54:00\nThe House divided:\nAyes: 366\nNoes: 41\nQuestion accordingly agreed to.\n\nBill read the Third time and passed.",
+      "statement": "下议院在18:54的第155次分组表决中同意三读动议，法案经下议院三读通过；该记录不是御准或生效记录。",
+      "jurisdiction": "英国（下议院）",
+      "product": "烟草与雾化产品",
+      "family": "法案审议",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "summary",
+        "outlook"
+      ],
+      "kind": "event",
+      "date": "2025-03-26",
+      "event_type": "下议院三读通过",
+      "legal_status": "已通过下议院三读"
+    },
+    {
+      "fact_id": "HAN2-17-029",
+      "source_id": "HAN2",
+      "locator": "L2270-L2274",
+      "pinpoint": "Third Reading / Division 155",
+      "quote": "Division 155\n26/03/2025 18:54:00\nThe House divided:\nAyes: 366\nNoes: 41",
+      "statement": "下议院第155次分组表决（三读动议）的赞成票为366票。",
+      "jurisdiction": "英国（下议院）",
+      "product": "烟草与雾化产品",
+      "family": "法案审议",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "summary",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "period": "2025-03-26",
+      "population": "下议院第155次分组表决（三读动议）",
+      "denominator": "不适用：分列票数，非比例。",
+      "value": 366,
+      "unit": "票",
+      "method": "Hansard 分组表决记录，Ayes 与 Noes 分列；不推算弃权或缺席。"
+    },
+    {
+      "fact_id": "HAN2-17-030",
+      "source_id": "HAN2",
+      "locator": "L2270-L2274",
+      "pinpoint": "Third Reading / Division 155",
+      "quote": "Division 155\n26/03/2025 18:54:00\nThe House divided:\nAyes: 366\nNoes: 41",
+      "statement": "下议院第155次分组表决（三读动议）的反对票为41票。",
+      "jurisdiction": "英国（下议院）",
+      "product": "烟草与雾化产品",
+      "family": "法案审议",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "summary",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "period": "2025-03-26",
+      "population": "下议院第155次分组表决（三读动议）",
+      "denominator": "不适用：分列票数，非比例。",
+      "value": 41,
+      "unit": "票",
+      "method": "Hansard 分组表决记录，Ayes 与 Noes 分列；不推算弃权或缺席。"
+    }
+  ],
+  "origin_id": "UK-House-of-Commons-Hansard-2025-03-26-TobaccoAndVapesBill-AB0F9438-782E-4884-AFFC-0E30C18D1E36",
+  "version_status": "uncertain",
+  "version_basis": "来源标识 HAN2 对应英国下议院 Hansard 2025-03-26 Tobacco and Vapes Bill 辩论；Division 154、155 的原文表决日期与来源日期一致。本段仅能核实当日下议院审议文本及表决结果，不能确定截至2026-12-22的最终法条和实施情况。",
+  "dataset_id": null,
+  "gap": "已读 L2083–L2277。起点在第66号修正案，未附前置条款或第65号正文；第50、62号说明、1978年命令全文、修正前被删文字、第168条第(2)款、附表9及后续启动规章均未核。定义和授权只按当日法案表述；下议院三读不证明最终成法。未把致谢、政治评价、疾病负担及青少年使用趋势的无数据陈述抽作实证，也未把烟草无烟场所提案套用于雾化产品。"
+}

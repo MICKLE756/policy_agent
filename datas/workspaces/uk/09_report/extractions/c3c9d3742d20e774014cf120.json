@@ -1,0 +1,1999 @@
+{
+  "Facts": [
+    {
+      "fact_id": "TRPR26-L1410-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1410-L1412",
+      "pinpoint": "第1段(2)(a)–(b)，回指(1)",
+      "quote": "(2) For the purposes of sub-paragraph (1), the provision of access to a communication network and the transmission of information in a communication network include the automatic, intermediate and transient storage of the information transmitted if—&#xD;\n(a) the storage is solely for the purpose of carrying out the transmission in the network; and &#xD;\n(b) the information is not stored for longer than is reasonably necessary for the transmission. &#xD;",
+      "statement": "就第1段(1)而言，提供网络接入及在网络中传输信息包括自动、中间且短暂的存储，但仅限于为完成传输而存储，且时间不超过传输所合理必需的期限。",
+      "kind": "definition",
+      "family": "网络中介责任",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟广告",
+      "topics": [
+        "online",
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "term": "provision of access to a communication network and the transmission of information in a communication network"
+    },
+    {
+      "fact_id": "TRPR26-L1414-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1414-L1424",
+      "pinpoint": "Caching，第2段(1)–(4)",
+      "quote": "2. —(1) A service provider does not contravene regulation 43 only by storing information provided by a recipient of the service for transmission in a communication network if the first and second conditions are met.&#xD;\n(2) The first condition is that the storage of the information—&#xD;\n(a) is automatic, intermediate and temporary; and &#xD;\n(b) is solely for the purpose of making more efficient the onward transmission of the information to other recipients of the service at their request. &#xD;\n(3) The second condition is that the service provider—&#xD;\n(a) does not modify the information; &#xD;\n(b) complies with any conditions attached to having access to the information; and &#xD;\n(c) in a case to which sub-paragraph (4) applies, promptly removes the information or disables access to it. &#xD;\n(4) This sub-paragraph applies if the service provider obtains actual knowledge that—&#xD;\n(a) the information at the initial source of the transmission has been removed from the network or access to it has been disabled; or &#xD;\n(b) a court or administrative authority has required the removal from the network of, or the disablement of access to, the information. &#xD;",
+      "statement": "满足第2段两组累积条件时，服务提供者不因缓存服务接受者提供的信息这一行为本身而违反第43条。",
+      "kind": "rule",
+      "family": "网络中介责任",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟广告",
+      "topics": [
+        "online",
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "features"
+      ],
+      "actor": "服务提供者（service provider）",
+      "action": "有条件地不因缓存本身违反第43条",
+      "conditions": "信息由服务接受者提供，用于在通信网络传输；自动、中间、临时存储，仅为提高按其他接受者请求向其继续传输的效率；提供者不修改信息，遵守接入条件。若实际知悉源端信息已删除或已禁止访问，或法院或行政机关已要求删除或禁止访问，则须及时删除或禁止访问。",
+      "exceptions": "仅涉及存储行为本身，不是对服务提供者的一般豁免。",
+      "legal_status": "给定版本所载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L1426-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1426-L1429",
+      "pinpoint": "Hosting，第3段(1)–(2)",
+      "quote": "3. —(1) A service provider does not contravene regulation 43 only by storing information provided by a recipient of the service, if—&#xD;\n(a) when the information was provided, the service provider had no actual knowledge that it was, or contained, an electronic cigarette advertisement; and &#xD;\n(b) where the service provider subsequently obtained such actual knowledge, the service provider promptly removed the information or disabled access to it. &#xD;\n(2) Sub-paragraph (1) does not apply if the recipient of the service is acting under the authority or control of the service provider.&#xD;",
+      "statement": "符合第3段知情及处置条件时，服务提供者不因托管信息本身违反第43条；接受者在其授权或控制下行事的除外。",
+      "kind": "rule",
+      "family": "网络中介责任",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟广告",
+      "topics": [
+        "online",
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "features"
+      ],
+      "actor": "服务提供者（service provider）",
+      "action": "有条件地不因托管本身违反第43条",
+      "conditions": "存储服务接受者提供的信息；提供时并不实际知悉该信息是或含电子烟广告；如随后实际知悉，须及时删除信息或禁止访问。",
+      "exceptions": "服务接受者在服务提供者授权或控制下行事时不适用。",
+      "legal_status": "给定版本所载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L1431-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1431-L1432",
+      "pinpoint": "Regulation 20A / Schedule 2 标题",
+      "quote": "Regulation 20A\n[ F93 SCHEDULE 2 U.K. Priority list of additives used in cigarettes and hand rolling tobacco subject to enhanced reporting obligations",
+      "statement": "附表2列出卷烟和手卷烟草中须加强报告的优先添加剂；标题并非电子烟添加剂禁用清单。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "核对附表标题及其回指条款。"
+    },
+    {
+      "fact_id": "TRPR26-L1434-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1434",
+      "pinpoint": "Schedule 2，Textual Amendments F93",
+      "quote": "F93 Sch. 2 inserted (1.1.2017) by The Tobacco and Related Products (Amendment) Regulations 2016 (S.I. 2016/1127) , regs. 2(2) , 3(3)",
+      "statement": "修订注F93记载，S.I. 2016/1127 第2(2)、3(3)条于2017年1月1日插入附表2。",
+      "kind": "event",
+      "family": "修订",
+      "date": "2017-01-01",
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "event_type": "插入附表",
+      "legal_status": "修订注载明已插入；截点状态待核"
+    },
+    {
+      "fact_id": "TRPR26-L1436-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1436",
+      "pinpoint": "Schedule 2，表头",
+      "quote": "Additive | Chemical formula (if applicable) | CAS Registry number(s) applicable to the substance (not exhaustive) |",
+      "statement": "附表2按添加剂、化学式（如适用）及CAS登记号列示；登记号不是穷尽清单。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "直接读取表头及括注。"
+    },
+    {
+      "fact_id": "TRPR26-L1437-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1437",
+      "pinpoint": "Schedule 2，Carob bean 行；表头 L1436",
+      "quote": "Carob bean | | 9000-40-2, 84961-45-5 |",
+      "statement": "附表2将角豆（Carob bean）列为卷烟及手卷烟草的加强报告添加剂；所列CAS号为 9000-40-2, 84961-45-5（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1438-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1438",
+      "pinpoint": "Schedule 2，Cocoa 行；表头 L1436",
+      "quote": "Cocoa | | 84649-99-0, 84649-99-3, 95009-22-6, 8002-31-1 |",
+      "statement": "附表2将可可（Cocoa）列为卷烟及手卷烟草的加强报告添加剂；所列CAS号为 84649-99-0, 84649-99-3, 95009-22-6, 8002-31-1（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1439-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1439",
+      "pinpoint": "Schedule 2，Diacetyl 行；表头 L1436",
+      "quote": "Diacetyl | C 4 H 6 O 2 | 431-03-8 |",
+      "statement": "附表2将双乙酰（Diacetyl）列为卷烟及手卷烟草的加强报告添加剂；化学式 C 4 H 6 O 2；所列CAS号为 431-03-8（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1440-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1440",
+      "pinpoint": "Schedule 2，Fenugreek 行；表头 L1436",
+      "quote": "Fenugreek | | 68990-15-8, 977018-53-3, 84625-40-1 |",
+      "statement": "附表2将葫芦巴（Fenugreek）列为卷烟及手卷烟草的加强报告添加剂；所列CAS号为 68990-15-8, 977018-53-3, 84625-40-1（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1441-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1441",
+      "pinpoint": "Schedule 2，Fig 行；表头 L1436",
+      "quote": "Fig | | 90028-74-3 |",
+      "statement": "附表2将无花果（Fig）列为卷烟及手卷烟草的加强报告添加剂；所列CAS号为 90028-74-3（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1442-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1442",
+      "pinpoint": "Schedule 2，Geraniol 行；表头 L1436",
+      "quote": "Geraniol | C 10 H 18 O | 106-24-1, 8000-46-2 |",
+      "statement": "附表2将香叶醇（Geraniol）列为卷烟及手卷烟草的加强报告添加剂；化学式 C 10 H 18 O；所列CAS号为 106-24-1, 8000-46-2（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1443-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1443",
+      "pinpoint": "Schedule 2，Glycerol 行；表头 L1436",
+      "quote": "Glycerol | C 3 H 8 O 3 | 56-81-5 |",
+      "statement": "附表2将甘油（Glycerol）列为卷烟及手卷烟草的加强报告添加剂；化学式 C 3 H 8 O 3；所列CAS号为 56-81-5（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1444-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1444",
+      "pinpoint": "Schedule 2，Guaiacol 行；表头 L1436",
+      "quote": "Guaiacol | C 6 H 4 (OH)(OCH 3 ) | 90-05-1 |",
+      "statement": "附表2将愈创木酚（Guaiacol）列为卷烟及手卷烟草的加强报告添加剂；化学式 C 6 H 4 (OH)(OCH 3 )；所列CAS号为 90-05-1（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1445-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1445",
+      "pinpoint": "Schedule 2，Guar gum 行；表头 L1436",
+      "quote": "Guar gum | | 9000-30-0 |",
+      "statement": "附表2将瓜尔胶（Guar gum）列为卷烟及手卷烟草的加强报告添加剂；所列CAS号为 9000-30-0（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1446-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1446",
+      "pinpoint": "Schedule 2，Liquorice 行；表头 L1436",
+      "quote": "Liquorice | | 68916-91-6 |",
+      "statement": "附表2将甘草（Liquorice）列为卷烟及手卷烟草的加强报告添加剂；所列CAS号为 68916-91-6（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1447-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1447",
+      "pinpoint": "Schedule 2，Maltol 行；表头 L1436",
+      "quote": "Maltol | C 6 H 6 O 3 | 118-71-8 |",
+      "statement": "附表2将麦芽酚（Maltol）列为卷烟及手卷烟草的加强报告添加剂；化学式 C 6 H 6 O 3；所列CAS号为 118-71-8（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1448-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1448",
+      "pinpoint": "Schedule 2，Menthol 行；表头 L1436",
+      "quote": "Menthol | C 10 H 20 O | 2216-51-5, 15356-60-2, 89-78-1, 1490-04-6, 8006-90-4, 68606-97-3, 84696-51-5, 8008-79-5 |",
+      "statement": "附表2将薄荷醇（Menthol）列为卷烟及手卷烟草的加强报告添加剂；化学式 C 10 H 20 O；所列CAS号为 2216-51-5, 15356-60-2, 89-78-1, 1490-04-6, 8006-90-4, 68606-97-3, 84696-51-5, 8008-79-5（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1449-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1449",
+      "pinpoint": "Schedule 2，Propylene glycol 行；表头 L1436",
+      "quote": "Propylene glycol | C 3 H 8 O 2 | 57-55-6 |",
+      "statement": "附表2将丙二醇（Propylene glycol）列为卷烟及手卷烟草的加强报告添加剂；化学式 C 3 H 8 O 2；所列CAS号为 57-55-6（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1450-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1450",
+      "pinpoint": "Schedule 2，Sorbitol 行；表头 L1436",
+      "quote": "Sorbitol | C 6 H 14 O 6 | 50-70-4 |",
+      "statement": "附表2将山梨醇（Sorbitol）列为卷烟及手卷烟草的加强报告添加剂；化学式 C 6 H 14 O 6；所列CAS号为 50-70-4（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1451-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1451",
+      "pinpoint": "Schedule 2，Titanium dioxide 行；表头 L1436",
+      "quote": "Titanium dioxide | TiO 2 | 13463-67-7, 1317-70-0 ] |",
+      "statement": "附表2将二氧化钛（Titanium dioxide）列为卷烟及手卷烟草的加强报告添加剂；化学式 TiO 2；所列CAS号为 13463-67-7, 1317-70-0（非穷尽）。",
+      "kind": "observation",
+      "family": "成分报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "按附表标题和表头逐行读取，未将报告要求解释为禁止使用。"
+    },
+    {
+      "fact_id": "TRPR26-L1454-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1454",
+      "pinpoint": "Explanatory Note，地位",
+      "quote": "(This note is not part of the Regulations)",
+      "statement": "说明注称，该说明本身不是条例的一部分。",
+      "kind": "observation",
+      "family": "法规结构",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1455-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1455",
+      "pinpoint": "Explanatory Note，转化范围",
+      "quote": "These Regulations implement Directive 2014/40/EU of the European Parliament and the Council on the approximation of the laws, regulations and administrative provisions of the Member States concerning the manufacture, presentation and sale of tobacco and related products (“ the Tobacco Products Directive ”), other than articles 6, 13 to 16, one element of article 9.3, and certain aspects of article 20.5. Articles 13, 14 and the element of article 9.3 are implemented by S.I 2015/829; certain aspects of article 20.5 are implemented by statutory code.",
+      "statement": "说明注称，条例实施 Directive 2014/40/EU，但不包括第6、13至16条、第9.3条的一个要素及第20.5条的部分内容。",
+      "kind": "observation",
+      "family": "法规结构",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1455-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1455",
+      "pinpoint": "Explanatory Note，其他转化文书",
+      "quote": "These Regulations implement Directive 2014/40/EU of the European Parliament and the Council on the approximation of the laws, regulations and administrative provisions of the Member States concerning the manufacture, presentation and sale of tobacco and related products (“ the Tobacco Products Directive ”), other than articles 6, 13 to 16, one element of article 9.3, and certain aspects of article 20.5. Articles 13, 14 and the element of article 9.3 are implemented by S.I 2015/829; certain aspects of article 20.5 are implemented by statutory code.",
+      "statement": "说明注称，第13、14条及上述第9.3条要素由 S.I 2015/829 实施。",
+      "kind": "observation",
+      "family": "法规结构",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1455-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1455",
+      "pinpoint": "Explanatory Note，其他转化途径",
+      "quote": "These Regulations implement Directive 2014/40/EU of the European Parliament and the Council on the approximation of the laws, regulations and administrative provisions of the Member States concerning the manufacture, presentation and sale of tobacco and related products (“ the Tobacco Products Directive ”), other than articles 6, 13 to 16, one element of article 9.3, and certain aspects of article 20.5. Articles 13, 14 and the element of article 9.3 are implemented by S.I 2015/829; certain aspects of article 20.5 are implemented by statutory code.",
+      "statement": "说明注称，第20.5条的部分内容通过 statutory code 实施。",
+      "kind": "observation",
+      "family": "法规结构",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1457-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1457",
+      "pinpoint": "Explanatory Note，“These Regulations also implement”清单，2014/109/EU",
+      "quote": "Commission Delegated Directive 2014/109/EU of 10 October 2014 amending Annex II to Directive 2014/40/EU of the European Parliament and of the Council by establishing the library of picture warnings to be used on tobacco products;",
+      "statement": "说明注称，条例实施的欧盟文书包括 2014/109/EU，该文书建立烟草制品图示警示图库。",
+      "kind": "observation",
+      "family": "法规转化",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1459-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1459",
+      "pinpoint": "Explanatory Note，“These Regulations also implement”清单，(EU) 2015/1735",
+      "quote": "Commission Implementing Decision (EU) 2015/1735 of 24 September 2015 on the precise position of the general warning and the information message on roll-your-own tobacco marketed in pouches;",
+      "statement": "说明注称，条例实施的欧盟文书包括 (EU) 2015/1735，该文书规定袋装手卷烟草一般警示及信息提示的位置。",
+      "kind": "observation",
+      "family": "法规转化",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "袋装手卷烟草",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1461-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1461",
+      "pinpoint": "Explanatory Note，“These Regulations also implement”清单，(EU) 2015/1842",
+      "quote": "Commission Implementing Decision (EU) 2015/1842 of 9 October 2015 on the technical specifications for the layout, design and shape of the combined health warnings for tobacco products for smoking;",
+      "statement": "说明注称，条例实施的欧盟文书包括 (EU) 2015/1842，该文书规定吸用烟草制品组合健康警示的版式、设计及形状。",
+      "kind": "observation",
+      "family": "法规转化",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "吸用烟草制品",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1463-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1463",
+      "pinpoint": "Explanatory Note，“These Regulations also implement”清单，(EU) 2015/2183",
+      "quote": "Commission Implementing Decision (EU) 2015/2183 of 24 November 2015 establishing a common format for the notification of electronic cigarettes and refill containers;",
+      "statement": "说明注称，条例实施的欧盟文书包括 (EU) 2015/2183，该文书确立电子烟及补充容器的统一通报格式。",
+      "kind": "observation",
+      "family": "法规转化",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器（electronic cigarettes and refill containers）",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1465-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1465",
+      "pinpoint": "Explanatory Note，“These Regulations also implement”清单，(EU) 2015/2186",
+      "quote": "Commission Implementing Decision (EU) 2015/2186 of 25 November 2015 establishing a format for the submission and making available of information on tobacco products;",
+      "statement": "说明注称，条例实施的欧盟文书包括 (EU) 2015/2186，该文书确立烟草制品信息提交及提供格式。",
+      "kind": "observation",
+      "family": "法规转化",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1467-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1467",
+      "pinpoint": "Explanatory Note，“These Regulations also implement”清单，(EU) 2016/586",
+      "quote": "Commission Implementing Decision (EU) 2016/586 of 14 April 2016 on technical standards for the refill mechanism of electronic cigarettes; and",
+      "statement": "说明注称，条例实施的欧盟文书包括 (EU) 2016/586，该文书规定电子烟补充机制的技术标准。",
+      "kind": "observation",
+      "family": "法规转化",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1469-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1469",
+      "pinpoint": "Explanatory Note，“These Regulations also implement”清单，2001/31/EC",
+      "quote": "Directive 2001/31/EC of the European Parliament and Council of 8 June 2000 on certain legal aspects of information society service, in particular electronic commerce, in the Internal Market (“the e-commerce directive”) in relation to electronic cigarette advertising.",
+      "statement": "说明注称，条例实施的欧盟文书包括 2001/31/EC，该文书涉及信息社会服务尤其是电子商务；条例就电子烟广告实施该指令（编号照录）。",
+      "kind": "observation",
+      "family": "法规转化",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟广告",
+      "topics": [
+        "online",
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1471-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1471",
+      "pinpoint": "Explanatory Note，替代文书",
+      "quote": "These regulations revoke and replace the Tobacco for Oral Use (Safety) Regulations 1992 (SI 1992/3134) and the Tobacco Products (Manufacture, Presentation and Sale) (Safety) Regulations 2002 (SI 2002/3041) as amended by SI 2007/2473, which implemented Directive 2001/37/EC of the European Parliament and of the Council of 5 June 2001 on the approximation of the laws, regulations and administrative provisions of the Member States concerning the manufacture, presentation and sale of tobacco products, the precursor to the Tobacco Products Directive.",
+      "statement": "说明注称，条例废止并取代 SI 1992/3134。",
+      "kind": "observation",
+      "family": "法规结构",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "口用烟草",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "structure"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1471-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1471",
+      "pinpoint": "Explanatory Note，替代文书",
+      "quote": "These regulations revoke and replace the Tobacco for Oral Use (Safety) Regulations 1992 (SI 1992/3134) and the Tobacco Products (Manufacture, Presentation and Sale) (Safety) Regulations 2002 (SI 2002/3041) as amended by SI 2007/2473, which implemented Directive 2001/37/EC of the European Parliament and of the Council of 5 June 2001 on the approximation of the laws, regulations and administrative provisions of the Member States concerning the manufacture, presentation and sale of tobacco products, the precursor to the Tobacco Products Directive.",
+      "statement": "说明注称，条例废止并取代 SI 2002/3041（经 SI 2007/2473 修改）。",
+      "kind": "observation",
+      "family": "法规结构",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "structure"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1472-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1472",
+      "pinpoint": "Explanatory Note，regulation 5",
+      "quote": "Regulation 5 requires tobacco products for smoking to carry a health warning label including a colour photograph on the front and back surfaces and regulations 7 and 8 require a general warning and information message on other surfaces.",
+      "statement": "说明注称，吸用烟草制品的正、背面须有含彩色照片的健康警示标签。",
+      "kind": "observation",
+      "family": "包装标识",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "吸用烟草制品",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1472-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1472",
+      "pinpoint": "Explanatory Note，regulations 7 and 8",
+      "quote": "Regulation 5 requires tobacco products for smoking to carry a health warning label including a colour photograph on the front and back surfaces and regulations 7 and 8 require a general warning and information message on other surfaces.",
+      "statement": "说明注称，吸用烟草制品其他表面须标示一般警示和信息提示。",
+      "kind": "observation",
+      "family": "包装标识",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "吸用烟草制品",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1472-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1472",
+      "pinpoint": "Explanatory Note，regulation 9",
+      "quote": "Regulation 9 makes special provision for the labelling of large cigars and individually wrapped cigars and regulation 10 for the labelling of smokeless tobacco products.",
+      "statement": "说明注称，大雪茄及独立包装雪茄适用专门标签规定。",
+      "kind": "observation",
+      "family": "包装标识",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雪茄",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1472-4",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1472",
+      "pinpoint": "Explanatory Note，regulation 10",
+      "quote": "Regulation 9 makes special provision for the labelling of large cigars and individually wrapped cigars and regulation 10 for the labelling of smokeless tobacco products.",
+      "statement": "说明注称，无烟烟草制品适用专门标签规定。",
+      "kind": "observation",
+      "family": "包装标识",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "无烟烟草制品",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1472-5",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1472",
+      "pinpoint": "Explanatory Note，regulation 12",
+      "quote": "Images of tobacco products targeted at consumers must comply with regulation 12.",
+      "statement": "说明注称，面向消费者的烟草制品图像须符合第12条。",
+      "kind": "observation",
+      "family": "包装标识",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1473-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1473",
+      "pinpoint": "Explanatory Note，regulation 13",
+      "quote": "Regulation 13 sets maximum tar, nicotine and carbon dioxide levels for cigarettes.",
+      "statement": "说明注称，第13条对卷烟的焦油、尼古丁和二氧化碳（carbon dioxide，按说明原词）设最高水平。",
+      "kind": "observation",
+      "family": "产品限制",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1473-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1473",
+      "pinpoint": "Explanatory Note，regulation 15 / 56(3)",
+      "quote": "Regulation 15 prohibits cigarettes and hand rolling tobacco with a characterising flavour, although it does not apply to menthol cigarettes until 20th May 2020 (see regulation 56(3)).",
+      "statement": "说明注称，第15条禁止具有特征风味的卷烟和手卷烟草，但在2020年5月20日前不适用于薄荷醇卷烟。",
+      "kind": "observation",
+      "family": "产品限制",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "卷烟及手卷烟草（cigarettes and hand rolling tobacco）",
+      "topics": [
+        "flavour"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features",
+        "timeline"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1473-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1473",
+      "pinpoint": "Explanatory Note，regulation 16",
+      "quote": "Regulation 16 prohibits the use of certain additives and regulation 17 prohibits tobacco for oral use.",
+      "statement": "说明注称，第16条禁止使用某些添加剂；说明未逐一列名。",
+      "kind": "observation",
+      "family": "产品限制",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1473-4",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1473",
+      "pinpoint": "Explanatory Note，regulation 17",
+      "quote": "Regulation 16 prohibits the use of certain additives and regulation 17 prohibits tobacco for oral use.",
+      "statement": "说明注称，第17条禁止口用烟草；说明未细列受禁行为。",
+      "kind": "observation",
+      "family": "产品限制",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "口用烟草",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1474-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1474",
+      "pinpoint": "Explanatory Note，regulation 19",
+      "quote": "Producers of tobacco products are required to submit ingredients information (regulation 19), emissions information (regulation 20), sales data and market research information (regulation 21) to the Secretary of State.",
+      "statement": "说明注称，烟草制品生产者须向国务大臣（Secretary of State）提交成分信息。",
+      "kind": "observation",
+      "family": "报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1474-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1474",
+      "pinpoint": "Explanatory Note，regulation 20",
+      "quote": "Producers of tobacco products are required to submit ingredients information (regulation 19), emissions information (regulation 20), sales data and market research information (regulation 21) to the Secretary of State.",
+      "statement": "说明注称，烟草制品生产者须向国务大臣（Secretary of State）提交排放信息。",
+      "kind": "observation",
+      "family": "报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1474-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1474",
+      "pinpoint": "Explanatory Note，regulation 21",
+      "quote": "Producers of tobacco products are required to submit ingredients information (regulation 19), emissions information (regulation 20), sales data and market research information (regulation 21) to the Secretary of State.",
+      "statement": "说明注称，烟草制品生产者须向国务大臣（Secretary of State）提交销售数据。",
+      "kind": "observation",
+      "family": "报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1474-4",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1474",
+      "pinpoint": "Explanatory Note，regulation 21",
+      "quote": "Producers of tobacco products are required to submit ingredients information (regulation 19), emissions information (regulation 20), sales data and market research information (regulation 21) to the Secretary of State.",
+      "statement": "说明注称，烟草制品生产者须向国务大臣（Secretary of State）提交市场研究信息。",
+      "kind": "observation",
+      "family": "报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1474-5",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1474",
+      "pinpoint": "Explanatory Note，regulations 22 to 24",
+      "quote": "Novel tobacco products are to be notified to the Secretary of State in accordance with regulation 22 to 24.",
+      "statement": "说明注称，新型烟草制品须依第22至24条向国务大臣通报。",
+      "kind": "observation",
+      "family": "通报",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "新型烟草制品（novel tobacco products）",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1474-6",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1474",
+      "pinpoint": "Explanatory Note，regulation 27",
+      "quote": "Regulation 27 prohibits a producer who has failed to comply with reporting obligations from supplying the product concerned.",
+      "statement": "说明注称，未履行报告义务的生产者不得供应所涉烟草制品。",
+      "kind": "observation",
+      "family": "供应限制",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1475-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1475",
+      "pinpoint": "Explanatory Note，regulation 28",
+      "quote": "Regulation 28 requires herbal products for smoking to carry a health warning label and regulation 29 requires producers to report ingredients information.",
+      "statement": "说明注称，吸用草本制品须附健康警示标签。",
+      "kind": "observation",
+      "family": "标签与报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "吸用草本制品（herbal products for smoking）",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1475-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1475",
+      "pinpoint": "Explanatory Note，regulation 29",
+      "quote": "Regulation 28 requires herbal products for smoking to carry a health warning label and regulation 29 requires producers to report ingredients information.",
+      "statement": "说明注称，吸用草本制品生产者须报告成分信息。",
+      "kind": "observation",
+      "family": "标签与报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "吸用草本制品（herbal products for smoking）",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1476-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1476",
+      "pinpoint": "Explanatory Note，Part 6，regulations 31 and 32",
+      "quote": "Producers of electronic cigarettes and refill containers are required by regulations 31 and 32 to submit product information, sales and other data to the Secretary of State.",
+      "statement": "说明注称，电子烟及补充容器生产者须向国务大臣提交产品信息。",
+      "kind": "observation",
+      "family": "产品报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器（electronic cigarettes and refill containers）",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1476-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1476",
+      "pinpoint": "Explanatory Note，Part 6，regulations 31 and 32",
+      "quote": "Producers of electronic cigarettes and refill containers are required by regulations 31 and 32 to submit product information, sales and other data to the Secretary of State.",
+      "statement": "说明注称，电子烟及补充容器生产者须向国务大臣提交销售数据。",
+      "kind": "observation",
+      "family": "产品报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器（electronic cigarettes and refill containers）",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1476-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1476",
+      "pinpoint": "Explanatory Note，Part 6，regulations 31 and 32",
+      "quote": "Producers of electronic cigarettes and refill containers are required by regulations 31 and 32 to submit product information, sales and other data to the Secretary of State.",
+      "statement": "说明注称，电子烟及补充容器生产者须向国务大臣提交其他数据（说明未细列）。",
+      "kind": "observation",
+      "family": "产品报告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器（electronic cigarettes and refill containers）",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1476-4",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1476",
+      "pinpoint": "Explanatory Note，regulation 36",
+      "quote": "Regulation 36 sets out product requirements for electronic cigarettes and refill containers including maximum nicotine concentration.",
+      "statement": "说明注称，第36条的电子烟及补充容器产品要求包括尼古丁浓度上限；说明未给数值。",
+      "kind": "observation",
+      "family": "产品标准",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器（electronic cigarettes and refill containers）",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1476-5",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1476",
+      "pinpoint": "Explanatory Note，regulations 37 and 38",
+      "quote": "Electronic cigarettes are required to be labelled and presented in accordance with regulations 37 and 38.",
+      "statement": "说明注称，电子烟须按第37和38条标识及呈现。",
+      "kind": "observation",
+      "family": "包装标识",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1476-6",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1476",
+      "pinpoint": "Explanatory Note，regulation 39",
+      "quote": "Regulation 39 sets out vigilance requirements including actions to be taken where an electronic cigarette or refill container is believed to be unsafe and the Secretary of State may take appropriate provisional measures under regulation 40 to address serious risks to human health.",
+      "statement": "说明注称，如认为电子烟或补充容器不安全，第39条的安全监测要求包括须采取的行动；说明未列具体措施。",
+      "kind": "observation",
+      "family": "安全监测",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器（electronic cigarettes and refill containers）",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1476-7",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1476",
+      "pinpoint": "Explanatory Note，regulation 40",
+      "quote": "Regulation 39 sets out vigilance requirements including actions to be taken where an electronic cigarette or refill container is believed to be unsafe and the Secretary of State may take appropriate provisional measures under regulation 40 to address serious risks to human health.",
+      "statement": "说明注称，为应对人类健康严重风险，国务大臣可采取适当的临时措施；此处仅说明权限。",
+      "kind": "observation",
+      "family": "临时措施",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟及补充容器（electronic cigarettes and refill containers）",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1477-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1477",
+      "pinpoint": "Explanatory Note，regulations 42 and 43",
+      "quote": "Regulations 42 and 43 prohibit electronic cigarette advertising in the press and information society services (“ISS”) subject to limited exceptions.",
+      "statement": "说明注称，第42、43条禁止在报刊刊载电子烟广告，但有有限例外。",
+      "kind": "observation",
+      "family": "广告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟广告",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1477-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1477",
+      "pinpoint": "Explanatory Note，regulations 42 and 43",
+      "quote": "Regulations 42 and 43 prohibit electronic cigarette advertising in the press and information society services (“ISS”) subject to limited exceptions.",
+      "statement": "说明注称，第42、43条禁止在信息社会服务（information society services，ISS）刊载电子烟广告，但有有限例外。",
+      "kind": "observation",
+      "family": "广告",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟广告",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1477-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1477",
+      "pinpoint": "Explanatory Note，ISS 管辖",
+      "quote": "ISS are regulated on a “country of origin” basis in accordance with the e-commerce directive.",
+      "statement": "说明注称，ISS 按电子商务指令的原属国（country of origin）原则监管。",
+      "kind": "observation",
+      "family": "管辖",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟广告",
+      "topics": [
+        "online",
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1477-4",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1477",
+      "pinpoint": "Explanatory Note，regulation 44",
+      "quote": "Regulation 44 prohibits electronic cigarette sponsorship of cross-border events.",
+      "statement": "说明注称，禁止对跨境活动进行电子烟赞助。",
+      "kind": "observation",
+      "family": "赞助",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1477-5",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1477",
+      "pinpoint": "Explanatory Note，regulations 45 and 46",
+      "quote": "Regulations 45 and 46 amend the Communications Act 2003 to prohibit electronic cigarette advertising, sponsorship and product placement on-demand television and electronic cigarette product placement on broadcast television.",
+      "statement": "说明注称，第45、46条通过修改 Communications Act 2003 禁止在点播电视上进行电子烟广告。",
+      "kind": "observation",
+      "family": "视听传播",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1477-6",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1477",
+      "pinpoint": "Explanatory Note，regulations 45 and 46",
+      "quote": "Regulations 45 and 46 amend the Communications Act 2003 to prohibit electronic cigarette advertising, sponsorship and product placement on-demand television and electronic cigarette product placement on broadcast television.",
+      "statement": "说明注称，第45、46条通过修改 Communications Act 2003 禁止在点播电视上进行电子烟赞助。",
+      "kind": "observation",
+      "family": "视听传播",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1477-7",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1477",
+      "pinpoint": "Explanatory Note，regulations 45 and 46",
+      "quote": "Regulations 45 and 46 amend the Communications Act 2003 to prohibit electronic cigarette advertising, sponsorship and product placement on-demand television and electronic cigarette product placement on broadcast television.",
+      "statement": "说明注称，第45、46条通过修改 Communications Act 2003 禁止在点播电视上进行电子烟产品植入。",
+      "kind": "observation",
+      "family": "视听传播",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1477-8",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1477",
+      "pinpoint": "Explanatory Note，regulations 45 and 46",
+      "quote": "Regulations 45 and 46 amend the Communications Act 2003 to prohibit electronic cigarette advertising, sponsorship and product placement on-demand television and electronic cigarette product placement on broadcast television.",
+      "statement": "说明注称，第45、46条通过修改 Communications Act 2003 禁止在广播电视上进行电子烟产品植入。",
+      "kind": "observation",
+      "family": "视听传播",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1477-9",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1477",
+      "pinpoint": "Explanatory Note，广播规范",
+      "quote": "(Electronic cigarette advertising and sponsorship on broadcast television and radio is prohibited by means of amendments to the OFCOM Broadcasting Code and the UK Code of Broadcast Advertising.)",
+      "statement": "说明注称，广播电视和电台的电子烟广告禁令通过修改 OFCOM Broadcasting Code 及 UK Code of Broadcast Advertising 实施。",
+      "kind": "observation",
+      "family": "广播规范",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1477-10",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1477",
+      "pinpoint": "Explanatory Note，广播规范",
+      "quote": "(Electronic cigarette advertising and sponsorship on broadcast television and radio is prohibited by means of amendments to the OFCOM Broadcasting Code and the UK Code of Broadcast Advertising.)",
+      "statement": "说明注称，广播电视和电台的电子烟赞助禁令通过修改 OFCOM Broadcasting Code 及 UK Code of Broadcast Advertising 实施。",
+      "kind": "observation",
+      "family": "广播规范",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电子烟（electronic cigarettes）",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1478-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1478",
+      "pinpoint": "Explanatory Note，Part 8，regulation 47",
+      "quote": "Part 8 (regulation 47) places requirements on retailers engaging in cross-border distance sales to consumers.",
+      "statement": "说明注称，向消费者开展跨境远程销售的零售商受第47条约束；此处未列要求内容或逐项产品范围。",
+      "kind": "observation",
+      "family": "跨境销售",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "retail",
+        "online",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1479-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1479",
+      "pinpoint": "Explanatory Note，Part 9",
+      "quote": "Part 9 deals with penalties, enforcement and defences.",
+      "statement": "说明注称，处罚、执行和抗辩规定载于第9部分。",
+      "kind": "observation",
+      "family": "执法",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1479-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1479",
+      "pinpoint": "Explanatory Note，Part 10",
+      "quote": "Part 10 contains transitional provisions, savings provisions and revocations.",
+      "statement": "说明注称，过渡、保留及废止规定载于第10部分。",
+      "kind": "observation",
+      "family": "法规结构",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1480-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1480",
+      "pinpoint": "Explanatory Note，regulation 58",
+      "quote": "Regulation 58 requires the Secretary of State to review the operation and effect of these Regulations and publish a report within five years after they come into force and within every five years after that.",
+      "statement": "说明注称，国务大臣须审查条例的运作及效果，并在条例生效后五年内公布报告。",
+      "kind": "observation",
+      "family": "定期审查",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "outlook"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1480-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1480",
+      "pinpoint": "Explanatory Note，regulation 58",
+      "quote": "Regulation 58 requires the Secretary of State to review the operation and effect of these Regulations and publish a report within five years after they come into force and within every five years after that.",
+      "statement": "说明注称，首次期限后，国务大臣须在此后每个五年期内公布审查报告。",
+      "kind": "observation",
+      "family": "定期审查",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "outlook"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1480-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1480",
+      "pinpoint": "Explanatory Note，regulation 58",
+      "quote": "Following a review it will fall to the Secretary of State to consider whether the Regulations should remain as they are, or be revoked or be amended.",
+      "statement": "说明注称，审查后，国务大臣须考虑维持、废止或修改条例。",
+      "kind": "observation",
+      "family": "定期审查",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "outlook"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1480-4",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1480",
+      "pinpoint": "Explanatory Note，regulation 58",
+      "quote": "A further instrument would be needed to revoke the Regulations or to amend them.",
+      "statement": "说明注称，废止或修改条例须另有文书；审查本身不产生该效果。",
+      "kind": "observation",
+      "family": "定期审查",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "outlook"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1481-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1481",
+      "pinpoint": "Explanatory Note，配套材料",
+      "quote": "An impact assessment of the effect that these Regulations will have on the costs of business and the voluntary sector has been prepared.",
+      "statement": "说明注称，已编制评估条例对企业及志愿部门成本影响的影响评估。",
+      "kind": "observation",
+      "family": "来源线索",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1482-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1482",
+      "pinpoint": "Explanatory Note，文件取得",
+      "quote": "Copies of the impact assessment and the transposition note have been placed in the libraries of both Houses of Parliament and are also annexed to the Explanatory Memorandum which is available alongside the instrument on the www.legislation.gov.uk website.",
+      "statement": "说明注称，影响评估及转化说明已存放于议会两院图书馆，并附于与条例一同提供的 Explanatory Memorandum。",
+      "kind": "observation",
+      "family": "来源线索",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1482-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1482",
+      "pinpoint": "Explanatory Note，标准文本",
+      "quote": "Copies of the International Standards referred to in this instrument are available for purchase on line from bsigroup.com or by post from BSI Customer Services, 389 Chiswick High Road, London W4 4AL.",
+      "statement": "说明注称，条例所引国际标准可通过 BSI 在线或邮购取得。",
+      "kind": "observation",
+      "family": "来源线索",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1481-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1481",
+      "pinpoint": "Explanatory Note，配套材料",
+      "quote": "As these Regulations transpose a Directive, a transposition note setting out how the Government has transposed the Directive into UK law has been prepared.",
+      "statement": "说明注称，已编制说明如何将指令转化为英国法律的转化说明。",
+      "kind": "observation",
+      "family": "来源线索",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1482-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1482",
+      "pinpoint": "Explanatory Note，文件取得",
+      "quote": "Copies of the impact assessment and the transposition note have been placed in the libraries of both Houses of Parliament and are also annexed to the Explanatory Memorandum which is available alongside the instrument on the www.legislation.gov.uk website.",
+      "statement": "说明注称，影响评估及转化说明已存放于议会两院图书馆，并附于与条例一同提供的 Explanatory Memorandum。",
+      "kind": "observation",
+      "family": "来源线索",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    },
+    {
+      "fact_id": "TRPR26-L1482-4",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L1482",
+      "pinpoint": "Explanatory Note，标准文本",
+      "quote": "Copies of the International Standards referred to in this instrument are available for purchase on line from bsigroup.com or by post from BSI Customer Services, 389 Chiswick High Road, London W4 4AL.",
+      "statement": "说明注称，条例所引国际标准可通过 BSI 在线或邮购取得。",
+      "kind": "observation",
+      "family": "来源线索",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "烟草及相关产品",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "method": "据非规范性 Explanatory Note（L1454）抽取其对文书的说明，未以说明代替截点有效条文。"
+    }
+  ],
+  "origin_id": "UK-legislation.gov.uk-uksi-2016-507",
+  "version_status": "uncertain",
+  "version_basis": "来源标为 S69 / TRPR26；legislation.gov.uk 路径 uksi/2016/507/2026-10-29 标识2026-10-29版本，L1434 的F93注可定位附表2的插入事件。给定片段没有截至2026-12-22的更新状态或完整修订、生效记录；说明注不是整合后的规范正文。",
+  "dataset_id": null,
+  "gap": "已读 L1409–L1482。L1409 仅为第1段前款(c)项末句，缺主句及其他条件，未据此认定单纯传输豁免的完整要件。已提取缓存、托管、附表2与说明注；附表2只涉及卷烟和手卷烟草，不能外推至烟液。说明注对第36条等的概述不能证明数值上限、具体制裁、实际采取临时措施或已完成审查。待核第1段前文、第20A、31–47、56、58条等规范正文、修订及过渡条款、所引指令和广播规范、影响评估及标准原件。L1469 的指令编号及L1473的排放物名称照录，不据此校正或确认外部文书。未读取其他材料。"
+}

@@ -1,0 +1,1407 @@
+{
+  "Facts": [
+    {
+      "fact_id": "CONSD13-F001",
+      "source_id": "CONSD",
+      "locator": "L3097",
+      "pinpoint": "价格展示提问（小节标题未收录）｜Do you agree or disagree with our proposal to restrict the display o",
+      "quote": "Do you agree or disagree with our proposal to restrict the display of prices of heated tobacco devices?",
+      "statement": "咨询方拟限制加热烟草设备（heated tobacco devices）的价格展示。",
+      "jurisdiction": "英国；本题所在小节的具体地域未收录",
+      "product": "加热烟草设备（heated tobacco devices）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "限制价格展示",
+      "conditions": "零售陈列",
+      "exceptions": "本题未列豁免",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F002",
+      "source_id": "CONSD",
+      "locator": "L3107",
+      "pinpoint": "价格展示提问（小节标题未收录）｜Do you agree or disagree with our proposal to restrict the display o",
+      "quote": "Do you agree or disagree with our proposal to restrict the display of prices for herbal smoking products?",
+      "statement": "咨询方拟限制草本吸烟制品（herbal smoking products）的价格展示。",
+      "jurisdiction": "英国；本题所在小节的具体地域未收录",
+      "product": "草本吸烟制品（herbal smoking products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "限制价格展示",
+      "conditions": "零售陈列",
+      "exceptions": "本题未列豁免",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F003",
+      "source_id": "CONSD",
+      "locator": "L3121-L3127",
+      "pinpoint": "Exemptions to display regulations in Scotland｜In Scotland, there are exemptions that allow tobacco products, smoki",
+      "quote": "In Scotland, there are exemptions that allow tobacco products, smoking-related products and their respective prices to be on display inside certain premises. These premises include:\n\ntrade tobacconists\n\nspecialist tobacconists\n\nbulk tobacconists and duty-free tobacco areas",
+      "statement": "据咨询文件，行业烟草商（trade tobacconists）可在相应场所内陈列烟草制品、吸烟相关产品及其价格。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草制品（tobacco products）及吸烟相关产品（smoking-related products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "行业烟草商（trade tobacconists）",
+      "action": "可在场所内陈列产品及其价格",
+      "conditions": "属所列场所；其他资格条件未在此列全",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询文件所述既有豁免；截点效力未独立核实"
+    },
+    {
+      "fact_id": "CONSD13-F004",
+      "source_id": "CONSD",
+      "locator": "L3121-L3127",
+      "pinpoint": "Exemptions to display regulations in Scotland｜In Scotland, there are exemptions that allow tobacco products, smoki",
+      "quote": "In Scotland, there are exemptions that allow tobacco products, smoking-related products and their respective prices to be on display inside certain premises. These premises include:\n\ntrade tobacconists\n\nspecialist tobacconists\n\nbulk tobacconists and duty-free tobacco areas",
+      "statement": "据咨询文件，烟草专卖商（specialist tobacconists）可在相应场所内陈列烟草制品、吸烟相关产品及其价格。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草制品（tobacco products）及吸烟相关产品（smoking-related products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "烟草专卖商（specialist tobacconists）",
+      "action": "可在场所内陈列产品及其价格",
+      "conditions": "属所列场所；其他资格条件未在此列全",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询文件所述既有豁免；截点效力未独立核实"
+    },
+    {
+      "fact_id": "CONSD13-F005",
+      "source_id": "CONSD",
+      "locator": "L3121-L3127",
+      "pinpoint": "Exemptions to display regulations in Scotland｜In Scotland, there are exemptions that allow tobacco products, smoki",
+      "quote": "In Scotland, there are exemptions that allow tobacco products, smoking-related products and their respective prices to be on display inside certain premises. These premises include:\n\ntrade tobacconists\n\nspecialist tobacconists\n\nbulk tobacconists and duty-free tobacco areas",
+      "statement": "据咨询文件，大宗烟草商（bulk tobacconists）可在相应场所内陈列烟草制品、吸烟相关产品及其价格。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草制品（tobacco products）及吸烟相关产品（smoking-related products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "大宗烟草商（bulk tobacconists）",
+      "action": "可在场所内陈列产品及其价格",
+      "conditions": "属所列场所；其他资格条件未在此列全",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询文件所述既有豁免；截点效力未独立核实"
+    },
+    {
+      "fact_id": "CONSD13-F006",
+      "source_id": "CONSD",
+      "locator": "L3121-L3127",
+      "pinpoint": "Exemptions to display regulations in Scotland｜In Scotland, there are exemptions that allow tobacco products, smoki",
+      "quote": "In Scotland, there are exemptions that allow tobacco products, smoking-related products and their respective prices to be on display inside certain premises. These premises include:\n\ntrade tobacconists\n\nspecialist tobacconists\n\nbulk tobacconists and duty-free tobacco areas",
+      "statement": "据咨询文件，免税烟草区（duty-free tobacco areas）经营者可在相应场所内陈列烟草制品、吸烟相关产品及其价格。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草制品（tobacco products）及吸烟相关产品（smoking-related products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "免税烟草区（duty-free tobacco areas）经营者",
+      "action": "可在场所内陈列产品及其价格",
+      "conditions": "属所列场所；其他资格条件未在此列全",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询文件所述既有豁免；截点效力未独立核实"
+    },
+    {
+      "fact_id": "CONSD13-F007",
+      "source_id": "CONSD",
+      "locator": "L3129",
+      "pinpoint": "Exemptions to display regulations in Scotland｜We propose to maintain current exemptions for tobacco products and s",
+      "quote": "We propose to maintain current exemptions for tobacco products and smoking-related products for relevant trade premises and specialist tobacconists. If and when additional retail display restrictions are brought in, we also propose that relevant trade premises and specialist tobacconists will continue to be allowed to display the following products, and their prices:",
+      "statement": "咨询方拟保留相关行业场所（relevant trade premises）经营者对烟草制品和吸烟相关产品的陈列豁免。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草制品（tobacco products）及吸烟相关产品（smoking-related products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关行业场所（relevant trade premises）经营者",
+      "action": "保留既有陈列豁免",
+      "conditions": "属既有豁免所涉场所",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F008",
+      "source_id": "CONSD",
+      "locator": "L3129",
+      "pinpoint": "Exemptions to display regulations in Scotland｜We propose to maintain current exemptions for tobacco products and s",
+      "quote": "We propose to maintain current exemptions for tobacco products and smoking-related products for relevant trade premises and specialist tobacconists. If and when additional retail display restrictions are brought in, we also propose that relevant trade premises and specialist tobacconists will continue to be allowed to display the following products, and their prices:",
+      "statement": "咨询方拟保留烟草专卖商（specialist tobacconists）对烟草制品和吸烟相关产品的陈列豁免。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草制品（tobacco products）及吸烟相关产品（smoking-related products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "烟草专卖商（specialist tobacconists）",
+      "action": "保留既有陈列豁免",
+      "conditions": "属既有豁免所涉场所",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F009",
+      "source_id": "CONSD",
+      "locator": "L3139",
+      "pinpoint": "Display exemptions for trade premises｜Do you agree or disagree with our proposal to allow for the display ",
+      "quote": "Do you agree or disagree with our proposal to allow for the display of heated tobacco devices and prices in relevant trade premises in Scotland?",
+      "statement": "若引入额外零售陈列限制，咨询方拟仍允许相关行业场所（relevant trade premises）经营者在场所内陈列加热烟草设备（heated tobacco devices）及其价格。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "加热烟草设备（heated tobacco devices）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关行业场所（relevant trade premises）经营者",
+      "action": "允许陈列产品及价格",
+      "conditions": "若引入额外零售陈列限制（L3129-L3133）；限相应场所内",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F010",
+      "source_id": "CONSD",
+      "locator": "L3149",
+      "pinpoint": "Display exemptions for trade premises｜Do you agree or disagree with our proposal to allow for the display ",
+      "quote": "Do you agree or disagree with our proposal to allow for the display of herbal smoking products and prices in relevant trade premises in Scotland?",
+      "statement": "若引入额外零售陈列限制，咨询方拟仍允许相关行业场所（relevant trade premises）经营者在场所内陈列草本吸烟制品（herbal smoking products）及其价格。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "草本吸烟制品（herbal smoking products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关行业场所（relevant trade premises）经营者",
+      "action": "允许陈列产品及价格",
+      "conditions": "若引入额外零售陈列限制（L3129-L3133）；限相应场所内",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F011",
+      "source_id": "CONSD",
+      "locator": "L3163",
+      "pinpoint": "Display exemptions for specialist tobacconists｜Do you agree or disagree with our proposal to allow for the display ",
+      "quote": "Do you agree or disagree with our proposal to allow for the display of heated tobacco devices and prices in specialist tobacconists in Scotland?",
+      "statement": "若引入额外零售陈列限制，咨询方拟仍允许烟草专卖商（specialist tobacconists）在场所内陈列加热烟草设备（heated tobacco devices）及其价格。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "加热烟草设备（heated tobacco devices）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "烟草专卖商（specialist tobacconists）",
+      "action": "允许陈列产品及价格",
+      "conditions": "若引入额外零售陈列限制（L3129-L3133）；限相应场所内",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F012",
+      "source_id": "CONSD",
+      "locator": "L3173",
+      "pinpoint": "Display exemptions for specialist tobacconists｜Do you agree or disagree with our proposal to allow for the display ",
+      "quote": "Do you agree or disagree with our proposal to allow for the display of herbal smoking products and prices inside specialist tobacconists in Scotland?",
+      "statement": "若引入额外零售陈列限制，咨询方拟仍允许烟草专卖商（specialist tobacconists）在场所内陈列草本吸烟制品（herbal smoking products）及其价格。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "草本吸烟制品（herbal smoking products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "烟草专卖商（specialist tobacconists）",
+      "action": "允许陈列产品及价格",
+      "conditions": "若引入额外零售陈列限制（L3129-L3133）；限相应场所内",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F013",
+      "source_id": "CONSD",
+      "locator": "L3135",
+      "pinpoint": "Exemptions to display regulations in Scotland｜We propose to remove the bulk tobacconist exemption for tobacco prod",
+      "quote": "We propose to remove the bulk tobacconist exemption for tobacco products and smoking-related products and to not replicate it for any other products in scope of this consultation, because these products may be visibly accessible to the public, including children and young people.",
+      "statement": "苏格兰拟对烟草制品（tobacco products）及吸烟相关产品（smoking-related products）取消既有大宗烟草商陈列豁免。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草制品（tobacco products）及吸烟相关产品（smoking-related products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "大宗烟草商（bulk tobacconists）",
+      "action": "取消既有大宗烟草商陈列豁免",
+      "conditions": "仅涉及大宗烟草商这一豁免类别",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F014",
+      "source_id": "CONSD",
+      "locator": "L3135",
+      "pinpoint": "Exemptions to display regulations in Scotland｜We propose to remove the bulk tobacconist exemption for tobacco prod",
+      "quote": "We propose to remove the bulk tobacconist exemption for tobacco products and smoking-related products and to not replicate it for any other products in scope of this consultation, because these products may be visibly accessible to the public, including children and young people.",
+      "statement": "苏格兰拟对本次咨询范围内其他产品不复制大宗烟草商陈列豁免。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "本次咨询范围内其他产品",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "大宗烟草商（bulk tobacconists）",
+      "action": "不复制大宗烟草商陈列豁免",
+      "conditions": "仅涉及大宗烟草商这一豁免类别",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F015",
+      "source_id": "CONSD",
+      "locator": "L3201",
+      "pinpoint": "Definition of vaping products｜Throughout this section, we refer to ‘vaping products’. This include",
+      "quote": "Throughout this section, we refer to ‘vaping products’. This includes vapes, as well as other vape components and refill containers sold separately from the device.",
+      "statement": "本节所称 vaping products 包括电子烟，也包括与设备分开销售的其他电子烟组件和补充容器。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）",
+      "family": "presentation",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "vaping products"
+    },
+    {
+      "fact_id": "CONSD13-F016",
+      "source_id": "CONSD",
+      "locator": "L3223",
+      "pinpoint": "Restricting the display of vaping and nicotine products across the UK｜Do you agree or disagree with our proposal to restrict the display o",
+      "quote": "Do you agree or disagree with our proposal to restrict the display of vaping products? This would include the requirement that their requested temporary display must take place from behind a sales counter.",
+      "statement": "英国拟限制雾化产品（vaping products）的零售陈列。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "限制陈列",
+      "conditions": "零售陈列",
+      "exceptions": "拟保留按请求临时陈列和附带陈列，并讨论特定场所豁免",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F017",
+      "source_id": "CONSD",
+      "locator": "L3223",
+      "pinpoint": "Restricting the display of vaping and nicotine products across the UK｜Do you agree or disagree with our proposal to restrict the display o",
+      "quote": "Do you agree or disagree with our proposal to restrict the display of vaping products? This would include the requirement that their requested temporary display must take place from behind a sales counter.",
+      "statement": "英国拟要求零售商从销售柜台后方按请求临时展示雾化产品（vaping products）。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "从销售柜台后方展示",
+      "conditions": "按请求临时展示；不据此将柜台条件扩展至所有附带陈列",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F018",
+      "source_id": "CONSD",
+      "locator": "L3233",
+      "pinpoint": "Restricting the display of vaping and nicotine products across the UK｜Do you agree or disagree with our proposal to restrict the display o",
+      "quote": "Do you agree or disagree with our proposal to restrict the display of nicotine products? This would include the requirement that their requested temporary display must take place from behind a sales counter.",
+      "statement": "英国拟限制尼古丁产品（nicotine products）的零售陈列。",
+      "jurisdiction": "英国（UK）",
+      "product": "尼古丁产品（nicotine products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "限制陈列",
+      "conditions": "零售陈列",
+      "exceptions": "拟保留按请求临时陈列和附带陈列，并讨论特定场所豁免",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F019",
+      "source_id": "CONSD",
+      "locator": "L3233",
+      "pinpoint": "Restricting the display of vaping and nicotine products across the UK｜Do you agree or disagree with our proposal to restrict the display o",
+      "quote": "Do you agree or disagree with our proposal to restrict the display of nicotine products? This would include the requirement that their requested temporary display must take place from behind a sales counter.",
+      "statement": "英国拟要求零售商从销售柜台后方按请求临时展示尼古丁产品（nicotine products）。",
+      "jurisdiction": "英国（UK）",
+      "product": "尼古丁产品（nicotine products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "从销售柜台后方展示",
+      "conditions": "按请求临时展示；不据此将柜台条件扩展至所有附带陈列",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F020",
+      "source_id": "CONSD",
+      "locator": "L3207-L3209",
+      "pinpoint": "Restricting the display of vaping and nicotine products across the UK｜We propose that the same allowances for temporary and incidental dis",
+      "quote": "We propose that the same allowances for temporary and incidental displays as we have proposed for most other products within scope of this consultation are applied across the UK. This includes a temporary requested display taking place behind a sales counter. This would make the maximum visible area permitted for a requested temporary display or incidental display:\n\n1.5 square metres in England, Wales and Northern Ireland",
+      "statement": "英格兰、威尔士和北爱尔兰拟将雾化或尼古丁产品按请求临时陈列或附带陈列的最大可见面积设为1.5平方米。",
+      "jurisdiction": "英格兰、威尔士和北爱尔兰",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "value": 1.5,
+      "unit": "square metres",
+      "actor": "零售商",
+      "action": "限制最大可见面积",
+      "conditions": "按请求临时陈列或附带陈列；按请求临时陈列须从销售柜台后方进行",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F021",
+      "source_id": "CONSD",
+      "locator": "L3207-L3211",
+      "pinpoint": "Restricting the display of vaping and nicotine products across the UK｜We propose that the same allowances for temporary and incidental dis",
+      "quote": "We propose that the same allowances for temporary and incidental displays as we have proposed for most other products within scope of this consultation are applied across the UK. This includes a temporary requested display taking place behind a sales counter. This would make the maximum visible area permitted for a requested temporary display or incidental display:\n\n1.5 square metres in England, Wales and Northern Ireland\n\n0.1 square metres in Scotland",
+      "statement": "苏格兰（Scotland）拟将雾化或尼古丁产品按请求临时陈列或附带陈列的最大可见面积设为0.1平方米。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "value": 0.1,
+      "unit": "square metres",
+      "actor": "零售商",
+      "action": "限制最大可见面积",
+      "conditions": "按请求临时陈列或附带陈列；按请求临时陈列须从销售柜台后方进行",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F022",
+      "source_id": "CONSD",
+      "locator": "L3213-L3221",
+      "pinpoint": "Restricting the display of vaping and nicotine products across the UK｜We also propose that a requested temporary or incidental display of ",
+      "quote": "We also propose that a requested temporary or incidental display of vaping or nicotine products must not result in the display of:\n\ntobacco products (and smoking-related products in Scotland)\n\ncigarette papers\n\nheated and other tobacco-related devices\n\nherbal smoking products",
+      "statement": "英国（UK）拟禁止因按请求临时陈列或附带陈列雾化或尼古丁产品而同时展出烟草制品（tobacco products）。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）；烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "不得连带展出烟草制品（tobacco products）",
+      "conditions": "因按请求临时陈列或附带陈列雾化或尼古丁产品而发生",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F023",
+      "source_id": "CONSD",
+      "locator": "L3213-L3221",
+      "pinpoint": "Restricting the display of vaping and nicotine products across the UK｜We also propose that a requested temporary or incidental display of ",
+      "quote": "We also propose that a requested temporary or incidental display of vaping or nicotine products must not result in the display of:\n\ntobacco products (and smoking-related products in Scotland)\n\ncigarette papers\n\nheated and other tobacco-related devices\n\nherbal smoking products",
+      "statement": "苏格兰（Scotland）拟禁止因按请求临时陈列或附带陈列雾化或尼古丁产品而同时展出吸烟相关产品（smoking-related products）。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）；吸烟相关产品（smoking-related products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "不得连带展出吸烟相关产品（smoking-related products）",
+      "conditions": "因按请求临时陈列或附带陈列雾化或尼古丁产品而发生",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F024",
+      "source_id": "CONSD",
+      "locator": "L3213-L3221",
+      "pinpoint": "Restricting the display of vaping and nicotine products across the UK｜We also propose that a requested temporary or incidental display of ",
+      "quote": "We also propose that a requested temporary or incidental display of vaping or nicotine products must not result in the display of:\n\ntobacco products (and smoking-related products in Scotland)\n\ncigarette papers\n\nheated and other tobacco-related devices\n\nherbal smoking products",
+      "statement": "英国（UK）拟禁止因按请求临时陈列或附带陈列雾化或尼古丁产品而同时展出卷烟纸（cigarette papers）。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）；卷烟纸（cigarette papers）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "不得连带展出卷烟纸（cigarette papers）",
+      "conditions": "因按请求临时陈列或附带陈列雾化或尼古丁产品而发生",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F025",
+      "source_id": "CONSD",
+      "locator": "L3213-L3221",
+      "pinpoint": "Restricting the display of vaping and nicotine products across the UK｜We also propose that a requested temporary or incidental display of ",
+      "quote": "We also propose that a requested temporary or incidental display of vaping or nicotine products must not result in the display of:\n\ntobacco products (and smoking-related products in Scotland)\n\ncigarette papers\n\nheated and other tobacco-related devices\n\nherbal smoking products",
+      "statement": "英国（UK）拟禁止因按请求临时陈列或附带陈列雾化或尼古丁产品而同时展出加热及其他烟草相关设备（heated and other tobacco-related devices）。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）；加热及其他烟草相关设备（heated and other tobacco-related devices）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "不得连带展出加热及其他烟草相关设备（heated and other tobacco-related devices）",
+      "conditions": "因按请求临时陈列或附带陈列雾化或尼古丁产品而发生",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F026",
+      "source_id": "CONSD",
+      "locator": "L3213-L3221",
+      "pinpoint": "Restricting the display of vaping and nicotine products across the UK｜We also propose that a requested temporary or incidental display of ",
+      "quote": "We also propose that a requested temporary or incidental display of vaping or nicotine products must not result in the display of:\n\ntobacco products (and smoking-related products in Scotland)\n\ncigarette papers\n\nheated and other tobacco-related devices\n\nherbal smoking products",
+      "statement": "英国（UK）拟禁止因按请求临时陈列或附带陈列雾化或尼古丁产品而同时展出草本吸烟制品（herbal smoking products）。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）；草本吸烟制品（herbal smoking products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "不得连带展出草本吸烟制品（herbal smoking products）",
+      "conditions": "因按请求临时陈列或附带陈列雾化或尼古丁产品而发生",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F027",
+      "source_id": "CONSD",
+      "locator": "L3257-L3261",
+      "pinpoint": "Display of prices of vaping and nicotine products across the UK｜Across the UK, we propose to apply the same principles for the displ",
+      "quote": "Across the UK, we propose to apply the same principles for the display of prices of tobacco products to:\n\nvaping products\n\nnicotine products",
+      "statement": "英国拟对雾化产品（vaping products）的价格展示适用与烟草制品相同的原则。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "按烟草制品价格展示原则展示价格",
+      "conditions": "价格展示",
+      "exceptions": "拟允许另列尼古丁强度和成分",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F028",
+      "source_id": "CONSD",
+      "locator": "L3257-L3261",
+      "pinpoint": "Display of prices of vaping and nicotine products across the UK｜Across the UK, we propose to apply the same principles for the displ",
+      "quote": "Across the UK, we propose to apply the same principles for the display of prices of tobacco products to:\n\nvaping products\n\nnicotine products",
+      "statement": "英国拟对尼古丁产品（nicotine products）的价格展示适用与烟草制品相同的原则。",
+      "jurisdiction": "英国（UK）",
+      "product": "尼古丁产品（nicotine products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "按烟草制品价格展示原则展示价格",
+      "conditions": "价格展示",
+      "exceptions": "拟允许另列尼古丁强度和成分",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F029",
+      "source_id": "CONSD",
+      "locator": "L3263",
+      "pinpoint": "Display of prices of vaping and nicotine products across the UK｜We propose that the price lists for vaping and nicotine products are",
+      "quote": "We propose that the price lists for vaping and nicotine products are permitted to also include nicotine strength and ingredients. This will help consumers make informed purchases.",
+      "statement": "拟允许在雾化和尼古丁产品价目表上列出尼古丁强度。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "可列出尼古丁强度",
+      "conditions": "雾化和尼古丁产品价目表；并非强制标注",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F030",
+      "source_id": "CONSD",
+      "locator": "L3263",
+      "pinpoint": "Display of prices of vaping and nicotine products across the UK｜We propose that the price lists for vaping and nicotine products are",
+      "quote": "We propose that the price lists for vaping and nicotine products are permitted to also include nicotine strength and ingredients. This will help consumers make informed purchases.",
+      "statement": "拟允许在雾化和尼古丁产品价目表上列出成分。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "可列出成分",
+      "conditions": "雾化和尼古丁产品价目表；并非强制标注",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F031",
+      "source_id": "CONSD",
+      "locator": "L3265",
+      "pinpoint": "Display of prices of vaping and nicotine products across the UK｜We propose that separate price lists must be used for vaping and nic",
+      "quote": "We propose that separate price lists must be used for vaping and nicotine products and for tobacco products, for both permanently displayed price lists and picture prices lists, given vaping and nicotine products carry lower levels of harm than tobacco products.",
+      "statement": "拟要求将雾化及尼古丁产品的永久展示的价目表与烟草制品的相应价目表分开。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）；烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "与烟草制品分设价目表",
+      "conditions": "使用永久展示的价目表",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F032",
+      "source_id": "CONSD",
+      "locator": "L3265",
+      "pinpoint": "Display of prices of vaping and nicotine products across the UK｜We propose that separate price lists must be used for vaping and nic",
+      "quote": "We propose that separate price lists must be used for vaping and nicotine products and for tobacco products, for both permanently displayed price lists and picture prices lists, given vaping and nicotine products carry lower levels of harm than tobacco products.",
+      "statement": "拟要求将雾化及尼古丁产品的图片价目表与烟草制品的相应价目表分开。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）；烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "与烟草制品分设价目表",
+      "conditions": "使用图片价目表",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F033",
+      "source_id": "CONSD",
+      "locator": "L3291",
+      "pinpoint": "Exemptions to display restrictions of vaping and nicotine products across the UK｜Across the UK, it is permitted to display tobacco products inside pr",
+      "quote": "Across the UK, it is permitted to display tobacco products inside premises that are only accessible to people working in the tobacco trade as long as this is not visible to the public from the outside. We propose to have this exemption to allow for relevant trade premises to display vaping products and nicotine products.",
+      "statement": "据咨询文件，英国允许仅向烟草行业从业人员开放的场所在公众从外部看不到陈列的条件下，在内部陈列烟草制品（tobacco products）。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关行业场所（relevant trade premises）经营者",
+      "action": "可在场所内部陈列",
+      "conditions": "仅烟草行业从业人员可进入，且公众从外部不可见",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询文件所述既有豁免；截点效力未独立核实"
+    },
+    {
+      "fact_id": "CONSD13-F034",
+      "source_id": "CONSD",
+      "locator": "L3291",
+      "pinpoint": "Exemptions to display restrictions of vaping and nicotine products across the UK｜Across the UK, it is permitted to display tobacco products inside pr",
+      "quote": "Across the UK, it is permitted to display tobacco products inside premises that are only accessible to people working in the tobacco trade as long as this is not visible to the public from the outside. We propose to have this exemption to allow for relevant trade premises to display vaping products and nicotine products.",
+      "statement": "英国拟允许仅向烟草行业从业人员开放的场所在公众从外部看不到陈列的条件下，在内部陈列雾化产品（vaping products）。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vaping products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关行业场所（relevant trade premises）经营者",
+      "action": "可在场所内部陈列",
+      "conditions": "仅烟草行业从业人员可进入，且公众从外部不可见",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F035",
+      "source_id": "CONSD",
+      "locator": "L3291",
+      "pinpoint": "Exemptions to display restrictions of vaping and nicotine products across the UK｜Across the UK, it is permitted to display tobacco products inside pr",
+      "quote": "Across the UK, it is permitted to display tobacco products inside premises that are only accessible to people working in the tobacco trade as long as this is not visible to the public from the outside. We propose to have this exemption to allow for relevant trade premises to display vaping products and nicotine products.",
+      "statement": "英国拟允许仅向烟草行业从业人员开放的场所在公众从外部看不到陈列的条件下，在内部陈列尼古丁产品（nicotine products）。",
+      "jurisdiction": "英国（UK）",
+      "product": "尼古丁产品（nicotine products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关行业场所（relevant trade premises）经营者",
+      "action": "可在场所内部陈列",
+      "conditions": "仅烟草行业从业人员可进入，且公众从外部不可见",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F036",
+      "source_id": "CONSD",
+      "locator": "L3317",
+      "pinpoint": "Exemptions to display restrictions in pharmacies｜We welcome views on exemptions that allow a limited display of vapin",
+      "quote": "We welcome views on exemptions that allow a limited display of vaping and nicotine products inside community pharmacies in England, Wales and Scotland. For example, this could include locked transparent display units. This could help people to try to quit smoking, while restricting accessibility to young people.",
+      "statement": "咨询方就允许社区药房有限陈列雾化和尼古丁产品征求意见；上锁的透明展示柜是示例，不是指定设备。",
+      "jurisdiction": "英格兰、威尔士和苏格兰",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "社区药房（community pharmacies）",
+      "action": "考虑允许有限陈列",
+      "conditions": "社区药房内部",
+      "exceptions": "不拟将同一豁免给予电子烟商店",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F037",
+      "source_id": "CONSD",
+      "locator": "L3319",
+      "pinpoint": "Exemptions to display restrictions in pharmacies｜However, we do not propose that the same exemption applies to vape s",
+      "quote": "However, we do not propose that the same exemption applies to vape shops, since they are not clinical settings.",
+      "statement": "咨询方不拟给予电子烟商店与社区药房相同的陈列豁免，理由是电子烟商店并非临床场所。",
+      "jurisdiction": "英格兰、威尔士和苏格兰",
+      "product": "雾化产品（vaping products）及尼古丁产品（nicotine products）",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "电子烟商店（vape shops）",
+      "action": "不纳入所讨论的药房豁免",
+      "conditions": "仅就社区药房有限陈列豁免而言",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F038",
+      "source_id": "CONSD",
+      "locator": "L3337-L3339",
+      "pinpoint": "Time allowed to implement all new display restrictions｜There should be a long enough notice period before new requirements ",
+      "quote": "There should be a long enough notice period before new requirements come into force. This period would start from when the details of the new requirements are made clear. We have not yet decided what is the best way to share those details, but it could be, for example, in a government response to this consultation or when regulations are presented to the relevant national Parliament.\n\nWe propose that a minimum notice period of 6 months would be enough. This would mean the display of products in scope would need to comply with any new requirements by the end of a 6-month implementation period. However, a longer or shorter notice period may be needed, and we welcome views on this.",
+      "statement": "如引入新要求，拟从要求细节明确时起给予至少6个月通知期；按6个月方案，零售陈列须在期末达标。咨询方也征求对更长或更短期限的意见。",
+      "jurisdiction": "英国（UK）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "value": 6,
+      "unit": "months",
+      "actor": "零售商",
+      "action": "实施期末满足新的陈列要求",
+      "conditions": "如引入新陈列要求；自要求细节明确时起算",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施要求"
+    },
+    {
+      "fact_id": "CONSD13-F039",
+      "source_id": "CONSD",
+      "locator": "L3337",
+      "pinpoint": "Time allowed to implement all new display restrictions｜There should be a long enough notice period before new requirements ",
+      "quote": "There should be a long enough notice period before new requirements come into force. This period would start from when the details of the new requirements are made clear. We have not yet decided what is the best way to share those details, but it could be, for example, in a government response to this consultation or when regulations are presented to the relevant national Parliament.",
+      "statement": "尚未决定如何公布新要求细节；发布咨询答复或向相应议会提交规章只是可能方式。",
+      "jurisdiction": "英国（UK）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F040",
+      "source_id": "CONSD",
+      "locator": "L3355",
+      "pinpoint": "Consultation stage impact assessments｜We have published consultation stage impact assessments alongside th",
+      "quote": "We have published consultation stage impact assessments alongside this consultation. The Scottish government, Welsh government and the Department of Health in Northern Ireland have also published impact assessments for proposals relating to retail display.",
+      "statement": "咨询方称已随咨询文件发布咨询阶段影响评估。",
+      "jurisdiction": "英国（UK）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F041",
+      "source_id": "CONSD",
+      "locator": "L3355",
+      "pinpoint": "Consultation stage impact assessments｜We have published consultation stage impact assessments alongside th",
+      "quote": "We have published consultation stage impact assessments alongside this consultation. The Scottish government, Welsh government and the Department of Health in Northern Ireland have also published impact assessments for proposals relating to retail display.",
+      "statement": "Scottish government已发布有关零售陈列提案的影响评估。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F042",
+      "source_id": "CONSD",
+      "locator": "L3355",
+      "pinpoint": "Consultation stage impact assessments｜We have published consultation stage impact assessments alongside th",
+      "quote": "We have published consultation stage impact assessments alongside this consultation. The Scottish government, Welsh government and the Department of Health in Northern Ireland have also published impact assessments for proposals relating to retail display.",
+      "statement": "Welsh government已发布有关零售陈列提案的影响评估。",
+      "jurisdiction": "威尔士",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F043",
+      "source_id": "CONSD",
+      "locator": "L3355",
+      "pinpoint": "Consultation stage impact assessments｜We have published consultation stage impact assessments alongside th",
+      "quote": "We have published consultation stage impact assessments alongside this consultation. The Scottish government, Welsh government and the Department of Health in Northern Ireland have also published impact assessments for proposals relating to retail display.",
+      "statement": "Department of Health in Northern Ireland已发布有关零售陈列提案的影响评估。",
+      "jurisdiction": "北爱尔兰",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F044",
+      "source_id": "CONSD",
+      "locator": "L3359",
+      "pinpoint": "Consultation stage impact assessments｜The data and evidence used in the impact assessments reflects the be",
+      "quote": "The data and evidence used in the impact assessments reflects the best available at the time of their completion in October 2025 (May 2026 for the impact assessment for Scotland and June 2026 for the impact assessments for Wales and Northern Ireland). Following this consultation, we will update the impact assessments as appropriate, including in consideration of information we gather through responses and any new data and evidence made available since their publication.",
+      "statement": "英国（不含本句另列评估）的相关影响评估于2025-10完成，采用完成时可取得的最佳数据与证据。",
+      "jurisdiction": "英国（不含本句另列评估）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2025-10",
+      "event_type": "咨询阶段影响评估完成",
+      "legal_status": "评估完成月份，不是规章生效日"
+    },
+    {
+      "fact_id": "CONSD13-F045",
+      "source_id": "CONSD",
+      "locator": "L3359",
+      "pinpoint": "Consultation stage impact assessments｜The data and evidence used in the impact assessments reflects the be",
+      "quote": "The data and evidence used in the impact assessments reflects the best available at the time of their completion in October 2025 (May 2026 for the impact assessment for Scotland and June 2026 for the impact assessments for Wales and Northern Ireland). Following this consultation, we will update the impact assessments as appropriate, including in consideration of information we gather through responses and any new data and evidence made available since their publication.",
+      "statement": "苏格兰（Scotland）的相关影响评估于2026-05完成，采用完成时可取得的最佳数据与证据。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-05",
+      "event_type": "咨询阶段影响评估完成",
+      "legal_status": "评估完成月份，不是规章生效日"
+    },
+    {
+      "fact_id": "CONSD13-F046",
+      "source_id": "CONSD",
+      "locator": "L3359",
+      "pinpoint": "Consultation stage impact assessments｜The data and evidence used in the impact assessments reflects the be",
+      "quote": "The data and evidence used in the impact assessments reflects the best available at the time of their completion in October 2025 (May 2026 for the impact assessment for Scotland and June 2026 for the impact assessments for Wales and Northern Ireland). Following this consultation, we will update the impact assessments as appropriate, including in consideration of information we gather through responses and any new data and evidence made available since their publication.",
+      "statement": "威尔士的相关影响评估于2026-06完成，采用完成时可取得的最佳数据与证据。",
+      "jurisdiction": "威尔士",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-06",
+      "event_type": "咨询阶段影响评估完成",
+      "legal_status": "评估完成月份，不是规章生效日"
+    },
+    {
+      "fact_id": "CONSD13-F047",
+      "source_id": "CONSD",
+      "locator": "L3359",
+      "pinpoint": "Consultation stage impact assessments｜The data and evidence used in the impact assessments reflects the be",
+      "quote": "The data and evidence used in the impact assessments reflects the best available at the time of their completion in October 2025 (May 2026 for the impact assessment for Scotland and June 2026 for the impact assessments for Wales and Northern Ireland). Following this consultation, we will update the impact assessments as appropriate, including in consideration of information we gather through responses and any new data and evidence made available since their publication.",
+      "statement": "北爱尔兰的相关影响评估于2026-06完成，采用完成时可取得的最佳数据与证据。",
+      "jurisdiction": "北爱尔兰",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-06",
+      "event_type": "咨询阶段影响评估完成",
+      "legal_status": "评估完成月份，不是规章生效日"
+    },
+    {
+      "fact_id": "CONSD13-F048",
+      "source_id": "CONSD",
+      "locator": "L3359",
+      "pinpoint": "Consultation stage impact assessments｜The data and evidence used in the impact assessments reflects the be",
+      "quote": "The data and evidence used in the impact assessments reflects the best available at the time of their completion in October 2025 (May 2026 for the impact assessment for Scotland and June 2026 for the impact assessments for Wales and Northern Ireland). Following this consultation, we will update the impact assessments as appropriate, including in consideration of information we gather through responses and any new data and evidence made available since their publication.",
+      "statement": "咨询方表示将在咨询后视情况更新影响评估，考虑回复中的信息和评估公布后出现的新数据与证据。",
+      "jurisdiction": "英国（UK）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F049",
+      "source_id": "CONSD",
+      "locator": "L3197",
+      "pinpoint": "Display exemptions for bulk tobacconists｜Please explain your answer. Where possible please include any inform",
+      "quote": "Please explain your answer. Where possible please include any information on any costs to bulk tobacconists associated with removing this exemption for tobacco products. (Optional, maximum 600 words. Please do not include any personal information in your response.)",
+      "statement": "咨询方征集大宗烟草商因烟草制品陈列豁免取消而可能承担的成本信息。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "烟草制品（tobacco products）",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F050",
+      "source_id": "CONSD",
+      "locator": "L3363",
+      "pinpoint": "Consultation stage impact assessments｜For the retail display impact assessment, you can also respond about",
+      "quote": "For the retail display impact assessment, you can also respond about the impact assessments for Scotland, Wales and Northern Ireland. Please make it clear which one you’re responding to.",
+      "statement": "零售陈列评估接受针对苏格兰、威尔士或北爱尔兰评估的回复，并请答复者说明所指评估。",
+      "jurisdiction": "英国（UK）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F051",
+      "source_id": "CONSD",
+      "locator": "L3369",
+      "pinpoint": "Consultation stage impact assessments｜Provide any evidence to inform our estimates in the impact assessmen",
+      "quote": "Provide any evidence to inform our estimates in the impact assessment of the benefits of the proposed policy. For example, information on the impact that options will have on the number of people using products in scope and/or health benefits associated with any reduction in usage. (Optional, maximum 600 words)",
+      "statement": "咨询方征集用于估计政策收益的证据，例如产品使用人数变化或使用减少带来的健康收益。",
+      "jurisdiction": "英国（UK）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F052",
+      "source_id": "CONSD",
+      "locator": "L3371",
+      "pinpoint": "Consultation stage impact assessments｜Provide any evidence to inform our estimates in the impact assessmen",
+      "quote": "Provide any evidence to inform our estimates in the impact assessment of the costs of the proposed policy. For example, information on profit margins for manufacturers, wholesalers and retailers, and/or costs and process of product redesign. (Optional, maximum 600 words)",
+      "statement": "咨询方征集用于估计政策成本的证据，例如制造、批发和零售利润率或产品重新设计的成本和过程。",
+      "jurisdiction": "英国（UK）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F053",
+      "source_id": "CONSD",
+      "locator": "L3373",
+      "pinpoint": "Consultation stage impact assessments｜Specify any stakeholders that may be impacted by the proposed policy",
+      "quote": "Specify any stakeholders that may be impacted by the proposed policy and/or costs and benefits that we have not identified in the impact assessment. (Optional, maximum 600 words)",
+      "statement": "咨询方征询初步评估遗漏的受影响群体或成本与收益。",
+      "jurisdiction": "英国（UK）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F054",
+      "source_id": "CONSD",
+      "locator": "L3375",
+      "pinpoint": "Consultation stage impact assessments｜Outline any potential unintended consequences of the proposed policy",
+      "quote": "Outline any potential unintended consequences of the proposed policy that we have not identified in the impact assessment. (Optional, maximum 600 words)",
+      "statement": "咨询方征询初步评估尚未识别的非预期后果。",
+      "jurisdiction": "英国（UK）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    },
+    {
+      "fact_id": "CONSD13-F055",
+      "source_id": "CONSD",
+      "locator": "L3377",
+      "pinpoint": "Consultation stage impact assessments｜Provide any other comments to inform our assumptions or analysis in ",
+      "quote": "Provide any other comments to inform our assumptions or analysis in the impact assessment. (Optional, maximum 600 words)",
+      "statement": "咨询方征集可用于改进评估假设或分析的其他意见。",
+      "jurisdiction": "英国（UK）",
+      "product": "咨询范围内产品",
+      "family": "presentation",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据咨询正文对咨询安排的陈述；非实施结果或独立效果评估。"
+    }
+  ],
+  "origin_id": "UK-GOV.UK:Tobacco-and-vapes-packaging-appearance-and-display:consultation",
+  "version_status": "uncertain",
+  "version_basis": "给定 GOV.UK 咨询正文快照（SHA-256：cbcd33bbdddacc8960e20d6c39ea3cac24e41c2618fbdd948b7f40ac4e44d82b）的 L3093-L3385 可用于核对提案措辞及所述评估完成月份。材料未载咨询正文版本日期、最终答复或后续法规，不能确认截至 2026-12-22 的适用状态。",
+  "dataset_id": null,
+  "gap": "已读 L3093-L3385。起首缺价格展示小节的标题与前文，未确定 L3097、L3107 所涉具体地域；免税烟草区的后续安排未明。未提供既有陈列法规、影响评估附件、咨询结果或实施文书，不据此推断现行义务、实际成本或健康效果。问卷选项、答题与上传提示及末尾参考文献条目不作为实证结果。"
+}

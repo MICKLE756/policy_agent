@@ -1,0 +1,302 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F1787b7f74daa-1-1",
+      "source_id": "TT",
+      "statement": "英国贸易税则服务（Trade Tariff）可查询进口至英国或从英国出口的货物的商品编码（commodity code）。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "locator": "L109",
+      "quote": "Use this service to find a commodity code for goods you’re importing to or exporting from the UK.",
+      "pinpoint": "Trade Tariff: look up commodity codes, duty and VAT rates",
+      "method": "核读 GOV.UK Trade Tariff 入口页的功能说明和办事提示，未实际查询商品或验证适用税率。"
+    },
+    {
+      "fact_id": "F1787b7f74daa-1-2",
+      "source_id": "TT",
+      "statement": "Trade Tariff 可核查货物是否须缴关税（duty）或增值税（VAT）。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "locator": "L111-L113",
+      "quote": "You can also use the service to:\n\n check if there’s duty or VAT to pay",
+      "pinpoint": "Trade Tariff: look up commodity codes, duty and VAT rates",
+      "method": "核读 GOV.UK Trade Tariff 入口页的功能说明和办事提示，未实际查询商品或验证适用税率。"
+    },
+    {
+      "fact_id": "F1787b7f74daa-1-3",
+      "source_id": "TT",
+      "statement": "Trade Tariff 可查询税款暂停征收或减征（suspensions or reductions）的信息。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "locator": "L111-L115",
+      "quote": "You can also use the service to:\n\n check if there’s duty or VAT to pay\n\n find out about suspensions or reductions",
+      "pinpoint": "Trade Tariff: look up commodity codes, duty and VAT rates",
+      "method": "核读 GOV.UK Trade Tariff 入口页的功能说明和办事提示，未实际查询商品或验证适用税率。"
+    },
+    {
+      "fact_id": "F1787b7f74daa-1-4",
+      "source_id": "TT",
+      "statement": "指南指出，申报人填写海关申报表时需要商品编码，以便按正确金额缴纳税费。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "rule",
+      "date": null,
+      "locator": "L117",
+      "quote": "You’ll need a commodity code when you fill in a customs declaration form, so you pay the correct amount of tax and duties.",
+      "pinpoint": "Trade Tariff: look up commodity codes, duty and VAT rates",
+      "actor": "填写海关申报表的申报人",
+      "action": "使用商品编码",
+      "conditions": "填写海关申报表（customs declaration form）时",
+      "exceptions": "本页未载",
+      "legal_status": "GOV.UK 办事指南所述操作要求，未核法定依据及截点效力",
+      "event_type": "不适用，非生效事件"
+    },
+    {
+      "fact_id": "F1787b7f74daa-1-5",
+      "source_id": "TT",
+      "statement": "指南指出，查询进出口货物的商品编码需要产品详情。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "rule",
+      "date": null,
+      "locator": "L123",
+      "quote": "To find a commodity code for your goods, you’ll need details of the product you’re importing or exporting. This could include:",
+      "pinpoint": "Before you start",
+      "actor": "查询商品编码的进出口方",
+      "action": "备有相应产品详情",
+      "conditions": "查询进出口货物的商品编码时",
+      "exceptions": "本页未载",
+      "legal_status": "GOV.UK 办事指南所述操作要求，未核法定依据及截点效力",
+      "event_type": "不适用，非生效事件"
+    },
+    {
+      "fact_id": "F1787b7f74daa-1-6",
+      "source_id": "TT",
+      "statement": "指南将产品类型列为查询进出口货物商品编码时可能需要的信息之一。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "locator": "L123-L125",
+      "quote": "To find a commodity code for your goods, you’ll need details of the product you’re importing or exporting. This could include:\n\n the type of product",
+      "pinpoint": "Before you start",
+      "method": "核读 GOV.UK Trade Tariff 入口页的功能说明和办事提示，未实际查询商品或验证适用税率。"
+    },
+    {
+      "fact_id": "F1787b7f74daa-1-7",
+      "source_id": "TT",
+      "statement": "指南将产品用途列为查询进出口货物商品编码时可能需要的信息之一。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "locator": "L123-L127",
+      "quote": "To find a commodity code for your goods, you’ll need details of the product you’re importing or exporting. This could include:\n\n the type of product\n\n what the product is used for",
+      "pinpoint": "Before you start",
+      "method": "核读 GOV.UK Trade Tariff 入口页的功能说明和办事提示，未实际查询商品或验证适用税率。"
+    },
+    {
+      "fact_id": "F1787b7f74daa-1-8",
+      "source_id": "TT",
+      "statement": "指南将制造材料列为查询进出口货物商品编码时可能需要的信息之一。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "locator": "L123-L129",
+      "quote": "To find a commodity code for your goods, you’ll need details of the product you’re importing or exporting. This could include:\n\n the type of product\n\n what the product is used for\n\n the materials used to make it",
+      "pinpoint": "Before you start",
+      "method": "核读 GOV.UK Trade Tariff 入口页的功能说明和办事提示，未实际查询商品或验证适用税率。"
+    },
+    {
+      "fact_id": "F1787b7f74daa-1-9",
+      "source_id": "TT",
+      "statement": "指南将生产方式列为查询进出口货物商品编码时可能需要的信息之一。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "locator": "L123-L131",
+      "quote": "To find a commodity code for your goods, you’ll need details of the product you’re importing or exporting. This could include:\n\n the type of product\n\n what the product is used for\n\n the materials used to make it\n\n how it’s produced",
+      "pinpoint": "Before you start",
+      "method": "核读 GOV.UK Trade Tariff 入口页的功能说明和办事提示，未实际查询商品或验证适用税率。"
+    },
+    {
+      "fact_id": "F1787b7f74daa-1-10",
+      "source_id": "TT",
+      "statement": "指南将包装方式列为查询进出口货物商品编码时可能需要的信息之一。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "locator": "L123-L133",
+      "quote": "To find a commodity code for your goods, you’ll need details of the product you’re importing or exporting. This could include:\n\n the type of product\n\n what the product is used for\n\n the materials used to make it\n\n how it’s produced\n\n the way it’s packaged",
+      "pinpoint": "Before you start",
+      "method": "核读 GOV.UK Trade Tariff 入口页的功能说明和办事提示，未实际查询商品或验证适用税率。"
+    },
+    {
+      "fact_id": "F1787b7f74daa-1-11",
+      "source_id": "TT",
+      "statement": "不确定货物如何归类时，可查阅难归类货物指南（guidance on hard to classify goods）。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "locator": "L137-L139",
+      "quote": "If you’re not sure how to classify your goods, you can:\n\n check the guidance on hard to classify goods",
+      "pinpoint": "Help with finding the right commodity code",
+      "method": "核读 GOV.UK Trade Tariff 入口页的功能说明和办事提示，未实际查询商品或验证适用税率。"
+    },
+    {
+      "fact_id": "F1787b7f74daa-1-12",
+      "source_id": "TT",
+      "statement": "不确定货物如何归类时，可通过已归类货物字母索引（A to Z of classified goods）查询常见产品的商品编码。",
+      "jurisdiction": "UK",
+      "product": "进出口货物（通用指南，未专列雾化产品）",
+      "family": "tariff",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "locator": "L137-L141",
+      "quote": "If you’re not sure how to classify your goods, you can:\n\n check the guidance on hard to classify goods \n\n use the A to Z of classified goods to find commodity codes for common products",
+      "pinpoint": "Help with finding the right commodity code",
+      "method": "核读 GOV.UK Trade Tariff 入口页的功能说明和办事提示，未实际查询商品或验证适用税率。"
+    }
+  ]
+}

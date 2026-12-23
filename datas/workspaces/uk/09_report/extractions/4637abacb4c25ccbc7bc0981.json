@@ -1,0 +1,144 @@
+{
+  "Facts": [
+    {
+      "fact_id": "VPDS195-F01",
+      "source_id": "VPDS195",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-04-15",
+      "statement": "英国税务海关总署（HM Revenue & Customs，HMRC）的《Vaping Products Duty and Vaping Duty Stamps guidance》标注发布日期为2026年4月15日。",
+      "pinpoint": "VPDS195300｜Published",
+      "locator": "L107-L108",
+      "quote": "Published: \n 15 April 2026",
+      "event_type": "手册发布",
+      "legal_status": "指南发布记录，非法规生效事件"
+    },
+    {
+      "fact_id": "VPDS195-F02",
+      "source_id": "VPDS195",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-11-30",
+      "statement": "该手册标注更新日期为2026年11月30日；页面未说明此次更新是否改动 VPDS195300。",
+      "pinpoint": "VPDS195300｜Updated",
+      "locator": "L109-L111",
+      "quote": "Updated: \n\n 30 November 2026 - See all updates",
+      "event_type": "手册更新",
+      "legal_status": "指南版本记录，非法规修订事件"
+    },
+    {
+      "fact_id": "VPDS195-F03",
+      "source_id": "VPDS195",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "summary",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "statement": "据 HMRC 手册，交易商未按期缴纳雾化产品税（vaping products duty）时，依据 Finance Act 1994 第9条，可能须承担相当于未缴税款5%的罚款（duty geared penalty）。",
+      "pinpoint": "VPDS195300｜Failure to pay duty at the required time，第1段",
+      "locator": "L125",
+      "quote": "A trader who &nbsp; fails to &nbsp; pay the vaping products duty when due may be liable to a duty geared penalty (at the rate of 5% of the unpaid duty) under &nbsp; section 9 of the Finance Act 1994 .",
+      "actor": "交易商（trader）",
+      "action": "可能承担按未缴税款计征的罚款",
+      "conditions": "雾化产品税已到期而交易商未缴纳；计罚基数为未缴税款。",
+      "exceptions": "本段未载；未核法律原文。",
+      "legal_status": "HMRC 指南对法条的说明；未核截点法律效力，非自动处罚或个案记录。",
+      "value": 5,
+      "unit": "%（占未缴税款）",
+      "instrument_id": "UK:Finance Act 1994:version-unknown"
+    },
+    {
+      "fact_id": "VPDS195-F04",
+      "source_id": "VPDS195",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "statement": "VPDS195300 指向 excise civil penalties manual（ECP），说明该手册详述如何开具上述罚款。",
+      "pinpoint": "VPDS195300｜Failure to pay duty at the required time，第2段",
+      "locator": "L127",
+      "quote": "The &nbsp; excise civil penalties manual (ECP) &nbsp; details how the penalties are to be issued.",
+      "method": "核对 VPDS195300 的交叉引用；未取得 ECP 正文，不据此认定具体步骤或实际执法情况。"
+    },
+    {
+      "fact_id": "VPDS195-F05",
+      "source_id": "VPDS195",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "statement": "处理未按期缴纳雾化产品税的情形时，HMRC 手册提示经办人员还应考虑 FA2021 附表26的未缴税罚款，并参见 VPDS197600。",
+      "pinpoint": "VPDS195300｜Failure to pay duty at the required time，第3段",
+      "locator": "L129",
+      "quote": "You should also consider failure to pay tax penalties under schedule 26 of the FA2021 (See VPDS197600 ). &nbsp;",
+      "actor": "HMRC 手册经办读者（原文 You）",
+      "action": "另行考虑未缴税罚款",
+      "conditions": "在本节所述未按期缴税情形下；附表26的具体适用条件本页未载。",
+      "exceptions": "本段未载；未核附表26及 VPDS197600。",
+      "legal_status": "内部指南的处理提示，不证明两种罚款必须并处或已实际开具。",
+      "instrument_id": "UK:FA2021:version-unknown"
+    }
+  ],
+  "origin_id": "HMRC:Vaping Products Duty and Vaping Duty Stamps guidance:VPDS195300",
+  "version_status": "uncertain",
+  "version_basis": "L99–L111 标明手册、机构、发布日期及更新日期，L123 标明具体章节；未提供更新历史或截至2026-12-22的版本确认，手册日期不能充当引述法条的生效日期。",
+  "dataset_id": null,
+  "gap": "已核 L1–L242，提取手册日期及 L125、L127、L129 三段内容；排除站点导航、反馈及页脚。未取得 Finance Act 1994 第9条、FA2021 附表26、ECP、VPDS197600 正文；不能确认例外、两类罚款的适用关系、具体开罚程序或实际处罚情况。"
+}

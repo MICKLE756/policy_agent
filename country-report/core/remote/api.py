@@ -80,6 +80,11 @@ class Api:
             from .container_runner import ContainerRunner
             self.container_runner = ContainerRunner(self)
 
+    def close(self) -> None:
+        runner = self.container_runner
+        if runner:
+            runner.close()
+
     def _redact(self, text: str) -> str:
         """抹掉错误信息里可能回显的 API key，并截断到 800 字符。
 

@@ -84,11 +84,11 @@ def render(d):
     return "\n".join(out)
 def main():
     p=argparse.ArgumentParser();p.add_argument("action",choices=["validate","render"]);p.add_argument("input");p.add_argument("--out");a=p.parse_args()
-    d=json.loads(Path(a.input).read_text());errors=validate(d)
+    d=json.loads(Path(a.input).read_text(encoding='utf-8'));errors=validate(d)
     if errors: print(json.dumps({"valid":False,"errors":errors},ensure_ascii=False));raise SystemExit(1)
     if a.action=="render":
         if not a.out:p.error("--out required")
-        Path(a.out).parent.mkdir(parents=True,exist_ok=True);Path(a.out).write_text(render(d))
+        Path(a.out).parent.mkdir(parents=True,exist_ok=True);Path(a.out).write_text(render(d), encoding='utf-8')
     print(json.dumps({"valid":True,"needs":len(d["needs"]),"sources":len(d["sources"]),"action":a.action},ensure_ascii=False))
 if __name__=="__main__":main()
 

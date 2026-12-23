@@ -111,26 +111,32 @@ def calendar(inp, snapshot, inventory, today, horizon_days=800, lookback_days=90
     return {'future': srt(fut), 'recent': srt(past), 'today': today, 'horizon': hi, 'lookback': lo}
 
 def diffusion(inp, today, days):
-    P, tot = inp['population'], sum(inp['population'].values())
+    P, tot = inp['population'], sum(inp['population'].values()) or 1
     fam = inp['families']; out = {}
+    year = int(str(today)[:4])
+    def pop(code):
+        return P.get(code, 0)
+    def recent(enacted):
+        text = str(enacted)
+        return text.startswith(str(year)) or text.startswith(str(year - 1))
     d = fam['directory']
     rows = [{'state': r[0], 'enacted': r[1], 'gate_from': r[2], 'eligibility': r[3], 'status': r[4], 'certainty': r[5], 'refs': r[6], 'note': r[7]} for r in d]
     def cov(day):
-        return round(sum(P[r['state']] for r in rows if r['status'] in ('in_effect', 'scheduled') and r['gate_from'] and _active(r['gate_from'], day)) / tot * 100, 1)
+        return round(sum(pop(r['state']) for r in rows if r['status'] in ('in_effect', 'scheduled') and r['gate_from'] and _active(r['gate_from'], day)) / tot * 100, 1)
     yrs = Counter(re.match(r'\d{4}', str(r['enacted'])).group(0) for r in rows if re.match(r'\d{4}', str(r['enacted'])) and r['status'] != 'candidate')
     out['directory'] = {'rows': rows, 'coverage': {dd: cov(dd) for dd in days}, 'by_year': dict(sorted(yrs.items())),
                         'n_effective_or_scheduled': sum(r['status'] in ('in_effect', 'scheduled') for r in rows),
-                        'n_candidates': sum(r['status'] == 'candidate' for r in rows), 'last12': sum(str(r['enacted']).startswith('2026') for r in rows if r['status'] != 'candidate')}
+                        'n_candidates': sum(r['status'] == 'candidate' for r in rows), 'last12': sum(recent(r['enacted']) for r in rows if r['status'] != 'candidate')}
     out['flavor'] = {'rows': [{'state': r[0], 'enacted': r[1], 'from': r[2], 'flavors': r[3], 'mgo_exempt': r[4], 'certainty': r[5], 'refs': r[6], 'note': r[7]} for r in fam['flavor']],
-                     'coverage': round(sum(P[r[0]] for r in fam['flavor']) / tot * 100, 1)}
+                     'coverage': round(sum(pop(r[0]) for r in fam['flavor']) / tot * 100, 1)}
     out['disposable'] = {'rows': [{'state': r[0], 'enacted': r[1], 'dates': r[2], 'logic': r[3], 'mgo_exempt': r[4], 'certainty': r[5], 'refs': r[6]} for r in fam['disposable']],
-                         'coverage': round(sum(P[r[0]] for r in fam['disposable']) / tot * 100, 1)}
+                         'coverage': round(sum(pop(r[0]) for r in fam['disposable']) / tot * 100, 1)}
     out['origin'] = {'rows': [{'state': r[0], 'enacted': r[1], 'from': r[2], 'certainty': r[3], 'refs': r[4]} for r in fam['origin']],
-                     'coverage': round(sum(P[r[0]] for r in fam['origin']) / tot * 100, 1)}
+                     'coverage': round(sum(pop(r[0]) for r in fam['origin']) / tot * 100, 1)}
     return out
 
 def exposure(sell, arcs, mi04_struct, day):
-    """Exposure = national structure share (MI04, W/A within mapped) x share of US population where state layer prohibits (uniform per-capita assumption)."""
+    """Exposure = national structure share (MI04, W/A within mapped) x share of population where the jurisdiction layer prohibits (uniform per-capita assumption)."""
     out = []
     for a, row in zip(arcs, sell['rows']):
         mk = a.get('mi04_structure') or a.get('structure'); sh = mi04_struct.get(mk, {})

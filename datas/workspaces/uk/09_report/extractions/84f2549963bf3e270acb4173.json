@@ -1,0 +1,2690 @@
+{
+  "Facts": [
+    {
+      "fact_id": "OPN_435_1",
+      "source_id": "OPN",
+      "locator": "L435",
+      "pinpoint": "Figure 6 前：吸烟与电子烟使用",
+      "quote": "This is lower than the Annual Population Survey (APS) and it is not the official estimate for smoking prevalence. However, this continues the downward trend also seen in the APS, which covers the UK and adults aged 18 years and over.",
+      "statement": "年度人口调查（Annual Population Survey，APS）覆盖英国18岁及以上成年人。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "needs"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_435_2",
+      "source_id": "OPN",
+      "locator": "L435",
+      "pinpoint": "Figure 6 前：吸烟与电子烟使用",
+      "quote": "This is lower than the Annual Population Survey (APS) and it is not the official estimate for smoking prevalence. However, this continues the downward trend also seen in the APS, which covers the UK and adults aged 18 years and over.",
+      "statement": "本段所比较的吸烟率低于 APS 估计，并非官方吸烟率估计；前句未提供。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "needs"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_435_3",
+      "source_id": "OPN",
+      "locator": "L435",
+      "pinpoint": "Figure 6 前：吸烟与电子烟使用",
+      "quote": "This is lower than the Annual Population Survey (APS) and it is not the official estimate for smoking prevalence. However, this continues the downward trend also seen in the APS, which covers the UK and adults aged 18 years and over.",
+      "statement": "本段所述吸烟率延续了 APS 也观察到的下降趋势。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "needs"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_436_1",
+      "source_id": "OPN",
+      "locator": "L436",
+      "pinpoint": "Figure 6 前：吸烟与电子烟使用",
+      "quote": "Of those who had ever smoked regularly, 74.1% said they had quit smoking in 2025, down from 74.2% in 2024.",
+      "statement": "2025年，大不列颠16岁及以上曾经经常吸卷烟者中，自报已戒烟的比例为74.1%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上曾经经常吸卷烟者",
+      "denominator": "大不列颠16岁及以上曾经经常吸卷烟者",
+      "value": 74.1,
+      "unit": "%",
+      "raw_value": "74.1%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_436_2",
+      "source_id": "OPN",
+      "locator": "L436",
+      "pinpoint": "Figure 6 前：吸烟与电子烟使用",
+      "quote": "Of those who had ever smoked regularly, 74.1% said they had quit smoking in 2025, down from 74.2% in 2024.",
+      "statement": "2024年，大不列颠16岁及以上曾经经常吸卷烟者中，自报已戒烟的比例为74.2%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上曾经经常吸卷烟者",
+      "denominator": "大不列颠16岁及以上曾经经常吸卷烟者",
+      "value": 74.2,
+      "unit": "%",
+      "raw_value": "74.2%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_437_1",
+      "source_id": "OPN",
+      "locator": "L437",
+      "pinpoint": "Figure 6 前：吸烟与电子烟使用",
+      "quote": "The percentage of current e-cigarette users (daily or occasional) was higher than the number of current smokers in 2025 (9.9% and 8.7%, respectively). This equates to around:",
+      "statement": "2025年，大不列颠16岁及以上人群中，当前卷烟吸烟率为8.7%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "大不列颠16岁及以上人群",
+      "value": 8.7,
+      "unit": "%",
+      "raw_value": "8.7%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_437_2",
+      "source_id": "OPN",
+      "locator": "L437-L441",
+      "pinpoint": "Figure 6 前：吸烟与电子烟使用",
+      "quote": "The percentage of current e-cigarette users (daily or occasional) was higher than the number of current smokers in 2025 (9.9% and 8.7%, respectively). This equates to around:\n\n5.4 million current e-cigarette users\n\n4.8 million current smokers",
+      "statement": "2025年，大不列颠16岁及以上人群中，当前卷烟吸烟人数约为480万人。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "不适用：该组人口估计数，不是比例",
+      "value": 4800000,
+      "unit": "人",
+      "raw_value": "4.8 million",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。原文约数，million 乘1000000，千分位逗号去除。"
+    },
+    {
+      "fact_id": "OPN_437_3",
+      "source_id": "OPN",
+      "locator": "L437",
+      "pinpoint": "Figure 6 前：吸烟与电子烟使用",
+      "quote": "The percentage of current e-cigarette users (daily or occasional) was higher than the number of current smokers in 2025 (9.9% and 8.7%, respectively). This equates to around:",
+      "statement": "2025年，当前电子烟使用率高于当前卷烟吸烟率。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_443_1",
+      "source_id": "OPN",
+      "locator": "L443",
+      "pinpoint": "Figure 6 前：吸烟与电子烟使用",
+      "quote": "The higher percentage of e-cigarette users than current smokers is a continuation of the trend seen in 2024, when e‑cigarette use overtook cigarette smoking for the first time.",
+      "statement": "2024年，电子烟使用率首次超过卷烟吸烟率。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary",
+        "timeline"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_444_1",
+      "source_id": "OPN",
+      "locator": "L444-L445",
+      "pinpoint": "Figure 6 及 Notes",
+      "quote": "Figure 6: The percentage of e-cigarette users remained higher than current smokers in Great Britain in 2025\nPercentage of current cigarette smokers, those who have quit smoking, and current e-cigarette users, all people aged 16 years and over, Great Britain, 1974 to 2025",
+      "statement": "图6以大不列颠16岁及以上人群为研究对象，展示1974至2025年的吸烟、戒烟及电子烟使用指标；各指标起始年份及分母并不完全相同。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_466_1",
+      "source_id": "OPN",
+      "locator": "L466",
+      "pinpoint": "Figure 6 及 Notes",
+      "quote": "Data collection on e-cigarette usage started in 2014; prior to this, no information on e-cigarette use was collected.",
+      "statement": "电子烟使用数据从2014年开始采集，此前未采集。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2014",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "event_type": "开始采集",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_468_1",
+      "source_id": "OPN",
+      "locator": "L468",
+      "pinpoint": "Figure 6 及 Notes",
+      "quote": "From 2020 onwards, current e-cigarette users can define themselves as either daily or occasional users.",
+      "statement": "自2020年起，当前电子烟使用者可自报为每日或偶尔使用者。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2020",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "event_type": "分类调整",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_470_1",
+      "source_id": "OPN",
+      "locator": "L470",
+      "pinpoint": "Figure 6 及 Notes",
+      "quote": "OPN data collection was monthly before March 2020. It changed to weekly from March 2020 to July 2021, then moved to fortnightly until June 2024. From June 2024, it returned to monthly, split across two 12-day periods.",
+      "statement": "2020年3月以前，OPN 按月采集数据。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_470_2",
+      "source_id": "OPN",
+      "locator": "L470",
+      "pinpoint": "Figure 6 及 Notes",
+      "quote": "OPN data collection was monthly before March 2020. It changed to weekly from March 2020 to July 2021, then moved to fortnightly until June 2024. From June 2024, it returned to monthly, split across two 12-day periods.",
+      "statement": "OPN 自2020年3月至2021年7月按周采集数据。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2020-03",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "event_type": "采集频率调整",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_470_3",
+      "source_id": "OPN",
+      "locator": "L470",
+      "pinpoint": "Figure 6 及 Notes",
+      "quote": "OPN data collection was monthly before March 2020. It changed to weekly from March 2020 to July 2021, then moved to fortnightly until June 2024. From June 2024, it returned to monthly, split across two 12-day periods.",
+      "statement": "在截至2021年7月的按周采集阶段之后，OPN 改为每两周采集一次，直至2024年6月。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_470_4",
+      "source_id": "OPN",
+      "locator": "L470",
+      "pinpoint": "Figure 6 及 Notes",
+      "quote": "OPN data collection was monthly before March 2020. It changed to weekly from March 2020 to July 2021, then moved to fortnightly until June 2024. From June 2024, it returned to monthly, split across two 12-day periods.",
+      "statement": "OPN 自2024年6月恢复按月采集，每月分两个12天时段。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2024-06",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "event_type": "采集频率调整",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_472_1",
+      "source_id": "OPN",
+      "locator": "L472",
+      "pinpoint": "Figure 6 及 Notes",
+      "quote": "Data are unweighted before 2000. From 2000 onwards, they are weighted.",
+      "statement": "图6中2000年以前的数据未加权。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_472_2",
+      "source_id": "OPN",
+      "locator": "L472",
+      "pinpoint": "Figure 6 及 Notes",
+      "quote": "Data are unweighted before 2000. From 2000 onwards, they are weighted.",
+      "statement": "图6中自2000年起的数据经过加权。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_474_1",
+      "source_id": "OPN",
+      "locator": "L474",
+      "pinpoint": "Figure 6 及 Notes",
+      "quote": "We collected data on cigarette use every two years before 2000.",
+      "statement": "2000年以前每两年采集一次卷烟使用数据。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_478_1",
+      "source_id": "OPN",
+      "locator": "L478",
+      "pinpoint": "Figure 7：戒烟意向",
+      "quote": "Of the people who currently smoked in 2025, 51.7% intended to quit smoking. Almost one in five current smokers (19.9%) intended to quit within the next three months, which was a decrease from 2024 (24.4%). Of the people who currently smoked in 2025, 15.9% were not intending to quit, an increase from 14.1% in 2024. In 2025, nearly a third (32.4%) of current smokers did not know whether they would quit smoking or not.",
+      "statement": "2025年，大不列颠16岁及以上当前卷烟吸烟者中，打算戒烟的比例为51.7%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 51.7,
+      "unit": "%",
+      "raw_value": "51.7%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_478_2",
+      "source_id": "OPN",
+      "locator": "L478",
+      "pinpoint": "Figure 7：戒烟意向",
+      "quote": "Of the people who currently smoked in 2025, 51.7% intended to quit smoking. Almost one in five current smokers (19.9%) intended to quit within the next three months, which was a decrease from 2024 (24.4%). Of the people who currently smoked in 2025, 15.9% were not intending to quit, an increase from 14.1% in 2024. In 2025, nearly a third (32.4%) of current smokers did not know whether they would quit smoking or not.",
+      "statement": "2025年，大不列颠16岁及以上当前卷烟吸烟者中，打算在未来三个月内戒烟的比例为19.9%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 19.9,
+      "unit": "%",
+      "raw_value": "19.9%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_478_3",
+      "source_id": "OPN",
+      "locator": "L478",
+      "pinpoint": "Figure 7：戒烟意向",
+      "quote": "Of the people who currently smoked in 2025, 51.7% intended to quit smoking. Almost one in five current smokers (19.9%) intended to quit within the next three months, which was a decrease from 2024 (24.4%). Of the people who currently smoked in 2025, 15.9% were not intending to quit, an increase from 14.1% in 2024. In 2025, nearly a third (32.4%) of current smokers did not know whether they would quit smoking or not.",
+      "statement": "2024年，大不列颠16岁及以上当前卷烟吸烟者中，打算在未来三个月内戒烟的比例为24.4%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 24.4,
+      "unit": "%",
+      "raw_value": "24.4%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_478_4",
+      "source_id": "OPN",
+      "locator": "L478",
+      "pinpoint": "Figure 7：戒烟意向",
+      "quote": "Of the people who currently smoked in 2025, 51.7% intended to quit smoking. Almost one in five current smokers (19.9%) intended to quit within the next three months, which was a decrease from 2024 (24.4%). Of the people who currently smoked in 2025, 15.9% were not intending to quit, an increase from 14.1% in 2024. In 2025, nearly a third (32.4%) of current smokers did not know whether they would quit smoking or not.",
+      "statement": "2025年，大不列颠16岁及以上当前卷烟吸烟者中，不打算戒烟的比例为15.9%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 15.9,
+      "unit": "%",
+      "raw_value": "15.9%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_478_5",
+      "source_id": "OPN",
+      "locator": "L478",
+      "pinpoint": "Figure 7：戒烟意向",
+      "quote": "Of the people who currently smoked in 2025, 51.7% intended to quit smoking. Almost one in five current smokers (19.9%) intended to quit within the next three months, which was a decrease from 2024 (24.4%). Of the people who currently smoked in 2025, 15.9% were not intending to quit, an increase from 14.1% in 2024. In 2025, nearly a third (32.4%) of current smokers did not know whether they would quit smoking or not.",
+      "statement": "2024年，大不列颠16岁及以上当前卷烟吸烟者中，不打算戒烟的比例为14.1%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 14.1,
+      "unit": "%",
+      "raw_value": "14.1%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_478_6",
+      "source_id": "OPN",
+      "locator": "L478",
+      "pinpoint": "Figure 7：戒烟意向",
+      "quote": "Of the people who currently smoked in 2025, 51.7% intended to quit smoking. Almost one in five current smokers (19.9%) intended to quit within the next three months, which was a decrease from 2024 (24.4%). Of the people who currently smoked in 2025, 15.9% were not intending to quit, an increase from 14.1% in 2024. In 2025, nearly a third (32.4%) of current smokers did not know whether they would quit smoking or not.",
+      "statement": "2025年，大不列颠16岁及以上当前卷烟吸烟者中，不确定是否会戒烟的比例为32.4%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 32.4,
+      "unit": "%",
+      "raw_value": "32.4%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_480_1",
+      "source_id": "OPN",
+      "locator": "L480-L481",
+      "pinpoint": "Figure 7：戒烟意向",
+      "quote": "Figure 7: Current smokers who intended to quit in the next three months waited longer to have their first cigarette of the day\nPercentage of current smokers by time waited after waking until first cigarette of the day and intention to quit, Great Britain, 2025",
+      "statement": "图7按戒烟意向和醒后至第一支烟的间隔比较2025年当前吸烟者；打算在三个月内戒烟者等待较久。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_502_1",
+      "source_id": "OPN",
+      "locator": "L502",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "Data for e-cigarette use come from the Opinions and Lifestyle Survey (OPN), which covers adults aged 16 years and over in Great Britain.",
+      "statement": "电子烟使用数据来自意见与生活方式调查（Opinions and Lifestyle Survey，OPN），覆盖大不列颠16岁及以上人口。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_503_1",
+      "source_id": "OPN",
+      "locator": "L503",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "An estimated 6.5% of people aged 16 years and over in Great Britain reported using an e-cigarette daily in 2025, down from 6.7% in 2024.",
+      "statement": "2025年，大不列颠16岁及以上人群中，每日使用电子烟的比例为6.5%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "大不列颠16岁及以上人群",
+      "value": 6.5,
+      "unit": "%",
+      "raw_value": "6.5%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_503_2",
+      "source_id": "OPN",
+      "locator": "L503",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "An estimated 6.5% of people aged 16 years and over in Great Britain reported using an e-cigarette daily in 2025, down from 6.7% in 2024.",
+      "statement": "2024年，大不列颠16岁及以上人群中，每日使用电子烟的比例为6.7%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "大不列颠16岁及以上人群",
+      "value": 6.7,
+      "unit": "%",
+      "raw_value": "6.7%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_504_1",
+      "source_id": "OPN",
+      "locator": "L504",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "A further 3.4% reported using an e-cigarette occasionally, up from 3.3% in 2024.",
+      "statement": "2025年，大不列颠16岁及以上人群中，偶尔使用电子烟的比例为3.4%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "大不列颠16岁及以上人群",
+      "value": 3.4,
+      "unit": "%",
+      "raw_value": "3.4%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_504_2",
+      "source_id": "OPN",
+      "locator": "L504",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "A further 3.4% reported using an e-cigarette occasionally, up from 3.3% in 2024.",
+      "statement": "2024年，大不列颠16岁及以上人群中，偶尔使用电子烟的比例为3.3%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "大不列颠16岁及以上人群",
+      "value": 3.3,
+      "unit": "%",
+      "raw_value": "3.3%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_505_1",
+      "source_id": "OPN",
+      "locator": "L505",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "This equates to around 5.4 million (9.9%) e-cigarette users (both daily and occasional) in Great Britain. This is similar to the number of users in 2024, although overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "2025年，大不列颠16岁及以上人群中，当前电子烟使用率（每日或偶尔）为9.9%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "大不列颠16岁及以上人群",
+      "value": 9.9,
+      "unit": "%",
+      "raw_value": "9.9%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_505_2",
+      "source_id": "OPN",
+      "locator": "L505",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "This equates to around 5.4 million (9.9%) e-cigarette users (both daily and occasional) in Great Britain. This is similar to the number of users in 2024, although overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "2020年，大不列颠16岁及以上人群中，当前电子烟使用率（每日或偶尔）为6.4%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2020",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "period": "2020",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "大不列颠16岁及以上人群",
+      "value": 6.4,
+      "unit": "%",
+      "raw_value": "6.4%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_505_3",
+      "source_id": "OPN",
+      "locator": "L505",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "This equates to around 5.4 million (9.9%) e-cigarette users (both daily and occasional) in Great Britain. This is similar to the number of users in 2024, although overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "2025年，大不列颠16岁及以上人群中，当前电子烟使用人数（每日或偶尔）约为540万人。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "不适用：该组人口估计数，不是比例",
+      "value": 5400000,
+      "unit": "人",
+      "raw_value": "5.4 million",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。原文约数，million 乘1000000，千分位逗号去除。"
+    },
+    {
+      "fact_id": "OPN_505_4",
+      "source_id": "OPN",
+      "locator": "L505",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "This equates to around 5.4 million (9.9%) e-cigarette users (both daily and occasional) in Great Britain. This is similar to the number of users in 2024, although overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "2025年的电子烟使用人数与2024年相近。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_505_5",
+      "source_id": "OPN",
+      "locator": "L505",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "This equates to around 5.4 million (9.9%) e-cigarette users (both daily and occasional) in Great Britain. This is similar to the number of users in 2024, although overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "自2020年以来，电子烟使用者占比总体呈上升趋势。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_506_1",
+      "source_id": "OPN",
+      "locator": "L506",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "The decrease in the number of daily e-cigarette users between 2024 and 2025 suggests that some individuals may have stopped using e-cigarettes altogether. In 2025, 7.2% of people reported having used an e-cigarette previously, up from 6.6% in 2024.",
+      "statement": "2024至2025年，每日使用电子烟的人数减少。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_506_2",
+      "source_id": "OPN",
+      "locator": "L506",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "The decrease in the number of daily e-cigarette users between 2024 and 2025 suggests that some individuals may have stopped using e-cigarettes altogether. In 2025, 7.2% of people reported having used an e-cigarette previously, up from 6.6% in 2024.",
+      "statement": "2025年，大不列颠16岁及以上人群中，报告过去使用过电子烟的比例为7.2%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "大不列颠16岁及以上人群",
+      "value": 7.2,
+      "unit": "%",
+      "raw_value": "7.2%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_506_3",
+      "source_id": "OPN",
+      "locator": "L506",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "The decrease in the number of daily e-cigarette users between 2024 and 2025 suggests that some individuals may have stopped using e-cigarettes altogether. In 2025, 7.2% of people reported having used an e-cigarette previously, up from 6.6% in 2024.",
+      "statement": "2024年，大不列颠16岁及以上人群中，报告过去使用过电子烟的比例为6.6%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "大不列颠16岁及以上人群",
+      "value": 6.6,
+      "unit": "%",
+      "raw_value": "6.6%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_507_1",
+      "source_id": "OPN",
+      "locator": "L507",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "Those who have never used an e-cigarette continued to decrease in 2025 (83.0%) compared with 2024 (83.4%).",
+      "statement": "2025年，大不列颠16岁及以上人群中，从未使用电子烟的比例为83.0%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "大不列颠16岁及以上人群",
+      "value": 83.0,
+      "unit": "%",
+      "raw_value": "83.0%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_507_2",
+      "source_id": "OPN",
+      "locator": "L507",
+      "pinpoint": "7. Use of e-cigarettes",
+      "quote": "Those who have never used an e-cigarette continued to decrease in 2025 (83.0%) compared with 2024 (83.4%).",
+      "statement": "2024年，大不列颠16岁及以上人群中，从未使用电子烟的比例为83.4%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上人群",
+      "denominator": "大不列颠16岁及以上人群",
+      "value": 83.4,
+      "unit": "%",
+      "raw_value": "83.4%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_508_1",
+      "source_id": "OPN",
+      "locator": "L508-L509",
+      "pinpoint": "7. Use of e-cigarettes / Figure 8",
+      "quote": "Figure 8: The percentage of e-cigarette users increased between 2020 and 2025\nPercentage of e-cigarette users (daily or occasional), Great Britain, 2020 and 2025",
+      "statement": "图8比较大不列颠2020年和2025年的电子烟使用率。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_528_1",
+      "source_id": "OPN",
+      "locator": "L528",
+      "pinpoint": "7. Use of e-cigarettes / Figure 8 / E-cigarette users",
+      "quote": "E-cigarette users are daily and occasional users combined.",
+      "statement": "图8将每日和偶尔使用者合并为电子烟使用者。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计定义",
+      "kind": "definition",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "E-cigarette users"
+    },
+    {
+      "fact_id": "OPN_530_1",
+      "source_id": "OPN",
+      "locator": "L530",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Current and ex-smokers were more likely to report using an e-cigarette in 2025. A third of current smokers (33.8%) used e-cigarettes daily or occasionally, an increase from 2024 (32.8%). Among ex-smokers, 20.7% were e-cigarette users, similar to 2024 (20.8%).",
+      "statement": "2025年，当前吸烟者和已戒烟者较可能报告使用电子烟。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_530_2",
+      "source_id": "OPN",
+      "locator": "L530",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Current and ex-smokers were more likely to report using an e-cigarette in 2025. A third of current smokers (33.8%) used e-cigarettes daily or occasionally, an increase from 2024 (32.8%). Among ex-smokers, 20.7% were e-cigarette users, similar to 2024 (20.8%).",
+      "statement": "2025年，大不列颠16岁及以上当前卷烟吸烟者中，当前电子烟使用率（每日或偶尔）为33.8%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 33.8,
+      "unit": "%",
+      "raw_value": "33.8%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_530_3",
+      "source_id": "OPN",
+      "locator": "L530",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Current and ex-smokers were more likely to report using an e-cigarette in 2025. A third of current smokers (33.8%) used e-cigarettes daily or occasionally, an increase from 2024 (32.8%). Among ex-smokers, 20.7% were e-cigarette users, similar to 2024 (20.8%).",
+      "statement": "2024年，大不列颠16岁及以上当前卷烟吸烟者中，当前电子烟使用率（每日或偶尔）为32.8%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 32.8,
+      "unit": "%",
+      "raw_value": "32.8%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_530_4",
+      "source_id": "OPN",
+      "locator": "L530",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Current and ex-smokers were more likely to report using an e-cigarette in 2025. A third of current smokers (33.8%) used e-cigarettes daily or occasionally, an increase from 2024 (32.8%). Among ex-smokers, 20.7% were e-cigarette users, similar to 2024 (20.8%).",
+      "statement": "2025年，大不列颠16岁及以上已戒烟者（ex-smokers）中，当前电子烟使用率（每日或偶尔）为20.7%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "denominator": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "value": 20.7,
+      "unit": "%",
+      "raw_value": "20.7%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_530_5",
+      "source_id": "OPN",
+      "locator": "L530",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Current and ex-smokers were more likely to report using an e-cigarette in 2025. A third of current smokers (33.8%) used e-cigarettes daily or occasionally, an increase from 2024 (32.8%). Among ex-smokers, 20.7% were e-cigarette users, similar to 2024 (20.8%).",
+      "statement": "2024年，大不列颠16岁及以上已戒烟者（ex-smokers）中，当前电子烟使用率（每日或偶尔）为20.8%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "denominator": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "value": 20.8,
+      "unit": "%",
+      "raw_value": "20.8%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_531_1",
+      "source_id": "OPN",
+      "locator": "L531-L533",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Among current smokers:\n\nan estimated 16.8% were daily e-cigarette users, up from 15.7% in 2024",
+      "statement": "2025年，大不列颠16岁及以上当前卷烟吸烟者中，每日使用电子烟的比例为16.8%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 16.8,
+      "unit": "%",
+      "raw_value": "16.8%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_531_2",
+      "source_id": "OPN",
+      "locator": "L531-L533",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Among current smokers:\n\nan estimated 16.8% were daily e-cigarette users, up from 15.7% in 2024",
+      "statement": "2024年，大不列颠16岁及以上当前卷烟吸烟者中，每日使用电子烟的比例为15.7%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 15.7,
+      "unit": "%",
+      "raw_value": "15.7%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_531_3",
+      "source_id": "OPN",
+      "locator": "L531-L535",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Among current smokers:\n\nan estimated 16.8% were daily e-cigarette users, up from 15.7% in 2024\n\noccasional e-cigarette use was similar in 2025 (17.0%) compared with 2024 (17.1%)",
+      "statement": "2025年，大不列颠16岁及以上当前卷烟吸烟者中，偶尔使用电子烟的比例为17.0%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 17.0,
+      "unit": "%",
+      "raw_value": "17.0%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_531_4",
+      "source_id": "OPN",
+      "locator": "L531-L535",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Among current smokers:\n\nan estimated 16.8% were daily e-cigarette users, up from 15.7% in 2024\n\noccasional e-cigarette use was similar in 2025 (17.0%) compared with 2024 (17.1%)",
+      "statement": "2024年，大不列颠16岁及以上当前卷烟吸烟者中，偶尔使用电子烟的比例为17.1%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上当前卷烟吸烟者",
+      "denominator": "大不列颠16岁及以上当前卷烟吸烟者",
+      "value": 17.1,
+      "unit": "%",
+      "raw_value": "17.1%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_537_1",
+      "source_id": "OPN",
+      "locator": "L537-L539",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Among ex-smokers:\n\ndaily e-cigarette use decreased to 16.8% in 2025, from 17.3% in 2024",
+      "statement": "2025年，大不列颠16岁及以上已戒烟者（ex-smokers）中，每日使用电子烟的比例为16.8%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "denominator": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "value": 16.8,
+      "unit": "%",
+      "raw_value": "16.8%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_537_2",
+      "source_id": "OPN",
+      "locator": "L537-L539",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Among ex-smokers:\n\ndaily e-cigarette use decreased to 16.8% in 2025, from 17.3% in 2024",
+      "statement": "2024年，大不列颠16岁及以上已戒烟者（ex-smokers）中，每日使用电子烟的比例为17.3%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "denominator": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "value": 17.3,
+      "unit": "%",
+      "raw_value": "17.3%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_537_3",
+      "source_id": "OPN",
+      "locator": "L537-L541",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Among ex-smokers:\n\ndaily e-cigarette use decreased to 16.8% in 2025, from 17.3% in 2024\n\noccasional use increased to 3.9%, up from 3.5% in 2024",
+      "statement": "2025年，大不列颠16岁及以上已戒烟者（ex-smokers）中，偶尔使用电子烟的比例为3.9%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "denominator": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "value": 3.9,
+      "unit": "%",
+      "raw_value": "3.9%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_537_4",
+      "source_id": "OPN",
+      "locator": "L537-L541",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Among ex-smokers:\n\ndaily e-cigarette use decreased to 16.8% in 2025, from 17.3% in 2024\n\noccasional use increased to 3.9%, up from 3.5% in 2024",
+      "statement": "2024年，大不列颠16岁及以上已戒烟者（ex-smokers）中，偶尔使用电子烟的比例为3.5%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "denominator": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "value": 3.5,
+      "unit": "%",
+      "raw_value": "3.5%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_537_5",
+      "source_id": "OPN",
+      "locator": "L537-L543",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Among ex-smokers:\n\ndaily e-cigarette use decreased to 16.8% in 2025, from 17.3% in 2024\n\noccasional use increased to 3.9%, up from 3.5% in 2024\n\nthose reporting having previously used an e-cigarette increased to 13.5% from 11.1% in 2024",
+      "statement": "2025年，大不列颠16岁及以上已戒烟者（ex-smokers）中，报告过去使用过电子烟的比例为13.5%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "denominator": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "value": 13.5,
+      "unit": "%",
+      "raw_value": "13.5%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_537_6",
+      "source_id": "OPN",
+      "locator": "L537-L543",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Among ex-smokers:\n\ndaily e-cigarette use decreased to 16.8% in 2025, from 17.3% in 2024\n\noccasional use increased to 3.9%, up from 3.5% in 2024\n\nthose reporting having previously used an e-cigarette increased to 13.5% from 11.1% in 2024",
+      "statement": "2024年，大不列颠16岁及以上已戒烟者（ex-smokers）中，报告过去使用过电子烟的比例为11.1%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "denominator": "大不列颠16岁及以上已戒烟者（ex-smokers）",
+      "value": 11.1,
+      "unit": "%",
+      "raw_value": "11.1%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_546_1",
+      "source_id": "OPN",
+      "locator": "L546",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Around 2.9% (1.1 million) of those who had never smoked reported using an e-cigarette daily or occasionally, up from 2.7% (around 940,000) in 2024.",
+      "statement": "2025年，大不列颠16岁及以上从未吸烟者中，当前电子烟使用率（每日或偶尔）约为2.9%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上从未吸烟者",
+      "denominator": "大不列颠16岁及以上从未吸烟者",
+      "value": 2.9,
+      "unit": "%",
+      "raw_value": "2.9%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_546_2",
+      "source_id": "OPN",
+      "locator": "L546",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Around 2.9% (1.1 million) of those who had never smoked reported using an e-cigarette daily or occasionally, up from 2.7% (around 940,000) in 2024.",
+      "statement": "2024年，大不列颠16岁及以上从未吸烟者中，当前电子烟使用率（每日或偶尔）约为2.7%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上从未吸烟者",
+      "denominator": "大不列颠16岁及以上从未吸烟者",
+      "value": 2.7,
+      "unit": "%",
+      "raw_value": "2.7%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_546_3",
+      "source_id": "OPN",
+      "locator": "L546",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Around 2.9% (1.1 million) of those who had never smoked reported using an e-cigarette daily or occasionally, up from 2.7% (around 940,000) in 2024.",
+      "statement": "2025年，大不列颠16岁及以上从未吸烟者中，每日或偶尔使用电子烟的人数约为110万人。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上从未吸烟者",
+      "denominator": "不适用：该组人口估计数，不是比例",
+      "value": 1100000,
+      "unit": "人",
+      "raw_value": "1.1 million",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。原文约数，million 乘1000000，千分位逗号去除。"
+    },
+    {
+      "fact_id": "OPN_546_4",
+      "source_id": "OPN",
+      "locator": "L546",
+      "pinpoint": "7. Use of e-cigarettes / 吸烟状态",
+      "quote": "Around 2.9% (1.1 million) of those who had never smoked reported using an e-cigarette daily or occasionally, up from 2.7% (around 940,000) in 2024.",
+      "statement": "2024年，大不列颠16岁及以上从未吸烟者中，每日或偶尔使用电子烟的人数约为94万人。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上从未吸烟者",
+      "denominator": "不适用：该组人口估计数，不是比例",
+      "value": 940000,
+      "unit": "人",
+      "raw_value": "940,000",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。原文约数，million 乘1000000，千分位逗号去除。"
+    },
+    {
+      "fact_id": "OPN_547_1",
+      "source_id": "OPN",
+      "locator": "L547-L549",
+      "pinpoint": "7. Use of e-cigarettes / 性别与年龄",
+      "quote": "When looking at the whole population, whether they smoked cigarettes or not, people more likely to use an e-cigarette (daily or occasionally) were:\n\nmen (10.2%), compared with women (9.6%)",
+      "statement": "不区分卷烟吸烟状态时，男性电子烟使用率高于女性。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_551_1",
+      "source_id": "OPN",
+      "locator": "L551",
+      "pinpoint": "7. Use of e-cigarettes / 性别与年龄",
+      "quote": "people aged 25 to 34 years (16.4%), e-cigarette use among this age group has increased by 7.8 percentage points since 2020 (8.6%)",
+      "statement": "2020年，大不列颠16岁及以上25至34岁人群中，当前电子烟使用率（每日或偶尔）为8.6%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2020",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2020",
+      "population": "大不列颠16岁及以上25至34岁人群",
+      "denominator": "大不列颠16岁及以上25至34岁人群",
+      "value": 8.6,
+      "unit": "%",
+      "raw_value": "8.6%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_551_2",
+      "source_id": "OPN",
+      "locator": "L551",
+      "pinpoint": "7. Use of e-cigarettes / 性别与年龄",
+      "quote": "people aged 25 to 34 years (16.4%), e-cigarette use among this age group has increased by 7.8 percentage points since 2020 (8.6%)",
+      "statement": "2020至2025年，大不列颠16岁及以上25至34岁人群中，当前电子烟使用率（每日或偶尔）增幅为7.8个百分点。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2020至2025",
+      "population": "大不列颠16岁及以上25至34岁人群",
+      "denominator": "大不列颠16岁及以上25至34岁人群（两年分别为分母）",
+      "value": 7.8,
+      "unit": "个百分点",
+      "raw_value": "7.8 percentage points",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_553_1",
+      "source_id": "OPN",
+      "locator": "L553-L554",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "Figure 9: E-cigarette use has increased the most among people aged 25 to 34 years since 2020\nPercentage of e-cigarette users (daily or occasional) by age, Great Britain, 2020 to 2025",
+      "statement": "图9按年龄比较2020至2025年电子烟使用率，25至34岁组增幅最大。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_571_1",
+      "source_id": "OPN",
+      "locator": "L571",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "E-cigarette use (daily or occasional) decreased across all age groups between 2024 and 2025, except among people aged 25 to 34 years. E-cigarette use among this age group increased by 3.5 percentage points between 2024 (12.9%) and 2025 (16.4%). This increase means that, in 2025, people aged 25 to 34 years were most likely to use e-cigarettes, replacing those aged 16 to 24 years who had the highest prevalence of e-cigarette use between 2021 and 2024.",
+      "statement": "2025年，大不列颠16岁及以上25至34岁人群中，当前电子烟使用率（每日或偶尔）为16.4%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上25至34岁人群",
+      "denominator": "大不列颠16岁及以上25至34岁人群",
+      "value": 16.4,
+      "unit": "%",
+      "raw_value": "16.4%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_571_2",
+      "source_id": "OPN",
+      "locator": "L571",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "E-cigarette use (daily or occasional) decreased across all age groups between 2024 and 2025, except among people aged 25 to 34 years. E-cigarette use among this age group increased by 3.5 percentage points between 2024 (12.9%) and 2025 (16.4%). This increase means that, in 2025, people aged 25 to 34 years were most likely to use e-cigarettes, replacing those aged 16 to 24 years who had the highest prevalence of e-cigarette use between 2021 and 2024.",
+      "statement": "2024年，大不列颠16岁及以上25至34岁人群中，当前电子烟使用率（每日或偶尔）为12.9%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上25至34岁人群",
+      "denominator": "大不列颠16岁及以上25至34岁人群",
+      "value": 12.9,
+      "unit": "%",
+      "raw_value": "12.9%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_571_3",
+      "source_id": "OPN",
+      "locator": "L571",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "E-cigarette use (daily or occasional) decreased across all age groups between 2024 and 2025, except among people aged 25 to 34 years. E-cigarette use among this age group increased by 3.5 percentage points between 2024 (12.9%) and 2025 (16.4%). This increase means that, in 2025, people aged 25 to 34 years were most likely to use e-cigarettes, replacing those aged 16 to 24 years who had the highest prevalence of e-cigarette use between 2021 and 2024.",
+      "statement": "2024至2025年，大不列颠16岁及以上25至34岁人群中，当前电子烟使用率（每日或偶尔）增幅为3.5个百分点。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": null,
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "period": "2024至2025",
+      "population": "大不列颠16岁及以上25至34岁人群",
+      "denominator": "大不列颠16岁及以上25至34岁人群（两年分别为分母）",
+      "value": 3.5,
+      "unit": "个百分点",
+      "raw_value": "3.5 percentage points",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_571_4",
+      "source_id": "OPN",
+      "locator": "L571",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "E-cigarette use (daily or occasional) decreased across all age groups between 2024 and 2025, except among people aged 25 to 34 years. E-cigarette use among this age group increased by 3.5 percentage points between 2024 (12.9%) and 2025 (16.4%). This increase means that, in 2025, people aged 25 to 34 years were most likely to use e-cigarettes, replacing those aged 16 to 24 years who had the highest prevalence of e-cigarette use between 2021 and 2024.",
+      "statement": "2024至2025年，除25至34岁组外，其他年龄组电子烟使用率均下降。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_571_5",
+      "source_id": "OPN",
+      "locator": "L571",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "E-cigarette use (daily or occasional) decreased across all age groups between 2024 and 2025, except among people aged 25 to 34 years. E-cigarette use among this age group increased by 3.5 percentage points between 2024 (12.9%) and 2025 (16.4%). This increase means that, in 2025, people aged 25 to 34 years were most likely to use e-cigarettes, replacing those aged 16 to 24 years who had the highest prevalence of e-cigarette use between 2021 and 2024.",
+      "statement": "2025年电子烟使用率最高的是25至34岁组。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_571_6",
+      "source_id": "OPN",
+      "locator": "L571",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "E-cigarette use (daily or occasional) decreased across all age groups between 2024 and 2025, except among people aged 25 to 34 years. E-cigarette use among this age group increased by 3.5 percentage points between 2024 (12.9%) and 2025 (16.4%). This increase means that, in 2025, people aged 25 to 34 years were most likely to use e-cigarettes, replacing those aged 16 to 24 years who had the highest prevalence of e-cigarette use between 2021 and 2024.",
+      "statement": "2021至2024年电子烟使用率最高的是16至24岁组。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_572_1",
+      "source_id": "OPN",
+      "locator": "L572",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "The percentage of men aged 16 years and over who reported e-cigarette use was similar in 2025 compared with 2024 (10.2% and 10.1%, respectively). E-cigarette use decreased or remained the same among all male age groups, apart from men aged 25 to 34 years, where daily or occasional e-cigarette use rose to 14.4%, up from 12.0% in 2024.",
+      "statement": "2025年，大不列颠16岁及以上男性中，当前电子烟使用率（每日或偶尔）为10.2%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上男性",
+      "denominator": "大不列颠16岁及以上男性",
+      "value": 10.2,
+      "unit": "%",
+      "raw_value": "10.2%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_572_2",
+      "source_id": "OPN",
+      "locator": "L572",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "The percentage of men aged 16 years and over who reported e-cigarette use was similar in 2025 compared with 2024 (10.2% and 10.1%, respectively). E-cigarette use decreased or remained the same among all male age groups, apart from men aged 25 to 34 years, where daily or occasional e-cigarette use rose to 14.4%, up from 12.0% in 2024.",
+      "statement": "2024年，大不列颠16岁及以上男性中，当前电子烟使用率（每日或偶尔）为10.1%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上男性",
+      "denominator": "大不列颠16岁及以上男性",
+      "value": 10.1,
+      "unit": "%",
+      "raw_value": "10.1%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_572_3",
+      "source_id": "OPN",
+      "locator": "L572",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "The percentage of men aged 16 years and over who reported e-cigarette use was similar in 2025 compared with 2024 (10.2% and 10.1%, respectively). E-cigarette use decreased or remained the same among all male age groups, apart from men aged 25 to 34 years, where daily or occasional e-cigarette use rose to 14.4%, up from 12.0% in 2024.",
+      "statement": "2025年，大不列颠16岁及以上男性中的25至34岁人群中，当前电子烟使用率（每日或偶尔）为14.4%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上男性中的25至34岁人群",
+      "denominator": "大不列颠16岁及以上男性中的25至34岁人群",
+      "value": 14.4,
+      "unit": "%",
+      "raw_value": "14.4%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_572_4",
+      "source_id": "OPN",
+      "locator": "L572",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "The percentage of men aged 16 years and over who reported e-cigarette use was similar in 2025 compared with 2024 (10.2% and 10.1%, respectively). E-cigarette use decreased or remained the same among all male age groups, apart from men aged 25 to 34 years, where daily or occasional e-cigarette use rose to 14.4%, up from 12.0% in 2024.",
+      "statement": "2024年，大不列颠16岁及以上男性中的25至34岁人群中，当前电子烟使用率（每日或偶尔）为12.0%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上男性中的25至34岁人群",
+      "denominator": "大不列颠16岁及以上男性中的25至34岁人群",
+      "value": 12.0,
+      "unit": "%",
+      "raw_value": "12.0%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_572_5",
+      "source_id": "OPN",
+      "locator": "L572",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "The percentage of men aged 16 years and over who reported e-cigarette use was similar in 2025 compared with 2024 (10.2% and 10.1%, respectively). E-cigarette use decreased or remained the same among all male age groups, apart from men aged 25 to 34 years, where daily or occasional e-cigarette use rose to 14.4%, up from 12.0% in 2024.",
+      "statement": "2024至2025年，除25至34岁组外，男性各年龄组电子烟使用率下降或持平。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_573_1",
+      "source_id": "OPN",
+      "locator": "L573",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "Among women aged 16 years and over, e-cigarette use decreased to 9.6% in 2025, from 10.0% in 2024. The only age group not to see a decrease or remain the same was women aged 25 to 34 years, who had the highest percentage of e-cigarette users across all male and female age groups (18.3%).",
+      "statement": "2025年，大不列颠16岁及以上女性中，当前电子烟使用率（每日或偶尔）为9.6%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上女性",
+      "denominator": "大不列颠16岁及以上女性",
+      "value": 9.6,
+      "unit": "%",
+      "raw_value": "9.6%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_573_2",
+      "source_id": "OPN",
+      "locator": "L573",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "Among women aged 16 years and over, e-cigarette use decreased to 9.6% in 2025, from 10.0% in 2024. The only age group not to see a decrease or remain the same was women aged 25 to 34 years, who had the highest percentage of e-cigarette users across all male and female age groups (18.3%).",
+      "statement": "2024年，大不列颠16岁及以上女性中，当前电子烟使用率（每日或偶尔）为10.0%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2024",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2024",
+      "population": "大不列颠16岁及以上女性",
+      "denominator": "大不列颠16岁及以上女性",
+      "value": 10.0,
+      "unit": "%",
+      "raw_value": "10.0%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_573_3",
+      "source_id": "OPN",
+      "locator": "L573",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "Among women aged 16 years and over, e-cigarette use decreased to 9.6% in 2025, from 10.0% in 2024. The only age group not to see a decrease or remain the same was women aged 25 to 34 years, who had the highest percentage of e-cigarette users across all male and female age groups (18.3%).",
+      "statement": "2025年，大不列颠16岁及以上女性中的25至34岁人群中，当前电子烟使用率（每日或偶尔）为18.3%。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查统计",
+      "kind": "stat",
+      "date": "2025",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "period": "2025",
+      "population": "大不列颠16岁及以上女性中的25至34岁人群",
+      "denominator": "大不列颠16岁及以上女性中的25至34岁人群",
+      "value": 18.3,
+      "unit": "%",
+      "raw_value": "18.3%",
+      "method": "Opinions and Lifestyle Survey (OPN)，自报、加权（图6注）；样本量、缺失处理及置信区间未载。按原文数值，未换为小数比例。"
+    },
+    {
+      "fact_id": "OPN_573_4",
+      "source_id": "OPN",
+      "locator": "L573",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "Among women aged 16 years and over, e-cigarette use decreased to 9.6% in 2025, from 10.0% in 2024. The only age group not to see a decrease or remain the same was women aged 25 to 34 years, who had the highest percentage of e-cigarette users across all male and female age groups (18.3%).",
+      "statement": "2024至2025年，女性中仅25至34岁组电子烟使用率上升。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_573_5",
+      "source_id": "OPN",
+      "locator": "L573",
+      "pinpoint": "7. Use of e-cigarettes / Figure 9",
+      "quote": "Among women aged 16 years and over, e-cigarette use decreased to 9.6% in 2025, from 10.0% in 2024. The only age group not to see a decrease or remain the same was women aged 25 to 34 years, who had the highest percentage of e-cigarette users across all male and female age groups (18.3%).",
+      "statement": "2025年，按性别与年龄交叉分组，25至34岁女性电子烟使用率最高。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "调查观察",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 对 OPN 自报调查结果的描述性比较；本段无显著性检验，不推断因果。"
+    },
+    {
+      "fact_id": "OPN_580_1",
+      "source_id": "OPN",
+      "locator": "L580",
+      "pinpoint": "8. Definitions / Cigarette smokers who have quit",
+      "quote": "The Opinions and Lifestyle Survey (OPN) defines cigarette smokers who have quit (ex-smokers) as those who reported they do not currently smoke, even occasionally, but have previously smoked cigarettes regularly. This is provided as a proportion of those who have ever smoked cigarettes regularly.",
+      "statement": "OPN 的已戒烟者指过去经常吸卷烟、现在连偶尔吸烟也没有的人；戒烟比例以曾经经常吸卷烟者为分母。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计定义",
+      "kind": "definition",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Cigarette smokers who have quit"
+    },
+    {
+      "fact_id": "OPN_582_1",
+      "source_id": "OPN",
+      "locator": "L582",
+      "pinpoint": "8. Definitions / Confidence interval",
+      "quote": "A confidence interval uses the standard error to define a range in which the true population value is likely to lie. It reflects the uncertainty around a sample estimate, with lower and upper bounds indicating the possible values. Wider intervals suggest less precision, often because of greater standard error or lower sample size.",
+      "statement": "置信区间使用标准误确定总体真值可能落入的范围，区间越宽通常意味着估计越不精确。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计定义",
+      "kind": "definition",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Confidence interval"
+    },
+    {
+      "fact_id": "OPN_584_1",
+      "source_id": "OPN",
+      "locator": "L584",
+      "pinpoint": "8. Definitions / Current cigarette smokers",
+      "quote": "The Annual Population Survey (APS) defines current cigarette smokers as those who said they had ever smoked cigarettes regularly, and that they smoke cigarettes nowadays. As the first question focuses on regular smoking, some occasional or non-daily smokers may not be captured in the estimates for current smokers. The OPN defines current cigarette smokers as those who said they smoked cigarettes, even if occasionally. Current cigarette smokers are provided as a proportion of those in the population.",
+      "statement": "APS 的当前卷烟吸烟者须自报曾经经常吸卷烟且现在仍吸卷烟。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计定义",
+      "kind": "definition",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Current cigarette smokers"
+    },
+    {
+      "fact_id": "OPN_584_2",
+      "source_id": "OPN",
+      "locator": "L584",
+      "pinpoint": "8. Definitions / Current cigarette smokers",
+      "quote": "The Annual Population Survey (APS) defines current cigarette smokers as those who said they had ever smoked cigarettes regularly, and that they smoke cigarettes nowadays. As the first question focuses on regular smoking, some occasional or non-daily smokers may not be captured in the estimates for current smokers. The OPN defines current cigarette smokers as those who said they smoked cigarettes, even if occasionally. Current cigarette smokers are provided as a proportion of those in the population.",
+      "statement": "OPN 的当前卷烟吸烟者包括自报偶尔吸卷烟者；当前吸烟率以相应人口为分母。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计定义",
+      "kind": "definition",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Current cigarette smokers"
+    },
+    {
+      "fact_id": "OPN_586_1",
+      "source_id": "OPN",
+      "locator": "L586",
+      "pinpoint": "8. Definitions / Current e-cigarette users",
+      "quote": "The OPN defines current e-cigarette users as those who said they currently use e-cigarettes, a vaping device, or both. Current e-cigarette users are provided as a proportion of those in the population.",
+      "statement": "OPN 的当前电子烟使用者指自报当前使用电子烟、雾化设备或两者的人；使用率以相应人口为分母。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计定义",
+      "kind": "definition",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "summary"
+      ],
+      "term": "Current e-cigarette users"
+    },
+    {
+      "fact_id": "OPN_588_1",
+      "source_id": "OPN",
+      "locator": "L588",
+      "pinpoint": "8. Definitions / Survey mode",
+      "quote": "Survey mode is the method that is used to collect information from respondents. There are different types of survey mode, such as face-to-face, telephone, online and mixed mode.",
+      "statement": "调查方式指从受访者收集资料的方法，例如面访、电话、线上或混合方式。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计定义",
+      "kind": "definition",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "term": "Survey mode"
+    },
+    {
+      "fact_id": "OPN_584_3",
+      "source_id": "OPN",
+      "locator": "L584",
+      "pinpoint": "8. Definitions",
+      "quote": "The Annual Population Survey (APS) defines current cigarette smokers as those who said they had ever smoked cigarettes regularly, and that they smoke cigarettes nowadays. As the first question focuses on regular smoking, some occasional or non-daily smokers may not be captured in the estimates for current smokers. The OPN defines current cigarette smokers as those who said they smoked cigarettes, even if occasionally. Current cigarette smokers are provided as a proportion of those in the population.",
+      "statement": "APS 首问要求曾经经常吸烟，可能漏计部分偶尔或非每日吸烟者。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_594_1",
+      "source_id": "OPN",
+      "locator": "L594-L596",
+      "pinpoint": "9. Data on smoking and e-cigarettes",
+      "quote": "Smoking behaviours and e-cigarette use in England and Great Britain\nReleased on 6 October 2026| Dataset\nAnnual data on the proportion of adults in England and Great Britain who smoke cigarettes, cigarette consumption, the proportion who have never smoked cigarettes, the proportion of smokers who have quit, and e-cigarette use, by different characteristics such as age, sex and cigarette smoking status.",
+      "statement": "公报列明《Smoking behaviours and e-cigarette use in England and Great Britain》的年度数据集发布日期为2026-10-06。",
+      "jurisdiction": "英格兰及大不列颠",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2026-10-06",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "event_type": "年度数据集发布",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_597_1",
+      "source_id": "OPN",
+      "locator": "L597-L599",
+      "pinpoint": "9. Data on smoking and e-cigarettes",
+      "quote": "Smoking habits in the UK and its constituent countries\nReleased on 6 October 2026| Dataset\nAnnual data and annual historical data on the proportion of adults who currently smoke, the proportion of ex-smokers and the proportion of those who have never smoked, by sex and age.",
+      "statement": "公报列明《Smoking habits in the UK and its constituent countries》的年度及历史数据集发布日期为2026-10-06。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2026-10-06",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "event_type": "年度及历史数据集发布",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_626_1",
+      "source_id": "OPN",
+      "locator": "L626-L628",
+      "pinpoint": "11. Quality, methods and data sources",
+      "quote": "Adult smoking habits in the UK methodology\nMethodology | Released on 4 November 2025\nMethodology information for the Adult smoking habits in the UK annual statistical bulletin.",
+      "statement": "公报列明《Adult smoking habits in the UK methodology》的方法说明发布日期为2025-11-04。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2025-11-04",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline",
+        "structure"
+      ],
+      "event_type": "方法说明发布",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_632_1",
+      "source_id": "OPN",
+      "locator": "L632-L634",
+      "pinpoint": "11. Quality, methods and data sources",
+      "quote": "Annual Population Survey quality and methodology information (QMI)\nMethodology | Released on 6 February 2026\nQuality and methodology information for the Annual Population Survey. Includes strengths and limitations, methods, and data uses and users.",
+      "statement": "公报列明《Annual Population Survey quality and methodology information (QMI)》的调查质量与方法说明发布日期为2026-02-06。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2026-02-06",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline",
+        "structure"
+      ],
+      "event_type": "调查质量与方法说明发布",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_635_1",
+      "source_id": "OPN",
+      "locator": "L635-L637",
+      "pinpoint": "11. Quality, methods and data sources",
+      "quote": "Opinions and Lifestyle Survey quality and methodology information (QMI)\nMethodology | Released on 16 May 2025\nQuality and methodology information for the Opinions and Lifestyle Survey. Includes strengths and limitations, recent improvements and quality characteristics.",
+      "statement": "公报列明《Opinions and Lifestyle Survey quality and methodology information (QMI)》的调查质量与方法说明发布日期为2025-05-16。",
+      "jurisdiction": "英国大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2025-05-16",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline",
+        "structure"
+      ],
+      "event_type": "调查质量与方法说明发布",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_651_1",
+      "source_id": "OPN",
+      "locator": "L651-L653",
+      "pinpoint": "12. Related links",
+      "quote": "Smoking prevalence in the UK and the impact of data collection changes: 2020\nBulletin | Released 7 December 2021\nImpact that the coronavirus (COVID-19) pandemic has had on data collection, how this has influenced estimates of smoking prevalence and the comparability of these estimates.",
+      "statement": "公报列明《Smoking prevalence in the UK and the impact of data collection changes: 2020》的统计公报发布日期为2021-12-07。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2021-12-07",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "event_type": "统计公报发布",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_654_1",
+      "source_id": "OPN",
+      "locator": "L654-L656",
+      "pinpoint": "12. Related links",
+      "quote": "10 Year Health Plan for England: fit for the future\nPolicy paper | Last updated 30 July 2025\nA policy paper setting out the previous Labour government's 10-year Health Plan for England.",
+      "statement": "公报列明《10 Year Health Plan for England: fit for the future》的政策文件更新日期为2025-07-30。",
+      "jurisdiction": "英格兰",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2025-07-30",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "event_type": "政策文件更新",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_594_2",
+      "source_id": "OPN",
+      "locator": "L594-L596",
+      "pinpoint": "9. Data on smoking and e-cigarettes",
+      "quote": "Smoking behaviours and e-cigarette use in England and Great Britain\nReleased on 6 October 2026| Dataset\nAnnual data on the proportion of adults in England and Great Britain who smoke cigarettes, cigarette consumption, the proportion who have never smoked cigarettes, the proportion of smokers who have quit, and e-cigarette use, by different characteristics such as age, sex and cigarette smoking status.",
+      "statement": "英格兰及大不列颠年度数据集按年龄、性别和卷烟吸烟状态等特征提供电子烟使用数据。",
+      "jurisdiction": "英格兰及大不列颠",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_605_1",
+      "source_id": "OPN",
+      "locator": "L605",
+      "pinpoint": "10. Data from other statistics producers",
+      "quote": "Other statistics producers in each of the devolved countries of the UK also publish statistics on adult smoking habits. These data are used to track progress against their targets to reduce smoking.",
+      "statement": "英国各构成地区的其他统计发布者也发布成人吸烟数据，用于追踪减烟目标进展。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_608_1",
+      "source_id": "OPN",
+      "locator": "L608-L618",
+      "pinpoint": "10. Data from other statistics producers",
+      "quote": "Health Survey for England from NHS Digital\n\nHealth Survey Northern Ireland from Northern Ireland Department of Health\n\nNational Survey for Wales from the Welsh Government\n\nScottish Health Survey from the Scottish Government\n\nSmoking, Drinking and Drug Use among Young People in England from NHS Digital\n\nThese statistics are not comparable with ONS data, as they use different survey questions and samples.",
+      "statement": "第10节列举的五项调查使用的问题与样本不同，ONS 明示其统计结果与 ONS 数据不可比。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_640_1",
+      "source_id": "OPN",
+      "locator": "L640",
+      "pinpoint": "11. Quality, methods and data sources",
+      "quote": "These statistics are labelled as \"official statistics\". They are based on information from the Annual Population Survey (APS) and the Opinions and Lifestyle Survey (OPN).",
+      "statement": "公报将基于 APS 和 OPN 的统计标为“official statistics”（官方统计）。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "structure"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_641_1",
+      "source_id": "OPN",
+      "locator": "L641",
+      "pinpoint": "11. Quality, methods and data sources",
+      "quote": "On 9 October 2024, statistics produced from the APS had their accreditation suspended and were redesignated as  official statistics in development until further review. This was because of ongoing challenges with the response rates, levels and weighting approach of the APS.",
+      "statement": "APS 统计的认证于2024年10月9日暂停，改列为“official statistics in development”，等待进一步审查。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2024-10-09",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline",
+        "needs",
+        "structure"
+      ],
+      "event_type": "统计认证暂停",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_641_2",
+      "source_id": "OPN",
+      "locator": "L641",
+      "pinpoint": "11. Quality, methods and data sources",
+      "quote": "On 9 October 2024, statistics produced from the APS had their accreditation suspended and were redesignated as  official statistics in development until further review. This was because of ongoing challenges with the response rates, levels and weighting approach of the APS.",
+      "statement": "公报将 APS 认证暂停归因于应答率、水平及加权方法方面的持续困难。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "needs",
+        "structure"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_642_1",
+      "source_id": "OPN",
+      "locator": "L642",
+      "pinpoint": "11. Quality, methods and data sources",
+      "quote": "On 11 August 2026, the Office for National Statistics (ONS) wrote a letter to the Office for Statistics Regulation (OSR) stating that LFS and APS-derived outputs that are currently official statistics in development will move to official statistics . We will not be seeking reaccreditation. Instead, our priority is for outputs based on the Transformed Labour Force Survey (TLFS) - the online-first sustainable replacement for the LFS and APS - to achieve the standards required to become accredited official statistics , and for the OSR to consider their accreditation at the earliest opportunity.",
+      "statement": "ONS 于2026年8月11日致函统计监管办公室（OSR），表示处于发展阶段的 LFS 和 APS 产出将转为官方统计；该日为发函日。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2026-08-11",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline",
+        "needs",
+        "structure"
+      ],
+      "event_type": "统计分类意向函",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    },
+    {
+      "fact_id": "OPN_642_2",
+      "source_id": "OPN",
+      "locator": "L642",
+      "pinpoint": "11. Quality, methods and data sources",
+      "quote": "On 11 August 2026, the Office for National Statistics (ONS) wrote a letter to the Office for Statistics Regulation (OSR) stating that LFS and APS-derived outputs that are currently official statistics in development will move to official statistics . We will not be seeking reaccreditation. Instead, our priority is for outputs based on the Transformed Labour Force Survey (TLFS) - the online-first sustainable replacement for the LFS and APS - to achieve the standards required to become accredited official statistics , and for the OSR to consider their accreditation at the earliest opportunity.",
+      "statement": "ONS 表示不寻求对上述 LFS 和 APS 产出重新认证。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "needs",
+        "structure"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_642_3",
+      "source_id": "OPN",
+      "locator": "L642",
+      "pinpoint": "11. Quality, methods and data sources",
+      "quote": "On 11 August 2026, the Office for National Statistics (ONS) wrote a letter to the Office for Statistics Regulation (OSR) stating that LFS and APS-derived outputs that are currently official statistics in development will move to official statistics . We will not be seeking reaccreditation. Instead, our priority is for outputs based on the Transformed Labour Force Survey (TLFS) - the online-first sustainable replacement for the LFS and APS - to achieve the standards required to become accredited official statistics , and for the OSR to consider their accreditation at the earliest opportunity.",
+      "statement": "ONS 表示优先推动转型劳动力调查（Transformed Labour Force Survey，TLFS）产出达到官方统计认证标准。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计来源与质量",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "needs",
+        "structure"
+      ],
+      "method": "ONS 公报对调查口径的说明；未核底层数据。"
+    },
+    {
+      "fact_id": "OPN_657_1",
+      "source_id": "OPN",
+      "locator": "L657-L659",
+      "pinpoint": "12. Related links",
+      "quote": "Tobacco and Vapes Act 2026\nLegislation | 29 April 2026\nAn act to make provision about the supply of tobacco, vapes and other products, including provision prohibiting the sale of tobacco to people born on or after 1 January 2009.",
+      "statement": "相关链接将《Tobacco and Vapes Act 2026》标注为2026年4月29日，所述出生日期销售限制指烟草，不能据此认定电子烟适用同一限制。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "法规索引",
+      "kind": "observation",
+      "date": null,
+      "topics": [
+        "age",
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "important-laws",
+        "needs",
+        "sources"
+      ],
+      "method": "仅核对第12节链接摘要；未见法规正式编号、文本、地域条款及生效安排，不作为正式法规抽取。"
+    },
+    {
+      "fact_id": "OPN_665_1",
+      "source_id": "OPN",
+      "locator": "L665",
+      "pinpoint": "13. Cite this page",
+      "quote": "Office for National Statistics (ONS), released 6 October 2026, ONS website, statistical article, Adult smoking habits in the UK: 2025",
+      "statement": "英国国家统计局（Office for National Statistics，ONS）于2026年10月6日发布《Adult smoking habits in the UK: 2025》。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）、电子烟及雾化设备（e-cigarettes / vaping device）",
+      "family": "统计来源与质量",
+      "kind": "event",
+      "date": "2026-10-06",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "timeline"
+      ],
+      "event_type": "统计文章发布",
+      "legal_status": "不适用：统计发布或调查管理事项，不是法规生效日。"
+    }
+  ],
+  "origin_id": "ONS:Adult-smoking-habits-in-the-UK:2025",
+  "version_status": "uncertain",
+  "version_basis": "L663-L665 列明 ONS、文章题名及发布日期 2026-10-06；L594-L599 两项数据集同日发布。指定快照哈希 b4c3f1d0d62b2f21fdaba49f2d54ea37ef3344c92faef46d46b87d728d23a721。发布早于截点 2026-12-22，但片段不含抓取时间及修订、更正记录，不能核实截点版本。",
+  "dataset_id": "ONS:Opinions-and-Lifestyle-Survey:Smoking-behaviours-and-e-cigarette-use-in-England-and-Great-Britain:2026-10-06",
+  "gap": "已读 L435-L720，抽取图6至9的可见口径、正文数值、定义、方法及发布信息。dataset_id 用于主要 OPN 电子烟系列，不指 APS 或其他调查。L435 缺上文，未核 L1-L434；图表嵌入代码不含完整数据，未核第9节数据文件、第11节方法附件、样本与误差及修订历史。重复数值只录一次；L506、L545 的可能行为转变不作已证实个体轨迹。排除网页控件、页脚、联系方式和无具体结果的链接；L476、L657-L659 仅供追索政策原文，不证明法规效力。"
+}

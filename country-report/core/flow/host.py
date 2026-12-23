@@ -63,6 +63,22 @@ def host_json(text: str, label: str) -> dict:
     return data
 
 
+def host_research_json(api, stage: str, prompt: str, label: str) -> dict:
+    """主持研究返回 JSON 对象。解析失败时带反馈重试，最多三次。"""
+    from ..remote.respond import research_text
+    feedback = ""
+    last = None
+    for attempt in range(3):
+        try:
+            return host_json(research_text(api, stage, prompt + feedback), label)
+        except SystemExit as exc:
+            last = exc
+            logger.warning("%s 第 %d 次未返回合法 JSON", label, attempt + 1)
+            feedback = ("\n上一轮没有返回合法 JSON 对象。请只输出一个完整 JSON 对象，"
+                        f"不要围栏或其他文字。错误：{exc}")
+    raise last
+
+
 # ---------------------------------------------------------------------------
 # 阶段注册表：喂什么规则、交什么产物、过什么校验
 # ---------------------------------------------------------------------------
@@ -75,6 +91,7 @@ STAGES: dict[str, dict] = {
         "dir": "02_a1",
         "refs": ["references/contract.md", "references/methods.md",
                  "references/liquid-vaping.md", "references/v21-structure-contract.md",
+                 "references/tagging-v32/protocol.md", "references/market-bridge/protocol.md",
                  "assets/vocab.liquid-vaping.json"],
         "inputs": ["01_k0/core_brief.json"],
         "outputs": {"bundle": "a1_bundle.json"},
@@ -155,7 +172,8 @@ STAGES: dict[str, dict] = {
         "outputs": {"inventory": "inventory.json"},
         # seal 冻结 content_hash 后再 validate（合同：哈希覆盖除 snapshot 外全部内容）
         "post": [("02_mi08-policy/policy-landscape", "scripts/inventory.py", ["seal", "{file}"])],
-        "validators": [("02_mi08-policy/policy-landscape", "scripts/inventory.py", ["validate", "{file}"])],
+        "validators": [("02_mi08-policy/policy-landscape", "scripts/inventory.py",
+                        ["validate", "{file}", "--require-survey"])],
         "state": "inventory.json",
         "brief": "为该国电子烟政策建轻量版图：只确定研究哪些官方来源（制度权限图/业务价值链/"
                  "政策生命周期三条线索查漏），不交条款解释、不做逐法深研；缺口允许存在但必须可见可交接。",
@@ -215,7 +233,7 @@ seal 冻结 content_hash 再 validate 校验）：
         # 归族覆盖是机械可算量：模型可能遗漏条目，落盘后按版图 policy_family_id
         # 补全（同 compute_matches「模型不自证」口径，method.md 第 6 步）
         "post": [("02_mi08-policy/policy", "scripts/cover_law_families.py", ["{ws}"])],
-        "validators": [],
+        "validators": [("02_mi08-policy/policy-world", "scripts/validate_engine_stage.py", ["{ws}"])],
         "state": "snapshot.json",
         "brief": "对版图内该国电子烟核心法规逐法采集（条款/六状态/日期/执行），写成引擎可直接"
                  "消费的 A 阶段产物：冻结快照、约束记录、产品原型、双窗口趋势、法规族与逐法档案。",
@@ -231,7 +249,7 @@ seal 冻结 content_hash 再 validate 校验）：
      condition_label/certainty(deep|catalog|new；candidate 一律写 note)/refs(政策ID，用；分隔，只可引用
      snapshot.policies 的 policy_id 或版图 inventory 的条目；本轮新发现不在此引，转交第 7 步)。
      when/unless/ambiguous_if 的每个值必须是共享本体（references/shared/product-ontology.yaml，已附）
-     该属性允许值的字符串数组（如 {"battery_rechargeable": ["no"]}）；不写布尔、不写裸字符串、
+     该属性允许值的字符串数组（如 {"battery_rechargeable": ["contains_non_rechargeable"]}）；不写布尔、不写裸字符串、
      不写本体没有的取值（如「待核」——不确定写进 note 或 condition_label，不进条件键）。
    - families 四键齐全（directory/flavor/disposable/origin，无则空数组）：directory 行
      [辖区, 成法年, gate_from, eligibility, status, certainty, refs, note]；flavor 行
@@ -278,7 +296,10 @@ seal 冻结 content_hash 再 validate 校验）：
         "validators": [("02_mi08-policy/product-implications", "scripts/product_needs.py",
                         ["validate", "{file}"]),
                        ("02_mi08-policy/product-implications", "scripts/needs_v3.py",
-                        ["{file}", "{ws}/06_policy-world/constraints.json"])],
+                        ["{file}", "{ws}/06_policy-world/constraints.json"]),
+                       ("02_mi08-policy/product-implications", "scripts/validate_implications.py",
+                        ["{implications}", "{file}", "{ws}/06_policy-world/constraints.json",
+                         "{ws}/06_policy-world/archetypes.json"])],
         "state": "b3_run.json",
         "brief": "从本轮约束记录出发做政策驱动的产品含义：触发扫描覆盖全部约束家族，产 B-I 设计空间、"
                  "B-II 市场结构、B-III 需求（2.2 合同）与本轮新增检索项；核心需求允许为零，但每部政策必须有去向。",
@@ -416,7 +437,13 @@ def _run_scripts(spec: dict, ws: Path, paths: dict[str, Path], key: str) -> None
     state_key = next((k for k, name in spec["outputs"].items() if name == spec["state"]), None)
     for pkg, script, argv in spec.get(key, []):
         target = paths.get(state_key) if state_key else None
-        args = [a.replace("{file}", str(target)).replace("{ws}", str(ws)) for a in argv]
+        repl = {"{file}": str(target) if target else "", "{ws}": str(ws)}
+        repl.update({"{%s}" % name: str(path) for name, path in paths.items()})
+        args = []
+        for item in argv:
+            for token, value in repl.items():
+                item = item.replace(token, value)
+            args.append(item)
         result = subprocess.run(
             [sys.executable, str(_EXPERT_GROUP / pkg / script), *args],
             capture_output=True, text=True, encoding="utf-8", errors="replace")
@@ -449,7 +476,6 @@ def run_stage(country: str, stage: str, as_of: str, api, repair: str | None = No
     ``repair`` 非空时在提示尾部追加修复指令：校验判出缺陷后的定向重跑，
     只修缺陷、保持其余 ID 稳定，避免全量重跑时无关内容漂移。
     """
-    from ..remote.respond import research_text  # 延迟导入，避免无 API 时加载
     if stage not in STAGES:
         raise SystemExit(f"未知阶段：{stage}（已注册：{sorted(STAGES)}）")
     spec = STAGES[stage]
@@ -461,8 +487,7 @@ def run_stage(country: str, stage: str, as_of: str, api, repair: str | None = No
         name = policy_input(api, ws, country, as_of)
         spec = dict(spec, inputs=[name if k == "05_facts" else k for k in spec["inputs"]])
     prompt = _prompt(country, stage, spec, ws, as_of, repair=repair)
-    envelope = host_json(research_text(api, stage, prompt),
-                         f"{stage} 产物")
+    envelope = host_research_json(api, stage, prompt, f"{stage} 产物")
     paths = _write_outputs(ws, spec, envelope, as_of)
     _run_scripts(spec, ws, paths, "post")
     _run_scripts(spec, ws, paths, "validators")

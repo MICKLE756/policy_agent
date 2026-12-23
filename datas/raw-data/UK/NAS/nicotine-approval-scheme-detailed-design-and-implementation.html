@@ -1,0 +1,1557 @@
+
+
+<!DOCTYPE html>
+<html class="govuk-template" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title lang="en">Nicotine Approval Scheme: detailed design and implementation - GOV.UK</title>
+
+    <script src="/assets/frontend/govuk_publishing_components/vendor/lux/lux-measurer-d66192b1b665d415e1874e49a48138b7ae339548aa6cdb8687c7f9933e72b969.js" async="async"></script>
+    <script src="/assets/frontend/govuk_publishing_components/rum-custom-data-b9e1806d1da2fa8ef1855d01aa71ba5eb0afc010dd2c4de3672cc7c7a39b0c8c.js" type="module"></script>
+    <script src="/assets/frontend/govuk_publishing_components/rum-loader-a65b10e18ceeba3bd8a2eac507c7f2c513cdc82f35097df903fdea87f1dc2e33.js" async="async" data-lux-reporter-script="/assets/frontend/govuk_publishing_components/vendor/lux/lux-reporter-8a58c323b36d73e12262d8c5e96fc3d791430130a1867da29d56ffacca960a0e.js"></script>
+
+    <meta name="govuk:components_gem_version" content="72.2.0">
+    <script src="/assets/frontend/govuk_publishing_components/load-analytics-d5c92d4ce9f98141170a466427da86ca1ff62f234637bf0776121e6df57b3b67.js" type="module"></script>
+
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="8ccU6l4K7V15S_sLKreS3BcJ20smfPd_b4tOGNMPf_5nfJmSoEMbJWw7n663gJ4oqqZXWKl4HK2CsOlNYjua1w" />
+
+    <link rel="stylesheet" href="/assets/frontend/application-1376bdbf8c2fa7e39fd6c350d5207cbd7d54ba8ff5258666872541b129f50a0f.css" media="all" />
+    <link rel="icon" sizes="48x48" href="/assets/frontend/favicon-24f9fbe064118d58937932e73edafd1d50cb60f7bd84f52308382a309bc2d655.ico">
+    <link rel="icon" sizes="any" href="/assets/frontend/favicon-d962d21b5bb443f546c097ea21b567cde639adef7370da45be5e349ba8d62d33.svg" type="image/svg+xml">
+    <link rel="mask-icon" href="/assets/frontend/govuk-icon-mask-cdf4265165f8d7f9eec54aa2c1dfbb3d8b6d297c5d7919f0313e0836a5804bb6.svg" color="#1d70b8">
+    <link rel="apple-touch-icon" href="/assets/frontend/govuk-icon-180-be61c7a71ccf37f253ddaf9fc1d6853246b36cd8a1307c9261f0c7229bb6d145.png">
+
+    <meta name="theme-color" content="#1d70b8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:image" content="https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png">
+
+      
+<script type="application/ld+json">
+  {
+  "@context": "http://schema.org",
+  "@type": "FAQPage",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation"
+  },
+  "name": "Nicotine Approval Scheme: detailed design and implementation",
+  "datePublished": "2026-10-28T13:49:43+00:00",
+  "dateModified": "2026-11-12T17:19:41+00:00",
+  "text": null,
+  "publisher": {
+    "@type": "Organization",
+    "name": "GOV.UK",
+    "url": "https://www.gov.uk",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-logo-b8553f688131fad665e52a8c2df7633f9cd1c0fffb9f69703cc68c728e7b3b74.png"
+    }
+  },
+  "image": [
+    "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-schema-placeholder-1x1-2672c0fb7a5d5f947d880522c509ebe7f2be090885883cc94418f6860e812e15.png",
+    "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-schema-placeholder-4x3-194fde4197f00e669f6f52c182df2ed707bfb2024c9ef39f7a2ed20da62b90eb.png",
+    "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-schema-placeholder-16x9-30e6c0e035636ee6b9dc72ae254bcd4a925182805afe7c5b7170cf2394894b28.png"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "HM Revenue \u0026 Customs",
+    "url": "https://www.gov.uk/government/organisations/hm-revenue-customs"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Summary",
+      "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#summary",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#summary",
+        "text": "\u003ch3 id=\"subject-of-this-consultation\"\u003eSubject of this consultation\u003c/h3\u003e\u003cp\u003eThis consultation seeks views on the detailed design of a Nicotine Approval Scheme (\u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e).\u003c/p\u003e\u003cp\u003eThe scheme will introduce controls on specified activities involving high strength nicotine to reduce the risk of illicit vaping product manufacture and protect Vaping Products Duty (\u003cabbr title=\"Vaping Products Duty\"\u003eVPD\u003c/abbr\u003e) Revenue.\u003c/p\u003e\u003ch3 id=\"scope-of-this-consultation\"\u003eScope of this consultation\u003c/h3\u003e\u003cp\u003eIn April 2025, the government announced its intention to introduce controls on the supply of nicotine through a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e.\u003c/p\u003e\u003cp\u003eThis consultation seeks views on how the scheme should operate, and how it can be made effective, proportionate and deliverable.\u003c/p\u003e\u003cp\u003eThis consultation will also help to determine the legal definitions of the products that fall within the scheme, including high strength nicotine.\u003c/p\u003e\u003cp\u003eThis consultation does not seek views on whether controls on high strength nicotine are needed.\u003c/p\u003e\u003ch3 id=\"who-should-read-this\"\u003eWho should read this\u003c/h3\u003e\u003cp\u003eIndividuals or organisations interested in the policy scope and who feel they may be affected by the scheme or have a particular interest in the vaping and wider nicotine industries.\u003c/p\u003e\u003ch3 id=\"duration\"\u003eDuration\u003c/h3\u003e\u003cp\u003eThe consultation will run for 12 weeks, starting 28 October 2026 and ending 20 January 2027.\u003c/p\u003e\u003ch3 id=\"how-to-respond-or-enquire-about-this-consultation\"\u003eHow to respond or enquire about this consultation\u003c/h3\u003e\u003cp\u003eResponses to or queries about this consultation can be sent by email to \u003ca href=\"mailto:vapingproductsduty@hmrc.gov.uk\"\u003evapingproductsduty@hmrc.gov.uk\u003c/a\u003e or by post to:\u003c/p\u003e\u003cdiv class=\"address\"\u003e\u003cdiv class=\"adr org fn\"\u003e\u003cp\u003e\nVaping Policy Team\u003cbr\u003eFourth Floor West\u003cbr\u003eTrinity Bridge House\u003cbr\u003e2 Dearmans Place\u003cbr\u003eSalford\u003cbr\u003eM3 5BS\n\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e\u003ch3 id=\"additional-ways-to-be-involved\"\u003eAdditional ways to be involved\u003c/h3\u003e\u003cp\u003eHM Revenue and Customs (\u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e) will also be engaging with industry forums to gather views.\u003c/p\u003e\u003ch3 id=\"after-the-consultation\"\u003eAfter the consultation\u003c/h3\u003e\u003cp\u003eResponses will be considered in refining the design of the scheme and the government will then publish a formal response document.\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "1. Executive summary",
+      "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#executive-summary",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#executive-summary",
+        "text": "\u003ch3 id=\"the-case-for-a-nicotine-approval-scheme\"\u003eThe case for a Nicotine Approval Scheme\u003c/h3\u003e\u003cp\u003e\u003cabbr title=\"Vaping Products Duty\"\u003eVPD\u003c/abbr\u003e came into force on 1 October 2026. It applies to vaping liquids produced in or imported into the UK.\u003c/p\u003e\u003cp\u003eThe introduction of \u003cabbr title=\"Vaping Products Duty\"\u003eVPD\u003c/abbr\u003e creates a potential incentive for illicit domestic manufacture of vaping products. This risks undermining \u003cabbr title=\"Vaping Products Duty\"\u003eVPD\u003c/abbr\u003e revenue, placing compliant businesses at a competitive disadvantage and increasing opportunities for criminal activity within vaping product supply chains.\u003c/p\u003e\u003cp\u003eIn its response to the technical consultation on compliance measures for \u003cabbr title=\"Vaping Products Duty\"\u003eVPD\u003c/abbr\u003e, the government announced its intention to introduce a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e. The objective of the scheme is to reduce opportunities for illicit domestic manufacture by introducing controls on the supply and handling of high-strength nicotine, reducing the risk that compliant businesses are undermined by illicit operators.\u003c/p\u003e\u003ch3 id=\"proposed-approach\"\u003eProposed approach\u003c/h3\u003e\u003cp\u003eThe government is consulting on the design of a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e, under which businesses and individuals would require \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e approval before carrying out specified activities. These activities would involve high-strength nicotine above a defined concentration threshold, unless an exemption is applied.\u003c/p\u003e\u003cp\u003eThe consultation seeks views on:\u003c/p\u003e\u003cul\u003e\n  \u003cli\u003ethe proposed nicotine concentration threshold at which controls will apply\u003c/li\u003e\n  \u003cli\u003ethe forms of nicotine within scope of the scheme\u003c/li\u003e\n  \u003cli\u003ethe activities that will require approval, such as purchasing, importing, supplying, storing and transporting high-strength nicotine\u003c/li\u003e\n  \u003cli\u003ewhether any exemptions should apply where the risk of diversion is low\u003c/li\u003e\n  \u003cli\u003ethe approval process, including eligibility requirements and fit and proper checks\u003c/li\u003e\n  \u003cli\u003erecord-keeping requirements and supply chain due diligence obligations\u003c/li\u003e\n  \u003cli\u003ethe enforcement framework, including penalties for non-compliance\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003eThe government is also seeking evidence on the potential impacts of the scheme, including the number and types of persons likely to be affected, current business practices, and the likely administrative and compliance costs.\u003c/p\u003e\u003ch3 id=\"purpose-of-this-consultation\"\u003ePurpose of this consultation\u003c/h3\u003e\u003cp\u003eThe government aims to design a scheme that is effective in tackling illicit domestic manufacture of high-strength nicotine, while remaining proportionate and workable for affected businesses and individuals.\u003c/p\u003e\u003cp\u003eResponses to this consultation will inform decisions on legal definitions, the final policy design, impact assessment and future legislation required to implement a Nicotine Approval Scheme.\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2. Introduction",
+      "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#introduction",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#introduction",
+        "text": "\u003ch3 id=\"nicotine-approval-scheme\"\u003eNicotine Approval Scheme\u003c/h3\u003e\u003cp\u003e\u003cabbr title=\"Vaping Products Duty\"\u003eVPD\u003c/abbr\u003e came into force on 1 October 2026. It applies to all liquids intended for use in vaping products, including nicotine-free. It is supported by robust compliance measures, including controls applying to legitimate manufacture and importation.\u003c/p\u003e\u003cp\u003eThrough consultation, it was identified that increased activity required to enforce \u003cabbr title=\"Vaping Products Duty\"\u003eVPD\u003c/abbr\u003e could incentivise the illicit manufacture of vaping products. Illicit domestic manufacture could reduce tax receipts, place compliant businesses at a competitive disadvantage and create wider concerns where products are made in uncontrolled conditions.\u003c/p\u003e\u003cp\u003eA \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e would place controls on the supply of nicotine and enable better regulation of the domestic vaping market. High-strength nicotine has a narrower range of legitimate uses and is used in the manufacture of many nicotine-containing vaping products. It is therefore considered a more targeted point at which additional controls could be applied. Nicotine products referred to in this consultation will be taken to include vaping products.\u003c/p\u003e\u003cp\u003eIn October 2024, the government invited views on nicotine supply as part of a technical consultation on \u003cabbr title=\"Vaping Products Duty\"\u003eVPD\u003c/abbr\u003e compliance measures. In April 2025, the government announced it would introduce a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e and consult further on policy design.\u003c/p\u003e\u003ch3 id=\"objectives\"\u003eObjectives\u003c/h3\u003e\u003cp\u003eThe scheme aims to protect \u003cabbr title=\"Vaping Products Duty\"\u003eVPD\u003c/abbr\u003e revenue by reducing opportunities for illicit domestic manufacture. It intends to protect legitimate businesses from being undermined by illicit competitors and aims to improve \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e’s understanding of the high-strength nicotine supply chain.\u003c/p\u003e\u003ch3 id=\"scope-of-this-consultation-1\"\u003eScope of this consultation\u003c/h3\u003e\u003cp\u003eRespondents are invited to provide evidence for consideration on the proposed nicotine threshold, controlled activities, exemptions, application information, approval conditions, records, due diligence, duration of approval, penalties, safeguards and implementation.\u003c/p\u003e\u003cp\u003eRespondents are encouraged to identify alternative approaches where these would achieve the objectives more effectively or with lower burdens. Evidence about unintended consequences, affected sectors and existing commercial or regulatory controls is also welcome.\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "3. Scope of the scheme",
+      "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#scope-of-the-scheme",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#scope-of-the-scheme",
+        "text": "\u003ch3 id=\"nicotine-strength-threshold\"\u003eNicotine strength threshold\u003c/h3\u003e\u003cp\u003eA \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e would apply to specified activities involving nicotine above a defined strength. A threshold is needed to distinguish the high-strength nicotine used as a manufacturing input from finished consumer vaping products and other lower-strength nicotine products.\u003c/p\u003e\u003cp\u003eThe government proposes that the scheme should apply to nicotine with a concentration above 50 milligrams per millilitre.\u003c/p\u003e\u003cp\u003eFinished consumer vaping products cannot be sold legally with a nicotine concentration above 20 milligrams per millilitre as per 36(4) of the Tobacco and Related Products Regulations 2016. A threshold above 50 milligrams per millilitre would create a clear distinction between finished consumer products and higher-strength nicotine that may be used as an input in manufacturing.\u003c/p\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 1: What impacts would a 50 milligrams per millilitre threshold have if implemented in a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e? Please explain your answer, providing evidence about the products, activities and businesses that would be affected and details of any potential avoidance risks or other unintended consequences. If you are a manufacturer, what strengths of nicotine does your business or organisation purchase, import, supply, hold, transport or use, and for what purpose?\u003c/p\u003e\n\u003c/div\u003e\u003ch3 id=\"forms-of-nicotine\"\u003eForms of nicotine\u003c/h3\u003e\u003cp\u003eNicotine can be supplied in different forms. These include freebase nicotine, nicotine salts and synthetic nicotine. Alternative forms may also emerge as product and manufacturing methods develop.\u003c/p\u003e\u003cp\u003eA scheme limited to one form of nicotine could be circumvented if businesses or illicit manufacturers moved to another form capable of being used for the same purpose.\u003c/p\u003e\u003cp\u003eThe government therefore proposes that a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e should apply to relevant forms of nicotine above the specified threshold, including freebase nicotine, nicotine salts, and synthetic nicotine.\u003c/p\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 2: What are the potential impacts of applying a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e to all relevant forms of nicotine capable of being used in the manufacture of vaping products?\u003c/p\u003e\n\u003c/div\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 3: Are there any forms of nicotine or comparable substances that should be specifically excluded from the scheme?\u003c/p\u003e\n\u003c/div\u003e\u003ch3 id=\"controlled-activities\"\u003eControlled activities\u003c/h3\u003e\u003ch4 id=\"activities-within-the-nicotine-supply-chain\"\u003eActivities within the nicotine supply chain\u003c/h4\u003e\u003cp\u003eA \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e must identify the activities involving high-strength nicotine for which \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e approval would be required. Applying the scheme only at the point of vaping product manufacture would not provide visibility of high-strength nicotine as it enters and moves through the UK supply chain.\u003c/p\u003e\u003cp\u003eHigh-strength nicotine may be imported, purchased, sold, supplied, stored or moved several times before it reaches a manufacturer. If any activities took place outside the scheme, nicotine could move through the supply chain with limited oversight before being diverted to illicit production.\u003c/p\u003e\u003cp\u003eThe government therefore proposes that a business or individual carrying out the following activities involving nicotine above the specified threshold will require approval unless an exemption applies:\u003c/p\u003e\u003cul\u003e\n  \u003cli\u003epurchase\u003c/li\u003e\n  \u003cli\u003eimportation\u003c/li\u003e\n  \u003cli\u003esale or supply\u003c/li\u003e\n  \u003cli\u003eholding or storage\u003c/li\u003e\n  \u003cli\u003emovement or transportation\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003eThese will be referred to throughout this document as ‘controlled activities’.\u003c/p\u003e\u003cp\u003ePurchase and importation are key points where high-strength nicotine enters an individual’s possession or the UK supply chain. Requiring approvals from the purchaser or importer would help the government understand who is obtaining nicotine and why. Approved suppliers could be required to verify that purchasers are approved or exempt before completing a transaction. Importers of nicotine could be required to provide evidence of \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e approval on request.\u003c/p\u003e\u003cp\u003eControls on sale or supply are intended to reduce the risk of high-strength nicotine being provided to an individual who has no legitimate reason or authority to receive it. The term ‘supply’ may need to extend beyond a conventional sale so that transfers without payment, transfers between associated businesses and other changes in possession cannot be used to avoid the scheme. The detailed treatment of returns, samples, waste, transfers between premises belonging to the same person and supplies outside the UK will need to be developed further.\u003c/p\u003e\u003cp\u003ePersons involved in the holding and storage of high-strength nicotine may have physical control of it even where another person retains legal ownership. Including holding and storage would therefore improve visibility of warehouse operators and other persons responsible for nicotine while it is awaiting use or onward supply. Approval conditions could cover stock records, secure storage, authorised access, unexplained losses and ownership of held nicotine.\u003c/p\u003e\u003cp\u003eMovement is a further point at which nicotine could be lost or diverted and is therefore proposed as a controlled activity. The government recognises that applying full approval requirements to every carrier could create disproportionate burdens. Chapter 6 considers a possible conditional exemption for specified transport and logistics activities.\u003c/p\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 4: Are there any reasons why the proposed list of controlled activities may be unworkable? Please explain your answer and provide details if you believe any activities should be excluded or subject to a different form of control.\u003c/p\u003e\n\u003c/div\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 5: Are there any additional activities involving high-strength nicotine that should require approval? Please explain your answer.\u003c/p\u003e\n\u003c/div\u003e\u003ch3 id=\"general-approach-to-exemptions\"\u003eGeneral approach to exemptions\u003c/h3\u003e\u003ch4 id=\"principles-governing-exemptions\"\u003ePrinciples governing exemptions\u003c/h4\u003e\u003cp\u003eA \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e is intended to provide effective oversight of high-strength nicotine without imposing unnecessary regulation on legitimate activities. A limited number of exemptions may therefore be appropriate where there is a clear and evidenced reason, the risk of diversion is low, or another regulatory framework already provides comparable assurance.\u003c/p\u003e\u003cp\u003eAn exemption would be subject to strict conditions. These might include restrictions on the quantity handled, the persons between whom nicotine may be supplied, its permitted use, the records retained and any onward supply.\u003c/p\u003e\u003ch4 id=\"interaction-with-existing-hmrc-approvals\"\u003eInteraction with existing \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e approvals\u003c/h4\u003e\u003cp\u003eSome businesses affected by a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e may already be approved by \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e under \u003cabbr title=\"Vaping Products Duty\"\u003eVPD\u003c/abbr\u003e or another excise regime. Examples could include approved vaping product manufacturers and persons holding relevant excise approvals.\u003c/p\u003e\u003cp\u003eRequiring a business to repeat checks and provide information that \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e already holds could create additional administrative burdens. The government therefore proposes that equivalent information and checks should not be duplicated where they remain current and relevant.\u003c/p\u003e\u003cp\u003eHowever, existing approval under another \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e regime would not necessarily provide an automatic exemption from \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e. Handling high-strength nicotine may create risks or require information that is not addressed by the existing approval.\u003c/p\u003e\u003cp\u003e\u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e will consider streamlining the \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e application process for businesses already approved under \u003cabbr title=\"Vaping Products Duty\"\u003eVPD\u003c/abbr\u003e.\u003c/p\u003e\u003ch3 id=\"specific-exemptions\"\u003eSpecific exemptions\u003c/h3\u003e\u003ch4 id=\"transport-and-logistics\"\u003eTransport and logistics\u003c/h4\u003e\u003cp\u003eHigh-strength nicotine may be moved by transport and logistics providers that do not own the goods or determine how the goods will ultimately be used. The government is considering how these providers should be treated under a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e.\u003c/p\u003e\u003cp\u003eMovement and transportation are proposed controlled activities because nicotine may be lost or diverted while in transit. Requiring the person moving the goods to be approved could give \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e greater visibility of the nicotine supply chain and establish clear responsibilities for security and record-keeping during transport.\u003c/p\u003e\u003cp\u003eHowever, transport providers may move goods solely on behalf of an approved supplier or customer without having a wider commercial role in the transaction. Requiring every carrier to obtain full \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e approval could therefore impose requirements that do not reflect the carrier’s role.\u003c/p\u003e\u003cp\u003eThe government proposes to exempt carriers where they act solely on behalf of persons who are approved or exempt under \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e. The approved consignor and consignee would retain responsibility for ensuring that the movement is legitimate and appropriately documented. The carrier would still be required to retain specified information and make it available to \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e.\u003c/p\u003e\u003cp\u003e\u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e may include requirements relating to the identity and approval status of the consignor and consignee, the quantity and strength of the nicotine, collection and delivery locations, proof of delivery and the reporting of loss or diversion.\u003c/p\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 6: For what reasons may a business require an exemption? Please provide details, including views on any impacts of the conditions noted above and if any other conditions should apply.\u003c/p\u003e\n\u003c/div\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 7: Are there other sectors or activities for which an exemption should be considered? Please explain the reason and the conditions that should apply.\u003c/p\u003e\n\u003c/div\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 8: Who should be responsible for confirming that a movement is legitimate? What records could be provided to \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e to evidence this?\u003c/p\u003e\n\u003c/div\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 9: Are there any potential supply-chain effects, compliance risks or unintended consequences of the proposed approach? Where possible, please provide evidence.\u003c/p\u003e\n\u003c/div\u003e\u003ch4 id=\"medicinal-nicotine-products\"\u003eMedicinal nicotine products\u003c/h4\u003e\u003cp\u003eNicotine is used in medicinal products intended to support smoking cessation. These may include authorised nicotine patches, sprays, gum, lozenges and inhalers.\u003c/p\u003e\u003cp\u003eThe government is not proposing an exemption for controlled activities involving nicotine used in the manufacture or supply of medicinal product, to ensure that the scheme is comprehensive and minimise opportunities for abuse.\u003c/p\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 10: What would be the impacts of controlled activities involving nicotine used in the manufacture or supply of an appropriately authorised medicinal product coming to scope of a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e? Please explain your answer.\u003c/p\u003e\n\u003c/div\u003e\u003ch4 id=\"academic-scientific-and-testing-activities\"\u003eAcademic, scientific and testing activities\u003c/h4\u003e\u003cp\u003eThe government is proposing an exemption for small-scale academic, scientific, analytical and testing activity that is not connected with the commercial manufacture or supply of nicotine products. This would be subject to conditions covering secure storage, records of acquisition and use, restrictions on onward supply and use only for the stated research, analytical or testing purpose.\u003c/p\u003e\u003cp\u003e\u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e will impose an annual quantity limit for this type of activity.\u003c/p\u003e\u003cp\u003eCommercial research and development connected with nicotine-product manufacture would remain within a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e. A business using high-strength nicotine to develop or refine nicotine products for commercial supply would require approval unless another exemption applied.\u003c/p\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 11: What annual quantity limit would be appropriate for this type of activity?\u003c/p\u003e\n\u003c/div\u003e\u003ch4 id=\"conditions-of-approval\"\u003eConditions of approval\u003c/h4\u003e\u003cp\u003e\u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e approval will be subject to general conditions applying to all approved persons and additional conditions reflecting the activities undertaken.\u003c/p\u003e\u003cp\u003eGeneral conditions will require an approved person to keep prescribed records, provide an approval number to suppliers, deal only with approved or exempt persons where required, notify \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e of material changes to their business and maintain arrangements to prevent loss or diversion. Activity-specific conditions may also apply and will reflect different risks, as importers, manufacturers, distributors and warehouse operators may require different information and controls.\u003c/p\u003e\u003ch4 id=\"duration-recertification-and-changes-to-approval\"\u003eDuration, recertification and changes to approval\u003c/h4\u003e\u003cp\u003eThe government proposes that initial \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e approvals should last for 12 months, allowing \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e to monitor compliance and evaluate the effectiveness of approval conditions.\u003c/p\u003e\u003cp\u003eAn approved person will be required to confirm that business details remain accurate, controlled activities have not materially changed, premises, suppliers and customers remain current, quantity estimates have been updated, and the fit and proper requirements continue to be met.\u003c/p\u003e\u003cp\u003eA more comprehensive review may be required where there has been a material change in ownership, premises or activities, a significant change in nicotine quantities, or evidence of non-compliance.\u003c/p\u003e\u003cp\u003e\u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e will suspend or revoke an approval where the person no longer satisfies the conditions, ceases to be fit and proper or commits serious or repeated breaches. Appropriate notice, review and appeal arrangements would apply.\u003c/p\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 12: Should approval conditions vary according to the controlled activity? If so, how?\u003c/p\u003e\n\u003c/div\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 13: Do you agree that \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e approvals should initially last for 12 months and be renewed through a simpler recertification process? Should compliant persons be eligible for longer approval periods once the scheme is established?\u003c/p\u003e\n\u003c/div\u003e\u003ch3 id=\"records-and-due-diligence\"\u003eRecords and due diligence\u003c/h3\u003e\u003ch4 id=\"record-keeping\"\u003eRecord-keeping\u003c/h4\u003e\u003cp\u003eThe government proposes that approved persons should maintain records of high-strength nicotine purchased, imported, supplied, held, used and moved.\u003c/p\u003e\u003cp\u003eThose records could include the date of the transaction, product description, quantity, nicotine strength, supplier, customer details, relevant approval numbers, collection and delivery details and intended use.\u003c/p\u003e\u003cp\u003eStock records could be required to show opening stock, acquisitions, use, disposals, movements, losses and closing stock. The degree of detail should be proportionate to the activity and risk.\u003c/p\u003e\u003cp\u003eThe government intends to build on existing commercial records rather than prescribe a separate format where a business’s systems already contain the required information.\u003c/p\u003e\u003ch4 id=\"due-diligence\"\u003eDue diligence\u003c/h4\u003e\u003cp\u003eThe government proposes that the approved supplier should be required to \u003ca href=\"https://www.gov.uk/guidance/due-diligence-for-excise-registered-businesses\"\u003etake reasonable and proportionate steps\u003c/a\u003e to establish that a customer is entitled to receive high-strength nicotine and that the proposed transaction is consistent with a legitimate activity.\u003c/p\u003e\u003cp\u003eThe government will consider what steps a business should take if checks cannot be completed or causes concern, including whether the transaction should be delayed or refused and whether information should be reported to \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e.\u003c/p\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 14: What records do businesses and organisations already retain in relation to high-strength nicotine? What additional information would \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e require, and how long should records be retained? Please explain your answers with evidence.\u003c/p\u003e\n\u003c/div\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 15: What information or functionality would businesses need from an \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e approval-verification service?\u003c/p\u003e\n\u003c/div\u003e\u003ch3 id=\"penalties-enforcement-and-safeguards\"\u003ePenalties, enforcement and safeguards\u003c/h3\u003e\u003ch4 id=\"enforcement-framework\"\u003eEnforcement framework\u003c/h4\u003e\u003cp\u003eA \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e requires an effective enforcement framework so that persons cannot gain a commercial advantage by operating without approval or failing to comply with the scheme.\u003c/p\u003e\u003cp\u003eThe government is proposing penalties where a person carries out a controlled activity without approval, breaches an approval condition, fails to satisfy the requirements of an exemption, supplies a person who is not approved or exempt, fails to retain required records or provides false or misleading information.\u003c/p\u003e\u003cp\u003e\u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e will consider options for forfeiture of relevant materials and equipment as part of the enforcement framework. The response will be proportionate to the nature and seriousness of the contravention.\u003c/p\u003e\u003ch4 id=\"fixed-and-variable-penalties\"\u003eFixed and variable penalties\u003c/h4\u003e\u003cp\u003eFixed penalties will be used for specified administrative failures and variable penalties for contraventions involving a greater risk to revenue or the integrity of the nicotine supply chain.\u003c/p\u003e\u003cp\u003eVariable penalties will take account of the quantity of nicotine involved and the potential excise duty revenue at risk. This could strengthen fixed penalties by ensuring they are not treated as a cost of carrying on unauthorised activity.\u003c/p\u003e\u003cp\u003eThe level of a penalty will distinguish between careless, deliberate and repeated behaviour.\u003c/p\u003e\u003ch4 id=\"safeguards\"\u003eSafeguards\u003c/h4\u003e\u003cp\u003eThe penalties and approval framework would include appropriate safeguards, including provisions for reasonable excuse, \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e discretion in special circumstances, written notification of decisions, internal review and appeal to an independent tribunal.\u003c/p\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 16: What would be the impact of the proposed safeguards? Please explain your answer and identify any further safeguards that should apply.\u003c/p\u003e\n\u003c/div\u003e\u003ch3 id=\"implementation\"\u003eImplementation\u003c/h3\u003e\u003ch4 id=\"proposed-timetable\"\u003eProposed timetable\u003c/h4\u003e\u003cp\u003eThe government proposes to implement the \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e from April 2028, subject to the outcome of the consultation.\u003c/p\u003e\u003cp\u003eBusinesses will need to identify whether they fall within scope, gather application information, change contracts and supply arrangements, update stock and transaction records, introduce customer checks and train staff. The government will allow sufficient time for these activities to take place between policy confirmation and the scheme taking effect.\u003c/p\u003e\u003ch4 id=\"guidance-and-digital-services\"\u003eGuidance and digital services\u003c/h4\u003e\u003cp\u003e\u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e will publish guidance before the scheme commences. The guidance will explain which persons and activities are within scope, how to apply, how exemptions operate, what records and checks are required, and what an approved person must do when circumstances change.\u003c/p\u003e\u003cp\u003eThe scheme will also allow suppliers and other relevant persons to verify whether a business is approved. The amount of information displayed will balance usability, commercial confidentiality and data protection.\u003c/p\u003e\u003cp\u003eThe government will use consultation evidence to inform the application process, guidance, verification arrangements and the lead-in period. This may include targeted engagement with some stakeholders outside of this formal process.\u003c/p\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 17: How much time would affected businesses need between publication of the final requirements and scheme commencement?\u003c/p\u003e\n\u003c/div\u003e\u003cdiv class=\"call-to-action\"\u003e\n  \u003cp\u003eQuestion 18: Should applications open before commencement, and what transitional arrangements would existing businesses need?\u003c/p\u003e\n\u003c/div\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "4. Assessment of impacts",
+      "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#assessment-of-impacts",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#assessment-of-impacts",
+        "text": "\u003ch3 id=\"exchequer-impact\"\u003eExchequer Impact\u003c/h3\u003e\u003ctable\u003e\n  \u003cthead\u003e\n    \u003ctr\u003e\n      \u003cth scope=\"col\"\u003eYear\u003c/th\u003e\n      \u003cth scope=\"col\"\u003e2026 to 2027\u003c/th\u003e\n      \u003cth scope=\"col\"\u003e2027 to 2028\u003c/th\u003e\n      \u003cth scope=\"col\"\u003e2028 to 2029\u003c/th\u003e\n      \u003cth scope=\"col\"\u003e2029 to 2030\u003c/th\u003e\n      \u003cth scope=\"col\"\u003e2030 to 2031\u003c/th\u003e\n      \u003cth scope=\"col\"\u003e2031 to 2032\u003c/th\u003e\n    \u003c/tr\u003e\n  \u003c/thead\u003e\n  \u003ctbody\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eExchequer impact (£m)\u003c/td\u003e\n      \u003ctd\u003e+/- -\u003c/td\u003e\n      \u003ctd\u003e+/- -\u003c/td\u003e\n      \u003ctd\u003e+5\u003c/td\u003e\n      \u003ctd\u003e+5\u003c/td\u003e\n      \u003ctd\u003e+5\u003c/td\u003e\n      \u003ctd\u003e+5\u003c/td\u003e\n    \u003c/tr\u003e\n  \u003c/tbody\u003e\n\u003c/table\u003e\u003ch3 id=\"summary-of-impacts\"\u003eSummary of impacts\u003c/h3\u003e\u003ctable\u003e\n  \u003cthead\u003e\n    \u003ctr\u003e\n      \u003cth scope=\"col\"\u003eImpacts\u003c/th\u003e\n      \u003cth scope=\"col\"\u003eComment\u003c/th\u003e\n    \u003c/tr\u003e\n  \u003c/thead\u003e\n  \u003ctbody\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eEconomic impact\u003c/td\u003e\n      \u003ctd\u003eThis measure is not expected to have any significant macroeconomic impacts.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eImpact on individuals, households and families\u003c/td\u003e\n      \u003ctd\u003eThe proposed scheme would primarily affect businesses and other persons carrying out controlled activities involving high-strength nicotine.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eEqualities impacts\u003c/td\u003e\n      \u003ctd\u003eA future \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e would primarily affect businesses and other persons undertaking controlled activities involving high-strength nicotine. \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e does not currently hold data on the protected characteristics of the business owners, employees or private individuals who may ultimately fall within scope. Under the current proposal, requirements would apply according to the activities undertaken and the strength of nicotine handled, rather than by reference to any protected characteristic. No evidence has been identified at this stage that the proposed scheme would affect individuals differently because of a protected characteristic.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eImpact on businesses and Civil Society Organisations\u003c/td\u003e\n      \u003ctd\u003eA future scheme may require affected businesses to obtain approval, complete fit-and-proper checks, conduct due diligence and keep specified records. These requirements could generate one-off and continuing costs and may have a significant administrative impact on businesses within scope, including small businesses. The consultation will therefore gather evidence on affected sectors, business numbers, existing commercial practices, likely costs, small-business impacts and options for minimising unnecessary burdens.  No direct impact on civil society organisations has been identified at this stage.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eImpact on \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e or other public sector delivery organisations\u003c/td\u003e\n      \u003ctd\u003eImplementing the scheme would require an approval process and compliance activity, potentially involving additional staff resources and IT capability. The scale and cost of these requirements will be informed by consultation responses. A comprehensive assessment of operational impacts and costs will be completed before implementation.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eOther impacts\u003c/td\u003e\n      \u003ctd\u003ePotential wider impacts will be considered as part of reviewing consultation responses.\u003c/td\u003e\n    \u003c/tr\u003e\n  \u003c/tbody\u003e\n\u003c/table\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "5. Summary of consultation questions",
+      "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#summary-of-consultation-questions",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#summary-of-consultation-questions",
+        "text": "\u003cp\u003eQuestion 1: What impacts would a 50 milligrams per millilitre threshold have if implemented in a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e? Please explain your answer, providing evidence about the products, activities and businesses that would be affected and details of any potential avoidance risks or other unintended consequences. If you are a manufacturer, what strengths of nicotine does your business or organisation purchase, import, supply, hold, transport or use, and for what purpose?\u003c/p\u003e\u003cp\u003eQuestion 2: What are the potential impacts of applying a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e to all relevant forms of nicotine capable of being used in the manufacture of vaping products?\u003c/p\u003e\u003cp\u003eQuestion 3: Are there any forms of nicotine or comparable substances that should be specifically excluded from the scheme?\u003c/p\u003e\u003cp\u003eQuestion 4: Are there any reasons why the proposed list of controlled activities may be unworkable? Please explain your answer and provide details if you believe any activities should be excluded or subject to a different form of control.\u003c/p\u003e\u003cp\u003eQuestion 5: Are there any additional activities involving high-strength nicotine that should require approval? Please explain your answer.\u003c/p\u003e\u003cp\u003eQuestion 6: For what reasons may a business require an exemption? Please provide details, including views on any impacts of the conditions noted above and if any other conditions should apply.\u003c/p\u003e\u003cp\u003eQuestion 7: Are there other sectors or activities for which an exemption should be considered? Please explain the reason and the conditions that should apply.\u003c/p\u003e\u003cp\u003eQuestion 8: Who should be responsible for confirming that a movement is legitimate? What records could be provided to \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e to evidence this?\u003c/p\u003e\u003cp\u003eQuestion 9: Are there any potential supply-chain effects, compliance risks or unintended consequences of the proposed approach? Where possible, please provide evidence.\u003c/p\u003e\u003cp\u003eQuestion 10: What would be the impacts of controlled activities involving nicotine used in the manufacture or supply of an appropriately authorised medicinal product coming to scope of a \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e? Please explain your answer.\u003c/p\u003e\u003cp\u003eQuestion 11: What annual quantity limit would be appropriate for this type of activity?\u003c/p\u003e\u003cp\u003eQuestion 12: Should approval conditions vary according to the controlled activity? If so, how?\u003c/p\u003e\u003cp\u003eQuestion 13: Do you agree that \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e approvals should initially last for 12 months and be renewed through a simpler recertification process? Should compliant persons be eligible for longer approval periods once the scheme is established?\u003c/p\u003e\u003cp\u003eQuestion 14: What records do businesses and organisations already retain in relation to high-strength nicotine? What additional information would \u003cabbr title=\"Nicotine Approval Scheme\"\u003eNAS\u003c/abbr\u003e require, and how long should records be retained? Please explain your answers with evidence.\u003c/p\u003e\u003cp\u003eQuestion 15: What information or functionality would businesses need from an \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e approval-verification service?\u003c/p\u003e\u003cp\u003eQuestion 16: What would be the impact of the proposed safeguards? Please explain your answer and identify any further safeguards that should apply.\u003c/p\u003e\u003cp\u003eQuestion 17: How much time would affected businesses need between publication of the final requirements and scheme commencement?\u003c/p\u003e\u003cp\u003eQuestion 18: Should applications open before commencement, and what transitional arrangements would existing businesses need?\u003c/p\u003e"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "6. The consultation process",
+      "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#the-consultation-process",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "url": "https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation#the-consultation-process",
+        "text": "\u003ch3 id=\"tax-policy-making-principles\"\u003eTax Policy Making principles\u003c/h3\u003e\u003ch4 id=\"tax-policy-making\"\u003eTax Policy Making\u003c/h4\u003e\u003cp\u003eThe following principles underpin the government’s approach to tax policy making:\u003c/p\u003e\u003cul\u003e\n  \u003cli\u003epredictability and stability: the single major fiscal event cycle will provide a predictable and stable framework for the delivery of tax changes\u003c/li\u003e\n  \u003cli\u003ea smart and agile approach to consultation: the government will engage stakeholders fully and flexibly when developing tax policy, prioritising dynamic and frequent engagement with tax professionals at both ministerial and official levels — where formal consultation is required, it will be targeted and precise, only seeking information that is genuinely needed, and will last a proportionate amount of time\u003c/li\u003e\n  \u003cli\u003etransparency: the government is committed to transparency, and will make sure that its rationales for tax policy changes and assessments of policy impacts are clear\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003eThese principles will enable the government to deliver change quickly, whilst making sure that the impacts of tax policy changes are fully understood.\u003c/p\u003e\u003ch3 id=\"how-to-respond\"\u003eHow to respond\u003c/h3\u003e\u003cp\u003eA summary of the questions in this consultation is included at chapter 5.\u003c/p\u003e\u003cp\u003eResponses should be sent by 20 January 2027, by email to \u003ca href=\"mailto:vapingproductsduty@hmrc.gov.uk\"\u003evapingproductsduty@hmrc.gov.uk\u003c/a\u003e or by post to:\u003c/p\u003e\u003cdiv class=\"address\"\u003e\u003cdiv class=\"adr org fn\"\u003e\u003cp\u003e\nVaping Policy Team\u003cbr\u003eFourth Floor West\u003cbr\u003eTrinity Bridge House\u003cbr\u003e2 Dearmans Place\u003cbr\u003eSalford\u003cbr\u003eM3 5BS\n\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e\u003cp\u003ePlease do not send consultation responses to the Consultation Coordinator.\u003c/p\u003e\u003cp\u003ePaper copies of this document or copies in Welsh and alternative formats (large print, audio and Braille) may be obtained free of charge from the above address.\u003c/p\u003e\u003cp\u003eWhen responding please say if you are a business, individual or representative body. In the case of representative bodies please provide information on the number and nature of people you represent.\u003c/p\u003e\u003ch3 id=\"confidentiality\"\u003eConfidentiality\u003c/h3\u003e\u003cp\u003e\u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e is committed to protecting the privacy and security of your personal information. This privacy notice describes how we collect and use personal information about you in accordance with data protection law, including the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act (DPA) 2018.\u003c/p\u003e\u003cp\u003eInformation provided in response to this consultation, including personal information, may be published or disclosed in accordance with the access to information regimes. These are primarily the Freedom of Information Act 2000 (FOIA), the Data Protection Act 2018, UK General Data Protection Regulation (UK GDPR) and the Environmental Information Regulations 2004.\u003c/p\u003e\u003cp\u003eIf you want the information that you provide to be treated as confidential, please be aware that, under the Freedom of Information Act 2000, there is a statutory Code of Practice with which public authorities must comply and which deals with, amongst other things, obligations of confidence. In view of this it would be helpful if you could explain to us why you regard the information you have provided as confidential. If we receive a request for disclosure of the information we will take full account of your explanation, but we cannot give an assurance that confidentiality can be maintained in all circumstances. An automatic confidentiality disclaimer generated by your IT system will not, of itself, be regarded as binding on HM Revenue and Customs.\u003c/p\u003e\u003ch4 id=\"consultation-privacy-notice\"\u003eConsultation Privacy Notice\u003c/h4\u003e\u003cp\u003eThis notice sets out how we will use your personal data, and your rights. It is made under Articles 13 and/or 14 of the UK General Data Protection Regulation.\u003c/p\u003e\u003ch4 id=\"your-data\"\u003eYour data\u003c/h4\u003e\u003cp\u003eThe data controller for your personal data is \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e. We will process the following personal data of individuals responding to this consultation:\u003c/p\u003e\u003cp\u003eName\u003c/p\u003e\u003cp\u003eEmail address\u003c/p\u003e\u003cp\u003ePostal address\u003c/p\u003e\u003cp\u003ePhone number\u003c/p\u003e\u003cp\u003eJob title\u003c/p\u003e\u003cp\u003eYour opinion\u003c/p\u003e\u003ch4 id=\"purpose\"\u003ePurpose\u003c/h4\u003e\u003cp\u003eThe purpose(s) for which we are processing your personal data is: ‘Nicotine Approval Scheme consultation’\u003c/p\u003e\u003ch4 id=\"legal-basis-of-processing\"\u003eLegal basis of processing\u003c/h4\u003e\u003cp\u003eThe legal basis for processing your personal data is that the processing is necessary for the performance of a task carried out in the public interest or in the exercise of official authority vested in a government department under Article 6(1)(e) of the UK GDPR.\u003c/p\u003e\u003ch4 id=\"recipients\"\u003eRecipients\u003c/h4\u003e\u003cp\u003eYour personal data will be shared by us with HM Treasury.\u003c/p\u003e\u003cp\u003eAs the personal data is stored on our IT infrastructure, it will be accessible to our IT service providers. They will only process this personal data for our purposes and in fulfilment with the contractual obligations they have with us.\u003c/p\u003e\u003ch4 id=\"retention\"\u003eRetention\u003c/h4\u003e\u003cp\u003eYour personal data will be kept by us for 6 years and will then be deleted.\u003c/p\u003e\u003ch4 id=\"your-rights\"\u003eYour rights\u003c/h4\u003e\u003cp\u003eYou have the right to request information about how your personal data are processed, and to request a copy of that personal data.\u003c/p\u003e\u003cp\u003eYou have the right to request that any inaccuracies in your personal data are rectified without delay.\u003c/p\u003e\u003cp\u003eYou have the right to request that any incomplete personal data are completed, including by means of a supplementary statement.\u003c/p\u003e\u003cp\u003eYou have the right to request that your personal data are erased if there is no longer a justification for them to be processed.\u003c/p\u003e\u003cp\u003eYou have the right in certain circumstances (for example, where accuracy is contested) to request that the processing of your personal data is restricted.\u003c/p\u003e\u003ch4 id=\"contact-hmrc-or-make-a-complaint\"\u003eContact \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e or make a complaint\u003c/h4\u003e\u003cp\u003ePlease refer to the \u003ca href=\"https://www.gov.uk/government/publications/data-protection-act-dpa-information-hm-revenue-and-customs-hold-about-you/data-protection-act-dpa-information-hm-revenue-and-customs-hold-about-you#contact-dpo\"\u003e\u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e Privacy Notice\u003c/a\u003e for how to contact us or make a complaint.  If you have any questions about this privacy notice or how \u003cabbr title=\"HM Revenue and Customs\"\u003eHMRC\u003c/abbr\u003e handles your personal information, email the Data Protection Officer at: \u003ca href=\"mailto:advice.dpa@hmrc.gov.uk\"\u003eadvice.dpa@hmrc.gov.uk\u003c/a\u003e.\u003c/p\u003e\u003ch3 id=\"consultation-principles\"\u003eConsultation principles\u003c/h3\u003e\u003cp\u003eThis call for evidence is being run in accordance with the government’s Consultation Principles.\u003c/p\u003e\u003cp\u003eThe Consultation Principles are available on the Cabinet Office website: \u003ca href=\"https://www.gov.uk/government/publications/consultation-principles-guidance\"\u003eConsultation Principles Guidance\u003c/a\u003e\u003c/p\u003e\u003cp\u003eIf you have any comments or complaints about the consultation process, \u003ca rel=\"external\" href=\"https://www.tax.service.gov.uk/submissions/new-form/make-a-comment-or-complaint-about-hmrc-consultations\"\u003eplease contact the Consultation Coordinator\u003c/a\u003e.\u003c/p\u003e\u003cp\u003ePlease do not send responses to the consultation to this link.\u003c/p\u003e"
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="canonical" href="https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation">
+
+<meta property="og:site_name" content="GOV.UK">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation">
+<meta property="og:title" content="Nicotine Approval Scheme: detailed design and implementation">
+<meta property="og:description" content="">
+
+  <meta name="twitter:card" content="summary">
+
+
+  <link rel="stylesheet" href="/assets/frontend/views/_html-publication-064f31bba91b8ea86032c30c1ddba8bdd59bd19fe7a55e1c46bc1006a7d5dd57.css" />
+  <link rel="stylesheet" href="/assets/frontend/views/_csv_preview-2cda375146ed5c6a4832f87a9e49bb57c175ae8ef8de1e26dcbc6e5b02dad916.css" />
+
+  <meta name="csp-nonce" content="ktX5EZj4Mykk8N6WkBsFWw==" />
+
+<link title="Search" rel="search" type="application/opensearchdescription+xml" href="/search/opensearch.xml">
+
+  
+  <meta name="govuk:format" content="html_publication">
+  <meta name="govuk:publishing-app" content="whitehall">
+  <meta name="govuk:rendering-app" content="frontend">
+  <meta name="govuk:schema-name" content="html_publication">
+  <meta name="govuk:content-id" content="8db22698-882f-40c0-8b29-d127c11e2ee6">
+  <meta name="govuk:ga4-base-path" content="/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation">
+  <meta name="govuk:first-published-at" content="2026-10-28T13:49:43+00:00">
+  <meta name="govuk:updated-at" content="2026-11-12T17:19:41+00:00">
+  <meta name="govuk:public-updated-at" content="2026-11-12T17:19:41+00:00">
+  <meta name="govuk:primary-publishing-organisation" content="HM Revenue &amp; Customs">
+  <meta name="govuk:organisations" content="&lt;D25&gt;">
+
+
+
+
+
+
+
+
+  </head>
+  <body class="gem-c-layout-for-public govuk-template__body">
+    <script nonce="ktX5EZj4Mykk8N6WkBsFWw==">
+//<![CDATA[
+      document.body.className += ' js-enabled' + ('noModule' in HTMLScriptElement.prototype ? ' govuk-frontend-supported' : '');
+
+//]]>
+</script>      
+<div id="global-cookie-message" data-module="cookie-banner" data-nosnippet="" aria-label="Cookies on GOV.UK" class="gem-c-cookie-banner govuk-clearfix govuk-cookie-banner js-banner-wrapper" role="region" hidden="hidden">
+  <div class="govuk-cookie-banner__message govuk-width-container">
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <h2 class="govuk-cookie-banner__heading govuk-heading-m">Cookies on GOV.UK</h2>
+        <div tabindex="-1" class="govuk-cookie-banner__content gem-c-cookie-banner__confirmation">
+          <div class="gem-c-cookie-banner__content"><p class='govuk-body'>We use some essential cookies to make this website work.</p><p class='govuk-body'>We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.</p><p class='govuk-body'>We also use cookies set by other sites to help us deliver content from their services.</p></div>
+          <p class="gem-c-cookie-banner__confirmation-message--accepted govuk-body" hidden
+            data-ga4-cookie-banner 
+            data-module="ga4-link-tracker"
+            data-ga4-set-indexes
+            data-ga4-link='{"event_name":"navigation","type":"cookie banner","section":"You have accepted additional cookies"}'
+          >You have accepted additional cookies. <span class="gem-c-cookie-banner__confirmation-message">You can <a class="govuk-link" href="/help/cookies">change your cookie settings</a> at any time.</span></p>
+          <p class="gem-c-cookie-banner__confirmation-message--rejected govuk-body" hidden>You have rejected additional cookies. <span class="gem-c-cookie-banner__confirmation-message">You can <a class="govuk-link" href="/help/cookies">change your cookie settings</a> at any time.</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="js-confirmation-buttons govuk-button-group">
+      
+
+  <button class="gem-c-button govuk-button" type="submit" data-accept-cookies="true" data-cookie-types="all">Accept additional cookies</button>
+
+
+      
+
+  <button class="gem-c-button govuk-button" type="submit" data-reject-cookies="true">Reject additional cookies</button>
+
+
+      <a class="govuk-link" href="/help/cookies">View cookies</a>
+    </div>
+    <div hidden class="js-hide-button govuk-button-group">
+      <button
+        class="gem-c-cookie-banner__hide-button govuk-button"
+        data-hide-cookie-banner="true"
+        data-module="ga4-event-tracker"
+         data-ga4-event='{"event_name":"select_content","type":"cookie banner","action":"closed","section":"You have accepted additional cookies"}' >
+          Hide cookie message
+        </button>
+    </div>
+  </div>
+</div>
+      <a data-module="govuk-skip-link" class="gem-c-skip-link govuk-skip-link govuk-!-display-none-print" href="#content">Skip to main content</a>
+
+      <header>
+            <div data-module="ga4-event-tracker ga4-link-tracker" data-ga4-expandable="" class="gem-c-layout-super-navigation-header">
+<div class="gem-c-layout-super-navigation-header__nav-wrapper">
+  <div class="gem-c-layout-super-navigation-header__container govuk-width-container">
+    <nav
+      aria-labelledby="super-navigation-menu-heading"
+      class="gem-c-layout-super-navigation-header__content"
+      data-module="super-navigation-mega-menu">
+      <div class="gem-c-layout-super-navigation-header__header-logo">
+        <a class="govuk-header__homepage-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","external":"false","text":"GOV.UK","section":"Logo","index_link":1,"index_section":0,"index_section_count":2,"index_total":1}' id="logo" aria-label="Go to the GOV.UK homepage" href="/">
+          <svg
+  xmlns="http://www.w3.org/2000/svg"
+  focusable="false"
+  role="img"
+  viewBox="0 0 324 60"
+  height="30"
+  width="162"
+  fill="currentcolor"
+  class="govuk-header__logotype"
+  aria-label="GOV.UK">
+  <title>GOV.UK</title>
+  <g>
+    <circle cx="20" cy="17.6" r="3.7"></circle>
+    <circle cx="10.2" cy="23.5" r="3.7"></circle>
+    <circle cx="3.7" cy="33.2" r="3.7"></circle>
+    <circle cx="31.7" cy="30.6" r="3.7"></circle>
+    <circle cx="43.3" cy="17.6" r="3.7"></circle>
+    <circle cx="53.2" cy="23.5" r="3.7"></circle>
+    <circle cx="59.7" cy="33.2" r="3.7"></circle>
+    <circle cx="31.7" cy="30.6" r="3.7"></circle>
+    <path d="M33.1,9.8c.2-.1.3-.3.5-.5l4.6,2.4v-6.8l-4.6,1.5c-.1-.2-.3-.3-.5-.5l1.9-5.9h-6.7l1.9,5.9c-.2.1-.3.3-.5.5l-4.6-1.5v6.8l4.6-2.4c.1.2.3.3.5.5l-2.6,8c-.9,2.8,1.2,5.7,4.1,5.7h0c3,0,5.1-2.9,4.1-5.7l-2.6-8ZM37,37.9s-3.4,3.8-4.1,6.1c2.2,0,4.2-.5,6.4-2.8l-.7,8.5c-2-2.8-4.4-4.1-5.7-3.8.1,3.1.5,6.7,5.8,7.2,3.7.3,6.7-1.5,7-3.8.4-2.6-2-4.3-3.7-1.6-1.4-4.5,2.4-6.1,4.9-3.2-1.9-4.5-1.8-7.7,2.4-10.9,3,4,2.6,7.3-1.2,11.1,2.4-1.3,6.2,0,4,4.6-1.2-2.8-3.7-2.2-4.2.2-.3,1.7.7,3.7,3,4.2,1.9.3,4.7-.9,7-5.9-1.3,0-2.4.7-3.9,1.7l2.4-8c.6,2.3,1.4,3.7,2.2,4.5.6-1.6.5-2.8,0-5.3l5,1.8c-2.6,3.6-5.2,8.7-7.3,17.5-7.4-1.1-15.7-1.7-24.5-1.7h0c-8.8,0-17.1.6-24.5,1.7-2.1-8.9-4.7-13.9-7.3-17.5l5-1.8c-.5,2.5-.6,3.7,0,5.3.8-.8,1.6-2.3,2.2-4.5l2.4,8c-1.5-1-2.6-1.7-3.9-1.7,2.3,5,5.2,6.2,7,5.9,2.3-.4,3.3-2.4,3-4.2-.5-2.4-3-3.1-4.2-.2-2.2-4.6,1.6-6,4-4.6-3.7-3.7-4.2-7.1-1.2-11.1,4.2,3.2,4.3,6.4,2.4,10.9,2.5-2.8,6.3-1.3,4.9,3.2-1.8-2.7-4.1-1-3.7,1.6.3,2.3,3.3,4.1,7,3.8,5.4-.5,5.7-4.2,5.8-7.2-1.3-.2-3.7,1-5.7,3.8l-.7-8.5c2.2,2.3,4.2,2.7,6.4,2.8-.7-2.3-4.1-6.1-4.1-6.1h10.6,0Z"></path>
+  </g>
+  <circle class="govuk-logo-dot" cx="226" cy="36" r="7.3"></circle>
+  <path d="M93.94 41.25c.4 1.81 1.2 3.21 2.21 4.62 1 1.4 2.21 2.41 3.61 3.21s3.21 1.2 5.22 1.2 3.61-.4 4.82-1c1.4-.6 2.41-1.4 3.21-2.41.8-1 1.4-2.01 1.61-3.01s.4-2.01.4-3.01v.14h-10.86v-7.02h20.07v24.08h-8.03v-5.56c-.6.8-1.38 1.61-2.19 2.41-.8.8-1.81 1.2-2.81 1.81-1 .4-2.21.8-3.41 1.2s-2.41.4-3.81.4a18.56 18.56 0 0 1-14.65-6.63c-1.6-2.01-3.01-4.41-3.81-7.02s-1.4-5.62-1.4-8.83.4-6.02 1.4-8.83a20.45 20.45 0 0 1 19.46-13.65c3.21 0 4.01.2 5.82.8 1.81.4 3.61 1.2 5.02 2.01 1.61.8 2.81 2.01 4.01 3.21s2.21 2.61 2.81 4.21l-7.63 4.41c-.4-1-1-1.81-1.61-2.61-.6-.8-1.4-1.4-2.21-2.01-.8-.6-1.81-1-2.81-1.4-1-.4-2.21-.4-3.61-.4-2.01 0-3.81.4-5.22 1.2-1.4.8-2.61 1.81-3.61 3.21s-1.61 2.81-2.21 4.62c-.4 1.81-.6 3.71-.6 5.42s.8 5.22.8 5.22Zm57.8-27.9c3.21 0 6.22.6 8.63 1.81 2.41 1.2 4.82 2.81 6.62 4.82S170.2 24.39 171 27s1.4 5.62 1.4 8.83-.4 6.02-1.4 8.83-2.41 5.02-4.01 7.02-4.01 3.61-6.62 4.82-5.42 1.81-8.63 1.81-6.22-.6-8.63-1.81-4.82-2.81-6.42-4.82-3.21-4.41-4.01-7.02-1.4-5.62-1.4-8.83.4-6.02 1.4-8.83 2.41-5.02 4.01-7.02 4.01-3.61 6.42-4.82 5.42-1.81 8.63-1.81Zm0 36.73c1.81 0 3.61-.4 5.02-1s2.61-1.81 3.61-3.01 1.81-2.81 2.21-4.41c.4-1.81.8-3.61.8-5.62 0-2.21-.2-4.21-.8-6.02s-1.2-3.21-2.21-4.62c-1-1.2-2.21-2.21-3.61-3.01s-3.21-1-5.02-1-3.61.4-5.02 1c-1.4.8-2.61 1.81-3.61 3.01s-1.81 2.81-2.21 4.62c-.4 1.81-.8 3.61-.8 5.62 0 2.41.2 4.21.8 6.02.4 1.81 1.2 3.21 2.21 4.41s2.21 2.21 3.61 3.01c1.4.8 3.21 1 5.02 1Zm36.32 7.96-12.24-44.15h9.83l8.43 32.77h.4l8.23-32.77h9.83L200.3 58.04h-12.24Zm74.14-7.96c2.18 0 3.51-.6 3.51-.6 1.2-.6 2.01-1 2.81-1.81s1.4-1.81 1.81-2.81a13 13 0 0 0 .8-4.01V13.9h8.63v28.15c0 2.41-.4 4.62-1.4 6.62-.8 2.01-2.21 3.61-3.61 5.02s-3.41 2.41-5.62 3.21-4.62 1.2-7.02 1.2-5.02-.4-7.02-1.2c-2.21-.8-4.01-1.81-5.62-3.21s-2.81-3.01-3.61-5.02-1.4-4.21-1.4-6.62V13.9h8.63v26.95c0 1.61.2 3.01.8 4.01.4 1.2 1.2 2.21 2.01 2.81.8.8 1.81 1.4 2.81 1.81 0 0 1.34.6 3.51.6Zm34.22-36.18v18.92l15.65-18.92h10.82l-15.03 17.32 16.03 26.83h-10.21l-11.44-20.21-5.62 6.22v13.99h-8.83V13.9"></path>
+</svg>
+
+</a></div>      <h2 id="super-navigation-menu-heading" class="govuk-visually-hidden">
+        Navigation menu
+      </h2>
+
+
+      <div class="gem-c-layout-super-navigation-header__navigation-item">
+        <a class="gem-c-layout-super-navigation-header__navigation-item-link" href="/browse"><span class="gem-c-layout-super-navigation-header__navigation-item-link-inner">            Menu
+</span></a>
+        <button aria-controls="super-navigation-menu" aria-expanded="false" aria-label="Show navigation menu" class="gem-c-layout-super-navigation-header__navigation-top-toggle-button" data-text-for-hide="Hide navigation menu" data-text-for-show="Show navigation menu" data-toggle-desktop-group="top" data-toggle-mobile-group="top" data-ga4-event='{"event_name":"select_content","type":"header menu bar","text":"Menu","index_section":1,"index_section_count":2,"section":"Menu"}' hidden="hidden" id="super-navigation-menu-toggle" type="button">
+          <span class="gem-c-layout-super-navigation-header__navigation-top-toggle-button-inner">Menu</span>
+</button>      </div>
+      <div id="super-navigation-menu" hidden="hidden" class="gem-c-layout-super-navigation-header__navigation-dropdown-menu">
+        <div class="govuk-grid-row gem-c-layout-super-navigation-header__navigation-items">
+
+
+            <div class="govuk-grid-column-two-thirds-from-desktop gem-c-layout-super-navigation-header__column--services-and-information">
+              <h3 class="govuk-heading-m gem-c-layout-super-navigation-header__column-header">
+                Services and information
+              </h3>
+              <ul class="gem-c-layout-super-navigation-header__navigation-second-items gem-c-layout-super-navigation-header__navigation-second-items--services-and-information">
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":1,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/benefits">Benefits</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":2,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/births-deaths-marriages">Births, death, marriages and care</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":3,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/business">Business and self-employed</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":4,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/childcare-parenting">Childcare and parenting</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":5,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/citizenship">Citizenship and living in the UK</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":6,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/justice">Crime, justice and the law</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":7,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/disabilities">Disabled people</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":8,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/driving">Driving and transport</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":9,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/education">Education and learning</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":10,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/employing-people">Employing people</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":11,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/environment-countryside">Environment and countryside</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":12,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/housing-local-services">Housing and local services</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":13,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/tax">Money and tax</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":14,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/abroad">Passports, travel and living abroad</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":15,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/visas-immigration">Visas and immigration</a>
+                      
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":1,"index_link":16,"index_section_count":3,"index_total":16,"section":"Services and information"}' href="/browse/working">Working, jobs and pensions</a>
+                      
+                    </li>
+              </ul>
+            </div>
+
+            <div class="govuk-grid-column-one-third-from-desktop gem-c-layout-super-navigation-header__column--government-activity">
+              <h3 class="govuk-heading-m gem-c-layout-super-navigation-header__column-header">
+                Government activity
+              </h3>
+              <ul class="gem-c-layout-super-navigation-header__navigation-second-items gem-c-layout-super-navigation-header__navigation-second-items--government-activity">
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":2,"index_link":1,"index_section_count":3,"index_total":6,"section":"Government activity"}' href="/government/organisations">Departments</a>
+                      <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">Departments, agencies and public bodies</p>
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":2,"index_link":2,"index_section_count":3,"index_total":6,"section":"Government activity"}' href="/search/news-and-communications">News</a>
+                      <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">News stories, speeches, letters and notices</p>
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":2,"index_link":3,"index_section_count":3,"index_total":6,"section":"Government activity"}' href="/search/guidance-and-regulation">Guidance and regulation</a>
+                      <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">Detailed guidance, regulations and rules</p>
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":2,"index_link":4,"index_section_count":3,"index_total":6,"section":"Government activity"}' href="/search/research-and-statistics">Research and statistics</a>
+                      <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">Reports, analysis and official statistics</p>
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":2,"index_link":5,"index_section_count":3,"index_total":6,"section":"Government activity"}' href="/search/policy-papers-and-consultations">Policy papers and consultations</a>
+                      <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">Consultations and strategy</p>
+                    </li>
+                    <li class="gem-c-layout-super-navigation-header__dropdown-list-item">
+                      <a class="govuk-link gem-c-layout-super-navigation-header__navigation-second-item-link gem-c-layout-super-navigation-header__navigation-second-item-link--with-description" data-ga4-link='{"event_name":"navigation","type":"header menu bar","index_section":2,"index_link":6,"index_section_count":3,"index_total":6,"section":"Government activity"}' href="/search/transparency-and-freedom-of-information-releases">Transparency</a>
+                      <p class="gem-c-layout-super-navigation-header__navigation-second-item-description">Data, Freedom of Information releases and corporate reports</p>
+                    </li>
+              </ul>
+            </div>
+        </div>
+</div>      <div class="gem-c-layout-super-navigation-header__search-item">
+        <button id="super-search-menu-toggle" class="gem-c-layout-super-navigation-header__search-toggle-button" aria-controls="super-search-menu" aria-expanded="true" aria-label="Hide search menu" data-text-for-hide="Hide search menu" data-text-for-show="Show search menu" data-toggle-mobile-group="top" data-toggle-desktop-group="top" data-ga4-event='{"event_name":"select_content","type":"header menu bar","text":"Search","index_section":2,"index_section_count":2,"section":"Search"}' hidden="hidden" type="button">
+          <span class="govuk-visually-hidden">
+            Search GOV.UK
+          </span>
+          
+<svg
+  class="gem-c-layout-super-navigation-header__search-toggle-button-link-icon"
+  width="27"
+  height="27"
+  viewBox="0 0 27 27"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false">
+  <circle
+    cx="12.0161"
+    cy="11.0161"
+    r="8.51613"
+    stroke="currentColor"
+    stroke-width="3" />
+  <line
+    x1="17.8668"
+    y1="17.3587"
+    x2="26.4475"
+    y2="25.9393"
+    stroke="currentColor"
+    stroke-width="3" />
+</svg>
+
+          <span
+            aria-hidden="true"
+            class="gem-c-layout-super-navigation-header__navigation-top-toggle-close-icon">
+            &times;
+          </span>
+</button>
+        <a class="gem-c-layout-super-navigation-header__search-item-link" href="/search">
+          <span class="govuk-visually-hidden">
+            Search GOV.UK
+          </span>
+          
+<svg
+  class="gem-c-layout-super-navigation-header__search-item-link-icon"
+  width="27"
+  height="27"
+  viewBox="0 0 27 27"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false">
+  <circle
+    cx="12.0161"
+    cy="11.0161"
+    r="8.51613"
+    stroke="currentColor"
+    stroke-width="3" />
+  <line
+    x1="17.8668"
+    y1="17.3587"
+    x2="26.4475"
+    y2="25.9393"
+    stroke="currentColor"
+    stroke-width="3" />
+</svg>
+
+</a>      </div>
+      <div id="super-search-menu" hidden="hidden" class="gem-c-layout-super-navigation-header__navigation-dropdown-menu">
+        <div class="gem-c-layout-super-navigation-header__search-container gem-c-layout-super-navigation-header__search-items">
+          <h3 class="govuk-visually-hidden">
+            Search
+          </h3>
+          <div class="govuk-grid-row">
+            <div class="govuk-grid-column-full">
+              <form class="gem-c-layout-super-navigation-header__search-form" id="search" data-module="ga4-search-tracker" data-ga4-search-type="header menu bar" data-ga4-search-url="/search/all" data-ga4-search-section="Search GOV.UK" data-ga4-search-index-section="3" data-ga4-search-index-section-count="3" action="/search/all" method="get" role="search" aria-label="Site-wide">
+                <div class="gem-c-search-with-autocomplete gem-c-search-with-autocomplete--large govuk-!-margin-bottom-0" data-module="gem-search-with-autocomplete" data-source-url="https://www.gov.uk/api/search/autocomplete.json" data-source-key="suggestions">
+  <div data-module="gem-toggle-input-class-on-focus" class="gem-c-search govuk-!-display-none-print gem-c-search--large gem-c-search--on-white gem-c-search--separate-label govuk-!-margin-bottom-0">
+    <label for="search-main-9b14d206" class="govuk-label govuk-label--m gem-c-layout-super-navigation-header__search-label--large-navbar">Search GOV.UK</label>
+  <div class="gem-c-search__item-wrapper">
+    <div class="js-search-input-wrapper">
+      <input enterkeyhint="search" class="gem-c-search__item gem-c-search__input js-class-toggle" id="search-main-9b14d206" name="keywords" title="Search" type="search" value="" autocorrect="off" autocapitalize="off">
+    </div>
+    <div class="gem-c-search__item gem-c-search__submit-wrapper">
+      <button class="gem-c-search__submit" type="submit" enterkeyhint="search">
+        Search
+        
+<svg
+  class="gem-c-search__icon"
+  width="27"
+  height="27"
+  viewBox="0 0 27 27"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false">
+  <circle
+    cx="12.0161"
+    cy="11.0161"
+    r="8.51613"
+    stroke="currentColor"
+    stroke-width="3" />
+  <line
+    x1="17.8668"
+    y1="17.3587"
+    x2="26.4475"
+    y2="25.9393"
+    stroke="currentColor"
+    stroke-width="3" />
+</svg>
+
+</button>    </div>
+  </div>
+</div>
+</div>
+</form>            </div>
+          </div>
+        </div>
+</div>    </nav>
+  </div>
+</div>
+</div>
+
+        
+
+</header>
+      
+  
+
+  <div class="govuk-width-container">
+
+      
+<div class="gem-c-contextual-breadcrumbs">
+    
+<script type="application/ld+json">
+  {
+  "@context": "http://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "name": "Home",
+        "@id": "https://www.gov.uk/"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "name": "Money",
+        "@id": "https://www.gov.uk/money"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "name": "Business tax",
+        "@id": "https://www.gov.uk/money/business-tax"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "name": "Vaping Products Duty",
+        "@id": "https://www.gov.uk/money/vaping-products-duty"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "name": "Nicotine Approval Scheme",
+        "@id": "https://www.gov.uk/government/consultations/nicotine-approval-scheme"
+      }
+    }
+  ]
+}
+</script>
+
+<nav data-module="ga4-link-tracker" aria-label="Breadcrumb" class="gem-c-breadcrumbs govuk-breadcrumbs govuk-!-display-none-print govuk-breadcrumbs--collapse-on-mobile">
+  <ol class="govuk-breadcrumbs__list">
+        <li class="govuk-breadcrumbs__list-item">
+          <a data-ga4-link='{"event_name":"navigation","type":"breadcrumb","index_link":"1","index_total":"5"}' class="govuk-breadcrumbs__link" href="/">Home</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a data-ga4-link='{"event_name":"navigation","type":"breadcrumb","index_link":"2","index_total":"5"}' class="govuk-breadcrumbs__link" href="/money">Money</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a data-ga4-link='{"event_name":"navigation","type":"breadcrumb","index_link":"3","index_total":"5"}' class="govuk-breadcrumbs__link" href="/money/business-tax">Business tax</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a data-ga4-link='{"event_name":"navigation","type":"breadcrumb","index_link":"4","index_total":"5"}' class="govuk-breadcrumbs__link" href="/money/vaping-products-duty">Vaping Products Duty</a>
+        </li>
+        <li class="govuk-breadcrumbs__list-item">
+          <a data-ga4-link='{"event_name":"navigation","type":"breadcrumb","index_link":"5","index_total":"5"}' class="govuk-breadcrumbs__link" href="/government/consultations/nicotine-approval-scheme">Nicotine Approval Scheme</a>
+        </li>
+  </ol>
+</nav>
+</div>
+
+    
+
+    <main id="content" class="govuk-main-wrapper  " >
+      <span id="Top"></span>
+      
+  <div class="publication-external">
+    <ul class="organisation-logos">
+        <li class="organisation-logos__logo">
+          
+<div class="gem-c-organisation-logo brand--hm-revenue-customs">
+    <a class="gem-c-organisation-logo__container gem-c-organisation-logo__link gem-c-organisation-logo__crest gem-c-organisation-logo__crest--hmrc brand__border-color" href="/government/organisations/hm-revenue-customs">
+      <span class="gem-c-organisation-logo__name">HM Revenue<br/>&amp; Customs</span>
+</a></div>
+        </li>
+    </ul>
+  </div>
+
+  <header class="gem-c-inverse-header gem-c-inverse-header--html-publication-header govuk-!-padding-top-6 govuk-!-padding-bottom-6" dir="ltr">
+    
+  
+<div class="gem-c-heading  gem-c-heading--inverse govuk-!-margin-bottom-0">
+      <span class="govuk-caption-xl gem-c-heading__context" >
+    Open consultation
+  </span>
+
+
+  <h1 class="gem-c-heading__text govuk-heading-xl">
+    Nicotine Approval Scheme: detailed design and implementation
+</h1></div>
+
+    <p class="gem-c-inverse-header__subtext">Updated 12 November 2026</p>
+</header>
+
+
+
+
+<div id="contents">
+  <div class="govuk-grid-row gem-print-columns-none">
+    <div class="govuk-grid-column-one-quarter-from-desktop sticky-column">
+          <nav data-module="ga4-link-tracker" aria-label="Contents" class="gem-c-contents-list govuk-!-margin-bottom-4">
+    <h2 class="gem-c-contents-list__title">
+      Contents
+</h2>
+    <ol class="gem-c-contents-list__list">
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered" >
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link='{"event_name":"select_content","section":"Contents","type":"contents list","index_total":7,"index_link":1}' href="#summary">Summary</a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered" >
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link='{"event_name":"select_content","section":"Contents","type":"contents list","index_total":7,"index_link":2}' href="#executive-summary"><span class="gem-c-contents-list__number">1. </span><span class="gem-c-contents-list__numbered-text">Executive summary</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered" >
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link='{"event_name":"select_content","section":"Contents","type":"contents list","index_total":7,"index_link":3}' href="#introduction"><span class="gem-c-contents-list__number">2. </span><span class="gem-c-contents-list__numbered-text">Introduction</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered" >
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link='{"event_name":"select_content","section":"Contents","type":"contents list","index_total":7,"index_link":4}' href="#scope-of-the-scheme"><span class="gem-c-contents-list__number">3. </span><span class="gem-c-contents-list__numbered-text">Scope of the scheme</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered" >
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link='{"event_name":"select_content","section":"Contents","type":"contents list","index_total":7,"index_link":5}' href="#assessment-of-impacts"><span class="gem-c-contents-list__number">4. </span><span class="gem-c-contents-list__numbered-text">Assessment of impacts</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered" >
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link='{"event_name":"select_content","section":"Contents","type":"contents list","index_total":7,"index_link":6}' href="#summary-of-consultation-questions"><span class="gem-c-contents-list__number">5. </span><span class="gem-c-contents-list__numbered-text">Summary of consultation questions</span></a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--numbered" >
+          <span class="gem-c-contents-list__list-item-dash" aria-hidden="true"></span>
+          <a class="gem-c-contents-list__link govuk-link gem-print-force-link-styles govuk-link--no-underline" data-ga4-link='{"event_name":"select_content","section":"Contents","type":"contents list","index_total":7,"index_link":7}' href="#the-consultation-process"><span class="gem-c-contents-list__number">6. </span><span class="gem-c-contents-list__numbered-text">The consultation process</span></a>
+        </li>
+    </ol>
+</nav>
+      <div class="gem-c-print-link govuk-!-display-none-print govuk-!-margin-bottom-6">
+  
+
+  <button class="gem-c-button__outline gem-c-button__outline--print govuk-!-margin-bottom-0" type="button" rel="alternate" data-module="print-link">Print this page</button>
+
+
+</div>
+    </div>
+
+    <div class="print-metadata">
+      <p>
+  <img class="print-metadata__licence" src="/assets/frontend/open-government-licence-min-93b6a51b518ff99714a1aa2a7d2162735c155ec3cb073c75fb88b2a332fa83d3.png" />
+</p>
+<p>
+  © Crown copyright 2026
+</p>
+<p>
+  This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visit <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3">nationalarchives.gov.uk/doc/open-government-licence/version/3</a> or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email: <a href="mailto:psi@nationalarchives.gov.uk">psi@nationalarchives.gov.uk</a>.
+</p>
+<p>
+  Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned.
+</p>
+<p>
+  This publication is available at https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation
+</p>
+
+    </div>
+
+    <div class="govuk-grid-column-three-quarters-from-desktop contents-container">
+      <div class="gem-c-govspeak-html-publication">
+  <div data-module="govspeak" class="gem-c-govspeak gem-c-govspeak--direction-ltr govuk-!-margin-bottom-0">
+    
+    
+        <div class="govspeak"><h2 id="summary">Summary</h2>
+
+<h3 id="subject-of-this-consultation">Subject of this consultation</h3>
+
+<p>This consultation seeks views on the detailed design of a Nicotine Approval Scheme (<abbr title="Nicotine Approval Scheme">NAS</abbr>).</p>
+
+<p>The scheme will introduce controls on specified activities involving high strength nicotine to reduce the risk of illicit vaping product manufacture and protect Vaping Products Duty (<abbr title="Vaping Products Duty">VPD</abbr>) Revenue.</p>
+
+<h3 id="scope-of-this-consultation">Scope of this consultation</h3>
+
+<p>In April 2025, the government announced its intention to introduce controls on the supply of nicotine through a <abbr title="Nicotine Approval Scheme">NAS</abbr>.</p>
+
+<p>This consultation seeks views on how the scheme should operate, and how it can be made effective, proportionate and deliverable.</p>
+
+<p>This consultation will also help to determine the legal definitions of the products that fall within the scheme, including high strength nicotine.</p>
+
+<p>This consultation does not seek views on whether controls on high strength nicotine are needed.</p>
+
+<h3 id="who-should-read-this">Who should read this</h3>
+
+<p>Individuals or organisations interested in the policy scope and who feel they may be affected by the scheme or have a particular interest in the vaping and wider nicotine industries.</p>
+
+<h3 id="duration">Duration</h3>
+
+<p>The consultation will run for 12 weeks, starting 28 October 2026 and ending 20 January 2027.</p>
+
+<h3 id="how-to-respond-or-enquire-about-this-consultation">How to respond or enquire about this consultation</h3>
+
+<p>Responses to or queries about this consultation can be sent by email to <a href="mailto:vapingproductsduty@hmrc.gov.uk">vapingproductsduty@hmrc.gov.uk</a> or by post to:</p>
+
+<div class="address"><div class="adr org fn"><p>
+Vaping Policy Team<br>Fourth Floor West<br>Trinity Bridge House<br>2 Dearmans Place<br>Salford<br>M3 5BS
+</p></div></div>
+
+<h3 id="additional-ways-to-be-involved">Additional ways to be involved</h3>
+
+<p>HM Revenue and Customs (<abbr title="HM Revenue and Customs">HMRC</abbr>) will also be engaging with industry forums to gather views.</p>
+
+<h3 id="after-the-consultation">After the consultation</h3>
+
+<p>Responses will be considered in refining the design of the scheme and the government will then publish a formal response document.</p>
+
+<h2 id="executive-summary">1. Executive summary</h2>
+
+<h3 id="the-case-for-a-nicotine-approval-scheme">The case for a Nicotine Approval Scheme</h3>
+
+<p><abbr title="Vaping Products Duty">VPD</abbr> came into force on 1 October 2026. It applies to vaping liquids produced in or imported into the UK.</p>
+
+<p>The introduction of <abbr title="Vaping Products Duty">VPD</abbr> creates a potential incentive for illicit domestic manufacture of vaping products. This risks undermining <abbr title="Vaping Products Duty">VPD</abbr> revenue, placing compliant businesses at a competitive disadvantage and increasing opportunities for criminal activity within vaping product supply chains.</p>
+
+<p>In its response to the technical consultation on compliance measures for <abbr title="Vaping Products Duty">VPD</abbr>, the government announced its intention to introduce a <abbr title="Nicotine Approval Scheme">NAS</abbr>. The objective of the scheme is to reduce opportunities for illicit domestic manufacture by introducing controls on the supply and handling of high-strength nicotine, reducing the risk that compliant businesses are undermined by illicit operators.</p>
+
+<h3 id="proposed-approach">Proposed approach</h3>
+
+<p>The government is consulting on the design of a <abbr title="Nicotine Approval Scheme">NAS</abbr>, under which businesses and individuals would require <abbr title="HM Revenue and Customs">HMRC</abbr> approval before carrying out specified activities. These activities would involve high-strength nicotine above a defined concentration threshold, unless an exemption is applied.</p>
+
+<p>The consultation seeks views on:</p>
+
+<ul>
+  <li>the proposed nicotine concentration threshold at which controls will apply</li>
+  <li>the forms of nicotine within scope of the scheme</li>
+  <li>the activities that will require approval, such as purchasing, importing, supplying, storing and transporting high-strength nicotine</li>
+  <li>whether any exemptions should apply where the risk of diversion is low</li>
+  <li>the approval process, including eligibility requirements and fit and proper checks</li>
+  <li>record-keeping requirements and supply chain due diligence obligations</li>
+  <li>the enforcement framework, including penalties for non-compliance</li>
+</ul>
+
+<p>The government is also seeking evidence on the potential impacts of the scheme, including the number and types of persons likely to be affected, current business practices, and the likely administrative and compliance costs.</p>
+
+<h3 id="purpose-of-this-consultation">Purpose of this consultation</h3>
+
+<p>The government aims to design a scheme that is effective in tackling illicit domestic manufacture of high-strength nicotine, while remaining proportionate and workable for affected businesses and individuals.</p>
+
+<p>Responses to this consultation will inform decisions on legal definitions, the final policy design, impact assessment and future legislation required to implement a Nicotine Approval Scheme.</p>
+
+<h2 id="introduction">2. Introduction</h2>
+
+<h3 id="nicotine-approval-scheme">Nicotine Approval Scheme</h3>
+
+<p><abbr title="Vaping Products Duty">VPD</abbr> came into force on 1 October 2026. It applies to all liquids intended for use in vaping products, including nicotine-free. It is supported by robust compliance measures, including controls applying to legitimate manufacture and importation.</p>
+
+<p>Through consultation, it was identified that increased activity required to enforce <abbr title="Vaping Products Duty">VPD</abbr> could incentivise the illicit manufacture of vaping products. Illicit domestic manufacture could reduce tax receipts, place compliant businesses at a competitive disadvantage and create wider concerns where products are made in uncontrolled conditions.</p>
+
+<p>A <abbr title="Nicotine Approval Scheme">NAS</abbr> would place controls on the supply of nicotine and enable better regulation of the domestic vaping market. High-strength nicotine has a narrower range of legitimate uses and is used in the manufacture of many nicotine-containing vaping products. It is therefore considered a more targeted point at which additional controls could be applied. Nicotine products referred to in this consultation will be taken to include vaping products.</p>
+
+<p>In October 2024, the government invited views on nicotine supply as part of a technical consultation on <abbr title="Vaping Products Duty">VPD</abbr> compliance measures. In April 2025, the government announced it would introduce a <abbr title="Nicotine Approval Scheme">NAS</abbr> and consult further on policy design.</p>
+
+<h3 id="objectives">Objectives</h3>
+
+<p>The scheme aims to protect <abbr title="Vaping Products Duty">VPD</abbr> revenue by reducing opportunities for illicit domestic manufacture. It intends to protect legitimate businesses from being undermined by illicit competitors and aims to improve <abbr title="HM Revenue and Customs">HMRC</abbr>’s understanding of the high-strength nicotine supply chain.</p>
+
+<h3 id="scope-of-this-consultation-1">Scope of this consultation</h3>
+
+<p>Respondents are invited to provide evidence for consideration on the proposed nicotine threshold, controlled activities, exemptions, application information, approval conditions, records, due diligence, duration of approval, penalties, safeguards and implementation.</p>
+
+<p>Respondents are encouraged to identify alternative approaches where these would achieve the objectives more effectively or with lower burdens. Evidence about unintended consequences, affected sectors and existing commercial or regulatory controls is also welcome.</p>
+
+<h2 id="scope-of-the-scheme">3. Scope of the scheme</h2>
+
+<h3 id="nicotine-strength-threshold">Nicotine strength threshold</h3>
+
+<p>A <abbr title="Nicotine Approval Scheme">NAS</abbr> would apply to specified activities involving nicotine above a defined strength. A threshold is needed to distinguish the high-strength nicotine used as a manufacturing input from finished consumer vaping products and other lower-strength nicotine products.</p>
+
+<p>The government proposes that the scheme should apply to nicotine with a concentration above 50 milligrams per millilitre.</p>
+
+<p>Finished consumer vaping products cannot be sold legally with a nicotine concentration above 20 milligrams per millilitre as per 36(4) of the Tobacco and Related Products Regulations 2016. A threshold above 50 milligrams per millilitre would create a clear distinction between finished consumer products and higher-strength nicotine that may be used as an input in manufacturing.</p>
+
+<div class="call-to-action">
+  <p>Question 1: What impacts would a 50 milligrams per millilitre threshold have if implemented in a <abbr title="Nicotine Approval Scheme">NAS</abbr>? Please explain your answer, providing evidence about the products, activities and businesses that would be affected and details of any potential avoidance risks or other unintended consequences. If you are a manufacturer, what strengths of nicotine does your business or organisation purchase, import, supply, hold, transport or use, and for what purpose?</p>
+</div>
+
+<h3 id="forms-of-nicotine">Forms of nicotine</h3>
+
+<p>Nicotine can be supplied in different forms. These include freebase nicotine, nicotine salts and synthetic nicotine. Alternative forms may also emerge as product and manufacturing methods develop.</p>
+
+<p>A scheme limited to one form of nicotine could be circumvented if businesses or illicit manufacturers moved to another form capable of being used for the same purpose.</p>
+
+<p>The government therefore proposes that a <abbr title="Nicotine Approval Scheme">NAS</abbr> should apply to relevant forms of nicotine above the specified threshold, including freebase nicotine, nicotine salts, and synthetic nicotine.</p>
+
+<div class="call-to-action">
+  <p>Question 2: What are the potential impacts of applying a <abbr title="Nicotine Approval Scheme">NAS</abbr> to all relevant forms of nicotine capable of being used in the manufacture of vaping products?</p>
+</div>
+
+<div class="call-to-action">
+  <p>Question 3: Are there any forms of nicotine or comparable substances that should be specifically excluded from the scheme?</p>
+</div>
+
+<h3 id="controlled-activities">Controlled activities</h3>
+
+<h4 id="activities-within-the-nicotine-supply-chain">Activities within the nicotine supply chain</h4>
+
+<p>A <abbr title="Nicotine Approval Scheme">NAS</abbr> must identify the activities involving high-strength nicotine for which <abbr title="HM Revenue and Customs">HMRC</abbr> approval would be required. Applying the scheme only at the point of vaping product manufacture would not provide visibility of high-strength nicotine as it enters and moves through the UK supply chain.</p>
+
+<p>High-strength nicotine may be imported, purchased, sold, supplied, stored or moved several times before it reaches a manufacturer. If any activities took place outside the scheme, nicotine could move through the supply chain with limited oversight before being diverted to illicit production.</p>
+
+<p>The government therefore proposes that a business or individual carrying out the following activities involving nicotine above the specified threshold will require approval unless an exemption applies:</p>
+
+<ul>
+  <li>purchase</li>
+  <li>importation</li>
+  <li>sale or supply</li>
+  <li>holding or storage</li>
+  <li>movement or transportation</li>
+</ul>
+
+<p>These will be referred to throughout this document as ‘controlled activities’.</p>
+
+<p>Purchase and importation are key points where high-strength nicotine enters an individual’s possession or the UK supply chain. Requiring approvals from the purchaser or importer would help the government understand who is obtaining nicotine and why. Approved suppliers could be required to verify that purchasers are approved or exempt before completing a transaction. Importers of nicotine could be required to provide evidence of <abbr title="Nicotine Approval Scheme">NAS</abbr> approval on request.</p>
+
+<p>Controls on sale or supply are intended to reduce the risk of high-strength nicotine being provided to an individual who has no legitimate reason or authority to receive it. The term ‘supply’ may need to extend beyond a conventional sale so that transfers without payment, transfers between associated businesses and other changes in possession cannot be used to avoid the scheme. The detailed treatment of returns, samples, waste, transfers between premises belonging to the same person and supplies outside the UK will need to be developed further.</p>
+
+<p>Persons involved in the holding and storage of high-strength nicotine may have physical control of it even where another person retains legal ownership. Including holding and storage would therefore improve visibility of warehouse operators and other persons responsible for nicotine while it is awaiting use or onward supply. Approval conditions could cover stock records, secure storage, authorised access, unexplained losses and ownership of held nicotine.</p>
+
+<p>Movement is a further point at which nicotine could be lost or diverted and is therefore proposed as a controlled activity. The government recognises that applying full approval requirements to every carrier could create disproportionate burdens. Chapter 6 considers a possible conditional exemption for specified transport and logistics activities.</p>
+
+<div class="call-to-action">
+  <p>Question 4: Are there any reasons why the proposed list of controlled activities may be unworkable? Please explain your answer and provide details if you believe any activities should be excluded or subject to a different form of control.</p>
+</div>
+
+<div class="call-to-action">
+  <p>Question 5: Are there any additional activities involving high-strength nicotine that should require approval? Please explain your answer.</p>
+</div>
+
+<h3 id="general-approach-to-exemptions">General approach to exemptions</h3>
+
+<h4 id="principles-governing-exemptions">Principles governing exemptions</h4>
+
+<p>A <abbr title="Nicotine Approval Scheme">NAS</abbr> is intended to provide effective oversight of high-strength nicotine without imposing unnecessary regulation on legitimate activities. A limited number of exemptions may therefore be appropriate where there is a clear and evidenced reason, the risk of diversion is low, or another regulatory framework already provides comparable assurance.</p>
+
+<p>An exemption would be subject to strict conditions. These might include restrictions on the quantity handled, the persons between whom nicotine may be supplied, its permitted use, the records retained and any onward supply.</p>
+
+<h4 id="interaction-with-existing-hmrc-approvals">Interaction with existing <abbr title="HM Revenue and Customs">HMRC</abbr> approvals</h4>
+
+<p>Some businesses affected by a <abbr title="Nicotine Approval Scheme">NAS</abbr> may already be approved by <abbr title="HM Revenue and Customs">HMRC</abbr> under <abbr title="Vaping Products Duty">VPD</abbr> or another excise regime. Examples could include approved vaping product manufacturers and persons holding relevant excise approvals.</p>
+
+<p>Requiring a business to repeat checks and provide information that <abbr title="HM Revenue and Customs">HMRC</abbr> already holds could create additional administrative burdens. The government therefore proposes that equivalent information and checks should not be duplicated where they remain current and relevant.</p>
+
+<p>However, existing approval under another <abbr title="HM Revenue and Customs">HMRC</abbr> regime would not necessarily provide an automatic exemption from <abbr title="Nicotine Approval Scheme">NAS</abbr>. Handling high-strength nicotine may create risks or require information that is not addressed by the existing approval.</p>
+
+<p><abbr title="HM Revenue and Customs">HMRC</abbr> will consider streamlining the <abbr title="Nicotine Approval Scheme">NAS</abbr> application process for businesses already approved under <abbr title="Vaping Products Duty">VPD</abbr>.</p>
+
+<h3 id="specific-exemptions">Specific exemptions</h3>
+
+<h4 id="transport-and-logistics">Transport and logistics</h4>
+
+<p>High-strength nicotine may be moved by transport and logistics providers that do not own the goods or determine how the goods will ultimately be used. The government is considering how these providers should be treated under a <abbr title="Nicotine Approval Scheme">NAS</abbr>.</p>
+
+<p>Movement and transportation are proposed controlled activities because nicotine may be lost or diverted while in transit. Requiring the person moving the goods to be approved could give <abbr title="HM Revenue and Customs">HMRC</abbr> greater visibility of the nicotine supply chain and establish clear responsibilities for security and record-keeping during transport.</p>
+
+<p>However, transport providers may move goods solely on behalf of an approved supplier or customer without having a wider commercial role in the transaction. Requiring every carrier to obtain full <abbr title="Nicotine Approval Scheme">NAS</abbr> approval could therefore impose requirements that do not reflect the carrier’s role.</p>
+
+<p>The government proposes to exempt carriers where they act solely on behalf of persons who are approved or exempt under <abbr title="Nicotine Approval Scheme">NAS</abbr>. The approved consignor and consignee would retain responsibility for ensuring that the movement is legitimate and appropriately documented. The carrier would still be required to retain specified information and make it available to <abbr title="HM Revenue and Customs">HMRC</abbr>.</p>
+
+<p><abbr title="HM Revenue and Customs">HMRC</abbr> may include requirements relating to the identity and approval status of the consignor and consignee, the quantity and strength of the nicotine, collection and delivery locations, proof of delivery and the reporting of loss or diversion.</p>
+
+<div class="call-to-action">
+  <p>Question 6: For what reasons may a business require an exemption? Please provide details, including views on any impacts of the conditions noted above and if any other conditions should apply.</p>
+</div>
+
+<div class="call-to-action">
+  <p>Question 7: Are there other sectors or activities for which an exemption should be considered? Please explain the reason and the conditions that should apply.</p>
+</div>
+
+<div class="call-to-action">
+  <p>Question 8: Who should be responsible for confirming that a movement is legitimate? What records could be provided to <abbr title="HM Revenue and Customs">HMRC</abbr> to evidence this?</p>
+</div>
+
+<div class="call-to-action">
+  <p>Question 9: Are there any potential supply-chain effects, compliance risks or unintended consequences of the proposed approach? Where possible, please provide evidence.</p>
+</div>
+
+<h4 id="medicinal-nicotine-products">Medicinal nicotine products</h4>
+
+<p>Nicotine is used in medicinal products intended to support smoking cessation. These may include authorised nicotine patches, sprays, gum, lozenges and inhalers.</p>
+
+<p>The government is not proposing an exemption for controlled activities involving nicotine used in the manufacture or supply of medicinal product, to ensure that the scheme is comprehensive and minimise opportunities for abuse.</p>
+
+<div class="call-to-action">
+  <p>Question 10: What would be the impacts of controlled activities involving nicotine used in the manufacture or supply of an appropriately authorised medicinal product coming to scope of a <abbr title="Nicotine Approval Scheme">NAS</abbr>? Please explain your answer.</p>
+</div>
+
+<h4 id="academic-scientific-and-testing-activities">Academic, scientific and testing activities</h4>
+
+<p>The government is proposing an exemption for small-scale academic, scientific, analytical and testing activity that is not connected with the commercial manufacture or supply of nicotine products. This would be subject to conditions covering secure storage, records of acquisition and use, restrictions on onward supply and use only for the stated research, analytical or testing purpose.</p>
+
+<p><abbr title="HM Revenue and Customs">HMRC</abbr> will impose an annual quantity limit for this type of activity.</p>
+
+<p>Commercial research and development connected with nicotine-product manufacture would remain within a <abbr title="Nicotine Approval Scheme">NAS</abbr>. A business using high-strength nicotine to develop or refine nicotine products for commercial supply would require approval unless another exemption applied.</p>
+
+<div class="call-to-action">
+  <p>Question 11: What annual quantity limit would be appropriate for this type of activity?</p>
+</div>
+
+<h4 id="conditions-of-approval">Conditions of approval</h4>
+
+<p><abbr title="Nicotine Approval Scheme">NAS</abbr> approval will be subject to general conditions applying to all approved persons and additional conditions reflecting the activities undertaken.</p>
+
+<p>General conditions will require an approved person to keep prescribed records, provide an approval number to suppliers, deal only with approved or exempt persons where required, notify <abbr title="HM Revenue and Customs">HMRC</abbr> of material changes to their business and maintain arrangements to prevent loss or diversion. Activity-specific conditions may also apply and will reflect different risks, as importers, manufacturers, distributors and warehouse operators may require different information and controls.</p>
+
+<h4 id="duration-recertification-and-changes-to-approval">Duration, recertification and changes to approval</h4>
+
+<p>The government proposes that initial <abbr title="Nicotine Approval Scheme">NAS</abbr> approvals should last for 12 months, allowing <abbr title="HM Revenue and Customs">HMRC</abbr> to monitor compliance and evaluate the effectiveness of approval conditions.</p>
+
+<p>An approved person will be required to confirm that business details remain accurate, controlled activities have not materially changed, premises, suppliers and customers remain current, quantity estimates have been updated, and the fit and proper requirements continue to be met.</p>
+
+<p>A more comprehensive review may be required where there has been a material change in ownership, premises or activities, a significant change in nicotine quantities, or evidence of non-compliance.</p>
+
+<p><abbr title="HM Revenue and Customs">HMRC</abbr> will suspend or revoke an approval where the person no longer satisfies the conditions, ceases to be fit and proper or commits serious or repeated breaches. Appropriate notice, review and appeal arrangements would apply.</p>
+
+<div class="call-to-action">
+  <p>Question 12: Should approval conditions vary according to the controlled activity? If so, how?</p>
+</div>
+
+<div class="call-to-action">
+  <p>Question 13: Do you agree that <abbr title="Nicotine Approval Scheme">NAS</abbr> approvals should initially last for 12 months and be renewed through a simpler recertification process? Should compliant persons be eligible for longer approval periods once the scheme is established?</p>
+</div>
+
+<h3 id="records-and-due-diligence">Records and due diligence</h3>
+
+<h4 id="record-keeping">Record-keeping</h4>
+
+<p>The government proposes that approved persons should maintain records of high-strength nicotine purchased, imported, supplied, held, used and moved.</p>
+
+<p>Those records could include the date of the transaction, product description, quantity, nicotine strength, supplier, customer details, relevant approval numbers, collection and delivery details and intended use.</p>
+
+<p>Stock records could be required to show opening stock, acquisitions, use, disposals, movements, losses and closing stock. The degree of detail should be proportionate to the activity and risk.</p>
+
+<p>The government intends to build on existing commercial records rather than prescribe a separate format where a business’s systems already contain the required information.</p>
+
+<h4 id="due-diligence">Due diligence</h4>
+
+<p>The government proposes that the approved supplier should be required to <a href="https://www.gov.uk/guidance/due-diligence-for-excise-registered-businesses">take reasonable and proportionate steps</a> to establish that a customer is entitled to receive high-strength nicotine and that the proposed transaction is consistent with a legitimate activity.</p>
+
+<p>The government will consider what steps a business should take if checks cannot be completed or causes concern, including whether the transaction should be delayed or refused and whether information should be reported to <abbr title="HM Revenue and Customs">HMRC</abbr>.</p>
+
+<div class="call-to-action">
+  <p>Question 14: What records do businesses and organisations already retain in relation to high-strength nicotine? What additional information would <abbr title="Nicotine Approval Scheme">NAS</abbr> require, and how long should records be retained? Please explain your answers with evidence.</p>
+</div>
+
+<div class="call-to-action">
+  <p>Question 15: What information or functionality would businesses need from an <abbr title="HM Revenue and Customs">HMRC</abbr> approval-verification service?</p>
+</div>
+
+<h3 id="penalties-enforcement-and-safeguards">Penalties, enforcement and safeguards</h3>
+
+<h4 id="enforcement-framework">Enforcement framework</h4>
+
+<p>A <abbr title="Nicotine Approval Scheme">NAS</abbr> requires an effective enforcement framework so that persons cannot gain a commercial advantage by operating without approval or failing to comply with the scheme.</p>
+
+<p>The government is proposing penalties where a person carries out a controlled activity without approval, breaches an approval condition, fails to satisfy the requirements of an exemption, supplies a person who is not approved or exempt, fails to retain required records or provides false or misleading information.</p>
+
+<p><abbr title="HM Revenue and Customs">HMRC</abbr> will consider options for forfeiture of relevant materials and equipment as part of the enforcement framework. The response will be proportionate to the nature and seriousness of the contravention.</p>
+
+<h4 id="fixed-and-variable-penalties">Fixed and variable penalties</h4>
+
+<p>Fixed penalties will be used for specified administrative failures and variable penalties for contraventions involving a greater risk to revenue or the integrity of the nicotine supply chain.</p>
+
+<p>Variable penalties will take account of the quantity of nicotine involved and the potential excise duty revenue at risk. This could strengthen fixed penalties by ensuring they are not treated as a cost of carrying on unauthorised activity.</p>
+
+<p>The level of a penalty will distinguish between careless, deliberate and repeated behaviour.</p>
+
+<h4 id="safeguards">Safeguards</h4>
+
+<p>The penalties and approval framework would include appropriate safeguards, including provisions for reasonable excuse, <abbr title="HM Revenue and Customs">HMRC</abbr> discretion in special circumstances, written notification of decisions, internal review and appeal to an independent tribunal.</p>
+
+<div class="call-to-action">
+  <p>Question 16: What would be the impact of the proposed safeguards? Please explain your answer and identify any further safeguards that should apply.</p>
+</div>
+
+<h3 id="implementation">Implementation</h3>
+
+<h4 id="proposed-timetable">Proposed timetable</h4>
+
+<p>The government proposes to implement the <abbr title="Nicotine Approval Scheme">NAS</abbr> from April 2028, subject to the outcome of the consultation.</p>
+
+<p>Businesses will need to identify whether they fall within scope, gather application information, change contracts and supply arrangements, update stock and transaction records, introduce customer checks and train staff. The government will allow sufficient time for these activities to take place between policy confirmation and the scheme taking effect.</p>
+
+<h4 id="guidance-and-digital-services">Guidance and digital services</h4>
+
+<p><abbr title="HM Revenue and Customs">HMRC</abbr> will publish guidance before the scheme commences. The guidance will explain which persons and activities are within scope, how to apply, how exemptions operate, what records and checks are required, and what an approved person must do when circumstances change.</p>
+
+<p>The scheme will also allow suppliers and other relevant persons to verify whether a business is approved. The amount of information displayed will balance usability, commercial confidentiality and data protection.</p>
+
+<p>The government will use consultation evidence to inform the application process, guidance, verification arrangements and the lead-in period. This may include targeted engagement with some stakeholders outside of this formal process.</p>
+
+<div class="call-to-action">
+  <p>Question 17: How much time would affected businesses need between publication of the final requirements and scheme commencement?</p>
+</div>
+
+<div class="call-to-action">
+  <p>Question 18: Should applications open before commencement, and what transitional arrangements would existing businesses need?</p>
+</div>
+
+<h2 id="assessment-of-impacts">4. Assessment of impacts</h2>
+
+<h3 id="exchequer-impact">Exchequer Impact</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Year</th>
+      <th scope="col">2026 to 2027</th>
+      <th scope="col">2027 to 2028</th>
+      <th scope="col">2028 to 2029</th>
+      <th scope="col">2029 to 2030</th>
+      <th scope="col">2030 to 2031</th>
+      <th scope="col">2031 to 2032</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Exchequer impact (£m)</td>
+      <td>+/- -</td>
+      <td>+/- -</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="summary-of-impacts">Summary of impacts</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Impacts</th>
+      <th scope="col">Comment</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Economic impact</td>
+      <td>This measure is not expected to have any significant macroeconomic impacts.</td>
+    </tr>
+    <tr>
+      <td>Impact on individuals, households and families</td>
+      <td>The proposed scheme would primarily affect businesses and other persons carrying out controlled activities involving high-strength nicotine.</td>
+    </tr>
+    <tr>
+      <td>Equalities impacts</td>
+      <td>A future <abbr title="Nicotine Approval Scheme">NAS</abbr> would primarily affect businesses and other persons undertaking controlled activities involving high-strength nicotine. <abbr title="HM Revenue and Customs">HMRC</abbr> does not currently hold data on the protected characteristics of the business owners, employees or private individuals who may ultimately fall within scope. Under the current proposal, requirements would apply according to the activities undertaken and the strength of nicotine handled, rather than by reference to any protected characteristic. No evidence has been identified at this stage that the proposed scheme would affect individuals differently because of a protected characteristic.</td>
+    </tr>
+    <tr>
+      <td>Impact on businesses and Civil Society Organisations</td>
+      <td>A future scheme may require affected businesses to obtain approval, complete fit-and-proper checks, conduct due diligence and keep specified records. These requirements could generate one-off and continuing costs and may have a significant administrative impact on businesses within scope, including small businesses. The consultation will therefore gather evidence on affected sectors, business numbers, existing commercial practices, likely costs, small-business impacts and options for minimising unnecessary burdens.  No direct impact on civil society organisations has been identified at this stage.</td>
+    </tr>
+    <tr>
+      <td>Impact on <abbr title="HM Revenue and Customs">HMRC</abbr> or other public sector delivery organisations</td>
+      <td>Implementing the scheme would require an approval process and compliance activity, potentially involving additional staff resources and IT capability. The scale and cost of these requirements will be informed by consultation responses. A comprehensive assessment of operational impacts and costs will be completed before implementation.</td>
+    </tr>
+    <tr>
+      <td>Other impacts</td>
+      <td>Potential wider impacts will be considered as part of reviewing consultation responses.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="summary-of-consultation-questions">5. Summary of consultation questions</h2>
+
+<p>Question 1: What impacts would a 50 milligrams per millilitre threshold have if implemented in a <abbr title="Nicotine Approval Scheme">NAS</abbr>? Please explain your answer, providing evidence about the products, activities and businesses that would be affected and details of any potential avoidance risks or other unintended consequences. If you are a manufacturer, what strengths of nicotine does your business or organisation purchase, import, supply, hold, transport or use, and for what purpose?</p>
+
+<p>Question 2: What are the potential impacts of applying a <abbr title="Nicotine Approval Scheme">NAS</abbr> to all relevant forms of nicotine capable of being used in the manufacture of vaping products?</p>
+
+<p>Question 3: Are there any forms of nicotine or comparable substances that should be specifically excluded from the scheme?</p>
+
+<p>Question 4: Are there any reasons why the proposed list of controlled activities may be unworkable? Please explain your answer and provide details if you believe any activities should be excluded or subject to a different form of control.</p>
+
+<p>Question 5: Are there any additional activities involving high-strength nicotine that should require approval? Please explain your answer.</p>
+
+<p>Question 6: For what reasons may a business require an exemption? Please provide details, including views on any impacts of the conditions noted above and if any other conditions should apply.</p>
+
+<p>Question 7: Are there other sectors or activities for which an exemption should be considered? Please explain the reason and the conditions that should apply.</p>
+
+<p>Question 8: Who should be responsible for confirming that a movement is legitimate? What records could be provided to <abbr title="HM Revenue and Customs">HMRC</abbr> to evidence this?</p>
+
+<p>Question 9: Are there any potential supply-chain effects, compliance risks or unintended consequences of the proposed approach? Where possible, please provide evidence.</p>
+
+<p>Question 10: What would be the impacts of controlled activities involving nicotine used in the manufacture or supply of an appropriately authorised medicinal product coming to scope of a <abbr title="Nicotine Approval Scheme">NAS</abbr>? Please explain your answer.</p>
+
+<p>Question 11: What annual quantity limit would be appropriate for this type of activity?</p>
+
+<p>Question 12: Should approval conditions vary according to the controlled activity? If so, how?</p>
+
+<p>Question 13: Do you agree that <abbr title="Nicotine Approval Scheme">NAS</abbr> approvals should initially last for 12 months and be renewed through a simpler recertification process? Should compliant persons be eligible for longer approval periods once the scheme is established?</p>
+
+<p>Question 14: What records do businesses and organisations already retain in relation to high-strength nicotine? What additional information would <abbr title="Nicotine Approval Scheme">NAS</abbr> require, and how long should records be retained? Please explain your answers with evidence.</p>
+
+<p>Question 15: What information or functionality would businesses need from an <abbr title="HM Revenue and Customs">HMRC</abbr> approval-verification service?</p>
+
+<p>Question 16: What would be the impact of the proposed safeguards? Please explain your answer and identify any further safeguards that should apply.</p>
+
+<p>Question 17: How much time would affected businesses need between publication of the final requirements and scheme commencement?</p>
+
+<p>Question 18: Should applications open before commencement, and what transitional arrangements would existing businesses need?</p>
+
+<h2 id="the-consultation-process">6. The consultation process</h2>
+
+<h3 id="tax-policy-making-principles">Tax Policy Making principles</h3>
+
+<h4 id="tax-policy-making">Tax Policy Making</h4>
+
+<p>The following principles underpin the government’s approach to tax policy making:</p>
+
+<ul>
+  <li>predictability and stability: the single major fiscal event cycle will provide a predictable and stable framework for the delivery of tax changes</li>
+  <li>a smart and agile approach to consultation: the government will engage stakeholders fully and flexibly when developing tax policy, prioritising dynamic and frequent engagement with tax professionals at both ministerial and official levels — where formal consultation is required, it will be targeted and precise, only seeking information that is genuinely needed, and will last a proportionate amount of time</li>
+  <li>transparency: the government is committed to transparency, and will make sure that its rationales for tax policy changes and assessments of policy impacts are clear</li>
+</ul>
+
+<p>These principles will enable the government to deliver change quickly, whilst making sure that the impacts of tax policy changes are fully understood.</p>
+
+<h3 id="how-to-respond">How to respond</h3>
+
+<p>A summary of the questions in this consultation is included at chapter 5.</p>
+
+<p>Responses should be sent by 20 January 2027, by email to <a href="mailto:vapingproductsduty@hmrc.gov.uk">vapingproductsduty@hmrc.gov.uk</a> or by post to:</p>
+
+<div class="address"><div class="adr org fn"><p>
+Vaping Policy Team<br>Fourth Floor West<br>Trinity Bridge House<br>2 Dearmans Place<br>Salford<br>M3 5BS
+</p></div></div>
+
+<p>Please do not send consultation responses to the Consultation Coordinator.</p>
+
+<p>Paper copies of this document or copies in Welsh and alternative formats (large print, audio and Braille) may be obtained free of charge from the above address.</p>
+
+<p>When responding please say if you are a business, individual or representative body. In the case of representative bodies please provide information on the number and nature of people you represent.</p>
+
+<h3 id="confidentiality">Confidentiality</h3>
+
+<p><abbr title="HM Revenue and Customs">HMRC</abbr> is committed to protecting the privacy and security of your personal information. This privacy notice describes how we collect and use personal information about you in accordance with data protection law, including the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act (DPA) 2018.</p>
+
+<p>Information provided in response to this consultation, including personal information, may be published or disclosed in accordance with the access to information regimes. These are primarily the Freedom of Information Act 2000 (FOIA), the Data Protection Act 2018, UK General Data Protection Regulation (UK GDPR) and the Environmental Information Regulations 2004.</p>
+
+<p>If you want the information that you provide to be treated as confidential, please be aware that, under the Freedom of Information Act 2000, there is a statutory Code of Practice with which public authorities must comply and which deals with, amongst other things, obligations of confidence. In view of this it would be helpful if you could explain to us why you regard the information you have provided as confidential. If we receive a request for disclosure of the information we will take full account of your explanation, but we cannot give an assurance that confidentiality can be maintained in all circumstances. An automatic confidentiality disclaimer generated by your IT system will not, of itself, be regarded as binding on HM Revenue and Customs.</p>
+
+<h4 id="consultation-privacy-notice">Consultation Privacy Notice</h4>
+
+<p>This notice sets out how we will use your personal data, and your rights. It is made under Articles 13 and/or 14 of the UK General Data Protection Regulation.</p>
+
+<h4 id="your-data">Your data</h4>
+
+<p>The data controller for your personal data is <abbr title="HM Revenue and Customs">HMRC</abbr>. We will process the following personal data of individuals responding to this consultation:</p>
+
+<p>Name</p>
+
+<p>Email address</p>
+
+<p>Postal address</p>
+
+<p>Phone number</p>
+
+<p>Job title</p>
+
+<p>Your opinion</p>
+
+<h4 id="purpose">Purpose</h4>
+
+<p>The purpose(s) for which we are processing your personal data is: ‘Nicotine Approval Scheme consultation’</p>
+
+<h4 id="legal-basis-of-processing">Legal basis of processing</h4>
+
+<p>The legal basis for processing your personal data is that the processing is necessary for the performance of a task carried out in the public interest or in the exercise of official authority vested in a government department under Article 6(1)(e) of the UK GDPR.</p>
+
+<h4 id="recipients">Recipients</h4>
+
+<p>Your personal data will be shared by us with HM Treasury.</p>
+
+<p>As the personal data is stored on our IT infrastructure, it will be accessible to our IT service providers. They will only process this personal data for our purposes and in fulfilment with the contractual obligations they have with us.</p>
+
+<h4 id="retention">Retention</h4>
+
+<p>Your personal data will be kept by us for 6 years and will then be deleted.</p>
+
+<h4 id="your-rights">Your rights</h4>
+
+<p>You have the right to request information about how your personal data are processed, and to request a copy of that personal data.</p>
+
+<p>You have the right to request that any inaccuracies in your personal data are rectified without delay.</p>
+
+<p>You have the right to request that any incomplete personal data are completed, including by means of a supplementary statement.</p>
+
+<p>You have the right to request that your personal data are erased if there is no longer a justification for them to be processed.</p>
+
+<p>You have the right in certain circumstances (for example, where accuracy is contested) to request that the processing of your personal data is restricted.</p>
+
+<h4 id="contact-hmrc-or-make-a-complaint">Contact <abbr title="HM Revenue and Customs">HMRC</abbr> or make a complaint</h4>
+
+<p>Please refer to the <a href="https://www.gov.uk/government/publications/data-protection-act-dpa-information-hm-revenue-and-customs-hold-about-you/data-protection-act-dpa-information-hm-revenue-and-customs-hold-about-you#contact-dpo"><abbr title="HM Revenue and Customs">HMRC</abbr> Privacy Notice</a> for how to contact us or make a complaint.  If you have any questions about this privacy notice or how <abbr title="HM Revenue and Customs">HMRC</abbr> handles your personal information, email the Data Protection Officer at: <a href="mailto:advice.dpa@hmrc.gov.uk">advice.dpa@hmrc.gov.uk</a>.</p>
+
+<h3 id="consultation-principles">Consultation principles</h3>
+
+<p>This call for evidence is being run in accordance with the government’s Consultation Principles.</p>
+
+<p>The Consultation Principles are available on the Cabinet Office website: <a href="https://www.gov.uk/government/publications/consultation-principles-guidance">Consultation Principles Guidance</a></p>
+
+<p>If you have any comments or complaints about the consultation process, <a rel="external" href="https://www.tax.service.gov.uk/submissions/new-form/make-a-comment-or-complaint-about-hmrc-consultations">please contact the Consultation Coordinator</a>.</p>
+
+<p>Please do not send responses to the consultation to this link.</p>
+
+</div>
+
+
+</div></div>
+    </div>
+  </div>
+
+  <div class="govuk-grid-row back-to-top-wrapper">
+    
+<a class="govuk-link gem-c-back-to-top-link govuk-!-display-none-print" href="#contents">
+    <svg class="gem-c-back-to-top-link__icon" xmlns="http://www.w3.org/2000/svg" width="13" height="17" viewBox="0 0 13 17" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M6.5 0L0 6.5 1.4 8l4-4v12.7h2V4l4.3 4L13 6.4z" />
+    </svg>
+    Back to top
+</a>
+  </div>
+</div>
+
+    </main>
+  </div>
+  
+
+
+      <div class="govuk-width-container">
+          
+<div data-module="feedback ga4-event-tracker" class="gem-c-feedback govuk-!-display-none-print">
+  
+<div class="gem-c-feedback__prompt gem-c-feedback__js-show js-prompt" tabindex="-1">
+  <div class="gem-c-feedback__prompt-content">
+    <div class="gem-c-feedback__prompt-questions js-prompt-questions" hidden>
+      <div class="gem-c-feedback__prompt-question-answer">
+        <h2 class="gem-c-feedback__prompt-question">Is this page useful?</h2>
+        <ul class="gem-c-feedback__option-list">
+          <li class="gem-c-feedback__option-list-item govuk-visually-hidden" hidden>
+            <a class="gem-c-feedback__prompt-link" role="button" hidden="hidden" href="/contact/govuk">
+              Maybe
+</a>          </li>
+          <li class="gem-c-feedback__option-list-item">
+            <button class="govuk-button gem-c-feedback__prompt-link js-page-is-useful" data-ga4-event='{"event_name":"form_submit","type":"feedback","text":"Yes","section":"Is this page useful?","tool_name":"Is this page useful?"}'>
+              Yes <span class="govuk-visually-hidden">this page is useful</span>
+</button>          </li>
+          <li class="gem-c-feedback__option-list-item">
+
+            <button class="govuk-button gem-c-feedback__prompt-link js-toggle-form js-page-is-not-useful" aria-controls="page-is-not-useful" data-ga4-event='{"event_name":"form_submit","type":"feedback","text":"No","section":"Is this page useful?","tool_name":"Is this page useful?"}'>
+              No <span class="govuk-visually-hidden">this page is not useful</span>
+</button>          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="gem-c-feedback__prompt-questions gem-c-feedback__prompt-success js-prompt-success" role="alert" hidden>
+      Thank you for your feedback
+    </div>
+
+    <div class="gem-c-feedback__prompt-questions gem-c-feedback__prompt-questions--something-is-wrong js-prompt-questions" hidden>
+      <button class="govuk-button gem-c-feedback__prompt-link js-toggle-form js-something-is-wrong" aria-controls="something-is-wrong" data-ga4-event='{"event_name":"form_submit","type":"feedback","text":"Report a problem with this page","section":"Is this page useful?","tool_name":"Is this page useful?"}'>
+        Report a problem with this page
+</button>    </div>
+  </div>
+</div>
+
+  <form action="/contact/govuk/problem_reports"
+  id="something-is-wrong"
+  class="gem-c-feedback__form js-feedback-form"
+  method="post"
+  hidden>
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <div class="gem-c-feedback__error-summary gem-c-feedback__js-show js-errors" tabindex="-1" hidden></div>
+
+      <input type="hidden" name="url" value="https://www.gov.uk/government/consultations/nicotine-approval-scheme/nicotine-approval-scheme-detailed-design-and-implementation">
+
+      <h2 class="gem-c-feedback__form-heading">Help us improve GOV.UK</h2>
+      <p id="feedback_explanation" class="gem-c-feedback__form-paragraph">Do not include personal or financial information like your National Insurance number or credit card details.</p>
+
+      <div class="govuk-visually-hidden" aria-hidden="true">
+        <label for="giraffe">This field is for robots only. Please leave blank</label>
+        <input id="giraffe" name="giraffe" type="text" pattern=".{0}" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="gem-c-textarea govuk-form-group govuk-!-margin-bottom-6">
+    
+  <label for="textarea-39c1d35d" class="gem-c-label govuk-label">What were you doing?</label>
+
+
+
+
+
+  <textarea name="what_doing" class="govuk-textarea" id="textarea-39c1d35d" rows="3" spellcheck="true" aria-describedby="feedback_explanation">
+</textarea>
+     
+</div>
+
+      <div class="gem-c-textarea govuk-form-group govuk-!-margin-bottom-6">
+    
+  <label for="textarea-c3c1aae5" class="gem-c-label govuk-label">What went wrong?</label>
+
+
+
+
+
+  <textarea name="what_wrong" class="govuk-textarea" id="textarea-c3c1aae5" rows="3" spellcheck="true">
+</textarea>
+     
+</div>
+
+
+      <div class="gem-c-feedback__button-wrapper">
+        
+
+  <button class="gem-c-button govuk-button govuk-!-margin-bottom-6" type="submit" data-ga4-event='{"event_name":"form_submit","type":"feedback","text":"Send","section":"Help us improve GOV.UK","tool_name":"Help us improve GOV.UK"}'>Send</button>
+
+
+
+        
+
+  <button class="gem-c-button govuk-button gem-c-button--secondary-quiet govuk-!-margin-bottom-0 js-close-form" type="submit" aria-controls="something-is-wrong">Cancel</button>
+
+
+      </div>
+    </div>
+  </div>
+</form>
+
+
+ <script nonce="ktX5EZj4Mykk8N6WkBsFWw==">
+//<![CDATA[
+  document.addEventListener("DOMContentLoaded", function () {
+    var input = document.querySelector("#giraffe"),
+      form = document.querySelector("#something-is-wrong")
+
+    form.addEventListener("submit", spamCapture);
+
+    function spamCapture(e) {
+      if (input.value.length !== 0) return;
+      e.preventDefault();
+    }
+  });
+
+//]]>
+</script>
+  <div id="page-is-not-useful" class="gem-c-feedback__form gem-c-feedback__form--email gem-c-feedback__js-show js-feedback-form">
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds" id="survey-wrapper">
+      <div class="gem-c-feedback__error-summary js-errors" tabindex="-1" hidden></div>
+
+      <h2 class="gem-c-feedback__form-heading">Help us improve GOV.UK</h2>
+      <p id="survey_explanation" class="gem-c-feedback__form-paragraph">
+        To help us improve GOV.UK, we’d like to know more about your visit today.
+        <a href="https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js" class="govuk-link" target="_blank" rel="noopener noreferrer external">Please fill in this survey (opens in a new tab<noscript> and requires JavaScript</noscript>)</a>.
+      </p>
+
+      <div class="gem-c-feedback__close">
+        
+
+  <button class="gem-c-button govuk-button gem-c-button--secondary-quiet govuk-!-margin-bottom-6 js-close-form" type="submit" aria-controls="page-is-not-useful">Cancel</button>
+
+
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+      </div>
+
+        <footer data-module="ga4-link-tracker" class="gem-c-layout-footer govuk-footer">
+  <div class="govuk-width-container">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      focusable="false"
+      role="presentation"
+      viewBox="0 0 64 60"
+      height="30"
+      width="32"
+      fill="currentcolor"
+      class="govuk-footer__crown">
+      <g>
+        <circle cx="20" cy="17.6" r="3.7"></circle>
+        <circle cx="10.2" cy="23.5" r="3.7"></circle>
+        <circle cx="3.7" cy="33.2" r="3.7"></circle>
+        <circle cx="31.7" cy="30.6" r="3.7"></circle>
+        <circle cx="43.3" cy="17.6" r="3.7"></circle>
+        <circle cx="53.2" cy="23.5" r="3.7"></circle>
+        <circle cx="59.7" cy="33.2" r="3.7"></circle>
+        <circle cx="31.7" cy="30.6" r="3.7"></circle>
+        <path d="M33.1,9.8c.2-.1.3-.3.5-.5l4.6,2.4v-6.8l-4.6,1.5c-.1-.2-.3-.3-.5-.5l1.9-5.9h-6.7l1.9,5.9c-.2.1-.3.3-.5.5l-4.6-1.5v6.8l4.6-2.4c.1.2.3.3.5.5l-2.6,8c-.9,2.8,1.2,5.7,4.1,5.7h0c3,0,5.1-2.9,4.1-5.7l-2.6-8ZM37,37.9s-3.4,3.8-4.1,6.1c2.2,0,4.2-.5,6.4-2.8l-.7,8.5c-2-2.8-4.4-4.1-5.7-3.8.1,3.1.5,6.7,5.8,7.2,3.7.3,6.7-1.5,7-3.8.4-2.6-2-4.3-3.7-1.6-1.4-4.5,2.4-6.1,4.9-3.2-1.9-4.5-1.8-7.7,2.4-10.9,3,4,2.6,7.3-1.2,11.1,2.4-1.3,6.2,0,4,4.6-1.2-2.8-3.7-2.2-4.2.2-.3,1.7.7,3.7,3,4.2,1.9.3,4.7-.9,7-5.9-1.3,0-2.4.7-3.9,1.7l2.4-8c.6,2.3,1.4,3.7,2.2,4.5.6-1.6.5-2.8,0-5.3l5,1.8c-2.6,3.6-5.2,8.7-7.3,17.5-7.4-1.1-15.7-1.7-24.5-1.7h0c-8.8,0-17.1.6-24.5,1.7-2.1-8.9-4.7-13.9-7.3-17.5l5-1.8c-.5,2.5-.6,3.7,0,5.3.8-.8,1.6-2.3,2.2-4.5l2.4,8c-1.5-1-2.6-1.7-3.9-1.7,2.3,5,5.2,6.2,7,5.9,2.3-.4,3.3-2.4,3-4.2-.5-2.4-3-3.1-4.2-.2-2.2-4.6,1.6-6,4-4.6-3.7-3.7-4.2-7.1-1.2-11.1,4.2,3.2,4.3,6.4,2.4,10.9,2.5-2.8,6.3-1.3,4.9,3.2-1.8-2.7-4.1-1-3.7,1.6.3,2.3,3.3,4.1,7,3.8,5.4-.5,5.7-4.2,5.8-7.2-1.3-.2-3.7,1-5.7,3.8l-.7-8.5c2.2,2.3,4.2,2.7,6.4,2.8-.7-2.3-4.1-6.1-4.1-6.1h10.6,0Z"></path>
+      </g>
+    </svg>
+      <div class="govuk-footer__navigation">
+            <div class="govuk-grid-column-two-thirds govuk-!-display-none-print">
+              <h2 class="govuk-footer__heading govuk-heading-m">Services and information</h2>
+                <ul class="govuk-footer__list govuk-footer__list--columns-2">
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"1","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/benefits">Benefits</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"2","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/births-deaths-marriages">Births, death, marriages and care</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"3","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/business">Business and self-employed</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"4","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/childcare-parenting">Childcare and parenting</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"5","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/citizenship">Citizenship and living in the UK</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"6","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/justice">Crime, justice and the law</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"7","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/disabilities">Disabled people</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"8","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/driving">Driving and transport</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"9","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/education">Education and learning</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"10","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/employing-people">Employing people</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"11","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/environment-countryside">Environment and countryside</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"12","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/housing-local-services">Housing and local services</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"13","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/tax">Money and tax</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"14","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/abroad">Passports, travel and living abroad</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"15","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/visas-immigration">Visas and immigration</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"16","index_section":"1","index_section_count":"5","index_total":"16","section":"Services and information"}' href="/browse/working">Working, jobs and pensions</a>
+                      </li>
+                </ul>
+            </div>
+            <div class="govuk-grid-column-one-third govuk-!-display-none-print">
+              <h2 class="govuk-footer__heading govuk-heading-m">Government activity</h2>
+                <ul class="govuk-footer__list govuk-footer__list--columns-1">
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"1","index_section":"2","index_section_count":"5","index_total":"8","section":"Government activity"}' href="/government/organisations">Departments</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"2","index_section":"2","index_section_count":"5","index_total":"8","section":"Government activity"}' href="/search/news-and-communications">News</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"3","index_section":"2","index_section_count":"5","index_total":"8","section":"Government activity"}' href="/search/guidance-and-regulation">Guidance and regulation</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"4","index_section":"2","index_section_count":"5","index_total":"8","section":"Government activity"}' href="/search/research-and-statistics">Research and statistics</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"5","index_section":"2","index_section_count":"5","index_total":"8","section":"Government activity"}' href="/search/policy-papers-and-consultations">Policy papers and consultations</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"6","index_section":"2","index_section_count":"5","index_total":"8","section":"Government activity"}' href="/search/transparency-and-freedom-of-information-releases">Transparency</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"7","index_section":"2","index_section_count":"5","index_total":"8","section":"Government activity"}' href="/government/how-government-works">How government works</a>
+                      </li>
+                      <li class="govuk-footer__list-item">
+                        <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"8","index_section":"2","index_section_count":"5","index_total":"8","section":"Government activity"}' href="/government/get-involved">Get involved</a>
+                      </li>
+                </ul>
+            </div>
+      </div>
+
+      <hr class="govuk-footer__section-break govuk-!-display-none-print">
+    <div class="govuk-footer__meta">
+      <div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
+          <h2 class="govuk-visually-hidden">Support links</h2>
+          <ul class="govuk-footer__inline-list govuk-!-display-none-print">
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"1","index_section":"3","index_section_count":"5","index_total":"8","section":"Support links"}' href="/help">Help</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"2","index_section":"3","index_section_count":"5","index_total":"8","section":"Support links"}' href="/help/privacy-notice">Privacy</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"3","index_section":"3","index_section_count":"5","index_total":"8","section":"Support links"}' href="/help/cookies">Cookies</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"4","index_section":"3","index_section_count":"5","index_total":"8","section":"Support links"}' href="/help/accessibility-statement">Accessibility statement</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"5","index_section":"3","index_section_count":"5","index_total":"8","section":"Support links"}' href="/contact">Contact</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"6","index_section":"3","index_section_count":"5","index_total":"8","section":"Support links"}' href="/help/terms-conditions">Terms and conditions</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" lang="cy" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"7","index_section":"3","index_section_count":"5","index_total":"8","section":"Support links"}' href="/cymraeg">Rhestr o Wasanaethau Cymraeg</a>
+              </li>
+              <li class="govuk-footer__inline-list-item">
+                <a class="govuk-footer__link" data-ga4-link='{"event_name":"navigation","type":"footer","index_link":"8","index_section":"3","index_section_count":"5","index_total":"8","section":"Support links"}' href="/government/organisations/government-digital-service">Government Digital Service</a>
+              </li>
+          </ul>
+          <svg aria-hidden="true" focusable="false" class="govuk-footer__licence-logo" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 483.2 195.7" height="17" width="41">
+            <path
+              fill="currentColor"
+              d="M421.5 142.8V.1l-50.7 32.3v161.1h112.4v-50.7zm-122.3-9.6A47.12 47.12 0 0 1 221 97.8c0-26 21.1-47.1 47.1-47.1 16.7 0 31.4 8.7 39.7 21.8l42.7-27.2A97.63 97.63 0 0 0 268.1 0c-36.5 0-68.3 20.1-85.1 49.7A98 98 0 0 0 97.8 0C43.9 0 0 43.9 0 97.8s43.9 97.8 97.8 97.8c36.5 0 68.3-20.1 85.1-49.7a97.76 97.76 0 0 0 149.6 25.4l19.4 22.2h3v-87.8h-80l24.3 27.5zM97.8 145c-26 0-47.1-21.1-47.1-47.1s21.1-47.1 47.1-47.1 47.2 21 47.2 47S123.8 145 97.8 145" />
+          </svg>
+          <span
+            class="govuk-footer__licence-description"
+            data-ga4-link='{"event_name":"navigation","section":"Licence","index_section":"4","index_link":"1","index_section_count":"5","text":"Open Government Licence v3.0","index_total":"1","type":"footer"}'>
+            All content is available under the <a class="govuk-footer__link" href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="license">Open Government Licence v3.0</a>, except where otherwise stated
+          </span>
+      </div>
+      <div
+        class="govuk-footer__meta-item"
+        data-ga4-link='{"event_name":"navigation","section":"Copyright","index_section":"5","index_link":"1","index_section_count":"5","text":"© Crown copyright","index_total":"1","type":"footer"}'>
+        <a class="govuk-footer__link govuk-footer__copyright-logo" href="https://www.nationalarchives.gov.uk/information-management/re-using-public-sector-information/uk-government-licensing-framework/crown-copyright/">© Crown copyright</a>
+      </div>
+    </div>
+  </div>
+</footer>
+    <script src="/assets/frontend/application-208841b3aa62ba292e2a25e0c95c2c418c34879328941eea529b725eb61075a1.js" type="module"></script>
+</body></html>

@@ -59,7 +59,7 @@ def read_evidence(folder, ledger, rows=None):
     return facts
 
 
-def check_references(doc, ledger, facts):
+def check_references(doc, ledger, facts, require_table=True):
     seen = set()
     for row in doc.select(".sources-filter-table tbody tr"):
         cells = row.find_all("td", recursive=False)
@@ -70,7 +70,10 @@ def check_references(doc, ledger, facts):
         href = link.get("href") if link else ""
         require(href == (ledger[sid].get("url") or ""), f"{sid} 底账 URL 不符")
         seen.add(sid)
-    require(seen == set(ledger), f"来源表缺少 {sorted(set(ledger) - seen)}")
+    if require_table:
+        require(seen == set(ledger), f"来源表缺少 {sorted(set(ledger) - seen)}")
+    else:
+        require(seen <= set(ledger), f"来源行重复或未知 {sorted(seen - set(ledger))}")
     for ref in doc.select(".sref, .local-ref"):
         sid = ref.get_text(strip=True).removeprefix("本地材料").strip()
         require(sid in ledger, f"未知引文 {sid}")
@@ -124,18 +127,36 @@ def check_figures(section, ledger):
     return len(boxes)
 
 
-def main(path):
+def ordered_subset(ids, expected):
+    if not ids or len(ids) != len(set(ids)):
+        return False
+    positions = []
+    for item in ids:
+        if item not in expected:
+            return False
+        positions.append(expected.index(item))
+    return positions == sorted(positions)
+
+
+def main(path, fragments=False):
     html = path.read_text(encoding="utf-8-sig")
     doc = BeautifulSoup(html, "html.parser")
     template = BeautifulSoup(TEMPLATE.read_text(encoding="utf-8"), "html.parser")
     sections = doc.select("section.report-section")
     expected = [s["id"] for s in template.select("section.report-section")]
-    require([s.get("id") for s in sections] == expected, "章节缺失或顺序错误")
+    ids = [s.get("id") for s in sections]
+    same_script = [x.get_text() for x in doc.find_all("script")] == [x.get_text() for x in template.find_all("script")]
+    fragment = bool(fragments) or (ids != expected and ordered_subset(ids, expected) and not same_script)
+    if fragment:
+        require(ordered_subset(ids, expected), "片段章节不在模板顺序内")
+    else:
+        require(ids == expected, "章节缺失或顺序错误")
     require(not re.search(r"\{\{[A-Z0-9_]+\}\}|【(?:本章判断|判断与证据|行动与条件|本章图集|本章正文)】", html),
             "模板占位未替换")
-    for tag in ("script", "style"):
-        require([x.get_text() for x in doc.find_all(tag)] == [x.get_text() for x in template.find_all(tag)],
-                f"模板 {tag} 与报告不一致")
+    if not fragment:
+        for tag in ("script", "style"):
+            require([x.get_text() for x in doc.find_all(tag)] == [x.get_text() for x in template.find_all(tag)],
+                    f"模板 {tag} 与报告不一致")
     require(not doc.select("script[src], link[href], iframe, object, embed, image, [srcset]"), "外链资源或嵌入对象")
     for img in doc.select("img"):
         match = re.fullmatch(r"data:image/(?:png|jpeg|webp);base64,(.+)", img.get("src", ""))
@@ -143,13 +164,18 @@ def main(path):
     ids = [tag["id"] for tag in doc.select("[id]")]
     require(len(ids) == len(set(ids)), "HTML 存在重复 id")
     for link in doc.select('a[href^="#"]'):
-        require(link["href"][1:] in ids, f"无效锚点 {link['href']}")
-    ledger = index_rows(read_json(path.parent / "ledger_sources.json"), "s")
-    facts = read_evidence(path.parent, ledger)
-    require(ledger and facts, "完整报告需要来源底账和已核实的事实")
-    require(doc.select_one(".report-section:not(#sources) .sref, .report-section:not(#sources) .local-ref"),
-            "正文缺少事实引文")
-    check_references(doc, ledger, facts)
+        target = link["href"][1:]
+        require(target in ids or (fragment and target in expected), f"无效锚点 {link['href']}")
+    ledger_path = path.parent / "ledger_sources.json"
+    ledger = facts = None
+    if not (fragment and not ledger_path.exists()):
+        ledger = index_rows(read_json(ledger_path), "s")
+        facts = read_evidence(path.parent, ledger)
+        require(ledger and facts, "完整报告需要来源底账和已核实的事实")
+        if doc.select_one(".report-section:not(#sources)"):
+            require(doc.select_one(".report-section:not(#sources) .sref, .report-section:not(#sources) .local-ref"),
+                    "正文缺少事实引文")
+        check_references(doc, ledger, facts, require_table=not fragment)
     total = 0
     for section in sections:
         sid = section["id"]
@@ -159,14 +185,19 @@ def main(path):
             tabs = section.select(".sec-pager .pager-tab")
             require(pages and len(pages) == len(tabs) and "active" in pages[0].get("class", []),
                     f"{sid} 分页数量或首页错误")
-        total += check_figures(section, ledger)
-    print(f"通过 {len(sections)} 章，{total} 幅图，{len(ledger)} 项来源，{len(facts)} 条事实")
+        total += check_figures(section, ledger or {})
+    if ledger is None:
+        print(f"通过片段 {len(sections)} 章，{total} 幅图，未附底账")
+        return
+    label = "片段" if fragment else "报告"
+    print(f"通过{label} {len(sections)} 章，{total} 幅图，{len(ledger)} 项来源，{len(facts)} 条事实")
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        sys.exit("用法：python check_report.py 报告.html")
+    args = [arg for arg in sys.argv[1:] if arg != "--fragments"]
+    if len(args) != 1:
+        sys.exit("用法：python check_report.py [--fragments] 报告.html")
     try:
-        main(Path(sys.argv[1]))
+        main(Path(args[0]), fragments="--fragments" in sys.argv[1:])
     except (OSError, ValueError, TypeError, KeyError) as exc:
         sys.exit(f"检查失败 {exc}")

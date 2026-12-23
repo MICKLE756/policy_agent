@@ -25,9 +25,9 @@ description: 根据国家或地区、研究截点和来源链接或本地材料�
 1. 读 [运行与文件格式](references/workflow.md) 和 [来源审计](references/source-quality.md)。按链接或本地材料建版本化底账。先跑 audit，辨认重复、版本链、附件缺失和原始出处。原文可离线提供。
 2. 按 [证据抽取](references/evidence-extraction.md) 和 [法律状态](references/legal-analysis.md) 逐文书分批提取。保留原文、例外和定位。合并后跑 index。核查重要来源未取到的内容，再进入写作。
 3. 建立 [国家画像](references/country-profile.md)，用 [专题目录](references/research.md) 选择本地问题。逐题加载相应提示，允许添加本地特有议题。先处理定义、权限与效力，再研究交易、产品和实际结果。
-4. 依据 [跨来源分析](references/cross-source-analysis.md) 和 [分析方法](references/insight-framework.md) 对齐事实、主动找反证。涉及推算时读 [量化方法](references/quantitative-analysis.md)。完成 studies 与 reviews，运行 review 生成各章输入。根据未用证据与未回答问题定向补查。
+4. 依据 [跨来源分析](references/cross-source-analysis.md) 和 [分析方法](references/insight-framework.md) 对齐事实、主动找反证。涉及推算时读 [量化方法](references/quantitative-analysis.md)。先运行 `python scripts/research.py packets OUT`，studies 顶层写入包内 revision。完成 studies 与 reviews 后，跨专题综合按 [综合研究](references/integration.md) 可选落盘 integration.json，再运行 `python scripts/research.py review OUT` 生成各章输入。根据未用证据与未回答问题定向补查。
 5. 按 [章节索引](references/chapters.md) 逐章加载独立提示，按 [版式组件](references/components.md) 选择本章的内容结构，结合 [图表](references/charts.md)、[文风](references/writing-style.md) 和 [引文](references/citation.md) 生成章节。先写有依据的专题，再写档案与索引，最后写摘要与来源。每个有独立信息的图尽量画出，按 [自动图型](references/chart-types.md) 选择可复核的图，沿用模板的同章多图排列。
-6. 运行 render_report.py，有参照稿时运行 [对照评测](references/benchmark.md)，按 [质量复核](references/quality-review.md) 反向核对原文、计算和图表。失败项回到产生问题的阶段修正，再渲染。完整交付 HTML、facts.json、ledger_sources.json，保留本次工作目录供追溯。报告首页写明覆盖范围和截点。
+6. 运行 `python scripts/render_report.py OUT/国家_截点.html`。有参照稿时运行 [对照评测](references/benchmark.md)，发布评分按 [发布总审](references/publication-review.md)，再用 [质量复核](references/quality-review.md) 反向核对原文、计算和图表。失败项回到产生问题的阶段修正，再渲染。完整交付 HTML、facts.json、ledger_sources.json，保留本次工作目录供追溯。报告首页写明覆盖范围和截点。片段复验用 `python scripts/check_report.py --fragments 片段.html`。
 
 ## 约束
 

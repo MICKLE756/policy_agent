@@ -18,5 +18,8 @@ v15 的证据流程全部保留（A0—A9、六状态、十轴、逐法先于综
 A0 合同 → A1—A4 取证与核验（逐法并行）→ A4c 约束 → A5—A7 方向／六状态／执行 → A5b 逐法研判 → A5e 扩散 → A5c 关系 → A5d 综合（单写者）→ A9 冻结。
 脚本：`scripts/case_contract.py`、`scripts/policy_world.py`（validate／export／migrate-legacy）、`scripts/outlook_contract.py`、`scripts/formal_report.py`（旧版式，仅兼容）。v16 校验由入口 Skill `validate.py` 执行。
 
+## 国家报告生产路径
+`country-report` 第 6 步直接交付引擎六键：`snapshot`、`constraints`、`archetypes`、`forecasts`、`law_families`、`law_dossiers`。该路径不建立、也不校验 v1.0 世界模型。落盘后先由 `cover_law_families.py` 补归族，再运行 `scripts/validate_engine_stage.py <工作区>`。独立使用本技能、需要八表世界模型时，仍走 `policy_world.py`。
+
 ## 发布给市场及渠道研究的事件
 凡有日期比较、政策效果或跨专家交接，按 [条款与执行事件](references/dated-enforcement.md) 区分法律节点、过渡安排与实际行动。输出带适用条件的事件及证据定位，供市场和需求专家比对。

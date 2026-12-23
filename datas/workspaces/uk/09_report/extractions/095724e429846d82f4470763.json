@@ -1,0 +1,1232 @@
+{
+  "Facts": [
+    {
+      "fact_id": "NITAR-F001",
+      "source_id": "NITAR",
+      "locator": "L138",
+      "pinpoint": "Categorising goods for Internal Market Movements from Great Britain to Northern Ireland",
+      "quote": "The Windsor Framework has introduced simplified processes for moving goods from a business in Great Britain (England, Scotland and Wales) to a business in Northern Ireland.",
+      "statement": "《温莎框架》（Windsor Framework）的简化程序针对从英格兰、苏格兰或威尔士企业运往北爱尔兰企业的货物。",
+      "kind": "observation",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "summary",
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "method": "读取 HM Revenue & Customs 指南正文；描述制度设计，不代表个案执行结果。"
+    },
+    {
+      "fact_id": "NITAR-F002",
+      "source_id": "NITAR",
+      "locator": "L140",
+      "pinpoint": "Categorising goods for Internal Market Movements from Great Britain to Northern Ireland",
+      "quote": "You must check the category of goods you transport from Great Britain to Northern Ireland, to determine if they are eligible to move under the simplified processes.",
+      "statement": "经营者必须核查货物类别，以判断能否使用内部市场流转简化程序。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "经营者必须核查货物类别，以判断能否使用内部市场流转简化程序。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F003",
+      "source_id": "NITAR",
+      "locator": "L142-L146",
+      "pinpoint": "Categorising goods for Internal Market Movements from Great Britain to Northern Ireland",
+      "quote": "Goods will be categorised as either Category 1, Category 2 or Standard goods where:\n\n Category 1 goods are not eligible for using the simplified processes for Internal Market Movements \n\n Category 2 and Standard goods are eligible for using the simplified processes for Internal Market Movements",
+      "statement": "指南将货物分为 Category 1、Category 2 或 Standard goods 三类。",
+      "kind": "definition",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers"
+      ],
+      "term": "Category 1 / Category 2 / Standard goods"
+    },
+    {
+      "fact_id": "NITAR-F004",
+      "source_id": "NITAR",
+      "locator": "L148",
+      "pinpoint": "Categorising goods for Internal Market Movements from Great Britain to Northern Ireland",
+      "quote": "The category of your goods will inform how you complete your Internal Market Movement Information. Find out more about Internal Market Movements .",
+      "statement": "货物类别影响经营者填写内部市场流转信息（Internal Market Movement Information）的方式。",
+      "kind": "observation",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "method": "读取 HM Revenue & Customs 指南正文；描述制度设计，不代表个案执行结果。"
+    },
+    {
+      "fact_id": "NITAR-F005",
+      "source_id": "NITAR",
+      "locator": "L150-L152",
+      "pinpoint": "Categorising goods for Internal Market Movements from Great Britain to Northern Ireland",
+      "quote": "Some goods and movement types are not eligible for the simplified processes including goods:\n\n under customs duty suspense",
+      "statement": "处于海关关税暂缓状态（under customs duty suspense）的货物不适用简化程序。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "处于海关关税暂缓状态（under customs duty suspense）的货物不适用简化程序。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；处于海关关税暂缓状态（under customs duty suspense）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F006",
+      "source_id": "NITAR",
+      "locator": "L150-L154",
+      "pinpoint": "Categorising goods for Internal Market Movements from Great Britain to Northern Ireland",
+      "quote": "Some goods and movement types are not eligible for the simplified processes including goods:\n\n under customs duty suspense \n\n that claim any customs, excise or VAT reliefs upon release to free circulation in Northern Ireland",
+      "statement": "在北爱尔兰放行进入自由流通时申领任一海关税、消费税或增值税减免的货物不适用简化程序。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "在北爱尔兰放行进入自由流通时申领任一海关税、消费税或增值税减免的货物不适用简化程序。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；在北爱尔兰放行进入自由流通时申领任一海关税、消费税或增值税减免",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F007",
+      "source_id": "NITAR",
+      "locator": "L150-L156",
+      "pinpoint": "Categorising goods for Internal Market Movements from Great Britain to Northern Ireland",
+      "quote": "Some goods and movement types are not eligible for the simplified processes including goods:\n\n under customs duty suspense \n\n that claim any customs, excise or VAT reliefs upon release to free circulation in Northern Ireland \n\n that are destined for the EU",
+      "statement": "以欧盟为目的地的货物不适用简化程序。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "以欧盟为目的地的货物不适用简化程序。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；以欧盟为目的地",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F008",
+      "source_id": "NITAR",
+      "locator": "L160-L168",
+      "pinpoint": "How to categorise your goods",
+      "quote": "You can categorise your goods by using:\n\n the Northern Ireland Online Tariff tool \n\n your own software\n\n the Trader Goods Profile \n\n the Trader Support Service",
+      "statement": "经营者可使用北爱尔兰在线税则工具、自有软件、Trader Goods Profile 或 Trader Support Service 对货物分类。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "经营者可使用北爱尔兰在线税则工具、自有软件、Trader Goods Profile 或 Trader Support Service 对货物分类。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F009",
+      "source_id": "NITAR",
+      "locator": "L170",
+      "pinpoint": "How to categorise your goods",
+      "quote": "Categorisation of goods is based on legal regulations, and the specific composition and origin of the goods.",
+      "statement": "分类依据包括法律规定以及具体货物的成分和原产地。",
+      "kind": "observation",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "method": "读取 HM Revenue & Customs 指南正文；描述制度设计，不代表个案执行结果。"
+    },
+    {
+      "fact_id": "NITAR-F010",
+      "source_id": "NITAR",
+      "locator": "L174",
+      "pinpoint": "Using the Northern Ireland Online Tariff tool",
+      "quote": "You can use the   Northern Ireland Online Tariff tool   within the Online Trade Tariff to check the category of your goods.",
+      "statement": "经营者可在 Online Trade Tariff 内使用 Northern Ireland Online Tariff tool 查询货物类别。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "经营者可在 Online Trade Tariff 内使用 Northern Ireland Online Tariff tool 查询货物类别。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F011",
+      "source_id": "NITAR",
+      "locator": "L178",
+      "pinpoint": "Using your own software",
+      "quote": "If you want to categorise your goods within your own software, you can integrate it directly with our categorisation service.",
+      "statement": "希望在自有软件内分类的经营者可将软件直接接入分类服务。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "希望在自有软件内分类的经营者可将软件直接接入分类服务。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；使用自有软件分类",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F012",
+      "source_id": "NITAR",
+      "locator": "L180",
+      "pinpoint": "Using your own software",
+      "quote": "Ask your software developer to refer to the Windsor Framework Categorisation API where they can find details of how to register, integrate and use the service.",
+      "statement": "Windsor Framework Categorisation API 为软件开发者提供注册、接入和使用分类服务的说明。",
+      "kind": "observation",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "method": "读取 HM Revenue & Customs 指南正文；描述制度设计，不代表个案执行结果。"
+    },
+    {
+      "fact_id": "NITAR-F013",
+      "source_id": "NITAR",
+      "locator": "L184",
+      "pinpoint": "Using the Trader Goods Profile",
+      "quote": "A Trader Goods Profile is automatically created when you register for the UK Internal Market Scheme ( UKIMS ). Your profile can be used to maintain a list of your business’s commonly transported goods and their categorisation, which can be used by you or your intermediaries to submit your Internal Market Movement Information.",
+      "statement": "注册 UK Internal Market Scheme（UKIMS）时，系统自动创建 Trader Goods Profile。",
+      "kind": "observation",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "method": "读取 HM Revenue & Customs 指南正文；描述制度设计，不代表个案执行结果。"
+    },
+    {
+      "fact_id": "NITAR-F014",
+      "source_id": "NITAR",
+      "locator": "L184",
+      "pinpoint": "Using the Trader Goods Profile",
+      "quote": "A Trader Goods Profile is automatically created when you register for the UK Internal Market Scheme ( UKIMS ). Your profile can be used to maintain a list of your business’s commonly transported goods and their categorisation, which can be used by you or your intermediaries to submit your Internal Market Movement Information.",
+      "statement": "企业可用 Trader Goods Profile 维护常运货物及其分类清单。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "企业可用 Trader Goods Profile 维护常运货物及其分类清单。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；已建立 Trader Goods Profile",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F015",
+      "source_id": "NITAR",
+      "locator": "L184",
+      "pinpoint": "Using the Trader Goods Profile",
+      "quote": "A Trader Goods Profile is automatically created when you register for the UK Internal Market Scheme ( UKIMS ). Your profile can be used to maintain a list of your business’s commonly transported goods and their categorisation, which can be used by you or your intermediaries to submit your Internal Market Movement Information.",
+      "statement": "企业或其中介可利用档案中的常运货物及分类提交 Internal Market Movement Information。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "企业或其中介",
+      "action": "企业或其中介可利用档案中的常运货物及分类提交 Internal Market Movement Information。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；使用 Trader Goods Profile",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F016",
+      "source_id": "NITAR",
+      "locator": "L190",
+      "pinpoint": "Using the Trader Support Service",
+      "quote": "If you use the Trader Support Service to make movements into Northern Ireland, you can also get support to find your goods category in the portal. The Trader Support Service will provide information about your goods category and support you to complete your declarations and provide the relevant procedure code.",
+      "statement": "对使用 Trader Support Service 向北爱尔兰运货的经营者，该服务可协助其在门户中查找货物类别。",
+      "kind": "observation",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "method": "读取 HM Revenue & Customs 指南正文；描述制度设计，不代表个案执行结果。"
+    },
+    {
+      "fact_id": "NITAR-F017",
+      "source_id": "NITAR",
+      "locator": "L190",
+      "pinpoint": "Using the Trader Support Service",
+      "quote": "If you use the Trader Support Service to make movements into Northern Ireland, you can also get support to find your goods category in the portal. The Trader Support Service will provide information about your goods category and support you to complete your declarations and provide the relevant procedure code.",
+      "statement": "对使用 Trader Support Service 向北爱尔兰运货的经营者，该服务可协助其填写申报。",
+      "kind": "observation",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "method": "读取 HM Revenue & Customs 指南正文；描述制度设计，不代表个案执行结果。"
+    },
+    {
+      "fact_id": "NITAR-F018",
+      "source_id": "NITAR",
+      "locator": "L190",
+      "pinpoint": "Using the Trader Support Service",
+      "quote": "If you use the Trader Support Service to make movements into Northern Ireland, you can also get support to find your goods category in the portal. The Trader Support Service will provide information about your goods category and support you to complete your declarations and provide the relevant procedure code.",
+      "statement": "对使用 Trader Support Service 向北爱尔兰运货的经营者，该服务可协助其提供相关程序代码。",
+      "kind": "observation",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "method": "读取 HM Revenue & Customs 指南正文；描述制度设计，不代表个案执行结果。"
+    },
+    {
+      "fact_id": "NITAR-F019",
+      "source_id": "NITAR",
+      "locator": "L196",
+      "pinpoint": "Standard goods",
+      "quote": "Standard goods are eligible for the simplified processes where the data set meets the Internal Market Movement Information requirements and require a 6-digit commodity code. You can also choose to provide an 8 or 10 digit commodity code instead if you prefer.",
+      "statement": "标准货物的数据集符合 Internal Market Movement Information 要求时，可使用简化程序。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "标准货物（Standard goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "标准货物的数据集符合 Internal Market Movement Information 要求时，可使用简化程序。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；符合标准货物资格且数据集符合要求",
+      "exceptions": "海关关税暂缓、在北爱尔兰放行进入自由流通时申领海关税、消费税或增值税减免、目的地为欧盟等情形不适用简化程序。",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F020",
+      "source_id": "NITAR",
+      "locator": "L196",
+      "pinpoint": "Standard goods",
+      "quote": "Standard goods are eligible for the simplified processes where the data set meets the Internal Market Movement Information requirements and require a 6-digit commodity code. You can also choose to provide an 8 or 10 digit commodity code instead if you prefer.",
+      "statement": "标准货物使用简化程序时采用6位商品编码，也可改用8位或10位编码。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "标准货物（Standard goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "标准货物使用简化程序时采用6位商品编码，也可改用8位或10位编码。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；符合资格并填报 Internal Market Movement Information",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F021",
+      "source_id": "NITAR",
+      "locator": "L198-L210",
+      "pinpoint": "Standard goods",
+      "quote": "To qualify as standard goods and to use the Internal Market Movement Information, they must not be Category 1 or Category 2 goods and must meet the not ‘at risk’ criteria.\n\n This means they must: \n\n be in direct transport from Great Britain to Northern Ireland \n\n be intended to be sold to, or used by, end consumers in the UK, and therefore deemed not ‘at risk’ of onward movement to the EU, including the Ireland under UKIMS \n\n not have import or licensing requirements that would not allow them to use the simplified processes \n\n be in free circulation in the UK \n\n not entering a customs duty suspense procedure",
+      "statement": "要按标准货物填报，货物不得属于 Category 1 或 Category 2，且须符合非风险条件：从大不列颠直运北爱尔兰；拟售予英国最终消费者或由其使用，依 UKIMS 不视为有继续运往欧盟（包括爱尔兰）的风险；无妨碍简化程序的进口或许可要求；已在英国自由流通；不进入关税暂缓程序。",
+      "kind": "definition",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "标准货物（Standard goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "term": "Standard goods / not ‘at risk’"
+    },
+    {
+      "fact_id": "NITAR-F022",
+      "source_id": "NITAR",
+      "locator": "L212",
+      "pinpoint": "Standard goods",
+      "quote": "Certain goods may automatically be Standard goods or they may be categorised as Standard goods once you have confirmed they are exempt from certain category measures.",
+      "statement": "部分货物自动归为标准货物，另一些货物可在确认豁免特定分类措施后归为标准货物。",
+      "kind": "observation",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "method": "读取 HM Revenue & Customs 指南正文；描述制度设计，不代表个案执行结果。"
+    },
+    {
+      "fact_id": "NITAR-F023",
+      "source_id": "NITAR",
+      "locator": "L214",
+      "pinpoint": "Standard goods",
+      "quote": "For example, if you are moving Agri-foods, they would ordinarily be Category 2. However, if you are moving these goods under the Northern Ireland Retail Movement Scheme ( NIRMS ) you may be able to declare those goods as Standard goods using the Internal Market Movement Information with 6 digit commodity codes.",
+      "statement": "指南以农食产品为例：通常属于 Category 2。",
+      "kind": "observation",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "农食产品（Agri-foods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "method": "读取 HM Revenue & Customs 指南正文；描述制度设计，不代表个案执行结果。"
+    },
+    {
+      "fact_id": "NITAR-F024",
+      "source_id": "NITAR",
+      "locator": "L214",
+      "pinpoint": "Standard goods",
+      "quote": "For example, if you are moving Agri-foods, they would ordinarily be Category 2. However, if you are moving these goods under the Northern Ireland Retail Movement Scheme ( NIRMS ) you may be able to declare those goods as Standard goods using the Internal Market Movement Information with 6 digit commodity codes.",
+      "statement": "通过 Northern Ireland Retail Movement Scheme（NIRMS）运送农食产品时，可能可以按标准货物使用6位商品编码填报。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "农食产品（Agri-foods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "通过 Northern Ireland Retail Movement Scheme（NIRMS）运送农食产品时，可能可以按标准货物使用6位商品编码填报。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；通过 NIRMS 流转并符合相应条件；指南未列完整条件",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F025",
+      "source_id": "NITAR",
+      "locator": "L218",
+      "pinpoint": "Category 2 goods",
+      "quote": "Category 2 goods are eligible to use the simplified processes, but the Internal Market Movement Information must be completed using an 8 digit commodity code. You can also choose to enter a 10 digit commodity code if you prefer.",
+      "statement": "第2类货物可使用简化程序。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "第2类货物可使用简化程序。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；符合适用要求及管制条件",
+      "exceptions": "海关关税暂缓、在北爱尔兰放行进入自由流通时申领海关税、消费税或增值税减免、目的地为欧盟等情形不适用简化程序。",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F026",
+      "source_id": "NITAR",
+      "locator": "L218",
+      "pinpoint": "Category 2 goods",
+      "quote": "Category 2 goods are eligible to use the simplified processes, but the Internal Market Movement Information must be completed using an 8 digit commodity code. You can also choose to enter a 10 digit commodity code if you prefer.",
+      "statement": "第2类货物的内部市场流转信息应使用8位商品编码，也可选择10位。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "第2类货物的内部市场流转信息应使用8位商品编码，也可选择10位。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；填报 Internal Market Movement Information",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F027",
+      "source_id": "NITAR",
+      "locator": "L220",
+      "pinpoint": "Category 2 goods",
+      "quote": "Goods must meet certain requirements and conditions including document controls.",
+      "statement": "第2类货物须满足适用条件，其中包括适用的单证管制要求。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "第2类货物须满足适用条件，其中包括适用的单证管制要求。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；单证要求依货物而定（见1EN）",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F028",
+      "source_id": "NITAR",
+      "locator": "L222",
+      "pinpoint": "Category 2 goods",
+      "quote": "Category 2 goods include goods subject to excise, special health, licensing or environmental controls.",
+      "statement": "Category 2 包括受消费税、特殊卫生、许可或环境管制的货物。",
+      "kind": "definition",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "term": "Category 2 goods"
+    },
+    {
+      "fact_id": "NITAR-F029",
+      "source_id": "NITAR",
+      "locator": "L224",
+      "pinpoint": "Category 2 goods",
+      "quote": "If you are moving Category 2 goods, you will need to complete more information in your Internal Market Movement Information. These are specific data elements for Category 2 goods. These include:",
+      "statement": "运送第2类货物时须在内部市场流转信息中填报额外数据。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "运送第2类货物时须在内部市场流转信息中填报额外数据。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F030",
+      "source_id": "NITAR",
+      "locator": "L224-L226",
+      "pinpoint": "Category 2 goods",
+      "quote": "If you are moving Category 2 goods, you will need to complete more information in your Internal Market Movement Information. These are specific data elements for Category 2 goods. These include: \n\n documents produced, certificates and authorisations, additional references",
+      "statement": "指南列出的第2类货物额外填报数据包括出示的文件、证书和授权，以及附加参考信息。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "指南列出的第2类货物额外填报数据包括出示的文件、证书和授权，以及附加参考信息。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；使用 Internal Market Movement Information；所列项目非穷尽",
+      "exceptions": "该项的具体豁免未载",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F031",
+      "source_id": "NITAR",
+      "locator": "L224-L228",
+      "pinpoint": "Category 2 goods",
+      "quote": "If you are moving Category 2 goods, you will need to complete more information in your Internal Market Movement Information. These are specific data elements for Category 2 goods. These include: \n\n documents produced, certificates and authorisations, additional references \n\n net mass",
+      "statement": "指南列出的第2类货物额外填报数据包括净重（net mass）。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "指南列出的第2类货物额外填报数据包括净重（net mass）。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；使用 Internal Market Movement Information；所列项目非穷尽",
+      "exceptions": "该项的具体豁免未载",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F032",
+      "source_id": "NITAR",
+      "locator": "L224-L230",
+      "pinpoint": "Category 2 goods",
+      "quote": "If you are moving Category 2 goods, you will need to complete more information in your Internal Market Movement Information. These are specific data elements for Category 2 goods. These include: \n\n documents produced, certificates and authorisations, additional references \n\n net mass \n\n supplementary units",
+      "statement": "指南列出的第2类货物额外填报数据包括补充单位（supplementary units）。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "指南列出的第2类货物额外填报数据包括补充单位（supplementary units）。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；使用 Internal Market Movement Information；所列项目非穷尽",
+      "exceptions": "该项的具体豁免未载",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F033",
+      "source_id": "NITAR",
+      "locator": "L224-L232",
+      "pinpoint": "Category 2 goods",
+      "quote": "If you are moving Category 2 goods, you will need to complete more information in your Internal Market Movement Information. These are specific data elements for Category 2 goods. These include: \n\n documents produced, certificates and authorisations, additional references \n\n net mass \n\n supplementary units \n\n commodity code (8 digits) — combined nomenclature code",
+      "statement": "指南列出的第2类货物额外填报数据包括8位组合命名法商品编码（combined nomenclature code）。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "指南列出的第2类货物额外填报数据包括8位组合命名法商品编码（combined nomenclature code）。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；使用 Internal Market Movement Information；所列项目非穷尽",
+      "exceptions": "商品编码亦可选择10位。",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F034",
+      "source_id": "NITAR",
+      "locator": "L234-L240",
+      "pinpoint": "Category 2 goods",
+      "quote": "For Category 2 goods, you must use one of the following Additional Procedure Codes: \n\n 1EL: Category 2 Excise Goods subject to Documentary Controls, including Licensing \n\n 1EN: Category 2 Excise Goods not subject to Documentary Controls \n\n 1LG: Category 2 Non-Excise Goods subject to Documentary Controls, including Licensing",
+      "statement": "第2类货物须在1EL、1EN或1LG中选用与货物情况相符的一个附加程序代码。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "第2类货物须在1EL、1EN或1LG中选用与货物情况相符的一个附加程序代码。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F035",
+      "source_id": "NITAR",
+      "locator": "L236",
+      "pinpoint": "Category 2 goods",
+      "quote": "1EL: Category 2 Excise Goods subject to Documentary Controls, including Licensing",
+      "statement": "第2类货物的附加程序代码1EL对应受单证管制（包括许可）的消费税货物。",
+      "kind": "definition",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "term": "1EL"
+    },
+    {
+      "fact_id": "NITAR-F036",
+      "source_id": "NITAR",
+      "locator": "L238",
+      "pinpoint": "Category 2 goods",
+      "quote": "1EN: Category 2 Excise Goods not subject to Documentary Controls",
+      "statement": "第2类货物的附加程序代码1EN对应不受单证管制的消费税货物。",
+      "kind": "definition",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "term": "1EN"
+    },
+    {
+      "fact_id": "NITAR-F037",
+      "source_id": "NITAR",
+      "locator": "L240",
+      "pinpoint": "Category 2 goods",
+      "quote": "1LG: Category 2 Non-Excise Goods subject to Documentary Controls, including Licensing",
+      "statement": "第2类货物的附加程序代码1LG对应受单证管制（包括许可）的非消费税货物。",
+      "kind": "definition",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第2类货物（Category 2 goods）",
+      "topics": [
+        "customs",
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "term": "1LG"
+    },
+    {
+      "fact_id": "NITAR-F038",
+      "source_id": "NITAR",
+      "locator": "L246",
+      "pinpoint": "Category 1 goods",
+      "quote": "Category 1 goods are not eligible for the simplified processes and are subject to full customs processes. Declarations for these goods will also require a full 10 digit commodity code.",
+      "statement": "第1类货物不能使用简化程序，须办理完整海关手续。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第1类货物（Category 1 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "第1类货物不能使用简化程序，须办理完整海关手续。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；货物仍归入 Category 1",
+      "exceptions": "符合特定豁免并改列 Category 2 者不再按 Category 1 办理。",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F039",
+      "source_id": "NITAR",
+      "locator": "L246",
+      "pinpoint": "Category 1 goods",
+      "quote": "Category 1 goods are not eligible for the simplified processes and are subject to full customs processes. Declarations for these goods will also require a full 10 digit commodity code.",
+      "statement": "第1类货物申报须使用完整10位商品编码。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第1类货物（Category 1 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "第1类货物申报须使用完整10位商品编码。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；按 Category 1 申报",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F040",
+      "source_id": "NITAR",
+      "locator": "L248-L258",
+      "pinpoint": "Category 1 goods",
+      "quote": "Category 1 goods are those subject to one or more of the following: \n\n restrictions enforced by Article 215 of The Treaty of the Functioning of the European Union\n\n total bans or prohibitions \n\n trade defence measures \n\n union tariff rate quotas that are being claimed by the importer \n\n union quotas other than tariff rate quotas",
+      "statement": "符合以下一项或多项即属于第1类：受《欧盟运行条约》第215条实施的限制、全面禁令或禁止措施、贸易救济措施、进口商正在申领的欧盟关税配额，或关税配额以外的欧盟配额。",
+      "kind": "definition",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第1类货物（Category 1 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "term": "Category 1 goods"
+    },
+    {
+      "fact_id": "NITAR-F041",
+      "source_id": "NITAR",
+      "locator": "L260",
+      "pinpoint": "Category 1 goods",
+      "quote": "The new Northern Ireland Online Tariff tool within the Online Tariff will support you to identify Category 1 goods.",
+      "statement": "Northern Ireland Online Tariff tool 可协助识别第1类货物。",
+      "kind": "observation",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "第1类货物（Category 1 goods）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "method": "读取 HM Revenue & Customs 指南正文；描述制度设计，不代表个案执行结果。"
+    },
+    {
+      "fact_id": "NITAR-F042",
+      "source_id": "NITAR",
+      "locator": "L266",
+      "pinpoint": "Goods categorisation and exemptions",
+      "quote": "Category exemptions can apply when goods meet certain conditions and may enable access to the simplified processes.",
+      "statement": "货物满足特定条件时可以适用类别豁免，从而有可能使用简化程序。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "货物满足特定条件时可以适用类别豁免，从而有可能使用简化程序。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；满足相关豁免条件；本段未详列",
+      "exceptions": "并非所有货物均有豁免，见本节制裁及卷烟示例。",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F043",
+      "source_id": "NITAR",
+      "locator": "L268",
+      "pinpoint": "Goods categorisation and exemptions",
+      "quote": "For example, you may be able to supply licences for your goods which can change them from Category 1 to Category 2 and make them eligible for the simplified processes and the Internal Market Movement Information.",
+      "statement": "经营者提供货物许可证后，货物可能从第1类转为第2类，从而有资格使用简化程序及内部市场流转信息。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "经营者提供货物许可证后，货物可能从第1类转为第2类，从而有资格使用简化程序及内部市场流转信息。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；所提供许可证满足适用的类别豁免条件",
+      "exceptions": "提供许可证不当然导致改类",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F044",
+      "source_id": "NITAR",
+      "locator": "L270",
+      "pinpoint": "Goods categorisation and exemptions",
+      "quote": "In many cases exemptions do not apply. For example, if your goods come from countries where there are sanctions applied these will always be Category 1 goods.",
+      "statement": "指南称，来自受制裁国家的货物始终归为第1类。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "指南称，来自受制裁国家的货物始终归为第1类。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；货物来自受制裁国家；未列国别名单",
+      "exceptions": "指南称始终为第1类",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F045",
+      "source_id": "NITAR",
+      "locator": "L272",
+      "pinpoint": "Goods categorisation and exemptions",
+      "quote": "Certain excise goods, such as cigarettes, will always be Category 2 goods and there are no exemptions. This means more information about the goods will be required.",
+      "statement": "某些消费税货物（例如卷烟）始终归为第2类，不能获得类别豁免。",
+      "kind": "rule",
+      "family": "tariff",
+      "date": null,
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "某些消费税货物，如卷烟（cigarettes）",
+      "topics": [
+        "customs",
+        "tax",
+        "classification"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "actor": "办理货物流转的经营者",
+      "action": "某些消费税货物（例如卷烟）始终归为第2类，不能获得类别豁免。",
+      "conditions": "大不列颠企业向北爱尔兰企业运货；仅指原文所称 certain excise goods",
+      "exceptions": "该组货物明确无类别豁免",
+      "legal_status": "HMRC 指南所述口径；截至研究截点的持续适用性未核实"
+    },
+    {
+      "fact_id": "NITAR-F046",
+      "source_id": "NITAR",
+      "locator": "L288-L289",
+      "pinpoint": "Updates to this page",
+      "quote": "20 November 2024 \n First published.",
+      "statement": "HMRC 首次发布本指南。",
+      "kind": "event",
+      "family": "tariff",
+      "date": "2024-11-20",
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources"
+      ],
+      "event_type": "指南发布",
+      "legal_status": "官方指南更新记录，非立法生效条款"
+    },
+    {
+      "fact_id": "NITAR-F047",
+      "source_id": "NITAR",
+      "locator": "L285-L286",
+      "pinpoint": "Updates to this page",
+      "quote": "1 May 2025 \n The new arrangements set out in the Windsor Framework have now been implemented.",
+      "statement": "HMRC 在此次更新中确认《温莎框架》的新安排已经实施；该日期是更新日期。",
+      "kind": "event",
+      "family": "tariff",
+      "date": "2025-05-01",
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources"
+      ],
+      "event_type": "实施状态通报",
+      "legal_status": "官方指南更新记录，非立法生效条款"
+    },
+    {
+      "fact_id": "NITAR-F048",
+      "source_id": "NITAR",
+      "locator": "L282-L283",
+      "pinpoint": "Updates to this page",
+      "quote": "24 June 2025 \n New paragraph added for &#39;Using your own software&#39; under &#39;How to categorise your goods&#39;.",
+      "statement": "HMRC 更新本指南，在货物分类部分加入使用自有软件的段落。",
+      "kind": "event",
+      "family": "tariff",
+      "date": "2025-06-24",
+      "jurisdiction": "英国（大不列颠→北爱尔兰）",
+      "product": "货物（指南未单列雾化产品）",
+      "topics": [
+        "customs",
+        "classification"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "dossiers",
+        "sources"
+      ],
+      "event_type": "指南修订",
+      "legal_status": "官方指南更新记录，非立法生效条款"
+    }
+  ],
+  "origin_id": "HMRC:categorising-goods-for-internal-market-movements-from-great-britain-to-northern-ireland",
+  "version_status": "uncertain",
+  "version_basis": "L105–L128 标示 HMRC 指南、适用地区、发布日期及最后更新日；L274–L289 的更新记录止于2025-06-24。材料不能确认截至2026-12-22未再修订或被替代。",
+  "dataset_id": null,
+  "gap": "已审阅 L1–L408；抽取正文 L138–L272 和更新记录，排除站点导航、Cookie、反馈及页脚。材料未给出特定雾化设备、烟液或一次性产品的分类、商品编码、税率或个案决定，不能套用卷烟示例。待核研究截点版本、对应日期的 Northern Ireland Online Tariff 条目、分类所依规定、豁免条件及申报填制说明；链接所指材料未提供，本次未外查。"
+}

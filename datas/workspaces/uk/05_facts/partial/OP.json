@@ -1,0 +1,391 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F098c8abec357-1-1",
+      "source_id": "OP",
+      "locator": "L99-L103",
+      "pinpoint": "页面标题／From",
+      "quote": "Product Safety Alerts, Reports and Recalls\n\n From: \n\n Office for Product Safety and Standards",
+      "statement": "英国《Product Safety Alerts, Reports and Recalls》目录将产品安全与标准办公室（Office for Product Safety and Standards，OPSS）列为发布机构。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-2",
+      "source_id": "OP",
+      "locator": "L117-L125",
+      "pinpoint": "Filter results › Alert type",
+      "quote": "Alert type \n\n Alert type \n\n Product safety alert \n\n Product safety report \n\n Product recall",
+      "statement": "目录按通报类型区分产品安全警报（Product safety alert）、产品安全报告（Product safety report）和产品召回（Product recall）。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-3",
+      "source_id": "OP",
+      "locator": "L127-L139",
+      "pinpoint": "Filter results › Risk level",
+      "quote": "Risk level \n\n Risk level \n\n Serious \n\n High \n\n Medium \n\n Low \n\n Not provided",
+      "statement": "风险等级筛选列出严重（Serious）、高、中、低，并单列未提供（Not provided）；未提供不等于低风险。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-4",
+      "source_id": "OP",
+      "locator": "L141-L205",
+      "pinpoint": "Filter results › Product category",
+      "quote": "Product category \n\n Product category \n\n Adaptors, Plugs and Sockets \n\n Chemical products \n\n Childcare articles and children&#39;s equipment \n\n Clothing, textiles and fashion items \n\n Communication and media equipment \n\n Construction products \n\n Cosmetics \n\n Electrical appliances and equipment \n\n Entertainment and leisure products (indoors) \n\n Entertainment and leisure products (outdoors) \n\n Explosive atmospheres equipment \n\n Fireworks and Pyrotechnic Articles \n\n Food imitating products \n\n Furniture \n\n Gas appliances and components \n\n Hand tools \n\n Decorative articles \n\n Hobby / sports equipment \n\n Jewellery \n\n Kitchen / cooking accessories \n\n Lifts \n\n Lighting equipment \n\n Machinery \n\n Measuring instruments \n\n Motor vehicles \n\n Other \n\n Pressure equipment / vessels \n\n Personal protective equipment (PPE) \n\n Recreational crafts \n\n Stationery \n\n Toys",
+      "statement": "快照的产品类别筛选列出电器设备（Electrical appliances and equipment）和其他（Other）等选项，未单列雾化产品。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-5",
+      "source_id": "OP",
+      "locator": "L211",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Ban on the marketing of the product and any accompanying measures",
+      "statement": "OPSS 目录将“禁止产品营销及配套措施”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-6",
+      "source_id": "OP",
+      "locator": "L213",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Destruction of the product",
+      "statement": "OPSS 目录将“销毁产品”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-7",
+      "source_id": "OP",
+      "locator": "L215",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Import rejected at border",
+      "statement": "OPSS 目录将“边境拒绝进口”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement",
+        "customs"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-8",
+      "source_id": "OP",
+      "locator": "L217",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Making the marketing of the product subject to prior conditions",
+      "statement": "OPSS 目录将“对产品营销设定前置条件”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-9",
+      "source_id": "OP",
+      "locator": "L219",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Marking the product with appropriate warnings on the risks",
+      "statement": "OPSS 目录将“在产品上标示相应风险警示”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-10",
+      "source_id": "OP",
+      "locator": "L221",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Modification programme",
+      "statement": "OPSS 目录将“产品改进计划”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-11",
+      "source_id": "OP",
+      "locator": "L223",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Recall of the product from end users",
+      "statement": "OPSS 目录将“从最终用户处召回产品”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-12",
+      "source_id": "OP",
+      "locator": "L225",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Removal of the listing by the online marketplace",
+      "statement": "OPSS 目录将“由网络交易平台移除商品条目”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement",
+        "online"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-13",
+      "source_id": "OP",
+      "locator": "L227",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Temporary ban on the supply, offer to supply and display of the product",
+      "statement": "OPSS 目录将“暂时禁止供应、要约供应和展示产品”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-14",
+      "source_id": "OP",
+      "locator": "L229",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Warning consumers of the risks",
+      "statement": "OPSS 目录将“向消费者警示风险”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-15",
+      "source_id": "OP",
+      "locator": "L231",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Withdrawal of the product from the market",
+      "statement": "OPSS 目录将“将产品撤出市场”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-16",
+      "source_id": "OP",
+      "locator": "L233",
+      "pinpoint": "Filter results › Measure type",
+      "quote": "Other",
+      "statement": "OPSS 目录将“其他（Other）”列为措施类型筛选项。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-17",
+      "source_id": "OP",
+      "locator": "L235-L243",
+      "pinpoint": "Filter results › Recall/alert date",
+      "quote": "Recall/alert date \n\n Recall/alert date after \n\n For example, 2005 or 21/11/2014\n\n Recall/alert date before \n\n For example, 2005 or 21/11/2014",
+      "statement": "目录允许按召回或警报日期（Recall/alert date）设置检索时间界限。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对所给 GOV.UK 目录快照；页面字段不证明对特定雾化产品采取过措施。"
+    },
+    {
+      "fact_id": "F098c8abec357-1-18",
+      "source_id": "OP",
+      "locator": "L261",
+      "pinpoint": "结果列表 › 列表顶部计数",
+      "quote": "3,912 reports",
+      "statement": "快照显示目录检索结果为 3,912 条报告；该数涵盖多类产品，不是雾化产品召回数。",
+      "jurisdiction": "UK",
+      "product": "一般消费品（非雾化产品专属口径）",
+      "family": "产品安全通报",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "直接读取列表顶部计数，原始写法 3,912；去除千位分隔符。L115、L245、L253 重复展示同一计数，不相加。",
+      "value": 3912,
+      "unit": "条报告",
+      "period": "页面快照时点；具体日期原文未载",
+      "population": "该目录当前检索结果中的所有报告",
+      "denominator": "不适用：结果条数，不是比例"
+    }
+  ]
+}

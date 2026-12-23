@@ -5,6 +5,8 @@ description: 从原始 VOC 评论表、专家状态（人群、取舍、市场�
 
 # 需求发现 v3.7（恢复原系统与LN · 候选）
 
+本包是封存的历史技能，不在国家报告热路径上。本仓库未安装 MV 调度和独立 SX 引擎，也没有 `industry/sources.yaml`，不能按旧路径运行 `industry_sync`。
+
 **当前优先执行合同：** `references/v37-restored-ln.md`。恢复原14步、需求注册表、N01–N14表达能力和LN独立六路。先读新合同，旧版本只作兼容和历史参考；不得把历史去向或规则排序当成新结果。
 
 本轮冻结报告重建：`python discovery_v37/rebuild.py --out ./replayed`；新输入按合同实际研究并审核，不能复用本轮语义审阅。

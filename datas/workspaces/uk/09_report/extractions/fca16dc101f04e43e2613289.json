@@ -1,0 +1,2451 @@
+{
+  "Facts": [
+    {
+      "fact_id": "VP4-001",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L708",
+      "pinpoint": "(3) → article 4（条首未载）",
+      "quote": "(3) In article 4, for “and alcohol” substitute “, alcohol and vaping products”.",
+      "statement": "article 4 的列举由“and alcohol”改为“, alcohol and vaping products”。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "article 4 的列举由“and alcohol”改为“, alcohol and vaping products”。",
+      "conditions": "按被修订条款适用；主句或完整条件未载",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-002",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L709-L710",
+      "pinpoint": "(4) → Schedule 1，tobacco products 行后",
+      "quote": "(4) In the table in Schedule 1, after the row for tobacco products insert— \n50 millilitres of vaping liquid or less.”. “Vaping products",
+      "statement": "附表1在烟草产品之后增列雾化产品，表项数量表述为50毫升雾化液或以下；表头缺失，不据此认定免税用途。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "附表1在烟草产品之后增列雾化产品，表项数量表述为50毫升雾化液或以下；表头缺失，不据此认定免税用途。",
+      "conditions": "按被修订条款适用；主句或完整条件未载",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实",
+      "value": 50,
+      "unit": "millilitres"
+    },
+    {
+      "fact_id": "VP4-003",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L715-L717",
+      "pinpoint": "43(2) → 1995 Regulations 5(5A)",
+      "quote": "(2) After regulation 5(5) insert— \n“(5A) Vaping products are not eligible goods for the purposes of paragraph 2(b) if they \nbecome warehoused for export on or after 1st October 2026.”.",
+      "statement": "在2026年10月1日或以后为出口而入仓的应税雾化产品，不属于第5(2)(b)款的合资格货物。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": "2026-10-01",
+      "actor": "申请退税的当事人",
+      "action": "在2026年10月1日或以后为出口而入仓的应税雾化产品，不属于第5(2)(b)款的合资格货物。",
+      "conditions": "为出口入仓；产品须属 Finance Act 2026 下应课消费税的产品",
+      "exceptions": "仅排除指定款项的资格，不涉及所有退税途径。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-004",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L720-L721",
+      "pinpoint": "43(3) → 5(6)(a)",
+      "quote": "(a) paragraph (5), “alcoholic products” means alcoholic products that are chargeable \nwith excise duty under the Finance (No. 2) Act 2023;",
+      "statement": "就第5(5)款而言，酒精产品指依据 Finance (No. 2) Act 2023 应课消费税的酒精产品。",
+      "jurisdiction": "UK",
+      "product": "酒精产品（alcoholic products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "alcoholic products"
+    },
+    {
+      "fact_id": "VP4-005",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L722-L723",
+      "pinpoint": "43(3) → 5(6)(b)",
+      "quote": "(b) paragraph (5A), “vaping products” means vaping products that are chargeable \nwith excise duty under the Finance Act 2026.”.",
+      "statement": "仅就第5(5A)款，雾化产品指依据 Finance Act 2026 应课消费税者。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "vaping products"
+    },
+    {
+      "fact_id": "VP4-006",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L734-L735",
+      "pinpoint": "43(4) → 1995 Regulations 6(4)，跨页续句",
+      "quote": "must make the claim for repayment in accordance with that regulation and not in accordance \nwith these Regulations.”.",
+      "statement": "有权根据本件第14条就损坏雾化产品获退税的 revenue trader，必须循第14条申请，不得循1995年退税条例申请。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "revenue trader",
+      "action": "有权根据本件第14条就损坏雾化产品获退税的 revenue trader，必须循第14条申请，不得循1995年退税条例申请。",
+      "conditions": "已具备第14条所定退税权",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实",
+      "support": [
+        {
+          "locator": "L725-L727",
+          "quote": "“(4) Where a revenue trader is entitled to the repayment of vaping products duty under \nregulation 14 of the Vaping Products (Production, Duty Stamps and Commencement) \nRegulations 2026 (spoilt vaping products: remittance or repayment of duty), that trader"
+        }
+      ]
+    },
+    {
+      "fact_id": "VP4-007",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L741-L742",
+      "pinpoint": "44(2)(a) → HMDP 2010 3(1)",
+      "quote": "(a) in the definition of “authorised warehousekeeper”, after sub-paragraph (v) insert— \n“(vi) a person approved under regulation 4 of the VP(PDSC)R 2026;”;",
+      "statement": "HMDP 2010 第3(1)条中，authorised warehousekeeper 定义增列按本件第4条获批的人。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "authorised warehousekeeper"
+    },
+    {
+      "fact_id": "VP4-008",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L743-L745",
+      "pinpoint": "44(2)(b) → HMDP 2010 3(1)",
+      "quote": "(b) in the definition of “tax warehouse”, after sub-paragraph (a)(v) insert— \n“(vi) any premises in respect of which a person is approved under regulation 4 \nof the VP(PDSC)R 2026;”;",
+      "statement": "HMDP 2010 第3(1)条中，tax warehouse 定义增列某人按本件第4条就其取得批准的场所。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "tax warehouse"
+    },
+    {
+      "fact_id": "VP4-009",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L747",
+      "pinpoint": "44(2)(c) → HMDP 2010 3(1)",
+      "quote": "““FA 2026” means the Finance Act 2026;”;",
+      "statement": "HMDP 2010 第3(1)条中，FA 2026 指 Finance Act 2026。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "FA 2026"
+    },
+    {
+      "fact_id": "VP4-010",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L748",
+      "pinpoint": "44(2)(c) → HMDP 2010 3(1)",
+      "quote": "““vaping product” has the meaning given by section 116(1) of FA 2026;”;",
+      "statement": "HMDP 2010 第3(1)条中，vaping product 援引 FA 2026 第116(1)条的定义。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "vaping product"
+    },
+    {
+      "fact_id": "VP4-011",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L749-L750",
+      "pinpoint": "44(2)(c) → HMDP 2010 3(1)",
+      "quote": "““VP(PDSC)R 2026” means the Vaping Products (Production, Duty Stamps and \nCommencement) Regulations 2026.”.",
+      "statement": "HMDP 2010 第3(1)条中，VP(PDSC)R 2026 指 The Vaping Products (Production, Duty Stamps and Commencement) Regulations 2026。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "VP(PDSC)R 2026"
+    },
+    {
+      "fact_id": "VP4-012",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L751-L755",
+      "pinpoint": "44(3) → HMDP 7(1)(a)",
+      "quote": "(3) In regulation 7(1)— \n(a) for sub-paragraph (a) substitute— \n“(a) they leave any tax warehouse in the United Kingdom or are otherwise made \navailable for consumption (including consumption in a tax warehouse) unless \nparagraph (2A) applies;”;",
+      "statement": "第7(1)(a)项将“英国税仓出仓，或以其他方式可供消费（包括仓内消费）”列作触发情形，但第7(2A)款适用时除外。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用第7条的当事人",
+      "action": "第7(1)(a)项将“英国税仓出仓，或以其他方式可供消费（包括仓内消费）”列作触发情形，但第7(2A)款适用时除外。",
+      "conditions": "英国税仓出仓，或以其他方式可供消费（包括仓内消费）",
+      "exceptions": "第7(2A)款，见44(4)；第45条另有北爱尔兰指定移动的变通。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-013",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L756-L758",
+      "pinpoint": "44(3) → HMDP 7(1)(g)",
+      "quote": "(b) for sub-paragraph (g) substitute— \n“(g) they leave a place of importation in the United Kingdom unless paragraph \n(2A) applies;”.",
+      "statement": "第7(1)(g)项将“离开英国进口地点”列作触发情形，但第7(2A)款适用时除外。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用第7条的当事人",
+      "action": "第7(1)(g)项将“离开英国进口地点”列作触发情形，但第7(2A)款适用时除外。",
+      "conditions": "离开英国进口地点",
+      "exceptions": "第7(2A)款，见44(4)；第45条另有北爱尔兰指定移动的变通。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-014",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L760-L763",
+      "pinpoint": "44(4) → 7(2A)(a)",
+      "quote": "“(2A) This paragraph applies where— \n(a) in the case of vaping products not in retail packaging and excise goods that are \nnot vaping products, the goods are dispatched to one of the destinations referred \nto in regulation 37(1)(a);",
+      "statement": "非零售包装雾化产品或其他非雾化消费税货物，发往第37(1)(a)条所指目的地之一时，适用第7(2A)款。",
+      "jurisdiction": "UK",
+      "product": "非零售包装雾化产品；非雾化消费税货物",
+      "family": "消费税",
+      "topics": [
+        "tax",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "非零售包装雾化产品或其他非雾化消费税货物，发往第37(1)(a)条所指目的地之一时，适用第7(2A)款。",
+      "conditions": "第7(1)(a)或(g)项所涉情形",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-015",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L765-L766",
+      "pinpoint": "44(4) → 7(2A)(b)(i)",
+      "quote": "(i) in the case of a movement falling within paragraph (1)(a), on a warehouse \nretail vaping journey;",
+      "statement": "零售包装雾化产品属第7(1)(a)项且按 warehouse retail vaping journey 发运时，可适用第7(2A)款。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax",
+        "packaging",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "零售包装雾化产品属第7(1)(a)项且按 warehouse retail vaping journey 发运时，可适用第7(2A)款。",
+      "conditions": "零售包装；此路径是第7(2A)(b)所列替代路径之一",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-016",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L767-L768",
+      "pinpoint": "44(4) → 7(2A)(b)(ii)",
+      "quote": "(ii) in the case of a movement falling within paragraph (1)(g), on an import \nretail vaping journey;",
+      "statement": "零售包装雾化产品属第7(1)(g)项且按 import retail vaping journey 发运时，可适用第7(2A)款。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax",
+        "packaging",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "零售包装雾化产品属第7(1)(g)项且按 import retail vaping journey 发运时，可适用第7(2A)款。",
+      "conditions": "零售包装；此路径是第7(2A)(b)所列替代路径之一",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-017",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L769",
+      "pinpoint": "44(4) → 7(2A)(b)(iii)",
+      "quote": "(iii) to a place from where they will leave the territory of the United Kingdom.",
+      "statement": "零售包装雾化产品发往产品将由之离开英国领土的地点时，可适用第7(2A)款。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax",
+        "packaging",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "features"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "零售包装雾化产品发往产品将由之离开英国领土的地点时，可适用第7(2A)款。",
+      "conditions": "零售包装；此路径是第7(2A)(b)所列替代路径之一",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-018",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L770-L771",
+      "pinpoint": "44(4) → 7(2B)",
+      "quote": "(2B) Where paragraph (2A) applies, excise goods must be moved in accordance with \nthe conditions specified in regulation 39.”.",
+      "statement": "第7(2A)款适用时，消费税货物须按第39条条件移动。",
+      "jurisdiction": "UK",
+      "product": "消费税货物（excise goods），包括雾化产品",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "移动货物的当事人",
+      "action": "第7(2A)款适用时，消费税货物须按第39条条件移动。",
+      "conditions": "第7(2A)款适用",
+      "exceptions": "北爱尔兰指定移动见第45(6)(b)条。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-019",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L775-L776",
+      "pinpoint": "44(5) → HMDP 7(6)",
+      "quote": "“import retail vaping journey” means a movement from a place of importation in \nthe United Kingdom to a tax warehouse approved in relation to vaping products;",
+      "statement": "仅就 HMDP 第7条，import retail vaping journey：从英国进口地点运至就雾化产品获批的税仓。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "import retail vaping journey"
+    },
+    {
+      "fact_id": "VP4-020",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L777-L778",
+      "pinpoint": "44(5) → HMDP 7(6)",
+      "quote": "“manufacturer” has the meaning given by regulation 3(1) of the Tobacco Products \nRegulations 2001(a);",
+      "statement": "仅就 HMDP 第7条，manufacturer：援用 Tobacco Products Regulations 2001 第3(1)条。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "manufacturer"
+    },
+    {
+      "fact_id": "VP4-021",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L779-L780",
+      "pinpoint": "44(5) → HMDP 7(6)",
+      "quote": "“produced”, in the context of vaping products, has the meaning given by section \n117 of FA 2026 (production of vaping products);",
+      "statement": "仅就 HMDP 第7条，produced：雾化产品的生产援用 FA 2026 第117条。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "produced"
+    },
+    {
+      "fact_id": "VP4-022",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L781",
+      "pinpoint": "44(5) → HMDP 7(6)",
+      "quote": "“retail packaging” has the meaning given by section 140 of FA 2026;",
+      "statement": "仅就 HMDP 第7条，retail packaging：援用 FA 2026 第140条。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "retail packaging"
+    },
+    {
+      "fact_id": "VP4-023",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L782-L783",
+      "pinpoint": "44(5) → HMDP 7(6)",
+      "quote": "“warehouse retail vaping journey” means a movement from premises on which they \nwere produced to a tax warehouse approved in relation to vaping products.”.",
+      "statement": "仅就 HMDP 第7条，warehouse retail vaping journey：从该产品生产场所运至就雾化产品获批的税仓。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "warehouse retail vaping journey"
+    },
+    {
+      "fact_id": "VP4-024",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L784-L788",
+      "pinpoint": "44(6) → HMDP 56A(1)、(1A)",
+      "quote": "(6) In regulation 56A— \n(a) in the words before sub-paragraph (a) of paragraph (1), before “Parts 8 and 9” insert \n“Except where paragraph (1A) applies,”; \n(b) after paragraph (1) insert— \n“(1A) This paragraph applies where the movement is of vaping products.”.",
+      "statement": "雾化产品的移动属于第56A(1A)款，因而排除第56A(1)款的一般规定。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "雾化产品的移动属于第56A(1A)款，因而排除第56A(1)款的一般规定。",
+      "conditions": "移动雾化产品",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-025",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L790-L798",
+      "pinpoint": "45(1)–(2)",
+      "quote": "45.—(1) This paragraph applies where there is a movement of vaping products from— \n(a) a member state of the European Union (an “EU Member State”) to Northern Ireland \nthat does not pass through Great Britain (an “EU-NI movement of vaping products”), \nor \n(b) Northern Ireland to an EU Member State that does not pass through Great Britain (an \n“NI-EU movement of vaping products”). \n(2) Where paragraph (1) applies, HMDP 2010 as it has effect immediately after the amendments \nin regulation 44 come into force shall apply to such movements subject to the modifications in \nparagraphs (3) to (11).",
+      "statement": "对于不经大不列颠的欧盟与北爱尔兰双向雾化产品移动，以第44条修订刚生效时的 HMDP 2010 为基础，按第45(3)至(11)款变通适用。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "对于不经大不列颠的欧盟与北爱尔兰双向雾化产品移动，以第44条修订刚生效时的 HMDP 2010 为基础，按第45(3)至(11)款变通适用。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-026",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L800-L801",
+      "pinpoint": "45(3) → 3(1)",
+      "quote": "““EU-NI movement of vaping products” means a movement of vaping products from an \nEU Member State to Northern Ireland that does not pass through Great Britain;”;",
+      "statement": "变通适用时，EU-NI 指从欧盟成员国至北爱尔兰且不经大不列颠的雾化产品移动。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "EU-NI movement of vaping products"
+    },
+    {
+      "fact_id": "VP4-027",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L802-L803",
+      "pinpoint": "45(3) → 3(1)",
+      "quote": "““NI-EU movement of vaping products” means a movement of vaping products from \nNorthern Ireland to an EU Member State that does not pass through Great Britain;”.",
+      "statement": "变通适用时，NI-EU 指从北爱尔兰至欧盟成员国且不经大不列颠的雾化产品移动。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "NI-EU movement of vaping products"
+    },
+    {
+      "fact_id": "VP4-028",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L806-L808",
+      "pinpoint": "45(4)(a)(i)",
+      "quote": "(i) for sub-paragraph (i) treat as substituted “the goods leave a tax warehouse in \nNorthern Ireland (where the consignor is an authorised warehousekeeper) or a place \nof importation in Northern Ireland,”;",
+      "statement": "第3(3)(a)(i)按离开北爱尔兰税仓（发货人须是 authorised warehousekeeper）或北爱尔兰进口地点理解。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "第3(3)(a)(i)按离开北爱尔兰税仓（发货人须是 authorised warehousekeeper）或北爱尔兰进口地点理解。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-029",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L809-L812",
+      "pinpoint": "45(4)(a)(ii)–(iii)",
+      "quote": "(ii) at the end of sub-paragraph (ii) for “, and” treat as substituted “, or”; \n(iii) after sub-paragraph (ii) treat as inserted— \n“(iii) in the case of an EU-NI movement of vaping products, the products enter \nNorthern Ireland;”;",
+      "statement": "第3(3)(a)增加替代条件：对EU-NI移动，产品进入北爱尔兰。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "第3(3)(a)增加替代条件：对EU-NI移动，产品进入北爱尔兰。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-030",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L816",
+      "pinpoint": "45(4)(b)(i)",
+      "quote": "(i) in sub-paragraph (i) after “(ii)” treat as inserted “or (iii)”;",
+      "statement": "第3(3)(b)(i)对(ii)的引用扩及(iii)。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "第3(3)(b)(i)对(ii)的引用扩及(iii)。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-031",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L817-L821",
+      "pinpoint": "45(4)(b)(ii)–(iv)",
+      "quote": "(ii) at the end of sub-paragraph (i) treat as omitted “or”; \n(iii) at the end of sub-paragraph (ii) for “.” treat as substituted “, or”; \n(iv) after sub-paragraph (ii) treat as inserted— \n“(iii) in the case of an NI-EU movement of vaping products, when the products \nleave Northern Ireland.”.",
+      "statement": "第3(3)(b)的备选项增列：对NI-EU移动，为产品离开北爱尔兰时。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "第3(3)(b)的备选项增列：对NI-EU移动，为产品离开北爱尔兰时。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-032",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L823-L825",
+      "pinpoint": "45(5) → 3(3A)",
+      "quote": "“(3A) The Commissioners must specify in a notice published by them any evidence \nrequired in order to demonstrate, for the purposes of— \n(a) paragraph (3)(a)(iii), that vaping products have entered Northern Ireland;",
+      "statement": "Commissioners 必须在其发布的通知中指明证明产品进入北爱尔兰所需的证据。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "enforcement",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "Commissioners",
+      "action": "Commissioners 必须在其发布的通知中指明证明产品进入北爱尔兰所需的证据。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；对应第3(3)款新增的边界事件",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-033",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L823-L826",
+      "pinpoint": "45(5) → 3(3A)",
+      "quote": "“(3A) The Commissioners must specify in a notice published by them any evidence \nrequired in order to demonstrate, for the purposes of— \n(a) paragraph (3)(a)(iii), that vaping products have entered Northern Ireland; \n(b) paragraph (3)(b)(iii), that vaping products have left Northern Ireland.”.",
+      "statement": "Commissioners 必须在其发布的通知中指明证明产品离开北爱尔兰所需的证据。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "enforcement",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "Commissioners",
+      "action": "Commissioners 必须在其发布的通知中指明证明产品离开北爱尔兰所需的证据。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（北爱尔兰至欧盟）；对应第3(3)款新增的边界事件",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-034",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L829-L836",
+      "pinpoint": "45(6)(a)(i) → 7(1)(a)",
+      "quote": "(i) for sub-paragraph (a) treat as substituted— \n“(a) they leave any tax warehouse in Northern Ireland, place of importation in \nNorthern Ireland or are otherwise made available for consumption (including \nconsumption in a tax warehouse) unless they— \n(i) leave Northern Ireland for a destination in an EU Member State without \npassing through Great Britain, and \n(ii) are moved in accordance with the conditions specified in regulation \n39;”;",
+      "statement": "对指定移动，第7(1)(a)按离开北爱尔兰税仓、进口地点或以其他方式可供消费（包括仓内消费）表述。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用第7条的当事人",
+      "action": "对指定移动，第7(1)(a)按离开北爱尔兰税仓、进口地点或以其他方式可供消费（包括仓内消费）表述。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠",
+      "exceptions": "同时满足从北爱尔兰发往欧盟成员国目的地而不经大不列颠、并按第39条条件运送时除外。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-035",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L837",
+      "pinpoint": "45(6)(a)(ii)",
+      "quote": "(ii) treat as omitted sub-paragraph (g);",
+      "statement": "在第45条指定移动中，第7(1)(g)项视作省略。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "在第45条指定移动中，第7(1)(g)项视作省略。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-036",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L838",
+      "pinpoint": "45(6)(b)",
+      "quote": "(b) treat as omitted paragraphs (2A) and (2B).",
+      "statement": "在第45条指定移动中，第7(2A)和(2B)款视作省略。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "在第45条指定移动中，第7(2A)和(2B)款视作省略。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-037",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L839-L843",
+      "pinpoint": "45(7) → 37(1A)(a)",
+      "quote": "(7) After regulation 37(1) treat as inserted— \n“(1A) Vaping products moved under duty suspension arrangements must be— \n(a) in the case of an EU-NI movement of vaping products, received at— \n(i) a tax warehouse in Northern Ireland, or \n(ii) a place from where they will leave Northern Ireland;",
+      "statement": "EU-NI暂缓纳税移动的收货地点须是北爱尔兰税仓，或产品将由之离开北爱尔兰的地点。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "收货方",
+      "action": "EU-NI暂缓纳税移动的收货地点须是北爱尔兰税仓，或产品将由之离开北爱尔兰的地点。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-038",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L844-L846",
+      "pinpoint": "45(7) → 37(1A)(b)",
+      "quote": "(b) in the case of an NI-EU movement of vaping products, dispatched from— \n(i) a tax warehouse in Northern Ireland, or \n(ii) a place of importation in Northern Ireland.”.",
+      "statement": "NI-EU暂缓纳税移动须从北爱尔兰税仓或北爱尔兰进口地点发运。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "发货方",
+      "action": "NI-EU暂缓纳税移动须从北爱尔兰税仓或北爱尔兰进口地点发运。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（北爱尔兰至欧盟），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-039",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L852-L857",
+      "pinpoint": "45(8) → 55A(1)(a)",
+      "quote": "55A.—(1) Where there is— \n(a) an EU-NI movement of vaping products, except where paragraph (2) applies, or \n22 \n(b) an NI-EU movement of vaping products on which duty has not been paid, \nsuch products must be placed under duty suspension arrangements in accordance with such \nrequirements as the Commissioners must specify in a notice published by them.",
+      "statement": "EU-NI移动的雾化产品须按 Commissioners 公布的通知要求置于暂缓纳税安排下。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "移动产品的当事人",
+      "action": "EU-NI移动的雾化产品须按 Commissioners 公布的通知要求置于暂缓纳税安排下。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）",
+      "exceptions": "第55A(2)款：私人为本人自用持有，且由本人在欧盟成员国取得并由本人从该成员国运至北爱尔兰。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-040",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L855-L857",
+      "pinpoint": "45(8) → 55A(1)(b)",
+      "quote": "(b) an NI-EU movement of vaping products on which duty has not been paid, \nsuch products must be placed under duty suspension arrangements in accordance with such \nrequirements as the Commissioners must specify in a notice published by them.",
+      "statement": "NI-EU移动中未缴税的产品须按 Commissioners 公布的通知要求置于暂缓纳税安排下。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "移动产品的当事人",
+      "action": "NI-EU移动中未缴税的产品须按 Commissioners 公布的通知要求置于暂缓纳税安排下。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（北爱尔兰至欧盟），产品尚未缴税",
+      "exceptions": "第55A(1)(b)未列私人自用例外。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-041",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L852-L857",
+      "pinpoint": "45(8) → 55A(1)末句",
+      "quote": "55A.—(1) Where there is— \n(a) an EU-NI movement of vaping products, except where paragraph (2) applies, or \n22 \n(b) an NI-EU movement of vaping products on which duty has not been paid, \nsuch products must be placed under duty suspension arrangements in accordance with such \nrequirements as the Commissioners must specify in a notice published by them.",
+      "statement": "Commissioners 必须以其发布的通知指定上述暂缓纳税安排的要求。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "Commissioners",
+      "action": "Commissioners 必须以其发布的通知指定上述暂缓纳税安排的要求。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠；EU-NI排除第(2)款，NI-EU限未缴税者",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-042",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L858-L862",
+      "pinpoint": "45(8) → 55A(2)–(3)",
+      "quote": "(2) This paragraph applies where vaping products— \n(a) are held by a private individual (P) for P’s own use, and \n(b) are acquired by P in, and transported to Northern Ireland by P from, an EU \nMember State. \n(3) Where paragraph (2) applies, no excise duty is payable.",
+      "statement": "符合第55A(2)款自用条件的 EU-NI 移动无需缴纳消费税。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "私人（P）",
+      "action": "符合第55A(2)款自用条件的 EU-NI 移动无需缴纳消费税。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；私人为本人自用持有，且由本人在欧盟成员国取得并由本人从该成员国运至北爱尔兰。",
+      "exceptions": "own use 的边界见第(5)款。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-043",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L865",
+      "pinpoint": "45(8) → 55A(4)(a)",
+      "quote": "(a) P’s reasons for having possession or control of those products;",
+      "statement": "判断是否供P本人自用时，须考虑P占有或控制产品的理由。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "作出自用判断者（本款未指名）",
+      "action": "判断是否供P本人自用时，须考虑P占有或控制产品的理由。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；判定第55A条自用情形",
+      "exceptions": "此项为判断因素，不是独立免税条件。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-044",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L866",
+      "pinpoint": "45(8) → 55A(4)(b)",
+      "quote": "(b) whether or not P is a revenue trader;",
+      "statement": "判断是否供P本人自用时，须考虑P是否为 revenue trader。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "作出自用判断者（本款未指名）",
+      "action": "判断是否供P本人自用时，须考虑P是否为 revenue trader。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；判定第55A条自用情形",
+      "exceptions": "此项为判断因素，不是独立免税条件。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-045",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L867-L868",
+      "pinpoint": "45(8) → 55A(4)(c)",
+      "quote": "(c) P’s conduct, including P’s intended use of those products or any refusal to disclose \nthe intended use of those products;",
+      "statement": "判断是否供P本人自用时，须考虑P的行为，包括预定用途或拒绝披露预定用途。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "作出自用判断者（本款未指名）",
+      "action": "判断是否供P本人自用时，须考虑P的行为，包括预定用途或拒绝披露预定用途。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；判定第55A条自用情形",
+      "exceptions": "此项为判断因素，不是独立免税条件。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-046",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L869",
+      "pinpoint": "45(8) → 55A(4)(d)",
+      "quote": "(d) the location of those products;",
+      "statement": "判断是否供P本人自用时，须考虑产品所在地。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "作出自用判断者（本款未指名）",
+      "action": "判断是否供P本人自用时，须考虑产品所在地。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；判定第55A条自用情形",
+      "exceptions": "此项为判断因素，不是独立免税条件。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-047",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L870",
+      "pinpoint": "45(8) → 55A(4)(e)",
+      "quote": "(e) the mode of transport used to convey those products;",
+      "statement": "判断是否供P本人自用时，须考虑运输方式。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "作出自用判断者（本款未指名）",
+      "action": "判断是否供P本人自用时，须考虑运输方式。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；判定第55A条自用情形",
+      "exceptions": "此项为判断因素，不是独立免税条件。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-048",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L871",
+      "pinpoint": "45(8) → 55A(4)(f)",
+      "quote": "(f) any document or other information relating to those products;",
+      "statement": "判断是否供P本人自用时，须考虑与产品有关的文件或其他信息。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "作出自用判断者（本款未指名）",
+      "action": "判断是否供P本人自用时，须考虑与产品有关的文件或其他信息。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；判定第55A条自用情形",
+      "exceptions": "此项为判断因素，不是独立免税条件。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-049",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L872-L873",
+      "pinpoint": "45(8) → 55A(4)(g)",
+      "quote": "(g) the nature of those products including the nature or condition of any package or \ncontainer;",
+      "statement": "判断是否供P本人自用时，须考虑产品性质，包括包装或容器的性质或状态。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "作出自用判断者（本款未指名）",
+      "action": "判断是否供P本人自用时，须考虑产品性质，包括包装或容器的性质或状态。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；判定第55A条自用情形",
+      "exceptions": "此项为判断因素，不是独立免税条件。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-050",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L874",
+      "pinpoint": "45(8) → 55A(4)(h)",
+      "quote": "(h) whether the quantity of those products exceeds 200 millilitres;",
+      "statement": "判断是否供P本人自用时，须考虑产品数量是否超过200毫升。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "summary"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "作出自用判断者（本款未指名）",
+      "action": "判断是否供P本人自用时，须考虑产品数量是否超过200毫升。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；判定第55A条自用情形",
+      "exceptions": "此项为判断因素，不是独立免税条件。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实",
+      "value": 200,
+      "unit": "millilitres",
+      "comparison": ">"
+    },
+    {
+      "fact_id": "VP4-051",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L875",
+      "pinpoint": "45(8) → 55A(4)(i)",
+      "quote": "(i) whether P personally financed the purchase of those products;",
+      "statement": "判断是否供P本人自用时，须考虑是否由P本人出资购买。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "作出自用判断者（本款未指名）",
+      "action": "判断是否供P本人自用时，须考虑是否由P本人出资购买。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；判定第55A条自用情形",
+      "exceptions": "此项为判断因素，不是独立免税条件。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-052",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L876",
+      "pinpoint": "45(8) → 55A(4)(j)",
+      "quote": "(j) any other circumstance that appears to be relevant.",
+      "statement": "判断是否供P本人自用时，须考虑任何其他看来相关的情况。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "作出自用判断者（本款未指名）",
+      "action": "判断是否供P本人自用时，须考虑任何其他看来相关的情况。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰）；判定第55A条自用情形",
+      "exceptions": "此项为判断因素，不是独立免税条件。",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-053",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L877-L879",
+      "pinpoint": "45(8) → 55A(5)",
+      "quote": "(5) In this regulation, “own use” includes use as a personal gift but does not include the \ntransfer of vaping products to another person for money or money’s worth (including any \nreimbursement of expenses incurred in connection with obtaining them).”.",
+      "statement": "第55A条的自用包括作私人礼物，但不包括为金钱或有价对价而转让给他人，连取得产品的费用获偿也属排除范围。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification",
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "own use"
+    },
+    {
+      "fact_id": "VP4-054",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L880-L883",
+      "pinpoint": "45(9) → 56(1)",
+      "quote": "(9) In regulation 56, for paragraph (1) treat as substituted— \n“(1) This Part applies to— \n(a) EU-NI movements of vaping products under duty suspension arrangements; \n(b) NI-EU movements of vaping products under duty suspension arrangements.”.",
+      "statement": "变通适用的Part 8涵盖暂缓纳税安排下的EU-NI或NI-EU雾化产品移动。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "变通适用的Part 8涵盖暂缓纳税安排下的EU-NI或NI-EU雾化产品移动。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠，且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-055",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L885-L887",
+      "pinpoint": "45(10)(a)",
+      "quote": "(a) the references in Part 8 to a consignor, wherever they appear, are treated as applying \nto the consignee of the vaping products in Northern Ireland, and any defined term \nreferencing that term is to be construed accordingly;",
+      "statement": "Part 8 对consignor的提述视为适用于北爱尔兰的consignee，引用该词的已定义术语亦相应解释。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "Part 8 对consignor的提述视为适用于北爱尔兰的consignee，引用该词的已定义术语亦相应解释。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-056",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L888",
+      "pinpoint": "45(10)(b)",
+      "quote": "(b) regulation 57(6) is treated as omitted;",
+      "statement": "HMDP 第57(6)视作省略。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "HMDP 第57(6)视作省略。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-057",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L893",
+      "pinpoint": "45(10)(c)(ii))",
+      "quote": "(ii) paragraphs (2D)(b) and (9)(c) are treated as omitted;",
+      "statement": "HMDP 第58(2D)(b)及(9)(c)视作省略。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "HMDP 第58(2D)(b)及(9)(c)视作省略。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-058",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L894",
+      "pinpoint": "45(10)(d)",
+      "quote": "(d) regulation 59(4)(c) is treated as omitted;",
+      "statement": "HMDP 第59(4)(c)视作省略。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "HMDP 第59(4)(c)视作省略。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-059",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L913-L915",
+      "pinpoint": "45(11)(a)",
+      "quote": "(a) the references in Part 8 to a consignee, wherever they appear, are treated as applying \nto the consignor of the vaping products in Northern Ireland, and any defined term \nreferencing that term is to be construed accordingly;",
+      "statement": "Part 8 对consignee的提述视为适用于北爱尔兰的consignor，引用该词的已定义术语亦相应解释。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "Part 8 对consignee的提述视为适用于北爱尔兰的consignor，引用该词的已定义术语亦相应解释。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（北爱尔兰至欧盟），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-060",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L916",
+      "pinpoint": "45(11)(b)",
+      "quote": "(b) regulation 57(6) is treated as omitted;",
+      "statement": "HMDP 第57(6)视作省略。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "HMDP 第57(6)视作省略。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（北爱尔兰至欧盟），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-061",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L917",
+      "pinpoint": "45(11)(c)",
+      "quote": "(c) regulations 58(2D)(b) and (9)(c) are treated as omitted;",
+      "statement": "HMDP 第58(2D)(b)及(9)(c)视作省略。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "HMDP 第58(2D)(b)及(9)(c)视作省略。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（北爱尔兰至欧盟），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-062",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L918",
+      "pinpoint": "45(11)(d)",
+      "quote": "(d) regulation 59(4)(c) is treated as omitted;",
+      "statement": "HMDP 第59(4)(c)视作省略。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "HMDP 第59(4)(c)视作省略。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（北爱尔兰至欧盟），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-063",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L889-L892",
+      "pinpoint": "45(10)(c)(i)",
+      "quote": "(c) in regulation 58— \n(i) in paragraph (1), for “the excise goods leave the tax warehouse from where they \nare to be dispatched or the place of importation” treat as substituted “the vaping \nproducts enter Northern Ireland”;",
+      "statement": "第58(1)款中的发运出仓或离开进口地点，改按雾化产品进入北爱尔兰理解。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "第58(1)款中的发运出仓或离开进口地点，改按雾化产品进入北爱尔兰理解。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-064",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L897-L899",
+      "pinpoint": "45(10)(e)(i)",
+      "quote": "(i) the words before sub-paragraph (a) of regulation 60(2), for “Excise goods may \nonly be moved from a tax warehouse or place of importation” treat as substituted \n“Vaping products may only enter Northern Ireland”;",
+      "statement": "第60(2)款引言中限制从税仓或进口地点移动的措辞，改为限制雾化产品进入北爱尔兰。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "第60(2)款引言中限制从税仓或进口地点移动的措辞，改为限制雾化产品进入北爱尔兰。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-065",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L900-L901",
+      "pinpoint": "45(10)(e)(ii)",
+      "quote": "(ii) regulation 60(2)(a), for “leave the warehouse or place of importation” treat as \nsubstituted “enter Northern Ireland”;",
+      "statement": "第60(2)(a)项的离开税仓或进口地点改按进入北爱尔兰理解。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "第60(2)(a)项的离开税仓或进口地点改按进入北爱尔兰理解。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-066",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L902-L903",
+      "pinpoint": "45(10)(e)(iii)",
+      "quote": "(iii) regulation 60(3), for “goods leave the warehouse or place of importation” treat as \nsubstituted “vaping products enter Northern Ireland”;",
+      "statement": "第60(3)款的货物离开税仓或进口地点改按雾化产品进入北爱尔兰理解。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "第60(3)款的货物离开税仓或进口地点改按雾化产品进入北爱尔兰理解。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰），且在暂缓纳税安排下",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-067",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L907-L911",
+      "pinpoint": "45(10) → 61(1)–(2)",
+      "quote": "61.—(1) This paragraph applies where, due to the unavailability of the UK computerised \nsystem, a report of receipt cannot be sent in accordance with regulation 59(1). \n(2) Where paragraph (1) applies, as soon as the UK computerised system is restored the \nconsignee must send a report of receipt to the Commissioners and regulation 59(2) to (4) \nshall apply to that report.”.",
+      "statement": "收货人（consignee）必须在英国计算机系统恢复后立即向 Commissioners 发送收货报告。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "enforcement",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "收货人（consignee）",
+      "action": "收货人（consignee）必须在英国计算机系统恢复后立即向 Commissioners 发送收货报告。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰），且在暂缓纳税安排下；因英国计算机系统不可用，未能按第59(1)款发送报告",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-068",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L909-L911",
+      "pinpoint": "45(10) → 61(2)",
+      "quote": "(2) Where paragraph (1) applies, as soon as the UK computerised system is restored the \nconsignee must send a report of receipt to the Commissioners and regulation 59(2) to (4) \nshall apply to that report.”.",
+      "statement": "系统恢复后补发的收货报告适用第59(2)至(4)款。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "enforcement",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "系统恢复后补发的收货报告适用第59(2)至(4)款。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（欧盟至北爱尔兰），且在暂缓纳税安排下；此前因英国系统不可用而不能按第59(1)款发报",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-069",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L922-L926",
+      "pinpoint": "45(11) → 61(1)–(2)",
+      "quote": "61.—(1) This paragraph applies where, due to the unavailability of the UK computerised \nsystem, a report of receipt cannot be sent in accordance with regulation 59(1). \n(2) Where paragraph (1) applies, as soon as the UK computerised system is restored the \nconsignor must send a report of receipt to the Commissioners and regulation 59(2) to (4) \nshall apply to that report.”.",
+      "statement": "发货人（consignor）必须在英国计算机系统恢复后立即向 Commissioners 发送收货报告。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "enforcement",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "发货人（consignor）",
+      "action": "发货人（consignor）必须在英国计算机系统恢复后立即向 Commissioners 发送收货报告。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（北爱尔兰至欧盟），且在暂缓纳税安排下；因英国计算机系统不可用，未能按第59(1)款发送报告",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-070",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L924-L926",
+      "pinpoint": "45(11) → 61(2)",
+      "quote": "(2) Where paragraph (1) applies, as soon as the UK computerised system is restored the \nconsignor must send a report of receipt to the Commissioners and regulation 59(2) to (4) \nshall apply to that report.”.",
+      "statement": "系统恢复后补发的收货报告适用第59(2)至(4)款。",
+      "jurisdiction": "UK（北爱尔兰与欧盟间的指定移动）",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "customs",
+        "enforcement",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "适用该修订的机关及相关当事人",
+      "action": "系统恢复后补发的收货报告适用第59(2)至(4)款。",
+      "conditions": "第45(1)条：欧盟成员国与北爱尔兰之间运送雾化产品，不经大不列颠（北爱尔兰至欧盟），且在暂缓纳税安排下；此前因英国系统不可用而不能按第59(1)款发报",
+      "exceptions": "本段未列其他例外；被修订条款全文未核",
+      "legal_status": "修订文书签署本所载；截至2026-12-22的生效及后续修订状态未核实"
+    },
+    {
+      "fact_id": "VP4-071",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L927-L929",
+      "pinpoint": "文末签署栏（第24页）",
+      "quote": "Myrtle Lloyd \nJustin Holiday \nTwo of the Commissioners for His Majesty’s Revenue and Customs 23rd March 2026",
+      "statement": "Myrtle Lloyd 与 Justin Holiday 以 His Majesty’s Revenue and Customs 两位 Commissioners 身份于2026年3月23日签署。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2026-03-23",
+      "event_type": "签署",
+      "legal_status": "已签署；非生效日期"
+    },
+    {
+      "fact_id": "VP4-072",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L930-L932",
+      "pinpoint": "文末签署栏（第24页）",
+      "quote": "Taiwo Owatemi \nChristian Wakeford \nTwo of the Lords Commissioners of His Majesty’s Treasury 23rd March 2026",
+      "statement": "Taiwo Owatemi 与 Christian Wakeford 以 His Majesty’s Treasury 两位 Lords Commissioners 身份于2026年3月23日签署。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2026-03-23",
+      "event_type": "签署",
+      "legal_status": "已签署；非生效日期"
+    },
+    {
+      "fact_id": "VP4-073",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L934-L938",
+      "pinpoint": "Explanatory Note：序",
+      "quote": "EXPLANATORY NOTE \n(This note is not part of the Regulations) \nThese Regulations make provision in relation to a new excise duty for vaping products. They are \nintended to be read in conjunction with the Vaping Duty Stamps (Requirements, Reviews and \nAppeals) Regulations 2026 (S.I. 2026/338).",
+      "statement": "说明注自称不属于条例正文。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-074",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L936-L938",
+      "pinpoint": "Explanatory Note：序",
+      "quote": "These Regulations make provision in relation to a new excise duty for vaping products. They are \nintended to be read in conjunction with the Vaping Duty Stamps (Requirements, Reviews and \nAppeals) Regulations 2026 (S.I. 2026/338).",
+      "statement": "说明注称本件涉及新的雾化产品消费税，拟与 Vaping Duty Stamps (Requirements, Reviews and Appeals) Regulations 2026 (S.I. 2026/338) 合读。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-075",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L939",
+      "pinpoint": "Explanatory Note：Part 1",
+      "quote": "Part 1 provides for citation, commencement, appointed day and interpretation.",
+      "statement": "说明注将简称、生效、指定日及解释归于 Part 1，未在该句列明日期。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-076",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L940-L943",
+      "pinpoint": "Explanatory Note：Part 2 / 4",
+      "quote": "Part 2 makes provision in relation to vaping products approvals, which are required for the \nproduction and storage of vaping products. Regulation 4 sets out the circumstances in which such \napprovals are required, as well as factors the Commissioners are to take into consideration when \ndeciding whether to approve a person. Regulation 5 provides that carrying out a limited type of",
+      "statement": "说明注称第4条规定生产和存储雾化产品需要批准的情形。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "access",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-077",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L941-L943",
+      "pinpoint": "Explanatory Note：Part 2 / 4",
+      "quote": "production and storage of vaping products. Regulation 4 sets out the circumstances in which such \napprovals are required, as well as factors the Commissioners are to take into consideration when \ndeciding whether to approve a person. Regulation 5 provides that carrying out a limited type of",
+      "statement": "说明注称第4条列出 Commissioners 决定是否批准某人时应考虑的因素。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-078",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L943-L945",
+      "pinpoint": "Explanatory Note：Part 2 / 5",
+      "quote": "deciding whether to approve a person. Regulation 5 provides that carrying out a limited type of \nproduction does not require an approval under these Regulations, provided such production takes \nplace on premises listed in, and in accordance with, another customs or excise approval. Regulation",
+      "statement": "据说明注，有限类型的生产如在另一海关或消费税批准列明的场所进行，且符合该批准，即无需本条例的批准。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "access",
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-079",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L945-L946",
+      "pinpoint": "Explanatory Note：Part 2 / 6",
+      "quote": "place on premises listed in, and in accordance with, another customs or excise approval. Regulation \n6 sets out the process for notifying the Commissioners of any changes to a vaping-related business,",
+      "statement": "说明注称第6条规定如何向 Commissioners 通知雾化相关业务变动。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-080",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L946-L948",
+      "pinpoint": "Explanatory Note：Part 2 / 7",
+      "quote": "6 sets out the process for notifying the Commissioners of any changes to a vaping-related business, \nwhile regulation 7 does the same for cases where, for a period of time, an approved person has \nnot yet started producing or storing vaping products or, alternatively, has stopped doing so.",
+      "statement": "说明注称第7条规定获批者在一段时间内尚未开始生产或存储、或已停止相关活动时的通知程序。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-081",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L949",
+      "pinpoint": "Explanatory Note：Part 3",
+      "quote": "Part 3 makes provision for measuring the volume of vaping products.",
+      "statement": "说明注将雾化产品体积的计量归于 Part 3。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "technical",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-082",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L950-L951",
+      "pinpoint": "Explanatory Note：Part 4",
+      "quote": "Part 4 provides that vaping products must be packaged in retail packaging at or before an excise \nduty point.",
+      "statement": "据说明注，雾化产品必须在消费税纳税时点或之前装入零售包装。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "packaging",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-083",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L952",
+      "pinpoint": "Explanatory Note：Part 5",
+      "quote": "Part 5 makes provision in relation to payments and returns. Regulation 10 sets out how the amount",
+      "statement": "说明注将缴款和申报归于 Part 5。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-084",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L952-L953",
+      "pinpoint": "Explanatory Note：Part 5 / 10",
+      "quote": "Part 5 makes provision in relation to payments and returns. Regulation 10 sets out how the amount \nof duty payable is to be calculated referable to the volume of a vaping product. Regulation 11",
+      "statement": "说明注称第10条规定参照雾化产品体积计算应纳税额。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    },
+    {
+      "fact_id": "VP4-085",
+      "source_id": "VP",
+      "instrument_id": "UK-SI-2026-331-as-made",
+      "locator": "L953-L954",
+      "pinpoint": "Explanatory Note：Part 5 / 11",
+      "quote": "of duty payable is to be calculated referable to the volume of a vaping product. Regulation 11 \nmakes provision for the time and method by which duty must be paid. Regulation 12 makes",
+      "statement": "说明注称第11条规定缴税时间和方式。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "消费税",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读本件说明注（Explanatory Note）；该注不是法规正文，不证明实际执行。"
+    }
+  ],
+  "origin_id": "UK-HMRC-HMT-SI-2026-331",
+  "version_status": "uncertain",
+  "version_basis": "来源VP的正式文书标题及 legislation.gov.uk 的 uksi/2026/331 PDF 标识与L927–L932签署栏相对应。只能确定所给签署文本；本段不含Part 1生效条款、完整地域适用条款或截至2026-12-22的修改记录。L717是入仓资格分界，并非整件生效日。",
+  "dataset_id": null,
+  "gap": "已读L708–L954：前一部分末两项修订、Parts 23–24（43–45）、签署及说明注开头。L710表格单元顺序异常，缺被修订文书名称、表头与用途；不能把50毫升当作一般免税额。跨页脚注未视为新的实体义务。L954止于第12条说明半句，未推断后文。待核：Part 1、第4–14条正文、Finance Act 2026被引定义、1995退税条例及HMDP 2010上下文（特别是7、37、39、56A及Part 8）、Commissioners通知、S.I. 2026/338、完整附表与截至截点的修订链。本段不能证明通知已发布或执法、申报实际发生。"
+}

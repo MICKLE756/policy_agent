@@ -1,0 +1,283 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F13e2d9b06d3f-1-1",
+      "source_id": "ASA",
+      "locator": "L218",
+      "pinpoint": "新闻正文第1段",
+      "quote": "On 29 October 2026, the provisions in the Tobacco and Vapes Act 2026 that prohibit the free distribution or the selling at a substantial discount of certain products came into force.",
+      "statement": "据 CAP News，《Tobacco and Vapes Act 2026》中禁止特定产品免费分发或大幅折价销售的条款于2026年10月29日生效；此日期并非整部法案的生效日期。",
+      "jurisdiction": "UK（构成地区的具体适用范围原文未分列）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:2026-10-29（报道所述版本；章号未载）",
+      "event_type": "部分条款生效",
+      "legal_status": "据 CAP News，所述条款已于2026-10-29生效；截点状态未独立核实"
+    },
+    {
+      "fact_id": "F13e2d9b06d3f-1-2",
+      "source_id": "ASA",
+      "locator": "L218",
+      "pinpoint": "新闻正文第1段",
+      "quote": "The products (&lsquo;relevant products&rsquo;) captured within the scope of this prohibition are tobacco products, herbal smoking products, cigarette papers, vaping products and nicotine products.",
+      "statement": "在该项禁令中，相关产品（relevant products）包括烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品。",
+      "jurisdiction": "UK（构成地区的具体适用范围原文未分列）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "presentation",
+      "topics": [
+        "classification",
+        "advertising"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "definition",
+      "date": null,
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:2026-10-29（报道所述版本；章号未载）",
+      "term": "relevant products"
+    },
+    {
+      "fact_id": "F13e2d9b06d3f-1-3",
+      "source_id": "ASA",
+      "locator": "L220",
+      "pinpoint": "新闻正文第2段",
+      "quote": "These provisions prohibit free giveaways of the relevant products or coupons to a member of the public, or selling the relevant products or coupons at a substantial discount, if the purpose or effect of doing so is to promote those products.",
+      "statement": "据 CAP News，若向公众成员免费赠送相关产品或其优惠券的目的或效果是推广相关产品，该行为即受禁止。",
+      "jurisdiction": "UK（构成地区的具体适用范围原文未分列）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品及其优惠券",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "features",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:2026-10-29（报道所述版本；章号未载）",
+      "actor": "向公众成员赠送者",
+      "action": "禁止向公众成员免费赠送相关产品或其优惠券",
+      "conditions": "目的或效果是推广相关产品；接受者为公众成员（a member of the public）。",
+      "exceptions": "仅限按公共机构所作安排免费送出的雾化产品、尼古丁产品或这两类产品的优惠券（L222）。",
+      "legal_status": "据 CAP News，所述条款已于2026-10-29生效；截点状态未独立核实"
+    },
+    {
+      "fact_id": "F13e2d9b06d3f-1-5",
+      "source_id": "ASA",
+      "locator": "L220",
+      "pinpoint": "新闻正文第2段",
+      "quote": "The prohibition also applies to other products that have the purpose or effect of promoting the relevant products.",
+      "statement": "据 CAP News，该禁令也涵盖以推广相关产品为目的或具有该效果的其他产品。",
+      "jurisdiction": "UK（构成地区的具体适用范围原文未分列）",
+      "product": "具有上述推广目的或效果的其他产品",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:2026-10-29（报道所述版本；章号未载）",
+      "actor": "实施该禁令所涉分发或销售行为者；身份未细分",
+      "action": "对其他产品适用同一赠送或折价销售禁令",
+      "conditions": "其他产品具有推广相关产品的目的或效果；行为范围见同段首句。",
+      "exceptions": "仅限按公共机构所作安排免费送出的雾化产品、尼古丁产品或这两类产品的优惠券（L222）。",
+      "legal_status": "据 CAP News，所述条款已于2026-10-29生效；截点状态未独立核实"
+    },
+    {
+      "fact_id": "F13e2d9b06d3f-1-6",
+      "source_id": "ASA",
+      "locator": "L222",
+      "pinpoint": "新闻正文第3段",
+      "quote": "The only exemption to the prohibition is if vaping products, nicotine products or coupons for these products were given away in accordance with arrangements made by a public authority.",
+      "statement": "据 CAP News，唯一豁免是按公共机构所作安排免费送出雾化产品、尼古丁产品或这两类产品的优惠券；并非要求公共机构亲自赠送。",
+      "jurisdiction": "UK（构成地区的具体适用范围原文未分列）",
+      "product": "vaping products、nicotine products 或其优惠券",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "instrument_id": "UK:Tobacco and Vapes Act 2026:2026-10-29（报道所述版本；章号未载）",
+      "actor": "依公共机构安排实施赠送者",
+      "action": "其免费赠送可获豁免",
+      "conditions": "赠送符合公共机构所作安排（arrangements made by a public authority），且属于所列产品或优惠券。",
+      "exceptions": "此项本身为唯一豁免；不涉及折价销售。",
+      "legal_status": "据 CAP News，所述条款已于2026-10-29生效；截点状态未独立核实"
+    },
+    {
+      "fact_id": "F13e2d9b06d3f-1-7",
+      "source_id": "ASA",
+      "locator": "L224",
+      "pinpoint": "新闻正文第4段",
+      "quote": "The CAP and BCAP Codes include rules that require ads to comply with the law.",
+      "statement": "据 CAP News，CAP Code 要求其规管的广告遵守法律。",
+      "jurisdiction": "UK（构成地区的具体适用范围原文未分列）",
+      "product": "广告通则，非雾化产品专属",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "广告须受 CAP Code 规管的广告主",
+      "action": "确保广告符合法律",
+      "conditions": "广告在相应守则适用范围内",
+      "exceptions": "原文未载守则例外",
+      "legal_status": "报道发布时守则中已有此要求；条号、版本及修订情况未载"
+    },
+    {
+      "fact_id": "F13e2d9b06d3f-1-9",
+      "source_id": "ASA",
+      "locator": "L224",
+      "pinpoint": "新闻正文第4段",
+      "quote": "To support compliance with these rules, CAP and BCAP have produced joint guidance to alert advertisers, agencies and media owners to the new restriction.",
+      "statement": "CAP 与 BCAP 已联合编制指南，向广告主、代理机构和媒体所有者提示新限制。",
+      "jurisdiction": "UK（构成地区的具体适用范围原文未分列）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "读取 CAP News 正文对联合指南的说明；未取得指南全文，不代表个案裁决。"
+    },
+    {
+      "fact_id": "F13e2d9b06d3f-1-10",
+      "source_id": "ASA",
+      "locator": "L224",
+      "pinpoint": "新闻正文第4段",
+      "quote": "The guidance sets out CAP and BCAP&rsquo;s understanding of the scope of the prohibition.",
+      "statement": "该指南阐述 CAP 和 BCAP 对禁令适用范围的理解。",
+      "jurisdiction": "UK（构成地区的具体适用范围原文未分列）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "读取 CAP News 正文对联合指南的说明；未取得指南全文，不代表个案裁决。"
+    },
+    {
+      "fact_id": "F13e2d9b06d3f-1-11",
+      "source_id": "ASA",
+      "locator": "L224",
+      "pinpoint": "新闻正文第4段",
+      "quote": "It also explains the Code rules that the ASA is likely to consider in relation to marketing communications that fall within the remit of the Codes and feature such practices.",
+      "statement": "对于在守则管辖范围内且涉及这些做法的营销传播，该指南说明 ASA 可能考虑哪些守则规则，并非认定某则广告违规。",
+      "jurisdiction": "UK（构成地区的具体适用范围原文未分列）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "presentation",
+      "topics": [
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "读取 CAP News 正文对联合指南的说明；未取得指南全文，不代表个案裁决。"
+    },
+    {
+      "fact_id": "F13e2d9b06d3f-1-12",
+      "source_id": "ASA",
+      "locator": "L285",
+      "pinpoint": "Recommended related resources：Consultations",
+      "quote": "Consultation on restrictions on advertising for tobacco, vapes and related products",
+      "statement": "页面将有关烟草、雾化及相关产品广告限制的材料列为咨询文件（Consultations），不能据此确定咨询结果。",
+      "jurisdiction": "UK（构成地区的具体适用范围原文未分列）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对新闻页 Recommended related resources 栏资源标题及紧随的类别标签；未读取链接正文。"
+    },
+    {
+      "fact_id": "F13e2d9b06d3f-1-13",
+      "source_id": "ASA",
+      "locator": "L290",
+      "pinpoint": "Recommended related resources：Advertising Guidance",
+      "quote": "Tobacco, vaping and related products: prohibition on free distribution & discount",
+      "statement": "页面列出的广告指南题为《Tobacco, vaping and related products: prohibition on free distribution & discount》。",
+      "jurisdiction": "UK（构成地区的具体适用范围原文未分列）",
+      "product": "烟草制品、草本吸烟制品、卷烟纸、雾化产品和尼古丁产品",
+      "family": "presentation",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核对新闻页 Recommended related resources 栏资源标题及紧随的类别标签；未读取链接正文。"
+    }
+  ]
+}

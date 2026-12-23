@@ -6,8 +6,8 @@ import argparse, copy, datetime as dt, hashlib, json, os, re, subprocess, sys
 from pathlib import Path
 from urllib.parse import urlsplit
 BASE=Path(__file__).resolve().parents[1]
-POLICY=json.loads((BASE/'references/learning_policy.json').read_text())
-REG={x['id'] for x in json.loads((BASE/'references/component_registry.json').read_text())}
+POLICY=json.loads((BASE/'references/learning_policy.json').read_text(encoding='utf-8'))
+REG={x['id'] for x in json.loads((BASE/'references/component_registry.json').read_text(encoding='utf-8'))}
 CRITERIA=tuple(POLICY['case_review_criteria'])
 
 def need(ok,msg):

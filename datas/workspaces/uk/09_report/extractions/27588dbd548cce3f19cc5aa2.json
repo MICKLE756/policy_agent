@@ -1,0 +1,30 @@
+{
+  "Facts": [
+    {
+      "fact_id": "OPN_3_001",
+      "source_id": "OPN",
+      "locator": "L665",
+      "pinpoint": "网页末尾的 ONS 文章引注（Back to table of contents 之前）",
+      "quote": "Office for National Statistics (ONS), released 6 October 2026, ONS website, statistical article, Adult smoking habits in the UK: 2025",
+      "statement": "英国国家统计局（Office for National Statistics，ONS）于2026年10月6日发布统计文章《Adult smoking habits in the UK: 2025》。",
+      "jurisdiction": "UK",
+      "product": "成人吸烟（题名所示；本段未说明是否涵盖雾化产品）",
+      "family": "统计发布",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-10-06",
+      "event_type": "统计文章发布",
+      "legal_status": "不适用：统计文章发布，不是法规生效。"
+    }
+  ],
+  "origin_id": "ONS:Adult-smoking-habits-in-the-UK:2025",
+  "version_status": "uncertain",
+  "version_basis": "L665 的官方引注列明发布机构、题名及发布日期（6 October 2026），与输入题名一致。2025 为题名年份。本段未列修订或更正记录，无法核实截至 2026-12-22 的版本状态。",
+  "dataset_id": null,
+  "gap": "已读 L665-L721，仅提取 L665 的发布事件。L667-L721 为导航、数据入口、联系方式和网站通用许可等，不作为雾化政策或使用率证据。L669-L670 未列实际数据表。待核文章正文、所链接的数据表、方法与脚注及更正记录，以确认具体调查、雾化指标、地理覆盖、样本人群、分母和加权口径。"
+}

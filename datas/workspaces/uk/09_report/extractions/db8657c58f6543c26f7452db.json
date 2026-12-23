@@ -1,0 +1,1702 @@
+{
+  "Facts": [
+    {
+      "fact_id": "MF-F001",
+      "source_id": "MF",
+      "locator": "L70",
+      "pinpoint": "Media Release / 发布信息与主要发现",
+      "quote": "Media Release, 27th March 2026",
+      "statement": "Material Focus 于2026年3月27日发布本新闻稿。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "来源与方法",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2026-03-27",
+      "event_type": "新闻稿发布",
+      "legal_status": "不适用：研究传播事件"
+    },
+    {
+      "fact_id": "MF-F002",
+      "source_id": "MF",
+      "locator": "L86",
+      "pinpoint": "Media Release / 发布信息与主要发现",
+      "quote": "Material Focus has launched its fourth Vape Research report that analyses the number of vapes bought and thrown away. The research, conducted by Opinium, assesses the impact that the single-use vape sales ban has had on purchasing and disposal behaviours.&nbsp;",
+      "statement": "这是 Material Focus 发布的第四份 Vape Research 报告，由 Opinium 调查禁售前后相关的购买和处置行为。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "市场与购买",
+      "topics": [
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "sources",
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿叙述；未作独立核验。"
+    },
+    {
+      "fact_id": "MF-F003",
+      "source_id": "MF",
+      "locator": "L84",
+      "pinpoint": "Media Release / 发布信息与主要发现",
+      "quote": "Latest research from Material Focus has found that the number of vapes thrown away or recycled incorrectly remains high with over 6.3 million vapes and pods being thrown away every week despite the single-use vape sales ban that came into force in the UK on the 1st June 2025.",
+      "statement": "新闻稿称英国一次性电子烟销售禁令于2025年6月1日生效。",
+      "jurisdiction": "UK（英国）",
+      "product": "一次性电子烟",
+      "family": "销售限制",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2025-06-01",
+      "event_type": "销售禁令生效（二手记述）",
+      "legal_status": "来源记为已生效；各辖区法源和截点效力未核"
+    },
+    {
+      "fact_id": "MF-F004",
+      "source_id": "MF",
+      "locator": "L72",
+      "pinpoint": "Media Release / 发布信息与主要发现",
+      "quote": "1.18 billion vapes have been thrown away over the past 4 years",
+      "statement": "新闻稿估计过去四年累计丢弃11.8亿支电子烟。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 1180000000,
+      "unit": "支",
+      "period": "发布时回顾的过去4年；起止日未载",
+      "population": "英国被丢弃的电子烟",
+      "denominator": "不适用：期间累计量",
+      "method": "Material Focus 新闻稿所述估算；未附计算表或方法。"
+    },
+    {
+      "fact_id": "MF-F005",
+      "source_id": "MF",
+      "locator": "L74",
+      "pinpoint": "Media Release / 发布信息与主要发现",
+      "quote": "The number of vapes thrown away per year could instead be powering nearly 5,000 electric vehicles",
+      "statement": "新闻稿将每年丢弃的电子烟折算为可给近5,000辆电动车供电的量。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 5000,
+      "unit": "辆（近似，不足）",
+      "period": "每年；具体年份未载",
+      "population": "英国每年被丢弃的电子烟",
+      "denominator": "不适用：等值车辆数",
+      "method": "Material Focus 新闻稿所述估算；未附计算表或方法。 供电时长与车辆规格未载。"
+    },
+    {
+      "fact_id": "MF-F006",
+      "source_id": "MF",
+      "locator": "L80",
+      "pinpoint": "Media Release / 发布信息与主要发现",
+      "quote": "47% of vapers say that they did not know that they could recycle their vapes.",
+      "statement": "在该题相关受访者中，47%表示原先不知道电子烟可以回收。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "feedback"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 47,
+      "unit": "%",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国16岁及以上、2025-06-01以来买过电子烟的受访者",
+      "denominator": "该题相关受访者；有效人数未载",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。"
+    },
+    {
+      "fact_id": "MF-F007",
+      "source_id": "MF",
+      "locator": "L82",
+      "pinpoint": "Media Release / 发布信息与主要发现",
+      "quote": "57% of vapers are more likely to buy vapes from a store if they provide recycling drop-off points.&nbsp;",
+      "statement": "在该题相关受访者中，57%表示商店若设回收投放点，自己更可能在那里购买电子烟。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 57,
+      "unit": "%",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国16岁及以上、2025-06-01以来买过电子烟的受访者",
+      "denominator": "该题相关受访者；有效人数未载",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。"
+    },
+    {
+      "fact_id": "MF-F008",
+      "source_id": "MF",
+      "locator": "L102",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "80% of vapers say&nbsp;there isn’t enough information on how to recycle.&nbsp;",
+      "statement": "在该题相关受访者中，80%认为如何回收的信息不足。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "feedback"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 80,
+      "unit": "%",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国16岁及以上、2025-06-01以来买过电子烟的受访者",
+      "denominator": "该题相关受访者；有效人数未载",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。"
+    },
+    {
+      "fact_id": "MF-F009",
+      "source_id": "MF",
+      "locator": "L104",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "Being able to recycle their vape at the shop they bought them was the most popular way for location that people would choose to recycle their vape &#8211; 49%.&nbsp;",
+      "statement": "在该题相关受访者中，49%选择在购买电子烟的商店回收，这是最受欢迎的地点选项。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 49,
+      "unit": "%",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国16岁及以上、2025-06-01以来买过电子烟的受访者",
+      "denominator": "该题相关受访者；有效人数未载",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。"
+    },
+    {
+      "fact_id": "MF-F010",
+      "source_id": "MF",
+      "locator": "L108",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "66% of people said that they threw their vapes away compared to 61% during 2024.&nbsp;However, some people think they are recycling their vapes, but doing this in the wrong places e.g. kerbside recycling or in park bins",
+      "statement": "在该题相关受访者中，66%自报将电子烟丢弃。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "feedback"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 66,
+      "unit": "%",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国16岁及以上、2025-06-01以来买过电子烟的受访者",
+      "denominator": "该题相关受访者；有效人数未载",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。"
+    },
+    {
+      "fact_id": "MF-F011",
+      "source_id": "MF",
+      "locator": "L110",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "33% of people said they recycled their vapes with 2.4 million vapes and pods recycled per week compared to 2024 where 29% of used up vapes were recycled.",
+      "statement": "在该题相关受访者中，33%自报回收电子烟。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "feedback"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 33,
+      "unit": "%",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国16岁及以上、2025-06-01以来买过电子烟的受访者",
+      "denominator": "该题相关受访者；有效人数未载",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。"
+    },
+    {
+      "fact_id": "MF-F012",
+      "source_id": "MF",
+      "locator": "L120",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "The research found that 41% of people said that they have never tried to recycle their vapes at a retailer, only 53% of people who tried to recycle their vape at a supermarket were able to do so every time compared to 65% who tried at a specialist vape store.",
+      "statement": "在该题相关受访者中，41%称从未尝试在零售商处回收电子烟。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 41,
+      "unit": "%",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国16岁及以上、2025-06-01以来买过电子烟的受访者",
+      "denominator": "该题相关受访者；有效人数未载",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。"
+    },
+    {
+      "fact_id": "MF-F013",
+      "source_id": "MF",
+      "locator": "L120",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "The research found that 41% of people said that they have never tried to recycle their vapes at a retailer, only 53% of people who tried to recycle their vape at a supermarket were able to do so every time compared to 65% who tried at a specialist vape store.",
+      "statement": "在尝试过在超市回收的受访者中，53%称每次都能在超市回收电子烟。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 53,
+      "unit": "%",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国16岁及以上、2025-06-01以来买过电子烟的受访者",
+      "denominator": "尝试过在超市回收的受访者；有效人数未载",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。"
+    },
+    {
+      "fact_id": "MF-F014",
+      "source_id": "MF",
+      "locator": "L120",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "The research found that 41% of people said that they have never tried to recycle their vapes at a retailer, only 53% of people who tried to recycle their vape at a supermarket were able to do so every time compared to 65% who tried at a specialist vape store.",
+      "statement": "在尝试过在电子烟专卖店回收的受访者中，65%称每次都能在电子烟专卖店回收电子烟。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 65,
+      "unit": "%",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国16岁及以上、2025-06-01以来买过电子烟的受访者",
+      "denominator": "尝试过在电子烟专卖店回收的受访者；有效人数未载",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。"
+    },
+    {
+      "fact_id": "MF-F015",
+      "source_id": "MF",
+      "locator": "L108",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "66% of people said that they threw their vapes away compared to 61% during 2024.&nbsp;However, some people think they are recycling their vapes, but doing this in the wrong places e.g. kerbside recycling or in park bins",
+      "statement": "2024年比较数据中，61%的人自报将电子烟丢弃。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 61,
+      "unit": "%",
+      "period": "2024年（比较期；调查日期未载）",
+      "population": "2024年受访者；准入条件未载",
+      "denominator": "相关受访者；有效人数未载",
+      "method": "本稿转述上期调查；抽样、加权未载。"
+    },
+    {
+      "fact_id": "MF-F016",
+      "source_id": "MF",
+      "locator": "L110",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "33% of people said they recycled their vapes with 2.4 million vapes and pods recycled per week compared to 2024 where 29% of used up vapes were recycled.",
+      "statement": "新闻稿称2024年用完的电子烟中29%被回收；此处按产品而非按人表述。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 29,
+      "unit": "%",
+      "period": "2024年（比较期；调查日期未载）",
+      "population": "用完的电子烟",
+      "denominator": "用完的电子烟；数量未载",
+      "method": "本稿比较值；估算方法未载。"
+    },
+    {
+      "fact_id": "MF-F017",
+      "source_id": "MF",
+      "locator": "L108",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "66% of people said that they threw their vapes away compared to 61% during 2024.&nbsp;However, some people think they are recycling their vapes, but doing this in the wrong places e.g. kerbside recycling or in park bins",
+      "statement": "新闻稿指出有人把路边回收或公园垃圾箱误当作正确的电子烟回收途径。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿说明自报回收与正确投放的区别；未给误投比例。"
+    },
+    {
+      "fact_id": "MF-F018",
+      "source_id": "MF",
+      "locator": "L106",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "6.3 million vapes and pods thrown away per week compared to 8.2 million vapes&nbsp;in 2024, a 23% reduction",
+      "statement": "本轮调查推算：英国每周丢弃电子烟及烟弹（vapes and pods）约630万件。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 6300000,
+      "unit": "件/周",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国每周丢弃的电子烟及烟弹（vapes and pods）",
+      "denominator": "不适用：全国周总量推算",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。 L142-L144称按各类型购买或丢弃者在样本中的占比乘全国使用者总数；从人数到每周件数的完整计算未载。"
+    },
+    {
+      "fact_id": "MF-F019",
+      "source_id": "MF",
+      "locator": "L106",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "6.3 million vapes and pods thrown away per week compared to 8.2 million vapes&nbsp;in 2024, a 23% reduction",
+      "statement": "2024年比较值：英国每周丢弃电子烟（比较列仅称 vapes）约820万件。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟（比较列仅称 vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 8200000,
+      "unit": "件/周",
+      "period": "2024年（比较期；调查日期未载）",
+      "population": "英国每周丢弃的电子烟（比较列仅称 vapes）",
+      "denominator": "不适用：全国周总量推算",
+      "method": "新闻稿引述2024年比较估算；上期调查与品类口径未详。"
+    },
+    {
+      "fact_id": "MF-F020",
+      "source_id": "MF",
+      "locator": "L106",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "6.3 million vapes and pods thrown away per week compared to 8.2 million vapes&nbsp;in 2024, a 23% reduction",
+      "statement": "新闻稿报告电子烟及烟弹（vapes and pods）每周丢弃量较2024年下降23%。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 23,
+      "unit": "%（降幅）",
+      "period": "本轮调查与2024年比较",
+      "population": "英国每周丢弃量",
+      "denominator": "2024年每周820万件；以来源比较口径为准",
+      "method": "采用新闻稿所报相对降幅；不以已取整件数重算。"
+    },
+    {
+      "fact_id": "MF-F021",
+      "source_id": "MF",
+      "locator": "L114",
+      "pinpoint": "Media Release / Summary of key findings / Vapes and pods purchased",
+      "quote": "9.4 million vapes including single-use, rechargeable and pods bought per week, compared to 13.5 million vapes bought per week in 2024 a 31% reduction",
+      "statement": "本轮调查推算：英国每周购买电子烟及烟弹（vapes and pods）约940万件。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "市场与购买",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 9400000,
+      "unit": "件/周",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国每周购买的电子烟及烟弹（vapes and pods）",
+      "denominator": "不适用：全国周总量推算",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。 L142-L144称按各类型购买或丢弃者在样本中的占比乘全国使用者总数；从人数到每周件数的完整计算未载。"
+    },
+    {
+      "fact_id": "MF-F022",
+      "source_id": "MF",
+      "locator": "L114",
+      "pinpoint": "Media Release / Summary of key findings / Vapes and pods purchased",
+      "quote": "9.4 million vapes including single-use, rechargeable and pods bought per week, compared to 13.5 million vapes bought per week in 2024 a 31% reduction",
+      "statement": "2024年比较值：英国每周购买电子烟（比较列仅称 vapes）约1350万件。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟（比较列仅称 vapes）",
+      "family": "市场与购买",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 13500000,
+      "unit": "件/周",
+      "period": "2024年（比较期；调查日期未载）",
+      "population": "英国每周购买的电子烟（比较列仅称 vapes）",
+      "denominator": "不适用：全国周总量推算",
+      "method": "新闻稿引述2024年比较估算；上期调查与品类口径未详。"
+    },
+    {
+      "fact_id": "MF-F023",
+      "source_id": "MF",
+      "locator": "L114",
+      "pinpoint": "Media Release / Summary of key findings / Vapes and pods purchased",
+      "quote": "9.4 million vapes including single-use, rechargeable and pods bought per week, compared to 13.5 million vapes bought per week in 2024 a 31% reduction",
+      "statement": "新闻稿报告电子烟及烟弹（vapes and pods）每周购买量较2024年下降31%。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "市场与购买",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 31,
+      "unit": "%（降幅）",
+      "period": "本轮调查与2024年比较",
+      "population": "英国每周购买量",
+      "denominator": "2024年每周1350万件；以来源比较口径为准",
+      "method": "采用新闻稿所报相对降幅；不以已取整件数重算。"
+    },
+    {
+      "fact_id": "MF-F024",
+      "source_id": "MF",
+      "locator": "L116",
+      "pinpoint": "Media Release / Summary of key findings / Vapes and pods purchased",
+      "quote": "2.2 million single-use vapes bought per week, compared to 7.3 million in 2024 an 69% reduction",
+      "statement": "本轮调查推算：英国每周购买一次性电子烟（single-use vapes）约220万件。",
+      "jurisdiction": "UK（英国）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "市场与购买",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 2200000,
+      "unit": "件/周",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国每周购买的一次性电子烟（single-use vapes）",
+      "denominator": "不适用：全国周总量推算",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。 L142-L144称按各类型购买或丢弃者在样本中的占比乘全国使用者总数；从人数到每周件数的完整计算未载。"
+    },
+    {
+      "fact_id": "MF-F025",
+      "source_id": "MF",
+      "locator": "L116",
+      "pinpoint": "Media Release / Summary of key findings / Vapes and pods purchased",
+      "quote": "2.2 million single-use vapes bought per week, compared to 7.3 million in 2024 an 69% reduction",
+      "statement": "2024年比较值：英国每周购买一次性电子烟（single-use vapes）约730万件。",
+      "jurisdiction": "UK（英国）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "市场与购买",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 7300000,
+      "unit": "件/周",
+      "period": "2024年（比较期；调查日期未载）",
+      "population": "英国每周购买的一次性电子烟（single-use vapes）",
+      "denominator": "不适用：全国周总量推算",
+      "method": "新闻稿引述2024年比较估算；上期调查与品类口径未详。"
+    },
+    {
+      "fact_id": "MF-F026",
+      "source_id": "MF",
+      "locator": "L116",
+      "pinpoint": "Media Release / Summary of key findings / Vapes and pods purchased",
+      "quote": "2.2 million single-use vapes bought per week, compared to 7.3 million in 2024 an 69% reduction",
+      "statement": "新闻稿报告一次性电子烟（single-use vapes）每周购买量较2024年下降69%。",
+      "jurisdiction": "UK（英国）",
+      "product": "一次性电子烟（single-use vapes）",
+      "family": "市场与购买",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 69,
+      "unit": "%（降幅）",
+      "period": "本轮调查与2024年比较",
+      "population": "英国每周购买量",
+      "denominator": "2024年每周730万件；以来源比较口径为准",
+      "method": "采用新闻稿所报相对降幅；不以已取整件数重算。"
+    },
+    {
+      "fact_id": "MF-F027",
+      "source_id": "MF",
+      "locator": "L118",
+      "pinpoint": "Media Release / Summary of key findings / Vapes and pods purchased",
+      "quote": "4.5 million rechargeable type vapes bought per week compared 6.3 million in 2024 a 28% reduction",
+      "statement": "本轮调查推算：英国每周购买可充电式电子烟（rechargeable type vapes）约450万件。",
+      "jurisdiction": "UK（英国）",
+      "product": "可充电式电子烟（rechargeable type vapes）",
+      "family": "市场与购买",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 4500000,
+      "unit": "件/周",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国每周购买的可充电式电子烟（rechargeable type vapes）",
+      "denominator": "不适用：全国周总量推算",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。 L142-L144称按各类型购买或丢弃者在样本中的占比乘全国使用者总数；从人数到每周件数的完整计算未载。"
+    },
+    {
+      "fact_id": "MF-F028",
+      "source_id": "MF",
+      "locator": "L118",
+      "pinpoint": "Media Release / Summary of key findings / Vapes and pods purchased",
+      "quote": "4.5 million rechargeable type vapes bought per week compared 6.3 million in 2024 a 28% reduction",
+      "statement": "2024年比较值：英国每周购买可充电式电子烟（rechargeable type vapes）约630万件。",
+      "jurisdiction": "UK（英国）",
+      "product": "可充电式电子烟（rechargeable type vapes）",
+      "family": "市场与购买",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 6300000,
+      "unit": "件/周",
+      "period": "2024年（比较期；调查日期未载）",
+      "population": "英国每周购买的可充电式电子烟（rechargeable type vapes）",
+      "denominator": "不适用：全国周总量推算",
+      "method": "新闻稿引述2024年比较估算；上期调查与品类口径未详。"
+    },
+    {
+      "fact_id": "MF-F029",
+      "source_id": "MF",
+      "locator": "L118",
+      "pinpoint": "Media Release / Summary of key findings / Vapes and pods purchased",
+      "quote": "4.5 million rechargeable type vapes bought per week compared 6.3 million in 2024 a 28% reduction",
+      "statement": "新闻稿报告可充电式电子烟（rechargeable type vapes）每周购买量较2024年下降28%。",
+      "jurisdiction": "UK（英国）",
+      "product": "可充电式电子烟（rechargeable type vapes）",
+      "family": "市场与购买",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 28,
+      "unit": "%（降幅）",
+      "period": "本轮调查与2024年比较",
+      "population": "英国每周购买量",
+      "denominator": "2024年每周630万件；以来源比较口径为准",
+      "method": "采用新闻稿所报相对降幅；不以已取整件数重算。"
+    },
+    {
+      "fact_id": "MF-F030",
+      "source_id": "MF",
+      "locator": "L110",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "33% of people said they recycled their vapes with 2.4 million vapes and pods recycled per week compared to 2024 where 29% of used up vapes were recycled.",
+      "statement": "本轮调查推算每周有240万件电子烟及烟弹被回收。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 2400000,
+      "unit": "件/周",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国每周回收的电子烟及烟弹",
+      "denominator": "不适用：全国周总量推算",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。 L142-L144称按各类型购买或丢弃者在样本中的占比乘全国使用者总数；从人数到每周件数的完整计算未载。 未见实际收运核验。"
+    },
+    {
+      "fact_id": "MF-F031",
+      "source_id": "MF",
+      "locator": "L84",
+      "pinpoint": "Media Release / 发布信息与主要发现",
+      "quote": "Latest research from Material Focus has found that the number of vapes thrown away or recycled incorrectly remains high with over 6.3 million vapes and pods being thrown away every week despite the single-use vape sales ban that came into force in the UK on the 1st June 2025.",
+      "statement": "正文将每周丢弃量表述为超过630万件，摘要列值为630万；不是两次观测。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "同稿正文与摘要L106对读，不重复计数。"
+    },
+    {
+      "fact_id": "MF-F032",
+      "source_id": "MF",
+      "locator": "L92",
+      "pinpoint": "Media Release / 正文",
+      "quote": "The single-use vapes ban has seen the market shift to being dominated by rechargeable vapes and pods.",
+      "statement": "新闻稿称禁售后市场以可充电式电子烟和烟弹为主。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "市场与购买",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿叙述；未作独立核验。"
+    },
+    {
+      "fact_id": "MF-F033",
+      "source_id": "MF",
+      "locator": "L92",
+      "pinpoint": "Media Release / 正文",
+      "quote": "Vapers might be&nbsp;mistakenly thinking that what they are buying are single-use, and are therefore throwing them away when in fact they are rechargeable? And illegal single-use vapes might be still on sale?",
+      "statement": "研究者提出受访者可能误将可充电产品认作一次性产品；购买量不是对非法销售的核查。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "市场与购买",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "来源以疑问形式提出分类误差与非法销售两种可能，未验证。"
+    },
+    {
+      "fact_id": "MF-F034",
+      "source_id": "MF",
+      "locator": "L92",
+      "pinpoint": "Media Release / 正文",
+      "quote": "This may have been offset by the rise of rechargeable big puff vapes, providing 3,600 puffs, compared to 600 puffs of their predecessors, and the better availability of refill pods on the market.",
+      "statement": "新闻稿比较所用的大口数可充电产品（rechargeable big puff vapes）口数为3,600口。",
+      "jurisdiction": "UK（英国）",
+      "product": "大口数可充电产品（rechargeable big puff vapes）",
+      "family": "市场与购买",
+      "topics": [
+        "technical",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 3600,
+      "unit": "口/件",
+      "period": "代际比较；具体期间未载",
+      "population": "大口数可充电产品（rechargeable big puff vapes）",
+      "denominator": "每件产品；型号未载",
+      "method": "新闻稿举例值；测试方法未载。"
+    },
+    {
+      "fact_id": "MF-F035",
+      "source_id": "MF",
+      "locator": "L92",
+      "pinpoint": "Media Release / 正文",
+      "quote": "This may have been offset by the rise of rechargeable big puff vapes, providing 3,600 puffs, compared to 600 puffs of their predecessors, and the better availability of refill pods on the market.",
+      "statement": "新闻稿比较所用的文中所比的前代产品口数为600口。",
+      "jurisdiction": "UK（英国）",
+      "product": "文中所比的前代产品",
+      "family": "市场与购买",
+      "topics": [
+        "technical",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 600,
+      "unit": "口/件",
+      "period": "代际比较；具体期间未载",
+      "population": "文中所比的前代产品",
+      "denominator": "每件产品；型号未载",
+      "method": "新闻稿举例值；测试方法未载。"
+    },
+    {
+      "fact_id": "MF-F036",
+      "source_id": "MF",
+      "locator": "L88",
+      "pinpoint": "Media Release / 正文",
+      "quote": "Vapes are powered by lithium-ion batteries, which if binned can get crushed or damaged and spark dangerous fires in bin lorries and waste and recycling centres.",
+      "statement": "新闻稿称电子烟中的锂离子电池进入垃圾后可能被压碎或损坏，并在垃圾车或废物处理场所引发火灾。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿的风险说明，不是事故原因鉴定。"
+    },
+    {
+      "fact_id": "MF-F037",
+      "source_id": "MF",
+      "locator": "L88",
+      "pinpoint": "Media Release / 正文",
+      "quote": "Material Focus received information from two of the largest waste and recycling companies in the UK who have reported that they are still experiencing significant challenges due to ongoing high numbers of vape waste in the system.",
+      "statement": "两家英国大型废物和回收企业向 Material Focus 反映，大量电子烟废物持续给处理工作带来困难。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "两家企业向发布者提供的信息，不代表全国抽样。"
+    },
+    {
+      "fact_id": "MF-F038",
+      "source_id": "MF",
+      "locator": "L88",
+      "pinpoint": "Media Release / 正文",
+      "quote": "Veolia is continuing to experience a fire a day in their vehicles and at their waste and recycling centres, a trend which has endured for around four years, which they think are likely caused by lithium batteries found inside vapes and other electricals.",
+      "statement": "Veolia 报告其车辆及处理中心合计约每天发生一起火灾，这一趋势已持续约四年。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 1,
+      "unit": "起/日",
+      "period": "截至发布前约4年",
+      "population": "Veolia 的车辆及废物和回收中心",
+      "denominator": "每日；并非仅由电子烟引发的火灾",
+      "method": "企业自报；企业认为电子烟及其他电器的锂电池可能是原因，未提供事故鉴定。"
+    },
+    {
+      "fact_id": "MF-F039",
+      "source_id": "MF",
+      "locator": "L88",
+      "pinpoint": "Media Release / 正文",
+      "quote": "And Biffa continues to receive over 200,000 vapes a month that have been incorrectly placed in mixed recycling collections.",
+      "statement": "Biffa 称每月收到超过20万支误投混合回收渠道的电子烟。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 200000,
+      "unit": "支/月（超过）",
+      "period": "发布时每月；统计月份未载",
+      "population": "Biffa 混合回收渠道收到的误投电子烟",
+      "denominator": "每月；非全国总量",
+      "method": "单一企业向发布者报告，未附台账。"
+    },
+    {
+      "fact_id": "MF-F040",
+      "source_id": "MF",
+      "locator": "L90",
+      "pinpoint": "Media Release / 正文",
+      "quote": "Material Focus research identified that the number of battery fires in the waste stream had increased to over 1,200 , an increase of 71% from 700 in 2022.",
+      "statement": "Material Focus 研究称英国废物流中的电池火灾2022年为700起，并非全部由电子烟引发。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 700,
+      "unit": "起",
+      "period": "2022",
+      "population": "英国废物流中的电池火灾",
+      "denominator": "不适用：事故数",
+      "method": "新闻稿转述另一项研究；未载统计覆盖和认定方法。"
+    },
+    {
+      "fact_id": "MF-F041",
+      "source_id": "MF",
+      "locator": "L90",
+      "pinpoint": "Media Release / 正文",
+      "quote": "Material Focus research identified that the number of battery fires in the waste stream had increased to over 1,200 , an increase of 71% from 700 in 2022.",
+      "statement": "Material Focus 研究称英国废物流中的电池火灾后期超过1,200起，并非全部由电子烟引发。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 1200,
+      "unit": "起（超过）",
+      "period": "比较末期；年份未载",
+      "population": "英国废物流中的电池火灾",
+      "denominator": "不适用：事故数",
+      "method": "新闻稿转述另一项研究；未载统计覆盖和认定方法。"
+    },
+    {
+      "fact_id": "MF-F042",
+      "source_id": "MF",
+      "locator": "L90",
+      "pinpoint": "Media Release / 正文",
+      "quote": "Material Focus research identified that the number of battery fires in the waste stream had increased to over 1,200 , an increase of 71% from 700 in 2022.",
+      "statement": "Material Focus 研究称英国废物流中的电池火灾较2022年增加71%，并非全部由电子烟引发。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 71,
+      "unit": "%（增幅）",
+      "period": "相对2022年；末期未载",
+      "population": "英国废物流中的电池火灾",
+      "denominator": "2022年700起",
+      "method": "新闻稿转述另一项研究；未载统计覆盖和认定方法。"
+    },
+    {
+      "fact_id": "MF-F043",
+      "source_id": "MF",
+      "locator": "L90",
+      "pinpoint": "Media Release / 正文",
+      "quote": "Fires that are caused by vapes and other electricals with hidden batteries are on the rise across the UK. Material Focus research identified that the number of battery fires in the waste stream had increased to over 1,200 , an increase of 71% from 700 in 2022. These fires cause serious damage to waste crews, fire services and the local community in addition to air pollution levels spikes in local areas, breaking WHO limits and affecting the health of local residents. Some of these fires are considered to be caused by vapes.&nbsp;",
+      "statement": "新闻稿称这类火灾可使当地空气污染短时超过 WHO 限值；未指明污染物和标准。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿叙述；未作独立核验。"
+    },
+    {
+      "fact_id": "MF-F044",
+      "source_id": "MF",
+      "locator": "L120",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "All vapes can and should be recycled &#8211; 80% of the materials inside a vape can be recovered.",
+      "statement": "新闻稿称电子烟内部材料约80%可被回收，不是实际回收率。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 80,
+      "unit": "%",
+      "period": "原文未载",
+      "population": "电子烟内部材料",
+      "denominator": "单件电子烟内部材料；重量或其他计量基准未载",
+      "method": "Material Focus 新闻稿所述估算；未附计算表或方法。"
+    },
+    {
+      "fact_id": "MF-F045",
+      "source_id": "MF",
+      "locator": "L120",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "Many retailers do not comply with environmental regulations and haven’t put recycling drop off points and systems in place.",
+      "statement": "Material Focus 称许多零售商尚未设置回收投放点和系统，并认为其不符合环境规定。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "retail",
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "发布者判断；不是监管部门检查结果，未提供违规率。"
+    },
+    {
+      "fact_id": "MF-F046",
+      "source_id": "MF",
+      "locator": "L122",
+      "pinpoint": "Media Release / Summary of key findings",
+      "quote": "Material Focus has assessed the impact of publicly available recycling drop-off points on collections of electricals and portable battery rates in the UK. The “ UK electricals and portable batteries – collections review ”,revealed that kerbside collection services and access to different types of recycling locations both impact the amount of recycling collected, but the picture is complex, and other factors may be important for determining the ‘best collection method’ for each local authority.",
+      "statement": "Material Focus 的英国收集评估称，路边收集服务和不同类型回收地点的可达性均影响电器及便携电池收集量；不能据此确定各地最佳方式。",
+      "jurisdiction": "UK（英国）",
+      "product": "电器和便携电池；非电子烟专项",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "转述 UK electricals and portable batteries – collections review；未附原报告。"
+    },
+    {
+      "fact_id": "MF-F047",
+      "source_id": "MF",
+      "locator": "L94",
+      "pinpoint": "Media Release / Scott Butler 引述",
+      "quote": "A new tobacco and vapes bill is progressing through parliament.",
+      "statement": "据 Material Focus 执行主任 Scott Butler 在发布时的说法，一项烟草与电子烟法案正在议会审议。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "立法进程",
+      "topics": [
+        "access",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "行业研究机构负责人引述；非议会进度记录。"
+    },
+    {
+      "fact_id": "MF-F048",
+      "source_id": "MF",
+      "locator": "L94",
+      "pinpoint": "Media Release / Scott Butler 引述",
+      "quote": "The bill proposes that the sellers of vapes will need to be licensed to do this, similar to those who sell tobacco and alcohol.",
+      "statement": "按 Butler 对提案的描述，电子烟销售者将需要取得销售许可。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "零售许可",
+      "topics": [
+        "access",
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "电子烟销售者",
+      "action": "取得销售许可",
+      "conditions": "若该提案按所述内容生效",
+      "exceptions": "原文未载；未核法案或法规原文",
+      "legal_status": "发布时为提案；截至截点进度未核",
+      "event_type": "不适用：规则内容转述"
+    },
+    {
+      "fact_id": "MF-F049",
+      "source_id": "MF",
+      "locator": "L96",
+      "pinpoint": "Media Release / Scott Butler 引述",
+      "quote": "It is a long-standing legal obligation for all of the stores who are profiting from selling them must offer safe recycling drop-off points and cover the costs of doing that.",
+      "statement": "Butler 称所有通过销售电子烟获利的商店负有长期义务，须提供安全回收投放点。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "回收责任",
+      "topics": [
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "通过销售电子烟获利的商店",
+      "action": "提供安全回收投放点",
+      "conditions": "销售电子烟获利",
+      "exceptions": "原文未载；未核法案或法规原文",
+      "legal_status": "受访者称为既有义务；法源与截点效力未核",
+      "event_type": "不适用：规则内容转述"
+    },
+    {
+      "fact_id": "MF-F050",
+      "source_id": "MF",
+      "locator": "L96",
+      "pinpoint": "Media Release / Scott Butler 引述",
+      "quote": "It is a long-standing legal obligation for all of the stores who are profiting from selling them must offer safe recycling drop-off points and cover the costs of doing that.",
+      "statement": "Butler 称所有通过销售电子烟获利的商店负有长期义务，须承担设置安全回收投放点的成本。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "回收责任",
+      "topics": [
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "通过销售电子烟获利的商店",
+      "action": "承担设置安全回收投放点的成本",
+      "conditions": "销售电子烟获利",
+      "exceptions": "原文未载；未核法案或法规原文",
+      "legal_status": "受访者称为既有义务；法源与截点效力未核",
+      "event_type": "不适用：规则内容转述"
+    },
+    {
+      "fact_id": "MF-F051",
+      "source_id": "MF",
+      "locator": "L96",
+      "pinpoint": "Media Release / Scott Butler 引述",
+      "quote": "Vape producers and importers should then cover the costs of recycling.",
+      "statement": "Butler 表示电子烟生产者和进口商应承担后续回收处理成本；该说法本身不能证明具体法定义务。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "负责人意见，原词 should。"
+    },
+    {
+      "fact_id": "MF-F052",
+      "source_id": "MF",
+      "locator": "L94",
+      "pinpoint": "Media Release / Scott Butler 引述",
+      "quote": "Requiring these licensed premises to also offer takeback and communicate this clearly to their customers could have a big impact.",
+      "statement": "Butler 建议将提供回收服务并明确告知顾客列为持证场所的要求。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "access",
+        "retail",
+        "environment",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "引语中的政策建议，并非法案已规定的许可条件。"
+    },
+    {
+      "fact_id": "MF-F053",
+      "source_id": "MF",
+      "locator": "L126",
+      "pinpoint": "Media Release / A package of solutions could solve the problem",
+      "quote": "A comprehensive and widely accessible take-back and recycling solution alongside a major communications campaign to raise public awareness.&nbsp;",
+      "statement": "Material Focus 建议扩大可及的退回回收服务，并开展面向公众的宣传。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿解决方案小节；建议而非现行要求。"
+    },
+    {
+      "fact_id": "MF-F054",
+      "source_id": "MF",
+      "locator": "L128",
+      "pinpoint": "Media Release / A package of solutions could solve the problem",
+      "quote": "More information displayed on vapes and their packaging on how they must be recycled, supported by visible in store collection points and communications, including being a core part of a proposed licensing system for shops selling vapes.",
+      "statement": "Material Focus 建议在电子烟及其包装上增列回收说明，并在店内设置醒目的回收点及提示。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "packaging",
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿解决方案小节；建议而非现行要求。"
+    },
+    {
+      "fact_id": "MF-F055",
+      "source_id": "MF",
+      "locator": "L130",
+      "pinpoint": "Media Release / A package of solutions could solve the problem",
+      "quote": "More recycling points for vapes in shops, parks, public places and near to&nbsp;schools, universities and&nbsp;colleges",
+      "statement": "Material Focus 建议在商店、公园、公共场所及学校等教育机构附近增设回收点。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿解决方案小节；建议而非现行要求。"
+    },
+    {
+      "fact_id": "MF-F056",
+      "source_id": "MF",
+      "locator": "L140",
+      "pinpoint": "Media Release / Research Methodology",
+      "quote": "Research was conducted online by Opinium Research between 29 th December 2025 – 9 th January 2026 to a sample of 1,000 people aged 16+ who have bought a vape since 1 st June 2025, results have been weighted to be representative of the UK population.&nbsp;",
+      "statement": "Opinium Research 在线主调查访问1,000名16岁及以上、2025年6月1日以来购买过电子烟的人。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "调查方法",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "sources",
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 1000,
+      "unit": "名受访者",
+      "period": "2025-12-29 至 2026-01-09（调查期）",
+      "population": "英国16岁及以上、2025-06-01以来买过电子烟的受访者",
+      "denominator": "不适用：主调查样本量",
+      "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+      "method": "Opinium Research 在线调查，样本1,000人，加权以代表英国人口（L140）。具体题目有效样本量、权重和误差未载。"
+    },
+    {
+      "fact_id": "MF-F057",
+      "source_id": "MF",
+      "locator": "L142",
+      "pinpoint": "Media Release / Research Methodology",
+      "quote": "Of a representative UK sample of 2,00 adults 345 had bought a vape since 1 st June – 345/2000 = 17% of UK adults this is 9,491,339.",
+      "statement": "代表性成人样本中345人称自6月1日起买过电子烟。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "调查方法",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "sources",
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 345,
+      "unit": "人",
+      "period": "自6月1日起（本行未写年，与L140调查条件对读）",
+      "population": "英国成人；与16岁以上主调查样本区分",
+      "denominator": "原文算式分母2,000人",
+      "method": "原文样本数印为“2,00”，算式为“345/2000 = 17%”；保留原报告值，不以四舍五入比例反推人口。"
+    },
+    {
+      "fact_id": "MF-F058",
+      "source_id": "MF",
+      "locator": "L142",
+      "pinpoint": "Media Release / Research Methodology",
+      "quote": "Of a representative UK sample of 2,00 adults 345 had bought a vape since 1 st June – 345/2000 = 17% of UK adults this is 9,491,339.",
+      "statement": "新闻稿将期间购买者占英国成年人的比例列为17%。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "调查方法",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "sources",
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 17,
+      "unit": "%",
+      "period": "自6月1日起（本行未写年，与L140调查条件对读）",
+      "population": "英国成人；与16岁以上主调查样本区分",
+      "denominator": "算式345/2000",
+      "method": "原文样本数印为“2,00”，算式为“345/2000 = 17%”；保留原报告值，不以四舍五入比例反推人口。"
+    },
+    {
+      "fact_id": "MF-F059",
+      "source_id": "MF",
+      "locator": "L142",
+      "pinpoint": "Media Release / Research Methodology",
+      "quote": "Of a representative UK sample of 2,00 adults 345 had bought a vape since 1 st June – 345/2000 = 17% of UK adults this is 9,491,339.",
+      "statement": "新闻稿将购买者人数外推为9,491,339人。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "调查方法",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "sources",
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 9491339,
+      "unit": "人",
+      "period": "自6月1日起（本行未写年，与L140调查条件对读）",
+      "population": "英国成人；与16岁以上主调查样本区分",
+      "denominator": "不适用：全国人数外推",
+      "method": "原文样本数印为“2,00”，算式为“345/2000 = 17%”；保留原报告值，不以四舍五入比例反推人口。"
+    },
+    {
+      "fact_id": "MF-F060",
+      "source_id": "MF",
+      "locator": "L144",
+      "pinpoint": "Media Release / Research Methodology",
+      "quote": "The number of those who buy / throw each type of vape were calculated by multiplying the % of the overall vapers sample they made up by the total numbers of vapers in the UK.",
+      "statement": "研究按各类型购买者或丢弃者占电子烟使用者样本的百分比乘以英国使用者总数，估计相应人数。",
+      "jurisdiction": "UK（英国）",
+      "product": "电子烟及烟弹（vapes and pods）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "sources",
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Research Methodology 明列人数外推方法，未给各类原始交叉表。"
+    },
+    {
+      "fact_id": "MF-F061",
+      "source_id": "MF",
+      "locator": "L146",
+      "pinpoint": "Media Release / 正文",
+      "quote": "Material Focus is a not-for-profit organisation whose goal is to stop the nation throwing away or hoarding all their old small electricals. Material Focus is delivering&nbsp;the UK-wide&nbsp; Recycle Your Electricals campaign . The campaign is revealing the value hidden in electricals and is making it easier for us all to recycle and reuse the small electricals we no longer need by providing more recycling points as well as providing practical information on how households can recycle.",
+      "statement": "非营利组织 Material Focus 在全英国开展 Recycle Your Electricals 活动。",
+      "jurisdiction": "UK（英国）",
+      "product": "废旧小型电器",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "execution",
+        "sources",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿叙述；未作独立核验。"
+    },
+    {
+      "fact_id": "MF-F062",
+      "source_id": "MF",
+      "locator": "L148",
+      "pinpoint": "Media Release / 正文",
+      "quote": "The campaign is funded by producers of electrical appliances. The UK government sets annual targets for the recycling of all waste electricals, including small electricals. If producers of electrical appliances don’t meet this target, then they contribute towards a fund (WEEE Fund) which pays for a range of activities, including communications, behaviour change activities, increased recycling projects and research. Ultimately the aim is to support actions that will help the UK increase the levels of reuse and recycling of waste electricals.",
+      "statement": "Recycle Your Electricals 活动由电器生产者资助。",
+      "jurisdiction": "UK（英国）",
+      "product": "电器",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "execution",
+        "sources",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿叙述；未作独立核验。"
+    },
+    {
+      "fact_id": "MF-F063",
+      "source_id": "MF",
+      "locator": "L148",
+      "pinpoint": "Media Release / 正文",
+      "quote": "The campaign is funded by producers of electrical appliances. The UK government sets annual targets for the recycling of all waste electricals, including small electricals. If producers of electrical appliances don’t meet this target, then they contribute towards a fund (WEEE Fund) which pays for a range of activities, including communications, behaviour change activities, increased recycling projects and research. Ultimately the aim is to support actions that will help the UK increase the levels of reuse and recycling of waste electricals.",
+      "statement": "新闻稿称英国政府为包括小型电器在内的废电器回收设定年度目标。",
+      "jurisdiction": "UK（英国）",
+      "product": "废电器（含小型电器）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿对制度背景的说明，未列目标值及法律条款。"
+    },
+    {
+      "fact_id": "MF-F064",
+      "source_id": "MF",
+      "locator": "L148",
+      "pinpoint": "Media Release / 正文",
+      "quote": "The campaign is funded by producers of electrical appliances. The UK government sets annual targets for the recycling of all waste electricals, including small electricals. If producers of electrical appliances don’t meet this target, then they contribute towards a fund (WEEE Fund) which pays for a range of activities, including communications, behaviour change activities, increased recycling projects and research. Ultimately the aim is to support actions that will help the UK increase the levels of reuse and recycling of waste electricals.",
+      "statement": "新闻稿称电器生产者未达到回收目标时须向 WEEE Fund 缴费。",
+      "jurisdiction": "UK（英国）",
+      "product": "电器，非电子烟专属",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "duty",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "电器生产者",
+      "action": "向 WEEE Fund 缴费",
+      "conditions": "未达到政府设定的年度回收目标",
+      "exceptions": "原文未载；未核相关法规",
+      "legal_status": "来源所述既有安排；截点状态未独立核实",
+      "event_type": "不适用：制度转述"
+    },
+    {
+      "fact_id": "MF-F065",
+      "source_id": "MF",
+      "locator": "L148",
+      "pinpoint": "Media Release / 正文",
+      "quote": "The campaign is funded by producers of electrical appliances. The UK government sets annual targets for the recycling of all waste electricals, including small electricals. If producers of electrical appliances don’t meet this target, then they contribute towards a fund (WEEE Fund) which pays for a range of activities, including communications, behaviour change activities, increased recycling projects and research. Ultimately the aim is to support actions that will help the UK increase the levels of reuse and recycling of waste electricals.",
+      "statement": "新闻稿称 WEEE Fund 支持宣传、行为改变、扩大回收的项目及研究等活动。",
+      "jurisdiction": "UK（英国）",
+      "product": "废电器",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "duty",
+        "execution",
+        "sources",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "新闻稿叙述；未作独立核验。"
+    }
+  ],
+  "origin_id": "MaterialFocus-2026-03-27-6m-vapes-and-pods-are-thrown-away-every-week-despite-the-vape-ban",
+  "version_status": "uncertain",
+  "version_basis": "L68-L70可定位带日期的新闻稿，L86、L138-L144可核调查来源与调查期。该快照可证明2026-03-27的报道内容；未提供修订记录、调查原表或截至2026-12-22的法规文本，不能确认届时市场与法律状态。",
+  "dataset_id": "MaterialFocus-Opinium-UK-VapeResearch4-2025-12_2026-01",
+  "gap": "已通读L1-L172；以L68-L148为正文与方法，排除导航、联系信息及页脚。dataset_id标识本稿主要的第四轮调查，不涵盖上期调查、企业自报、火灾研究或另引的收集评估。未附第四份Vape Research报告、2024年比较原表、企业台账、collections review、行业简报、禁令及许可法案正文。L106、L114两期品类标签不完全相同；L110两期回收比例分母措辞不同；L142成人外推与L140的16+样本不能混用。原文未给抽样误差、各题分母和完整件数推算式。前后差异不单独证明禁令的因果效果，自报一次性购买不证明非法销售，电池火灾不能全归于电子烟。"
+}

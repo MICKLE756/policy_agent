@@ -26,6 +26,11 @@ def short(label, limit):
     return label
 
 
+def axis_limit(width):
+    """横轴标签至少允许 6 个字符，6 个点时可以写下 2024Q1。"""
+    return max(6, int(width / 8))
+
+
 def series_chart(spec, number):
     labels = spec["labels"]
     series = spec["series"]
@@ -56,7 +61,7 @@ def series_chart(spec, number):
     marks.append(segment(48, zero, 314, zero, "#64748b"))
     for j, label in enumerate(labels):
         x = 48 + width * (j + .5)
-        marks.append(text(x, top + 154, short(label, int(width / 13)), "middle"))
+        marks.append(text(x, top + 154, short(label, axis_limit(width)), "middle"))
         base = zero
         for i, row in enumerate(rows):
             y = zero - row[j] * scale
@@ -91,7 +96,7 @@ def waterfall(spec, number):
         y = zero - max(a, b) * scale
         marks.append(box(x - width * .34, y, width * .68, abs(b - a) * scale, color))
         marks.append(text(x, y - 6, f"{b-a:.4g}", "middle", color))
-        marks.append(text(x, 178, short(label, int(width / 13)), "middle"))
+        marks.append(text(x, 178, short(label, axis_limit(width)), "middle"))
         if not total:
             marks.append(segment(x + width * .34, zero - b * scale, x + width * .66, zero - b * scale))
     return marks, 190
@@ -101,7 +106,7 @@ def matrix(spec, number):
     columns = spec["labels"]
     require(1 <= len(columns) <= 5 and spec["rows"], "矩阵需行和 1–5 列")
     width = 234 / len(columns)
-    marks = [text(84 + (j + .5) * width, 16, short(label, int(width / 13)), "middle")
+    marks = [text(84 + (j + .5) * width, 16, short(label, axis_limit(width)), "middle")
              for j, label in enumerate(columns)]
     cells = []
     for i, (label, keys) in enumerate(spec["rows"]):

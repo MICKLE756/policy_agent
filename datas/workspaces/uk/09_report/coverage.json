@@ -1,0 +1,493 @@
+{
+  "sources": [
+    {
+      "source_id": "TV",
+      "facts": 2024,
+      "mode": "full"
+    },
+    {
+      "source_id": "UKIA",
+      "facts": 1210,
+      "mode": "full"
+    },
+    {
+      "source_id": "WE",
+      "facts": 1275,
+      "mode": "full"
+    },
+    {
+      "source_id": "HAN2",
+      "facts": 834,
+      "mode": "full"
+    },
+    {
+      "source_id": "CONSD",
+      "facts": 743,
+      "mode": "full"
+    },
+    {
+      "source_id": "NTS",
+      "facts": 59,
+      "mode": "full"
+    },
+    {
+      "source_id": "TRPR26",
+      "facts": 781,
+      "mode": "full"
+    },
+    {
+      "source_id": "GPSR",
+      "facts": 490,
+      "mode": "full"
+    },
+    {
+      "source_id": "TR",
+      "facts": 579,
+      "mode": "full"
+    },
+    {
+      "source_id": "UKFTT1115",
+      "facts": 411,
+      "mode": "full"
+    },
+    {
+      "source_id": "NTS-2",
+      "facts": 50,
+      "mode": "full"
+    },
+    {
+      "source_id": "FLAV",
+      "facts": 393,
+      "mode": "full"
+    },
+    {
+      "source_id": "SC2010",
+      "facts": 428,
+      "mode": "full"
+    },
+    {
+      "source_id": "HAN1",
+      "facts": 192,
+      "mode": "full"
+    },
+    {
+      "source_id": "A26",
+      "facts": 320,
+      "mode": "full"
+    },
+    {
+      "source_id": "SFPL",
+      "facts": 294,
+      "mode": "full"
+    },
+    {
+      "source_id": "VP",
+      "facts": 350,
+      "mode": "full"
+    },
+    {
+      "source_id": "DW",
+      "facts": 269,
+      "mode": "full"
+    },
+    {
+      "source_id": "COST",
+      "facts": 216,
+      "mode": "full"
+    },
+    {
+      "source_id": "EXIT19",
+      "facts": 231,
+      "mode": "full"
+    },
+    {
+      "source_id": "NOTICE",
+      "facts": 216,
+      "mode": "full"
+    },
+    {
+      "source_id": "Y26",
+      "facts": 160,
+      "mode": "full"
+    },
+    {
+      "source_id": "DE",
+      "facts": 195,
+      "mode": "full"
+    },
+    {
+      "source_id": "BUY",
+      "facts": 159,
+      "mode": "full"
+    },
+    {
+      "source_id": "NAS",
+      "facts": 174,
+      "mode": "full"
+    },
+    {
+      "source_id": "TVAC",
+      "facts": 519,
+      "mode": "full"
+    },
+    {
+      "source_id": "WA",
+      "facts": 163,
+      "mode": "full"
+    },
+    {
+      "source_id": "FA",
+      "facts": 155,
+      "mode": "full"
+    },
+    {
+      "source_id": "EU",
+      "facts": 192,
+      "mode": "full"
+    },
+    {
+      "source_id": "LOCAL",
+      "facts": 115,
+      "mode": "full"
+    },
+    {
+      "source_id": "TVANOTES",
+      "facts": 104,
+      "mode": "full"
+    },
+    {
+      "source_id": "SA",
+      "facts": 54,
+      "mode": "full"
+    },
+    {
+      "source_id": "FP",
+      "facts": 130,
+      "mode": "full"
+    },
+    {
+      "source_id": "OPN",
+      "facts": 110,
+      "mode": "full"
+    },
+    {
+      "source_id": "POP",
+      "facts": 108,
+      "mode": "full"
+    },
+    {
+      "source_id": "ORG",
+      "facts": 102,
+      "mode": "full"
+    },
+    {
+      "source_id": "HERBAL",
+      "facts": 74,
+      "mode": "full"
+    },
+    {
+      "source_id": "LGA",
+      "facts": 68,
+      "mode": "full"
+    },
+    {
+      "source_id": "MH",
+      "facts": 202,
+      "mode": "full"
+    },
+    {
+      "source_id": "SELLVAP",
+      "facts": 94,
+      "mode": "full"
+    },
+    {
+      "source_id": "NIQB53",
+      "facts": 60,
+      "mode": "full"
+    },
+    {
+      "source_id": "CBP",
+      "facts": 52,
+      "mode": "full"
+    },
+    {
+      "source_id": "OP",
+      "facts": 18,
+      "mode": "full"
+    },
+    {
+      "source_id": "DS",
+      "facts": 74,
+      "mode": "full"
+    },
+    {
+      "source_id": "TAR",
+      "facts": 37,
+      "mode": "full"
+    },
+    {
+      "source_id": "STAMPS",
+      "facts": 103,
+      "mode": "full"
+    },
+    {
+      "source_id": "BAN",
+      "facts": 98,
+      "mode": "full"
+    },
+    {
+      "source_id": "U18NEWS",
+      "facts": 23,
+      "mode": "full"
+    },
+    {
+      "source_id": "TVAP8",
+      "facts": 85,
+      "mode": "full"
+    },
+    {
+      "source_id": "VPDINTRO",
+      "facts": 45,
+      "mode": "full"
+    },
+    {
+      "source_id": "NICT",
+      "facts": 0,
+      "mode": "full",
+      "gap": "已读本批 L1-L929。L1-L129 为导航与检索说明；L130-L856 为筛选项、订阅入口及结果计数。其中 8086 results 是目录结果数，不是雾化产品案件数。L858-L929 仅列部分案件题录，末条止于案名。题录未明确标识雾化产品争点，也未提供裁判理由、主文或指引正文，故不提取产品政策或执法事实。不能据此断定北爱尔兰没有相关裁判。待取得能确认产品与争点的具体判决或指引正文，并核对案号、日期及后续裁判状态。"
+    },
+    {
+      "source_id": "DHSC2",
+      "facts": 20,
+      "mode": "full"
+    },
+    {
+      "source_id": "RETADV",
+      "facts": 39,
+      "mode": "full"
+    },
+    {
+      "source_id": "WHOLE",
+      "facts": 53,
+      "mode": "full"
+    },
+    {
+      "source_id": "DHSC1",
+      "facts": 18,
+      "mode": "full"
+    },
+    {
+      "source_id": "VEND",
+      "facts": 37,
+      "mode": "full"
+    },
+    {
+      "source_id": "MHRAPROF",
+      "facts": 31,
+      "mode": "full"
+    },
+    {
+      "source_id": "UCL",
+      "facts": 17,
+      "mode": "full"
+    },
+    {
+      "source_id": "GROCER",
+      "facts": 11,
+      "mode": "full"
+    },
+    {
+      "source_id": "NITAR",
+      "facts": 40,
+      "mode": "full"
+    },
+    {
+      "source_id": "CB",
+      "facts": 41,
+      "mode": "full"
+    },
+    {
+      "source_id": "CCFS87",
+      "facts": 36,
+      "mode": "full"
+    },
+    {
+      "source_id": "MF",
+      "facts": 41,
+      "mode": "full"
+    },
+    {
+      "source_id": "VPDNEWS",
+      "facts": 29,
+      "mode": "full"
+    },
+    {
+      "source_id": "ENBANC",
+      "facts": 48,
+      "mode": "full"
+    },
+    {
+      "source_id": "HM",
+      "facts": 35,
+      "mode": "full"
+    },
+    {
+      "source_id": "SI331C",
+      "facts": 48,
+      "mode": "full"
+    },
+    {
+      "source_id": "NI152",
+      "facts": 9,
+      "mode": "full"
+    },
+    {
+      "source_id": "NI",
+      "facts": 20,
+      "mode": "full"
+    },
+    {
+      "source_id": "SC",
+      "facts": 37,
+      "mode": "full"
+    },
+    {
+      "source_id": "PRODADV",
+      "facts": 26,
+      "mode": "full"
+    },
+    {
+      "source_id": "DD9",
+      "facts": 25,
+      "mode": "full"
+    },
+    {
+      "source_id": "IMP",
+      "facts": 29,
+      "mode": "full"
+    },
+    {
+      "source_id": "VPDPREP",
+      "facts": 37,
+      "mode": "full"
+    },
+    {
+      "source_id": "ASHBAN",
+      "facts": 13,
+      "mode": "full"
+    },
+    {
+      "source_id": "ST",
+      "facts": 49,
+      "mode": "full"
+    },
+    {
+      "source_id": "PACK",
+      "facts": 18,
+      "mode": "full"
+    },
+    {
+      "source_id": "FIFE",
+      "facts": 33,
+      "mode": "full"
+    },
+    {
+      "source_id": "CAMBS",
+      "facts": 82,
+      "mode": "full"
+    },
+    {
+      "source_id": "ASA",
+      "facts": 11,
+      "mode": "full"
+    },
+    {
+      "source_id": "NIT",
+      "facts": 24,
+      "mode": "full"
+    },
+    {
+      "source_id": "SI338C",
+      "facts": 5,
+      "mode": "full"
+    },
+    {
+      "source_id": "SC26",
+      "facts": 26,
+      "mode": "full"
+    },
+    {
+      "source_id": "DN",
+      "facts": 29,
+      "mode": "full"
+    },
+    {
+      "source_id": "NI26",
+      "facts": 20,
+      "mode": "full"
+    },
+    {
+      "source_id": "PORTS",
+      "facts": 25,
+      "mode": "full"
+    },
+    {
+      "source_id": "SCOTU18",
+      "facts": 18,
+      "mode": "full"
+    },
+    {
+      "source_id": "TT",
+      "facts": 12,
+      "mode": "full"
+    },
+    {
+      "source_id": "VPDS195",
+      "facts": 5,
+      "mode": "full"
+    },
+    {
+      "source_id": "VPDS154",
+      "facts": 7,
+      "mode": "full"
+    },
+    {
+      "source_id": "STAFFS",
+      "facts": 8,
+      "mode": "full"
+    },
+    {
+      "source_id": "WDDIR",
+      "facts": 17,
+      "mode": "full"
+    },
+    {
+      "source_id": "WQ",
+      "facts": 10,
+      "mode": "full"
+    },
+    {
+      "source_id": "WD",
+      "facts": 6,
+      "mode": "full"
+    },
+    {
+      "source_id": "BILLS",
+      "facts": 20,
+      "mode": "full"
+    },
+    {
+      "source_id": "HL2730",
+      "facts": 9,
+      "mode": "full"
+    },
+    {
+      "source_id": "FA125",
+      "facts": 8,
+      "mode": "full"
+    }
+  ],
+  "with_facts": 96,
+  "total": 97,
+  "facts_total": 16020
+}

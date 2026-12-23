@@ -77,6 +77,6 @@ def validate_cases(w,required=False):
  for c in cases:e.extend(str(c.get('focus_policy_id'))+': '+x for x in validate_case(c))
  return e
 def main():
- p=argparse.ArgumentParser();p.add_argument('input');a=p.parse_args();d=json.loads(Path(a.input).read_text());errors=validate_case(d)
+ p=argparse.ArgumentParser();p.add_argument('input');a=p.parse_args();d=json.loads(Path(a.input).read_text(encoding='utf-8'));errors=validate_case(d)
  print(json.dumps({'ok':not errors,'errors':errors},ensure_ascii=False));raise SystemExit(bool(errors))
 if __name__=='__main__':main()

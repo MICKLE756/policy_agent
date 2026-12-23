@@ -37,12 +37,15 @@ def audit(folder, ledger):
     missing = {}
     for sid, source in ledger.items():
         require(re.fullmatch(r"S\d+", sid), f"来源编号错误 {sid}")
-        fields = ("title", "role", "status", "jurisdiction", "origin_id", "version_status")
+        fields = ("title", "role", "status", "jurisdiction", "version_status")
         gaps = [field for field in fields if not source.get(field)]
+        origin = source.get("origin_id")
+        if origin in (None, "", "unknown"):
+            gaps.append("origin_id")
+        else:
+            groups["origin:" + origin].append(sid)
         if source.get("url"):
             groups["url:" + source["url"].split("#")[0]].append(sid)
-        if source.get("origin_id"):
-            groups["origin:" + source["origin_id"]].append(sid)
         if source.get("dataset_id"):
             groups["dataset:" + source["dataset_id"]].append(sid)
         if source.get("text_path"):
@@ -91,8 +94,11 @@ def validate_facts(facts, sources):
     }
     for fid, fact in facts.items():
         source = sources[fact["source_id"]]
-        require(source.get("origin_id") and source.get("version_status") in ("verified", "uncertain"),
+        origin = source.get("origin_id")
+        require(origin and source.get("version_status") in ("verified", "uncertain"),
                 f"{fid} 缺原始出处或版本审查")
+        require(not (origin == "unknown" and source.get("version_status") == "verified"),
+                f"{fid} 原始出处未知，不能标为已核定版本")
         require(fact.get("kind") in fields, f"{fid} 未知事实类型")
         for field in ("statement", "jurisdiction", "product", "family", *fields[fact["kind"]]):
             require(field in fact and fact[field] is not None and str(fact[field]).strip(),

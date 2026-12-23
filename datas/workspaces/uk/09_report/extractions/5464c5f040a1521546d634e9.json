@@ -1,0 +1,2202 @@
+{
+  "Facts": [
+    {
+      "fact_id": "OPN-1-001",
+      "source_id": "OPN",
+      "locator": "L136-L147",
+      "pinpoint": "Adult smoking habits in the UK: 2025 / L136",
+      "quote": "Adult smoking habits in the UK: 2025\n\n Cigarette smoking habits among adults in the UK, including how many people smoke, differences between population groups, changes over time and use of e-cigarettes.\n\n This is the latest release.\n View previous releases \n\n Contact: \n Email Population Life Events team \n\n Release date: \n6 October 2026",
+      "statement": "英国国家统计局（Office for National Statistics）于2026年10月6日发布《Adult smoking habits in the UK: 2025》。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）与卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "timeline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2026-10-06",
+      "dataset_id": null,
+      "event_type": "统计公报发布",
+      "legal_status": "不适用，非规范性文书"
+    },
+    {
+      "fact_id": "OPN-1-002",
+      "source_id": "OPN",
+      "locator": "L191",
+      "pinpoint": "1. Overview / Smoking",
+      "quote": "Around 4.9 million people aged 18 years and over (9.8% of the population) smoked cigarettes in the UK in 2025. This is a decrease from 2024 (10.6%), which follows a long-term downward trend. The proportion of current smokers has fallen by 10.4 percentage points since this data time series began in 2011 (20.2%), based on our estimates from the Annual Population Survey (APS).",
+      "statement": "2025年，英国（UK）中18岁及以上人口的当前吸卷烟比例为9.8%。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上人口",
+      "denominator": "英国（UK）中18岁及以上人口",
+      "value": 9.8,
+      "unit": "%",
+      "raw_value": "9.8%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-003",
+      "source_id": "OPN",
+      "locator": "L191",
+      "pinpoint": "1. Overview / Smoking",
+      "quote": "Around 4.9 million people aged 18 years and over (9.8% of the population) smoked cigarettes in the UK in 2025. This is a decrease from 2024 (10.6%), which follows a long-term downward trend. The proportion of current smokers has fallen by 10.4 percentage points since this data time series began in 2011 (20.2%), based on our estimates from the Annual Population Survey (APS).",
+      "statement": "2024年，英国（UK）中18岁及以上人口的当前吸卷烟比例为10.6%。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2024",
+      "population": "18岁及以上人口",
+      "denominator": "英国（UK）中18岁及以上人口",
+      "value": 10.6,
+      "unit": "%",
+      "raw_value": "10.6%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-004",
+      "source_id": "OPN",
+      "locator": "L191",
+      "pinpoint": "1. Overview / Smoking",
+      "quote": "Around 4.9 million people aged 18 years and over (9.8% of the population) smoked cigarettes in the UK in 2025. This is a decrease from 2024 (10.6%), which follows a long-term downward trend. The proportion of current smokers has fallen by 10.4 percentage points since this data time series began in 2011 (20.2%), based on our estimates from the Annual Population Survey (APS).",
+      "statement": "2011年，英国（UK）中18岁及以上人口的当前吸卷烟比例为20.2%。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2011",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2011",
+      "population": "18岁及以上人口",
+      "denominator": "英国（UK）中18岁及以上人口",
+      "value": 20.2,
+      "unit": "%",
+      "raw_value": "20.2%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-005",
+      "source_id": "OPN",
+      "locator": "L191",
+      "pinpoint": "1. Overview / Smoking",
+      "quote": "Around 4.9 million people aged 18 years and over (9.8% of the population) smoked cigarettes in the UK in 2025. This is a decrease from 2024 (10.6%), which follows a long-term downward trend. The proportion of current smokers has fallen by 10.4 percentage points since this data time series began in 2011 (20.2%), based on our estimates from the Annual Population Survey (APS).",
+      "statement": "2025年，英国（UK）中18岁及以上人口的当前吸卷烟人数约为490万。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上人口",
+      "denominator": "不适用（人口数估计，非比率）",
+      "value": 4900000,
+      "unit": "人",
+      "raw_value": "4.9 million",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。原文 million 乘以1000000，保留约数含义。"
+    },
+    {
+      "fact_id": "OPN-1-006",
+      "source_id": "OPN",
+      "locator": "L191",
+      "pinpoint": "1. Overview / Smoking",
+      "quote": "Around 4.9 million people aged 18 years and over (9.8% of the population) smoked cigarettes in the UK in 2025. This is a decrease from 2024 (10.6%), which follows a long-term downward trend. The proportion of current smokers has fallen by 10.4 percentage points since this data time series began in 2011 (20.2%), based on our estimates from the Annual Population Survey (APS).",
+      "statement": "2011至2025年，英国（UK）中18岁及以上人口的当前吸卷烟率下降10.4个百分点。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2011至2025",
+      "population": "18岁及以上人口",
+      "denominator": "各比较期的英国（UK）中18岁及以上人口",
+      "value": 10.4,
+      "unit": "个百分点",
+      "raw_value": "10.4 percentage points",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-007",
+      "source_id": "OPN",
+      "locator": "L192",
+      "pinpoint": "1. Overview / Smoking",
+      "quote": "Those aged 45 to 54 years had the highest proportion of current smokers (12.4%). Those aged 18 to 24 years have had the largest reduction in smoking prevalence among all age groups (18.5 percentage points) between 2011 (25.7%) and 2025 (7.2%).",
+      "statement": "2011至2025年，英国（UK）中18至24岁人口的当前吸卷烟率下降18.5个百分点，降幅为各年龄组最大。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2011至2025",
+      "population": "18至24岁人口",
+      "denominator": "各比较期的英国（UK）中18至24岁人口",
+      "value": 18.5,
+      "unit": "个百分点",
+      "raw_value": "18.5 percentage points",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-008",
+      "source_id": "OPN",
+      "locator": "L194",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "In Great Britain, around 5.4 million adults aged 16 years and over (9.9%) used an e-cigarette daily or occasionally in 2025, based on the Opinions and Lifestyle Survey (OPN). While the number and percentage of adults using e-cigarettes has remained similar to 2024 (5.4 million and 10.0%), overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "2025年，大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口的每日或偶尔使用电子烟人数约为540万。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "period": "2025",
+      "population": "16岁及以上人口",
+      "denominator": "不适用（人口数估计，非比率）",
+      "value": 5400000,
+      "unit": "人",
+      "raw_value": "5.4 million",
+      "method": "ONS:Opinions and Lifestyle Survey (OPN)；自报调查，权重细节原文未载；本段未给出样本量、缺失处理及具体置信区间。原文 million 乘以1000000，保留约数含义。"
+    },
+    {
+      "fact_id": "OPN-1-009",
+      "source_id": "OPN",
+      "locator": "L194",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "In Great Britain, around 5.4 million adults aged 16 years and over (9.9%) used an e-cigarette daily or occasionally in 2025, based on the Opinions and Lifestyle Survey (OPN). While the number and percentage of adults using e-cigarettes has remained similar to 2024 (5.4 million and 10.0%), overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "2025年，大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口的每日或偶尔使用电子烟比例为9.9%。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "period": "2025",
+      "population": "16岁及以上人口",
+      "denominator": "大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口",
+      "value": 9.9,
+      "unit": "%",
+      "raw_value": "9.9%",
+      "method": "ONS:Opinions and Lifestyle Survey (OPN)；自报调查，权重细节原文未载；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-010",
+      "source_id": "OPN",
+      "locator": "L194",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "In Great Britain, around 5.4 million adults aged 16 years and over (9.9%) used an e-cigarette daily or occasionally in 2025, based on the Opinions and Lifestyle Survey (OPN). While the number and percentage of adults using e-cigarettes has remained similar to 2024 (5.4 million and 10.0%), overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "2024年，大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口的每日或偶尔使用电子烟人数约为540万。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "period": "2024",
+      "population": "16岁及以上人口",
+      "denominator": "不适用（人口数估计，非比率）",
+      "value": 5400000,
+      "unit": "人",
+      "raw_value": "5.4 million",
+      "method": "ONS:Opinions and Lifestyle Survey (OPN)；自报调查，权重细节原文未载；本段未给出样本量、缺失处理及具体置信区间。原文 million 乘以1000000，保留约数含义。"
+    },
+    {
+      "fact_id": "OPN-1-011",
+      "source_id": "OPN",
+      "locator": "L194",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "In Great Britain, around 5.4 million adults aged 16 years and over (9.9%) used an e-cigarette daily or occasionally in 2025, based on the Opinions and Lifestyle Survey (OPN). While the number and percentage of adults using e-cigarettes has remained similar to 2024 (5.4 million and 10.0%), overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "2024年，大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口的每日或偶尔使用电子烟比例为10.0%。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "period": "2024",
+      "population": "16岁及以上人口",
+      "denominator": "大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口",
+      "value": 10.0,
+      "unit": "%",
+      "raw_value": "10.0%",
+      "method": "ONS:Opinions and Lifestyle Survey (OPN)；自报调查，权重细节原文未载；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-012",
+      "source_id": "OPN",
+      "locator": "L194",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "In Great Britain, around 5.4 million adults aged 16 years and over (9.9%) used an e-cigarette daily or occasionally in 2025, based on the Opinions and Lifestyle Survey (OPN). While the number and percentage of adults using e-cigarettes has remained similar to 2024 (5.4 million and 10.0%), overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "2020年，大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口的每日或偶尔使用电子烟比例为6.4%。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "period": "2020",
+      "population": "16岁及以上人口",
+      "denominator": "大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口",
+      "value": 6.4,
+      "unit": "%",
+      "raw_value": "6.4%",
+      "method": "ONS:Opinions and Lifestyle Survey (OPN)；自报调查，权重细节原文未载；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-013",
+      "source_id": "OPN",
+      "locator": "L194",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "In Great Britain, around 5.4 million adults aged 16 years and over (9.9%) used an e-cigarette daily or occasionally in 2025, based on the Opinions and Lifestyle Survey (OPN). While the number and percentage of adults using e-cigarettes has remained similar to 2024 (5.4 million and 10.0%), overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "ONS认为2025年大不列颠16岁及以上电子烟使用人数与2024年相近。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-014",
+      "source_id": "OPN",
+      "locator": "L194",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "In Great Britain, around 5.4 million adults aged 16 years and over (9.9%) used an e-cigarette daily or occasionally in 2025, based on the Opinions and Lifestyle Survey (OPN). While the number and percentage of adults using e-cigarettes has remained similar to 2024 (5.4 million and 10.0%), overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "ONS认为2025年大不列颠16岁及以上电子烟使用比例与2024年相近。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-015",
+      "source_id": "OPN",
+      "locator": "L194",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "In Great Britain, around 5.4 million adults aged 16 years and over (9.9%) used an e-cigarette daily or occasionally in 2025, based on the Opinions and Lifestyle Survey (OPN). While the number and percentage of adults using e-cigarettes has remained similar to 2024 (5.4 million and 10.0%), overall there has been an upward trend in the proportion of e-cigarette users since 2020 (6.4%).",
+      "statement": "OPN显示，自2020年以来大不列颠16岁及以上人口电子烟使用比例总体上升。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-016",
+      "source_id": "OPN",
+      "locator": "L195",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "In 2025, the percentage of current e-cigarette users continued to be higher than current smokers according to the OPN (9.9% and 8.7%, respectively). This equates to around:",
+      "statement": "2025年OPN中，当前电子烟使用比例仍高于当前卷烟吸烟比例。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）与卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-017",
+      "source_id": "OPN",
+      "locator": "L195-L199",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "In 2025, the percentage of current e-cigarette users continued to be higher than current smokers according to the OPN (9.9% and 8.7%, respectively). This equates to around:\n\n 5.4 million current e-cigarette users\n\n 4.8 million current smokers",
+      "statement": "2025年，大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口的当前吸卷烟人数约为480万。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "period": "2025",
+      "population": "16岁及以上人口",
+      "denominator": "不适用（人口数估计，非比率）",
+      "value": 4800000,
+      "unit": "人",
+      "raw_value": "4.8 million",
+      "method": "ONS:Opinions and Lifestyle Survey (OPN)；自报调查，权重细节原文未载；本段未给出样本量、缺失处理及具体置信区间。原文 million 乘以1000000，保留约数含义。"
+    },
+    {
+      "fact_id": "OPN-1-018",
+      "source_id": "OPN",
+      "locator": "L195-L201",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "In 2025, the percentage of current e-cigarette users continued to be higher than current smokers according to the OPN (9.9% and 8.7%, respectively). This equates to around:\n\n 5.4 million current e-cigarette users\n\n 4.8 million current smokers\n\n This is a continuation of the trend seen in 2024, when e-cigarette use overtook cigarette smoking for the first time.",
+      "statement": "据OPN，大不列颠当前电子烟使用比例于2024年首次超过卷烟吸烟比例。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）与卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-019",
+      "source_id": "OPN",
+      "locator": "L202",
+      "pinpoint": "1. Overview / E-cigarettes",
+      "quote": "E-cigarette use was highest among people aged 25 to 34 years in Great Britain, with 16.4% using e-cigarettes daily or occasionally.",
+      "statement": "2025年，大不列颠（Great Britain，不含北爱尔兰）中25至34岁人口的每日或偶尔使用电子烟比例为16.4%，在各年龄组中最高。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "period": "2025",
+      "population": "25至34岁人口",
+      "denominator": "大不列颠（Great Britain，不含北爱尔兰）中25至34岁人口",
+      "value": 16.4,
+      "unit": "%",
+      "raw_value": "16.4%",
+      "method": "ONS:Opinions and Lifestyle Survey (OPN)；自报调查，权重细节原文未载；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-020",
+      "source_id": "OPN",
+      "locator": "L209",
+      "pinpoint": "2. How to use these statistics / L209",
+      "quote": "The Annual Population Survey (APS) gives headline indicators of the number of adults aged 18 years and over who smoke in the UK. The Opinions and Lifestyle Survey (OPN) collects information on e-cigarette use among those aged 16 years and over in Great Britain (excluding Northern Ireland), as well as smoking habits and the intention to quit smoking.",
+      "statement": "年度人口调查（Annual Population Survey，APS）提供英国18岁及以上人口吸烟人数的主要指标。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-021",
+      "source_id": "OPN",
+      "locator": "L209",
+      "pinpoint": "2. How to use these statistics / L209",
+      "quote": "The Annual Population Survey (APS) gives headline indicators of the number of adults aged 18 years and over who smoke in the UK. The Opinions and Lifestyle Survey (OPN) collects information on e-cigarette use among those aged 16 years and over in Great Britain (excluding Northern Ireland), as well as smoking habits and the intention to quit smoking.",
+      "statement": "意见与生活方式调查（Opinions and Lifestyle Survey，OPN）收集大不列颠16岁及以上人口的电子烟使用信息，不包括北爱尔兰。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-022",
+      "source_id": "OPN",
+      "locator": "L209",
+      "pinpoint": "2. How to use these statistics / L209",
+      "quote": "The Annual Population Survey (APS) gives headline indicators of the number of adults aged 18 years and over who smoke in the UK. The Opinions and Lifestyle Survey (OPN) collects information on e-cigarette use among those aged 16 years and over in Great Britain (excluding Northern Ireland), as well as smoking habits and the intention to quit smoking.",
+      "statement": "OPN也收集吸烟习惯信息。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-023",
+      "source_id": "OPN",
+      "locator": "L209",
+      "pinpoint": "2. How to use these statistics / L209",
+      "quote": "The Annual Population Survey (APS) gives headline indicators of the number of adults aged 18 years and over who smoke in the UK. The Opinions and Lifestyle Survey (OPN) collects information on e-cigarette use among those aged 16 years and over in Great Britain (excluding Northern Ireland), as well as smoking habits and the intention to quit smoking.",
+      "statement": "OPN也收集戒烟意愿信息。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-024",
+      "source_id": "OPN",
+      "locator": "L212",
+      "pinpoint": "2. How to use these statistics / L212",
+      "quote": "find smoking estimates, all of which fall within a range (or confidence interval ) that shows the level of uncertainty around the estimate",
+      "statement": "吸烟估计值附有反映不确定性的置信区间。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": null,
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-025",
+      "source_id": "OPN",
+      "locator": "L214",
+      "pinpoint": "2. How to use these statistics / L214",
+      "quote": "compare trends over time, but be aware that some declines, especially during 2020, could be because of sample sizes and methods changes",
+      "statement": "部分降幅尤其是2020年的下降可能与样本量及方法变化有关。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": null,
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-026",
+      "source_id": "OPN",
+      "locator": "L216",
+      "pinpoint": "2. How to use these statistics / L216",
+      "quote": "examine trends in smoking habits by local authority, but we advise focusing on longer-term trends because short-term trends can vary more",
+      "statement": "ONS建议地方行政区吸烟趋势以长期变化为主，短期波动可能更大。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": null,
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-027",
+      "source_id": "OPN",
+      "locator": "L218-L220",
+      "pinpoint": "2. How to use these statistics / L218",
+      "quote": "With these statistics, you cannot:\n\n compare smoking in the UK, from the Annual Population Survey (APS), with smoking and vaping in Great Britain, from the Opinions and Lifestyle Survey (OPN); the surveys cover different geographical areas and define a current smoker differently",
+      "statement": "ONS明确指出，APS的英国吸烟数据不能与OPN的大不列颠吸烟或电子烟数据直接比较，因为地理范围及当前吸烟者定义不同。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（e-cigarettes）与卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": null,
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-028",
+      "source_id": "OPN",
+      "locator": "L226-L228",
+      "pinpoint": "3. Smoking by area / L226",
+      "quote": "According to the Annual Population Survey (APS), in the UK in 2025, the percentage of current smokers was:\n\n 9.5% in England",
+      "statement": "2025年，英格兰（England）中18岁及以上人口的当前吸卷烟比例为9.5%。",
+      "jurisdiction": "英格兰（England）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上人口",
+      "denominator": "英格兰（England）中18岁及以上人口",
+      "value": 9.5,
+      "unit": "%",
+      "raw_value": "9.5%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-029",
+      "source_id": "OPN",
+      "locator": "L226-L230",
+      "pinpoint": "3. Smoking by area / L226",
+      "quote": "According to the Annual Population Survey (APS), in the UK in 2025, the percentage of current smokers was:\n\n 9.5% in England\n\n 11.1% in Wales",
+      "statement": "2025年，威尔士（Wales）中18岁及以上人口的当前吸卷烟比例为11.1%。",
+      "jurisdiction": "威尔士（Wales）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上人口",
+      "denominator": "威尔士（Wales）中18岁及以上人口",
+      "value": 11.1,
+      "unit": "%",
+      "raw_value": "11.1%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-030",
+      "source_id": "OPN",
+      "locator": "L226-L232",
+      "pinpoint": "3. Smoking by area / L226",
+      "quote": "According to the Annual Population Survey (APS), in the UK in 2025, the percentage of current smokers was:\n\n 9.5% in England\n\n 11.1% in Wales\n\n 11.4% in Scotland",
+      "statement": "2025年，苏格兰（Scotland）中18岁及以上人口的当前吸卷烟比例为11.4%。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上人口",
+      "denominator": "苏格兰（Scotland）中18岁及以上人口",
+      "value": 11.4,
+      "unit": "%",
+      "raw_value": "11.4%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-031",
+      "source_id": "OPN",
+      "locator": "L226-L234",
+      "pinpoint": "3. Smoking by area / L226",
+      "quote": "According to the Annual Population Survey (APS), in the UK in 2025, the percentage of current smokers was:\n\n 9.5% in England\n\n 11.1% in Wales\n\n 11.4% in Scotland\n\n 9.9% in Northern Ireland",
+      "statement": "2025年，北爱尔兰（Northern Ireland）中18岁及以上人口的当前吸卷烟比例为9.9%。",
+      "jurisdiction": "北爱尔兰（Northern Ireland）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上人口",
+      "denominator": "北爱尔兰（Northern Ireland）中18岁及以上人口",
+      "value": 9.9,
+      "unit": "%",
+      "raw_value": "9.9%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-032",
+      "source_id": "OPN",
+      "locator": "L236",
+      "pinpoint": "3. Smoking by area / L236",
+      "quote": "Smoking prevalence fell in all four nations between 2024 and 2025.",
+      "statement": "2024至2025年英国四个构成国的吸烟率均下降。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-033",
+      "source_id": "OPN",
+      "locator": "L237-L238",
+      "pinpoint": "3. Smoking by area / Figure 1",
+      "quote": "Figure 1: Smoking prevalence continued to fall in all countries of the UK in 2025\n Current smokers as a percentage of all persons aged 18 years and over, UK, 2011 to 2025",
+      "statement": "图1的指标为2011至2025年英国18岁及以上人口中当前吸烟者的比例。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-034",
+      "source_id": "OPN",
+      "locator": "L257",
+      "pinpoint": "3. Smoking by area / Figure 1",
+      "quote": "Revised weighting was applied to estimates for 2020 to 2023 to account for methodological changes introduced in 2020. Estimates from 2024 onwards are produced using the standard weighting approach.",
+      "statement": "图1中2020至2023年估计值采用修订权重，以应对2020年引入的方法变化。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-035",
+      "source_id": "OPN",
+      "locator": "L257",
+      "pinpoint": "3. Smoking by area / Figure 1",
+      "quote": "Revised weighting was applied to estimates for 2020 to 2023 to account for methodological changes introduced in 2020. Estimates from 2024 onwards are produced using the standard weighting approach.",
+      "statement": "图1中2024年起的估计值采用标准权重。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-036",
+      "source_id": "OPN",
+      "locator": "L259",
+      "pinpoint": "3. Smoking by area / Figure 1",
+      "quote": "For Northern Ireland, the estimate over time has been more variable because of the smaller sample size.",
+      "statement": "北爱尔兰样本较小，吸烟率估计的历年波动较大。",
+      "jurisdiction": "北爱尔兰（Northern Ireland）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-037",
+      "source_id": "OPN",
+      "locator": "L262-L264",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "The local authorities with the highest prevalence of current smokers in the five-year period 2021 to 2025 were:\n\n Fenland with 18.7%",
+      "statement": "2021至2025年，英国地方行政区 Fenland中18岁及以上人口的五年平均当前吸卷烟比例为18.7%，属公报列出的最高组。",
+      "jurisdiction": "英国地方行政区 Fenland",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2021至2025",
+      "population": "18岁及以上人口",
+      "denominator": "英国地方行政区 Fenland中18岁及以上人口",
+      "value": 18.7,
+      "unit": "%",
+      "raw_value": "18.7%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-038",
+      "source_id": "OPN",
+      "locator": "L268-L270",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Although Fenland, Blackpool and Kingston upon Hull had the highest prevalence of current smokers, smoking prevalence fell in these areas between 2019 to 2023 and 2021 to 2025, decreasing by: \n\n 2.2 percentage points in Fenland, from 20.9%",
+      "statement": "2019至2023年，英国地方行政区 Fenland中18岁及以上人口的五年平均当前吸卷烟比例为20.9%。",
+      "jurisdiction": "英国地方行政区 Fenland",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2019至2023",
+      "population": "18岁及以上人口",
+      "denominator": "英国地方行政区 Fenland中18岁及以上人口",
+      "value": 20.9,
+      "unit": "%",
+      "raw_value": "20.9%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-039",
+      "source_id": "OPN",
+      "locator": "L268-L270",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Although Fenland, Blackpool and Kingston upon Hull had the highest prevalence of current smokers, smoking prevalence fell in these areas between 2019 to 2023 and 2021 to 2025, decreasing by: \n\n 2.2 percentage points in Fenland, from 20.9%",
+      "statement": "2019至2023年与2021至2025年，英国地方行政区 Fenland中18岁及以上人口的五年平均当前吸卷烟率下降2.2个百分点。",
+      "jurisdiction": "英国地方行政区 Fenland",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2019至2023年与2021至2025",
+      "population": "18岁及以上人口",
+      "denominator": "各比较期的英国地方行政区 Fenland中18岁及以上人口",
+      "value": 2.2,
+      "unit": "个百分点",
+      "raw_value": "2.2 percentage points",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-040",
+      "source_id": "OPN",
+      "locator": "L262-L266",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "The local authorities with the highest prevalence of current smokers in the five-year period 2021 to 2025 were:\n\n Fenland with 18.7%\n\n Blackpool and Kingston upon Hull both with 18.5%",
+      "statement": "2021至2025年，英国地方行政区 Blackpool中18岁及以上人口的五年平均当前吸卷烟比例为18.5%，属公报列出的最高组。",
+      "jurisdiction": "英国地方行政区 Blackpool",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2021至2025",
+      "population": "18岁及以上人口",
+      "denominator": "英国地方行政区 Blackpool中18岁及以上人口",
+      "value": 18.5,
+      "unit": "%",
+      "raw_value": "18.5%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-041",
+      "source_id": "OPN",
+      "locator": "L268-L272",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Although Fenland, Blackpool and Kingston upon Hull had the highest prevalence of current smokers, smoking prevalence fell in these areas between 2019 to 2023 and 2021 to 2025, decreasing by: \n\n 2.2 percentage points in Fenland, from 20.9%\n\n 1.7 percentage points in Blackpool, from 20.2%",
+      "statement": "2019至2023年，英国地方行政区 Blackpool中18岁及以上人口的五年平均当前吸卷烟比例为20.2%。",
+      "jurisdiction": "英国地方行政区 Blackpool",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2019至2023",
+      "population": "18岁及以上人口",
+      "denominator": "英国地方行政区 Blackpool中18岁及以上人口",
+      "value": 20.2,
+      "unit": "%",
+      "raw_value": "20.2%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-042",
+      "source_id": "OPN",
+      "locator": "L268-L272",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Although Fenland, Blackpool and Kingston upon Hull had the highest prevalence of current smokers, smoking prevalence fell in these areas between 2019 to 2023 and 2021 to 2025, decreasing by: \n\n 2.2 percentage points in Fenland, from 20.9%\n\n 1.7 percentage points in Blackpool, from 20.2%",
+      "statement": "2019至2023年与2021至2025年，英国地方行政区 Blackpool中18岁及以上人口的五年平均当前吸卷烟率下降1.7个百分点。",
+      "jurisdiction": "英国地方行政区 Blackpool",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2019至2023年与2021至2025",
+      "population": "18岁及以上人口",
+      "denominator": "各比较期的英国地方行政区 Blackpool中18岁及以上人口",
+      "value": 1.7,
+      "unit": "个百分点",
+      "raw_value": "1.7 percentage points",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-043",
+      "source_id": "OPN",
+      "locator": "L262-L266",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "The local authorities with the highest prevalence of current smokers in the five-year period 2021 to 2025 were:\n\n Fenland with 18.7%\n\n Blackpool and Kingston upon Hull both with 18.5%",
+      "statement": "2021至2025年，英国地方行政区 Kingston upon Hull中18岁及以上人口的五年平均当前吸卷烟比例为18.5%，属公报列出的最高组。",
+      "jurisdiction": "英国地方行政区 Kingston upon Hull",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2021至2025",
+      "population": "18岁及以上人口",
+      "denominator": "英国地方行政区 Kingston upon Hull中18岁及以上人口",
+      "value": 18.5,
+      "unit": "%",
+      "raw_value": "18.5%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-044",
+      "source_id": "OPN",
+      "locator": "L268-L274",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Although Fenland, Blackpool and Kingston upon Hull had the highest prevalence of current smokers, smoking prevalence fell in these areas between 2019 to 2023 and 2021 to 2025, decreasing by: \n\n 2.2 percentage points in Fenland, from 20.9%\n\n 1.7 percentage points in Blackpool, from 20.2%\n\n 0.7 percentage points in Kingston upon Hull, from 19.2%",
+      "statement": "2019至2023年，英国地方行政区 Kingston upon Hull中18岁及以上人口的五年平均当前吸卷烟比例为19.2%。",
+      "jurisdiction": "英国地方行政区 Kingston upon Hull",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2019至2023",
+      "population": "18岁及以上人口",
+      "denominator": "英国地方行政区 Kingston upon Hull中18岁及以上人口",
+      "value": 19.2,
+      "unit": "%",
+      "raw_value": "19.2%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-045",
+      "source_id": "OPN",
+      "locator": "L268-L274",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Although Fenland, Blackpool and Kingston upon Hull had the highest prevalence of current smokers, smoking prevalence fell in these areas between 2019 to 2023 and 2021 to 2025, decreasing by: \n\n 2.2 percentage points in Fenland, from 20.9%\n\n 1.7 percentage points in Blackpool, from 20.2%\n\n 0.7 percentage points in Kingston upon Hull, from 19.2%",
+      "statement": "2019至2023年与2021至2025年，英国地方行政区 Kingston upon Hull中18岁及以上人口的五年平均当前吸卷烟率下降0.7个百分点。",
+      "jurisdiction": "英国地方行政区 Kingston upon Hull",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2019至2023年与2021至2025",
+      "population": "18岁及以上人口",
+      "denominator": "各比较期的英国地方行政区 Kingston upon Hull中18岁及以上人口",
+      "value": 0.7,
+      "unit": "个百分点",
+      "raw_value": "0.7 percentage points",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-046",
+      "source_id": "OPN",
+      "locator": "L276-L278",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "The local authorities with the lowest prevalence of current smokers in the five-year period 2021 to 2025 were:\n\n Epsom and Ewell with 4.3%",
+      "statement": "2021至2025年，英国地方行政区 Epsom and Ewell中18岁及以上人口的五年平均当前吸卷烟比例为4.3%，属公报列出的最低组。",
+      "jurisdiction": "英国地方行政区 Epsom and Ewell",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2021至2025",
+      "population": "18岁及以上人口",
+      "denominator": "英国地方行政区 Epsom and Ewell中18岁及以上人口",
+      "value": 4.3,
+      "unit": "%",
+      "raw_value": "4.3%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-047",
+      "source_id": "OPN",
+      "locator": "L276-L280",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "The local authorities with the lowest prevalence of current smokers in the five-year period 2021 to 2025 were:\n\n Epsom and Ewell with 4.3%\n\n Woking with 4.5%",
+      "statement": "2021至2025年，英国地方行政区 Woking中18岁及以上人口的五年平均当前吸卷烟比例为4.5%，属公报列出的最低组。",
+      "jurisdiction": "英国地方行政区 Woking",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2021至2025",
+      "population": "18岁及以上人口",
+      "denominator": "英国地方行政区 Woking中18岁及以上人口",
+      "value": 4.5,
+      "unit": "%",
+      "raw_value": "4.5%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-048",
+      "source_id": "OPN",
+      "locator": "L282-L283",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Figure 2: Explore the average prevalence of current smokers by local authority of the UK\n Current smokers as a percentage of all persons aged 18 years and over, UK, 2021 to 2025 average",
+      "statement": "图2按英国地方行政区列示18岁及以上人口当前吸烟者比例的2021至2025年平均值。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-049",
+      "source_id": "OPN",
+      "locator": "L302",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Averages presented are five-year averages, calculated using data from 2021 to 2025, where available.",
+      "statement": "图2在有数据时采用2021至2025年五年平均值。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-050",
+      "source_id": "OPN",
+      "locator": "L304",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Five-year estimates have ranges of uncertainty (confidence intervals), which are available in the data download.",
+      "statement": "五年估计的置信区间见配套下载数据。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-051",
+      "source_id": "OPN",
+      "locator": "L306",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Estimates for Cumberland, North Yorkshire, Somerset, and Westmorland and Furness are based on 2025 data only. Estimates for North Northamptonshire and West Northamptonshire are based on data from 2022 to 2025.",
+      "statement": "Cumberland、North Yorkshire、Somerset及Westmorland and Furness的图2估计只使用2025年数据。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-052",
+      "source_id": "OPN",
+      "locator": "L306",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Estimates for Cumberland, North Yorkshire, Somerset, and Westmorland and Furness are based on 2025 data only. Estimates for North Northamptonshire and West Northamptonshire are based on data from 2022 to 2025.",
+      "statement": "North Northamptonshire及West Northamptonshire的图2估计只使用2022至2025年数据。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-053",
+      "source_id": "OPN",
+      "locator": "L308",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Geographical classifications are based on the Annual Population Survey (APS) geography available at the time of survey processing.",
+      "statement": "图2采用调查处理时可用的APS地理分类。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-054",
+      "source_id": "OPN",
+      "locator": "L310",
+      "pinpoint": "3. Smoking by area / Smoking by local authority",
+      "quote": "Official smoking prevalence estimates for Wales, Scotland and Northern Ireland should be taken from devolved health or national surveys.",
+      "statement": "ONS建议威尔士、苏格兰和北爱尔兰的官方吸烟率采用当地卫生调查或全国调查。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-055",
+      "source_id": "OPN",
+      "locator": "L317",
+      "pinpoint": "4. Smoking by personal characteristics / Sex",
+      "quote": "Men were more likely to smoke than women in the UK in 2025, as seen in previous years. Around 2.8 million men (11.3%) and around 2.1 million women (8.2%) reported being current smokers.",
+      "statement": "2025年，英国（UK）中18岁及以上男性的当前吸卷烟比例为11.3%。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上男性",
+      "denominator": "英国（UK）中18岁及以上男性",
+      "value": 11.3,
+      "unit": "%",
+      "raw_value": "11.3%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-056",
+      "source_id": "OPN",
+      "locator": "L317",
+      "pinpoint": "4. Smoking by personal characteristics / Sex",
+      "quote": "Men were more likely to smoke than women in the UK in 2025, as seen in previous years. Around 2.8 million men (11.3%) and around 2.1 million women (8.2%) reported being current smokers.",
+      "statement": "2025年，英国（UK）中18岁及以上男性的当前吸卷烟人数约为280万。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上男性",
+      "denominator": "不适用（人口数估计，非比率）",
+      "value": 2800000,
+      "unit": "人",
+      "raw_value": "2.8 million",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。原文 million 乘以1000000，保留约数含义。"
+    },
+    {
+      "fact_id": "OPN-1-057",
+      "source_id": "OPN",
+      "locator": "L317",
+      "pinpoint": "4. Smoking by personal characteristics / Sex",
+      "quote": "Men were more likely to smoke than women in the UK in 2025, as seen in previous years. Around 2.8 million men (11.3%) and around 2.1 million women (8.2%) reported being current smokers.",
+      "statement": "2025年，英国（UK）中18岁及以上女性的当前吸卷烟比例为8.2%。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上女性",
+      "denominator": "英国（UK）中18岁及以上女性",
+      "value": 8.2,
+      "unit": "%",
+      "raw_value": "8.2%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-058",
+      "source_id": "OPN",
+      "locator": "L317",
+      "pinpoint": "4. Smoking by personal characteristics / Sex",
+      "quote": "Men were more likely to smoke than women in the UK in 2025, as seen in previous years. Around 2.8 million men (11.3%) and around 2.1 million women (8.2%) reported being current smokers.",
+      "statement": "2025年，英国（UK）中18岁及以上女性的当前吸卷烟人数约为210万。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上女性",
+      "denominator": "不适用（人口数估计，非比率）",
+      "value": 2100000,
+      "unit": "人",
+      "raw_value": "2.1 million",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。原文 million 乘以1000000，保留约数含义。"
+    },
+    {
+      "fact_id": "OPN-1-059",
+      "source_id": "OPN",
+      "locator": "L321",
+      "pinpoint": "4. Smoking by personal characteristics / Age",
+      "quote": "those aged 45 to 54 years were most likely to smoke (12.4%)",
+      "statement": "2025年，英国（UK）中45至54岁人口的当前吸卷烟比例为12.4%，居各年龄组首位。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "45至54岁人口",
+      "denominator": "英国（UK）中45至54岁人口",
+      "value": 12.4,
+      "unit": "%",
+      "raw_value": "12.4%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-060",
+      "source_id": "OPN",
+      "locator": "L323",
+      "pinpoint": "4. Smoking by personal characteristics / Age",
+      "quote": "those aged 18 to 24 years, and 65 years and over were least likely to smoke (7.2%)",
+      "statement": "2025年，英国（UK）中18至24岁人口的当前吸卷烟比例为7.2%，并列最低。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18至24岁人口",
+      "denominator": "英国（UK）中18至24岁人口",
+      "value": 7.2,
+      "unit": "%",
+      "raw_value": "7.2%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-061",
+      "source_id": "OPN",
+      "locator": "L323",
+      "pinpoint": "4. Smoking by personal characteristics / Age",
+      "quote": "those aged 18 to 24 years, and 65 years and over were least likely to smoke (7.2%)",
+      "statement": "2025年，英国（UK）中65岁及以上人口的当前吸卷烟比例为7.2%，并列最低。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "65岁及以上人口",
+      "denominator": "英国（UK）中65岁及以上人口",
+      "value": 7.2,
+      "unit": "%",
+      "raw_value": "7.2%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-062",
+      "source_id": "OPN",
+      "locator": "L325",
+      "pinpoint": "4. Smoking by personal characteristics / Age",
+      "quote": "among all age groups, those aged 18 to 24 years have seen the largest reduction in smoking prevalence between 2011 and 2025, from 25.7% to 7.2%",
+      "statement": "2011年，英国（UK）中18至24岁人口的当前吸卷烟比例为25.7%。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2011",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2011",
+      "population": "18至24岁人口",
+      "denominator": "英国（UK）中18至24岁人口",
+      "value": 25.7,
+      "unit": "%",
+      "raw_value": "25.7%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-063",
+      "source_id": "OPN",
+      "locator": "L327",
+      "pinpoint": "4. Smoking by personal characteristics / Age",
+      "quote": "In 2011, those aged 25 to 34 years were most likely to smoke (25.8%). By 2021, these people had moved into the 35 to 44 years age group and became the second-most likely to smoke (14.3%).",
+      "statement": "2011年，英国（UK）中25至34岁人口的当前吸卷烟比例为25.8%，居各年龄组首位。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2011",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2011",
+      "population": "25至34岁人口",
+      "denominator": "英国（UK）中25至34岁人口",
+      "value": 25.8,
+      "unit": "%",
+      "raw_value": "25.8%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-064",
+      "source_id": "OPN",
+      "locator": "L327",
+      "pinpoint": "4. Smoking by personal characteristics / Age",
+      "quote": "In 2011, those aged 25 to 34 years were most likely to smoke (25.8%). By 2021, these people had moved into the 35 to 44 years age group and became the second-most likely to smoke (14.3%).",
+      "statement": "2021年，英国（UK）中35至44岁人口的当前吸卷烟比例为14.3%，居各年龄组第二位。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2021",
+      "population": "35至44岁人口",
+      "denominator": "英国（UK）中35至44岁人口",
+      "value": 14.3,
+      "unit": "%",
+      "raw_value": "14.3%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-065",
+      "source_id": "OPN",
+      "locator": "L327-L328",
+      "pinpoint": "4. Smoking by personal characteristics / Age",
+      "quote": "In 2011, those aged 25 to 34 years were most likely to smoke (25.8%). By 2021, these people had moved into the 35 to 44 years age group and became the second-most likely to smoke (14.3%).\n In 2025, they would be aged between 39 and 48 years. This means that some people fell within the 45 to 54 years age group, which had the highest prevalence of smoking in that year.",
+      "statement": "公报按年龄推移说明，2011年25至34岁的人到2025年为39至48岁，其中部分人进入45至54岁组。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-066",
+      "source_id": "OPN",
+      "locator": "L329-L330",
+      "pinpoint": "4. Smoking by personal characteristics / Age",
+      "quote": "Figure 3: People aged 45 to 54 years were most likely to smoke in 2025\n Percentage who were current smokers, all persons by age group, UK, 2011 to 2025",
+      "statement": "图3按年龄组展示英国2011至2025年当前吸烟者比例。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-067",
+      "source_id": "OPN",
+      "locator": "L352-L354",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Employment status and occupation group",
+      "quote": "When considering the UK population aged 18 years and over by employment status, in 2025:\n\n those classed as unemployed were the most likely to smoke (16.5%)",
+      "statement": "2025年，英国（UK）中18岁及以上失业者的当前吸卷烟比例为16.5%，为各就业状态组最高。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上失业者",
+      "denominator": "英国（UK）中18岁及以上失业者",
+      "value": 16.5,
+      "unit": "%",
+      "raw_value": "16.5%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-068",
+      "source_id": "OPN",
+      "locator": "L352-L356",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Employment status and occupation group",
+      "quote": "When considering the UK population aged 18 years and over by employment status, in 2025:\n\n those classed as unemployed were the most likely to smoke (16.5%)\n\n one in nine people who were economically inactive were current smokers (11.1%)",
+      "statement": "2025年，英国（UK）中18岁及以上非经济活动人口（economically inactive）的当前吸卷烟比例为11.1%。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上非经济活动人口（economically inactive）",
+      "denominator": "英国（UK）中18岁及以上非经济活动人口（economically inactive）",
+      "value": 11.1,
+      "unit": "%",
+      "raw_value": "11.1%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-069",
+      "source_id": "OPN",
+      "locator": "L352-L358",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Employment status and occupation group",
+      "quote": "When considering the UK population aged 18 years and over by employment status, in 2025:\n\n those classed as unemployed were the most likely to smoke (16.5%)\n\n one in nine people who were economically inactive were current smokers (11.1%)\n\n those in paid employment were least likely to smoke (8.7%)",
+      "statement": "2025年，英国（UK）中18岁及以上有薪就业者的当前吸卷烟比例为8.7%，为各就业状态组最低。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上有薪就业者",
+      "denominator": "英国（UK）中18岁及以上有薪就业者",
+      "value": 8.7,
+      "unit": "%",
+      "raw_value": "8.7%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-070",
+      "source_id": "OPN",
+      "locator": "L360-L362",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Employment status and occupation group",
+      "quote": "When considering current smoking habits by occupation group, as classified by the National Statistics Socio-economic Classification (NS-SEC) , among people aged 18 to 64 years in 2025:\n\n \"routine and manual\" occupations had the highest percentage of current smokers (16.9%)",
+      "statement": "2025年，英国（UK）中18至64岁常规及体力职业者（routine and manual）的当前吸卷烟比例为16.9%，为各职业组最高。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18至64岁常规及体力职业者（routine and manual）",
+      "denominator": "英国（UK）中18至64岁常规及体力职业者（routine and manual）",
+      "value": 16.9,
+      "unit": "%",
+      "raw_value": "16.9%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-071",
+      "source_id": "OPN",
+      "locator": "L360-L364",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Employment status and occupation group",
+      "quote": "When considering current smoking habits by occupation group, as classified by the National Statistics Socio-economic Classification (NS-SEC) , among people aged 18 to 64 years in 2025:\n\n \"routine and manual\" occupations had the highest percentage of current smokers (16.9%)\n\n \"managerial and professional\" occupations had the lowest percentage of current smokers (5.9%)",
+      "statement": "2025年，英国（UK）中18至64岁管理及专业职业者（managerial and professional）的当前吸卷烟比例为5.9%，为各职业组最低。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18至64岁管理及专业职业者（managerial and professional）",
+      "denominator": "英国（UK）中18至64岁管理及专业职业者（managerial and professional）",
+      "value": 5.9,
+      "unit": "%",
+      "raw_value": "5.9%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-072",
+      "source_id": "OPN",
+      "locator": "L392-L394",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Qualifications",
+      "quote": "People aged 18 years and over with fewer formal qualifications were also more likely to be smokers. In 2025:\n\n 24.8% of people with no qualifications were current smokers",
+      "statement": "2025年，英国（UK）中18岁及以上无学历资格者（no qualifications）的当前吸卷烟比例为24.8%。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上无学历资格者（no qualifications）",
+      "denominator": "英国（UK）中18岁及以上无学历资格者（no qualifications）",
+      "value": 24.8,
+      "unit": "%",
+      "raw_value": "24.8%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-073",
+      "source_id": "OPN",
+      "locator": "L392-L396",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Qualifications",
+      "quote": "People aged 18 years and over with fewer formal qualifications were also more likely to be smokers. In 2025:\n\n 24.8% of people with no qualifications were current smokers\n\n 14.9% of people who had GCSE grades A* to C or equivalent were smokers",
+      "statement": "2025年，英国（UK）中18岁及以上取得GCSE A*至C等级或同等资格者的当前吸卷烟比例为14.9%。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上取得GCSE A*至C等级或同等资格者",
+      "denominator": "英国（UK）中18岁及以上取得GCSE A*至C等级或同等资格者",
+      "value": 14.9,
+      "unit": "%",
+      "raw_value": "14.9%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-074",
+      "source_id": "OPN",
+      "locator": "L392-L398",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Qualifications",
+      "quote": "People aged 18 years and over with fewer formal qualifications were also more likely to be smokers. In 2025:\n\n 24.8% of people with no qualifications were current smokers\n\n 14.9% of people who had GCSE grades A* to C or equivalent were smokers\n\n 4.7% of those reporting a degree or equivalent as their highest qualification were smokers",
+      "statement": "2025年，英国（UK）中18岁及以上最高学历为学位或同等资格者的当前吸卷烟比例为4.7%。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "period": "2025",
+      "population": "18岁及以上最高学历为学位或同等资格者",
+      "denominator": "英国（UK）中18岁及以上最高学历为学位或同等资格者",
+      "value": 4.7,
+      "unit": "%",
+      "raw_value": "4.7%",
+      "method": "ONS:Annual Population Survey (APS)；调查估计，图1注明2020—2023年采用修订权重，2024年起采用标准权重，细分组权重未详；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-075",
+      "source_id": "OPN",
+      "locator": "L362-L366",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Employment status and occupation group",
+      "quote": "\"routine and manual\" occupations had the highest percentage of current smokers (16.9%)\n\n \"managerial and professional\" occupations had the lowest percentage of current smokers (5.9%)\n\n This follows the same trend since data collection began in 2014.",
+      "statement": "公报称常规及体力职业组吸烟率高、管理及专业职业组吸烟率低的模式自2014年开始收集数据以来一直延续。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-076",
+      "source_id": "OPN",
+      "locator": "L367-L368",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Employment status and occupation group",
+      "quote": "Figure 4: Smoking prevalence continued to be higher in routine and manual occupations than in managerial and professional occupations in 2025\n Percentage who were current smokers by occupation group, all persons aged 18 to 64 years, UK, 2014 to 2025",
+      "statement": "图4按职业组展示英国2014至2025年18至64岁人口中当前吸烟者比例。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-077",
+      "source_id": "OPN",
+      "locator": "L387",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Employment status and occupation group",
+      "quote": "Occupation is defined using the National Statistics Socio-economic Classification (NS-SEC).",
+      "statement": "职业组采用国家统计社会经济分类（National Statistics Socio-economic Classification，NS-SEC）。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-078",
+      "source_id": "OPN",
+      "locator": "L389",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Employment status and occupation group",
+      "quote": "We have restricted data to those of working age, aged between 18 and 64 years.",
+      "statement": "职业分析限于18至64岁劳动年龄人口。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-079",
+      "source_id": "OPN",
+      "locator": "L400-L401",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Qualifications",
+      "quote": "Figure 5: The highest percentage of current smokers was among those who reported they had no qualifications\n Percentage who were current smokers by highest level of educational attainment, all people aged 18 years and over, UK, 2014 to 2025",
+      "statement": "图5按最高教育程度展示英国2014至2025年18岁及以上人口当前吸烟者比例，无学历资格组最高。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-080",
+      "source_id": "OPN",
+      "locator": "L418-L428",
+      "pinpoint": "5. Smoking by socio-economic characteristics / Qualifications",
+      "quote": "A wider range of data on the characteristics of cigarette smokers from the Annual Population Survey (APS) is available in our accompanying dataset . This includes estimates by:\n\n relationship status\n\n housing tenure\n\n country of birth\n\n ethnicity\n\n religion",
+      "statement": "APS配套数据还包含按关系状态、住房占有形式、出生国、族裔和宗教划分的卷烟吸烟者估计。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Annual Population Survey (APS)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-081",
+      "source_id": "OPN",
+      "locator": "L434",
+      "pinpoint": "6. Quitting smoking / L434",
+      "quote": "In the Opinions and Lifestyle Survey (OPN), the percentage of adults in Great Britain aged 16 years and over who said they smoked cigarettes decreased from 9.1% in 2024 to 8.7% in 2025.",
+      "statement": "2024年，大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口的当前吸卷烟比例为9.1%。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "period": "2024",
+      "population": "16岁及以上人口",
+      "denominator": "大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口",
+      "value": 9.1,
+      "unit": "%",
+      "raw_value": "9.1%",
+      "method": "ONS:Opinions and Lifestyle Survey (OPN)；自报调查，权重细节原文未载；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-082",
+      "source_id": "OPN",
+      "locator": "L434",
+      "pinpoint": "6. Quitting smoking / L434",
+      "quote": "In the Opinions and Lifestyle Survey (OPN), the percentage of adults in Great Britain aged 16 years and over who said they smoked cigarettes decreased from 9.1% in 2024 to 8.7% in 2025.",
+      "statement": "2025年，大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口的当前吸卷烟比例为8.7%。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "period": "2025",
+      "population": "16岁及以上人口",
+      "denominator": "大不列颠（Great Britain，不含北爱尔兰）中16岁及以上人口",
+      "value": 8.7,
+      "unit": "%",
+      "raw_value": "8.7%",
+      "method": "ONS:Opinions and Lifestyle Survey (OPN)；自报调查，权重细节原文未载；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-083",
+      "source_id": "OPN",
+      "locator": "L434-L435",
+      "pinpoint": "6. Quitting smoking / L434",
+      "quote": "In the Opinions and Lifestyle Survey (OPN), the percentage of adults in Great Britain aged 16 years and over who said they smoked cigarettes decreased from 9.1% in 2024 to 8.7% in 2025.\n This is lower than the Annual Population Survey (APS) and it is not the official estimate for smoking prevalence. However, this continues the downward trend also seen in the APS, which covers the UK and adults aged 18 years and over.",
+      "statement": "ONS明确指出，OPN的吸烟率不是官方吸烟率估计。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "统计发布与口径",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "method": "英国国家统计局（ONS）公报正文或图注的说明；未核配套数据表。"
+    },
+    {
+      "fact_id": "OPN-1-084",
+      "source_id": "OPN",
+      "locator": "L436",
+      "pinpoint": "6. Quitting smoking / L436",
+      "quote": "Of those who had ever smoked regularly, 74.1% said they had quit smoking in 2025, down from 74.2% in 2024.",
+      "statement": "2025年，大不列颠（Great Britain，不含北爱尔兰）中16岁及以上曾经规律吸烟者的自报已戒烟比例为74.1%。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "period": "2025",
+      "population": "16岁及以上曾经规律吸烟者",
+      "denominator": "大不列颠（Great Britain，不含北爱尔兰）中16岁及以上曾经规律吸烟者",
+      "value": 74.1,
+      "unit": "%",
+      "raw_value": "74.1%",
+      "method": "ONS:Opinions and Lifestyle Survey (OPN)；自报调查，权重细节原文未载；本段未给出样本量、缺失处理及具体置信区间。"
+    },
+    {
+      "fact_id": "OPN-1-085",
+      "source_id": "OPN",
+      "locator": "L436",
+      "pinpoint": "6. Quitting smoking / L436",
+      "quote": "Of those who had ever smoked regularly, 74.1% said they had quit smoking in 2025, down from 74.2% in 2024.",
+      "statement": "2024年，大不列颠（Great Britain，不含北爱尔兰）中16岁及以上曾经规律吸烟者的自报已戒烟比例为74.2%。",
+      "jurisdiction": "大不列颠（Great Britain，不含北爱尔兰）",
+      "product": "卷烟（cigarettes）",
+      "family": "使用率与人数",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+      "period": "2024",
+      "population": "16岁及以上曾经规律吸烟者",
+      "denominator": "大不列颠（Great Britain，不含北爱尔兰）中16岁及以上曾经规律吸烟者",
+      "value": 74.2,
+      "unit": "%",
+      "raw_value": "74.2%",
+      "method": "ONS:Opinions and Lifestyle Survey (OPN)；自报调查，权重细节原文未载；本段未给出样本量、缺失处理及具体置信区间。"
+    }
+  ],
+  "origin_id": "Office for National Statistics:Adult smoking habits in the UK:2025",
+  "version_status": "uncertain",
+  "version_basis": "L1、L136–147及L181确认ONS统计公报2025年度版，2026-10-06发布，页面自称最新。输入未载抓取日或修订历史，不能确认截至2026-12-22是否仍为最新且未被更正。",
+  "dataset_id": "ONS:Opinions and Lifestyle Survey (OPN)",
+  "gap": "已读所给L1–L443，至第6节，提取OPN电子烟、吸烟及戒烟数据和APS卷烟背景、方法限制。顶层标识为雾化主题的OPN调查；APS另按事实标识，不可直接跨调查比较。排除导航、Cookie、嵌入代码及重复叙述，L437–443与概览重复不另计。目录第7至13节未提供，尤其需补Use of e-cigarettes、Definitions及Quality, methods and data sources；未核交互图、配套表、PDF、具体样本量、置信区间、缺失值处理及OPN权重。不可将大不列颠数据扩至北爱尔兰，调查年龄并非购买年龄。"
+}

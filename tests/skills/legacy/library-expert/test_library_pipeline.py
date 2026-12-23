@@ -9,10 +9,14 @@ from run_pipeline_demo import make_sources,SRC,DB
 
 class PipelineTests(unittest.TestCase):
     def setUp(self):
+        if not Path(DB).is_file():
+            self.skipTest('历史 Library 数据库不在本仓库')
         self.t=tempfile.TemporaryDirectory();self.root=Path(self.t.name);self.db=self.root/'test.sqlite';a=l.connect(DB);b=sqlite3.connect(self.db);a.backup(b);a.close();b.close();self.c=p.init(l.connect(self.db));self.rid=self.c.execute("SELECT id FROM records WHERE asset_id='OPEN-SAMPLE' AND kind='product_table_row' AND local_id='O18'").fetchone()[0]
         self.cm,self.cc=make_sources()
         self.a=self.root/'source.json';self.a.write_text(json.dumps({'rows':[{'brand':'TestCo','model':'T1','configuration':'US1','text':'Liquid level visible','source_locator':'p. 1'}]}));self.m={'id':'test-source','path':'source.json','industry':'e-cigarette','region':'US','profile':'official_manual_or_spec','format':'json','pointer':'/rows','owner':'MI04','document_date':'2026-01-01','retrieved_at':'2026-12-02','authorization':'local_test','evidence_family':'test-family','capture_method':'original_local_bytes'}
-    def tearDown(self):self.c.close();self.t.cleanup()
+    def tearDown(self):
+        if getattr(self, 'c', None) is not None:
+            self.c.close();self.t.cleanup()
     def intake(self,m=None):return p.intake(self.c,m or self.m,self.root)
     def action(self,packet,f):return next(x for x in packet['fields'] if x['field']==f)
     def test_01_all_fields(self):self.assertEqual(len(p.plan(self.c,self.rid)['fields']),163)

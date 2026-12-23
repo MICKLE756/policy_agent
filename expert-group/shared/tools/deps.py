@@ -2,6 +2,7 @@
 """专家依赖总表：读 industry/dependencies.yaml，生成依赖矩阵页（谁读谁、读什么、接到了没有），并与各状态文件的
 readers 字段、MI08 订阅表对账。用法：python3 deps.py [--out 页面.html] [--expert MI07 --md]   # --md 输出单个专家的上下游（给报告或背景卡）"""
 import os, sys, json, html, yaml, collections
+from pathlib import Path
 W = os.path.abspath(os.environ.get('EXPERT_ROOT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 _Y = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dependencies.yaml')  # 本仓库内 yaml 与脚本同目录；兼容旧 EXPERT_ROOT/industry 布局
 D = yaml.safe_load(open(_Y if os.path.exists(_Y) else f'{W}/industry/dependencies.yaml', encoding='utf-8'))
@@ -23,11 +24,13 @@ def reconcile():
         for r in rd:
             if r in EX and not any(x['reader'] == r and x['writer'] == w for x in EDGES): out.append((w, r, f'{w} 的状态文件声明 {r} 会读，登记表没有这条边'))
     try:
-        cons = yaml.safe_load(open(f'{W}/../../skills/mi08/mi08-policy-expert/spec/consumers.yaml', encoding='utf-8'))['consumers']
+        cons_path = Path(__file__).resolve().parents[3] / 'skills' / 'expert-group' / '02_mi08-policy' / 'policy' / 'spec' / 'consumers.yaml'
+        cons = yaml.safe_load(open(cons_path, encoding='utf-8'))['consumers']
         for r in cons:
             rr = 'MI02' if r == 'DN' else r
             if rr in EX and rr != 'MV' and not any(x['reader'] == rr and x['writer'] == 'MI08' for x in EDGES): out.append(('MI08', rr, f'MI08 订阅表有 {r}，登记表没有这条边'))
-    except Exception: pass
+    except Exception as exc:
+        out.append(('MI08', 'MI08', f'订阅表未读到：{exc}'))
     return out
 
 def md(e):

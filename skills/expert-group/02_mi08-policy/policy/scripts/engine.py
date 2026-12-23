@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """MI08 v16 engine: load frozen A snapshot + inventory + run inputs (constraints, archetypes, forecasts, implications, research)
--> run T1/T2/T3/exposure -> validate -> write run.json. Rendering is done by render.py.
+-> run T1/T2/T3/exposure -> validate -> write run.json. Country-report step 9 renders HTML; render.py is the legacy US view.
 
 usage: python engine.py --run RUN_DIR --snapshot v15_snapshot.json --inventory v15_inventory.json --needs v15_b.json [--mi04 mi04_run.json] [--today YYYY-MM-DD]"""
 import argparse, json, os, sys, yaml, datetime as dt
@@ -50,7 +50,7 @@ def main():
            'clauses': sum(len(p['clauses']) for p in snap['policies']), 'events': sum(len(p['events']) for p in snap['policies']), 'forecast_units': sum(len(p['forecasts']) for p in snap['policies'])},
            'inventory': {'policies': len(inv['政策目录']), 'coverage_cells': len(inv['覆盖与缺口'])},
            'sellability': sell, 'calendar': cal, 'diffusion': dif, 'exposure': exp, 'mi04': {'structure': m4, 'meta': m4meta},
-           'forecasts': fc, 'implications': imp, 'research': res, 'constraints': cons, 'archetypes': arcs, 'b3': load(f'{R}/b3_run.json') if os.path.exists(f'{R}/b3_run.json') else None}
+           'forecasts': fc, 'implications': imp, 'research': res, 'constraints': cons, 'archetypes': arcs, 'b3': needs}
     rp = f'{R}/acquired/recursion.yaml'   # 递归轮回写（小脑）：近期事件、执行强度、真实州级暴露度、社媒政策信号、冻结预测
     run['recursion'] = yaml.safe_load(open(rp, encoding='utf-8')) if os.path.exists(rp) else None
     run['qa'] = V.validate_run(run, snap, inv, onto)

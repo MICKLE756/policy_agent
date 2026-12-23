@@ -1,0 +1,1234 @@
+{
+  "Facts": [
+    {
+      "fact_id": "HAN2-10-001",
+      "source_id": "HAN2",
+      "locator": "L1407",
+      "quote": "The combination of tobacco being highly addictive and four companies having almost a monopoly in the UK leads to severe market failures.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者称英国烟草市场由四家公司近乎垄断。",
+      "family": "市场",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-002",
+      "source_id": "HAN2",
+      "locator": "L1407",
+      "quote": "However, the industry gets around that because it just ups the price, so the cost goes on the consumer rather than on the profits that these companies are making.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者称烟草企业通过提价将税负转给消费者。",
+      "family": "税费",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "industry-baseline"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-003",
+      "source_id": "HAN2",
+      "locator": "L1407",
+      "quote": "When there is a tax hike, prices on luxury brands go up even more and prices are kept lower on the budget ones, which undermines the public health objectives of tobacco taxation.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者称加税时高端品牌价格上涨更多，平价品牌价格保持在较低水平。",
+      "family": "税费",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "industry-baseline"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-004",
+      "source_id": "HAN2",
+      "locator": "L1409",
+      "quote": "Minimum excise tax was put in place to address that problem, but the practice still exists, so greater controls are needed.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者称最低消费税（minimum excise tax）旨在应对低价烟草问题，但相关定价做法仍存在。",
+      "family": "税费",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-005",
+      "source_id": "HAN2",
+      "locator": "L1409",
+      "quote": "The levy model that we propose would give us the tools we need to end those practices and narrow the price gap between the most and least expensive products.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者将缩小最高价与最低价产品之间的价差列为拟议征费的目的。",
+      "family": "税费",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-006",
+      "source_id": "HAN2",
+      "locator": "L1411",
+      "quote": "I repeat that the model would come directly from the industry’s profits, which far exceed the norm for consumer products, as has been mentioned.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者主张拟议烟草业征费直接来自行业利润。",
+      "family": "税费",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "duty",
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-007",
+      "source_id": "HAN2",
+      "locator": "L1411",
+      "quote": "The public support the measure, with 79% of adults in Great Britain supporting a levy on the tobacco industry and only 5% opposed.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者称大不列颠成年人中有 79% 支持向烟草业征费。",
+      "family": "税费",
+      "kind": "stat",
+      "date": "2025-03-26",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "烟草制品",
+      "topics": [
+        "tax",
+        "feedback"
+      ],
+      "chapters": [
+        "duty",
+        "outlook"
+      ],
+      "method": "议会发言引述比例；调查机构、抽样、加权和未回答处理未载。",
+      "period": "调查期间未载",
+      "population": "大不列颠成年人",
+      "denominator": "调查所代表的成年人；样本数未载",
+      "value": 79,
+      "unit": "%"
+    },
+    {
+      "fact_id": "HAN2-10-008",
+      "source_id": "HAN2",
+      "locator": "L1411",
+      "quote": "The public support the measure, with 79% of adults in Great Britain supporting a levy on the tobacco industry and only 5% opposed.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者称大不列颠成年人中有 5% 反对向烟草业征费。",
+      "family": "税费",
+      "kind": "stat",
+      "date": "2025-03-26",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "烟草制品",
+      "topics": [
+        "tax",
+        "feedback"
+      ],
+      "chapters": [
+        "duty",
+        "outlook"
+      ],
+      "method": "议会发言引述比例；调查机构、抽样、加权和未回答处理未载。",
+      "period": "调查期间未载",
+      "population": "大不列颠成年人",
+      "denominator": "调查所代表的成年人；样本数未载",
+      "value": 5,
+      "unit": "%"
+    },
+    {
+      "fact_id": "HAN2-10-009",
+      "source_id": "HAN2",
+      "locator": "L1413",
+      "quote": "New clause 16—my second new clause—would introduce a ban on online sales, which is not currently covered under the Bill.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "据提案人说明，新条款16（New clause 16）拟禁止烟草制品网售；其称当时法案尚未涵盖此禁令。",
+      "family": "网络销售",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-010",
+      "source_id": "HAN2",
+      "locator": "L1413",
+      "quote": "However, we would by no means be the first country to do so: Brazil, Mexico, Finland, our neighbours in France, and Greece, to name but a few, have all banned the sale of tobacco products via the internet.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者将巴西列为禁止烟草制品网售的比较例，未引该国法条。",
+      "family": "网络销售",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "巴西",
+      "product": "烟草制品",
+      "topics": [
+        "online"
+      ],
+      "chapters": [
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-011",
+      "source_id": "HAN2",
+      "locator": "L1413",
+      "quote": "However, we would by no means be the first country to do so: Brazil, Mexico, Finland, our neighbours in France, and Greece, to name but a few, have all banned the sale of tobacco products via the internet.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者将墨西哥列为禁止烟草制品网售的比较例，未引该国法条。",
+      "family": "网络销售",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "墨西哥",
+      "product": "烟草制品",
+      "topics": [
+        "online"
+      ],
+      "chapters": [
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-012",
+      "source_id": "HAN2",
+      "locator": "L1413",
+      "quote": "However, we would by no means be the first country to do so: Brazil, Mexico, Finland, our neighbours in France, and Greece, to name but a few, have all banned the sale of tobacco products via the internet.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者将芬兰列为禁止烟草制品网售的比较例，未引该国法条。",
+      "family": "网络销售",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "芬兰",
+      "product": "烟草制品",
+      "topics": [
+        "online"
+      ],
+      "chapters": [
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-013",
+      "source_id": "HAN2",
+      "locator": "L1413",
+      "quote": "However, we would by no means be the first country to do so: Brazil, Mexico, Finland, our neighbours in France, and Greece, to name but a few, have all banned the sale of tobacco products via the internet.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者将法国列为禁止烟草制品网售的比较例，未引该国法条。",
+      "family": "网络销售",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "法国",
+      "product": "烟草制品",
+      "topics": [
+        "online"
+      ],
+      "chapters": [
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-014",
+      "source_id": "HAN2",
+      "locator": "L1413",
+      "quote": "However, we would by no means be the first country to do so: Brazil, Mexico, Finland, our neighbours in France, and Greece, to name but a few, have all banned the sale of tobacco products via the internet.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者将希腊列为禁止烟草制品网售的比较例，未引该国法条。",
+      "family": "网络销售",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "希腊",
+      "product": "烟草制品",
+      "topics": [
+        "online"
+      ],
+      "chapters": [
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-015",
+      "source_id": "HAN2",
+      "locator": "L1415",
+      "quote": "Banning online sales was recommended in the Khan review and by the World Health Organisation, which argues that internet sales constitute a “point-of-sale display” and",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者将禁止网售烟草的建议归于 Khan review。",
+      "family": "网络销售",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "online",
+        "advertising"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-016",
+      "source_id": "HAN2",
+      "locator": "L1415",
+      "quote": "Banning online sales was recommended in the Khan review and by the World Health Organisation, which argues that internet sales constitute a “point-of-sale display” and",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者将禁止网售烟草的建议归于 World Health Organisation。",
+      "family": "网络销售",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "online",
+        "advertising"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-017",
+      "source_id": "HAN2",
+      "locator": "L1415-L1417",
+      "quote": "Banning online sales was recommended in the Khan review and by the World Health Organisation, which argues that internet sales constitute a “point-of-sale display” and\n\n“inherently involve advertising and promotion”.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "据发言者转述，世界卫生组织将网售视为销售点展示（point-of-sale display）。",
+      "family": "广告",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-018",
+      "source_id": "HAN2",
+      "locator": "L1419-L1421",
+      "quote": "Indeed, we can look up tobacco products on any of the major supermarkets’ websites and see reviews such as:\n\n“Quite nice for relaxing on a summer day, beside a bubbling brook perhaps, or at a test match.”",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者以一则将烟草消费与休闲场景联系的评论为超市网站展示实例，未指明网站。",
+      "family": "广告",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "advertising",
+        "online"
+      ],
+      "chapters": [
+        "features"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-019",
+      "source_id": "HAN2",
+      "locator": "L1425",
+      "quote": "However, will delivery drivers for supermarket shops and Deliveroo drivers, for example, be given the same level of training and information? Will they be as invested in enforcing the age of sale as shop owners and other workers? Currently, online sales are not exploited by under-age individuals attempting to circumvent the law.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者质疑在实施无烟世代政策时，超市配送员和 Deliveroo 配送员能否获得与店员相当的培训和信息。",
+      "family": "年龄核验",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "age",
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "needs"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-020",
+      "source_id": "HAN2",
+      "locator": "L1425",
+      "quote": "Currently, online sales are not exploited by under-age individuals attempting to circumvent the law.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者称当时未成年人未利用网售规避法律；未引监测数据。",
+      "family": "网络销售",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "online",
+        "age"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-021",
+      "source_id": "HAN2",
+      "locator": "L1427",
+      "quote": "The long-term effects of other nicotine products, such as snus and heated tobacco, are just as damaging and addictive. If we forbade their sale to anyone born after 2009, they would hopefully never know what it is like to experience nicotine and would never be stuck in the vicious cycle of nicotine addiction.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者建议对2009年以后出生者禁售其他尼古丁产品，举例包括 snus 和加热烟草；这不是已生效的限制。",
+      "family": "年龄核验",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "其他尼古丁产品（snus、heated tobacco）",
+      "topics": [
+        "age",
+        "classification"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-022",
+      "source_id": "HAN2",
+      "locator": "L1429",
+      "quote": "I also fear that legislating only for a smokefree society will leave opportunity for the tobacco industry to innovate and create new products, which we know it does all the time.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者担心仅以无烟为立法目标，会给烟草行业推出其他产品留下空间。",
+      "family": "产品范围",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "尼古丁产品",
+      "topics": [
+        "classification",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-023",
+      "source_id": "HAN2",
+      "locator": "L1429",
+      "quote": "The industry has targeted marketing at vulnerable people many times, and there is nothing to stop it doing it again in order to monopolise a new market that harms people’s health.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者称烟草业曾多次面向脆弱人群开展营销。",
+      "family": "广告",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "features"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-024",
+      "source_id": "HAN2",
+      "locator": "L1431",
+      "quote": "I have added my name in support of new clauses 13 and 14, and amendments 86 and 87.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者表示已联署支持 new clause 13。",
+      "family": "立法讨论",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-025",
+      "source_id": "HAN2",
+      "locator": "L1431",
+      "quote": "I have added my name in support of new clauses 13 and 14, and amendments 86 and 87.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者表示已联署支持 new clause 14。",
+      "family": "立法讨论",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-026",
+      "source_id": "HAN2",
+      "locator": "L1431",
+      "quote": "I have added my name in support of new clauses 13 and 14, and amendments 86 and 87.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者表示已联署支持 amendment 86。",
+      "family": "立法讨论",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-027",
+      "source_id": "HAN2",
+      "locator": "L1431",
+      "quote": "I have added my name in support of new clauses 13 and 14, and amendments 86 and 87.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者表示已联署支持 amendment 87。",
+      "family": "立法讨论",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-028",
+      "source_id": "HAN2",
+      "locator": "L1433",
+      "quote": "I thank the Government for adopting the Bill from the previous Conservative Government.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，前一发言（本段未列姓名）",
+      "statement": "发言者称本届政府接续了前保守党政府的法案。",
+      "family": "立法讨论",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-029",
+      "source_id": "HAN2",
+      "locator": "L1436",
+      "quote": "I rise to support new clause 11 and the package of related amendments that the Government have tabled to this landmark Bill.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 表示支持政府提出的 new clause 11 及相关修正案。",
+      "family": "年龄核验",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "age",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-030",
+      "source_id": "HAN2",
+      "locator": "L1438",
+      "quote": "On Second Reading, I talked about how the Bill will deliver on our Government’s commitment to ensuring that the next generation can never legally buy cigarettes, creating the first smokefree generation.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 将下一代永远不能合法购买卷烟描述为法案目标。",
+      "family": "年龄核验",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "卷烟（cigarettes）",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "structure",
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-031",
+      "source_id": "HAN2",
+      "locator": "L1438",
+      "quote": "Tobacco is responsible for 160 cancer cases per day in the UK, and 3,100 cancer cases annually in Wales.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 称，英国每日有 160 例癌症归因于烟草。",
+      "family": "政策反馈",
+      "kind": "stat",
+      "date": "2025-03-26",
+      "jurisdiction": "英国",
+      "product": "烟草制品",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "method": "议员转述；未给原始研究、归因方法或置信区间。",
+      "period": "每日；估计年份未载",
+      "population": "英国归因于烟草的癌症病例",
+      "denominator": "不适用：病例数而非率",
+      "value": 160,
+      "unit": "例/日"
+    },
+    {
+      "fact_id": "HAN2-10-032",
+      "source_id": "HAN2",
+      "locator": "L1438",
+      "quote": "Tobacco is responsible for 160 cancer cases per day in the UK, and 3,100 cancer cases annually in Wales.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 称，威尔士（Wales）每年有 3100 例癌症归因于烟草。",
+      "family": "政策反馈",
+      "kind": "stat",
+      "date": "2025-03-26",
+      "jurisdiction": "威尔士（Wales）",
+      "product": "烟草制品",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "method": "议员转述；未给原始研究、归因方法或置信区间。",
+      "period": "每年；估计年份未载",
+      "population": "威尔士（Wales）归因于烟草的癌症病例",
+      "denominator": "不适用：病例数而非率",
+      "value": 3100,
+      "unit": "例/年"
+    },
+    {
+      "fact_id": "HAN2-10-033",
+      "source_id": "HAN2",
+      "locator": "L1440",
+      "quote": "As the Minister said, the purpose of those amendments is to ensure that, for example, the list of identity documents keeps up with innovation and accommodates the possibility of digital ID.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "据 Alex Barros-Curtis 转述，new clause 11 及相关修正案旨在让身份证件清单可随技术更新，为数字身份证件（digital ID）预留空间；不能据此认定已可使用。",
+      "family": "年龄核验",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-034",
+      "source_id": "HAN2",
+      "locator": "L1440",
+      "quote": "Future-proofing has been mentioned in a couple of contributions today, and it came up in Committee, too, where the Opposition in particular expressed concern about the powers that would be delegated to Ministers in order to bring into effect certain provisions of the Bill.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 称反对党在委员会审议时对拟授权部长实施法案部分规定表示担忧。",
+      "family": "立法讨论",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "structure",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-035",
+      "source_id": "HAN2",
+      "locator": "L1442",
+      "quote": "The ban on the advertising of vapes, and measures to curb youth vaping and regulate the use of vapes, are examples that we welcome.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 表示欢迎法案中拟禁止雾化产品广告的措施。",
+      "family": "广告",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-036",
+      "source_id": "HAN2",
+      "locator": "L1442",
+      "quote": "The ban on the advertising of vapes, and measures to curb youth vaping and regulate the use of vapes, are examples that we welcome.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 表示欢迎法案中拟遏制青少年使用雾化产品的措施。",
+      "family": "年龄核验",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-037",
+      "source_id": "HAN2",
+      "locator": "L1442",
+      "quote": "The ban on the advertising of vapes, and measures to curb youth vaping and regulate the use of vapes, are examples that we welcome.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 表示欢迎法案中拟规管雾化产品的使用的措施。",
+      "family": "立法讨论",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-038",
+      "source_id": "HAN2",
+      "locator": "L1442",
+      "quote": "However, the reality is that, as has been said, vaping among the youth has more than doubled.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 称青少年使用雾化产品的指标已增至两倍以上，未说明期间、基数或使用频率。",
+      "family": "市场",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-039",
+      "source_id": "HAN2",
+      "locator": "L1442",
+      "quote": "Action on Smoking and Health estimated that as recently as 2023, 20.5% of children aged 11 to 17 had tried vaping.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 引述 Action on Smoking and Health 的估计：2023年11至17岁儿童中，20.5%曾尝试雾化产品；不是当前使用率。",
+      "family": "市场",
+      "kind": "stat",
+      "date": "2023",
+      "jurisdiction": "英国议会引述；调查覆盖地区未载",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "features"
+      ],
+      "method": "议员转引 Action on Smoking and Health 估计；问卷、抽样和权重未载。",
+      "period": "2023",
+      "population": "11至17岁儿童",
+      "denominator": "该估计所代表的11至17岁儿童；人数未载",
+      "value": 20.5,
+      "unit": "%"
+    },
+    {
+      "fact_id": "HAN2-10-040",
+      "source_id": "HAN2",
+      "locator": "L1442",
+      "quote": "Indeed, there is some alarming evidence that some vapers are not quitting smoking but simply swapping one addiction for another and many are becoming dual users.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 提醒部分使用者同时吸烟和使用雾化产品（dual users）；未提供比例。",
+      "family": "政策反馈",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-041",
+      "source_id": "HAN2",
+      "locator": "L1444",
+      "quote": "As has been mentioned, and as various chief medical officers from all our home nations have said, if someone smokes, vaping is much safer.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 转述首席医疗官的意见：对吸烟者而言，使用雾化产品比吸烟更安全；发言未量化风险差。",
+      "family": "政策反馈",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "features"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-042",
+      "source_id": "HAN2",
+      "locator": "L1444",
+      "quote": "We must therefore be clear on this: if someone does not smoke, they should not vape.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 建议不吸烟者不要使用雾化产品。",
+      "family": "政策反馈",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "features"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-043",
+      "source_id": "HAN2",
+      "locator": "L1444",
+      "quote": "Although I accept that vaping is a helpful tool in the fight for better public health, it is regrettable that we do not have for vaping the wealth of evidence over decades that underpins tobacco and the deadly consequences of smoking.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 认为雾化产品可辅助戒烟，但其长期证据不如吸烟研究充足。",
+      "family": "政策反馈",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "features",
+        "needs"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-044",
+      "source_id": "HAN2",
+      "locator": "L1449",
+      "quote": "Does he agree that this matter needs to be seen in the wider contexts of issues at secondary and even primary school and of differences in public health outcomes across communities, with a need to focus resources on particular communities—whether children or others—to try to help?",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Matt Rodda",
+      "statement": "Matt Rodda 提议将中学乃至小学的情况和社区健康差异纳入考虑，有针对性地配置资源。",
+      "family": "年龄核验",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "features",
+        "needs"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-045",
+      "source_id": "HAN2",
+      "locator": "L1454",
+      "quote": "As I said, public health policy must be based on evidence and not just spin or perception, so moving forward, I urge the Government to ensure that as part of their work to implement the legislation, as well as promoting vaping as a smoking cessation tool they must also undertake work to research the consequences of vaping on both the physical and mental health of the individual, its financial impact and, as was said, any regional and national inequalities that have become entrenched by vaping.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 敦促政府在推动雾化产品辅助戒烟的同时，研究其身体健康影响；这是研究请求，不是研究结论。",
+      "family": "政策反馈",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-046",
+      "source_id": "HAN2",
+      "locator": "L1454",
+      "quote": "As I said, public health policy must be based on evidence and not just spin or perception, so moving forward, I urge the Government to ensure that as part of their work to implement the legislation, as well as promoting vaping as a smoking cessation tool they must also undertake work to research the consequences of vaping on both the physical and mental health of the individual, its financial impact and, as was said, any regional and national inequalities that have become entrenched by vaping.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 敦促政府在推动雾化产品辅助戒烟的同时，研究其心理健康影响；这是研究请求，不是研究结论。",
+      "family": "政策反馈",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-047",
+      "source_id": "HAN2",
+      "locator": "L1454",
+      "quote": "As I said, public health policy must be based on evidence and not just spin or perception, so moving forward, I urge the Government to ensure that as part of their work to implement the legislation, as well as promoting vaping as a smoking cessation tool they must also undertake work to research the consequences of vaping on both the physical and mental health of the individual, its financial impact and, as was said, any regional and national inequalities that have become entrenched by vaping.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 敦促政府在推动雾化产品辅助戒烟的同时，研究其经济影响；这是研究请求，不是研究结论。",
+      "family": "政策反馈",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-048",
+      "source_id": "HAN2",
+      "locator": "L1454",
+      "quote": "As I said, public health policy must be based on evidence and not just spin or perception, so moving forward, I urge the Government to ensure that as part of their work to implement the legislation, as well as promoting vaping as a smoking cessation tool they must also undertake work to research the consequences of vaping on both the physical and mental health of the individual, its financial impact and, as was said, any regional and national inequalities that have become entrenched by vaping.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 敦促政府在推动雾化产品辅助戒烟的同时，研究其与使用雾化产品有关的地区和构成国之间的不平等；这是研究请求，不是研究结论。",
+      "family": "政策反馈",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "outlook"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-049",
+      "source_id": "HAN2",
+      "locator": "L1454",
+      "quote": "When she comes back to this matter in her wind-up, will the Minister also assure me that in so doing she will work with the four home nations to ensure that that data is as thorough as possible?",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 请求部长与英国四个构成国合作，使雾化产品研究数据尽可能完整。",
+      "family": "政策反馈",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "structure"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-050",
+      "source_id": "HAN2",
+      "locator": "L1456",
+      "quote": "If that research shows, as I have no doubt it will, that vaping is significantly damaging to the nation’s health—perhaps less so than smoking, but none the less still significantly damaging—we must act to curb it.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Mr Alex Barros-Curtis",
+      "statement": "Alex Barros-Curtis 主张，若研究显示雾化产品显著损害国民健康，应采取措施限制其使用。",
+      "family": "立法讨论",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vapes）",
+      "topics": [
+        "outlook",
+        "feedback"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-051",
+      "source_id": "HAN2",
+      "locator": "L1461",
+      "quote": "I must declare an interest: I am a co-founder of Action on World Health.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Nigel Farage",
+      "statement": "Nigel Farage 在辩论中申报其为 Action on World Health 联合创始人。",
+      "family": "政策反馈",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "sources",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-052",
+      "source_id": "HAN2",
+      "locator": "L1473",
+      "quote": "To begin with, the idea that nobody born after 2009 could buy the tobacco products that those born before then could is just another aspect of two-tier Britain.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Nigel Farage",
+      "statement": "Nigel Farage 反对按是否在2009年以后出生区别对待烟草购买者。",
+      "family": "年龄核验",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-053",
+      "source_id": "HAN2",
+      "locator": "L1475",
+      "quote": "Here is the danger: believe it or not, an ounce of tobacco is now more expensive, if purchased legally in a shop, than an ounce of silver, so already we have a rocketing trade in illegal cigarettes and loose tobacco.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Nigel Farage",
+      "statement": "Nigel Farage 称商店内合法购买一盎司烟草比一盎司白银更贵；未提供价格、品牌或基准日。",
+      "family": "市场",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "topics": [
+        "market",
+        "tax"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "duty"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-054",
+      "source_id": "HAN2",
+      "locator": "L1475",
+      "quote": "so already we have a rocketing trade in illegal cigarettes and loose tobacco.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Nigel Farage",
+      "statement": "Nigel Farage 称非法卷烟和散装烟草交易迅速增长；未列销量或增幅。",
+      "family": "市场",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "卷烟与散装烟草",
+      "topics": [
+        "market",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    },
+    {
+      "fact_id": "HAN2-10-055",
+      "source_id": "HAN2",
+      "locator": "L1475",
+      "quote": "There have been 40 fire-bombings of premises in Melbourne alone in the last two years.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Nigel Farage",
+      "statement": "Nigel Farage 在以澳大利亚为例讨论黑市时称，单在墨尔本，过去两年有40起针对经营场所的纵火爆炸事件；原句未核实案件动机。",
+      "family": "执行",
+      "kind": "stat",
+      "date": "2025-03-26",
+      "jurisdiction": "澳大利亚墨尔本（Melbourne）",
+      "product": "烟草制品",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "outlook"
+      ],
+      "method": "议员举例，未列警方统计、去重方法或与烟草市场的归因依据。",
+      "period": "辩论所称过去两年，起止日未载",
+      "population": "墨尔本针对场所的纵火爆炸事件",
+      "denominator": "不适用：事件计数",
+      "value": 40,
+      "unit": "起"
+    },
+    {
+      "fact_id": "HAN2-10-056",
+      "source_id": "HAN2",
+      "locator": "L1478",
+      "quote": "There were differing views and there was robust conversation.",
+      "pinpoint": "House of Commons，Tobacco and Vapes Bill，Dr Beccy Cooper",
+      "statement": "曾参加 Tobacco and Vapes Bill Committee 的 Beccy Cooper 表示，虽有不同意见，法案总体上得到跨党派支持；这不是表决票数。",
+      "family": "立法讨论",
+      "kind": "observation",
+      "date": "2025-03-26",
+      "jurisdiction": "UK",
+      "product": "烟草及雾化产品",
+      "topics": [
+        "outlook",
+        "feedback"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "method": "下议院 Hansard 发言记录；证明发言内容，不独立验证所述市场、健康效果或法律状态。"
+    }
+  ],
+  "origin_id": "UK-House-of-Commons-Hansard-AB0F9438-782E-4884-AFFC-0E30C18D1E36",
+  "version_status": "uncertain",
+  "version_basis": "HAN2 的标题、议会网址和快照标识对应2025-03-26下议院 Tobacco and Vapes Bill 辩论。本段可证明当日发言，不能确认提案截至2026-12-22的通过、生效或修订状态。",
+  "dataset_id": null,
+  "gap": "已读 L1407-L1479。仅有辩论摘录，首位发言者姓名未出现；未附 new clauses 及 amendments 正文、表决、最终法条、生效令或附件。未将意见、修辞、预测或比较例当成法规或因果证据。须另核民调、ASH 原调查、癌症归因估计、Khan review、WHO 文件和比较法域原文；各项数据不能作为同一调查合并。"
+}

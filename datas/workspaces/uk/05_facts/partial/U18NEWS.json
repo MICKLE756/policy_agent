@@ -1,0 +1,589 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F52fe7e3540ce-1-1",
+      "source_id": "U18NEWS",
+      "locator": "L148",
+      "pinpoint": "正文：分阶段实施",
+      "quote": "Today’s measures form part of the phased implementation of the Tobacco and Vapes Act, which became law on 29 April 2026. They support the government’s ambition for a smoke-free UK and the shift from sickness to prevention set out in the 10 Year Health Plan for England.",
+      "statement": "《烟草与雾化产品法》（Tobacco and Vapes Act）于2026年4月29日成为法律；各项措施分阶段实施。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草及雾化产品",
+      "family": "立法时序",
+      "topics": [
+        "access",
+        "age",
+        "advertising",
+        "enforcement"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2026-04-29",
+      "event_type": "成为法律",
+      "legal_status": "已成为法律，不代表所有条款同时生效",
+      "instrument_id": "UK:Tobacco and Vapes Act:2026-04-29"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-2",
+      "source_id": "U18NEWS",
+      "locator": "L122",
+      "pinpoint": "正文：限制生效",
+      "quote": "Children will be better protected from respiratory illnesses and nicotine addiction from today (29 October 2026), as new restrictions on the sale and promotion of vapes and nicotine products come into force across the UK.",
+      "statement": "英国对雾化产品及尼古丁制品的新销售和促销限制于2026年10月29日生效。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品及尼古丁制品",
+      "family": "立法时序",
+      "topics": [
+        "age",
+        "retail",
+        "advertising"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2026-10-29",
+      "event_type": "销售及促销限制生效",
+      "legal_status": "新闻稿称自2026-10-29实施；未核法条及后续变更"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-3",
+      "source_id": "U18NEWS",
+      "locator": "L126",
+      "pinpoint": "正文：销售年龄",
+      "quote": "Selling nicotine-containing vapes to under 18s was already illegal.",
+      "statement": "在本轮扩围之前，向未满18岁者销售含尼古丁雾化产品已属违法。",
+      "jurisdiction": "英国（UK）",
+      "product": "含尼古丁雾化产品",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "不得销售",
+      "conditions": "买方未满18岁",
+      "exceptions": "原文未载",
+      "legal_status": "新闻稿所述既有限制；原起始日期未载"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-4",
+      "source_id": "U18NEWS",
+      "locator": "L126",
+      "pinpoint": "正文：销售年龄",
+      "quote": "Selling nicotine-containing vapes to under 18s was already illegal. But from today, products that were not previously covered by existing age-of-sales rules, such as nicotine-free vapes and nicotine pouches, strips and pearls, will become illegal.",
+      "statement": "英国将未满18岁禁售范围扩大到先前未涵盖的产品，例举无尼古丁雾化产品以及尼古丁袋、条和珠。",
+      "jurisdiction": "英国（UK）",
+      "product": "nicotine-free vapes；nicotine pouches, strips and pearls 等",
+      "family": "销售年龄",
+      "topics": [
+        "age",
+        "access",
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "销售者",
+      "action": "不得销售",
+      "conditions": "买方未满18岁；pouches、strips、pearls 为例举而非封闭清单",
+      "exceptions": "原文未载",
+      "legal_status": "新闻稿称自2026-10-29实施；未核法条及后续变更"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-5",
+      "source_id": "U18NEWS",
+      "locator": "L128",
+      "pinpoint": "正文：成人代购",
+      "quote": "For the first time, adults aged 18 or over will also commit an offence if they buy, or attempt to buy, a vaping or nicotine product on behalf of someone under 18.",
+      "statement": "年满18岁者替未满18岁者购买或试图购买雾化产品或尼古丁制品，均构成违法。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品及尼古丁制品",
+      "family": "代购",
+      "topics": [
+        "age",
+        "access"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "年满18岁者",
+      "action": "不得代购或试图代购",
+      "conditions": "为未满18岁者购买雾化产品或尼古丁制品",
+      "exceptions": "原文未载",
+      "legal_status": "新闻稿称自2026-10-29实施；未核法条及后续变更"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-6",
+      "source_id": "U18NEWS",
+      "locator": "L130",
+      "pinpoint": "正文：促销、自动售货机及戒烟服务",
+      "quote": "The measures also prohibit promotional giveaways and substantial promotional discounts in shops and online, alongside vending machines that either sell or dispense vapes or nicotine products. Local authority stop smoking services can continue providing products to help adult smokers to quit.",
+      "statement": "英国禁止在实体店或网上以促销赠送推广雾化产品或尼古丁制品。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品及尼古丁制品",
+      "family": "促销",
+      "topics": [
+        "advertising",
+        "retail",
+        "online"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "features",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "促销者",
+      "action": "不得以促销赠送推广",
+      "conditions": "实体店或网上；原文用语为 promotional giveaways",
+      "exceptions": "地方当局戒烟服务可继续向成年吸烟者提供产品以帮助戒烟；其他例外未载。",
+      "legal_status": "新闻稿称自2026-10-29实施；未核法条及后续变更"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-10",
+      "source_id": "U18NEWS",
+      "locator": "L132",
+      "pinpoint": "正文：零售执法与经费",
+      "quote": "Trading Standards will lead retail enforcement in England, supported by new fixed penalty powers which will enable swifter action against rogue retailers. Enforcement agencies are receiving up to £30 million a year until 2028 to 2029. This includes up to £10 million a year for Trading Standards and the recruitment of 120 specialist apprentices to strengthen the workforce tackling illicit and underage tobacco and vape sales.",
+      "statement": "在英格兰，Trading Standards 牵头零售环节执法。",
+      "jurisdiction": "英格兰（England）",
+      "product": "雾化产品及尼古丁制品",
+      "family": "执法分工",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "Trading Standards",
+      "action": "牵头零售执法",
+      "conditions": "限英格兰零售环节",
+      "exceptions": "原文未载",
+      "legal_status": "新闻稿称自2026-10-29实施；未核法条及后续变更"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-11",
+      "source_id": "U18NEWS",
+      "locator": "L120",
+      "pinpoint": "新闻提要",
+      "quote": "New enforcement powers to crack down on rogue traders, including £200 fixed penalty notices",
+      "statement": "新闻稿列明，新执法权包括金额为200英镑的定额罚款通知（fixed penalty notices）。",
+      "jurisdiction": "英国新闻稿；各构成地区适用范围未逐一列明",
+      "product": "雾化产品及尼古丁制品",
+      "family": "执法权限",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "summary",
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": "2026-10-29",
+      "actor": "执法机关；本句未逐地指明",
+      "action": "可发出定额罚款通知",
+      "conditions": "新闻稿称用于应对违规商家；具体违法类型及程序未载",
+      "exceptions": "原文未载",
+      "legal_status": "新闻稿称自2026-10-29实施；未核法条及后续变更",
+      "value": 200,
+      "unit": "GBP/通知"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-12",
+      "source_id": "U18NEWS",
+      "locator": "L124",
+      "pinpoint": "正文：儿童使用估计",
+      "quote": "More than a million children are estimated to have tried vaping, with more than 370,000 vaping regularly, putting them at a higher risk of developing respiratory illnesses.",
+      "statement": "新闻稿估计，曾尝试使用雾化产品的儿童超过1000000人。",
+      "jurisdiction": "英国新闻稿；调查地理范围未明示",
+      "product": "雾化产品",
+      "family": "儿童使用",
+      "topics": [
+        "age",
+        "market"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "needs"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 1000000,
+      "unit": "人",
+      "population": "儿童；年龄区间未载",
+      "denominator": "不适用：人数而非比例",
+      "period": "原文未载",
+      "method": "新闻稿估计，原始调查、抽样与加权方法未载；不等号为严格大于。",
+      "comparison": ">",
+      "raw_value": "More than a million"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-17",
+      "source_id": "U18NEWS",
+      "locator": "L146",
+      "pinpoint": "公共卫生建议",
+      "quote": "The public health advice remains clear: vaping is less harmful than smoking and can help adult smokers quit, but it is not risk-free. Children and adult non-smokers should never vape.",
+      "statement": "英国公共卫生建议认为，使用雾化产品比吸烟危害小，但并非没有风险。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "公共卫生建议",
+      "topics": [
+        "age",
+        "access"
+      ],
+      "chapters": [
+        "features",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "新闻稿直接陈述公共卫生建议；不是法规条文或效果测量。"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-20",
+      "source_id": "U18NEWS",
+      "locator": "L152",
+      "pinpoint": "苏格兰部长发言",
+      "quote": "We want to protect future generations from nicotine addiction and we know that nicotine products, particularly pouches, are starting to gain popularity among young people.",
+      "statement": "苏格兰公共卫生部长称，尼古丁制品在年轻人中开始流行，尤其是尼古丁袋。",
+      "jurisdiction": "苏格兰（Scotland）",
+      "product": "尼古丁制品，尤其是尼古丁袋",
+      "family": "使用趋势",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "新闻稿转述具名发言；未提供独立调查或测量。"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-21",
+      "source_id": "U18NEWS",
+      "locator": "L158",
+      "pinpoint": "威尔士副部长发言",
+      "quote": "We all want to see our children grow up happy and healthy, free from the risk of nicotine addiction. Vapes and nicotine products have been marketed towards young people, drawing far too many in. The new restrictions mean that all vaping and nicotine products cannot be sold to under 18s and the tactics used to tempt them will no longer be allowed.",
+      "statement": "威尔士副部长称，新的未满18岁禁售限制涵盖所有雾化产品及尼古丁制品。",
+      "jurisdiction": "威尔士（Wales）",
+      "product": "雾化产品及尼古丁制品",
+      "family": "地区执行口径",
+      "topics": [
+        "age",
+        "access"
+      ],
+      "chapters": [
+        "structure",
+        "features"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "新闻稿转述具名发言；未提供独立调查或测量。"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-23",
+      "source_id": "U18NEWS",
+      "locator": "L166",
+      "pinpoint": "北爱尔兰部长发言",
+      "quote": "The rise in the use of vapes and nicotine products among young people is very concerning and the changes today will protect future generations from the serious harm caused by nicotine addiction.",
+      "statement": "北爱尔兰卫生部长称，年轻人使用雾化产品及尼古丁制品的情况有所增加。",
+      "jurisdiction": "北爱尔兰（Northern Ireland）；发言未界定观察范围",
+      "product": "雾化产品及尼古丁制品",
+      "family": "使用趋势",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "新闻稿转述具名发言；未提供独立调查或测量。"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-24",
+      "source_id": "U18NEWS",
+      "locator": "L170",
+      "pinpoint": "Cancer Research UK 发言",
+      "quote": "These new measures are a welcome step to strengthening regulation and restricting the promotion of nicotine products to young people. Although evidence so far shows that legal vapes are far less harmful than tobacco and can help people stop smoking, we don’t know their long-term health effects, so they shouldn’t be used by young people and adults who have never smoked.",
+      "statement": "Cancer Research UK 的 Ian Walker 表示，合法雾化产品的长期健康影响仍不清楚。",
+      "jurisdiction": "英国（UK）",
+      "product": "合法雾化产品",
+      "family": "证据局限",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "新闻稿转述具名发言；未提供独立调查或测量。"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-25",
+      "source_id": "U18NEWS",
+      "locator": "L176",
+      "pinpoint": "Action on Smoking and Health 发言",
+      "quote": "Nicotine products have been promoted indiscriminately in recent years through giveaways at festivals, shopping centres and railway stations. With no age of sale for nicotine pouches or limits on free handouts, children have been exposed to potentially harmful marketing. Today’s regulation brings the law up to date and will protect children.",
+      "statement": "Action on Smoking and Health 的 Hazel Cheeseman 称，近年有商家在节庆、商场及火车站赠送尼古丁制品作推广。",
+      "jurisdiction": "英国（UK）",
+      "product": "尼古丁制品",
+      "family": "既往促销",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "新闻稿转述具名发言；未提供独立调查或测量。"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-26",
+      "source_id": "U18NEWS",
+      "locator": "L178",
+      "pinpoint": "Action on Smoking and Health 发言",
+      "quote": "However, striking a balance is important with regulations, these nicotine products are less harmful than smoking and may have a role in helping people to quit. It is welcome to see carve outs for stop smoking services to continue to provide free nicotine alternatives for those who need them.",
+      "statement": "Hazel Cheeseman 将戒烟服务例外解释为可继续免费提供尼古丁替代品。",
+      "jurisdiction": "英国（UK）",
+      "product": "尼古丁替代品",
+      "family": "例外解释",
+      "topics": [
+        "access",
+        "advertising"
+      ],
+      "chapters": [
+        "features",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "新闻稿转述具名发言；未提供独立调查或测量。"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-27",
+      "source_id": "U18NEWS",
+      "locator": "L182",
+      "pinpoint": "Chartered Trading Standards Institute 发言",
+      "quote": "Trading Standards officers see first hand how easily children have been able to get hold of vapes and nicotine products, and the harm this causes. That is why CTSI strongly supports these measures, which close loopholes the profession has long urged the government to address and marks a significant step forward in protecting young people from nicotine addiction.",
+      "statement": "Chartered Trading Standards Institute 的 John Herriman 称，一线执法人员曾观察到儿童很容易取得雾化产品及尼古丁制品。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品及尼古丁制品",
+      "family": "执法观察",
+      "topics": [
+        "age",
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "新闻稿转述具名发言；未提供独立调查或测量。"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-28",
+      "source_id": "U18NEWS",
+      "locator": "L190",
+      "pinpoint": "Asthma + Lung UK 发言",
+      "quote": "Children are especially vulnerable to the dangerous effects of vaping as their lungs are still developing. Yet, vape manufacturers have spent years designing products that look and taste like sweets, and too many young people are growing up addicted to nicotine.",
+      "statement": "Asthma + Lung UK 的 Andrew McCracken 称，有制造商将雾化产品的外观与口味设计得像糖果。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "产品设计",
+      "topics": [
+        "flavour",
+        "age"
+      ],
+      "chapters": [
+        "features",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "新闻稿转述具名发言；未提供独立调查或测量。"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-29",
+      "source_id": "U18NEWS",
+      "locator": "L192",
+      "pinpoint": "Asthma + Lung UK 发言",
+      "quote": "These restrictions are an important step towards protecting the lung health of the next generation, but they are not the final step. Next we need to look at further restricting vape product packaging, flavours and displays.",
+      "statement": "Andrew McCracken 倡议进一步限制雾化产品包装、口味和陈列，并未称这些额外限制已经生效。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "政策倡议",
+      "topics": [
+        "packaging",
+        "flavour",
+        "advertising",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "新闻稿转述具名发言；未提供独立调查或测量。"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-30",
+      "source_id": "U18NEWS",
+      "locator": "L222",
+      "pinpoint": "Mental Health Foundation 发言",
+      "quote": "Research across many countries consistently finds that young people who vape are more likely to experience depression, anxiety and suicidal thoughts. In one large US survey, over 40% of young people who vape reported moderate-to-severe symptoms of depression or anxiety - twice the rate among those who don’t currently vape.",
+      "statement": "Mental Health Foundation 的 Alexa Knight 引述一项美国调查：超过40%的使用雾化产品的年轻人自报有中度至重度抑郁或焦虑症状。",
+      "jurisdiction": "美国（US）",
+      "product": "雾化产品",
+      "family": "境外调查",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "needs",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 40,
+      "unit": "%",
+      "population": "美国一项大型调查中的年轻人；年龄范围未载",
+      "denominator": "调查中使用雾化产品的年轻人，人数未载",
+      "period": "原文未载",
+      "method": "发言人转述自报调查；调查名称、样本量、加权及误差未载，不代表英国或因果关系。",
+      "comparison": ">"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-32",
+      "source_id": "U18NEWS",
+      "locator": "L228",
+      "pinpoint": "Further measures，第1项",
+      "quote": "from 1 January 2027, it will be illegal to sell tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009. Anyone born after this date will never be legally sold tobacco",
+      "statement": "新闻稿称，自2027年1月1日起，不得向2009年1月1日或之后出生者销售烟草制品、草本吸烟制品或卷烟纸。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品、草本吸烟制品或卷烟纸（不含雾化产品）",
+      "family": "代际禁售",
+      "topics": [
+        "age",
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "inventory",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": "2027-01-01",
+      "actor": "销售者",
+      "action": "不得销售",
+      "conditions": "购买者出生日期为2009-01-01或之后",
+      "exceptions": "原文未载",
+      "legal_status": "公告列为后续措施，研究截点尚未到预告日期"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-33",
+      "source_id": "U18NEWS",
+      "locator": "L230",
+      "pinpoint": "Further measures，第2项",
+      "quote": "the comprehensive advertising and sponsorship ban, which we intend to be in force from 1 June 2027",
+      "statement": "政府拟让全面广告与赞助禁令于2027年6月1日生效；这是目标日期。",
+      "jurisdiction": "英国（UK）",
+      "product": "本项未逐一列明涵盖产品",
+      "family": "立法时序",
+      "topics": [
+        "advertising",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2027-06-01",
+      "event_type": "拟生效",
+      "legal_status": "政府意向，非确定启动日"
+    },
+    {
+      "fact_id": "F52fe7e3540ce-1-34",
+      "source_id": "U18NEWS",
+      "locator": "L232",
+      "pinpoint": "Further measures，第3项",
+      "quote": "proposals to restrict product packaging, flavours, displays and on widening smoke-free and introducing vape-free places. Consultations have already taken place and the responses are being considered with further information in due course",
+      "statement": "关于限制产品包装的提案已经征求意见；截至新闻稿发布时，反馈仍在审议。",
+      "jurisdiction": "英国（UK）",
+      "product": "本项未逐一列明产品",
+      "family": "政策咨询",
+      "topics": [
+        "packaging",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2026-10-29",
+      "method": "新闻稿末项列示提案和咨询进度；未载定案文本或实施日期。"
+    }
+  ]
+}

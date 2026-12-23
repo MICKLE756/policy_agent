@@ -14,10 +14,11 @@ research_queue：policy_id、questions（数组）、priority、reason。changes
 
 国家Excel推荐4表：目录、覆盖与缺口、来源、变更与深研队列。深研完成状态只有验证过MI08-A档案后才能改为complete。
 
-用 python scripts/inventory.py seal inventory.json 冻结哈希，再运行 validate。哈希覆盖除snapshot外全部内容，旧快照保持不变。
+用 python scripts/inventory.py seal inventory.json 冻结哈希，再运行 validate。哈希覆盖除snapshot外全部内容，旧快照保持不变。validate 执行合同 1.1 字段与高影响未检索队列。国家报告主持阶段另传 `--require-survey`，检查调查来源配额。
 
 ## 合同 1.1 增补（v16）
 - policies 每行新增 `instrument_family`（directory／flavor／disposable／origin／presentation／tariff／other）与 `market_weight`（辖区人口或销量占比，来源写入 sources）。
 - `priority_reason` 必须包含市场暴露与节点临近两项判断。
 - coverage 中 `topic` 或 `business_stage` 属于高影响清单（关税／HTS、即将生效的下层辖区法、准入门槛）且 `status=not_searched` 的行，validate 要求在 research_queue 中有 P1 条目。
-- 新增 `family_scan`：每个家族一行，记录扫描的辖区范围、日期、已发现辖区、候选辖区与未扫辖区；单一辖区国家此表只给全国一行。
+- 新增 `family_scan`：每个家族一行，记录扫描的辖区范围、日期、已发现辖区、候选辖区与未扫辖区；单一辖区国家每个家族仍给全国一行，不虚构下层辖区。
+- 档案声明 survey 时，`source_type=survey` 不少于 6 项，并覆盖用户规模与使用率、设备与一次性占比、青少年使用、非法市场与查获、渠道与价格；确不可得的主题在 coverage 写 searched_no_match 与实际检索词。

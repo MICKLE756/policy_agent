@@ -1,0 +1,375 @@
+{
+  "Facts": [
+    {
+      "fact_id": "BAN-420-1",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南列出 MHRA 已通报产品名单检索工具（MHRA notified products list search）。",
+      "jurisdiction": "UK",
+      "product": "MHRA 已通报产品（本行未列品类范围）",
+      "topics": [
+        "single-use",
+        "access"
+      ],
+      "chapters": [
+        "needs",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L420",
+      "quote": "MHRA notified products list search.",
+      "pinpoint": "在线资源列表 / MHRA",
+      "date": null,
+      "method": "逐项核对指南所列资源说明；未核链接内容、使用情况或实际合规结果。"
+    },
+    {
+      "fact_id": "BAN-422-1",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南列出用于告知顾客经营者回收雾化产品的 OPSS WEEE 海报。",
+      "jurisdiction": "UK",
+      "product": "雾化产品回收（WEEE）",
+      "topics": [
+        "single-use",
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L422",
+      "quote": "OPSS WEEE poster to advertise that you recycle vapes, and record keeping template for operating a recycling scheme.",
+      "pinpoint": "在线资源列表 / OPSS",
+      "date": null,
+      "method": "逐项核对指南所列资源说明；未核链接内容、使用情况或实际合规结果。"
+    },
+    {
+      "fact_id": "BAN-422-2",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南列出用于运营回收计划的记录模板（record keeping template）。",
+      "jurisdiction": "UK",
+      "product": "雾化产品回收（WEEE）",
+      "topics": [
+        "single-use",
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L422",
+      "quote": "OPSS WEEE poster to advertise that you recycle vapes, and record keeping template for operating a recycling scheme.",
+      "pinpoint": "在线资源列表 / OPSS",
+      "date": null,
+      "method": "逐项核对指南所列资源说明；未核链接内容、使用情况或实际合规结果。"
+    },
+    {
+      "fact_id": "BAN-424-1",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南列出 OPSS 视频，向雾化产品零售商说明 WEEE Regulations 下的回收（takeback）法律义务。",
+      "jurisdiction": "UK",
+      "product": "雾化产品回收（WEEE）",
+      "topics": [
+        "single-use",
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "locator": "L424",
+      "quote": "OPSS video guidance for vape retailers on their legal obligations under the WEEE Regulations takeback requirements",
+      "pinpoint": "在线资源列表 / OPSS",
+      "date": null,
+      "method": "逐项核对指南所列资源说明；未核链接内容、使用情况或实际合规结果。"
+    },
+    {
+      "fact_id": "BAN-435-1",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南在线资源栏新增面向企业的 WEEE 法规指南链接。",
+      "jurisdiction": "UK",
+      "product": "雾化产品回收（WEEE）",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "locator": "L434-L435",
+      "quote": "3 July 2025 \n Added a link to the WEEE regulations guidance for businesses and a video explaining vape retailers’ legal obligations under the WEEE takeback requirements to online resources section.",
+      "pinpoint": "Updates to this page / 3 July 2025",
+      "date": "2025-07-03",
+      "event_type": "新增指南链接",
+      "legal_status": "指南更新记录；不代表法规变动或生效日期"
+    },
+    {
+      "fact_id": "BAN-435-2",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南在线资源栏新增视频，说明雾化产品零售商在 WEEE 回收要求下的法律义务。",
+      "jurisdiction": "UK",
+      "product": "雾化产品回收（WEEE）",
+      "topics": [
+        "single-use",
+        "environment",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "locator": "L434-L435",
+      "quote": "3 July 2025 \n Added a link to the WEEE regulations guidance for businesses and a video explaining vape retailers’ legal obligations under the WEEE takeback requirements to online resources section.",
+      "pinpoint": "Updates to this page / 3 July 2025",
+      "date": "2025-07-03",
+      "event_type": "新增视频",
+      "legal_status": "指南更新记录；不代表法规变动或生效日期"
+    },
+    {
+      "fact_id": "BAN-438-1",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南于2025年6月19日更新，说明一次性雾化产品禁令当时已经生效。",
+      "jurisdiction": "UK",
+      "product": "一次性雾化产品（single-use vapes）",
+      "topics": [
+        "single-use",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "summary",
+        "inventory",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "sources"
+      ],
+      "kind": "event",
+      "locator": "L437-L438",
+      "quote": "19 June 2025 \n We&#39;ve updated this guidance to reflect that the ban is now in force. The Welsh language translation has been updated.",
+      "pinpoint": "Updates to this page / 19 June 2025",
+      "date": "2025-06-19",
+      "event_type": "指南确认禁令已生效",
+      "legal_status": "更新时指南称已生效；该日不是据此认定的法定起始日，截点效力待核"
+    },
+    {
+      "fact_id": "BAN-438-2",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南更新记录确认威尔士语译本（Welsh language translation）已更新。",
+      "jurisdiction": "UK",
+      "product": "一次性雾化产品（single-use vapes）",
+      "topics": [
+        "single-use"
+      ],
+      "chapters": [
+        "timeline",
+        "sources"
+      ],
+      "kind": "event",
+      "locator": "L437-L438",
+      "quote": "19 June 2025 \n We&#39;ve updated this guidance to reflect that the ban is now in force. The Welsh language translation has been updated.",
+      "pinpoint": "Updates to this page / 19 June 2025",
+      "date": "2025-06-19",
+      "event_type": "译本更新",
+      "legal_status": "指南更新记录；不代表法规变动或生效日期"
+    },
+    {
+      "fact_id": "BAN-441-1",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南更新记录称英文版已简化，以便理解，未改变事实内容。",
+      "jurisdiction": "UK",
+      "product": "一次性雾化产品（single-use vapes）",
+      "topics": [
+        "single-use"
+      ],
+      "chapters": [
+        "timeline",
+        "sources"
+      ],
+      "kind": "event",
+      "locator": "L440-L441",
+      "quote": "29 May 2025 \n We&#39;ve simplified this guidance to make it easier to understand. There are no factual changes. The English language version has been updated and the Welsh language translation will follow.",
+      "pinpoint": "Updates to this page / 29 May 2025",
+      "date": "2025-05-29",
+      "event_type": "英文版编辑修订",
+      "legal_status": "指南更新记录；不代表法规变动或生效日期"
+    },
+    {
+      "fact_id": "BAN-441-2",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "本次更新记录称威尔士语译本将随后更新，未列具体日期。",
+      "jurisdiction": "UK",
+      "product": "一次性雾化产品（single-use vapes）",
+      "topics": [
+        "single-use"
+      ],
+      "chapters": [
+        "timeline",
+        "sources"
+      ],
+      "kind": "event",
+      "locator": "L440-L441",
+      "quote": "29 May 2025 \n We&#39;ve simplified this guidance to make it easier to understand. There are no factual changes. The English language version has been updated and the Welsh language translation will follow.",
+      "pinpoint": "Updates to this page / 29 May 2025",
+      "date": "2025-05-29",
+      "event_type": "预告译本更新",
+      "legal_status": "当次记录为预告，非完成日期"
+    },
+    {
+      "fact_id": "BAN-444-1",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南修订了涉及自2025年6月1日起被查获销售或供应一次性雾化产品的小节，以反映苏格兰和威尔士的执法变化；记录未列具体变动。",
+      "jurisdiction": "英国苏格兰和威尔士（Scottish and Welsh）",
+      "product": "一次性雾化产品（single-use vapes）",
+      "topics": [
+        "single-use",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "locator": "L443-L444",
+      "quote": "3 March 2025 \n We have updated the &#39;If you get caught selling or supplying a single-use vape from 1 June 2025&#39; section to reflect changes to Scottish and Welsh enforcement.",
+      "pinpoint": "Updates to this page / 3 March 2025",
+      "date": "2025-03-03",
+      "event_type": "执法说明修订",
+      "legal_status": "指南更新记录；不代表法规变动或生效日期"
+    },
+    {
+      "fact_id": "BAN-447-1",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南澄清其读者包括任何供应一次性雾化产品的企业或组织。",
+      "jurisdiction": "UK",
+      "product": "一次性雾化产品（single-use vapes）",
+      "topics": [
+        "single-use",
+        "classification"
+      ],
+      "chapters": [
+        "timeline",
+        "structure",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "locator": "L446-L447",
+      "quote": "31 January 2025 \n Clarified that this guidance is for any business or organisation that supplies single-use vapes, as well as for any business that sells them.",
+      "pinpoint": "Updates to this page / 31 January 2025",
+      "date": "2025-01-31",
+      "event_type": "指南对象澄清",
+      "legal_status": "指南更新记录；不代表法规变动或生效日期"
+    },
+    {
+      "fact_id": "BAN-447-2",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南澄清其读者包括任何销售一次性雾化产品的企业。",
+      "jurisdiction": "UK",
+      "product": "一次性雾化产品（single-use vapes）",
+      "topics": [
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "structure",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "locator": "L446-L447",
+      "quote": "31 January 2025 \n Clarified that this guidance is for any business or organisation that supplies single-use vapes, as well as for any business that sells them.",
+      "pinpoint": "Updates to this page / 31 January 2025",
+      "date": "2025-01-31",
+      "event_type": "指南对象澄清",
+      "legal_status": "指南更新记录；不代表法规变动或生效日期"
+    },
+    {
+      "fact_id": "BAN-450-1",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南澄清了可重复使用雾化产品（reusable vape）的定义，更新记录未列定义内容。",
+      "jurisdiction": "UK",
+      "product": "可重复使用雾化产品（reusable vape）",
+      "topics": [
+        "single-use",
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "timeline",
+        "features",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "locator": "L449-L450",
+      "quote": "21 January 2025 \n Clarified definition of a reusable vape.",
+      "pinpoint": "Updates to this page / 21 January 2025",
+      "date": "2025-01-21",
+      "event_type": "定义说明修订",
+      "legal_status": "指南更新记录；不代表法规变动或生效日期"
+    },
+    {
+      "fact_id": "BAN-453-1",
+      "source_id": "BAN",
+      "family": "disposable",
+      "statement": "指南新增译本，本条未注明语种。",
+      "jurisdiction": "UK",
+      "product": "一次性雾化产品（single-use vapes）",
+      "topics": [
+        "single-use"
+      ],
+      "chapters": [
+        "timeline",
+        "sources"
+      ],
+      "kind": "event",
+      "locator": "L452-L453",
+      "quote": "20 January 2025 \n Added translation",
+      "pinpoint": "Updates to this page / 20 January 2025",
+      "date": "2025-01-20",
+      "event_type": "新增译本",
+      "legal_status": "指南更新记录；不代表法规变动或生效日期"
+    }
+  ],
+  "origin_id": "GOV.UK/guidance/single-use-vapes-ban",
+  "version_status": "uncertain",
+  "version_basis": "GOV.UK《Single-use vapes ban: information for businesses》快照 L428-L430 标示 Last updated: 3 July 2025，L434-L435 对应同日更新。片段无署名部门、获取日期或截至2026-12-22的版本与效力证明。",
+  "dataset_id": null,
+  "gap": "已读 L420-L572，提取 L420-L424 资源说明及 L426-L453 更新记录；排除 L455-L572 订阅、主题导航、反馈与页脚。未提供 L1-L419、历史版本、译本正文或所列外链。须核对各法域禁令正式文本及修订、生效、例外与处罚条款、苏格兰和威尔士执法变化、可重复使用产品定义及 WEEE 回收要求。L444 的日期来自小节标题，不能单独证明各地法定生效日。"
+}

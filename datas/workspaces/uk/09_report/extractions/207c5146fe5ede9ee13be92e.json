@@ -1,0 +1,1762 @@
+{
+  "Facts": [
+    {
+      "fact_id": "TRPR26-L212-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L212",
+      "pinpoint": "reg. 2(2)",
+      "quote": "(2) For the purposes of these Regulations, data or information are available to a person if that person is able, by reasonable endeavour, to identify their existence and obtain a copy.&#xD;",
+      "statement": "就本法规而言，某人经合理努力能够查明数据或信息存在并取得副本，即视为该数据或信息可由其取得。",
+      "kind": "definition",
+      "product": "本法规涉及的数据或信息",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "term": "available"
+    },
+    {
+      "fact_id": "TRPR26-L234-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L234-L238",
+      "pinpoint": "reg. 3(1)",
+      "quote": "3. —(1) For the purposes of these Regulations a person produces a tobacco product or related product if in the course of a business and with a view to the product being supplied for consumption in [ F8 any part of the United ] Kingdom or through the travel retail sector, the person—&#xD;\n(a) manufactures the product; &#xD;\n(b) puts a name, trade mark or other distinguishing mark on it by which the person is held out to be its manufacturer or originator; or &#xD;\n(c) imports it into [ F9 any part of the United ] Kingdom, &#xD;\nand the terms “producer” and “importer” are to be construed accordingly.&#xD;",
+      "statement": "在经营中，若目的是使产品获供应以供在英国任何部分消费或经旅行零售渠道供消费，制造产品、加上使本人被视为制造者或创制者的名称、商标或其他识别标记，或将产品进口到英国任何部分，均属于生产；producer 和 importer 据此解释。",
+      "kind": "definition",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs",
+        "retail"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "term": "produces; producer; importer"
+    },
+    {
+      "fact_id": "TRPR26-L239-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L239-L245",
+      "pinpoint": "reg. 3(2)",
+      "quote": "(2) For the purposes of these Regulations a person supplies a tobacco product or related product if, in the course of a business, the person—&#xD;\n(a) supplies the product— &#xD;\n(i) for consumption in [ F10 any part of the United ] Kingdom or through the travel retail sector, or &#xD;\n(ii) with a view to the product being supplied for consumption in [ F11 any part of the United ] Kingdom or through the travel retail sector; &#xD;\n(b) offers or agrees to supply it in those circumstances; or &#xD;\n(c) exposes or possesses it for supply in those circumstances, &#xD;\nand “ supplier ” is to be construed accordingly.&#xD;",
+      "statement": "在经营中，为在英国任何部分消费或经旅行零售渠道供消费而供应产品，或以产品将如此供应为目的而供应，均属供应；在上述情形下要约或同意供应，或为供应而陈列或持有产品，也属供应。",
+      "kind": "definition",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "retail"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "date": null,
+      "term": "supplies; supplier"
+    },
+    {
+      "fact_id": "TRPR26-L246-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L246-L247",
+      "pinpoint": "reg. 3(3)(a)",
+      "quote": "[ F12 (3)   In the case of a cross-border distance sale of a product, the product is to be treated for the purposes of these Regulations— &#xD;\n(a) where the consumer is located in Great Britain, as supplied, and presented for retail sale in Great Britain; &#xD;",
+      "statement": "跨境远程销售中，消费者位于Great Britain时，本法规视产品为在Great Britain供应并作零售展示。",
+      "kind": "rule",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "Great Britain",
+      "topics": [
+        "online",
+        "retail"
+      ],
+      "family": "跨境交易归属",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null,
+      "actor": "跨境远程销售的供方",
+      "action": "按消费者所在地认定供应及零售展示地",
+      "conditions": "构成跨境远程销售，且消费者位于Great Britain",
+      "exceptions": "本款未列明",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L246-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L246-L248",
+      "pinpoint": "reg. 3(3)(b)",
+      "quote": "[ F12 (3)   In the case of a cross-border distance sale of a product, the product is to be treated for the purposes of these Regulations— &#xD;\n(a) where the consumer is located in Great Britain, as supplied, and presented for retail sale in Great Britain; &#xD;\n(b) where the consumer is located in Northern Ireland, as supplied, and presented for retail sale in Northern Ireland. ] &#xD;",
+      "statement": "跨境远程销售中，消费者位于Northern Ireland时，本法规视产品为在Northern Ireland供应并作零售展示。",
+      "kind": "rule",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "online",
+        "retail"
+      ],
+      "family": "跨境交易归属",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null,
+      "actor": "跨境远程销售的供方",
+      "action": "按消费者所在地认定供应及零售展示地",
+      "conditions": "构成跨境远程销售，且消费者位于Northern Ireland",
+      "exceptions": "本款未列明",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L249-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L249-L250",
+      "pinpoint": "reg. 3(4)(a)",
+      "quote": "[ F13 (4)   In these Regulations, “cross-border distance sale”— &#xD;\n(a) in relation to Great Britain, means a distance sale to a consumer (“C”) where, at the time C orders a product from a retailer, C is located in Great Britain and the retailer is established outside of Great Britain; &#xD;",
+      "statement": "就大不列颠而言，消费者下单时位于大不列颠、零售商设于大不列颠以外的远程销售，属于跨境远程销售。",
+      "kind": "definition",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "Great Britain",
+      "topics": [
+        "online",
+        "retail"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null,
+      "term": "cross-border distance sale"
+    },
+    {
+      "fact_id": "TRPR26-L249-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L249-L254",
+      "pinpoint": "reg. 3(4)(b)(i), (ii)(aa)",
+      "quote": "[ F13 (4)   In these Regulations, “cross-border distance sale”— &#xD;\n(a) in relation to Great Britain, means a distance sale to a consumer (“C”) where, at the time C orders a product from a retailer, C is located in Great Britain and the retailer is established outside of Great Britain; &#xD;\n(b) in relation to Northern Ireland, means a distance sale to a consumer (“C”) where, at the time C orders a product from a retailer— &#xD;\n(i) C is located in Northern Ireland or a member State, and &#xD;\n(ii) the retailer— &#xD;\n(aa) if C is located in Northern Ireland, is established in a member State or another country outside of Northern Ireland; &#xD;",
+      "statement": "就北爱尔兰而言，下单时，若消费者当时位于北爱尔兰且零售商设于成员国或北爱尔兰以外的另一国家，该远程销售属于跨境远程销售。",
+      "kind": "definition",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "online",
+        "retail"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null,
+      "term": "cross-border distance sale"
+    },
+    {
+      "fact_id": "TRPR26-L249-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L249-L255",
+      "pinpoint": "reg. 3(4)(b)(i), (ii)(bb)",
+      "quote": "[ F13 (4)   In these Regulations, “cross-border distance sale”— &#xD;\n(a) in relation to Great Britain, means a distance sale to a consumer (“C”) where, at the time C orders a product from a retailer, C is located in Great Britain and the retailer is established outside of Great Britain; &#xD;\n(b) in relation to Northern Ireland, means a distance sale to a consumer (“C”) where, at the time C orders a product from a retailer— &#xD;\n(i) C is located in Northern Ireland or a member State, and &#xD;\n(ii) the retailer— &#xD;\n(aa) if C is located in Northern Ireland, is established in a member State or another country outside of Northern Ireland; &#xD;\n(bb) if C is located in a member State, is established in Northern Ireland, in a different member State or in a country other than Northern Ireland or a member State. &#xD;",
+      "statement": "就北爱尔兰而言，下单时，若消费者当时位于成员国且零售商设于北爱尔兰、另一成员国或既非北爱尔兰亦非成员国的国家，该远程销售属于跨境远程销售。",
+      "kind": "definition",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "online",
+        "retail"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null,
+      "term": "cross-border distance sale"
+    },
+    {
+      "fact_id": "TRPR26-L256-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L256-L257",
+      "pinpoint": "reg. 3(5)(a)",
+      "quote": "(5)   For the purposes of paragraph (4)(b) a retailer is deemed to be established in a member State— &#xD;\n(a) in the case of a retailer who is a natural person, if that person’s place of business is in that member State, and &#xD;",
+      "statement": "仅就第3(4)(b)条而言，自然人零售商的营业地点位于某成员国，即视为设于该国。",
+      "kind": "definition",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "online",
+        "retail"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null,
+      "term": "established in a member State"
+    },
+    {
+      "fact_id": "TRPR26-L256-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L256-L258",
+      "pinpoint": "reg. 3(5)(b)",
+      "quote": "(5)   For the purposes of paragraph (4)(b) a retailer is deemed to be established in a member State— &#xD;\n(a) in the case of a retailer who is a natural person, if that person’s place of business is in that member State, and &#xD;\n(b) in any other case, if the retailer has its statutory seat, central administration or place of business, including a branch, agency or any other establishment, in that member State. ] &#xD;",
+      "statement": "仅就第3(4)(b)条而言，非自然人零售商的法定所在地、中央管理机构或营业地点（包括分支机构、代理机构或其他营业机构）位于某成员国，即视为设于该国。",
+      "kind": "definition",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "online",
+        "retail"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "date": null,
+      "term": "established in a member State"
+    },
+    {
+      "fact_id": "TRPR26-L273-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L273",
+      "pinpoint": "reg. 4(1)",
+      "quote": "4. —(1) In these Regulations, a “ unit pack ”, in relation to a tobacco product or related product, means the smallest individual packaging in which that product is, or is intended to be, presented for retail sale (regardless of whether it is presented inside a container pack), but does not include any transparent wrapper.&#xD;",
+      "statement": "单位包装是产品已用或拟用作零售展示的最小单件包装，无论是否置于容器包装中；不含任何透明包膜。",
+      "kind": "definition",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "packaging"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "date": null,
+      "term": "unit pack"
+    },
+    {
+      "fact_id": "TRPR26-L274-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L274-L279",
+      "pinpoint": "reg. 4(2)",
+      "quote": "(2) In these Regulations, a “ container pack ”, in relation to a tobacco product or related product means any packaging—&#xD;\n(a) in which that product is, or is intended to be, presented for retail sale; and &#xD;\n(b) which contains (whether fully or partially enclosing)— &#xD;\n(i) a unit pack of that product, or &#xD;\n(ii) an aggregation of such unit packs, &#xD;\nand where there is more than one separate layer of such packaging, each layer is to be regarded as a separate container pack, but a transparent wrapper alone is not a container pack.&#xD;",
+      "statement": "容器包装指已用或拟用作产品零售展示、并全部或部分包围一个或一组单位包装的包装；有多层独立此类包装时逐层单算，单独透明包膜不算。",
+      "kind": "definition",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "packaging"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "date": null,
+      "term": "container pack"
+    },
+    {
+      "fact_id": "TRPR26-L280-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L280",
+      "pinpoint": "reg. 4(3)",
+      "quote": "(3) References in these Regulations to the front and back surfaces of a unit pack or container pack are to the two largest surfaces of the pack (of the surfaces that are visible before the pack is opened).&#xD;",
+      "statement": "单位包装或容器包装的正背面是开包前可见表面中面积最大的两个面。",
+      "kind": "definition",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "packaging"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "date": null,
+      "term": "front and back surfaces"
+    },
+    {
+      "fact_id": "TRPR26-L281-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L281",
+      "pinpoint": "reg. 4(4)",
+      "quote": "(4) References in these Regulations to the secondary surfaces of a unit pack or container pack are to the next two largest surfaces of the pack after the front and the back surfaces (again of the surfaces that are visible before the pack is opened).&#xD;",
+      "statement": "单位包装或容器包装的次要表面，是开包前可见表面中面积仅次于正背面的两个面。",
+      "kind": "definition",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "packaging"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "date": null,
+      "term": "secondary surfaces"
+    },
+    {
+      "fact_id": "TRPR26-L285-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L285",
+      "pinpoint": "reg. 5(1)",
+      "quote": "5. —(1) No person may produce or supply a tobacco product for smoking unless it complies with this regulation.&#xD;",
+      "statement": "任何人不得生产不符合第5条的吸用烟草产品。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "任何人",
+      "action": "不得生产不合规产品",
+      "conditions": "吸用烟草产品不符合第5条",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L285-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L285",
+      "pinpoint": "reg. 5(1)",
+      "quote": "5. —(1) No person may produce or supply a tobacco product for smoking unless it complies with this regulation.&#xD;",
+      "statement": "任何人不得供应不符合第5条的吸用烟草产品。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "任何人",
+      "action": "不得供应不合规产品",
+      "conditions": "吸用烟草产品不符合第5条",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L286-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L286",
+      "pinpoint": "reg. 5(2)",
+      "quote": "(2) A unit pack and any container pack of a tobacco product for smoking must carry a combined health warning . &#xD;",
+      "statement": "吸用烟草产品的单位包装及任何容器包装都必须载有组合健康警示。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "标示组合健康警示",
+      "conditions": "吸用烟草产品的单位包装及任何容器包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L287-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L287-L288",
+      "pinpoint": "reg. 5(3)(a)",
+      "quote": "[ F14 (3)   A combined health warning must consist of the relevant smoking cessation information and— &#xD;\n(a) for a unit pack or container pack of a tobacco product for smoking which is a GB tobacco product, one of the text warnings with the corresponding colour photograph, as listed in the picture library in Schedule A1, or &#xD;",
+      "statement": "Great Britain烟草产品的组合警示必须同时载有相关戒烟信息以及Schedule A1 图库所列的一项文字警示及对应彩色照片。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Great Britain",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "组合使用戒烟信息、警示语和对应照片",
+      "conditions": "Great Britain吸用烟草产品的单位包装及容器包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L287-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L287-L289",
+      "pinpoint": "reg. 5(3)(b)",
+      "quote": "[ F14 (3)   A combined health warning must consist of the relevant smoking cessation information and— &#xD;\n(a) for a unit pack or container pack of a tobacco product for smoking which is a GB tobacco product, one of the text warnings with the corresponding colour photograph, as listed in the picture library in Schedule A1, or &#xD;\n(b) for a unit pack or container pack of a tobacco product for smoking which is an NI tobacco product, one of the text warnings listed in Annex 1 to the Tobacco Products Directive together with a corresponding colour photograph, as specified in the picture library in Annex 2 to that Directive. &#xD;",
+      "statement": "Northern Ireland烟草产品的组合警示必须同时载有相关戒烟信息以及Tobacco Products Directive 附件1所列的一项文字警示及该指令附件2图库指定的对应彩色照片。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "组合使用戒烟信息、警示语和对应照片",
+      "conditions": "Northern Ireland吸用烟草产品的单位包装及容器包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L290-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L290",
+      "pinpoint": "reg. 5(3A)",
+      "quote": "(3A)   For the purposes of paragraph (3), the relevant smoking cessation information is “Get help to stop smoking at www.nhs.uk/quit”. ] &#xD;",
+      "statement": "第5(3)条所称相关戒烟信息为“Get help to stop smoking at www.nhs.uk/quit”。",
+      "kind": "definition",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "date": null,
+      "term": "relevant smoking cessation information"
+    },
+    {
+      "fact_id": "TRPR26-L291-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L291",
+      "pinpoint": "reg. 5(4)",
+      "quote": "(4) A combined health warning must appear on both the front and back surfaces of the unit pack and any container pack, and the same text warning and corresponding colour photograph must appear on both surfaces.&#xD;",
+      "statement": "单位包装和任何容器包装的正背面均须展示组合健康警示。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "单位包装和任何容器包装的正背面均须展示组合健康警示。",
+      "conditions": "吸用烟草产品的单位包装及任何容器包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L291-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L291",
+      "pinpoint": "reg. 5(4)",
+      "quote": "(4) A combined health warning must appear on both the front and back surfaces of the unit pack and any container pack, and the same text warning and corresponding colour photograph must appear on both surfaces.&#xD;",
+      "statement": "正背面须使用同一文字警示及同一对应彩色照片。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "正背面须使用同一文字警示及同一对应彩色照片。",
+      "conditions": "吸用烟草产品的单位包装及任何容器包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L292-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L292-L293",
+      "pinpoint": "reg. 5(5)(a)",
+      "quote": "(5) A combined heath warning must—&#xD;\n(a) cover 65% of the area of each surface on which it appears; &#xD;",
+      "statement": "组合健康警示须占其所在每一面的65%。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "组合健康警示须占其所在每一面的65%。",
+      "conditions": "吸用烟草产品的单位包装及任何容器包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核",
+      "value": 65,
+      "unit": "%"
+    },
+    {
+      "fact_id": "TRPR26-L292-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L292-L294",
+      "pinpoint": "reg. 5(5)(b)",
+      "quote": "(5) A combined heath warning must—&#xD;\n(a) cover 65% of the area of each surface on which it appears; &#xD;\n(b) appear at the top edge of the surface concerned; &#xD;",
+      "statement": "组合健康警示须位于所在表面的顶边。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "组合健康警示须位于所在表面的顶边。",
+      "conditions": "吸用烟草产品的单位包装及任何容器包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L292-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L292-L295",
+      "pinpoint": "reg. 5(5)(c)",
+      "quote": "(5) A combined heath warning must—&#xD;\n(a) cover 65% of the area of each surface on which it appears; &#xD;\n(b) appear at the top edge of the surface concerned; &#xD;\n(c) be positioned in the same direction as any other information on that surface; and &#xD;",
+      "statement": "组合健康警示方向须与所在表面的其他信息一致。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "组合健康警示方向须与所在表面的其他信息一致。",
+      "conditions": "吸用烟草产品的单位包装及任何容器包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L292-4",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L292-L296",
+      "pinpoint": "reg. 5(5)(d)",
+      "quote": "(5) A combined heath warning must—&#xD;\n(a) cover 65% of the area of each surface on which it appears; &#xD;\n(b) appear at the top edge of the surface concerned; &#xD;\n(c) be positioned in the same direction as any other information on that surface; and &#xD;\n(d) comply with the conditions set out in regulation 11. &#xD;",
+      "statement": "组合健康警示须符合第11条所列条件。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "组合健康警示须符合第11条所列条件。",
+      "conditions": "吸用烟草产品的单位包装及任何容器包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L297-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L297",
+      "pinpoint": "reg. 5(6)",
+      "quote": "(6) A combined health warning must be reproduced in accordance with the layout, design and proportions specified in Commission Implementing Decision (EU) 2015/1842 of 9th October 2015 on the technical specifications for the layout, design and shape of the combined health warnings for tobacco products for smoking M7 (“ the Combined Health Warnings Decision ”).&#xD;",
+      "statement": "组合健康警示须按 Commission Implementing Decision (EU) 2015/1842 规定的布局、设计与比例复制。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "组合健康警示须按 Commission Implementing Decision (EU) 2015/1842 规定的布局、设计与比例复制。",
+      "conditions": "吸用烟草产品的单位包装及任何容器包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L298-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L298-L299",
+      "pinpoint": "reg. 5(7)(a)",
+      "quote": "(7) For the purposes of this regulation, any reference in the Combined Health Warnings Decision—&#xD;\n(a) to a manufacturer or an importer is to be construed as a reference to a producer; and &#xD;",
+      "statement": "仅就第5条而言，Combined Health Warnings Decision 中的制造者或进口者应读作生产者（producer）。",
+      "kind": "definition",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "packaging"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "date": null,
+      "term": "manufacturer or importer"
+    },
+    {
+      "fact_id": "TRPR26-L298-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L298-L300",
+      "pinpoint": "reg. 5(7)(b)",
+      "quote": "(7) For the purposes of this regulation, any reference in the Combined Health Warnings Decision—&#xD;\n(a) to a manufacturer or an importer is to be construed as a reference to a producer; and &#xD;\n(b) to outside packaging is to be construed as a reference to a container pack. &#xD;",
+      "statement": "仅就第5条而言，Combined Health Warnings Decision 中的外包装应读作容器包装（container pack）。",
+      "kind": "definition",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "packaging"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "date": null,
+      "term": "outside packaging"
+    },
+    {
+      "fact_id": "TRPR26-L301-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L301-L302",
+      "pinpoint": "reg. 5(8)(a)",
+      "quote": "(8) In the case of a unit pack of cigarettes, a combined health warning must be not less than—&#xD;\n(a) 44mm high; and &#xD;",
+      "statement": "卷烟单位包装上的组合健康警示高度不得小于44毫米。",
+      "kind": "rule",
+      "product": "卷烟（cigarettes）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "高度下限",
+      "conditions": "卷烟单位包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核",
+      "value": 44,
+      "unit": "mm"
+    },
+    {
+      "fact_id": "TRPR26-L301-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L301-L303",
+      "pinpoint": "reg. 5(8)(b)",
+      "quote": "(8) In the case of a unit pack of cigarettes, a combined health warning must be not less than—&#xD;\n(a) 44mm high; and &#xD;\n(b) 52mm wide. &#xD;",
+      "statement": "卷烟单位包装上的组合健康警示宽度不得小于52毫米。",
+      "kind": "rule",
+      "product": "卷烟（cigarettes）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "宽度下限",
+      "conditions": "卷烟单位包装",
+      "exceptions": "第5(10)条排除适用第9条的单位包装或容器包装；第9条全文未提供。",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核",
+      "value": 52,
+      "unit": "mm"
+    },
+    {
+      "fact_id": "TRPR26-L304-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L304",
+      "pinpoint": "reg. 5(9)",
+      "quote": "(9) In the case of a cylindrical pack, references in this regulation to the front and back surfaces are to the two opposite halves of the curved surface of the pack that is visible before the pack is opened, if the curved surface is divided equally along a vertical plane.&#xD;",
+      "statement": "第5条中，圆柱形包装的正背面是将开包前可见的曲面沿垂直平面均分所得的两个相对半面。",
+      "kind": "definition",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "packaging"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "date": null,
+      "term": "front and back surfaces (cylindrical pack)"
+    },
+    {
+      "fact_id": "TRPR26-L305-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L305",
+      "pinpoint": "reg. 5(10)",
+      "quote": "(10) This regulation does not apply to a unit pack or container pack to which regulation 9 (large cigars and individually wrapped cigars and cigarillos) applies.&#xD;",
+      "statement": "第9条适用的单位包装或容器包装不适用第5条。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者或供应者",
+      "action": "排除第5条适用",
+      "conditions": "第9条（大型雪茄及单独包裹的雪茄和小雪茄）适用的包装",
+      "exceptions": "第9条全文未提供，不能仅据标题确定所涉全部包装",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L312-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L312-L314",
+      "pinpoint": "reg. 5A(a)",
+      "quote": "[ F15 Revision of text warnings, photographs and technical specifications : GB tobacco products U.K. \n5A.    Regulations may— &#xD;\n(a) amend the text warnings or photographs listed in the picture library in Schedule A1, taking into account scientific and market developments; &#xD;",
+      "statement": "对GB烟草产品，可通过法规修改 Schedule A1 图库所列文字警示或照片，须考虑科学和市场发展。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Great Britain",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "有权制定法规者（本条未具名）",
+      "action": "可通过法规修改 Schedule A1 图库所列文字警示或照片",
+      "conditions": "须考虑科学和市场发展",
+      "exceptions": "本条未列明；此为授权，并非已修改的证明",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L312-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L312-L315",
+      "pinpoint": "reg. 5A(b)",
+      "quote": "[ F15 Revision of text warnings, photographs and technical specifications : GB tobacco products U.K. \n5A.    Regulations may— &#xD;\n(a) amend the text warnings or photographs listed in the picture library in Schedule A1, taking into account scientific and market developments; &#xD;\n(b) modify for the purposes of these Regulations as they apply in relation to GB tobacco products the layout, design and proportions specified in the Combined Health Warnings Decision referred to in regulation 5, taking into account different packet shapes. ] &#xD;",
+      "statement": "对GB烟草产品，可通过法规调整 Combined Health Warnings Decision 所定布局、设计和比例在本法规中的适用，须考虑不同包装形状。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Great Britain",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "有权制定法规者（本条未具名）",
+      "action": "可通过法规调整 Combined Health Warnings Decision 所定布局、设计和比例在本法规中的适用",
+      "conditions": "须考虑不同包装形状",
+      "exceptions": "本条未列明；此为授权，并非已修改的证明",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L320-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L320",
+      "pinpoint": "reg. 6(A1)",
+      "quote": "6. — [ F16 (A1)   A producer of a tobacco product for smoking which is a GB tobacco product (other than an importer) must select the photograph used for the purposes of regulation 5(3)(a) so that each of the 13 photographs appears on between 1/24 to 1/12 of the total number of packs under each brand name produced by that producer within that production year. ] &#xD;",
+      "statement": "GB吸用烟草产品的非进口生产者须选择照片，使13张照片中的每张出现在该生产者该生产年度每一品牌包装总数的1/24至1/12。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Great Britain",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者（非进口者）",
+      "action": "按品牌和生产年度分配13张照片",
+      "conditions": "第5(3)(a)条所用照片；按生产者、品牌及生产年度分别计算",
+      "exceptions": "进口者除外；另见第6(2)(a)条",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L321-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L321-L322",
+      "pinpoint": "reg. 6(1)(a)",
+      "quote": "(1) A producer of a tobacco product for smoking [ F17 which is an NI tobacco product ] (other than an importer) must select the photograph used for the purposes of regulation [ F18 5(3)(b) ] —&#xD;\n(a) from the set of photographs which is specified for the production year during which the pack is produced; and &#xD;",
+      "statement": "NI吸用烟草产品的非进口生产者须从包装生产所在生产年度的指定照片组中选择照片。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者（非进口者）",
+      "action": "须从包装生产所在生产年度的指定照片组中选择照片",
+      "conditions": "第5(3)(b)条所用照片；按生产年度选择指定组",
+      "exceptions": "进口者除外；另见第6(2)(b)条",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L321-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L321-L323",
+      "pinpoint": "reg. 6(1)(b)",
+      "quote": "(1) A producer of a tobacco product for smoking [ F17 which is an NI tobacco product ] (other than an importer) must select the photograph used for the purposes of regulation [ F18 5(3)(b) ] —&#xD;\n(a) from the set of photographs which is specified for the production year during which the pack is produced; and &#xD;\n(b) so that each of the 14 photographs in a specified set appears on between 1/24 and 1/12 of the total number of packs under each brand name produced by that producer within that production year. &#xD;",
+      "statement": "NI吸用烟草产品的非进口生产者须使指定组14张照片中的每张出现在该生产者该生产年度每一品牌包装总数的1/24至1/12。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者（非进口者）",
+      "action": "须使指定组14张照片中的每张出现在该生产者该生产年度每一品牌包装总数的1/24至1/12",
+      "conditions": "第5(3)(b)条所用照片；按生产年度选择指定组",
+      "exceptions": "进口者除外；另见第6(2)(b)条",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L324-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L324-L325",
+      "pinpoint": "reg. 6(2)(a)",
+      "quote": "[ F19 (2)   An importer of a tobacco product for smoking must use the importer’s best endeavours to ensure— &#xD;\n(a) where the product is a GB tobacco product, that the obligation in paragraph (A1) is complied with; &#xD;",
+      "statement": "Great Britain吸用烟草产品的进口者须尽最大努力确保第6(A1)条的照片选择义务获遵守。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Great Britain",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "进口者",
+      "action": "尽最大努力确保遵守指定要求",
+      "conditions": "进口的吸用烟草产品属Great Britain产品",
+      "exceptions": "本款未列明",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L324-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L324-L326",
+      "pinpoint": "reg. 6(2)(b)",
+      "quote": "[ F19 (2)   An importer of a tobacco product for smoking must use the importer’s best endeavours to ensure— &#xD;\n(a) where the product is a GB tobacco product, that the obligation in paragraph (A1) is complied with; &#xD;\n(b) where the product is an NI tobacco product, that the obligations in paragraph (1) are complied with. ] &#xD;",
+      "statement": "Northern Ireland吸用烟草产品的进口者须尽最大努力确保第6(1)条的照片选择义务获遵守。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "进口者",
+      "action": "尽最大努力确保遵守指定要求",
+      "conditions": "进口的吸用烟草产品属Northern Ireland产品",
+      "exceptions": "本款未列明",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L327-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L327-L328",
+      "pinpoint": "reg. 6(3)(a)",
+      "quote": "(3) For the purposes of [ F20 paragraph (1) ] —&#xD;\n(a) the set of photographs contained in Set 1 of Annex II to the Tobacco Products Directive is specified for the production year 2016-2017 and every third production year thereafter; &#xD;",
+      "statement": "就第6(1)条，Tobacco Products Directive 附件II的 Set 1 指定用于2016-2017生产年度及此后每第三个生产年度。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者（非进口者）",
+      "action": "使用该年度指定的照片组",
+      "conditions": "NI吸用烟草产品；第6(1)条所涉照片",
+      "exceptions": "进口者另见第6(2)(b)条",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L327-2",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L327-L329",
+      "pinpoint": "reg. 6(3)(b)",
+      "quote": "(3) For the purposes of [ F20 paragraph (1) ] —&#xD;\n(a) the set of photographs contained in Set 1 of Annex II to the Tobacco Products Directive is specified for the production year 2016-2017 and every third production year thereafter; &#xD;\n(b) the set of photographs contained in Set 2 of Annex II to that Directive is specified for the production year 2017-2018 and every third production year thereafter; &#xD;",
+      "statement": "就第6(1)条，Tobacco Products Directive 附件II的 Set 2 指定用于2017-2018生产年度及此后每第三个生产年度。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者（非进口者）",
+      "action": "使用该年度指定的照片组",
+      "conditions": "NI吸用烟草产品；第6(1)条所涉照片",
+      "exceptions": "进口者另见第6(2)(b)条",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L327-3",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L327-L330",
+      "pinpoint": "reg. 6(3)(c)",
+      "quote": "(3) For the purposes of [ F20 paragraph (1) ] —&#xD;\n(a) the set of photographs contained in Set 1 of Annex II to the Tobacco Products Directive is specified for the production year 2016-2017 and every third production year thereafter; &#xD;\n(b) the set of photographs contained in Set 2 of Annex II to that Directive is specified for the production year 2017-2018 and every third production year thereafter; &#xD;\n(c) the set of photographs contained in Set 3 of Annex II to that Directive is specified for the production year 2018-2019 and every third production year thereafter; and &#xD;",
+      "statement": "就第6(1)条，Tobacco Products Directive 附件II的 Set 3 指定用于2018-2019生产年度及此后每第三个生产年度。",
+      "kind": "rule",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "Northern Ireland",
+      "topics": [
+        "packaging",
+        "technical"
+      ],
+      "family": "包装与健康警示",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features",
+        "execution"
+      ],
+      "date": null,
+      "actor": "生产者（非进口者）",
+      "action": "使用该年度指定的照片组",
+      "conditions": "NI吸用烟草产品；第6(1)条所涉照片",
+      "exceptions": "进口者另见第6(2)(b)条",
+      "legal_status": "所给合并文本列载；截至2026-12-22的效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L332-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L332",
+      "pinpoint": "reg. 6(4)",
+      "quote": "[ F22 (4)   In this regulation “production year” means a period of 12 months beginning with 20th May and ending with 19th May. ] &#xD;",
+      "statement": "在第6条中，生产年度为从5月20日至次年5月19日的12个月。",
+      "kind": "definition",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging"
+      ],
+      "family": "定义与范围",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "features"
+      ],
+      "date": null,
+      "term": "production year"
+    },
+    {
+      "fact_id": "TRPR26-L214-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L214",
+      "pinpoint": "Textual Amendments, F3",
+      "quote": "F3 Words in reg. 2 inserted (1.1.2017) by The Tobacco and Related Products (Amendment) Regulations 2016 (S.I. 2016/1127) , reg. 2(2)",
+      "statement": "1.1.2017，S.I. 2016/1127增订第2条的部分文字。",
+      "kind": "event",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2017-1-1",
+      "event_type": "增订",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L216-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L216",
+      "pinpoint": "Textual Amendments, F4",
+      "quote": "F4 Words in reg. 2(1) inserted (31.12.2020) by S.I. 2019/41, reg. 6(2)(a) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(4) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）增订第2(1)条的部分文字。",
+      "kind": "event",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2020-12-31",
+      "event_type": "增订",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L218-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L218",
+      "pinpoint": "Textual Amendments, F5",
+      "quote": "F5 Words in reg. 2(1) inserted (31.12.2020) by S.I. 2019/41, reg. 6(2)(b) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(4) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）增订第2(1)条的部分文字。",
+      "kind": "event",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2020-12-31",
+      "event_type": "增订",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L220-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L220",
+      "pinpoint": "Textual Amendments, F6",
+      "quote": "F6 Words in reg. 2(1) substituted (31.12.2020) by S.I. 2019/41, reg. 6(2)(c) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(4) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）替换第2(1)条的部分文字。",
+      "kind": "event",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2020-12-31",
+      "event_type": "替换",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L222-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L222",
+      "pinpoint": "Textual Amendments, F7",
+      "quote": "F7 Words in reg. 2(1) substituted (31.12.2020) by S.I. 2019/41, reg. 6(2)(d) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(4) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）替换第2(1)条的部分文字。",
+      "kind": "event",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2020-12-31",
+      "event_type": "替换",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L260-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L260",
+      "pinpoint": "Textual Amendments, F8",
+      "quote": "F8 Words in reg. 3(1) substituted (31.12.2020) by S.I. 2019/41, reg. 6(3)(a)(i) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(5) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）替换第3(1)条的部分文字。",
+      "kind": "event",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2020-12-31",
+      "event_type": "替换",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L262-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L262",
+      "pinpoint": "Textual Amendments, F9",
+      "quote": "F9 Words in reg. 3(1)(c) substituted (31.12.2020) by S.I. 2019/41, reg. 6(3)(a)(ii) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(5) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）替换第3(1)(c)条的部分文字。",
+      "kind": "event",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2020-12-31",
+      "event_type": "替换",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L264-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L264",
+      "pinpoint": "Textual Amendments, F10",
+      "quote": "F10 Words in reg. 3(2)(a)(i) substituted (31.12.2020) by S.I. 2019/41, reg. 6(3)(b) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(5) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）替换第3(2)(a)(i)条的部分文字。",
+      "kind": "event",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2020-12-31",
+      "event_type": "替换",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L266-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L266",
+      "pinpoint": "Textual Amendments, F11",
+      "quote": "F11 Words in reg. 3(2)(a)(ii) substituted (31.12.2020) by S.I. 2019/41, reg. 6(3)(b) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(5) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）替换第3(2)(a)(ii)条的部分文字。",
+      "kind": "event",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2020-12-31",
+      "event_type": "替换",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L268-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L268",
+      "pinpoint": "Textual Amendments, F12",
+      "quote": "F12 Reg. 3(3) substituted (31.12.2020) by S.I. 2019/41, reg. 6(3)(c) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(5) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）替换第3(3)条。",
+      "kind": "event",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2020-12-31",
+      "event_type": "替换",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L270-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L270",
+      "pinpoint": "Textual Amendments, F13",
+      "quote": "F13 Reg. 3(4) (5) substituted for reg. 3(4) (31.12.2020) by S.I. 2019/41, reg. 6(3)(d) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(5) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）以第3(4)、(5)款替换原第3(4)款。",
+      "kind": "event",
+      "product": "烟草产品或相关产品（tobacco product or related product）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline"
+      ],
+      "date": "2020-12-31",
+      "event_type": "替换",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L317-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L317",
+      "pinpoint": "Textual Amendments, F15",
+      "quote": "F15 Reg. 5A inserted (31.12.2020) by S.I. 2019/41 , regs. 1 , 6(5) (with reg. 9 ) (as amended by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(3)(7) (with reg. 5 )); 2020 c. 1 , Sch. 5 para. 1(1)",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）增订第5A条。",
+      "kind": "event",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "features"
+      ],
+      "date": "2020-12-31",
+      "event_type": "增订",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L334-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L334",
+      "pinpoint": "Textual Amendments, F16",
+      "quote": "F16 Reg. 6(A1) inserted (31.12.2020) by S.I. 2019/41 , reg. 6(6)(a) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(8) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）增订第6(A1)条。",
+      "kind": "event",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "features"
+      ],
+      "date": "2020-12-31",
+      "event_type": "增订",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L336-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L336",
+      "pinpoint": "Textual Amendments, F17",
+      "quote": "F17 Words in reg. 6(1) inserted (31.12.2020) by S.I. 2019/41, reg. 6(6)(b)(i) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(8) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）增订第6(1)条的部分文字。",
+      "kind": "event",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "features"
+      ],
+      "date": "2020-12-31",
+      "event_type": "增订",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L338-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L338",
+      "pinpoint": "Textual Amendments, F18",
+      "quote": "F18 Word in reg. 6(1) substituted (31.12.2020) by S.I. 2019/41, reg. 6(6)(b)(ii) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(8) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）替换Word in reg. 6(1)条。",
+      "kind": "event",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "features"
+      ],
+      "date": "2020-12-31",
+      "event_type": "替换",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L340-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L340",
+      "pinpoint": "Textual Amendments, F19",
+      "quote": "F19 Reg. 6(2) substituted (31.12.2020) by S.I. 2019/41, reg. 6(6)(c) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(8) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）替换第6(2)条。",
+      "kind": "event",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "features"
+      ],
+      "date": "2020-12-31",
+      "event_type": "替换",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L342-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L342",
+      "pinpoint": "Textual Amendments, F20",
+      "quote": "F20 Words in reg. 6(3) substituted (31.12.2020) by S.I. 2019/41, reg. 6(6)(d)(i) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(8) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）替换第6(3)条的部分文字。",
+      "kind": "event",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "features"
+      ],
+      "date": "2020-12-31",
+      "event_type": "替换",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    },
+    {
+      "fact_id": "TRPR26-L344-1",
+      "source_id": "TRPR26",
+      "instrument_id": "UK-SI-2016-507@2026-10-29",
+      "locator": "L344",
+      "pinpoint": "Textual Amendments, F21",
+      "quote": "F21 Reg. 6(3)(d) omitted (31.12.2020) by virtue of S.I. 2019/41, reg. 6(6)(d)(ii) (as substituted by The Tobacco Products and Nicotine Inhaling Products (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1316) , regs. 1(3) , 3(8) (with reg. 5 ))",
+      "statement": "31.12.2020，S.I. 2019/41（见注记所列修订链）删去第6(3)(d)条。",
+      "kind": "event",
+      "product": "吸用烟草产品（tobacco product for smoking）",
+      "jurisdiction": "UK",
+      "topics": [
+        "packaging"
+      ],
+      "family": "条文修订",
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws",
+        "timeline",
+        "features"
+      ],
+      "date": "2020-12-31",
+      "event_type": "删去",
+      "legal_status": "修订注记记载该日发生变更；截点效力待核"
+    }
+  ],
+  "origin_id": "UK-legislation.gov.uk-uksi-2016-507",
+  "version_status": "uncertain",
+  "version_basis": "指定来源TRPR26的路径为/uksi/2016/507/2026-10-29，元数据标记为uncertain。该日期版本的局部正文及其修订注记可支持所引条文，不能确认2026-10-29至研究截点2026-12-22无后续变更。",
+  "dataset_id": null,
+  "gap": "已核L212–L345：第2(2)条、第3–4条、第5、5A、6条及所附注记。第5–6条仅就吸用烟草产品抽取，不能据此认定普通雾化产品也须使用烟草图示警告。边注书目未视为独立义务；F14未载变更日期，F22的修订注记未包含，未推定其事件日期。未提供第2(1)条完整定义、第9及11条、Schedule A1、所引指令附件和实施决定正文，亦未核修订法规、过渡条款或截点版本。"
+}

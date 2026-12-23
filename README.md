@@ -30,7 +30,7 @@
 以下测试使用临时数据或检查项目文件，不需要 API 密钥。
 
 ```sh
-python -m pytest -q tests/country-report tests/skills/country-report
+python -m pytest -q tests/country-report tests/skills/country-report tests/skills/expert-group tests/skills/legacy
 ```
 
 研究流程、证据口径和交付路径见 [方法文档](method.md)。开发接口、批次规则与诊断见 [开发契约](method-dev.md)。[运行说明](country-report/CONTEXT.md) 提供重跑建议。[历史问题记录](problems.md) 仅供追溯。

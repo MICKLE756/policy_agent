@@ -1,0 +1,4117 @@
+{
+  "Facts": [
+    {
+      "fact_id": "A26_5_001",
+      "source_id": "A26",
+      "locator": "L1268-L1274",
+      "pinpoint": "Table 10. Sample sizes for Figure 34",
+      "quote": "Table 10.  Sample sizes for Figure 34\nYear \n| 18-24 \n| 25-34 \n| 35-44 \n| 45-54 \n| 55+",
+      "statement": "表10按年度和18–24、25–34、35–44、45–54、55岁及以上五个年龄组列出图34的样本量。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "按原表标题和列序识别样本量，不是使用率或人口估计。"
+    },
+    {
+      "fact_id": "A26_5_002",
+      "source_id": "A26",
+      "locator": "L1276-L1281",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2017行 18-24列（L1277）；表头L1268-L1274",
+      "quote": "2017 \n| 52 \n| 53 \n| 127 \n| 190 \n| 235",
+      "statement": "2017年图34的18-24岁组样本量为52人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2017",
+      "period": "2017",
+      "population": "图34中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 52,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_003",
+      "source_id": "A26",
+      "locator": "L1276-L1281",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2017行 25-34列（L1278）；表头L1268-L1274",
+      "quote": "2017 \n| 52 \n| 53 \n| 127 \n| 190 \n| 235",
+      "statement": "2017年图34的25-34岁组样本量为53人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2017",
+      "period": "2017",
+      "population": "图34中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 53,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_004",
+      "source_id": "A26",
+      "locator": "L1276-L1281",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2017行 35-44列（L1279）；表头L1268-L1274",
+      "quote": "2017 \n| 52 \n| 53 \n| 127 \n| 190 \n| 235",
+      "statement": "2017年图34的35-44岁组样本量为127人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2017",
+      "period": "2017",
+      "population": "图34中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 127,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_005",
+      "source_id": "A26",
+      "locator": "L1276-L1281",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2017行 45-54列（L1280）；表头L1268-L1274",
+      "quote": "2017 \n| 52 \n| 53 \n| 127 \n| 190 \n| 235",
+      "statement": "2017年图34的45-54岁组样本量为190人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2017",
+      "period": "2017",
+      "population": "图34中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 190,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_006",
+      "source_id": "A26",
+      "locator": "L1276-L1281",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2017行 55+列（L1281）；表头L1268-L1274",
+      "quote": "2017 \n| 52 \n| 53 \n| 127 \n| 190 \n| 235",
+      "statement": "2017年图34的55+岁组样本量为235人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2017",
+      "period": "2017",
+      "population": "图34中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 235,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_007",
+      "source_id": "A26",
+      "locator": "L1283-L1288",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2018行 18-24列（L1284）；表头L1268-L1274",
+      "quote": "2018 \n| 50 \n| 68 \n| 129 \n| 199 \n| 269",
+      "statement": "2018年图34的18-24岁组样本量为50人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2018",
+      "period": "2018",
+      "population": "图34中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 50,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_008",
+      "source_id": "A26",
+      "locator": "L1283-L1288",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2018行 25-34列（L1285）；表头L1268-L1274",
+      "quote": "2018 \n| 50 \n| 68 \n| 129 \n| 199 \n| 269",
+      "statement": "2018年图34的25-34岁组样本量为68人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2018",
+      "period": "2018",
+      "population": "图34中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 68,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_009",
+      "source_id": "A26",
+      "locator": "L1283-L1288",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2018行 35-44列（L1286）；表头L1268-L1274",
+      "quote": "2018 \n| 50 \n| 68 \n| 129 \n| 199 \n| 269",
+      "statement": "2018年图34的35-44岁组样本量为129人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2018",
+      "period": "2018",
+      "population": "图34中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 129,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_010",
+      "source_id": "A26",
+      "locator": "L1283-L1288",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2018行 45-54列（L1287）；表头L1268-L1274",
+      "quote": "2018 \n| 50 \n| 68 \n| 129 \n| 199 \n| 269",
+      "statement": "2018年图34的45-54岁组样本量为199人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2018",
+      "period": "2018",
+      "population": "图34中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 199,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_011",
+      "source_id": "A26",
+      "locator": "L1283-L1288",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2018行 55+列（L1288）；表头L1268-L1274",
+      "quote": "2018 \n| 50 \n| 68 \n| 129 \n| 199 \n| 269",
+      "statement": "2018年图34的55+岁组样本量为269人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2018",
+      "period": "2018",
+      "population": "图34中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 269,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_012",
+      "source_id": "A26",
+      "locator": "L1290-L1295",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2019行 18-24列（L1291）；表头L1268-L1274",
+      "quote": "2019 \n| 56 \n| 101 \n| 159 \n| 223 \n| 261",
+      "statement": "2019年图34的18-24岁组样本量为56人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2019",
+      "period": "2019",
+      "population": "图34中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 56,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_013",
+      "source_id": "A26",
+      "locator": "L1290-L1295",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2019行 25-34列（L1292）；表头L1268-L1274",
+      "quote": "2019 \n| 56 \n| 101 \n| 159 \n| 223 \n| 261",
+      "statement": "2019年图34的25-34岁组样本量为101人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2019",
+      "period": "2019",
+      "population": "图34中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 101,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_014",
+      "source_id": "A26",
+      "locator": "L1290-L1295",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2019行 35-44列（L1293）；表头L1268-L1274",
+      "quote": "2019 \n| 56 \n| 101 \n| 159 \n| 223 \n| 261",
+      "statement": "2019年图34的35-44岁组样本量为159人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2019",
+      "period": "2019",
+      "population": "图34中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 159,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_015",
+      "source_id": "A26",
+      "locator": "L1290-L1295",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2019行 45-54列（L1294）；表头L1268-L1274",
+      "quote": "2019 \n| 56 \n| 101 \n| 159 \n| 223 \n| 261",
+      "statement": "2019年图34的45-54岁组样本量为223人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2019",
+      "period": "2019",
+      "population": "图34中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 223,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_016",
+      "source_id": "A26",
+      "locator": "L1290-L1295",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2019行 55+列（L1295）；表头L1268-L1274",
+      "quote": "2019 \n| 56 \n| 101 \n| 159 \n| 223 \n| 261",
+      "statement": "2019年图34的55+岁组样本量为261人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2019",
+      "period": "2019",
+      "population": "图34中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 261,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_017",
+      "source_id": "A26",
+      "locator": "L1297-L1302",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2020行 18-24列（L1298）；表头L1268-L1274",
+      "quote": "2020 \n| 55 \n| 104 \n| 168 \n| 176 \n| 264",
+      "statement": "2020年图34的18-24岁组样本量为55人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "图34中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 55,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_018",
+      "source_id": "A26",
+      "locator": "L1297-L1302",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2020行 25-34列（L1299）；表头L1268-L1274",
+      "quote": "2020 \n| 55 \n| 104 \n| 168 \n| 176 \n| 264",
+      "statement": "2020年图34的25-34岁组样本量为104人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "图34中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 104,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_019",
+      "source_id": "A26",
+      "locator": "L1297-L1302",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2020行 35-44列（L1300）；表头L1268-L1274",
+      "quote": "2020 \n| 55 \n| 104 \n| 168 \n| 176 \n| 264",
+      "statement": "2020年图34的35-44岁组样本量为168人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "图34中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 168,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_020",
+      "source_id": "A26",
+      "locator": "L1297-L1302",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2020行 45-54列（L1301）；表头L1268-L1274",
+      "quote": "2020 \n| 55 \n| 104 \n| 168 \n| 176 \n| 264",
+      "statement": "2020年图34的45-54岁组样本量为176人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "图34中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 176,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_021",
+      "source_id": "A26",
+      "locator": "L1297-L1302",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2020行 55+列（L1302）；表头L1268-L1274",
+      "quote": "2020 \n| 55 \n| 104 \n| 168 \n| 176 \n| 264",
+      "statement": "2020年图34的55+岁组样本量为264人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "图34中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 264,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_022",
+      "source_id": "A26",
+      "locator": "L1304-L1309",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2021行 18-24列（L1305）；表头L1268-L1274",
+      "quote": "2021 \n| 52 \n| 129 \n| 177 \n| 156 \n| 276",
+      "statement": "2021年图34的18-24岁组样本量为52人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "图34中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 52,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_023",
+      "source_id": "A26",
+      "locator": "L1304-L1309",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2021行 25-34列（L1306）；表头L1268-L1274",
+      "quote": "2021 \n| 52 \n| 129 \n| 177 \n| 156 \n| 276",
+      "statement": "2021年图34的25-34岁组样本量为129人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "图34中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 129,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_024",
+      "source_id": "A26",
+      "locator": "L1304-L1309",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2021行 35-44列（L1307）；表头L1268-L1274",
+      "quote": "2021 \n| 52 \n| 129 \n| 177 \n| 156 \n| 276",
+      "statement": "2021年图34的35-44岁组样本量为177人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "图34中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 177,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_025",
+      "source_id": "A26",
+      "locator": "L1304-L1309",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2021行 45-54列（L1308）；表头L1268-L1274",
+      "quote": "2021 \n| 52 \n| 129 \n| 177 \n| 156 \n| 276",
+      "statement": "2021年图34的45-54岁组样本量为156人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "图34中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 156,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_026",
+      "source_id": "A26",
+      "locator": "L1304-L1309",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2021行 55+列（L1309）；表头L1268-L1274",
+      "quote": "2021 \n| 52 \n| 129 \n| 177 \n| 156 \n| 276",
+      "statement": "2021年图34的55+岁组样本量为276人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "图34中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 276,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_027",
+      "source_id": "A26",
+      "locator": "L1311-L1316",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2022行 18-24列（L1312）；表头L1268-L1274",
+      "quote": "2022 \n| 217 \n| 181 \n| 217 \n| 188 \n| 230",
+      "statement": "2022年图34的18-24岁组样本量为217人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "图34中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 217,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_028",
+      "source_id": "A26",
+      "locator": "L1311-L1316",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2022行 25-34列（L1313）；表头L1268-L1274",
+      "quote": "2022 \n| 217 \n| 181 \n| 217 \n| 188 \n| 230",
+      "statement": "2022年图34的25-34岁组样本量为181人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "图34中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 181,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_029",
+      "source_id": "A26",
+      "locator": "L1311-L1316",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2022行 35-44列（L1314）；表头L1268-L1274",
+      "quote": "2022 \n| 217 \n| 181 \n| 217 \n| 188 \n| 230",
+      "statement": "2022年图34的35-44岁组样本量为217人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "图34中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 217,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_030",
+      "source_id": "A26",
+      "locator": "L1311-L1316",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2022行 45-54列（L1315）；表头L1268-L1274",
+      "quote": "2022 \n| 217 \n| 181 \n| 217 \n| 188 \n| 230",
+      "statement": "2022年图34的45-54岁组样本量为188人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "图34中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 188,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_031",
+      "source_id": "A26",
+      "locator": "L1311-L1316",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2022行 55+列（L1316）；表头L1268-L1274",
+      "quote": "2022 \n| 217 \n| 181 \n| 217 \n| 188 \n| 230",
+      "statement": "2022年图34的55+岁组样本量为230人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "图34中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 230,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_032",
+      "source_id": "A26",
+      "locator": "L1318-L1323",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2023行 18-24列（L1319）；表头L1268-L1274",
+      "quote": "2023 \n| 147 \n| 192 \n| 238 \n| 207 \n| 258",
+      "statement": "2023年图34的18-24岁组样本量为147人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "图34中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 147,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_033",
+      "source_id": "A26",
+      "locator": "L1318-L1323",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2023行 25-34列（L1320）；表头L1268-L1274",
+      "quote": "2023 \n| 147 \n| 192 \n| 238 \n| 207 \n| 258",
+      "statement": "2023年图34的25-34岁组样本量为192人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "图34中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 192,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_034",
+      "source_id": "A26",
+      "locator": "L1318-L1323",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2023行 35-44列（L1321）；表头L1268-L1274",
+      "quote": "2023 \n| 147 \n| 192 \n| 238 \n| 207 \n| 258",
+      "statement": "2023年图34的35-44岁组样本量为238人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "图34中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 238,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_035",
+      "source_id": "A26",
+      "locator": "L1318-L1323",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2023行 45-54列（L1322）；表头L1268-L1274",
+      "quote": "2023 \n| 147 \n| 192 \n| 238 \n| 207 \n| 258",
+      "statement": "2023年图34的45-54岁组样本量为207人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "图34中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 207,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_036",
+      "source_id": "A26",
+      "locator": "L1318-L1323",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2023行 55+列（L1323）；表头L1268-L1274",
+      "quote": "2023 \n| 147 \n| 192 \n| 238 \n| 207 \n| 258",
+      "statement": "2023年图34的55+岁组样本量为258人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "图34中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 258,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_037",
+      "source_id": "A26",
+      "locator": "L1325-L1330",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2024行 18-24列（L1326）；表头L1268-L1274",
+      "quote": "2024 \n| 247 \n| 309 \n| 302 \n| 241 \n| 275",
+      "statement": "2024年图34的18-24岁组样本量为247人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "period": "2024",
+      "population": "图34中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 247,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_038",
+      "source_id": "A26",
+      "locator": "L1325-L1330",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2024行 25-34列（L1327）；表头L1268-L1274",
+      "quote": "2024 \n| 247 \n| 309 \n| 302 \n| 241 \n| 275",
+      "statement": "2024年图34的25-34岁组样本量为309人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "period": "2024",
+      "population": "图34中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 309,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_039",
+      "source_id": "A26",
+      "locator": "L1325-L1330",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2024行 35-44列（L1328）；表头L1268-L1274",
+      "quote": "2024 \n| 247 \n| 309 \n| 302 \n| 241 \n| 275",
+      "statement": "2024年图34的35-44岁组样本量为302人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "period": "2024",
+      "population": "图34中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 302,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_040",
+      "source_id": "A26",
+      "locator": "L1325-L1330",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2024行 45-54列（L1329）；表头L1268-L1274",
+      "quote": "2024 \n| 247 \n| 309 \n| 302 \n| 241 \n| 275",
+      "statement": "2024年图34的45-54岁组样本量为241人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "period": "2024",
+      "population": "图34中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 241,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_041",
+      "source_id": "A26",
+      "locator": "L1325-L1330",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2024行 55+列（L1330）；表头L1268-L1274",
+      "quote": "2024 \n| 247 \n| 309 \n| 302 \n| 241 \n| 275",
+      "statement": "2024年图34的55+岁组样本量为275人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "period": "2024",
+      "population": "图34中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 275,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_042",
+      "source_id": "A26",
+      "locator": "L1332-L1337",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2025行 18-24列（L1333）；表头L1268-L1274",
+      "quote": "2025 \n| 234 \n| 299 \n| 246 \n| 191 \n| 336",
+      "statement": "2025年图34的18-24岁组样本量为234人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "图34中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 234,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_043",
+      "source_id": "A26",
+      "locator": "L1332-L1337",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2025行 25-34列（L1334）；表头L1268-L1274",
+      "quote": "2025 \n| 234 \n| 299 \n| 246 \n| 191 \n| 336",
+      "statement": "2025年图34的25-34岁组样本量为299人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "图34中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 299,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_044",
+      "source_id": "A26",
+      "locator": "L1332-L1337",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2025行 35-44列（L1335）；表头L1268-L1274",
+      "quote": "2025 \n| 234 \n| 299 \n| 246 \n| 191 \n| 336",
+      "statement": "2025年图34的35-44岁组样本量为246人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "图34中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 246,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_045",
+      "source_id": "A26",
+      "locator": "L1332-L1337",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2025行 45-54列（L1336）；表头L1268-L1274",
+      "quote": "2025 \n| 234 \n| 299 \n| 246 \n| 191 \n| 336",
+      "statement": "2025年图34的45-54岁组样本量为191人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "图34中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 191,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_046",
+      "source_id": "A26",
+      "locator": "L1332-L1337",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2025行 55+列（L1337）；表头L1268-L1274",
+      "quote": "2025 \n| 234 \n| 299 \n| 246 \n| 191 \n| 336",
+      "statement": "2025年图34的55+岁组样本量为336人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "图34中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 336,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_047",
+      "source_id": "A26",
+      "locator": "L1339-L1344",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2026行 18-24列（L1340）；表头L1268-L1274",
+      "quote": "2026 \n| 247 \n| 235 \n| 295 \n| 217 \n| 301",
+      "statement": "2026年图34的18-24岁组样本量为247人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "图34中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 247,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_048",
+      "source_id": "A26",
+      "locator": "L1339-L1344",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2026行 25-34列（L1341）；表头L1268-L1274",
+      "quote": "2026 \n| 247 \n| 235 \n| 295 \n| 217 \n| 301",
+      "statement": "2026年图34的25-34岁组样本量为235人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "图34中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 235,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_049",
+      "source_id": "A26",
+      "locator": "L1339-L1344",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2026行 35-44列（L1342）；表头L1268-L1274",
+      "quote": "2026 \n| 247 \n| 235 \n| 295 \n| 217 \n| 301",
+      "statement": "2026年图34的35-44岁组样本量为295人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "图34中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 295,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_050",
+      "source_id": "A26",
+      "locator": "L1339-L1344",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2026行 45-54列（L1343）；表头L1268-L1274",
+      "quote": "2026 \n| 247 \n| 235 \n| 295 \n| 217 \n| 301",
+      "statement": "2026年图34的45-54岁组样本量为217人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "图34中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 217,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_051",
+      "source_id": "A26",
+      "locator": "L1339-L1344",
+      "pinpoint": "Table 10. Sample sizes for Figure 34，2026行 55+列（L1344）；表头L1268-L1274",
+      "quote": "2026 \n| 247 \n| 235 \n| 295 \n| 217 \n| 301",
+      "statement": "2026年图34的55+岁组样本量为301人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "图34中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 301,
+      "unit": "人",
+      "header_fact_id": "A26_5_001",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_052",
+      "source_id": "A26",
+      "locator": "L1347-L1353",
+      "pinpoint": "Table 11. Sample sizes for Figure 53",
+      "quote": "Table 11.  Sample sizes for Figure 53\nYear \n| 18-24 \n| 25-34 \n| 35-44 \n| 45-54 \n| 55+",
+      "statement": "表11按年度和18–24、25–34、35–44、45–54、55岁及以上五个年龄组列出图53的样本量。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "按原表标题和列序识别样本量，不是使用率或人口估计。"
+    },
+    {
+      "fact_id": "A26_5_053",
+      "source_id": "A26",
+      "locator": "L1355-L1360",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2020行 18-24列（L1356）；表头L1347-L1353",
+      "quote": "2020 \n| 166 \n| 278 \n| 323 \n| 332 \n| 595",
+      "statement": "2020年图53的18-24岁组样本量为166人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "图53中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 166,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_054",
+      "source_id": "A26",
+      "locator": "L1355-L1360",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2020行 25-34列（L1357）；表头L1347-L1353",
+      "quote": "2020 \n| 166 \n| 278 \n| 323 \n| 332 \n| 595",
+      "statement": "2020年图53的25-34岁组样本量为278人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "图53中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 278,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_055",
+      "source_id": "A26",
+      "locator": "L1355-L1360",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2020行 35-44列（L1358）；表头L1347-L1353",
+      "quote": "2020 \n| 166 \n| 278 \n| 323 \n| 332 \n| 595",
+      "statement": "2020年图53的35-44岁组样本量为323人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "图53中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 323,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_056",
+      "source_id": "A26",
+      "locator": "L1355-L1360",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2020行 45-54列（L1359）；表头L1347-L1353",
+      "quote": "2020 \n| 166 \n| 278 \n| 323 \n| 332 \n| 595",
+      "statement": "2020年图53的45-54岁组样本量为332人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "图53中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 332,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_057",
+      "source_id": "A26",
+      "locator": "L1355-L1360",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2020行 55+列（L1360）；表头L1347-L1353",
+      "quote": "2020 \n| 166 \n| 278 \n| 323 \n| 332 \n| 595",
+      "statement": "2020年图53的55+岁组样本量为595人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2020",
+      "period": "2020",
+      "population": "图53中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 595,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_058",
+      "source_id": "A26",
+      "locator": "L1362-L1367",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2021行 18-24列（L1363）；表头L1347-L1353",
+      "quote": "2021 \n| 150 \n| 255 \n| 331 \n| 249 \n| 527",
+      "statement": "2021年图53的18-24岁组样本量为150人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "图53中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 150,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_059",
+      "source_id": "A26",
+      "locator": "L1362-L1367",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2021行 25-34列（L1364）；表头L1347-L1353",
+      "quote": "2021 \n| 150 \n| 255 \n| 331 \n| 249 \n| 527",
+      "statement": "2021年图53的25-34岁组样本量为255人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "图53中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 255,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_060",
+      "source_id": "A26",
+      "locator": "L1362-L1367",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2021行 35-44列（L1365）；表头L1347-L1353",
+      "quote": "2021 \n| 150 \n| 255 \n| 331 \n| 249 \n| 527",
+      "statement": "2021年图53的35-44岁组样本量为331人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "图53中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 331,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_061",
+      "source_id": "A26",
+      "locator": "L1362-L1367",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2021行 45-54列（L1366）；表头L1347-L1353",
+      "quote": "2021 \n| 150 \n| 255 \n| 331 \n| 249 \n| 527",
+      "statement": "2021年图53的45-54岁组样本量为249人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "图53中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 249,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_062",
+      "source_id": "A26",
+      "locator": "L1362-L1367",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2021行 55+列（L1367）；表头L1347-L1353",
+      "quote": "2021 \n| 150 \n| 255 \n| 331 \n| 249 \n| 527",
+      "statement": "2021年图53的55+岁组样本量为527人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "图53中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 527,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_063",
+      "source_id": "A26",
+      "locator": "L1369-L1374",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2022行 18-24列（L1370）；表头L1347-L1353",
+      "quote": "2022 \n| 329 \n| 281 \n| 350 \n| 289 \n| 502",
+      "statement": "2022年图53的18-24岁组样本量为329人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "图53中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 329,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_064",
+      "source_id": "A26",
+      "locator": "L1369-L1374",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2022行 25-34列（L1371）；表头L1347-L1353",
+      "quote": "2022 \n| 329 \n| 281 \n| 350 \n| 289 \n| 502",
+      "statement": "2022年图53的25-34岁组样本量为281人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "图53中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 281,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_065",
+      "source_id": "A26",
+      "locator": "L1369-L1374",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2022行 35-44列（L1372）；表头L1347-L1353",
+      "quote": "2022 \n| 329 \n| 281 \n| 350 \n| 289 \n| 502",
+      "statement": "2022年图53的35-44岁组样本量为350人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "图53中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 350,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_066",
+      "source_id": "A26",
+      "locator": "L1369-L1374",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2022行 45-54列（L1373）；表头L1347-L1353",
+      "quote": "2022 \n| 329 \n| 281 \n| 350 \n| 289 \n| 502",
+      "statement": "2022年图53的45-54岁组样本量为289人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "图53中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 289,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_067",
+      "source_id": "A26",
+      "locator": "L1369-L1374",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2022行 55+列（L1374）；表头L1347-L1353",
+      "quote": "2022 \n| 329 \n| 281 \n| 350 \n| 289 \n| 502",
+      "statement": "2022年图53的55+岁组样本量为502人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "图53中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 502,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_068",
+      "source_id": "A26",
+      "locator": "L1376-L1381",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2023行 18-24列（L1377）；表头L1347-L1353",
+      "quote": "2023 \n| 220 \n| 235 \n| 338 \n| 268 \n| 456",
+      "statement": "2023年图53的18-24岁组样本量为220人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "图53中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 220,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_069",
+      "source_id": "A26",
+      "locator": "L1376-L1381",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2023行 25-34列（L1378）；表头L1347-L1353",
+      "quote": "2023 \n| 220 \n| 235 \n| 338 \n| 268 \n| 456",
+      "statement": "2023年图53的25-34岁组样本量为235人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "图53中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 235,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_070",
+      "source_id": "A26",
+      "locator": "L1376-L1381",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2023行 35-44列（L1379）；表头L1347-L1353",
+      "quote": "2023 \n| 220 \n| 235 \n| 338 \n| 268 \n| 456",
+      "statement": "2023年图53的35-44岁组样本量为338人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "图53中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 338,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_071",
+      "source_id": "A26",
+      "locator": "L1376-L1381",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2023行 45-54列（L1380）；表头L1347-L1353",
+      "quote": "2023 \n| 220 \n| 235 \n| 338 \n| 268 \n| 456",
+      "statement": "2023年图53的45-54岁组样本量为268人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "图53中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 268,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_072",
+      "source_id": "A26",
+      "locator": "L1376-L1381",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2023行 55+列（L1381）；表头L1347-L1353",
+      "quote": "2023 \n| 220 \n| 235 \n| 338 \n| 268 \n| 456",
+      "statement": "2023年图53的55+岁组样本量为456人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "图53中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 456,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_073",
+      "source_id": "A26",
+      "locator": "L1383-L1388",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2024行 18-24列（L1384）；表头L1347-L1353",
+      "quote": "2024 \n| 280 \n| 369 \n| 321 \n| 259 \n| 466",
+      "statement": "2024年图53的18-24岁组样本量为280人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "period": "2024",
+      "population": "图53中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 280,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_074",
+      "source_id": "A26",
+      "locator": "L1383-L1388",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2024行 25-34列（L1385）；表头L1347-L1353",
+      "quote": "2024 \n| 280 \n| 369 \n| 321 \n| 259 \n| 466",
+      "statement": "2024年图53的25-34岁组样本量为369人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "period": "2024",
+      "population": "图53中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 369,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_075",
+      "source_id": "A26",
+      "locator": "L1383-L1388",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2024行 35-44列（L1386）；表头L1347-L1353",
+      "quote": "2024 \n| 280 \n| 369 \n| 321 \n| 259 \n| 466",
+      "statement": "2024年图53的35-44岁组样本量为321人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "period": "2024",
+      "population": "图53中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 321,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_076",
+      "source_id": "A26",
+      "locator": "L1383-L1388",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2024行 45-54列（L1387）；表头L1347-L1353",
+      "quote": "2024 \n| 280 \n| 369 \n| 321 \n| 259 \n| 466",
+      "statement": "2024年图53的45-54岁组样本量为259人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "period": "2024",
+      "population": "图53中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 259,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_077",
+      "source_id": "A26",
+      "locator": "L1383-L1388",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2024行 55+列（L1388）；表头L1347-L1353",
+      "quote": "2024 \n| 280 \n| 369 \n| 321 \n| 259 \n| 466",
+      "statement": "2024年图53的55+岁组样本量为466人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "period": "2024",
+      "population": "图53中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 466,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_078",
+      "source_id": "A26",
+      "locator": "L1390-L1395",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2025行 18-24列（L1391）；表头L1347-L1353",
+      "quote": "2025 \n| 294 \n| 340 \n| 283 \n| 230 \n| 481",
+      "statement": "2025年图53的18-24岁组样本量为294人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "图53中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 294,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_079",
+      "source_id": "A26",
+      "locator": "L1390-L1395",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2025行 25-34列（L1392）；表头L1347-L1353",
+      "quote": "2025 \n| 294 \n| 340 \n| 283 \n| 230 \n| 481",
+      "statement": "2025年图53的25-34岁组样本量为340人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "图53中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 340,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_080",
+      "source_id": "A26",
+      "locator": "L1390-L1395",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2025行 35-44列（L1393）；表头L1347-L1353",
+      "quote": "2025 \n| 294 \n| 340 \n| 283 \n| 230 \n| 481",
+      "statement": "2025年图53的35-44岁组样本量为283人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "图53中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 283,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_081",
+      "source_id": "A26",
+      "locator": "L1390-L1395",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2025行 45-54列（L1394）；表头L1347-L1353",
+      "quote": "2025 \n| 294 \n| 340 \n| 283 \n| 230 \n| 481",
+      "statement": "2025年图53的45-54岁组样本量为230人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "图53中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 230,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_082",
+      "source_id": "A26",
+      "locator": "L1390-L1395",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2025行 55+列（L1395）；表头L1347-L1353",
+      "quote": "2025 \n| 294 \n| 340 \n| 283 \n| 230 \n| 481",
+      "statement": "2025年图53的55+岁组样本量为481人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2025",
+      "period": "2025",
+      "population": "图53中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 481,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_083",
+      "source_id": "A26",
+      "locator": "L1397-L1402",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2026行 18-24列（L1398）；表头L1347-L1353",
+      "quote": "2026 \n| 328 \n| 210 \n| 235 \n| 231 \n| 427",
+      "statement": "2026年图53的18-24岁组样本量为328人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "图53中18-24岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 328,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_084",
+      "source_id": "A26",
+      "locator": "L1397-L1402",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2026行 25-34列（L1399）；表头L1347-L1353",
+      "quote": "2026 \n| 328 \n| 210 \n| 235 \n| 231 \n| 427",
+      "statement": "2026年图53的25-34岁组样本量为210人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "图53中25-34岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 210,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_085",
+      "source_id": "A26",
+      "locator": "L1397-L1402",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2026行 35-44列（L1400）；表头L1347-L1353",
+      "quote": "2026 \n| 328 \n| 210 \n| 235 \n| 231 \n| 427",
+      "statement": "2026年图53的35-44岁组样本量为235人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "图53中35-44岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 235,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_086",
+      "source_id": "A26",
+      "locator": "L1397-L1402",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2026行 45-54列（L1401）；表头L1347-L1353",
+      "quote": "2026 \n| 328 \n| 210 \n| 235 \n| 231 \n| 427",
+      "statement": "2026年图53的45-54岁组样本量为231人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "图53中45-54岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 231,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_087",
+      "source_id": "A26",
+      "locator": "L1397-L1402",
+      "pinpoint": "Table 11. Sample sizes for Figure 53，2026行 55+列（L1402）；表头L1347-L1353",
+      "quote": "2026 \n| 328 \n| 210 \n| 235 \n| 231 \n| 427",
+      "statement": "2026年图53的55+岁组样本量为427人。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "period": "2026",
+      "population": "图53中55+岁成人（筛选条件未载）",
+      "denominator": "不适用：样本数本身，不是比例；总体基数未载",
+      "value": 427,
+      "unit": "人",
+      "header_fact_id": "A26_5_052",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据ASH表格按列读取；是否加权、缺失处理和具体图示人群未载。"
+    },
+    {
+      "fact_id": "A26_5_088",
+      "source_id": "A26",
+      "locator": "L1407",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "Since the ASH-commissioned Smokefree GB survey first started, there have been a number of other surveys which have gathered data on e-cigarette use. The Smoking Toolkit Study is probably the most extensive of these and tracks both smoking and vaping throughout the year.[21] The study started in England in January 2007 and expanded to Scotland and Wales in December 2020. The countries’ surveys are reported separately rather than together as Great Britain, and only the England data are discussed here.",
+      "statement": "Smoking Toolkit Study（STS）全年跟踪吸烟及电子烟使用情况。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查方法",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH附录3对调查的比较，未核STS原始数据及各调查抽样、加权和问题差异。"
+    },
+    {
+      "fact_id": "A26_5_089",
+      "source_id": "A26",
+      "locator": "L1407",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "Since the ASH-commissioned Smokefree GB survey first started, there have been a number of other surveys which have gathered data on e-cigarette use. The Smoking Toolkit Study is probably the most extensive of these and tracks both smoking and vaping throughout the year.[21] The study started in England in January 2007 and expanded to Scotland and Wales in December 2020. The countries’ surveys are reported separately rather than together as Great Britain, and only the England data are discussed here.",
+      "statement": "Smoking Toolkit Study于2007年1月在英格兰启动。",
+      "jurisdiction": "英格兰（England）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查方法",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2007-01",
+      "event_type": "调查覆盖变动",
+      "legal_status": "不适用：调查历史事件"
+    },
+    {
+      "fact_id": "A26_5_090",
+      "source_id": "A26",
+      "locator": "L1407",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "Since the ASH-commissioned Smokefree GB survey first started, there have been a number of other surveys which have gathered data on e-cigarette use. The Smoking Toolkit Study is probably the most extensive of these and tracks both smoking and vaping throughout the year.[21] The study started in England in January 2007 and expanded to Scotland and Wales in December 2020. The countries’ surveys are reported separately rather than together as Great Britain, and only the England data are discussed here.",
+      "statement": "Smoking Toolkit Study于2020年12月扩展到苏格兰和威尔士。",
+      "jurisdiction": "苏格兰（Scotland）及威尔士（Wales）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查方法",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2020-12",
+      "event_type": "调查覆盖变动",
+      "legal_status": "不适用：调查历史事件"
+    },
+    {
+      "fact_id": "A26_5_091",
+      "source_id": "A26",
+      "locator": "L1407",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "Since the ASH-commissioned Smokefree GB survey first started, there have been a number of other surveys which have gathered data on e-cigarette use. The Smoking Toolkit Study is probably the most extensive of these and tracks both smoking and vaping throughout the year.[21] The study started in England in January 2007 and expanded to Scotland and Wales in December 2020. The countries’ surveys are reported separately rather than together as Great Britain, and only the England data are discussed here.",
+      "statement": "STS分地区报告，不汇总为大不列颠；ASH附录3仅讨论其英格兰数据。",
+      "jurisdiction": "ASH：大不列颠；STS：仅英格兰",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查方法",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH附录3对调查的比较，未核STS原始数据及各调查抽样、加权和问题差异。"
+    },
+    {
+      "fact_id": "A26_5_092",
+      "source_id": "A26",
+      "locator": "L1408",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "The trends are similar in both surveys,[22] although the vaping prevalence among never smokers has always been a little lower in the ASH survey. However, both surveys find a similar trend over time, with an increase in vaping among never smokers in 2023-2024. The surveys differ in the rates of vaping among younger adults, with the STS finding a higher overall rate of vaping among 16-24s. Differences are likely due to different sampling methods, question design or collection methods. For further information see the  Smoking Toolkit Study .",
+      "statement": "ASH调查中从未吸烟者的电子烟使用率一直略低于STS英格兰数据。",
+      "jurisdiction": "ASH：大不列颠；STS：仅英格兰",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查比较",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH附录3对调查的比较，未核STS原始数据及各调查抽样、加权和问题差异。"
+    },
+    {
+      "fact_id": "A26_5_093",
+      "source_id": "A26",
+      "locator": "L1408",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "The trends are similar in both surveys,[22] although the vaping prevalence among never smokers has always been a little lower in the ASH survey. However, both surveys find a similar trend over time, with an increase in vaping among never smokers in 2023-2024. The surveys differ in the rates of vaping among younger adults, with the STS finding a higher overall rate of vaping among 16-24s. Differences are likely due to different sampling methods, question design or collection methods. For further information see the  Smoking Toolkit Study .",
+      "statement": "ASH和STS均观察到2023至2024年从未吸烟者的电子烟使用率上升。",
+      "jurisdiction": "ASH：大不列颠；STS：仅英格兰",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查比较",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH附录3对调查的比较，未核STS原始数据及各调查抽样、加权和问题差异。"
+    },
+    {
+      "fact_id": "A26_5_094",
+      "source_id": "A26",
+      "locator": "L1408",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "The trends are similar in both surveys,[22] although the vaping prevalence among never smokers has always been a little lower in the ASH survey. However, both surveys find a similar trend over time, with an increase in vaping among never smokers in 2023-2024. The surveys differ in the rates of vaping among younger adults, with the STS finding a higher overall rate of vaping among 16-24s. Differences are likely due to different sampling methods, question design or collection methods. For further information see the  Smoking Toolkit Study .",
+      "statement": "ASH称STS测得的16–24岁人群总体电子烟使用率较高；本段未给出ASH完全同龄组的数值。",
+      "jurisdiction": "ASH：大不列颠；STS：仅英格兰",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查比较",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH附录3对调查的比较，未核STS原始数据及各调查抽样、加权和问题差异。"
+    },
+    {
+      "fact_id": "A26_5_095",
+      "source_id": "A26",
+      "locator": "L1408",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "The trends are similar in both surveys,[22] although the vaping prevalence among never smokers has always been a little lower in the ASH survey. However, both surveys find a similar trend over time, with an increase in vaping among never smokers in 2023-2024. The surveys differ in the rates of vaping among younger adults, with the STS finding a higher overall rate of vaping among 16-24s. Differences are likely due to different sampling methods, question design or collection methods. For further information see the  Smoking Toolkit Study .",
+      "statement": "ASH认为抽样、问题设计或数据收集方式的差异可能解释调查结果差异，并未验证具体原因。",
+      "jurisdiction": "ASH：大不列颠；STS：仅英格兰",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查比较",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH附录3对调查的比较，未核STS原始数据及各调查抽样、加权和问题差异。"
+    },
+    {
+      "fact_id": "A26_5_096",
+      "source_id": "A26",
+      "locator": "L1409",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "Another major survey covering vaping in GB is the Annual Population Survey, conducted by the ONS. In 2024, their most recent survey at the time of publication, they found that “Around 2.7% of those who had never smoked reported using an e-cigarette daily or occasionally.”, which is an increase from 1.5% in 2021.[23] Like the STS, this rate is higher than was found in the 2021-2023 ASH surveys (0.7%, 1.3% and 1.1% respectively). However, all three surveys do find a significant increase of vaping among never smokers over the period 2021-2023/4.",
+      "statement": "ONS年度人口调查（Annual Population Survey）中，2024年从未吸烟者自报每天或偶尔使用电子烟的比例为约2.7%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查比较",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2024",
+      "period": "2024",
+      "population": "ONS年度人口调查（Annual Population Survey）中的从未吸烟者",
+      "denominator": "该年度该调查从未吸烟者，人数及缺失处理未载",
+      "value": 2.7,
+      "unit": "%",
+      "dataset_id": "ONS-Annual-Population-Survey",
+      "method": "ASH转述ONS数据[23]，未核原表。2024年为约数。加权方式未载。"
+    },
+    {
+      "fact_id": "A26_5_097",
+      "source_id": "A26",
+      "locator": "L1409",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "Another major survey covering vaping in GB is the Annual Population Survey, conducted by the ONS. In 2024, their most recent survey at the time of publication, they found that “Around 2.7% of those who had never smoked reported using an e-cigarette daily or occasionally.”, which is an increase from 1.5% in 2021.[23] Like the STS, this rate is higher than was found in the 2021-2023 ASH surveys (0.7%, 1.3% and 1.1% respectively). However, all three surveys do find a significant increase of vaping among never smokers over the period 2021-2023/4.",
+      "statement": "ONS年度人口调查（Annual Population Survey）中，2021年从未吸烟者使用电子烟的比例为1.5%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查比较",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "ONS年度人口调查（Annual Population Survey）中的从未吸烟者",
+      "denominator": "该年度该调查从未吸烟者，人数及缺失处理未载",
+      "value": 1.5,
+      "unit": "%",
+      "dataset_id": "ONS-Annual-Population-Survey",
+      "method": "ASH转述ONS数据[23]，未核原表。本句未单列该年使用频率定义。加权方式未载。"
+    },
+    {
+      "fact_id": "A26_5_098",
+      "source_id": "A26",
+      "locator": "L1409",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "Another major survey covering vaping in GB is the Annual Population Survey, conducted by the ONS. In 2024, their most recent survey at the time of publication, they found that “Around 2.7% of those who had never smoked reported using an e-cigarette daily or occasionally.”, which is an increase from 1.5% in 2021.[23] Like the STS, this rate is higher than was found in the 2021-2023 ASH surveys (0.7%, 1.3% and 1.1% respectively). However, all three surveys do find a significant increase of vaping among never smokers over the period 2021-2023/4.",
+      "statement": "ASH调查中，2021年从未吸烟者使用电子烟的比例为0.7%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查比较",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2021",
+      "period": "2021",
+      "population": "ASH调查中的从未吸烟者",
+      "denominator": "该年度该调查从未吸烟者，人数及缺失处理未载",
+      "value": 0.7,
+      "unit": "%",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "ASH按2021、2022、2023年顺序列值。本句未单列该年使用频率定义。加权方式未载。"
+    },
+    {
+      "fact_id": "A26_5_099",
+      "source_id": "A26",
+      "locator": "L1409",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "Another major survey covering vaping in GB is the Annual Population Survey, conducted by the ONS. In 2024, their most recent survey at the time of publication, they found that “Around 2.7% of those who had never smoked reported using an e-cigarette daily or occasionally.”, which is an increase from 1.5% in 2021.[23] Like the STS, this rate is higher than was found in the 2021-2023 ASH surveys (0.7%, 1.3% and 1.1% respectively). However, all three surveys do find a significant increase of vaping among never smokers over the period 2021-2023/4.",
+      "statement": "ASH调查中，2022年从未吸烟者使用电子烟的比例为1.3%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查比较",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022",
+      "population": "ASH调查中的从未吸烟者",
+      "denominator": "该年度该调查从未吸烟者，人数及缺失处理未载",
+      "value": 1.3,
+      "unit": "%",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "ASH按2021、2022、2023年顺序列值。本句未单列该年使用频率定义。加权方式未载。"
+    },
+    {
+      "fact_id": "A26_5_100",
+      "source_id": "A26",
+      "locator": "L1409",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "Another major survey covering vaping in GB is the Annual Population Survey, conducted by the ONS. In 2024, their most recent survey at the time of publication, they found that “Around 2.7% of those who had never smoked reported using an e-cigarette daily or occasionally.”, which is an increase from 1.5% in 2021.[23] Like the STS, this rate is higher than was found in the 2021-2023 ASH surveys (0.7%, 1.3% and 1.1% respectively). However, all three surveys do find a significant increase of vaping among never smokers over the period 2021-2023/4.",
+      "statement": "ASH调查中，2023年从未吸烟者使用电子烟的比例为1.1%。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查比较",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023",
+      "population": "ASH调查中的从未吸烟者",
+      "denominator": "该年度该调查从未吸烟者，人数及缺失处理未载",
+      "value": 1.1,
+      "unit": "%",
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "ASH按2021、2022、2023年顺序列值。本句未单列该年使用频率定义。加权方式未载。"
+    },
+    {
+      "fact_id": "A26_5_101",
+      "source_id": "A26",
+      "locator": "L1409",
+      "pinpoint": "Appendix 3: Comparison with other surveys (ONS, STS)",
+      "quote": "Another major survey covering vaping in GB is the Annual Population Survey, conducted by the ONS. In 2024, their most recent survey at the time of publication, they found that “Around 2.7% of those who had never smoked reported using an e-cigarette daily or occasionally.”, which is an increase from 1.5% in 2021.[23] Like the STS, this rate is higher than was found in the 2021-2023 ASH surveys (0.7%, 1.3% and 1.1% respectively). However, all three surveys do find a significant increase of vaping among never smokers over the period 2021-2023/4.",
+      "statement": "ASH称三项调查均显示从2021年到2023年或2024年，从未吸烟者的电子烟使用率显著上升。",
+      "jurisdiction": "ASH：大不列颠；STS：仅英格兰；ONS：大不列颠",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查比较",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "作者对ASH、STS、ONS的归纳；各调查终年不完全一致，显著性检验及置信区间未载。"
+    },
+    {
+      "fact_id": "A26_5_102",
+      "source_id": "A26",
+      "locator": "L1414",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "From the 1st June 2025, disposable vapes have been banned. The 2026 wave of this survey was the first ASH survey conducted since this regulation came into force. The Tobacco and Vapes Bill has been passed and is due to come into force on 1st Jan 2027.",
+      "statement": "据ASH，一次性电子烟禁令自2025年6月1日起实施；本段未指明被禁止的具体行为。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "监管沿革",
+      "topics": [
+        "single-use"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "summary",
+        "features"
+      ],
+      "kind": "event",
+      "date": "2025-06-01",
+      "event_type": "禁令实施",
+      "legal_status": "ASH二手摘要称已实施；截至截点的法定范围、修订及效力未核"
+    },
+    {
+      "fact_id": "A26_5_103",
+      "source_id": "A26",
+      "locator": "L1414",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "From the 1st June 2025, disposable vapes have been banned. The 2026 wave of this survey was the first ASH survey conducted since this regulation came into force. The Tobacco and Vapes Bill has been passed and is due to come into force on 1st Jan 2027.",
+      "statement": "ASH称2026年这一轮调查是一次性电子烟禁令实施后首次开展的ASH调查。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "监管沿革",
+      "topics": [
+        "single-use",
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "ASH自述调查时序，不据此推断政策效果。"
+    },
+    {
+      "fact_id": "A26_5_104",
+      "source_id": "A26",
+      "locator": "L1414",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "From the 1st June 2025, disposable vapes have been banned. The 2026 wave of this survey was the first ASH survey conducted since this regulation came into force. The Tobacco and Vapes Bill has been passed and is due to come into force on 1st Jan 2027.",
+      "statement": "ASH称《烟草与电子烟法案》（Tobacco and Vapes Bill）已获通过，未列通过日期。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "监管沿革",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH监管摘要，未核所引原文。"
+    },
+    {
+      "fact_id": "A26_5_105",
+      "source_id": "A26",
+      "locator": "L1414",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "From the 1st June 2025, disposable vapes have been banned. The 2026 wave of this survey was the first ASH survey conducted since this regulation came into force. The Tobacco and Vapes Bill has been passed and is due to come into force on 1st Jan 2027.",
+      "statement": "据ASH，《烟草与电子烟法案》（Tobacco and Vapes Bill）预计于2027年1月1日生效。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "监管沿革",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "outlook"
+      ],
+      "kind": "event",
+      "date": "2027-01-01",
+      "event_type": "预计生效",
+      "legal_status": "据ASH已通过、预计生效；未核正式法名及分条启动安排"
+    },
+    {
+      "fact_id": "A26_5_106",
+      "source_id": "A26",
+      "locator": "L1415",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "In 2015, a minimum age of sale for e-cigarettes of 18 was introduced, making it illegal to sell e-cigarettes containing nicotine to under 18s or to purchase them on behalf of under 18s.[24]",
+      "statement": "据ASH，2015年引入18岁电子烟最低销售年龄。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "含尼古丁电子烟",
+      "family": "监管沿革",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2015",
+      "event_type": "引入年龄门槛",
+      "legal_status": "ASH二手摘要称已实施；截至截点的法定范围、修订及效力未核"
+    },
+    {
+      "fact_id": "A26_5_107",
+      "source_id": "A26",
+      "locator": "L1416",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "From 20th May 2016, a regulatory framework for e-cigarettes was introduced in the UK under the EU Tobacco Products Directive (TPD) Article 20.14 The regulations are due to be updated and strengthened following a review in 2023, but the timescale and content of the revised regulations has still to be decided at time of publication of this factsheet.",
+      "statement": "据ASH，英国自2016年5月20日起依据欧盟《烟草制品指令》（TPD）引入电子烟监管框架；原文条次写作“Article 20.14”。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "监管沿革",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2016-05-20",
+      "event_type": "引入监管框架",
+      "legal_status": "ASH二手摘要称已实施；截至截点的法定范围、修订及效力未核"
+    },
+    {
+      "fact_id": "A26_5_108",
+      "source_id": "A26",
+      "locator": "L1416",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "From 20th May 2016, a regulatory framework for e-cigarettes was introduced in the UK under the EU Tobacco Products Directive (TPD) Article 20.14 The regulations are due to be updated and strengthened following a review in 2023, but the timescale and content of the revised regulations has still to be decided at time of publication of this factsheet.",
+      "statement": "ASH称2023年审查后计划更新并加强规则，但资料发布时修订时间表和内容尚未确定。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "监管沿革",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "needs",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH监管摘要，未核所引原文。"
+    },
+    {
+      "fact_id": "A26_5_109",
+      "source_id": "A26",
+      "locator": "L1417",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "In line with the TPD since 2016 the advertising or promotion, directly or indirectly, of electronic cigarettes and re-fill containers on a number of media platforms, including on television, radio, newspapers and magazines, was prohibited. The only advertising still allowed is at point of sale and other local advertising such as on billboards and public transport.",
+      "statement": "据ASH，自2016年起多种媒体上的电子烟及补充容器直接或间接广告或推广受到禁止。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "监管沿革",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2016",
+      "event_type": "媒体广告禁令实施",
+      "legal_status": "ASH二手摘要称已实施；截至截点的法定范围、修订及效力未核"
+    },
+    {
+      "fact_id": "A26_5_110",
+      "source_id": "A26",
+      "locator": "L1418",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "The new product rules under the TPD for electronic cigarettes introduced a notification process for manufacturers and importers in May 2016.[25] See below for a summary of the key product standards:",
+      "statement": "据ASH，2016年5月为电子烟制造商及进口商引入通报程序。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "监管沿革",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2016-05",
+      "event_type": "引入通报程序",
+      "legal_status": "ASH二手摘要称已实施；截至截点的法定范围、修订及效力未核"
+    },
+    {
+      "fact_id": "A26_5_111",
+      "source_id": "A26",
+      "locator": "L1415",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "In 2015, a minimum age of sale for e-cigarettes of 18 was introduced, making it illegal to sell e-cigarettes containing nicotine to under 18s or to purchase them on behalf of under 18s.[24]",
+      "statement": "据ASH监管摘要，不得向未满18岁者销售含尼古丁电子烟。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "含尼古丁电子烟",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "禁止销售",
+      "conditions": "购买者未满18岁",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核",
+      "value": 18,
+      "unit": "岁"
+    },
+    {
+      "fact_id": "A26_5_112",
+      "source_id": "A26",
+      "locator": "L1415",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "In 2015, a minimum age of sale for e-cigarettes of 18 was introduced, making it illegal to sell e-cigarettes containing nicotine to under 18s or to purchase them on behalf of under 18s.[24]",
+      "statement": "据ASH监管摘要，不得代未满18岁者购买含尼古丁电子烟。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "含尼古丁电子烟",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "代购者",
+      "action": "禁止代购",
+      "conditions": "为未满18岁者购买",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核",
+      "value": 18,
+      "unit": "岁"
+    },
+    {
+      "fact_id": "A26_5_113",
+      "source_id": "A26",
+      "locator": "L1417",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "In line with the TPD since 2016 the advertising or promotion, directly or indirectly, of electronic cigarettes and re-fill containers on a number of media platforms, including on television, radio, newspapers and magazines, was prohibited. The only advertising still allowed is at point of sale and other local advertising such as on billboards and public transport.",
+      "statement": "据ASH监管摘要，禁止在包括电视、广播、报纸及杂志在内的多种媒体上直接或间接为电子烟及补充容器做广告或推广。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "广告与推广",
+      "topics": [
+        "advertising"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "广告或推广者（具体责任人未载）",
+      "action": "禁止直接或间接广告或推广",
+      "conditions": "自2016年起；媒体列举非穷尽",
+      "exceptions": "同段称仅允许销售点广告及其他本地广告（例如广告牌和公共交通广告）",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核"
+    },
+    {
+      "fact_id": "A26_5_114",
+      "source_id": "A26",
+      "locator": "L1417",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations",
+      "quote": "In line with the TPD since 2016 the advertising or promotion, directly or indirectly, of electronic cigarettes and re-fill containers on a number of media platforms, including on television, radio, newspapers and magazines, was prohibited. The only advertising still allowed is at point of sale and other local advertising such as on billboards and public transport.",
+      "statement": "据ASH监管摘要，仍获允许的广告仅限于销售点广告及其他本地广告（例如广告牌和公共交通广告）。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "广告与推广",
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "广告或推广者（具体责任人未载）",
+      "action": "允许指定场景广告",
+      "conditions": "销售点或其他本地广告；不等于允许所有推广方式",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核"
+    },
+    {
+      "fact_id": "A26_5_115",
+      "source_id": "A26",
+      "locator": "L1420",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations / Nicotine strength of e-liquid",
+      "quote": "Electronic cigarettes which contain up to 20 mg per ml of nicotine are regulated as consumer products.",
+      "statement": "据ASH监管摘要，尼古丁浓度不超过20 mg/ml的电子烟按消费品监管。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "产品分类与准入",
+      "topics": [
+        "classification",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "监管机关（本句未指明）",
+      "action": "按消费品监管",
+      "conditions": "烟液尼古丁浓度≤20 mg/ml",
+      "exceptions": "L1422另述零尼古丁产品不纳入TPD",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核",
+      "value": 20,
+      "unit": "mg/ml"
+    },
+    {
+      "fact_id": "A26_5_116",
+      "source_id": "A26",
+      "locator": "L1421",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations / Nicotine strength of e-liquid",
+      "quote": "Products containing over 20mg per ml of nicotine cannot be sold unless they have a medicinal licence.[26]",
+      "statement": "据ASH监管摘要，尼古丁浓度超过20 mg/ml的产品未经药品许可不得销售。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "含尼古丁电子烟",
+      "family": "产品分类与准入",
+      "topics": [
+        "access",
+        "technical",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "无药品许可不得销售",
+      "conditions": "尼古丁浓度>20 mg/ml",
+      "exceptions": "取得药品许可（medicinal licence）；不表示免除其他条件",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核",
+      "value": 20,
+      "unit": "mg/ml"
+    },
+    {
+      "fact_id": "A26_5_117",
+      "source_id": "A26",
+      "locator": "L1422",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations / Nicotine strength of e-liquid",
+      "quote": "Zero nicotine products are not included in the TPD and do not require a medicinal licence.",
+      "statement": "据ASH监管摘要，零尼古丁产品未纳入TPD。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "零尼古丁产品",
+      "family": "产品分类与准入",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "产品责任主体（摘要未明确）",
+      "action": "排除在TPD范围外",
+      "conditions": "零尼古丁；不推及其他法规",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核"
+    },
+    {
+      "fact_id": "A26_5_118",
+      "source_id": "A26",
+      "locator": "L1422",
+      "pinpoint": "Appendix 4: Regulatory summary / E-cigarette regulations / Nicotine strength of e-liquid",
+      "quote": "Zero nicotine products are not included in the TPD and do not require a medicinal licence.",
+      "statement": "据ASH监管摘要，零尼古丁产品无需药品许可。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "零尼古丁产品",
+      "family": "产品分类与准入",
+      "topics": [
+        "classification",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "产品责任主体（摘要未明确）",
+      "action": "无需药品许可",
+      "conditions": "零尼古丁；不推及其他法规",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核"
+    },
+    {
+      "fact_id": "A26_5_119",
+      "source_id": "A26",
+      "locator": "L1424",
+      "pinpoint": "Appendix 4: Regulatory summary / Quantity of e-liquid",
+      "quote": "Disposable electronic cigarettes, cartridges and tanks can contain a maximum of 2ml of e-liquid, while dedicated refill containers can contain up to 10ml.",
+      "statement": "据ASH监管摘要，一次性电子烟（disposable vapes）的烟液容量上限为2 ml。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "容量标准",
+      "topics": [
+        "technical",
+        "single-use"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "产品责任主体（摘要未明确）",
+      "action": "限制烟液容量",
+      "conditions": "TPD产品标准摘要；不据容量规定推断准许销售，零尼古丁产品见L1422",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核",
+      "value": 2,
+      "unit": "ml"
+    },
+    {
+      "fact_id": "A26_5_120",
+      "source_id": "A26",
+      "locator": "L1424",
+      "pinpoint": "Appendix 4: Regulatory summary / Quantity of e-liquid",
+      "quote": "Disposable electronic cigarettes, cartridges and tanks can contain a maximum of 2ml of e-liquid, while dedicated refill containers can contain up to 10ml.",
+      "statement": "据ASH监管摘要，烟弹（cartridges）的烟液容量上限为2 ml。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "烟弹（cartridges）",
+      "family": "容量标准",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "产品责任主体（摘要未明确）",
+      "action": "限制烟液容量",
+      "conditions": "TPD产品标准摘要；不据容量规定推断准许销售，零尼古丁产品见L1422",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核",
+      "value": 2,
+      "unit": "ml"
+    },
+    {
+      "fact_id": "A26_5_121",
+      "source_id": "A26",
+      "locator": "L1424",
+      "pinpoint": "Appendix 4: Regulatory summary / Quantity of e-liquid",
+      "quote": "Disposable electronic cigarettes, cartridges and tanks can contain a maximum of 2ml of e-liquid, while dedicated refill containers can contain up to 10ml.",
+      "statement": "据ASH监管摘要，储液罐（tanks）的烟液容量上限为2 ml。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "储液罐（tanks）",
+      "family": "容量标准",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "产品责任主体（摘要未明确）",
+      "action": "限制烟液容量",
+      "conditions": "TPD产品标准摘要；不据容量规定推断准许销售，零尼古丁产品见L1422",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核",
+      "value": 2,
+      "unit": "ml"
+    },
+    {
+      "fact_id": "A26_5_122",
+      "source_id": "A26",
+      "locator": "L1424",
+      "pinpoint": "Appendix 4: Regulatory summary / Quantity of e-liquid",
+      "quote": "Disposable electronic cigarettes, cartridges and tanks can contain a maximum of 2ml of e-liquid, while dedicated refill containers can contain up to 10ml.",
+      "statement": "据ASH监管摘要，专用补充容器（dedicated refill containers）的烟液容量上限为10 ml。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "专用补充容器（dedicated refill containers）",
+      "family": "容量标准",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "产品责任主体（摘要未明确）",
+      "action": "限制烟液容量",
+      "conditions": "TPD产品标准摘要；不据容量规定推断准许销售，零尼古丁产品见L1422",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核",
+      "value": 10,
+      "unit": "ml"
+    },
+    {
+      "fact_id": "A26_5_123",
+      "source_id": "A26",
+      "locator": "L1426",
+      "pinpoint": "Appendix 4: Regulatory summary / Safety",
+      "quote": "Products must be child-resistant and tamper evident.",
+      "statement": "据ASH监管摘要，产品须具备儿童防护设计（child-resistant）。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "安全与包装",
+      "topics": [
+        "technical",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "产品责任主体（摘要未明确）",
+      "action": "须具备儿童防护设计（child-resistant）",
+      "conditions": "TPD产品标准摘要；具体部件及覆盖范围未载，零尼古丁产品见L1422",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核"
+    },
+    {
+      "fact_id": "A26_5_124",
+      "source_id": "A26",
+      "locator": "L1426",
+      "pinpoint": "Appendix 4: Regulatory summary / Safety",
+      "quote": "Products must be child-resistant and tamper evident.",
+      "statement": "据ASH监管摘要，产品须能显示被拆动的痕迹（tamper evident）。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "安全与包装",
+      "topics": [
+        "technical",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "产品责任主体（摘要未明确）",
+      "action": "须能显示被拆动的痕迹（tamper evident）",
+      "conditions": "TPD产品标准摘要；具体部件及覆盖范围未载，零尼古丁产品见L1422",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核"
+    },
+    {
+      "fact_id": "A26_5_125",
+      "source_id": "A26",
+      "locator": "L1428",
+      "pinpoint": "Appendix 4: Regulatory summary / Health warnings",
+      "quote": "The pack must carry a health warning covering 30% of the surfaces of the unit packet and any outside packaging stating ‘This product contains nicotine which is a highly addictive substance.’",
+      "statement": "据ASH监管摘要，单件包装（unit packet）须印有覆盖其表面30%的健康警语“This product contains nicotine which is a highly addictive substance.”。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "安全与包装",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "产品责任主体（摘要未明确）",
+      "action": "标示指定尼古丁成瘾警语",
+      "conditions": "TPD产品标准摘要；具体部件及覆盖范围未载，零尼古丁产品见L1422；具体表面算法未载",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核",
+      "value": 30,
+      "unit": "%"
+    },
+    {
+      "fact_id": "A26_5_126",
+      "source_id": "A26",
+      "locator": "L1428",
+      "pinpoint": "Appendix 4: Regulatory summary / Health warnings",
+      "quote": "The pack must carry a health warning covering 30% of the surfaces of the unit packet and any outside packaging stating ‘This product contains nicotine which is a highly addictive substance.’",
+      "statement": "据ASH监管摘要，任何外包装（outside packaging）须印有覆盖其表面30%的健康警语“This product contains nicotine which is a highly addictive substance.”。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "安全与包装",
+      "topics": [
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "产品责任主体（摘要未明确）",
+      "action": "标示指定尼古丁成瘾警语",
+      "conditions": "TPD产品标准摘要；具体部件及覆盖范围未载，零尼古丁产品见L1422；具体表面算法未载",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核",
+      "value": 30,
+      "unit": "%"
+    },
+    {
+      "fact_id": "A26_5_127",
+      "source_id": "A26",
+      "locator": "L1430",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "The Medicines and Healthcare products Regulatory Agency (MHRA) is the competent authority for the notification scheme for e-cigarettes and refill containers in the UK.[27] Consumers and healthcare professionals can report side effects and safety concerns with e-cigarettes or refill containers to the MHRA through the Yellow Card reporting system.[28] They can also report products suspected to be defective or non-compliant to their local Trading Standards service or to TPDsafety@mhra.gov.uk.",
+      "statement": "据ASH监管摘要，英国药品和医疗产品监管局（Medicines and Healthcare products Regulatory Agency，MHRA）主管英国电子烟及补充容器通报制度。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "通报与安全监测",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "structure",
+        "dossiers",
+        "inventory"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "英国药品和医疗产品监管局（MHRA）",
+      "action": "主管通报制度",
+      "conditions": "英国通报制度",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核"
+    },
+    {
+      "fact_id": "A26_5_128",
+      "source_id": "A26",
+      "locator": "L1430",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "The Medicines and Healthcare products Regulatory Agency (MHRA) is the competent authority for the notification scheme for e-cigarettes and refill containers in the UK.[27] Consumers and healthcare professionals can report side effects and safety concerns with e-cigarettes or refill containers to the MHRA through the Yellow Card reporting system.[28] They can also report products suspected to be defective or non-compliant to their local Trading Standards service or to TPDsafety@mhra.gov.uk.",
+      "statement": "据ASH监管摘要，消费者可通过黄卡报告系统（Yellow Card reporting system）向MHRA报告副作用及安全疑虑。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "通报与安全监测",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "消费者",
+      "action": "可通过黄卡报告系统（Yellow Card reporting system）向MHRA报告",
+      "conditions": "副作用及安全疑虑",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核"
+    },
+    {
+      "fact_id": "A26_5_129",
+      "source_id": "A26",
+      "locator": "L1430",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "The Medicines and Healthcare products Regulatory Agency (MHRA) is the competent authority for the notification scheme for e-cigarettes and refill containers in the UK.[27] Consumers and healthcare professionals can report side effects and safety concerns with e-cigarettes or refill containers to the MHRA through the Yellow Card reporting system.[28] They can also report products suspected to be defective or non-compliant to their local Trading Standards service or to TPDsafety@mhra.gov.uk.",
+      "statement": "据ASH监管摘要，消费者可向当地Trading Standards服务部门或TPDsafety@mhra.gov.uk报告疑似有缺陷或不合规的产品。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "通报与安全监测",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "消费者",
+      "action": "可向当地Trading Standards服务部门或TPDsafety@mhra.gov.uk报告",
+      "conditions": "疑似有缺陷或不合规的产品",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核"
+    },
+    {
+      "fact_id": "A26_5_130",
+      "source_id": "A26",
+      "locator": "L1430",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "The Medicines and Healthcare products Regulatory Agency (MHRA) is the competent authority for the notification scheme for e-cigarettes and refill containers in the UK.[27] Consumers and healthcare professionals can report side effects and safety concerns with e-cigarettes or refill containers to the MHRA through the Yellow Card reporting system.[28] They can also report products suspected to be defective or non-compliant to their local Trading Standards service or to TPDsafety@mhra.gov.uk.",
+      "statement": "据ASH监管摘要，医疗专业人员可通过黄卡报告系统（Yellow Card reporting system）向MHRA报告副作用及安全疑虑。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "通报与安全监测",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "医疗专业人员",
+      "action": "可通过黄卡报告系统（Yellow Card reporting system）向MHRA报告",
+      "conditions": "副作用及安全疑虑",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核"
+    },
+    {
+      "fact_id": "A26_5_131",
+      "source_id": "A26",
+      "locator": "L1430",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "The Medicines and Healthcare products Regulatory Agency (MHRA) is the competent authority for the notification scheme for e-cigarettes and refill containers in the UK.[27] Consumers and healthcare professionals can report side effects and safety concerns with e-cigarettes or refill containers to the MHRA through the Yellow Card reporting system.[28] They can also report products suspected to be defective or non-compliant to their local Trading Standards service or to TPDsafety@mhra.gov.uk.",
+      "statement": "据ASH监管摘要，医疗专业人员可向当地Trading Standards服务部门或TPDsafety@mhra.gov.uk报告疑似有缺陷或不合规的产品。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟及补充容器（refill containers）",
+      "family": "通报与安全监测",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "医疗专业人员",
+      "action": "可向当地Trading Standards服务部门或TPDsafety@mhra.gov.uk报告",
+      "conditions": "疑似有缺陷或不合规的产品",
+      "exceptions": "摘要未列其他例外，未核原法",
+      "legal_status": "ASH所述监管口径，非正式法规原文；截点效力及地域范围未核"
+    },
+    {
+      "fact_id": "A26_5_132",
+      "source_id": "A26",
+      "locator": "L1431",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "The Yellow Card Scheme was put in place for e-cigarettes on 20 May 2016. Between then and January 2022, MHRA received 257 Yellow Card adverse reaction reports covering 720 adverse reactions.[29] The MHRA assesses all reports received in associated with nicotine-containing e-cigarettes and should any potential safety concerns be identified regulatory action would be taken and communicated as appropriate. The MHRA also receives reports of potential safety concerns and works with local Trading Standards teams to investigate as needed.",
+      "statement": "据ASH，电子烟黄卡制度（Yellow Card Scheme）于2016年5月20日启用。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "通报与安全监测",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2016-05-20",
+      "event_type": "报告制度启用",
+      "legal_status": "ASH记载的启用时间，现行程序未核"
+    },
+    {
+      "fact_id": "A26_5_133",
+      "source_id": "A26",
+      "locator": "L1431",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "The Yellow Card Scheme was put in place for e-cigarettes on 20 May 2016. Between then and January 2022, MHRA received 257 Yellow Card adverse reaction reports covering 720 adverse reactions.[29] The MHRA assesses all reports received in associated with nicotine-containing e-cigarettes and should any potential safety concerns be identified regulatory action would be taken and communicated as appropriate. The MHRA also receives reports of potential safety concerns and works with local Trading Standards teams to investigate as needed.",
+      "statement": "据ASH，2016年5月20日至2022年1月，MHRA收到257份电子烟黄卡不良反应报告。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "通报与安全监测",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-05-20至2022-01",
+      "population": "MHRA收到的电子烟Yellow Card不良反应报告及所涉反应",
+      "denominator": "累计计数无比例分母；未提供暴露人数",
+      "value": 257,
+      "unit": "份",
+      "method": "ASH转述[29]，报告份数和反应数分别计数，不等于患者数或确证因果关系；未核原始记录。"
+    },
+    {
+      "fact_id": "A26_5_134",
+      "source_id": "A26",
+      "locator": "L1431",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "The Yellow Card Scheme was put in place for e-cigarettes on 20 May 2016. Between then and January 2022, MHRA received 257 Yellow Card adverse reaction reports covering 720 adverse reactions.[29] The MHRA assesses all reports received in associated with nicotine-containing e-cigarettes and should any potential safety concerns be identified regulatory action would be taken and communicated as appropriate. The MHRA also receives reports of potential safety concerns and works with local Trading Standards teams to investigate as needed.",
+      "statement": "据ASH，2016年5月20日至2022年1月，这些电子烟黄卡报告共涉及720项不良反应。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "通报与安全监测",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2016-05-20至2022-01",
+      "population": "MHRA收到的电子烟Yellow Card不良反应报告及所涉反应",
+      "denominator": "累计计数无比例分母；未提供暴露人数",
+      "value": 720,
+      "unit": "项",
+      "method": "ASH转述[29]，报告份数和反应数分别计数，不等于患者数或确证因果关系；未核原始记录。"
+    },
+    {
+      "fact_id": "A26_5_135",
+      "source_id": "A26",
+      "locator": "L1431",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "The Yellow Card Scheme was put in place for e-cigarettes on 20 May 2016. Between then and January 2022, MHRA received 257 Yellow Card adverse reaction reports covering 720 adverse reactions.[29] The MHRA assesses all reports received in associated with nicotine-containing e-cigarettes and should any potential safety concerns be identified regulatory action would be taken and communicated as appropriate. The MHRA also receives reports of potential safety concerns and works with local Trading Standards teams to investigate as needed.",
+      "statement": "据ASH，MHRA评估收到的所有涉及含尼古丁电子烟的报告。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "通报与安全监测",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH监管摘要，未核所引原文。描述处理流程，并非具体案件记录。"
+    },
+    {
+      "fact_id": "A26_5_136",
+      "source_id": "A26",
+      "locator": "L1431",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "The Yellow Card Scheme was put in place for e-cigarettes on 20 May 2016. Between then and January 2022, MHRA received 257 Yellow Card adverse reaction reports covering 720 adverse reactions.[29] The MHRA assesses all reports received in associated with nicotine-containing e-cigarettes and should any potential safety concerns be identified regulatory action would be taken and communicated as appropriate. The MHRA also receives reports of potential safety concerns and works with local Trading Standards teams to investigate as needed.",
+      "statement": "据ASH，如发现潜在安全问题，MHRA会酌情采取监管行动并通报。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "通报与安全监测",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH监管摘要，未核所引原文。描述处理流程，并非具体案件记录。"
+    },
+    {
+      "fact_id": "A26_5_137",
+      "source_id": "A26",
+      "locator": "L1431",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "The Yellow Card Scheme was put in place for e-cigarettes on 20 May 2016. Between then and January 2022, MHRA received 257 Yellow Card adverse reaction reports covering 720 adverse reactions.[29] The MHRA assesses all reports received in associated with nicotine-containing e-cigarettes and should any potential safety concerns be identified regulatory action would be taken and communicated as appropriate. The MHRA also receives reports of potential safety concerns and works with local Trading Standards teams to investigate as needed.",
+      "statement": "据ASH，MHRA还接收潜在安全问题报告，按需与地方Trading Standards团队合作调查。",
+      "jurisdiction": "英国（UK；摘要未逐项区分构成地区）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "通报与安全监测",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "structure",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "ASH监管摘要，未核所引原文。描述处理流程，并非具体案件记录。"
+    },
+    {
+      "fact_id": "A26_5_138",
+      "source_id": "A26",
+      "locator": "L1432",
+      "pinpoint": "Appendix 4: Regulatory summary / MHRA, Yellow Card",
+      "quote": "ASH asks vapers questions about the type of product they use to inform our understanding of the impact of the current regulations and how the market for vapes is evolving.",
+      "statement": "ASH询问电子烟使用者所用产品类型，以了解现行监管影响及市场变化。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查方法",
+      "topics": [
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ASH调查说明；仅记录问卷或调查设计，不代表行为比例。"
+    },
+    {
+      "fact_id": "A26_5_139",
+      "source_id": "A26",
+      "locator": "L1438-L1444",
+      "pinpoint": "Appendix 5: Definitions and survey questions / Vaping and smoking questions and definitions",
+      "quote": "The following question relates to vapes. These products are sometimes called e-cigarettes. Which of the following statements BEST applies to you?\nI have never heard of vapes (e-cigarettes) and have never tried them\nI have heard of vapes (e-cigarettes) but have never tried them\nI have tried vapes (e-cigarettes) but do not use them (anymore)\nI have tried vapes (e-cigarettes) and still use them\nDon’t know\n“Current vapers” are defined as those answering 4)",
+      "statement": "ASH成人问卷中，Current vapers指选4，尝试过且仍在使用电子烟者。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Current vapers"
+    },
+    {
+      "fact_id": "A26_5_140",
+      "source_id": "A26",
+      "locator": "L1438-L1445",
+      "pinpoint": "Appendix 5: Definitions and survey questions / Vaping and smoking questions and definitions",
+      "quote": "The following question relates to vapes. These products are sometimes called e-cigarettes. Which of the following statements BEST applies to you?\nI have never heard of vapes (e-cigarettes) and have never tried them\nI have heard of vapes (e-cigarettes) but have never tried them\nI have tried vapes (e-cigarettes) but do not use them (anymore)\nI have tried vapes (e-cigarettes) and still use them\nDon’t know\n“Current vapers” are defined as those answering 4)\n“Ex-vapers” are defined as those answering 3)",
+      "statement": "ASH成人问卷中，Ex-vapers指选3，尝试过但已不使用电子烟者。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Ex-vapers"
+    },
+    {
+      "fact_id": "A26_5_141",
+      "source_id": "A26",
+      "locator": "L1438-L1446",
+      "pinpoint": "Appendix 5: Definitions and survey questions / Vaping and smoking questions and definitions",
+      "quote": "The following question relates to vapes. These products are sometimes called e-cigarettes. Which of the following statements BEST applies to you?\nI have never heard of vapes (e-cigarettes) and have never tried them\nI have heard of vapes (e-cigarettes) but have never tried them\nI have tried vapes (e-cigarettes) but do not use them (anymore)\nI have tried vapes (e-cigarettes) and still use them\nDon’t know\n“Current vapers” are defined as those answering 4)\n“Ex-vapers” are defined as those answering 3)\n“Never vapers” are defined as those answering 1) or 2)",
+      "statement": "ASH成人问卷中，Never vapers指选1或2，不论是否听说过电子烟，均从未尝试。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Never vapers"
+    },
+    {
+      "fact_id": "A26_5_142",
+      "source_id": "A26",
+      "locator": "L1450",
+      "pinpoint": "Appendix 5: Definitions and survey questions / Vaping and smoking questions and definitions",
+      "quote": "Smoking in this survey refers to all burnt tobacco products. It does NOT include vapes (e-cigarettes). Which of the following statements BEST applies to you?",
+      "statement": "ASH成人问卷中，Smoking指所有燃烧烟草产品的使用，不包括电子烟。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "燃烧烟草及电子烟",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Smoking"
+    },
+    {
+      "fact_id": "A26_5_143",
+      "source_id": "A26",
+      "locator": "L1450-L1455",
+      "pinpoint": "Appendix 5: Definitions and survey questions / Vaping and smoking questions and definitions",
+      "quote": "Smoking in this survey refers to all burnt tobacco products. It does NOT include vapes (e-cigarettes). Which of the following statements BEST applies to you?\nI have never smoked\nI used to smoke but I have given up now\nI smoke but I don’t smoke every day\nI smoke every day\n“Current smokers” are defined as those answering 3) or 4)",
+      "statement": "ASH成人问卷中，Current smokers指选3或4，当前吸烟但非每日吸烟或每日吸烟者。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "燃烧烟草及电子烟",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Current smokers"
+    },
+    {
+      "fact_id": "A26_5_144",
+      "source_id": "A26",
+      "locator": "L1450-L1456",
+      "pinpoint": "Appendix 5: Definitions and survey questions / Vaping and smoking questions and definitions",
+      "quote": "Smoking in this survey refers to all burnt tobacco products. It does NOT include vapes (e-cigarettes). Which of the following statements BEST applies to you?\nI have never smoked\nI used to smoke but I have given up now\nI smoke but I don’t smoke every day\nI smoke every day\n“Current smokers” are defined as those answering 3) or 4)\n“Ex-smokers” are defined as those answering 2)",
+      "statement": "ASH成人问卷中，Ex-smokers指选2，以前吸烟但现已戒烟者。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "燃烧烟草及电子烟",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Ex-smokers"
+    },
+    {
+      "fact_id": "A26_5_145",
+      "source_id": "A26",
+      "locator": "L1450-L1457",
+      "pinpoint": "Appendix 5: Definitions and survey questions / Vaping and smoking questions and definitions",
+      "quote": "Smoking in this survey refers to all burnt tobacco products. It does NOT include vapes (e-cigarettes). Which of the following statements BEST applies to you?\nI have never smoked\nI used to smoke but I have given up now\nI smoke but I don’t smoke every day\nI smoke every day\n“Current smokers” are defined as those answering 3) or 4)\n“Ex-smokers” are defined as those answering 2)\n“Never smokers” are defined as those answering 1)",
+      "statement": "ASH成人问卷中，Never smokers指选1，从未吸烟者。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "燃烧烟草及电子烟",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "classification"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Never smokers"
+    },
+    {
+      "fact_id": "A26_5_146",
+      "source_id": "A26",
+      "locator": "L1447",
+      "pinpoint": "Appendix 5: Definitions and survey questions / Vaping and smoking questions and definitions",
+      "quote": "Before 2024, the question was phrased as “E-cigarettes are also sometimes called vapes or vaping devices. Which of the following statements BEST applies to you?”. Before 2024 answers had the words “vapes” and “e-cigarettes” in swapped positions.",
+      "statement": "2024年以前，电子烟使用题先称E-cigarettes，并说明亦称vapes或vaping devices；答项中vapes与e-cigarettes的位置也与新版相反。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "燃烧烟草及电子烟",
+      "family": "调查方法",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ASH调查说明；仅记录问卷或调查设计，不代表行为比例。"
+    },
+    {
+      "fact_id": "A26_5_147",
+      "source_id": "A26",
+      "locator": "L1458",
+      "pinpoint": "Appendix 5: Definitions and survey questions / Vaping and smoking questions and definitions",
+      "quote": "Before 2024 the question had the words “vapes” and “e-cigarettes” in swapped positions.",
+      "statement": "2024年以前，吸烟状态题中vapes与e-cigarettes的位置与新版相反。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "燃烧烟草及电子烟",
+      "family": "调查方法",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "据ASH调查说明；仅记录问卷或调查设计，不代表行为比例。"
+    },
+    {
+      "fact_id": "A26_5_148",
+      "source_id": "A26",
+      "locator": "L1461",
+      "pinpoint": "Appendix 5: Definitions and survey questions / Vaping and smoking questions and definitions",
+      "quote": "According to what you know or believe, what proportion, if any, of the health risks of smoking comes from nicotine in cigarettes?",
+      "statement": "问卷询问受访者认为卷烟（cigarettes）中的尼古丁占相应使用行为健康风险的比例。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "卷烟（cigarettes）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "问卷题干反映风险认知测量，不是实际风险或作答结果。"
+    },
+    {
+      "fact_id": "A26_5_149",
+      "source_id": "A26",
+      "locator": "L1463-L1469",
+      "pinpoint": "Appendix 5: Definitions and survey questions / Vaping and smoking questions and definitions",
+      "quote": "According to what you know or believe, what proportion, if any, of the health risks of vaping comes from nicotine in vapes (e-cigarettes)?\nNone or very small\nSome but well under half the risk\nAround half the risk\nMuch more than half the risk\nNearly all of the risk\nDon’t know",
+      "statement": "问卷询问受访者认为电子烟（e-cigarettes）中的尼古丁占相应使用行为健康风险的比例。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "调查方法",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "问卷题干反映风险认知测量，不是实际风险或作答结果。"
+    },
+    {
+      "fact_id": "A26_5_150",
+      "source_id": "A26",
+      "locator": "L1473",
+      "pinpoint": "References",
+      "quote": "Data collected by YouGov for ASH.",
+      "statement": "YouGov为ASH采集调查数据。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品及其他新型烟草和尼古丁产品（未见对应图题，具体产品未知）",
+      "family": "调查方法",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+      "method": "据数据采集署名，未见抽样细节。"
+    },
+    {
+      "fact_id": "A26_5_151",
+      "source_id": "A26",
+      "locator": "L1478",
+      "pinpoint": "References",
+      "quote": "Please cite as: Action on Smoking and Health (ASH). Use of vapes and other novel tobacco and nicotine products among adults in Great Britain. 2026.",
+      "statement": "Action on Smoking and Health（ASH）将这份大不列颠成人调查资料标为2026年版。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "Use of vapes and other novel tobacco and nicotine products among adults in Great Britain",
+      "family": "调查方法",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026",
+      "method": "按建议引用格式识别年份，不据此确定发布日期。"
+    }
+  ],
+  "origin_id": "ASH-Use-of-vapes-and-other-novel-tobacco-and-nicotine-products-among-adults-in-Great-Britain",
+  "version_status": "uncertain",
+  "version_basis": "A26（S14）快照SHA-256标识 fbe4cc0b17453ee836a0bd51c1e1f2c992f9de17c5e0359f7d65d34e22f7e067。L1473、L1478–1479标明YouGov为ASH采集数据、建议引用年2026及在线链接最后核查月2026-05。链接核查月不是发布日期；未见确切发布日或修订记录，不能确认截至2026-12-22的版本及附录4所述法规效力。",
+  "dataset_id": "ASH-YouGov-Smokefree-GB-adults",
+  "gap": "已读L1246–L1541。L1246–1266缺前表标题与列名，不套用表10表头。表10、11仅提取样本量；待核图34、53、筛选、加权、缺失值及问卷方法。附录3–5提取调查比较、监管摘要及定义；大不列颠成人调查不外推至北爱尔兰。主数据集ID仅指ASH调查，STS、ONS及黄卡资料为转述，待追[21]–[23]、[29]。附录4不是正式法源，未赋正式文书编号；需核[17]、[24]–[28]、Article 20.14的条次、各地一次性产品禁令、广告例外、通报义务、法案正式文本及分条生效安排。未将容量上限当作销售许可。L1471–1508仅取来源署名与版本，未据书目标题推定研究结论；L1510–1541为其他作品导航，排除。未查本片段以外正文、附件或链接。"
+}

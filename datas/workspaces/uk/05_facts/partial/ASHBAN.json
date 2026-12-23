@@ -1,0 +1,355 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F9590baa778d3-1-1",
+      "source_id": "ASHBAN",
+      "locator": "L156",
+      "pinpoint": "导语：禁令与目的",
+      "quote": "One year after the government introduced a ban on disposable vapes, new data shows a dramatic decline in their use among both children and adults. The disposable vapes ban was introduced under single-use plastics legislation and came into force on 1 st June 2025. The law was intended to protect the environment by reducing the use of single-use products and to deter use among children.",
+      "statement": "据 ASH，一次性电子烟禁令于2025年6月1日生效。",
+      "family": "禁令生效",
+      "topics": [
+        "single-use",
+        "environment"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "inventory",
+        "structure",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "event",
+      "date": "2025-06-01",
+      "jurisdiction": "英国（UK，来源归属；具体地域范围原文未载）",
+      "product": "一次性电子烟（disposable vapes）",
+      "event_type": "生效（came into force）",
+      "legal_status": "ASH 报道已生效；未核正式文书及截至截点的修订或存续状态。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-5",
+      "source_id": "ASHBAN",
+      "locator": "L172",
+      "pinpoint": "Notes to editors: ASH adult survey",
+      "quote": "ASH adult survey conducted by YouGov. Total sample size was 13,259 adults. Fieldwork was undertaken between 18/02/2026 - 19/03/2026. The survey was carried out online. The figures have been weighted and are representative of all GB adults (aged 18+). Sample size of vapers who mainly used disposables just ahead of the ban n = 437",
+      "statement": "2026年 ASH 成人调查总样本量为13,259人。",
+      "family": "调查样本",
+      "topics": [
+        "single-use",
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "jurisdiction": "大不列颠（GB）",
+      "product": "电子烟（vapes）",
+      "period": "2026-02-18至2026-03-19",
+      "population": "GB 18岁及以上成人",
+      "denominator": "不适用，样本人数而非比例",
+      "value": 13259,
+      "unit": "人",
+      "dataset_id": "ASH_YouGov_GB_adult_2026",
+      "method": "YouGov 为 ASH 开展成人在线调查（L172），结果加权代表 GB 18岁及以上成人；权重细节及缺失处理未载。样本人数按原文记录，不作加权人数解释。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-7",
+      "source_id": "ASHBAN",
+      "locator": "L173",
+      "pinpoint": "Notes to editors: ASH youth survey",
+      "quote": "ASH youth survey conducted by YouGov. Total sample size was 2,926 11-17 year olds. Fieldwork was undertaken between 03/04/2026 - 06/05/2026. The survey was carried out online. The figures have been weighted and are representative of all GB youth aged 11-17.",
+      "statement": "2026年 ASH 青少年调查总样本量为2,926人。",
+      "family": "调查样本",
+      "topics": [
+        "single-use",
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "jurisdiction": "大不列颠（GB）",
+      "product": "电子烟（vapes）",
+      "period": "2026-04-03至2026-05-06",
+      "population": "GB 11–17岁青少年",
+      "denominator": "不适用，样本人数而非比例",
+      "value": 2926,
+      "unit": "人",
+      "dataset_id": "ASH_YouGov_GB_youth_2026",
+      "method": "YouGov 为 ASH 开展青少年在线调查（L173），结果加权代表 GB 11–17岁青少年；权重细节及缺失处理未载。样本人数按原文记录，不作加权人数解释。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-8",
+      "source_id": "ASHBAN",
+      "locator": "L157",
+      "pinpoint": "YouGov 青少年主要使用产品",
+      "quote": "YouGov survey data, commissioned from Action and Smoking and Health shows that in 2026, just 13% of 11–17-year-olds who vape say they mainly use disposable products, down from 42% in 2025 before the ban, and substantially lower than the peak of 69% recorded in 2023.",
+      "statement": "2026年GB 11–17岁电子烟使用者中，自报主要使用一次性产品的比例为13%。",
+      "family": "主要使用产品",
+      "topics": [
+        "single-use",
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "jurisdiction": "大不列颠（GB）",
+      "product": "一次性电子烟（disposable vapes）",
+      "period": "2026-04-03至2026-05-06",
+      "population": "11–17岁电子烟使用者",
+      "denominator": "11–17岁电子烟使用者，该组有效人数未载",
+      "value": 13,
+      "unit": "%",
+      "dataset_id": "ASH_YouGov_GB_youth_2026",
+      "method": "YouGov 为 ASH 开展青少年在线调查（L173），结果加权代表 GB 11–17岁青少年；权重细节及缺失处理未载。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-11",
+      "source_id": "ASHBAN",
+      "locator": "L158",
+      "pinpoint": "成人主要使用产品",
+      "quote": "Among adults who vape, use of disposable products has also fallen significantly. In 2026, 8% of adults who vape say they mainly use disposables, compared with 24% in 2025 and a peak of 31% in 2023.",
+      "statement": "2026年GB 成人电子烟使用者中，自报主要使用一次性产品的比例为8%。",
+      "family": "主要使用产品",
+      "topics": [
+        "single-use",
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "jurisdiction": "大不列颠（GB）",
+      "product": "一次性电子烟（disposable vapes）",
+      "period": "2026-02-18至2026-03-19",
+      "population": "成人电子烟使用者",
+      "denominator": "成人电子烟使用者，该组有效人数未载",
+      "value": 8,
+      "unit": "%",
+      "dataset_id": "ASH_YouGov_GB_adult_2026",
+      "method": "YouGov 为 ASH 开展成人在线调查（L172），结果加权代表 GB 18岁及以上成人；权重细节及缺失处理未载。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-14",
+      "source_id": "ASHBAN",
+      "locator": "L160",
+      "pinpoint": "成人重复使用",
+      "quote": "The survey also explored whether those using vapes were reusing their products or if they still disposed of them after a single use. While a concerning 18% of adult vapers reported they rarely or never reuse their vapes, the majority (60%) report reusing products with 46% reporting they reuse products 10 times or more.",
+      "statement": "2026年 GB 成人电子烟使用者中，18%自报很少或从不重复使用电子烟。",
+      "family": "重复使用",
+      "topics": [
+        "single-use",
+        "environment",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "jurisdiction": "大不列颠（GB）",
+      "product": "电子烟（vapes）",
+      "period": "2026-02-18至2026-03-19",
+      "population": "成人电子烟使用者",
+      "denominator": "成人电子烟使用者，有效人数未载",
+      "value": 18,
+      "unit": "%",
+      "dataset_id": "ASH_YouGov_GB_adult_2026",
+      "method": "YouGov 为 ASH 开展成人在线调查（L172），结果加权代表 GB 18岁及以上成人；权重细节及缺失处理未载。未载重复使用的操作定义及各比例间完整分组关系，不能相加。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-17",
+      "source_id": "ASHBAN",
+      "locator": "L167",
+      "pinpoint": "禁令与吸烟行为",
+      "quote": "There had been concerns that the ban on disposable vapes could lead some adults to return to smoking. While 70% of people who vaped using mainly disposables just ahead of the ban reported that the change in law had no impact on their smoking, 13% reported that it led to an increase in smoking.",
+      "statement": "2026年 GB 成人调查中，禁令实施前夕主要使用一次性电子烟的受访者中有70%自报法律变化未影响自己的吸烟行为。",
+      "family": "吸烟行为反馈",
+      "topics": [
+        "single-use",
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "stat",
+      "date": "2026",
+      "jurisdiction": "大不列颠（GB）",
+      "product": "一次性电子烟（disposable vapes）",
+      "period": "2026-02-18至2026-03-19",
+      "population": "禁令实施前夕主要使用一次性电子烟的受访者",
+      "denominator": "禁令实施前夕主要使用一次性电子烟的受访者（L172：n = 437；本题有效人数未载）",
+      "value": 70,
+      "unit": "%",
+      "dataset_id": "ASH_YouGov_GB_adult_2026",
+      "method": "YouGov 为 ASH 开展成人在线调查（L172），结果加权代表 GB 18岁及以上成人；权重细节及缺失处理未载。回顾性自报，非因果估计；吸烟增加不等同于复吸。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-19",
+      "source_id": "ASHBAN",
+      "locator": "L159",
+      "pinpoint": "ASH 对调查结果的解释",
+      "quote": "The findings suggest the ban has been effective in helping to reduce the popularity and availability of disposable vapes, particularly among young people.",
+      "statement": "ASH 认为调查结果提示禁令有助于降低一次性电子烟的受欢迎程度，尤其是在年轻人中。",
+      "family": "政策评价",
+      "topics": [
+        "single-use",
+        "market",
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2026-05-29",
+      "jurisdiction": "英国（UK，来源归属；具体地域范围原文未载）",
+      "product": "一次性电子烟（disposable vapes）",
+      "method": "ASH 对调查的解释，未提供独立因果识别或供应监测数据。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-21",
+      "source_id": "ASHBAN",
+      "locator": "L162",
+      "pinpoint": "Hazel Cheeseman 引语署名",
+      "quote": "Hazel Cheeseman, Chief Executive at Action on Smoking and Health said:",
+      "statement": "新闻稿将 Hazel Cheeseman 列为 Action on Smoking and Health 的首席执行官。",
+      "family": "来源署名",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "sources"
+      ],
+      "kind": "observation",
+      "date": "2026-05-29",
+      "jurisdiction": "英国（UK，来源归属；具体地域范围原文未载）",
+      "product": "电子烟（vapes）",
+      "method": "新闻稿引语署名，仅限发布时身份。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-22",
+      "source_id": "ASHBAN",
+      "locator": "L163",
+      "pinpoint": "Hazel Cheeseman 引语第1段",
+      "quote": "“The sharp decline in disposable vape use is encouraging and suggests the policy is having an impact in driving people towards reusable products. While some people are clearly still treating products as disposable the law change is also driving people towards regular reuse.",
+      "statement": "ASH 首席执行官 Hazel Cheeseman认为一次性电子烟使用下降提示政策推动使用者转向可重复使用产品。",
+      "family": "机构观点",
+      "topics": [
+        "single-use",
+        "environment",
+        "feedback"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2026-05-29",
+      "jurisdiction": "英国（UK，来源归属；具体地域范围原文未载）",
+      "product": "电子烟（vapes）",
+      "method": "新闻稿署名引语（L162），仅记录发言人观点，不证明法规内容、因果效果或临床结论。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-25",
+      "source_id": "ASHBAN",
+      "locator": "L164",
+      "pinpoint": "Hazel Cheeseman 引语第2段",
+      "quote": "“However, further action is still needed to address the ways in which vapes are marketed to appeal to children. Government must now use the powers in the Tobacco and Vapes Act to restrict the marketing tricks – like packaging and enticing flavour names – that make vapes appealing to children.",
+      "statement": "ASH 首席执行官 Hazel Cheeseman呼吁政府运用 Tobacco and Vapes Act 中的权力限制吸引儿童的电子烟包装营销。",
+      "family": "机构观点",
+      "topics": [
+        "advertising",
+        "age",
+        "packaging",
+        "outlook"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2026-05-29",
+      "jurisdiction": "英国（UK，来源归属；具体地域范围原文未载）",
+      "product": "电子烟（vapes）",
+      "method": "新闻稿署名引语（L162），仅记录发言人观点，不证明法规内容、因果效果或临床结论。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-27",
+      "source_id": "ASHBAN",
+      "locator": "L165",
+      "pinpoint": "Hazel Cheeseman 引语第3段",
+      "quote": "“As vapes become further regulated, as they must, it is important that we strike the right balance between preventing youth uptake and supporting adults who smoke to switch to less harmful alternatives. While vaping is not risk-free, it is substantially less harmful than smoking and remains one of the most effective tools for helping people quit smoking.”",
+      "statement": "ASH 首席执行官 Hazel Cheeseman主张监管应兼顾防止青少年开始使用电子烟与支持吸烟成人转用危害较低的替代品。",
+      "family": "机构观点",
+      "topics": [
+        "age",
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2026-05-29",
+      "jurisdiction": "英国（UK，来源归属；具体地域范围原文未载）",
+      "product": "电子烟（vapes）",
+      "method": "新闻稿署名引语（L162），仅记录发言人观点，不证明法规内容、因果效果或临床结论。"
+    },
+    {
+      "fact_id": "F9590baa778d3-1-31",
+      "source_id": "ASHBAN",
+      "locator": "L168",
+      "pinpoint": "ENDS 前背景段",
+      "quote": "Disposable vapes had previously become the dominant product used by young people who vape, driven in part by their low cost, convenience and heavy marketing. Concerns about their environmental impact also contributed to calls for a ban.",
+      "statement": "ASH 称一次性产品曾在年轻电子烟使用者中占主导地位。",
+      "family": "禁令背景",
+      "topics": [
+        "single-use",
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2026-05-29",
+      "jurisdiction": "英国（UK，来源归属；具体地域范围原文未载）",
+      "product": "一次性电子烟（disposable vapes）",
+      "method": "新闻稿背景说明，未载具体时期、独立数据或归因方法。"
+    }
+  ]
+}

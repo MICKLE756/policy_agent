@@ -1,0 +1,2820 @@
+{
+  "Facts": [
+    {
+      "fact_id": "CONSD-6-001",
+      "source_id": "CONSD",
+      "locator": "L1123",
+      "pinpoint": "陈列限制的效果（片段开头），L1123",
+      "quote": "There’s also evidence that current tobacco product display restrictions helped reduce smoking prevalence across the UK (Ford and others, 2020). Tobacco legislation coming into force between 2010 and 2015: post implementation review estimated that current restrictions have reduced the number of smokers by around 37,000 in the UK and had health benefits of about £2.8 billion between 2012 and 2021.",
+      "statement": "正文援引 Ford and others (2020)，称烟草陈列限制有助于降低英国吸烟率。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "execution"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-002",
+      "source_id": "CONSD",
+      "locator": "L1123",
+      "pinpoint": "陈列限制的效果（片段开头），L1123",
+      "quote": "There’s also evidence that current tobacco product display restrictions helped reduce smoking prevalence across the UK (Ford and others, 2020). Tobacco legislation coming into force between 2010 and 2015: post implementation review estimated that current restrictions have reduced the number of smokers by around 37,000 in the UK and had health benefits of about £2.8 billion between 2012 and 2021.",
+      "statement": "英国吸烟人数估计因既有陈列限制减少约37,000人。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "stat",
+      "family": "政策效果估计",
+      "date": null,
+      "topics": [
+        "retail",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "execution"
+      ],
+      "period": "人数估计的期间未单列",
+      "population": "英国吸烟者",
+      "denominator": "不适用：总量估计",
+      "value": 37000,
+      "unit": "人",
+      "method": "咨询正文转述实施后评估，非实测人数或财政收入；模型未载。原文为约数，billion 按十亿换算。"
+    },
+    {
+      "fact_id": "CONSD-6-003",
+      "source_id": "CONSD",
+      "locator": "L1123",
+      "pinpoint": "陈列限制的效果（片段开头），L1123",
+      "quote": "There’s also evidence that current tobacco product display restrictions helped reduce smoking prevalence across the UK (Ford and others, 2020). Tobacco legislation coming into force between 2010 and 2015: post implementation review estimated that current restrictions have reduced the number of smokers by around 37,000 in the UK and had health benefits of about £2.8 billion between 2012 and 2021.",
+      "statement": "实施后评估估计，2012至2021年英国烟草陈列限制带来约28亿英镑健康效益。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "stat",
+      "family": "政策效果估计",
+      "date": null,
+      "topics": [
+        "retail",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "execution"
+      ],
+      "period": "2012–2021",
+      "population": "英国健康效益",
+      "denominator": "不适用：总量估计",
+      "value": 2800000000,
+      "unit": "英镑",
+      "method": "咨询正文转述实施后评估，非实测人数或财政收入；模型未载。原文为约数，billion 按十亿换算。"
+    },
+    {
+      "fact_id": "CONSD-6-004",
+      "source_id": "CONSD",
+      "locator": "L1125",
+      "pinpoint": "陈列限制的效果（片段开头），L1125",
+      "quote": "However, research shows that the continued retail display of cigarette papers, heated tobacco devices and other tobacco-related devices has limited the full effect of existing tobacco product display restrictions (Brocklebank and others, 2021). Evidence also shows that the display of vaping and nicotine products has been one of the main reasons behind the increase in their use in recent years (Ford and others, 2024).",
+      "statement": "正文引 Brocklebank and others (2021)，称相关设备及卷烟纸仍在零售场所陈列，削弱了烟草陈列限制的效果。",
+      "jurisdiction": "UK",
+      "product": "卷烟纸、加热烟草及其他烟草相关设备",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "execution"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-005",
+      "source_id": "CONSD",
+      "locator": "L1125",
+      "pinpoint": "陈列限制的效果（片段开头），L1125",
+      "quote": "However, research shows that the continued retail display of cigarette papers, heated tobacco devices and other tobacco-related devices has limited the full effect of existing tobacco product display restrictions (Brocklebank and others, 2021). Evidence also shows that the display of vaping and nicotine products has been one of the main reasons behind the increase in their use in recent years (Ford and others, 2024).",
+      "statement": "正文引 Ford and others (2024)，将产品陈列列为近年来雾化及尼古丁产品使用增长的主要原因之一。",
+      "jurisdiction": "UK",
+      "product": "雾化产品及尼古丁产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "feedback"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "execution"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-006",
+      "source_id": "CONSD",
+      "locator": "L1129-L1131",
+      "pinpoint": "Previous consultation findings，L1129",
+      "quote": "In the UK-wide consultation on creating a smokefree generation:\n\n63.8% of respondents agreed that all tobacco products, cigarette papers and herbal smoking products should be covered under new age-of-sale measures",
+      "statement": "英国 creating a smokefree generation 咨询中，63.8%的答复者赞成新的销售年龄措施覆盖全部烟草制品、卷烟纸及草本吸烟制品。",
+      "jurisdiction": "UK",
+      "product": "烟草制品、卷烟纸及草本吸烟制品",
+      "kind": "stat",
+      "family": "咨询意见",
+      "date": null,
+      "topics": [
+        "feedback",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "execution"
+      ],
+      "period": "原文未载",
+      "population": "英国先前该次咨询的答复者",
+      "denominator": "respondents；人数及各题漏答未载",
+      "value": 63.8,
+      "unit": "%",
+      "method": "本次咨询转述先前咨询结果；抽样与加权未载，非全体居民比例。"
+    },
+    {
+      "fact_id": "CONSD-6-007",
+      "source_id": "CONSD",
+      "locator": "L1129-L1133",
+      "pinpoint": "Previous consultation findings，L1129",
+      "quote": "In the UK-wide consultation on creating a smokefree generation:\n\n63.8% of respondents agreed that all tobacco products, cigarette papers and herbal smoking products should be covered under new age-of-sale measures\n\n68.3% of respondents agreed that vapes should be kept behind the counter and should not be on display",
+      "statement": "英国 creating a smokefree generation 咨询中，68.3%的答复者赞成将电子烟存放在柜台后且不予陈列。",
+      "jurisdiction": "UK",
+      "product": "电子烟",
+      "kind": "stat",
+      "family": "咨询意见",
+      "date": null,
+      "topics": [
+        "feedback",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "execution"
+      ],
+      "period": "原文未载",
+      "population": "英国先前该次咨询的答复者",
+      "denominator": "respondents；人数及各题漏答未载",
+      "value": 68.3,
+      "unit": "%",
+      "method": "本次咨询转述先前咨询结果；抽样与加权未载，非全体居民比例。"
+    },
+    {
+      "fact_id": "CONSD-6-008",
+      "source_id": "CONSD",
+      "locator": "L1129-L1135",
+      "pinpoint": "Previous consultation findings，L1129",
+      "quote": "In the UK-wide consultation on creating a smokefree generation:\n\n63.8% of respondents agreed that all tobacco products, cigarette papers and herbal smoking products should be covered under new age-of-sale measures\n\n68.3% of respondents agreed that vapes should be kept behind the counter and should not be on display\n\n52.9% of respondents supported applying the rules for vapes to other consumer nicotine products",
+      "statement": "英国 creating a smokefree generation 咨询中，52.9%的答复者支持将电子烟规则用于其他消费类尼古丁产品。",
+      "jurisdiction": "UK",
+      "product": "其他消费类尼古丁产品",
+      "kind": "stat",
+      "family": "咨询意见",
+      "date": null,
+      "topics": [
+        "feedback",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "execution"
+      ],
+      "period": "原文未载",
+      "population": "英国先前该次咨询的答复者",
+      "denominator": "respondents；人数及各题漏答未载",
+      "value": 52.9,
+      "unit": "%",
+      "method": "本次咨询转述先前咨询结果；抽样与加权未载，非全体居民比例。"
+    },
+    {
+      "fact_id": "CONSD-6-009",
+      "source_id": "CONSD",
+      "locator": "L1139",
+      "pinpoint": "International comparisons，L1139",
+      "quote": "Many countries have already restricted the display of vaping products in stores, including Australia, Canada, Denmark, Estonia, Finland, Iceland, the Netherlands, New Zealand, Norway and Slovenia.",
+      "statement": "英国咨询正文称，澳大利亚限制雾化产品的店内陈列。",
+      "jurisdiction": "澳大利亚",
+      "product": "雾化产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-010",
+      "source_id": "CONSD",
+      "locator": "L1139",
+      "pinpoint": "International comparisons，L1139",
+      "quote": "Many countries have already restricted the display of vaping products in stores, including Australia, Canada, Denmark, Estonia, Finland, Iceland, the Netherlands, New Zealand, Norway and Slovenia.",
+      "statement": "英国咨询正文称，加拿大限制雾化产品的店内陈列。",
+      "jurisdiction": "加拿大",
+      "product": "雾化产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-011",
+      "source_id": "CONSD",
+      "locator": "L1139",
+      "pinpoint": "International comparisons，L1139",
+      "quote": "Many countries have already restricted the display of vaping products in stores, including Australia, Canada, Denmark, Estonia, Finland, Iceland, the Netherlands, New Zealand, Norway and Slovenia.",
+      "statement": "英国咨询正文称，丹麦限制雾化产品的店内陈列。",
+      "jurisdiction": "丹麦",
+      "product": "雾化产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-012",
+      "source_id": "CONSD",
+      "locator": "L1139",
+      "pinpoint": "International comparisons，L1139",
+      "quote": "Many countries have already restricted the display of vaping products in stores, including Australia, Canada, Denmark, Estonia, Finland, Iceland, the Netherlands, New Zealand, Norway and Slovenia.",
+      "statement": "英国咨询正文称，爱沙尼亚限制雾化产品的店内陈列。",
+      "jurisdiction": "爱沙尼亚",
+      "product": "雾化产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-013",
+      "source_id": "CONSD",
+      "locator": "L1139",
+      "pinpoint": "International comparisons，L1139",
+      "quote": "Many countries have already restricted the display of vaping products in stores, including Australia, Canada, Denmark, Estonia, Finland, Iceland, the Netherlands, New Zealand, Norway and Slovenia.",
+      "statement": "英国咨询正文称，芬兰限制雾化产品的店内陈列。",
+      "jurisdiction": "芬兰",
+      "product": "雾化产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-014",
+      "source_id": "CONSD",
+      "locator": "L1139",
+      "pinpoint": "International comparisons，L1139",
+      "quote": "Many countries have already restricted the display of vaping products in stores, including Australia, Canada, Denmark, Estonia, Finland, Iceland, the Netherlands, New Zealand, Norway and Slovenia.",
+      "statement": "英国咨询正文称，冰岛限制雾化产品的店内陈列。",
+      "jurisdiction": "冰岛",
+      "product": "雾化产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-015",
+      "source_id": "CONSD",
+      "locator": "L1139",
+      "pinpoint": "International comparisons，L1139",
+      "quote": "Many countries have already restricted the display of vaping products in stores, including Australia, Canada, Denmark, Estonia, Finland, Iceland, the Netherlands, New Zealand, Norway and Slovenia.",
+      "statement": "英国咨询正文称，荷兰限制雾化产品的店内陈列。",
+      "jurisdiction": "荷兰",
+      "product": "雾化产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-016",
+      "source_id": "CONSD",
+      "locator": "L1139",
+      "pinpoint": "International comparisons，L1139",
+      "quote": "Many countries have already restricted the display of vaping products in stores, including Australia, Canada, Denmark, Estonia, Finland, Iceland, the Netherlands, New Zealand, Norway and Slovenia.",
+      "statement": "英国咨询正文称，新西兰限制雾化产品的店内陈列。",
+      "jurisdiction": "新西兰",
+      "product": "雾化产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-017",
+      "source_id": "CONSD",
+      "locator": "L1139",
+      "pinpoint": "International comparisons，L1139",
+      "quote": "Many countries have already restricted the display of vaping products in stores, including Australia, Canada, Denmark, Estonia, Finland, Iceland, the Netherlands, New Zealand, Norway and Slovenia.",
+      "statement": "英国咨询正文称，挪威限制雾化产品的店内陈列。",
+      "jurisdiction": "挪威",
+      "product": "雾化产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-018",
+      "source_id": "CONSD",
+      "locator": "L1139",
+      "pinpoint": "International comparisons，L1139",
+      "quote": "Many countries have already restricted the display of vaping products in stores, including Australia, Canada, Denmark, Estonia, Finland, Iceland, the Netherlands, New Zealand, Norway and Slovenia.",
+      "statement": "英国咨询正文称，斯洛文尼亚限制雾化产品的店内陈列。",
+      "jurisdiction": "斯洛文尼亚",
+      "product": "雾化产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-019",
+      "source_id": "CONSD",
+      "locator": "L1141",
+      "pinpoint": "International comparisons，L1141",
+      "quote": "Canada, Denmark, Finland, Estonia and Iceland also restrict the display of nicotine products.",
+      "statement": "英国咨询正文称，加拿大限制尼古丁产品的陈列。",
+      "jurisdiction": "加拿大",
+      "product": "尼古丁产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-020",
+      "source_id": "CONSD",
+      "locator": "L1141",
+      "pinpoint": "International comparisons，L1141",
+      "quote": "Canada, Denmark, Finland, Estonia and Iceland also restrict the display of nicotine products.",
+      "statement": "英国咨询正文称，丹麦限制尼古丁产品的陈列。",
+      "jurisdiction": "丹麦",
+      "product": "尼古丁产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-021",
+      "source_id": "CONSD",
+      "locator": "L1141",
+      "pinpoint": "International comparisons，L1141",
+      "quote": "Canada, Denmark, Finland, Estonia and Iceland also restrict the display of nicotine products.",
+      "statement": "英国咨询正文称，芬兰限制尼古丁产品的陈列。",
+      "jurisdiction": "芬兰",
+      "product": "尼古丁产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-022",
+      "source_id": "CONSD",
+      "locator": "L1141",
+      "pinpoint": "International comparisons，L1141",
+      "quote": "Canada, Denmark, Finland, Estonia and Iceland also restrict the display of nicotine products.",
+      "statement": "英国咨询正文称，爱沙尼亚限制尼古丁产品的陈列。",
+      "jurisdiction": "爱沙尼亚",
+      "product": "尼古丁产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-023",
+      "source_id": "CONSD",
+      "locator": "L1141",
+      "pinpoint": "International comparisons，L1141",
+      "quote": "Canada, Denmark, Finland, Estonia and Iceland also restrict the display of nicotine products.",
+      "statement": "英国咨询正文称，冰岛限制尼古丁产品的陈列。",
+      "jurisdiction": "冰岛",
+      "product": "尼古丁产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-024",
+      "source_id": "CONSD",
+      "locator": "L1143",
+      "pinpoint": "International comparisons，L1143",
+      "quote": "Parts of Canada (Ontario) and Australia (Victoria, South Australia, Western Australia and Tasmania) already include tobacco-related devices and/or cigarette papers in their display regulations. In New Zealand, tobacco-related products such as cigarette papers are banned from display if they are sold alongside tobacco.",
+      "statement": "英国咨询正文称，加拿大安大略省的陈列规定涵盖烟草相关设备和／或卷烟纸，未区分具体品类。",
+      "jurisdiction": "加拿大安大略省",
+      "product": "烟草相关设备和／或卷烟纸",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-025",
+      "source_id": "CONSD",
+      "locator": "L1143",
+      "pinpoint": "International comparisons，L1143",
+      "quote": "Parts of Canada (Ontario) and Australia (Victoria, South Australia, Western Australia and Tasmania) already include tobacco-related devices and/or cigarette papers in their display regulations. In New Zealand, tobacco-related products such as cigarette papers are banned from display if they are sold alongside tobacco.",
+      "statement": "英国咨询正文称，澳大利亚维多利亚州的陈列规定涵盖烟草相关设备和／或卷烟纸，未区分具体品类。",
+      "jurisdiction": "澳大利亚维多利亚州",
+      "product": "烟草相关设备和／或卷烟纸",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-026",
+      "source_id": "CONSD",
+      "locator": "L1143",
+      "pinpoint": "International comparisons，L1143",
+      "quote": "Parts of Canada (Ontario) and Australia (Victoria, South Australia, Western Australia and Tasmania) already include tobacco-related devices and/or cigarette papers in their display regulations. In New Zealand, tobacco-related products such as cigarette papers are banned from display if they are sold alongside tobacco.",
+      "statement": "英国咨询正文称，澳大利亚南澳大利亚州的陈列规定涵盖烟草相关设备和／或卷烟纸，未区分具体品类。",
+      "jurisdiction": "澳大利亚南澳大利亚州",
+      "product": "烟草相关设备和／或卷烟纸",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-027",
+      "source_id": "CONSD",
+      "locator": "L1143",
+      "pinpoint": "International comparisons，L1143",
+      "quote": "Parts of Canada (Ontario) and Australia (Victoria, South Australia, Western Australia and Tasmania) already include tobacco-related devices and/or cigarette papers in their display regulations. In New Zealand, tobacco-related products such as cigarette papers are banned from display if they are sold alongside tobacco.",
+      "statement": "英国咨询正文称，澳大利亚西澳大利亚州的陈列规定涵盖烟草相关设备和／或卷烟纸，未区分具体品类。",
+      "jurisdiction": "澳大利亚西澳大利亚州",
+      "product": "烟草相关设备和／或卷烟纸",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-028",
+      "source_id": "CONSD",
+      "locator": "L1143",
+      "pinpoint": "International comparisons，L1143",
+      "quote": "Parts of Canada (Ontario) and Australia (Victoria, South Australia, Western Australia and Tasmania) already include tobacco-related devices and/or cigarette papers in their display regulations. In New Zealand, tobacco-related products such as cigarette papers are banned from display if they are sold alongside tobacco.",
+      "statement": "英国咨询正文称，澳大利亚塔斯马尼亚州的陈列规定涵盖烟草相关设备和／或卷烟纸，未区分具体品类。",
+      "jurisdiction": "澳大利亚塔斯马尼亚州",
+      "product": "烟草相关设备和／或卷烟纸",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-029",
+      "source_id": "CONSD",
+      "locator": "L1143",
+      "pinpoint": "International comparisons，L1143",
+      "quote": "Parts of Canada (Ontario) and Australia (Victoria, South Australia, Western Australia and Tasmania) already include tobacco-related devices and/or cigarette papers in their display regulations. In New Zealand, tobacco-related products such as cigarette papers are banned from display if they are sold alongside tobacco.",
+      "statement": "英国咨询正文称，在新西兰，与烟草一起销售的卷烟纸等烟草相关产品不得陈列。",
+      "jurisdiction": "新西兰",
+      "product": "烟草相关产品（如卷烟纸）",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-030",
+      "source_id": "CONSD",
+      "locator": "L1147",
+      "pinpoint": "Existing legislation in the UK，L1147",
+      "quote": "The policy approach for the retail display of products in scope of this consultation is aligned across all 4 nations in the UK. However, due to differences in existing legislation, the retail display of tobacco has been split into separate sections, one related to England, Wales and Northern Ireland, and one related to Scotland.",
+      "statement": "英国四地对咨询范围内产品的零售陈列政策方向一致，但因既有立法有别，苏格兰与其余三地分节讨论。",
+      "jurisdiction": "UK",
+      "product": "咨询范围内产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "structure"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-031",
+      "source_id": "CONSD",
+      "locator": "L1155",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1155",
+      "quote": "Under existing legislation, tobacco products cannot be displayed inside or outside most shops across the UK. However, tobacco products can be shown to a customer following a request. The request must be by a person who is of the legal age of sale in England, Wales and Northern Ireland. We call this a ‘requested temporary display’ in this consultation.",
+      "statement": "英国多数商店内外不得陈列烟草制品。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "英国多数商店内外不得陈列烟草制品。",
+      "conditions": "多数商店内外",
+      "exceptions": "应请求临时展示及特定场所等例外另述",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-032",
+      "source_id": "CONSD",
+      "locator": "L1155",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1155",
+      "quote": "Under existing legislation, tobacco products cannot be displayed inside or outside most shops across the UK. However, tobacco products can be shown to a customer following a request. The request must be by a person who is of the legal age of sale in England, Wales and Northern Ireland. We call this a ‘requested temporary display’ in this consultation.",
+      "statement": "商家可应达到法定购买年龄的顾客请求，临时展示烟草制品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "商家可应达到法定购买年龄的顾客请求，临时展示烟草制品。",
+      "conditions": "达到法定购买年龄者提出请求",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-033",
+      "source_id": "CONSD",
+      "locator": "L1155",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1155",
+      "quote": "Under existing legislation, tobacco products cannot be displayed inside or outside most shops across the UK. However, tobacco products can be shown to a customer following a request. The request must be by a person who is of the legal age of sale in England, Wales and Northern Ireland. We call this a ‘requested temporary display’ in this consultation.",
+      "statement": "正文称应符合年龄条件的顾客请求所作的展示为 requested temporary display。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "definition",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "term": "requested temporary display"
+    },
+    {
+      "fact_id": "CONSD-6-034",
+      "source_id": "CONSD",
+      "locator": "L1157",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1157",
+      "quote": "Requested temporary displays enable informed purchasing decisions. As a result of a requested temporary display, other people nearby may also incidentally see these products. Current legislation in England, Wales and Northern Ireland also makes allowances for:",
+      "statement": "顾客请求临时展示时，附近其他人也可能看到产品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-035",
+      "source_id": "CONSD",
+      "locator": "L1157-L1159",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1157",
+      "quote": "Requested temporary displays enable informed purchasing decisions. As a result of a requested temporary display, other people nearby may also incidentally see these products. Current legislation in England, Wales and Northern Ireland also makes allowances for:\n\nrestocking",
+      "statement": "三地既有规定允许因补货而附带展示烟草制品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地既有规定允许因补货而附带展示烟草制品。",
+      "conditions": "补货",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-036",
+      "source_id": "CONSD",
+      "locator": "L1157-L1161",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1157",
+      "quote": "Requested temporary displays enable informed purchasing decisions. As a result of a requested temporary display, other people nearby may also incidentally see these products. Current legislation in England, Wales and Northern Ireland also makes allowances for:\n\nrestocking\n\nstaff training",
+      "statement": "三地既有规定允许因员工培训而附带展示烟草制品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地既有规定允许因员工培训而附带展示烟草制品。",
+      "conditions": "员工培训",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-037",
+      "source_id": "CONSD",
+      "locator": "L1157-L1163",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1157",
+      "quote": "Requested temporary displays enable informed purchasing decisions. As a result of a requested temporary display, other people nearby may also incidentally see these products. Current legislation in England, Wales and Northern Ireland also makes allowances for:\n\nrestocking\n\nstaff training\n\npricing",
+      "statement": "三地既有规定允许因标价而附带展示烟草制品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地既有规定允许因标价而附带展示烟草制品。",
+      "conditions": "标价",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-038",
+      "source_id": "CONSD",
+      "locator": "L1157-L1165",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1157",
+      "quote": "Requested temporary displays enable informed purchasing decisions. As a result of a requested temporary display, other people nearby may also incidentally see these products. Current legislation in England, Wales and Northern Ireland also makes allowances for:\n\nrestocking\n\nstaff training\n\npricing\n\ndisplay unit maintenance",
+      "statement": "三地既有规定允许因陈列设施维护而附带展示烟草制品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地既有规定允许因陈列设施维护而附带展示烟草制品。",
+      "conditions": "陈列设施维护",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-039",
+      "source_id": "CONSD",
+      "locator": "L1157-L1167",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1157",
+      "quote": "Requested temporary displays enable informed purchasing decisions. As a result of a requested temporary display, other people nearby may also incidentally see these products. Current legislation in England, Wales and Northern Ireland also makes allowances for:\n\nrestocking\n\nstaff training\n\npricing\n\ndisplay unit maintenance\n\nWe call this ‘incidental display’ in this consultation.",
+      "statement": "正文用 incidental display 指补货、培训、标价或维护陈列设施时的附带展示。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "definition",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "term": "incidental display"
+    },
+    {
+      "fact_id": "CONSD-6-040",
+      "source_id": "CONSD",
+      "locator": "L1169",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1169",
+      "quote": "The maximum visible area allowed for a display unit is 1.5 square metres in England, Wales and Northern Ireland, whether for a requested temporary display or an incidental display.",
+      "statement": "三地应请求临时展示或附带展示时，陈列设施最大可见面积为1.5平方米。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地应请求临时展示或附带展示时，陈列设施最大可见面积为1.5平方米。",
+      "conditions": "两类展示任一",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核",
+      "value": 1.5,
+      "unit": "平方米"
+    },
+    {
+      "fact_id": "CONSD-6-041",
+      "source_id": "CONSD",
+      "locator": "L1171",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1171",
+      "quote": "The requested temporary display of tobacco products generally takes place from behind a sales counter across the UK. We propose making this a legal requirement in England, Wales and Northern Ireland. This would prevent tobacco products from being seen in display units in other areas within a shop, such as at the end of aisles. In practice, tobacco products would be in closed display units behind a sales counter, or somewhere else in a shop that is not visible to customers, like in a drawer under the counter, as is already common practice.",
+      "statement": "英国商家通常从销售柜台后应请求临时展示烟草制品；这是对惯例的描述。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-042",
+      "source_id": "CONSD",
+      "locator": "L1171-L1173",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1171",
+      "quote": "The requested temporary display of tobacco products generally takes place from behind a sales counter across the UK. We propose making this a legal requirement in England, Wales and Northern Ireland. This would prevent tobacco products from being seen in display units in other areas within a shop, such as at the end of aisles. In practice, tobacco products would be in closed display units behind a sales counter, or somewhere else in a shop that is not visible to customers, like in a drawer under the counter, as is already common practice.\n\nYou will be asked if you agree or disagree with the proposal to make requested temporary display of all tobacco products behind a sales counter a legal requirement.",
+      "statement": "拟要求所有烟草制品的应请求临时展示只能从销售柜台后进行。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "拟要求所有烟草制品的应请求临时展示只能从销售柜台后进行。",
+      "conditions": "应达到法定购买年龄者请求",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-043",
+      "source_id": "CONSD",
+      "locator": "L1175",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1175",
+      "quote": "In England, Wales and Northern Ireland, the current restrictions on the display of tobacco products do not cover cigarette papers, heated and other tobacco-related devices or herbal smoking products.",
+      "statement": "三地既有烟草制品陈列限制不涵盖卷烟纸、加热及其他烟草相关设备或草本吸烟制品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地既有烟草制品陈列限制不涵盖卷烟纸、加热及其他烟草相关设备或草本吸烟制品。",
+      "conditions": "仅指既有烟草制品陈列限制",
+      "exceptions": "不能由此推断无其他管制",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-044",
+      "source_id": "CONSD",
+      "locator": "L1175-L1179",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1175",
+      "quote": "In England, Wales and Northern Ireland, the current restrictions on the display of tobacco products do not cover cigarette papers, heated and other tobacco-related devices or herbal smoking products.\n\nWe propose to restrict the display of these products in England, Wales and Northern Ireland with most of the restrictions and allowances that apply to the display of tobacco products also applying to them. This includes:\n\nrestricting the display of these products outside of all retail settings and inside most shops",
+      "statement": "三地拟将陈列限制扩至所有零售场所外的卷烟纸等所列产品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟将陈列限制扩至所有零售场所外的卷烟纸等所列产品。",
+      "conditions": "所有零售场所外",
+      "exceptions": "拟保留附带及应请求临时展示等例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-045",
+      "source_id": "CONSD",
+      "locator": "L1175-L1179",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1175",
+      "quote": "In England, Wales and Northern Ireland, the current restrictions on the display of tobacco products do not cover cigarette papers, heated and other tobacco-related devices or herbal smoking products.\n\nWe propose to restrict the display of these products in England, Wales and Northern Ireland with most of the restrictions and allowances that apply to the display of tobacco products also applying to them. This includes:\n\nrestricting the display of these products outside of all retail settings and inside most shops",
+      "statement": "三地拟将陈列限制扩至多数商店内的卷烟纸等所列产品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟将陈列限制扩至多数商店内的卷烟纸等所列产品。",
+      "conditions": "多数商店内",
+      "exceptions": "拟保留附带及应请求临时展示等例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-046",
+      "source_id": "CONSD",
+      "locator": "L1177-L1181",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1177",
+      "quote": "We propose to restrict the display of these products in England, Wales and Northern Ireland with most of the restrictions and allowances that apply to the display of tobacco products also applying to them. This includes:\n\nrestricting the display of these products outside of all retail settings and inside most shops\n\nproviding allowances enabling display unit restocking, maintenance, pricing, staff training and requested temporary displays",
+      "statement": "三地拟为所列新增产品保留补货的展示例外。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟为所列新增产品保留补货的展示例外。",
+      "conditions": "补货",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-047",
+      "source_id": "CONSD",
+      "locator": "L1177-L1181",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1177",
+      "quote": "We propose to restrict the display of these products in England, Wales and Northern Ireland with most of the restrictions and allowances that apply to the display of tobacco products also applying to them. This includes:\n\nrestricting the display of these products outside of all retail settings and inside most shops\n\nproviding allowances enabling display unit restocking, maintenance, pricing, staff training and requested temporary displays",
+      "statement": "三地拟为所列新增产品保留维护陈列设施的展示例外。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟为所列新增产品保留维护陈列设施的展示例外。",
+      "conditions": "维护陈列设施",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-048",
+      "source_id": "CONSD",
+      "locator": "L1177-L1181",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1177",
+      "quote": "We propose to restrict the display of these products in England, Wales and Northern Ireland with most of the restrictions and allowances that apply to the display of tobacco products also applying to them. This includes:\n\nrestricting the display of these products outside of all retail settings and inside most shops\n\nproviding allowances enabling display unit restocking, maintenance, pricing, staff training and requested temporary displays",
+      "statement": "三地拟为所列新增产品保留标价的展示例外。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟为所列新增产品保留标价的展示例外。",
+      "conditions": "标价",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-049",
+      "source_id": "CONSD",
+      "locator": "L1177-L1181",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1177",
+      "quote": "We propose to restrict the display of these products in England, Wales and Northern Ireland with most of the restrictions and allowances that apply to the display of tobacco products also applying to them. This includes:\n\nrestricting the display of these products outside of all retail settings and inside most shops\n\nproviding allowances enabling display unit restocking, maintenance, pricing, staff training and requested temporary displays",
+      "statement": "三地拟为所列新增产品保留员工培训的展示例外。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟为所列新增产品保留员工培训的展示例外。",
+      "conditions": "员工培训",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-050",
+      "source_id": "CONSD",
+      "locator": "L1177-L1181",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1177",
+      "quote": "We propose to restrict the display of these products in England, Wales and Northern Ireland with most of the restrictions and allowances that apply to the display of tobacco products also applying to them. This includes:\n\nrestricting the display of these products outside of all retail settings and inside most shops\n\nproviding allowances enabling display unit restocking, maintenance, pricing, staff training and requested temporary displays",
+      "statement": "三地拟为所列新增产品保留应请求临时展示的展示例外。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟为所列新增产品保留应请求临时展示的展示例外。",
+      "conditions": "应请求临时展示",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-051",
+      "source_id": "CONSD",
+      "locator": "L1177-L1183",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1177",
+      "quote": "We propose to restrict the display of these products in England, Wales and Northern Ireland with most of the restrictions and allowances that apply to the display of tobacco products also applying to them. This includes:\n\nrestricting the display of these products outside of all retail settings and inside most shops\n\nproviding allowances enabling display unit restocking, maintenance, pricing, staff training and requested temporary displays\n\nallowing the same maximum visible area of 1.5 square metres",
+      "statement": "三地拟对新增覆盖产品采用相同的1.5平方米最大可见面积。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟对新增覆盖产品采用相同的1.5平方米最大可见面积。",
+      "conditions": "允许展示时",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务",
+      "value": 1.5,
+      "unit": "平方米"
+    },
+    {
+      "fact_id": "CONSD-6-052",
+      "source_id": "CONSD",
+      "locator": "L1185",
+      "pinpoint": "Restricting the retail display of cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1185",
+      "quote": "We also propose that requested temporary displays of these products should only be allowed from behind a sales counter, and not another location within a shop. This is the same way as we are proposing to make this a legal requirement for tobacco products.",
+      "statement": "三地拟仅允许从销售柜台后应请求临时展示新增覆盖产品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟仅允许从销售柜台后应请求临时展示新增覆盖产品。",
+      "conditions": "应请求临时展示",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-053",
+      "source_id": "CONSD",
+      "locator": "L1191",
+      "pinpoint": "Retail display of prices for cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1191",
+      "quote": "Current regulations restrict how prices for tobacco products can be displayed across the UK. Prices must be presented in a consistent format using specific fonts and can only include the:",
+      "statement": "英国烟草价格展示必须采用统一格式及指定字体。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "英国烟草价格展示必须采用统一格式及指定字体。",
+      "conditions": "展示烟草制品价格时",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-054",
+      "source_id": "CONSD",
+      "locator": "L1191-L1197",
+      "pinpoint": "Retail display of prices for cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1191",
+      "quote": "Current regulations restrict how prices for tobacco products can be displayed across the UK. Prices must be presented in a consistent format using specific fonts and can only include the:\n\nbrand name of the product\n\nnumber of units in the package or the net weight of the product\n\nprice of the product",
+      "statement": "英国烟草价格展示通常仅可列品牌名、包装内单位数或产品净重，以及价格。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "英国烟草价格展示通常仅可列品牌名、包装内单位数或产品净重，以及价格。",
+      "conditions": "展示烟草制品价格时",
+      "exceptions": "雪茄及斗烟另可列附加信息",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-055",
+      "source_id": "CONSD",
+      "locator": "L1199",
+      "pinpoint": "Retail display of prices for cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1199",
+      "quote": "For cigars, the information displayed can also include the country of origin and dimensions. For pipe tobacco, it can include the cut and type of tobacco used.",
+      "statement": "雪茄价格展示还可列原产国及尺寸。",
+      "jurisdiction": "UK",
+      "product": "雪茄",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "雪茄价格展示还可列原产国及尺寸。",
+      "conditions": "价格信息展示",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-056",
+      "source_id": "CONSD",
+      "locator": "L1199",
+      "pinpoint": "Retail display of prices for cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1199",
+      "quote": "For cigars, the information displayed can also include the country of origin and dimensions. For pipe tobacco, it can include the cut and type of tobacco used.",
+      "statement": "斗烟价格展示还可列切制方式及所用烟草类型。",
+      "jurisdiction": "UK",
+      "product": "斗烟",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "斗烟价格展示还可列切制方式及所用烟草类型。",
+      "conditions": "价格信息展示",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-057",
+      "source_id": "CONSD",
+      "locator": "L1201-L1203",
+      "pinpoint": "Retail display of prices for cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1201",
+      "quote": "Retailers can display prices for tobacco products in 3 formats:\n\na single price list, which can be permanently displayed at each point of sale but must be text-only and meet size and font requirements",
+      "statement": "各销售点可长期展示一份纯文字价目表，须符合尺寸和字体要求。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "各销售点可长期展示一份纯文字价目表，须符合尺寸和字体要求。",
+      "conditions": "采用单一价目表",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-058",
+      "source_id": "CONSD",
+      "locator": "L1201-L1205",
+      "pinpoint": "Retail display of prices for cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1201",
+      "quote": "Retailers can display prices for tobacco products in 3 formats:\n\na single price list, which can be permanently displayed at each point of sale but must be text-only and meet size and font requirements\n\na picture price list, which can include product images and can only be shown in response to a request by a person who is of the legal age of sale in England, Wales and Northern Ireland",
+      "statement": "图片价目表可附产品图片，但仅可应达法定购买年龄者的请求出示。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "图片价目表可附产品图片，但仅可应达法定购买年龄者的请求出示。",
+      "conditions": "使用图片价目表",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-059",
+      "source_id": "CONSD",
+      "locator": "L1201-L1207",
+      "pinpoint": "Retail display of prices for cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1201",
+      "quote": "Retailers can display prices for tobacco products in 3 formats:\n\na single price list, which can be permanently displayed at each point of sale but must be text-only and meet size and font requirements\n\na picture price list, which can include product images and can only be shown in response to a request by a person who is of the legal age of sale in England, Wales and Northern Ireland\n\nsmall price labels, which can be placed on the covered shelf or display unit where the product is kept",
+      "statement": "小型价签可置于存放相应产品的有遮盖货架或陈列设施上。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "小型价签可置于存放相应产品的有遮盖货架或陈列设施上。",
+      "conditions": "使用小型价签",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-060",
+      "source_id": "CONSD",
+      "locator": "L1209-L1211",
+      "pinpoint": "Retail display of prices for cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1209",
+      "quote": "We propose to apply the same price display principles to:\n\ncigarette papers",
+      "statement": "三地拟将烟草价格展示原则适用于卷烟纸。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟将烟草价格展示原则适用于卷烟纸。",
+      "conditions": "零售价格展示",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-061",
+      "source_id": "CONSD",
+      "locator": "L1209-L1213",
+      "pinpoint": "Retail display of prices for cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1209",
+      "quote": "We propose to apply the same price display principles to:\n\ncigarette papers\n\nall tobacco-related devices, including heated tobacco devices",
+      "statement": "三地拟将烟草价格展示原则适用于全部烟草相关设备（含加热烟草设备）。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "全部烟草相关设备（含加热烟草设备）",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟将烟草价格展示原则适用于全部烟草相关设备（含加热烟草设备）。",
+      "conditions": "零售价格展示",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-062",
+      "source_id": "CONSD",
+      "locator": "L1209-L1215",
+      "pinpoint": "Retail display of prices for cigarette papers, heated and other tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1209",
+      "quote": "We propose to apply the same price display principles to:\n\ncigarette papers\n\nall tobacco-related devices, including heated tobacco devices\n\nherbal smoking products",
+      "statement": "三地拟将烟草价格展示原则适用于草本吸烟制品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地拟将烟草价格展示原则适用于草本吸烟制品。",
+      "conditions": "零售价格展示",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-063",
+      "source_id": "CONSD",
+      "locator": "L1221-L1223",
+      "pinpoint": "Exemptions to display restrictions for tobacco products, cigarette papers, tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1221",
+      "quote": "Across the UK, there are exemptions that allow for tobacco products to be on full display inside certain premises. These premises include:\n\npremises that are only accessible to people working in the tobacco trade",
+      "statement": "英国允许在仅烟草行业从业人员可进入的场所内完整陈列烟草制品的场所豁免。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "英国允许在仅烟草行业从业人员可进入的场所内完整陈列烟草制品的场所豁免。",
+      "conditions": "仅烟草行业从业人员可进入的场所",
+      "exceptions": "具体可见性条件因场所和地区而异",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-064",
+      "source_id": "CONSD",
+      "locator": "L1221-L1225",
+      "pinpoint": "Exemptions to display restrictions for tobacco products, cigarette papers, tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1221",
+      "quote": "Across the UK, there are exemptions that allow for tobacco products to be on full display inside certain premises. These premises include:\n\npremises that are only accessible to people working in the tobacco trade\n\nspecialist tobacconists",
+      "statement": "英国允许在烟草专卖店（specialist tobacconists）内完整陈列烟草制品的场所豁免。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "英国允许在烟草专卖店（specialist tobacconists）内完整陈列烟草制品的场所豁免。",
+      "conditions": "烟草专卖店（specialist tobacconists）",
+      "exceptions": "具体可见性条件因场所和地区而异",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-065",
+      "source_id": "CONSD",
+      "locator": "L1221-L1227",
+      "pinpoint": "Exemptions to display restrictions for tobacco products, cigarette papers, tobacco-related devices and herbal smoking products in England, Wales and Northern Ireland，L1221",
+      "quote": "Across the UK, there are exemptions that allow for tobacco products to be on full display inside certain premises. These premises include:\n\npremises that are only accessible to people working in the tobacco trade\n\nspecialist tobacconists\n\nbulk tobacconists, including duty-free tobacco areas",
+      "statement": "英国允许在大包装烟草店（bulk tobacconists），含免税烟草区内完整陈列烟草制品的场所豁免。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "英国允许在大包装烟草店（bulk tobacconists），含免税烟草区内完整陈列烟草制品的场所豁免。",
+      "conditions": "大包装烟草店（bulk tobacconists），含免税烟草区",
+      "exceptions": "具体可见性条件因场所和地区而异",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-066",
+      "source_id": "CONSD",
+      "locator": "L1231",
+      "pinpoint": "Display exemptions for trade premises，L1231",
+      "quote": "In England, Wales and Northern Ireland, tobacco products and prices can be displayed inside premises that are only accessible to people working in the tobacco trade, as long as the display is not visible to the public from outside. For example, tobacco products may be displayed inside a manufacturer’s premises when staff from a wholesaler come to buy tobacco products.",
+      "statement": "三地行业场所在仅烟草行业从业者可进入，公众从场所外不可见时可在区内展示烟草制品及其价格。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "行业场所",
+      "action": "三地行业场所在仅烟草行业从业者可进入，公众从场所外不可见时可在区内展示烟草制品及其价格。",
+      "conditions": "仅烟草行业从业者可进入，公众从场所外不可见",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-067",
+      "source_id": "CONSD",
+      "locator": "L1247",
+      "pinpoint": "Display exemptions for specialist tobacconists，L1247",
+      "quote": "In England, Wales and Northern Ireland, specialist tobacconists are allowed to display tobacco products and prices, as long as they are not visible from outside the premises.",
+      "statement": "三地烟草专卖店在从店外不可见时可在区内展示烟草制品及其价格。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "烟草专卖店",
+      "action": "三地烟草专卖店在从店外不可见时可在区内展示烟草制品及其价格。",
+      "conditions": "从店外不可见",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-068",
+      "source_id": "CONSD",
+      "locator": "L1257",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1257",
+      "quote": "In England, Wales and Northern Ireland, bulk tobacconists can display tobacco products and their prices, including in duty-free tobacco areas, as long as they are not visible from outside the tobacco area of the shop.",
+      "statement": "三地大包装烟草店（含免税烟草区）在从店内烟草区以外不可见时可在区内展示烟草制品及其价格。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "大包装烟草店（含免税烟草区）",
+      "action": "三地大包装烟草店（含免税烟草区）在从店内烟草区以外不可见时可在区内展示烟草制品及其价格。",
+      "conditions": "从店内烟草区以外不可见",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-069",
+      "source_id": "CONSD",
+      "locator": "L1233",
+      "pinpoint": "Display exemptions for trade premises，L1233",
+      "quote": "We propose to maintain these exemptions for tobacco products and prices at relevant trade premises and to allow them to display:",
+      "statement": "三地拟保留行业场所的烟草制品及价格陈列豁免。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "行业场所",
+      "action": "三地拟保留行业场所的烟草制品及价格陈列豁免。",
+      "conditions": "限相关从业人员，不向公众展示",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-070",
+      "source_id": "CONSD",
+      "locator": "L1233-L1241",
+      "pinpoint": "Display exemptions for trade premises，L1233",
+      "quote": "We propose to maintain these exemptions for tobacco products and prices at relevant trade premises and to allow them to display:\n\ncigarette papers\n\nheated and other tobacco-related devices\n\nherbal smoking products\n\nThis would allow these products to be displayed to people working in relevant trades, which is essential for legitimate business operations, but not to members of the public.",
+      "statement": "三地拟允许行业场所陈列卷烟纸、加热及其他烟草相关设备和草本吸烟制品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "行业场所",
+      "action": "三地拟允许行业场所陈列卷烟纸、加热及其他烟草相关设备和草本吸烟制品。",
+      "conditions": "限相关从业人员，不向公众展示",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-071",
+      "source_id": "CONSD",
+      "locator": "L1249",
+      "pinpoint": "Display exemptions for specialist tobacconists，L1249",
+      "quote": "We propose to maintain this exemption for specialist tobacconists and to allow for the display of cigarette papers, heated and other tobacco-related devices and herbal smoking products.",
+      "statement": "三地拟保留烟草专卖店的烟草制品及价格陈列豁免。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "烟草专卖店",
+      "action": "三地拟保留烟草专卖店的烟草制品及价格陈列豁免。",
+      "conditions": "从店外不可见",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-072",
+      "source_id": "CONSD",
+      "locator": "L1249",
+      "pinpoint": "Display exemptions for specialist tobacconists，L1249",
+      "quote": "We propose to maintain this exemption for specialist tobacconists and to allow for the display of cigarette papers, heated and other tobacco-related devices and herbal smoking products.",
+      "statement": "三地拟允许烟草专卖店陈列卷烟纸、加热及其他烟草相关设备和草本吸烟制品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟纸、加热烟草设备及其他烟草相关设备、草本吸烟制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "烟草专卖店",
+      "action": "三地拟允许烟草专卖店陈列卷烟纸、加热及其他烟草相关设备和草本吸烟制品。",
+      "conditions": "从店外不可见",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-073",
+      "source_id": "CONSD",
+      "locator": "L1251",
+      "pinpoint": "Display exemptions for specialist tobacconists，L1251",
+      "quote": "However, we do not propose to allow for the display of vaping or nicotine products in these settings. This is because specialist tobacconists are defined by their sale of tobacco products. We are not proposing an exemption for vape shops. For more information on these, see the ‘Exemptions to display restrictions of vaping and nicotine products across the UK’ section. We also want to avoid a situation that would conflate the harms of tobacco, vaping and nicotine products.",
+      "statement": "三地不拟允许烟草专卖店依该豁免陈列雾化或尼古丁产品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "雾化产品及尼古丁产品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "三地不拟允许烟草专卖店依该豁免陈列雾化或尼古丁产品。",
+      "conditions": "烟草专卖店陈列豁免",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-074",
+      "source_id": "CONSD",
+      "locator": "L1251",
+      "pinpoint": "Display exemptions for specialist tobacconists，L1251",
+      "quote": "However, we do not propose to allow for the display of vaping or nicotine products in these settings. This is because specialist tobacconists are defined by their sale of tobacco products. We are not proposing an exemption for vape shops. For more information on these, see the ‘Exemptions to display restrictions of vaping and nicotine products across the UK’ section. We also want to avoid a situation that would conflate the harms of tobacco, vaping and nicotine products.",
+      "statement": "正文未提议为电子烟店设置陈列豁免。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "雾化产品及尼古丁产品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "提案方",
+      "action": "正文未提议为电子烟店设置陈列豁免。",
+      "conditions": "电子烟店",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-075",
+      "source_id": "CONSD",
+      "locator": "L1259",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1259",
+      "quote": "A bulk tobacconist is a shop that does not sell cigarettes or hand-rolling tobacco in small units (see ‘Terms used in the consultation’ section). For example, at least 90% of a bulk tobacconist’s cigarette sales must be in pre-packaged quantities of 200 or more cigarettes in their original package and the remainder must be in pre-packed quantities of 100 or more cigarettes in their original package . Bulk tobacconists can be open to the public, including to children and young people, and may or may not sell other things.",
+      "statement": "大包装烟草店是指不以小单位出售卷烟或手卷烟草的商店。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟及手卷烟草",
+      "kind": "definition",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "term": "bulk tobacconist"
+    },
+    {
+      "fact_id": "CONSD-6-076",
+      "source_id": "CONSD",
+      "locator": "L1259",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1259",
+      "quote": "A bulk tobacconist is a shop that does not sell cigarettes or hand-rolling tobacco in small units (see ‘Terms used in the consultation’ section). For example, at least 90% of a bulk tobacconist’s cigarette sales must be in pre-packaged quantities of 200 or more cigarettes in their original package and the remainder must be in pre-packed quantities of 100 or more cigarettes in their original package . Bulk tobacconists can be open to the public, including to children and young people, and may or may not sell other things.",
+      "statement": "正文举例说明资格门槛：至少90%的卷烟销售须为原包装且每包至少200支；其余须为原包装且每包至少100支。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "卷烟",
+      "kind": "definition",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "term": "bulk tobacconist（卷烟销售门槛）"
+    },
+    {
+      "fact_id": "CONSD-6-077",
+      "source_id": "CONSD",
+      "locator": "L1259",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1259",
+      "quote": "A bulk tobacconist is a shop that does not sell cigarettes or hand-rolling tobacco in small units (see ‘Terms used in the consultation’ section). For example, at least 90% of a bulk tobacconist’s cigarette sales must be in pre-packaged quantities of 200 or more cigarettes in their original package and the remainder must be in pre-packed quantities of 100 or more cigarettes in their original package . Bulk tobacconists can be open to the public, including to children and young people, and may or may not sell other things.",
+      "statement": "大包装烟草店可对公众开放，包括儿童和年轻人。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-078",
+      "source_id": "CONSD",
+      "locator": "L1259",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1259",
+      "quote": "A bulk tobacconist is a shop that does not sell cigarettes or hand-rolling tobacco in small units (see ‘Terms used in the consultation’ section). For example, at least 90% of a bulk tobacconist’s cigarette sales must be in pre-packaged quantities of 200 or more cigarettes in their original package and the remainder must be in pre-packed quantities of 100 or more cigarettes in their original package . Bulk tobacconists can be open to the public, including to children and young people, and may or may not sell other things.",
+      "statement": "大包装烟草店不以是否兼售其他商品为必要条件。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-079",
+      "source_id": "CONSD",
+      "locator": "L1261",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1261",
+      "quote": "Some retailers that use the bulk tobacconist exemption, such as duty-free shops, also stock products aimed at children. These shops can attract large numbers of customers aged 17 and under. For example, an airport duty-free shop can display and sell super-size packs of toys, sweets and confectionery. While someone under the legal age of sale could also access specialist tobacconists, they are less of a concern because:",
+      "statement": "部分使用大包装烟草店豁免的零售商也销售面向儿童的商品。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-080",
+      "source_id": "CONSD",
+      "locator": "L1261",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1261",
+      "quote": "Some retailers that use the bulk tobacconist exemption, such as duty-free shops, also stock products aimed at children. These shops can attract large numbers of customers aged 17 and under. For example, an airport duty-free shop can display and sell super-size packs of toys, sweets and confectionery. While someone under the legal age of sale could also access specialist tobacconists, they are less of a concern because:",
+      "statement": "咨询正文称，这类商店可吸引大量17岁及以下顾客；未给客流数。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-081",
+      "source_id": "CONSD",
+      "locator": "L1261-L1263",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1261",
+      "quote": "Some retailers that use the bulk tobacconist exemption, such as duty-free shops, also stock products aimed at children. These shops can attract large numbers of customers aged 17 and under. For example, an airport duty-free shop can display and sell super-size packs of toys, sweets and confectionery. While someone under the legal age of sale could also access specialist tobacconists, they are less of a concern because:\n\nthe number of these retailers is small",
+      "statement": "咨询方认为烟草专卖店数量少，因此对其未成年客群的担忧较小。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-082",
+      "source_id": "CONSD",
+      "locator": "L1261-L1265",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1261",
+      "quote": "Some retailers that use the bulk tobacconist exemption, such as duty-free shops, also stock products aimed at children. These shops can attract large numbers of customers aged 17 and under. For example, an airport duty-free shop can display and sell super-size packs of toys, sweets and confectionery. While someone under the legal age of sale could also access specialist tobacconists, they are less of a concern because:\n\nthe number of these retailers is small\n\ntheir products are typically not aimed at young people",
+      "statement": "咨询方认为烟草专卖店的商品通常不面向年轻人，因此对其未成年客群的担忧较小。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-083",
+      "source_id": "CONSD",
+      "locator": "L1261-L1267",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1261",
+      "quote": "Some retailers that use the bulk tobacconist exemption, such as duty-free shops, also stock products aimed at children. These shops can attract large numbers of customers aged 17 and under. For example, an airport duty-free shop can display and sell super-size packs of toys, sweets and confectionery. While someone under the legal age of sale could also access specialist tobacconists, they are less of a concern because:\n\nthe number of these retailers is small\n\ntheir products are typically not aimed at young people\n\nthey are typically in areas with fewer young customers than duty-free shops",
+      "statement": "咨询方认为烟草专卖店通常位于年轻顾客少于免税店的地区，因此对其未成年客群的担忧较小。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-084",
+      "source_id": "CONSD",
+      "locator": "L1269-L1271",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1269",
+      "quote": "When the existing tobacco regulations were introduced, the government position was that:\n\nfewer people would see bulk products in settings like duty-free shops",
+      "statement": "引入既有规定时，政府认为在免税店等场所看到大包装产品的人会较少；这是当时的假设。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-085",
+      "source_id": "CONSD",
+      "locator": "L1269-L1273",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1269",
+      "quote": "When the existing tobacco regulations were introduced, the government position was that:\n\nfewer people would see bulk products in settings like duty-free shops\n\nthe bulk-size would be less appealing to children and adults trying to quit",
+      "statement": "引入既有规定时，政府认为大包装对儿童及尝试戒烟的成人吸引力较小；这是当时的假设。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-086",
+      "source_id": "CONSD",
+      "locator": "L1275",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1275",
+      "quote": "Evidence suggests that a reduced price and increased volume of a product is more likely to attract purchases (Watt and others, 2022). We also now know that passengers travelling with children may be more likely to visit duty-free shops.",
+      "statement": "正文援引 Watt and others (2022)，称较低价格与较大商品数量更可能吸引购买。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "商品（论述大包装豁免时援引）",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-087",
+      "source_id": "CONSD",
+      "locator": "L1275",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1275",
+      "quote": "Evidence suggests that a reduced price and increased volume of a product is more likely to attract purchases (Watt and others, 2022). We also now know that passengers travelling with children may be more likely to visit duty-free shops.",
+      "statement": "正文称，与儿童同行的乘客可能更倾向光顾免税店。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-088",
+      "source_id": "CONSD",
+      "locator": "L1277",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1277",
+      "quote": "We previously assumed that if products were not exempt from display in these settings, customers would buy them elsewhere, such as outside the EU. However, international experience (for example in New Zealand) shows that tobacco display restrictions can be implemented without these exemptions. This suggests they are not necessary for trade and business continuity as it is separate to the existing trade exemption (see ‘Display exemptions for trade premises’ section).",
+      "statement": "咨询方早先假设取消此类陈列豁免会使顾客转到其他地方购买，例如欧盟以外。",
+      "jurisdiction": "英格兰、威尔士及北爱尔兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-089",
+      "source_id": "CONSD",
+      "locator": "L1277",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1277",
+      "quote": "We previously assumed that if products were not exempt from display in these settings, customers would buy them elsewhere, such as outside the EU. However, international experience (for example in New Zealand) shows that tobacco display restrictions can be implemented without these exemptions. This suggests they are not necessary for trade and business continuity as it is separate to the existing trade exemption (see ‘Display exemptions for trade premises’ section).",
+      "statement": "咨询正文以新西兰为例，说明没有大包装烟草店豁免也能实施烟草陈列限制。",
+      "jurisdiction": "新西兰",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-090",
+      "source_id": "CONSD",
+      "locator": "L1279",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1279",
+      "quote": "Guidelines for implementation of Article 13 of the World Health Organization Framework Convention on Tobacco Control recommends comprehensive bans on the advertising, promotion and display of tobacco products, with minimal exemptions. The guidelines specifically state that the ban should also apply in ferries, aeroplanes, ports and airports.",
+      "statement": "正文转述《烟草控制框架公约》第13条实施指南：建议全面禁止烟草广告、促销和陈列，并尽量减少豁免。",
+      "jurisdiction": "国际（WHO FCTC 指南）",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-091",
+      "source_id": "CONSD",
+      "locator": "L1279",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1279",
+      "quote": "Guidelines for implementation of Article 13 of the World Health Organization Framework Convention on Tobacco Control recommends comprehensive bans on the advertising, promotion and display of tobacco products, with minimal exemptions. The guidelines specifically state that the ban should also apply in ferries, aeroplanes, ports and airports.",
+      "statement": "按正文转述，第13条实施指南建议禁令也应覆盖渡轮、飞机、港口和机场。",
+      "jurisdiction": "国际（WHO FCTC 指南）",
+      "product": "烟草制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "advertising",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-092",
+      "source_id": "CONSD",
+      "locator": "L1281",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1281",
+      "quote": "Across the UK, we propose to remove this exemption for tobacco products and their prices and to not replicate it for any other products in scope of this consultation. Keeping the exemption would mean children and young people may still be able to see these products.",
+      "statement": "全英国拟取消大包装烟草店对烟草制品及其价格的陈列豁免。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "全英国拟取消大包装烟草店对烟草制品及其价格的陈列豁免。",
+      "conditions": "大包装烟草店，含免税烟草区",
+      "exceptions": "与独立的行业场所豁免不同",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-093",
+      "source_id": "CONSD",
+      "locator": "L1281",
+      "pinpoint": "Display exemptions for bulk tobacconists，L1281",
+      "quote": "Across the UK, we propose to remove this exemption for tobacco products and their prices and to not replicate it for any other products in scope of this consultation. Keeping the exemption would mean children and young people may still be able to see these products.",
+      "statement": "全英国拟不为咨询范围内其他产品设置同类大包装烟草店陈列豁免。",
+      "jurisdiction": "UK",
+      "product": "咨询范围内其他产品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "outlook",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "全英国拟不为咨询范围内其他产品设置同类大包装烟草店陈列豁免。",
+      "conditions": "大包装烟草店",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询提案，非已实施义务"
+    },
+    {
+      "fact_id": "CONSD-6-094",
+      "source_id": "CONSD",
+      "locator": "L1289-L1291",
+      "pinpoint": "Retail display of tobacco products, smoking-related products, heated tobacco devices and herbal smoking products in Scotland，L1289",
+      "quote": "The main policy intentions in Scotland are the same as the rest of the UK. This is to restrict the display of:\n\nherbal smoking products",
+      "statement": "苏格兰的政策意图同样是限制草本吸烟制品的陈列。",
+      "jurisdiction": "苏格兰",
+      "product": "草本吸烟制品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "outlook"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-095",
+      "source_id": "CONSD",
+      "locator": "L1289-L1293",
+      "pinpoint": "Retail display of tobacco products, smoking-related products, heated tobacco devices and herbal smoking products in Scotland，L1289",
+      "quote": "The main policy intentions in Scotland are the same as the rest of the UK. This is to restrict the display of:\n\nherbal smoking products\n\ntobacco-related devices",
+      "statement": "苏格兰的政策意图同样是限制烟草相关设备的陈列。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草相关设备",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "outlook"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-096",
+      "source_id": "CONSD",
+      "locator": "L1297",
+      "pinpoint": "Existing legislation that will remain in place，L1297",
+      "quote": "In Scotland, under existing legislation, tobacco products cannot be displayed in a place where they are offered for sale. This legislation will remain in place.",
+      "statement": "苏格兰既有立法禁止在提供烟草制品销售的场所陈列烟草制品；正文称将保留该规定。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "苏格兰既有立法禁止在提供烟草制品销售的场所陈列烟草制品；正文称将保留该规定。",
+      "conditions": "提供烟草制品销售的场所",
+      "exceptions": "应请求临时展示、必要附带展示等",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-097",
+      "source_id": "CONSD",
+      "locator": "L1299",
+      "pinpoint": "Existing legislation that will remain in place，L1299",
+      "quote": "Display restrictions also cover ‘smoking-related products’ in places where tobacco products are offered for sale. The list of smoking-related products is considered to cover all tobacco-related devices used for smoking currently on the market. This includes:",
+      "statement": "苏格兰在提供烟草制品销售的场所也限制陈列 smoking-related products。",
+      "jurisdiction": "苏格兰",
+      "product": "吸烟相关产品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "苏格兰在提供烟草制品销售的场所也限制陈列 smoking-related products。",
+      "conditions": "提供烟草制品销售的场所",
+      "exceptions": "应请求临时展示及必要附带展示等",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-098",
+      "source_id": "CONSD",
+      "locator": "L1299",
+      "pinpoint": "Existing legislation that will remain in place，L1299",
+      "quote": "Display restrictions also cover ‘smoking-related products’ in places where tobacco products are offered for sale. The list of smoking-related products is considered to cover all tobacco-related devices used for smoking currently on the market. This includes:",
+      "statement": "咨询方认为苏格兰清单已涵盖当时市场上用于吸烟的全部烟草相关设备。",
+      "jurisdiction": "苏格兰",
+      "product": "用于吸烟的烟草相关设备",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "structure"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-099",
+      "source_id": "CONSD",
+      "locator": "L1299-L1301",
+      "pinpoint": "Existing legislation that will remain in place，L1299",
+      "quote": "Display restrictions also cover ‘smoking-related products’ in places where tobacco products are offered for sale. The list of smoking-related products is considered to cover all tobacco-related devices used for smoking currently on the market. This includes:\n\ncigarette papers",
+      "statement": "苏格兰在烟草销售场所限制陈列的 smoking-related products 包括卷烟纸。",
+      "jurisdiction": "苏格兰",
+      "product": "卷烟纸",
+      "kind": "definition",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "term": "smoking-related products"
+    },
+    {
+      "fact_id": "CONSD-6-100",
+      "source_id": "CONSD",
+      "locator": "L1299-L1303",
+      "pinpoint": "Existing legislation that will remain in place，L1299",
+      "quote": "Display restrictions also cover ‘smoking-related products’ in places where tobacco products are offered for sale. The list of smoking-related products is considered to cover all tobacco-related devices used for smoking currently on the market. This includes:\n\ncigarette papers\n\ncigarette tubes",
+      "statement": "苏格兰在烟草销售场所限制陈列的 smoking-related products 包括卷烟纸管。",
+      "jurisdiction": "苏格兰",
+      "product": "卷烟纸管",
+      "kind": "definition",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "term": "smoking-related products"
+    },
+    {
+      "fact_id": "CONSD-6-101",
+      "source_id": "CONSD",
+      "locator": "L1299-L1305",
+      "pinpoint": "Existing legislation that will remain in place，L1299",
+      "quote": "Display restrictions also cover ‘smoking-related products’ in places where tobacco products are offered for sale. The list of smoking-related products is considered to cover all tobacco-related devices used for smoking currently on the market. This includes:\n\ncigarette papers\n\ncigarette tubes\n\ncigarette filters that do not form part of a tobacco product or herbal smoking product",
+      "statement": "苏格兰在烟草销售场所限制陈列的 smoking-related products 包括不构成烟草制品或草本吸烟制品组成部分的卷烟滤嘴。",
+      "jurisdiction": "苏格兰",
+      "product": "不构成烟草制品或草本吸烟制品组成部分的卷烟滤嘴",
+      "kind": "definition",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "term": "smoking-related products"
+    },
+    {
+      "fact_id": "CONSD-6-102",
+      "source_id": "CONSD",
+      "locator": "L1299-L1307",
+      "pinpoint": "Existing legislation that will remain in place，L1299",
+      "quote": "Display restrictions also cover ‘smoking-related products’ in places where tobacco products are offered for sale. The list of smoking-related products is considered to cover all tobacco-related devices used for smoking currently on the market. This includes:\n\ncigarette papers\n\ncigarette tubes\n\ncigarette filters that do not form part of a tobacco product or herbal smoking product\n\napparatus for making cigarettes",
+      "statement": "苏格兰在烟草销售场所限制陈列的 smoking-related products 包括卷烟制作器具。",
+      "jurisdiction": "苏格兰",
+      "product": "卷烟制作器具",
+      "kind": "definition",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "term": "smoking-related products"
+    },
+    {
+      "fact_id": "CONSD-6-103",
+      "source_id": "CONSD",
+      "locator": "L1299-L1309",
+      "pinpoint": "Existing legislation that will remain in place，L1299",
+      "quote": "Display restrictions also cover ‘smoking-related products’ in places where tobacco products are offered for sale. The list of smoking-related products is considered to cover all tobacco-related devices used for smoking currently on the market. This includes:\n\ncigarette papers\n\ncigarette tubes\n\ncigarette filters that do not form part of a tobacco product or herbal smoking product\n\napparatus for making cigarettes\n\ncigarette holders",
+      "statement": "苏格兰在烟草销售场所限制陈列的 smoking-related products 包括烟嘴。",
+      "jurisdiction": "苏格兰",
+      "product": "烟嘴",
+      "kind": "definition",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "term": "smoking-related products"
+    },
+    {
+      "fact_id": "CONSD-6-104",
+      "source_id": "CONSD",
+      "locator": "L1299-L1311",
+      "pinpoint": "Existing legislation that will remain in place，L1299",
+      "quote": "Display restrictions also cover ‘smoking-related products’ in places where tobacco products are offered for sale. The list of smoking-related products is considered to cover all tobacco-related devices used for smoking currently on the market. This includes:\n\ncigarette papers\n\ncigarette tubes\n\ncigarette filters that do not form part of a tobacco product or herbal smoking product\n\napparatus for making cigarettes\n\ncigarette holders\n\npipes for smoking tobacco products (which would include waterpipes like shisha)",
+      "statement": "苏格兰在烟草销售场所限制陈列的 smoking-related products 包括供吸食烟草的烟斗（包括水烟器，如 shisha）。",
+      "jurisdiction": "苏格兰",
+      "product": "供吸食烟草的烟斗（包括水烟器，如 shisha）",
+      "kind": "definition",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "term": "smoking-related products"
+    },
+    {
+      "fact_id": "CONSD-6-105",
+      "source_id": "CONSD",
+      "locator": "L1299-L1313",
+      "pinpoint": "Existing legislation that will remain in place，L1299",
+      "quote": "Display restrictions also cover ‘smoking-related products’ in places where tobacco products are offered for sale. The list of smoking-related products is considered to cover all tobacco-related devices used for smoking currently on the market. This includes:\n\ncigarette papers\n\ncigarette tubes\n\ncigarette filters that do not form part of a tobacco product or herbal smoking product\n\napparatus for making cigarettes\n\ncigarette holders\n\npipes for smoking tobacco products (which would include waterpipes like shisha)\n\nThis existing ban will remain in place.",
+      "statement": "咨询正文称苏格兰上述吸烟相关产品的既有陈列禁令将保留。",
+      "jurisdiction": "苏格兰",
+      "product": "吸烟相关产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline",
+        "outlook"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-106",
+      "source_id": "CONSD",
+      "locator": "L1317",
+      "pinpoint": "Requested temporary and incidental displays，L1317",
+      "quote": "Tobacco products and smoking-related products can be shown to a customer following a request. As outlined in the previous section, we call this a requested temporary display. Requested temporary displays enable informed purchasing decisions.",
+      "statement": "苏格兰可应顾客请求临时向该顾客展示烟草及吸烟相关产品。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品及吸烟相关产品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "苏格兰可应顾客请求临时向该顾客展示烟草及吸烟相关产品。",
+      "conditions": "顾客提出请求；本段未载请求者年龄条件",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-107",
+      "source_id": "CONSD",
+      "locator": "L1319",
+      "pinpoint": "Requested temporary and incidental displays，L1319",
+      "quote": "As a result of a requested temporary display, other people nearby may also incidentally see these products. Current legislation in Scotland also makes allowances to enable restocking, staff training, pricing and display unit maintenance where necessary. We call this an incidental display.",
+      "statement": "苏格兰应请求临时展示时，附近的人也可能看到这些产品。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品及吸烟相关产品",
+      "kind": "observation",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "industry-baseline"
+      ],
+      "method": "咨询正文的定性说明；未独立核验其所据材料。"
+    },
+    {
+      "fact_id": "CONSD-6-108",
+      "source_id": "CONSD",
+      "locator": "L1319",
+      "pinpoint": "Requested temporary and incidental displays，L1319",
+      "quote": "As a result of a requested temporary display, other people nearby may also incidentally see these products. Current legislation in Scotland also makes allowances to enable restocking, staff training, pricing and display unit maintenance where necessary. We call this an incidental display.",
+      "statement": "苏格兰既有规定允许为补货在必要时附带展示。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品及吸烟相关产品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "苏格兰既有规定允许为补货在必要时附带展示。",
+      "conditions": "为补货所必要",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-109",
+      "source_id": "CONSD",
+      "locator": "L1319",
+      "pinpoint": "Requested temporary and incidental displays，L1319",
+      "quote": "As a result of a requested temporary display, other people nearby may also incidentally see these products. Current legislation in Scotland also makes allowances to enable restocking, staff training, pricing and display unit maintenance where necessary. We call this an incidental display.",
+      "statement": "苏格兰既有规定允许为员工培训在必要时附带展示。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品及吸烟相关产品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "苏格兰既有规定允许为员工培训在必要时附带展示。",
+      "conditions": "为员工培训所必要",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-110",
+      "source_id": "CONSD",
+      "locator": "L1319",
+      "pinpoint": "Requested temporary and incidental displays，L1319",
+      "quote": "As a result of a requested temporary display, other people nearby may also incidentally see these products. Current legislation in Scotland also makes allowances to enable restocking, staff training, pricing and display unit maintenance where necessary. We call this an incidental display.",
+      "statement": "苏格兰既有规定允许为标价在必要时附带展示。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品及吸烟相关产品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "苏格兰既有规定允许为标价在必要时附带展示。",
+      "conditions": "为标价所必要",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    },
+    {
+      "fact_id": "CONSD-6-111",
+      "source_id": "CONSD",
+      "locator": "L1319",
+      "pinpoint": "Requested temporary and incidental displays，L1319",
+      "quote": "As a result of a requested temporary display, other people nearby may also incidentally see these products. Current legislation in Scotland also makes allowances to enable restocking, staff training, pricing and display unit maintenance where necessary. We call this an incidental display.",
+      "statement": "苏格兰既有规定允许为陈列设施维护在必要时附带展示。",
+      "jurisdiction": "苏格兰",
+      "product": "烟草制品及吸烟相关产品",
+      "kind": "rule",
+      "family": "零售陈列",
+      "date": null,
+      "topics": [
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "structure"
+      ],
+      "actor": "零售商",
+      "action": "苏格兰既有规定允许为陈列设施维护在必要时附带展示。",
+      "conditions": "为陈列设施维护所必要",
+      "exceptions": "本段未列其他例外",
+      "legal_status": "咨询正文所述既有规则；截点效力未核"
+    }
+  ],
+  "origin_id": "GOV.UK:tobacco-and-vapes-packaging-appearance-and-display:consultation",
+  "version_status": "uncertain",
+  "version_basis": "指定快照包含 GOV.UK 同名咨询正文 L1123–L1320（来源 CONSD；快照哈希 cbcd33bbdddacc8960e20d6c39ea3cac24e41c2618fbdd948b7f40ac4e44d82b）。片段能证明咨询方如何描述规则和提案，但无发布、修订、通过或施行日期，不能确认截至 2026-12-22 的法律状态。",
+  "dataset_id": null,
+  "gap": "已读 L1123–L1320，抽取效果估计、先前咨询比例、国际比较、三地陈列及价格规则与提案、行业和零售豁免及苏格兰现有规则。调查跳题和重复征询赞否的文字未作为公众反馈或生效事件。未提供 Terms used in the consultation、雾化及尼古丁产品豁免专节、苏格兰后续条文或完整附件；苏格兰年龄条件和面积上限不能从三地类推。待核原法规编号、修订生效链、咨询最终结果、原调查各题人数、评估及研究方法、外国法规和 WHO 指南原文。"
+}

@@ -40,3 +40,8 @@ def test_bad_format_hard_fails(monkeypatch):
     monkeypatch.setattr(sources, "profile_value", lambda country, key: "2026/12/16")
     with pytest.raises(SystemExit, match="ISO 日期"):
         sources.default_as_of("ZX")
+
+
+def test_uk_profile_uses_run_day():
+    assert sources.profile_value("UK", "default_as_of") is None
+    assert sources.default_as_of("UK") == _TODAY

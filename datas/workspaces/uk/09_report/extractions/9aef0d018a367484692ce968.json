@@ -1,0 +1,1116 @@
+{
+  "Facts": [
+    {
+      "fact_id": "HAN2-11-001",
+      "source_id": "HAN2",
+      "locator": "L1475",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，发言人姓名不在节选内，L1475",
+      "quote": "Here is the danger: believe it or not, an ounce of tobacco is now more expensive, if purchased legally in a shop, than an ounce of silver,",
+      "statement": "本段发言人称，合法商店出售的一盎司烟草贵于一盎司白银。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "市场",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-002",
+      "source_id": "HAN2",
+      "locator": "L1475",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，发言人姓名不在节选内，L1475",
+      "quote": "Here is the danger: believe it or not, an ounce of tobacco is now more expensive, if purchased legally in a shop, than an ounce of silver, so already we have a rocketing trade in illegal cigarettes and loose tobacco.",
+      "statement": "发言人称非法卷烟和散装烟草交易正在增长。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "市场",
+      "topics": [
+        "market",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-003",
+      "source_id": "HAN2",
+      "locator": "L1475",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，发言人姓名不在节选内，L1475",
+      "quote": "There have been 40 fire-bombings of premises in Melbourne alone in the last two years.",
+      "statement": "发言人以墨尔本为例，称当地过去两年发生40起针对营业场所的燃烧弹袭击；未载涉烟案件的认定口径。",
+      "jurisdiction": "澳大利亚·墨尔本（Melbourne）",
+      "product": "烟草（非雾化产品）",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "议员在辩论中引述；原始数据、调查方法及误差未载。数值字段保留引文阈值，约数及方向见命题。",
+      "value": 40,
+      "unit": "起",
+      "population": "墨尔本营业场所遭燃烧弹袭击事件",
+      "period": "辩论所称过去两年",
+      "denominator": "不适用：事件计数"
+    },
+    {
+      "fact_id": "HAN2-11-004",
+      "source_id": "HAN2",
+      "locator": "L1478",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1478",
+      "quote": "There were differing views and there was robust conversation. It is always good to listen to different views, but overall the Bill generally had cross-party support.",
+      "statement": "Dr Beccy Cooper（法案委员会成员）称，委员会内虽有分歧，但法案总体获跨党派支持。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草与雾化产品",
+      "family": "议会反馈",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-005",
+      "source_id": "HAN2",
+      "locator": "L1482",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1482",
+      "quote": "Tobacco is undoubtedly still the leading cause of premature death and disability in the United Kingdom, as has been mentioned by my hon. Friends.",
+      "statement": "Cooper称烟草是英国过早死亡与残疾的首要原因。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-006",
+      "source_id": "HAN2",
+      "locator": "L1482",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1482",
+      "quote": "Every day, around 160 people are diagnosed with cancer caused by smoking, and smoking causes at least 16 different types of cancer.",
+      "statement": "Cooper称英国每天约160人被诊断出因吸烟导致的癌症。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "议员在辩论中引述；原始数据、调查方法及误差未载。数值字段保留引文阈值，约数及方向见命题。",
+      "value": 160,
+      "unit": "人/日",
+      "population": "确诊吸烟所致癌症者",
+      "period": "日均；基期未载",
+      "denominator": "不适用：每日人数"
+    },
+    {
+      "fact_id": "HAN2-11-007",
+      "source_id": "HAN2",
+      "locator": "L1482",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1482",
+      "quote": "Every day, around 160 people are diagnosed with cancer caused by smoking, and smoking causes at least 16 different types of cancer.",
+      "statement": "Cooper称吸烟可导致至少16种癌症。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "议员在辩论中引述；原始数据、调查方法及误差未载。数值字段保留引文阈值，约数及方向见命题。",
+      "value": 16,
+      "unit": "种（下限）",
+      "population": "吸烟可导致的癌症类型",
+      "period": "原文未载",
+      "denominator": "不适用：种类数"
+    },
+    {
+      "fact_id": "HAN2-11-008",
+      "source_id": "HAN2",
+      "locator": "L1484",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1484",
+      "quote": "I will talk primarily about new clause 13, proposed by my hon. Friend the Member for City of Durham (Mary Kelly Foy).",
+      "statement": "Cooper指明 new clause 13 的提案人是 City of Durham 议员 Mary Kelly Foy。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "议会反馈",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-009",
+      "source_id": "HAN2",
+      "locator": "L1486",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1486",
+      "quote": "Smoking is the single largest driver of health inequalities in England.",
+      "statement": "Cooper称吸烟是英格兰健康不平等的最大单一驱动因素。",
+      "jurisdiction": "英国·英格兰",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-010",
+      "source_id": "HAN2",
+      "locator": "L1486",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1486",
+      "quote": "It is far more common among people with lower incomes, and I am happy to discuss with any Members why that is.",
+      "statement": "Cooper称低收入人群吸烟更常见。",
+      "jurisdiction": "英国·英格兰",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-011",
+      "source_id": "HAN2",
+      "locator": "L1486",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1486",
+      "quote": "The poorer health of people in the north of England is in part due to higher rates of smoking there.",
+      "statement": "Cooper将英格兰北部较差的健康状况部分归因于当地较高的吸烟率。",
+      "jurisdiction": "英国·英格兰北部",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-012",
+      "source_id": "HAN2",
+      "locator": "L1486",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1486",
+      "quote": "Smoking rates are also higher among people with a mental health condition, people in contact with the criminal justice system, looked-after children and LGBT people.",
+      "statement": "Cooper列举了吸烟率较高的人群：有精神健康问题者、与刑事司法系统有接触者、受照管儿童及LGBT人群；未给出对照组。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-013",
+      "source_id": "HAN2",
+      "locator": "L1488",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1488",
+      "quote": "In practice, that means prioritising population-level interventions that disadvantaged smokers are more sensitive to, and targeting interventions on those smokers.",
+      "statement": "Cooper主张优先采取弱势吸烟者更敏感的人群干预，并将干预对准这些吸烟者。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "议会反馈",
+      "topics": [
+        "feedback",
+        "health"
+      ],
+      "chapters": [
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-014",
+      "source_id": "HAN2",
+      "locator": "L1490",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1490",
+      "quote": "My hon. Friend has proposed a road map to a smokefree country, and a report to this place every five years.",
+      "statement": "Cooper介绍的 new clause 13 提案包含通往无烟国家的路线图。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "政策展望",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-015",
+      "source_id": "HAN2",
+      "locator": "L1490",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1490",
+      "quote": "My hon. Friend has proposed a road map to a smokefree country, and a report to this place every five years.",
+      "statement": "据Cooper介绍，提案拟每五年向下议院报告一次，而非已经运行的报告制度。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "政策展望",
+      "topics": [
+        "outlook",
+        "feedback"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-016",
+      "source_id": "HAN2",
+      "locator": "L1490",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Dr Beccy Cooper，L1490",
+      "quote": "I therefore hope that our Government will consider having a reporting process similar to the one in new clause 13 among the changes to the national health service.",
+      "statement": "Cooper希望政府在国民保健制度改革中考虑采用类似 new clause 13 的报告程序。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "议会反馈",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-017",
+      "source_id": "HAN2",
+      "locator": "L1495",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1495",
+      "quote": "I want to speak to amendment 4 and the subsequent amendments in my name, and to new clause 3.",
+      "statement": "Sammy Wilson表示其发言涉及本人署名的 amendment 4 及后续修正案，以及 new clause 3。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "议会反馈",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-018",
+      "source_id": "HAN2",
+      "locator": "L1498",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Jim Dickson，L1498",
+      "quote": "Does the right hon. Gentleman recall that many warned before the 2007 smoking ban that it would be unenforceable, and that there would be barely any compliance with it? However, from day one, there was 97% compliance.",
+      "statement": "Jim Dickson称2007年禁烟措施从实施首日起的遵守率为97%。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "执行",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "议员在辩论中引述；原始数据、调查方法及误差未载。数值字段保留引文阈值，约数及方向见命题。",
+      "value": 97,
+      "unit": "%",
+      "population": "2007年禁烟措施的遵守情况；观察单位未载",
+      "period": "实施首日起；截止日期未载",
+      "denominator": "受评对象总数及定义未载"
+    },
+    {
+      "fact_id": "HAN2-11-019",
+      "source_id": "HAN2",
+      "locator": "L1498",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Jim Dickson，L1498",
+      "quote": "That law has helped to drive a reduction in cancers due to secondary smoking,",
+      "statement": "Dickson称2007年禁烟措施有助于减少二手烟导致的癌症。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-020",
+      "source_id": "HAN2",
+      "locator": "L1498",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Jim Dickson，L1498",
+      "quote": "and a massive number of people gave up as a result of no longer being able to smoke in the pub.",
+      "statement": "Dickson称因不能再在酒吧吸烟，许多人戒了烟；未提供人数。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health",
+        "feedback"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-021",
+      "source_id": "HAN2",
+      "locator": "L1503",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1503",
+      "quote": "Let us consider the consequences. First, we are being asked to introduce legislation, the burden of which will fall on retailers, because it is at the point of purchase that the scrutiny required by the Bill, and its implementation, will have to take place.",
+      "statement": "Wilson认为拟议烟草销售年龄限制将把核验负担放在交易现场的零售商身上。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-022",
+      "source_id": "HAN2",
+      "locator": "L1503",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1503",
+      "quote": "There is a question that we have not debated yet: what happens when a retailer is faced in a few years’ time with two people, one aged 29 and the other 28, both demanding tobacco? One says “I’m 29” and the other says “I’m 29 as well.” The retailer is meant to distinguish which of them he can sell tobacco to legally.",
+      "statement": "Wilson用28岁和29岁顾客都自称29岁的假设情景说明其对核验的担忧；不是实际执法个案。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-023",
+      "source_id": "HAN2",
+      "locator": "L1503",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1503",
+      "quote": "That is a real, practical problem, and it places a burden on the retailer, because if he does not make the right decision, he faces a fine and the removal of his license, and that source of income for his business will be affected.",
+      "statement": "Wilson认为误判的零售商将面对罚款风险。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-024",
+      "source_id": "HAN2",
+      "locator": "L1503",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1503",
+      "quote": "That is a real, practical problem, and it places a burden on the retailer, because if he does not make the right decision, he faces a fine and the removal of his license, and that source of income for his business will be affected.",
+      "statement": "Wilson认为误判的零售商将面对吊销许可证风险；本段不是法定处罚条款。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-025",
+      "source_id": "HAN2",
+      "locator": "L1506",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Jack Rankin，L1506",
+      "quote": "I agree about the practicalities of needing to pick between two adults of similar age in a shop. Does the right hon. Gentleman agree that the person selling the cigarettes will probably be a shop lad aged 18 or 19? He will have to draw a distinction between adults much older than him. We should consider the position that puts that young gentleman in.",
+      "statement": "Jack Rankin以18或19岁店员为例，质疑要求年轻店员区分年龄接近、比自己年长的顾客是否可行。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-026",
+      "source_id": "HAN2",
+      "locator": "L1509",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1509",
+      "quote": "The evidence from the British Retail Consortium is that many of those assaults take place when goods are denied to individuals because they cannot offer identification and show their age, so we are placing retailers and those who work in shops in great danger.",
+      "statement": "Wilson转述 British Retail Consortium 的证据称，不少店员受袭发生在顾客不能出示年龄证明、被拒售商品时；未指明商品均为烟草。",
+      "jurisdiction": "英国（UK）",
+      "product": "零售商品（类别未载）",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-027",
+      "source_id": "HAN2",
+      "locator": "L1509",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1509",
+      "quote": "There may be a safeguard against that in some of the bigger stores that have security guards, but many of the shops that sell tobacco are small corner retailers that do not have security guards, or even anyone in the shop other than the shopkeeper or the person behind the counter.",
+      "statement": "Wilson称许多卖烟的街角小店并无保安，部分店内仅一人值守。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-028",
+      "source_id": "HAN2",
+      "locator": "L1514",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Tristan Osborne，L1514",
+      "quote": "The right hon. Member might be forgiven for thinking that we are starting from a zero-sum game, but we already have restrictions, as people must be 18 to purchase cigarettes and vapes.",
+      "statement": "Tristan Osborne称，在辩论当时购买卷烟（cigarettes）须年满18岁；这是议员对既有门槛的表述。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟（cigarettes）",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。",
+      "actor": "购买者",
+      "action": "购买须年满18岁",
+      "conditions": "发言讨论商店购买；各构成国的条文范围未载",
+      "exceptions": "发言未载",
+      "legal_status": "议员称辩论时已有此限制；非正式法源，截点效力未核",
+      "value": 18,
+      "unit": "岁"
+    },
+    {
+      "fact_id": "HAN2-11-029",
+      "source_id": "HAN2",
+      "locator": "L1514",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Tristan Osborne，L1514",
+      "quote": "The right hon. Member might be forgiven for thinking that we are starting from a zero-sum game, but we already have restrictions, as people must be 18 to purchase cigarettes and vapes.",
+      "statement": "Tristan Osborne称，在辩论当时购买雾化产品（vapes）须年满18岁；这是议员对既有门槛的表述。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品（vapes）",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。",
+      "actor": "购买者",
+      "action": "购买须年满18岁",
+      "conditions": "发言讨论商店购买；各构成国的条文范围未载",
+      "exceptions": "发言未载",
+      "legal_status": "议员称辩论时已有此限制；非正式法源，截点效力未核",
+      "value": 18,
+      "unit": "岁"
+    },
+    {
+      "fact_id": "HAN2-11-030",
+      "source_id": "HAN2",
+      "locator": "L1514",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Tristan Osborne，L1514",
+      "quote": "Shop workers are already challenging customers on their age, so the regulations do not come from nowhere.",
+      "statement": "Osborne称店员在法案提出的措施之前已会询问顾客年龄。",
+      "jurisdiction": "英国（UK）",
+      "product": "卷烟与雾化产品",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-031",
+      "source_id": "HAN2",
+      "locator": "L1514",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Tristan Osborne，L1514",
+      "quote": "Secondly, if you read the Bill, you would know that there is a date specified that would be very clear on identification—",
+      "statement": "Osborne称法案列明了可对照身份证件核验的日期；本句没有给出具体日期。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "enforcement"
+      ],
+      "chapters": [
+        "dossiers",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-032",
+      "source_id": "HAN2",
+      "locator": "L1520",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1520",
+      "quote": "It is easier to distinguish between a 16-year-old and a 24-year-old. Usually, the younger the age, the easier it is to make that determination, but it is much more difficult when people are older, yet that distinction will have to be made.",
+      "statement": "Wilson认为与16岁和24岁相比，在顾客年长时更难凭年龄作区分。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-033",
+      "source_id": "HAN2",
+      "locator": "L1522",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1522",
+      "quote": "The idea may be that the cost of the licence will be so expensive that many small retailers will be squeezed out of the market, and the only outlets will be bigger stores where there are security guards.",
+      "statement": "Wilson担心高额许可费可能把许多小零售商挤出市场；未给出费率或退出店数。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "准入",
+      "topics": [
+        "access",
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-034",
+      "source_id": "HAN2",
+      "locator": "L1522",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1522",
+      "quote": "However, the sale of tobacco provides an important part of the income of many small retailers.",
+      "statement": "Wilson称烟草销售是许多小型零售商的重要收入来源。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-035",
+      "source_id": "HAN2",
+      "locator": "L1524",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1524",
+      "quote": "We cannot run away from the fact that the sale of illegal tobacco is already lucrative, especially because of the tax increases that we have introduced.",
+      "statement": "Wilson认为加税是非法烟草销售有利可图的原因之一。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "市场",
+      "topics": [
+        "market",
+        "tax",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-036",
+      "source_id": "HAN2",
+      "locator": "L1524",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1524",
+      "quote": "We have heard statistics that 7% of cigarettes and 33% of rolling tobacco are already sold by criminal gangs.",
+      "statement": "Wilson转述的数字称，卷烟中有7%由犯罪团伙销售；统计地域及按销量或金额计均未载。",
+      "jurisdiction": "英国议会讨论；统计地域未载",
+      "product": "卷烟",
+      "family": "市场",
+      "topics": [
+        "market",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "议员在辩论中引述；原始数据、调查方法及误差未载。数值字段保留引文阈值，约数及方向见命题。",
+      "value": 7,
+      "unit": "%",
+      "population": "卷烟销售",
+      "period": "发言称「already」，未载统计期间",
+      "denominator": "卷烟总销售；基数与单位未载"
+    },
+    {
+      "fact_id": "HAN2-11-037",
+      "source_id": "HAN2",
+      "locator": "L1524",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1524",
+      "quote": "We have heard statistics that 7% of cigarettes and 33% of rolling tobacco are already sold by criminal gangs.",
+      "statement": "Wilson转述的数字称，手卷烟草中有33%由犯罪团伙销售；统计地域及按销量或金额计均未载。",
+      "jurisdiction": "英国议会讨论；统计地域未载",
+      "product": "手卷烟草",
+      "family": "市场",
+      "topics": [
+        "market",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "议员在辩论中引述；原始数据、调查方法及误差未载。数值字段保留引文阈值，约数及方向见命题。",
+      "value": 33,
+      "unit": "%",
+      "population": "手卷烟草销售",
+      "period": "发言称「already」，未载统计期间",
+      "denominator": "手卷烟草总销售；基数与单位未载"
+    },
+    {
+      "fact_id": "HAN2-11-038",
+      "source_id": "HAN2",
+      "locator": "L1524",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1524",
+      "quote": "In Northern Ireland, it is probably far higher because paramilitaries were involved in the trade and used it to fund their activities for so long.",
+      "statement": "Wilson推测北爱尔兰非法交易占比可能更高，理由是准军事组织长期以此筹资；未给出当地估计值。",
+      "jurisdiction": "英国·北爱尔兰",
+      "product": "烟草（非雾化产品）",
+      "family": "市场",
+      "topics": [
+        "market",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-039",
+      "source_id": "HAN2",
+      "locator": "L1526",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1526",
+      "quote": "My last point about the Bill being impractical is that it cannot apply in Northern Ireland because, as part of the EU single market, we are under the tobacco products directive.",
+      "statement": "Wilson主张北爱尔兰受欧盟 tobacco products directive 约束，认为这会阻碍法案在那里适用；这是其法律意见。",
+      "jurisdiction": "英国·北爱尔兰",
+      "product": "烟草（非雾化产品）",
+      "family": "准入",
+      "topics": [
+        "access",
+        "feedback"
+      ],
+      "chapters": [
+        "structure",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-040",
+      "source_id": "HAN2",
+      "locator": "L1526",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1526",
+      "quote": "The Irish Republic tried to introduce similar legislation and found that it could not because of that directive.",
+      "statement": "Wilson称爱尔兰共和国曾试图引入类似立法，但受该指令限制未能实行；未列具体文书。",
+      "jurisdiction": "爱尔兰共和国",
+      "product": "烟草（非雾化产品）",
+      "family": "议会反馈",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "structure"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-041",
+      "source_id": "HAN2",
+      "locator": "L1526",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1526",
+      "quote": "That is why we have tabled new clause 3, challenging the Government to amend the Windsor framework so that the legislation will apply across the United Kingdom.",
+      "statement": "Wilson称已提出 new clause 3，要求政府修改 Windsor framework，使拟议立法能够适用于全英国；不是框架已修改。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "准入",
+      "topics": [
+        "access",
+        "outlook"
+      ],
+      "chapters": [
+        "structure",
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-042",
+      "source_id": "HAN2",
+      "locator": "L1526",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1526",
+      "quote": "This is not a counsel of despair because I believe that there is an alternative, as set out in the amendment. Indeed, the Government’s own modelling suggests that a much more practical way is to set the age limit at 21.",
+      "statement": "Wilson提出把烟草年龄门槛设在21岁作为替代方案，并援引政府模型；不是现行门槛。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-043",
+      "source_id": "HAN2",
+      "locator": "L1528",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1528",
+      "quote": "If the figures and the modelling are correct—although there are questions about the tobacco modelling on doing away with smoking in a generation—and if we impose the age limit of 21, which avoids some of the problems we have talked about with the sale of tobacco, we reach zero consumption by 2050, just as we do with the generational model.",
+      "statement": "Wilson称，若数据和模型正确，21岁门槛与按出生世代限制的方案都会在2050年达到烟草零消费；不是实测结果。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "outlook"
+      ],
+      "chapters": [
+        "outlook",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-044",
+      "source_id": "HAN2",
+      "locator": "L1528",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Sammy Wilson，L1528",
+      "quote": "Why did New Zealand drop it? Because of the booming market in illegal tobacco.",
+      "statement": "Wilson把新西兰放弃相关措施归因于非法烟草市场增长；本段未载措施名称或决定文本。",
+      "jurisdiction": "新西兰",
+      "product": "烟草（非雾化产品）",
+      "family": "议会反馈",
+      "topics": [
+        "feedback",
+        "market"
+      ],
+      "chapters": [
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-045",
+      "source_id": "HAN2",
+      "locator": "L1531",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Lillian Jones，L1531",
+      "quote": "Almost 80,000 people die each year from smoking-related illness, and many of my constituents have told me they wish that they had never started smoking in the first place.",
+      "statement": "Lillian Jones称英国每年近80,000人死于吸烟相关疾病。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "议员在辩论中引述；原始数据、调查方法及误差未载。数值字段保留引文阈值，约数及方向见命题。",
+      "value": 80000,
+      "unit": "人/年（近似）",
+      "population": "吸烟相关疾病死亡者",
+      "period": "每年；基期未载",
+      "denominator": "不适用：年度死亡人数"
+    },
+    {
+      "fact_id": "HAN2-11-046",
+      "source_id": "HAN2",
+      "locator": "L1531",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Lillian Jones，L1531",
+      "quote": "On top of the tragedy of 80,000 deaths, every year smoking costs the NHS more than £3 billion and sees our economy lose more than £18 billion in productivity.",
+      "statement": "Jones称吸烟每年给 NHS 造成超过30亿英镑的成本。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "议员在辩论中引述；原始数据、调查方法及误差未载。数值字段保留引文阈值，约数及方向见命题。",
+      "value": 3000000000,
+      "unit": "英镑/年（严格下界；£3 billion）",
+      "population": "NHS 的吸烟相关成本",
+      "period": "每年；估价年度未载",
+      "denominator": "不适用：年度总成本"
+    },
+    {
+      "fact_id": "HAN2-11-047",
+      "source_id": "HAN2",
+      "locator": "L1531",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Lillian Jones，L1531",
+      "quote": "On top of the tragedy of 80,000 deaths, every year smoking costs the NHS more than £3 billion and sees our economy lose more than £18 billion in productivity.",
+      "statement": "Jones称英国经济每年因吸烟损失超过180亿英镑的生产力。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草（非雾化产品）",
+      "family": "公共卫生",
+      "topics": [
+        "health",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "议员在辩论中引述；原始数据、调查方法及误差未载。数值字段保留引文阈值，约数及方向见命题。",
+      "value": 18000000000,
+      "unit": "英镑/年（严格下界；£18 billion）",
+      "population": "经济生产力损失",
+      "period": "每年；估价年度未载",
+      "denominator": "不适用：年度总损失"
+    },
+    {
+      "fact_id": "HAN2-11-048",
+      "source_id": "HAN2",
+      "locator": "L1533",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Lillian Jones，L1533",
+      "quote": "I am proud that this Labour Government are standing up to the tobacco lobby with the banning of tobacco products for anyone born in or after 2009.",
+      "statement": "Jones把法案中的世代限制描述为针对2009年或以后出生者的烟草产品禁令；不能据此认定禁止持有、使用或购买雾化产品。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草产品（tobacco products）",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "access"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立证实其依据或预测。"
+    },
+    {
+      "fact_id": "HAN2-11-049",
+      "source_id": "HAN2",
+      "locator": "L1533",
+      "pinpoint": "Tobacco and Vapes Bill，Commons 辩论，Lillian Jones，L1533",
+      "quote": "In my constituency, I have seen people as young as 12 puffing on vapes on their way to school and when returning home.",
+      "statement": "Jones称曾在 Kilmarnock and Loudoun 选区看到年纪小至12岁的人在上下学途中使用雾化产品；她没有报告购买渠道。",
+      "jurisdiction": "英国·Kilmarnock and Loudoun 选区",
+      "product": "雾化产品（vapes）",
+      "family": "年龄限制",
+      "topics": [
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议员自述目击；无观察日期、样本量、年龄核验或抽样设计，不能推算使用率。"
+    }
+  ],
+  "origin_id": "UK-Parliament-House-of-Commons-Hansard-2025-03-26-AB0F9438-782E-4884-AFFC-0E30C18D1E36",
+  "version_status": "uncertain",
+  "version_basis": "材料标为英国下议院 Hansard 2025-03-26 的 Tobacco and Vapes Bill 辩论，来源 HAN2，快照 SHA-256（输入所列）：4bf0347cd5f7da2aca2b3e8bb849a5240fa3718f404c03b6ba232856a61b2598。发言日期可定位，不能以当日辩论确定截至2026-12-22的成文法版本或效力。",
+  "dataset_id": null,
+  "gap": "已读给定节选 L1475–L1534；首行发言人未载，末行只有下一位议员姓名。已提取年龄门槛、零售核验、修正提案、市场及健康数字与选区目击；未把议事秩序、个人履历、一般性赞同或反对抽为政策事实。未附法案及修正案全文、表决、最终成文法、生效及地域条款、欧盟指令与 Windsor framework 对应条文，也未附政府模型、British Retail Consortium 证据和各项统计原表。发言日期不是生效日或统计基期；除明确提及 vapes 的陈述外，烟草证据不外推至雾化产品。"
+}

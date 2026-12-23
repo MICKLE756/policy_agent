@@ -6,9 +6,9 @@ import json
 import logging
 from pathlib import Path
 
-from ..config import RAW_ROOT, intake_dir
+from ..config import intake_dir, snapshot_dir
 from .addresses import load_addresses
-from .fetch import http_get, write_document
+from .fetch import http_get, usable_text, write_document
 
 logger = logging.getLogger(__name__)
 
@@ -23,6 +23,12 @@ def _existing_hash(folder: Path, url: str) -> str | None:
     except json.JSONDecodeError:
         return None
     if meta.get("url") != url or meta.get("read_status") != "extracted":
+        return None
+    try:
+        body = text.read_text(encoding="utf-8")
+    except OSError:
+        return None
+    if not usable_text(body):
         return None
     return str(meta.get("sha256") or "")
 
@@ -63,12 +69,9 @@ def _write_ledger(country: str, as_of: str, listing: dict, gaps: list[dict]) -> 
 
 
 def download_sources(country: str, as_of: str) -> dict:
-    """按地址清单下载。快照目录＝实际运行日（方案 A，method.md 5.2）：
-    目录名只记下载事实，报告截点 as_of 只进底账，不决定目录名。
-    """
-    import datetime as _dt
+    """按地址清单下载到该国当前快照目录。截止日只进底账，不作为目录名。"""
     listing = load_addresses(country)
-    root = RAW_ROOT / country / _dt.date.today().isoformat()
+    root = snapshot_dir(country)
     root.mkdir(parents=True, exist_ok=True)
     saved = skipped = 0
     gaps = []
@@ -97,7 +100,8 @@ def download_sources(country: str, as_of: str) -> dict:
             form=str(item.get("role") or "statute"), as_of=as_of, data=data,
         )
         if result["status"] != "extracted":
-            gaps.append({"source_id": source_id, "url": url, "reason": "正文无法抽出"})
+            reason = "正文过短或页面未渲染" if (result.get("text") or "").strip() else "正文无法抽出"
+            gaps.append({"source_id": source_id, "url": url, "reason": reason})
             continue
         saved += 1
     gap_path = intake_dir(country) / "download_gaps.json"

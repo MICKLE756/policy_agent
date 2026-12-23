@@ -4,6 +4,8 @@ description: 'MI06 多维市场宏观表现、规模、格局与演变专家：�
 version: 2.8.0-candidate
 conforms_to: 专家 Skill 架构规范 v1.1；产品创新专家群通用架构 v1.4
 ---
+本包是封存的历史技能，不在国家报告热路径上。本仓库未安装 MV 调度和独立 SX 引擎，也没有 `industry/sources.yaml`，不能按旧路径运行 `industry_sync`。
+
 **当前最高优先契约 v2.8：** `references/mi06/dual-insight-v28.md`、`spec/insight_directions_v28.json`、`spec/macro_contract_v28.yaml`、`spec/dag_macro_v28.yaml`。保留v2.7及其全部数据、测量与补证要求；A路14方向实质研究，B路从专家定位自主洞察，C路合并补算及价值审核。完整行业报告必须继承原业务维度和有效分析；另给对外深度报告及独立研究审核底稿。主持者按新契约实际执行，`macro_v28/validate.py`校验必要结构和引用；不自动生成或审批专业语义。下文旧规则如有冲突，以v2.8契约为准。
 
 

@@ -1,0 +1,661 @@
+{
+  "Facts": [
+    {
+      "fact_id": "Faa701172d311-1-1",
+      "source_id": "DD9",
+      "locator": "L107-L112",
+      "pinpoint": "机构署名及文种",
+      "quote": "Medicines &amp; Healthcare products\nRegulatory Agency \n\n Guidance\n\n Chapter 9 - general advice on due diligence: electronic cigarette devices and refill containers (vaping products)",
+      "statement": "页面将本文件列为英国药品和医疗产品监管局（Medicines & Healthcare products Regulatory Agency，MHRA）的指南。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "来源性质",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "依据所给 GOV.UK 指南快照的署名、页面标识或正文；非执行样本。"
+    },
+    {
+      "fact_id": "Faa701172d311-1-2",
+      "source_id": "DD9",
+      "locator": "L114",
+      "pinpoint": "Updated",
+      "quote": "Updated 16 August 2024",
+      "statement": "页面标明第9章尽职调查指南于2024年8月16日更新。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "版本",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "event",
+      "date": "2024-08-16",
+      "event_type": "指南页面更新",
+      "legal_status": "页面标注的更新日，非法规生效日。"
+    },
+    {
+      "fact_id": "Faa701172d311-1-3",
+      "source_id": "DD9",
+      "locator": "L116",
+      "pinpoint": "Applies to",
+      "quote": "Applies to England, Scotland and Wales",
+      "statement": "本指南适用于英格兰、苏格兰和威尔士。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "地域范围",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "summary",
+        "structure",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "依据所给 GOV.UK 指南快照的署名、页面标识或正文；非执行样本。"
+    },
+    {
+      "fact_id": "Faa701172d311-1-4",
+      "source_id": "DD9",
+      "locator": "L118",
+      "pinpoint": "适用地区下方链接",
+      "quote": "Publication for Northern Ireland",
+      "statement": "页面另列北爱尔兰出版物（Publication for Northern Ireland）入口。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "地域范围",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "needs",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "依据所给 GOV.UK 指南快照的署名、页面标识或正文；非执行样本。"
+    },
+    {
+      "fact_id": "Faa701172d311-1-5",
+      "source_id": "DD9",
+      "locator": "L138",
+      "pinpoint": "Introduction — Part 6",
+      "quote": "Part 6 of the Tobacco and Related Products Regulations 2016 ( TRPR ) places obligations on the producers of electronic cigarettes including the requirement to submit a notification to the MHRA of such products they intend to market.",
+      "statement": "据指南，《Tobacco and Related Products Regulations 2016》（TRPR）第6部分要求电子烟生产者就拟上市的产品向 MHRA 提交通知。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟（electronic cigarettes）",
+      "family": "上市通知",
+      "topics": [
+        "access"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "电子烟生产者（producers of electronic cigarettes）",
+      "action": "向 MHRA 提交产品通知",
+      "conditions": "拟将该电子烟产品投放市场",
+      "exceptions": "本段未另列；未核被引法规的例外。",
+      "legal_status": "MHRA 指南转述的法规内容；未核法规正文及截点效力",
+      "instrument_id": "GB:Tobacco and Related Products Regulations 2016:MHRA-2024-08-16所述版本（修订状态未核）"
+    },
+    {
+      "fact_id": "Faa701172d311-1-6",
+      "source_id": "DD9",
+      "locator": "L140",
+      "pinpoint": "Introduction — Regulation 50",
+      "quote": "Regulation 50 of the TRPRs sets out the defence of due diligence for suppliers of e-cigarettes and e-liquids (refill containers). This requires that the supplier must exercise all due diligence to avoid committing an offence.",
+      "statement": "据指南，TRPR 第50条为电子烟和烟液（补液容器）供应商规定了尽职调查抗辩。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "summary",
+        "inventory",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "电子烟和烟液供应商",
+      "action": "可援用尽职调查抗辩",
+      "conditions": "须已尽一切应有注意以避免犯罪",
+      "exceptions": "本段未另列；未核被引法规的例外。",
+      "legal_status": "MHRA 指南转述的法规内容；未核法规正文及截点效力",
+      "instrument_id": "GB:Tobacco and Related Products Regulations 2016:MHRA-2024-08-16所述版本（修订状态未核）"
+    },
+    {
+      "fact_id": "Faa701172d311-1-7",
+      "source_id": "DD9",
+      "locator": "L142",
+      "pinpoint": "Introduction",
+      "quote": "This information below is provided as a starting point for submitters to better understand the ongoing requirements of Part 6 of the TRPR .",
+      "statement": "MHRA 将下文定位为帮助申报者理解 TRPR 第6部分持续性要求的起点。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "structure",
+        "dossiers",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "依据所给 GOV.UK 指南快照的署名、页面标识或正文；非执行样本。",
+      "instrument_id": "GB:Tobacco and Related Products Regulations 2016:MHRA-2024-08-16所述版本（修订状态未核）"
+    },
+    {
+      "fact_id": "Faa701172d311-1-8",
+      "source_id": "DD9",
+      "locator": "L144",
+      "pinpoint": "Introduction",
+      "quote": "Be aware of UK regulations that impact your business and ensure you have reviewed and understood the guidance associated with the relevant legislation.",
+      "statement": "指南建议企业了解影响其业务的英国法规，并审阅和理解相关立法的配套指南。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关企业",
+      "action": "指南建议企业了解影响其业务的英国法规，并审阅和理解相关立法的配套指南。",
+      "conditions": "法规影响其业务时",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-9",
+      "source_id": "DD9",
+      "locator": "L146",
+      "pinpoint": "Introduction",
+      "quote": "MHRA does not provide business advice.",
+      "statement": "MHRA 不提供商业咨询。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "依据所给 GOV.UK 指南快照的署名、页面标识或正文；非执行样本。"
+    },
+    {
+      "fact_id": "Faa701172d311-1-10",
+      "source_id": "DD9",
+      "locator": "L146",
+      "pinpoint": "Introduction",
+      "quote": "MHRA does not provide business advice.  Submitters who need help to understand the legislation and document their due diligence should contact a relevant trade body, specialist e-cigarette compliance services and if necessary, seek independent legal advice. Additionally, businesses can contact Trading Standards services to enquire about primary authority partnerships.",
+      "statement": "指南建议需要帮助理解法规并记录尽职调查工作的申报者联系相关行业组织和电子烟专业合规服务机构。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报者（submitters）",
+      "action": "指南建议需要帮助理解法规并记录尽职调查工作的申报者联系相关行业组织和电子烟专业合规服务机构。",
+      "conditions": "需要帮助理解法规并记录尽职调查工作时",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-13",
+      "source_id": "DD9",
+      "locator": "L150",
+      "pinpoint": "Practical advice on compliance — regulation 31",
+      "quote": "In order to demonstrate that you have exercised due diligence with regard to the quality of your product, it is not sufficient simply to provide the specific information in the notification of your products to MHRA under regulation 31 . You should retain the information submitted to MHRA as part of your technical dossier and make it available to regulatory officers upon request.",
+      "statement": "仅在第31条产品通知中向 MHRA 提供规定的信息，不足以证明已对产品质量尽到应有注意。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "access",
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报者（submitters）",
+      "action": "仅在第31条产品通知中向 MHRA 提供规定的信息，不足以证明已对产品质量尽到应有注意。",
+      "conditions": "证明产品质量方面的尽职调查时",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实",
+      "instrument_id": "GB:Tobacco and Related Products Regulations 2016:MHRA-2024-08-16所述版本（修订状态未核）"
+    },
+    {
+      "fact_id": "Faa701172d311-1-16",
+      "source_id": "DD9",
+      "locator": "L152",
+      "pinpoint": "Practical advice on compliance — regulation 50",
+      "quote": "To demonstrate due diligence for the safety and quality of your products under regulation 50 you will need to demonstrate that you maintain and monitor your product and production standards for every batch. You should be able to provide evidence of systems used to record and monitor production and safety for regulation 31 , 36 , 37 , 38 and 39 .",
+      "statement": "按指南口径，为证明第50条下的安全和质量尽职调查，申报者需能证明每一批次的产品及生产标准均得到维持和监控。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报者（submitters）",
+      "action": "按指南口径，为证明第50条下的安全和质量尽职调查，申报者需能证明每一批次的产品及生产标准均得到维持和监控。",
+      "conditions": "就每一批次证明第50条下的产品安全和质量尽职调查",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实",
+      "instrument_id": "GB:Tobacco and Related Products Regulations 2016:MHRA-2024-08-16所述版本（修订状态未核）"
+    },
+    {
+      "fact_id": "Faa701172d311-1-18",
+      "source_id": "DD9",
+      "locator": "L154",
+      "pinpoint": "Practical advice on compliance",
+      "quote": "To demonstrate that your product is of acceptable quality and safety throughout the shelf-life of the product, you should have data on the stability of representative batches.",
+      "statement": "为证明产品在整个保质期内质量和安全均可接受，指南建议持有代表性批次的稳定性数据。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报者（submitters）",
+      "action": "为证明产品在整个保质期内质量和安全均可接受，指南建议持有代表性批次的稳定性数据。",
+      "conditions": "证明整个保质期内产品质量和安全时",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-19",
+      "source_id": "DD9",
+      "locator": "L156",
+      "pinpoint": "Practical advice on compliance",
+      "quote": "You can achieve these requirements by maintaining technical dossiers approved by a competent representative of the company for all products manufactured. Where applicable, technical dossiers should contain the following information:",
+      "statement": "为满足上述证明要求，企业可为其制造的所有产品维护经公司有胜任能力的代表批准的技术档案。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "制造产品的企业",
+      "action": "为满足上述证明要求，企业可为其制造的所有产品维护经公司有胜任能力的代表批准的技术档案。",
+      "conditions": "作为证明尽职调查的一种方法，并非唯一途径",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-20",
+      "source_id": "DD9",
+      "locator": "L158",
+      "pinpoint": "Practical advice on compliance — technical dossiers / product specifications",
+      "quote": "product specifications for each product supplied with reports of regular batch testing and product development and stability data",
+      "statement": "指南建议在适用时将每种所供产品的规格纳入技术档案。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "维护技术档案的企业",
+      "action": "指南建议在适用时将每种所供产品的规格纳入技术档案。",
+      "conditions": "适用时（Where applicable，L156）；针对所制造产品的技术档案",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-24",
+      "source_id": "DD9",
+      "locator": "L160",
+      "pinpoint": "Practical advice on compliance — technical dossiers / list of ingredients/components",
+      "quote": "list of ingredients/components used in the formulation/manufacture of the product with information on all components and ingredients used in the manufacture of the product such as documentation provided by flavour houses/3rd-party suppliers in respect of base ingredients /components supplied to you, CAS disclosure where applicable and copies of certificates of conformity and/or analysis, and safety data sheets and toxicological risk assessments relating to products as required",
+      "statement": "指南建议在适用时将产品配方或制造所用成分和组件的清单及相关信息纳入技术档案。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "维护技术档案的企业",
+      "action": "指南建议在适用时将产品配方或制造所用成分和组件的清单及相关信息纳入技术档案。",
+      "conditions": "适用时（Where applicable，L156）；针对所制造产品的技术档案",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-25",
+      "source_id": "DD9",
+      "locator": "L162",
+      "pinpoint": "Practical advice on compliance — technical dossiers / manufacturing process",
+      "quote": "description and validation of the manufacturing process with certifications for manufacturing facilities and records of safety checks carried out in relation to production facilities",
+      "statement": "指南建议在适用时将生产工艺说明纳入技术档案。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "维护技术档案的企业",
+      "action": "指南建议在适用时将生产工艺说明纳入技术档案。",
+      "conditions": "适用时（Where applicable，L156）；针对所制造产品的技术档案",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-34",
+      "source_id": "DD9",
+      "locator": "L166",
+      "pinpoint": "Practical advice on compliance — ongoing monitoring / batch data and batch records",
+      "quote": "batch data and batch records, including any corrective action required",
+      "statement": "为持续监控产品，指南将批次数据及批次记录列为有用的补充记录，其中包括所需的任何纠正措施。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "持续监控产品的企业",
+      "action": "为持续监控产品，指南将批次数据及批次记录列为有用的补充记录，其中包括所需的任何纠正措施。",
+      "conditions": "持续监控产品时；L164 将此项列为有用的补充记录",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-35",
+      "source_id": "DD9",
+      "locator": "L168",
+      "pinpoint": "Practical advice on compliance — ongoing monitoring / risk assessments",
+      "quote": "risk assessments, including any corrective action required",
+      "statement": "为持续监控产品，指南将风险评估列为有用的补充记录，其中包括所需的任何纠正措施。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "持续监控产品的企业",
+      "action": "为持续监控产品，指南将风险评估列为有用的补充记录，其中包括所需的任何纠正措施。",
+      "conditions": "持续监控产品时；L164 将此项列为有用的补充记录",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-36",
+      "source_id": "DD9",
+      "locator": "L170",
+      "pinpoint": "Practical advice on compliance — ongoing monitoring / records of customer complaints and outcomes",
+      "quote": "records of customer complaints and outcomes, including any corrective action required",
+      "statement": "为持续监控产品，指南将客户投诉及处理结果记录列为有用的补充记录，其中包括所需的任何纠正措施。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "feedback",
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "持续监控产品的企业",
+      "action": "为持续监控产品，指南将客户投诉及处理结果记录列为有用的补充记录，其中包括所需的任何纠正措施。",
+      "conditions": "持续监控产品时；L164 将此项列为有用的补充记录",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-37",
+      "source_id": "DD9",
+      "locator": "L172",
+      "pinpoint": "Practical advice on compliance — ongoing monitoring / records of ADR reports",
+      "quote": "records of ADR reports, tracking and outcomes, including any corrective action required",
+      "statement": "为持续监控产品，指南将ADR 报告、追踪及结果记录列为有用的补充记录，其中包括所需的任何纠正措施。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "feedback",
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "持续监控产品的企业",
+      "action": "为持续监控产品，指南将ADR 报告、追踪及结果记录列为有用的补充记录，其中包括所需的任何纠正措施。",
+      "conditions": "持续监控产品时；L164 将此项列为有用的补充记录",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-38",
+      "source_id": "DD9",
+      "locator": "L174",
+      "pinpoint": "Practical advice on compliance — ongoing monitoring / records of safety reports/ongoing screening",
+      "quote": "records of safety reports/ongoing screening, including any corrective action required",
+      "statement": "为持续监控产品，指南将安全报告／持续筛查记录列为有用的补充记录，其中包括所需的任何纠正措施。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "feedback",
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "持续监控产品的企业",
+      "action": "为持续监控产品，指南将安全报告／持续筛查记录列为有用的补充记录，其中包括所需的任何纠正措施。",
+      "conditions": "持续监控产品时；L164 将此项列为有用的补充记录",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-39",
+      "source_id": "DD9",
+      "locator": "L176",
+      "pinpoint": "Practical advice on compliance — ongoing monitoring / records of ongoing in-market compliance testing",
+      "quote": "records of ongoing in-market compliance testing",
+      "statement": "为持续监控产品，指南将持续进行的上市后合规检测记录列为有用的补充记录。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "持续监控产品的企业",
+      "action": "为持续监控产品，指南将持续进行的上市后合规检测记录列为有用的补充记录。",
+      "conditions": "持续监控产品时；L164 将此项列为有用的补充记录",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实"
+    },
+    {
+      "fact_id": "Faa701172d311-1-40",
+      "source_id": "DD9",
+      "locator": "L178",
+      "pinpoint": "Practical advice on compliance",
+      "quote": "Submitters should be satisfied that products and processes meet the required standards of the TRPR 2016 and related production industry legislation.",
+      "statement": "指南建议申报者确认产品和工艺符合 TRPR 2016 及相关生产行业立法所要求的标准。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "尽职调查",
+      "topics": [
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "申报者（submitters）",
+      "action": "指南建议申报者确认产品和工艺符合 TRPR 2016 及相关生产行业立法所要求的标准。",
+      "conditions": "核对产品及工艺标准时",
+      "exceptions": "本项建议未另列例外。",
+      "legal_status": "MHRA 合规指南口径，不是独立法定义务；截点版本未核实",
+      "instrument_id": "GB:Tobacco and Related Products Regulations 2016:MHRA-2024-08-16所述版本（修订状态未核）"
+    },
+    {
+      "fact_id": "Faa701172d311-1-41",
+      "source_id": "DD9",
+      "locator": "L180",
+      "pinpoint": "Practical advice on compliance",
+      "quote": "Failure to comply with relevant legislation, guidance and accepted/published business practices associated with any production industry can lead to the commission of criminal offences.",
+      "statement": "指南提示，不遵守相关立法、指南及生产行业公认或已公布的商业惯例，可能导致实施刑事犯罪；未称违反指南本身必然构成犯罪。",
+      "jurisdiction": "大不列颠（England, Scotland and Wales）",
+      "product": "电子烟设备与补液容器（electronic cigarette devices and refill containers）",
+      "family": "刑事风险提示",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "依据所给 GOV.UK 指南快照的署名、页面标识或正文；非执行样本。"
+    }
+  ]
+}

@@ -1,0 +1,3133 @@
+{
+  "Facts": [
+    {
+      "fact_id": "WE17_001",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3602-L3607",
+      "pinpoint": "p.80，PART 3 前段末（段首缺失）",
+      "quote": "61(1) which was accompanied by the fee specified in regulation 65(1)(a) and he subsequently \nissues evidence notes for in excess of 400 tonnes of WEEE in the approval period to which the \napplication relates, the operator of that ATF must pay the fee specified in regulation 65(1)(b) \nwithin 28 days of the date on which the first evidence note which exceeded 400 tonnes is issued in \nthe relevant approval period, less the amount of the fee already paid which is specified in \nregulation 65(1)(a).",
+      "statement": "就可见的第61(1)条申请已付第65(1)(a)条费用且相关批准期内签发证据单涉及的 WEEE 超过400吨时，ATF 运营者须自相关批准期内首次使累计量超过400吨的证据单签发之日起28日内，补缴第65(1)(b)条费用扣除已付第65(1)(a)条费用后的差额。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "ATF 运营者",
+      "action": "须自相关批准期内首次使累计量超过400吨的证据单签发之日起28日内，补缴第65(1)(b)条费用扣除已付第65(1)(a)条费用后的差额",
+      "conditions": "就可见的第61(1)条申请已付第65(1)(a)条费用且相关批准期内签发证据单涉及的 WEEE 超过400吨时",
+      "exceptions": "第65条据说明注不延及北爱尔兰；本项在当地如何适用未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_002",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3611-L3622",
+      "pinpoint": "PART 3 · 28(a)–(c)",
+      "quote": "28.  An evidence note will only be issued in respect of WEEE that will be exported in accordance \nwith Regulation (EC) 1013/2006 of the European Parliament and of the Council of the 14th June \n2006 on shipments of waste with respect to WEEE that has arisen as waste in the United Kingdom \nand that— \n(a)  will be exported for treatment at any establishment or undertaking located outside the \nUnited Kingdom which carries out treatment operations and which is of an equivalent \nstandard to an ATF; \n(b)  will be exported for recovery or recycling at any establishment or undertaking located \noutside the United Kingdom which carries out recovery or recycling operations and \nwhich is of an equivalent standard to a reprocessor; or \n(c)  will be exported for reuse as a whole appliance to any establishment or undertaking \nlocated outside the United Kingdom.",
+      "statement": "仅当 WEEE 在英国成为废物、将按 Regulation (EC) 1013/2006 出口，且境外去向为从事处理且标准等同 ATF 的机构或企业作处理，或从事回收或再循环且标准等同 reprocessor 的机构或企业作回收或再循环，或境外机构或企业作整机再使用时，获批出口商（approved exporter）才可签发证据单（evidence note）。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "才可签发证据单（evidence note）",
+      "conditions": "仅当 WEEE 在英国成为废物、将按 Regulation (EC) 1013/2006 出口，且境外去向为从事处理且标准等同 ATF 的机构或企业作处理，或从事回收或再循环且标准等同 reprocessor 的机构或企业作回收或再循环，或境外机构或企业作整机再使用时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_003",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3623-L3624",
+      "pinpoint": "PART 3 · 29",
+      "quote": "29.  The amount of WEEE recorded on an evidence note will be recorded in tonnes but any \nfraction of a whole tonne will be recorded in kilograms and such a fraction will be—",
+      "statement": "填写证据单时，获批出口商（approved exporter）须以吨记录证据单上的 WEEE 数量，不足整吨部分以千克记录。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "须以吨记录证据单上的 WEEE 数量，不足整吨部分以千克记录",
+      "conditions": "填写证据单时",
+      "exceptions": "另见第30段的整吨记录情形",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_004",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3623-L3625",
+      "pinpoint": "PART 3 · 29(a)",
+      "quote": "29.  The amount of WEEE recorded on an evidence note will be recorded in tonnes but any \nfraction of a whole tonne will be recorded in kilograms and such a fraction will be— \n(a)  rounded up to the nearest whole kilogram where the part kilogram is 0.5 or more; and",
+      "statement": "不足整吨部分以千克表示后，千克小数部分达到或超过0.5时，获批出口商（approved exporter）须向上取整至整千克。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "须向上取整至整千克",
+      "conditions": "不足整吨部分以千克表示后，千克小数部分达到或超过0.5时",
+      "exceptions": "另见第30段的整吨记录情形",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_005",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3623-L3626",
+      "pinpoint": "PART 3 · 29(b)",
+      "quote": "29.  The amount of WEEE recorded on an evidence note will be recorded in tonnes but any \nfraction of a whole tonne will be recorded in kilograms and such a fraction will be— \n(a)  rounded up to the nearest whole kilogram where the part kilogram is 0.5 or more; and \n(b)  rounded down to the nearest whole kilogram where the part kilogram is less than 0.5.",
+      "statement": "不足整吨部分以千克表示后，千克小数部分低于0.5时，获批出口商（approved exporter）须向下取整至整千克。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "须向下取整至整千克",
+      "conditions": "不足整吨部分以千克表示后，千克小数部分低于0.5时",
+      "exceptions": "另见第30段的整吨记录情形",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_006",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3627-L3630",
+      "pinpoint": "PART 3 · 30(a)–(b)",
+      "quote": "30.  Where— \n(a)  the result of rounding up under paragraph 2(a) is 1000 kilograms; or \n(b)  the result of rounding down under paragraph 2(b) is 0 kilograms, the total amount will be \nrecorded in tonnes.",
+      "statement": "按原文 paragraph 2(a) 向上取整为1000千克或按 paragraph 2(b) 向下取整为0千克时，获批出口商（approved exporter）须以吨记录总量。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "须以吨记录总量",
+      "conditions": "按原文 paragraph 2(a) 向上取整为1000千克或按 paragraph 2(b) 向下取整为0千克时",
+      "exceptions": "原文交叉编号所指未核，不改作第29段",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_007",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3631-L3633",
+      "pinpoint": "PART 3 · 31",
+      "quote": "31.  Duplicate copies of an evidence note issued under these Regulations will be retained by an \napproved exporter and made available for inspection by the appropriate authority at all reasonable \ntimes.",
+      "statement": "就依本法规签发的证据单，获批出口商（approved exporter）须保留证据单副本。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "须保留证据单副本",
+      "conditions": "就依本法规签发的证据单",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_008",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3631-L3633",
+      "pinpoint": "PART 3 · 31",
+      "quote": "31.  Duplicate copies of an evidence note issued under these Regulations will be retained by an \napproved exporter and made available for inspection by the appropriate authority at all reasonable \ntimes.",
+      "statement": "就依本法规签发的证据单，获批出口商（approved exporter）须在所有合理时间提供证据单副本供主管机关检查。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "须在所有合理时间提供证据单副本供主管机关检查",
+      "conditions": "就依本法规签发的证据单",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_009",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3634-L3636",
+      "pinpoint": "PART 3 · 32(a)",
+      "quote": "32.  An evidence note will not be issued by an approved exporter— \n(a)  for more than the total amount of WEEE received for export by that exporter in the \nrelevant approval period; and",
+      "statement": "获批出口商（approved exporter）不得签发超过其在相关批准期内为出口而接收的 WEEE 总量的证据单。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "不得签发超过其在相关批准期内为出口而接收的 WEEE 总量的证据单",
+      "conditions": "本项范围内；其他适用条件未核",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_010",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3634-L3638",
+      "pinpoint": "PART 3 · 32(b)",
+      "quote": "32.  An evidence note will not be issued by an approved exporter— \n(a)  for more than the total amount of WEEE received for export by that exporter in the \nrelevant approval period; and \n(b)  for WEEE that is or will be partially treated in the United Kingdom before being exported \nby that exporter.",
+      "statement": "该出口商出口前 WEEE 正在或将要在英国接受部分处理时，获批出口商（approved exporter）不得就该 WEEE 签发证据单。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "不得就该 WEEE 签发证据单",
+      "conditions": "该出口商出口前 WEEE 正在或将要在英国接受部分处理时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_011",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3639-L3640",
+      "pinpoint": "PART 3 · 33",
+      "quote": "33.  An evidence note will only be issued by an approved exporter in a format approved by the \nSecretary of State.",
+      "statement": "作为出口商批准条件，获批出口商（approved exporter）只能按国务大臣（Secretary of State）批准的格式签发证据单。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "只能按国务大臣（Secretary of State）批准的格式签发证据单",
+      "conditions": "作为出口商批准条件",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_012",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3641-L3643",
+      "pinpoint": "PART 3 · 34",
+      "quote": "34.  An evidence note will only be issued by an approved exporter to— \n(a)  an operator of a scheme; or \n(b)  a producer to whom regulation 14(10) applies.",
+      "statement": "作为出口商批准条件，获批出口商（approved exporter）只能向计划运营者或第14(10)条适用的生产者签发证据单。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "只能向计划运营者或第14(10)条适用的生产者签发证据单",
+      "conditions": "作为出口商批准条件",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_013",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3644-L3645",
+      "pinpoint": "PART 3 · 35",
+      "quote": "35.  An evidence note will not be issued by an approved exporter after the 31st January in the \nyear immediately following the end of the relevant approval period.",
+      "statement": "作为出口商批准条件，获批出口商（approved exporter）不得在相关批准期结束后的紧接年份1月31日之后签发证据单。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "不得在相关批准期结束后的紧接年份1月31日之后签发证据单",
+      "conditions": "作为出口商批准条件",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_014",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3646",
+      "pinpoint": "PART 3 · 36",
+      "quote": "36.  The approved exporter will comply with the requirements of regulation 66.",
+      "statement": "作为出口商批准条件，获批出口商（approved exporter）须遵守第66条要求。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "须遵守第66条要求",
+      "conditions": "作为出口商批准条件",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_015",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3647-L3648",
+      "pinpoint": "PART 3 · 37",
+      "quote": "37.  The approved exporter has systems and procedures in place to ensure that data included in \nreports produced under regulation 66 are accurate.",
+      "statement": "作为出口商批准条件，获批出口商（approved exporter）须具备确保第66条报告数据准确的制度和程序。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "须具备确保第66条报告数据准确的制度和程序",
+      "conditions": "作为出口商批准条件",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_016",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3649",
+      "pinpoint": "PART 3 · 38",
+      "quote": "38.  The approved exporter will comply with the requirements of Schedule 9.",
+      "statement": "作为出口商批准条件，获批出口商（approved exporter）须遵守附表9要求。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "获批出口商（approved exporter）",
+      "action": "须遵守附表9要求",
+      "conditions": "作为出口商批准条件",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_017",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3650-L3655",
+      "pinpoint": "PART 3 · 39",
+      "quote": "39.  Where an exporter has submitted an application for approval under regulation 61(1) which \nwas accompanied by the fee specified in regulation 65(1)(a) and he subsequently issues evidence \nnotes for in excess of 400 tonnes of WEEE in the approval period to which the application relates, \n 81  \nthe exporter must pay the fee specified in regulation 65(1)(b) in the period to which the approval \nrelates, less the amount of the fee already paid which is specified in regulation 65(1)(a).",
+      "statement": "依第61(1)条申请批准时已附第65(1)(a)条费用且随后在相应批准期内签发证据单涉及的 WEEE 超过400吨时，出口商须在该批准对应期间内补缴第65(1)(b)条费用扣除已付第65(1)(a)条费用后的差额。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "出口商",
+      "action": "须在该批准对应期间内补缴第65(1)(b)条费用扣除已付第65(1)(a)条费用后的差额",
+      "conditions": "依第61(1)条申请批准时已附第65(1)(a)条费用且随后在相应批准期内签发证据单涉及的 WEEE 超过400吨时",
+      "exceptions": "第65条据说明注不延及北爱尔兰；本项在当地如何适用未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_018",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3656-L3658",
+      "pinpoint": "SCHEDULE 12 · 1",
+      "quote": "SCHEDULE 12 Regulation 70 \nCriteria for approval as a designated collection facility \n1.  The facility is likely to subsist for at least one compliance period.",
+      "statement": "作为第70条指定收集设施（designated collection facility）的批准标准，设施应有望至少存续一个合规期。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "设施",
+      "action": "应有望至少存续一个合规期",
+      "conditions": "作为第70条指定收集设施（designated collection facility）的批准标准",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_019",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3659-L3660",
+      "pinpoint": "SCHEDULE 12 · 2(a)",
+      "quote": "2.  That— \n(a)  the operator of the collection facility complies with the code of practice; and",
+      "statement": "作为第70条指定收集设施（designated collection facility）的批准标准，收集设施运营者须遵守操作守则（code of practice）。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "收集设施运营者",
+      "action": "须遵守操作守则（code of practice）",
+      "conditions": "作为第70条指定收集设施（designated collection facility）的批准标准",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_020",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3659-L3662",
+      "pinpoint": "SCHEDULE 12 · 2(b)",
+      "quote": "2.  That— \n(a)  the operator of the collection facility complies with the code of practice; and \n(b)  the collection facility has the capacity and arrangements in place to collect WEEE in \ncompliance with the code of practice.",
+      "statement": "作为第70条指定收集设施（designated collection facility）的批准标准，设施须具有依操作守则收集 WEEE 的能力并已作相应安排。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "设施",
+      "action": "须具有依操作守则收集 WEEE 的能力并已作相应安排",
+      "conditions": "作为第70条指定收集设施（designated collection facility）的批准标准",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_021",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3663-L3665",
+      "pinpoint": "SCHEDULE 12 · 3",
+      "quote": "3.  The operator of the collection facility is willing to work with one or more operator of a \nscheme to secure the collection and removal of WEEE from a private household that is deposited \nat the facility during each compliance period.",
+      "statement": "作为第70条指定收集设施（designated collection facility）的批准标准，收集设施运营者须愿意与一个或多个计划运营者合作，确保收集并移走每个合规期内交存该设施的家庭来源 WEEE。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "收集设施运营者",
+      "action": "须愿意与一个或多个计划运营者合作，确保收集并移走每个合规期内交存该设施的家庭来源 WEEE",
+      "conditions": "作为第70条指定收集设施（designated collection facility）的批准标准",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_022",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3666",
+      "pinpoint": "SCHEDULE 12 · 4",
+      "quote": "4.  The operator of the collection facility holds a relevant authorisation.",
+      "statement": "作为第70条指定收集设施（designated collection facility）的批准标准，收集设施运营者须持有相关授权（relevant authorisation）。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "收集设施运营者",
+      "action": "须持有相关授权（relevant authorisation）",
+      "conditions": "作为第70条指定收集设施（designated collection facility）的批准标准",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_023",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3667-L3675",
+      "pinpoint": "SCHEDULE 12 · 5",
+      "quote": "5.  Where an operator of a collection facility finances the costs of collecting and delivering \nWEEE from private households to— \n(a)  an AATF for reuse as a whole appliance or treatment under regulation 53; or \n(b)  an approved exporter for reuse as a whole appliance or treatment outside the United \nKingdom, during a compliance period; \nhe agrees to provide to the appropriate authority information on the total amount of WEEE from \nprivate households that he has been responsible for collecting from a designated collection facility \nand delivering to an AATF for reuse as a whole appliance or treatment or an approved exporter for \nreuse as a whole appliance or treatment outside the United Kingdom during a compliance period.",
+      "statement": "作为第70条指定收集设施（designated collection facility）的批准标准，若运营者在合规期内出资收集家庭来源 WEEE 并送至 AATF 依第53条作整机再使用或处理，或送至获批出口商在英国境外作整机再使用或处理，收集设施运营者须同意向主管机关报告其在合规期内负责从指定收集设施收集并按上述路径交付的家庭来源 WEEE 总量。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "收集设施运营者",
+      "action": "须同意向主管机关报告其在合规期内负责从指定收集设施收集并按上述路径交付的家庭来源 WEEE 总量",
+      "conditions": "作为第70条指定收集设施（designated collection facility）的批准标准，若运营者在合规期内出资收集家庭来源 WEEE 并送至 AATF 依第53条作整机再使用或处理，或送至获批出口商在英国境外作整机再使用或处理",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_024",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3676-L3677",
+      "pinpoint": "SCHEDULE 12 · 6(a)",
+      "quote": "6.  The information referred to in paragraph 5 will— \n(a)  be in writing;",
+      "statement": "作为第70条指定收集设施（designated collection facility）的批准标准，若运营者在合规期内出资收集家庭来源 WEEE 并送至 AATF 依第53条作整机再使用或处理，或送至获批出口商在英国境外作整机再使用或处理，收集设施运营者须书面提供第5段信息。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "收集设施运营者",
+      "action": "须书面提供第5段信息",
+      "conditions": "作为第70条指定收集设施（designated collection facility）的批准标准，若运营者在合规期内出资收集家庭来源 WEEE 并送至 AATF 依第53条作整机再使用或处理，或送至获批出口商在英国境外作整机再使用或处理",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_025",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3676-L3686",
+      "pinpoint": "SCHEDULE 12 · 6(b)(i)–(v)",
+      "quote": "6.  The information referred to in paragraph 5 will— \n(a)  be in writing; \n(b)  specify the amount in tonnes of WEEE from private households by reference to each of \nthe following categories— \n(i)  each of the categories listed in Schedule 1 (excluding display equipment, appliances \ncontaining refrigerants, gas discharge lamps LED light sources and photovoltaic \npanels), \n(ii)  display equipment, \n(iii)  appliances containing refrigerants, \n(iv)  gas discharge lamps and LED light sources; and \n(v)  photovoltaic panels;",
+      "statement": "作为第70条指定收集设施（designated collection facility）的批准标准，若运营者在合规期内出资收集家庭来源 WEEE 并送至 AATF 依第53条作整机再使用或处理，或送至获批出口商在英国境外作整机再使用或处理，收集设施运营者须按吨报告家庭来源 WEEE，按附表1各类别分别列报，但将显示设备、含制冷剂器具、气体放电灯与 LED 光源、光伏板从中剔除并按这四组单列。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "收集设施运营者",
+      "action": "须按吨报告家庭来源 WEEE，按附表1各类别分别列报，但将显示设备、含制冷剂器具、气体放电灯与 LED 光源、光伏板从中剔除并按这四组单列",
+      "conditions": "作为第70条指定收集设施（designated collection facility）的批准标准，若运营者在合规期内出资收集家庭来源 WEEE 并送至 AATF 依第53条作整机再使用或处理，或送至获批出口商在英国境外作整机再使用或处理",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_026",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3676-L3688",
+      "pinpoint": "SCHEDULE 12 · 6(c)",
+      "quote": "6.  The information referred to in paragraph 5 will— \n(a)  be in writing; \n(b)  specify the amount in tonnes of WEEE from private households by reference to each of \nthe following categories— \n(i)  each of the categories listed in Schedule 1 (excluding display equipment, appliances \ncontaining refrigerants, gas discharge lamps LED light sources and photovoltaic \npanels), \n(ii)  display equipment, \n(iii)  appliances containing refrigerants, \n(iv)  gas discharge lamps and LED light sources; and \n(v)  photovoltaic panels; \n(c)  be provided for each quarter period of a relevant compliance period on or before the last \nday of the month that immediately follows the end of that quarter period.",
+      "statement": "作为第70条指定收集设施（designated collection facility）的批准标准，若运营者在合规期内出资收集家庭来源 WEEE 并送至 AATF 依第53条作整机再使用或处理，或送至获批出口商在英国境外作整机再使用或处理，收集设施运营者须逐季提供第5段信息，最迟于每季结束后紧接月份的最后一天提交。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "废弃电气电子设备（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution",
+        "duty"
+      ],
+      "actor": "收集设施运营者",
+      "action": "须逐季提供第5段信息，最迟于每季结束后紧接月份的最后一天提交",
+      "conditions": "作为第70条指定收集设施（designated collection facility）的批准标准，若运营者在合规期内出资收集家庭来源 WEEE 并送至 AATF 依第53条作整机再使用或处理，或送至获批出口商在英国境外作整机再使用或处理",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_027",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3691",
+      "pinpoint": "SCHEDULE 13 · 1",
+      "quote": "1.  The producer’s or authorised representative’s name.",
+      "statement": "按第77条对应附表的登记项目，公共登记册（Public register）应列明生产者或授权代表（authorised representative）的姓名或名称。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "公共登记册（Public register）",
+      "action": "应列明生产者或授权代表（authorised representative）的姓名或名称",
+      "conditions": "按第77条对应附表的登记项目",
+      "exceptions": "具体登记主体及其他例外未核第77条",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_028",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3692-L3694",
+      "pinpoint": "SCHEDULE 13 · 2",
+      "quote": "2.  The address of the registered office or, where the producer or authorised representative is not \na body corporate registered in the United Kingdom, the address of the principal place of business \nof that producer or authorised representative.",
+      "statement": "按第77条对应附表的登记项目，公共登记册（Public register）应列明生产者或授权代表的注册办事处地址；如并非在英国注册的法人，则列主要营业地地址。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "公共登记册（Public register）",
+      "action": "应列明生产者或授权代表的注册办事处地址；如并非在英国注册的法人，则列主要营业地地址",
+      "conditions": "按第77条对应附表的登记项目",
+      "exceptions": "具体登记主体及其他例外未核第77条",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_029",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3696",
+      "pinpoint": "SCHEDULE 13 · 3",
+      "quote": "3.  The telephone number and email address and fax number of the producers registered office.",
+      "statement": "按第77条对应附表的登记项目，公共登记册（Public register）应列明生产者注册办事处的电话、电子邮箱及传真号码。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "公共登记册（Public register）",
+      "action": "应列明生产者注册办事处的电话、电子邮箱及传真号码",
+      "conditions": "按第77条对应附表的登记项目",
+      "exceptions": "具体登记主体及其他例外未核第77条",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_030",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3697",
+      "pinpoint": "SCHEDULE 13 · 4",
+      "quote": "4.  The producer’s EEE producer registration number.",
+      "statement": "按第77条对应附表的登记项目，公共登记册（Public register）应列明生产者的 EEE 生产者注册号。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "公共登记册（Public register）",
+      "action": "应列明生产者的 EEE 生产者注册号",
+      "conditions": "按第77条对应附表的登记项目",
+      "exceptions": "具体登记主体及其他例外未核第77条",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_031",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3698-L3700",
+      "pinpoint": "SCHEDULE 13 · 5",
+      "quote": "5.  The name of the scheme that the producer or authorised representative has joined indicating \nwhether that producer has joined the scheme for the purposes of discharging his obligations under \nregulation 11(1) or 12(1) or both.",
+      "statement": "按第77条对应附表的登记项目，公共登记册（Public register）应列明生产者或授权代表加入的计划名称。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "公共登记册（Public register）",
+      "action": "应列明生产者或授权代表加入的计划名称",
+      "conditions": "按第77条对应附表的登记项目",
+      "exceptions": "具体登记主体及其他例外未核第77条",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_032",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3698-L3700",
+      "pinpoint": "SCHEDULE 13 · 5",
+      "quote": "5.  The name of the scheme that the producer or authorised representative has joined indicating \nwhether that producer has joined the scheme for the purposes of discharging his obligations under \nregulation 11(1) or 12(1) or both.",
+      "statement": "按第77条对应附表的登记项目，公共登记册（Public register）应列明生产者加入计划是为履行第11(1)条、第12(1)条还是两者的义务。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "公共登记册（Public register）",
+      "action": "应列明生产者加入计划是为履行第11(1)条、第12(1)条还是两者的义务",
+      "conditions": "按第77条对应附表的登记项目",
+      "exceptions": "具体登记主体及其他例外未核第77条",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_033",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3701-L3703",
+      "pinpoint": "SCHEDULE 13 · 6",
+      "quote": "6.  The name of the operator of that scheme and the address of his registered office if he is a \nbody corporate registered in the United Kingdom or, where he is not a body corporate registered in \nthe United Kingdom, the address of his principal place of business.",
+      "statement": "按第77条对应附表的登记项目，公共登记册（Public register）应列明该计划运营者名称。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "公共登记册（Public register）",
+      "action": "应列明该计划运营者名称",
+      "conditions": "按第77条对应附表的登记项目",
+      "exceptions": "具体登记主体及其他例外未核第77条",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_034",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3701-L3703",
+      "pinpoint": "SCHEDULE 13 · 6",
+      "quote": "6.  The name of the operator of that scheme and the address of his registered office if he is a \nbody corporate registered in the United Kingdom or, where he is not a body corporate registered in \nthe United Kingdom, the address of his principal place of business.",
+      "statement": "按第77条对应附表的登记项目，公共登记册（Public register）应列明计划运营者的地址：英国注册法人列注册办事处地址，否则列主要营业地地址。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "公共登记册（Public register）",
+      "action": "应列明计划运营者的地址：英国注册法人列注册办事处地址，否则列主要营业地地址",
+      "conditions": "按第77条对应附表的登记项目",
+      "exceptions": "具体登记主体及其他例外未核第77条",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_035",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3706-L3707",
+      "pinpoint": "SCHEDULE 14 · 1(1)",
+      "quote": "1. —(1) Where a person wishes to appeal to an appeal body under regulation 83, he will do so by \nnotice in writing served on that appeal body.",
+      "statement": "依第83条上诉时，上诉人须向上诉机构送达书面通知。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉人",
+      "action": "须向上诉机构送达书面通知",
+      "conditions": "依第83条上诉时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_036",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3708-L3709",
+      "pinpoint": "SCHEDULE 14 · 1(2)(a)",
+      "quote": "(2)  The notice mentioned in paragraph (1) will be accompanied by— \n(a)  a statement of the grounds of appeal;",
+      "statement": "依第83条上诉时，上诉人须随上诉通知附上上诉理由说明。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉人",
+      "action": "须随上诉通知附上上诉理由说明",
+      "conditions": "依第83条上诉时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_037",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3708-L3711",
+      "pinpoint": "SCHEDULE 14 · 1(2)(b)",
+      "quote": "(2)  The notice mentioned in paragraph (1) will be accompanied by— \n(a)  a statement of the grounds of appeal; \n(b)  where the appeal relates to refusal to grant approval under regulation 55 or 61, a copy of \nthe appellant’s application and any supporting documents;",
+      "statement": "就依第55或61条拒绝批准的决定依第83条上诉时，上诉人须随上诉通知附上申请副本及任何支持文件。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉人",
+      "action": "须随上诉通知附上申请副本及任何支持文件",
+      "conditions": "就依第55或61条拒绝批准的决定依第83条上诉时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_038",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3708-L3713",
+      "pinpoint": "SCHEDULE 14 · 1(2)(c)",
+      "quote": "(2)  The notice mentioned in paragraph (1) will be accompanied by— \n(a)  a statement of the grounds of appeal; \n(b)  where the appeal relates to refusal to grant approval under regulation 55 or 61, a copy of \nthe appellant’s application and any supporting documents; \n(c)  where the appeal relates to refusal to grant an extension of approval under regulation 62, \na copy of the appellant’s application and any supporting documents;",
+      "statement": "就依第62条拒绝延长批准的决定依第83条上诉时，上诉人须随上诉通知附上申请副本及任何支持文件。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉人",
+      "action": "须随上诉通知附上申请副本及任何支持文件",
+      "conditions": "就依第62条拒绝延长批准的决定依第83条上诉时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_039",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3708-L3715",
+      "pinpoint": "SCHEDULE 14 · 1(2)(d)",
+      "quote": "(2)  The notice mentioned in paragraph (1) will be accompanied by— \n(a)  a statement of the grounds of appeal; \n(b)  where the appeal relates to refusal to grant approval under regulation 55 or 61, a copy of \nthe appellant’s application and any supporting documents; \n(c)  where the appeal relates to refusal to grant an extension of approval under regulation 62, \na copy of the appellant’s application and any supporting documents; \n(d)  where the appeal relates to withdrawal of approval under regulation 58, a copy of the \nnotification of the decision and any supporting documents;",
+      "statement": "就依第58条撤回批准的决定依第83条上诉时，上诉人须随上诉通知附上决定通知副本及任何支持文件。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉人",
+      "action": "须随上诉通知附上决定通知副本及任何支持文件",
+      "conditions": "就依第58条撤回批准的决定依第83条上诉时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_040",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3708-L3717",
+      "pinpoint": "SCHEDULE 14 · 1(2)(e)",
+      "quote": "(2)  The notice mentioned in paragraph (1) will be accompanied by— \n(a)  a statement of the grounds of appeal; \n(b)  where the appeal relates to refusal to grant approval under regulation 55 or 61, a copy of \nthe appellant’s application and any supporting documents; \n(c)  where the appeal relates to refusal to grant an extension of approval under regulation 62, \na copy of the appellant’s application and any supporting documents; \n(d)  where the appeal relates to withdrawal of approval under regulation 58, a copy of the \nnotification of the decision and any supporting documents; \n(e)  where the appeal relates to suspension or cancellation of approval under regulation 58, a \ncopy of the notification of the decision and any supporting documents;",
+      "statement": "就依第58条暂停或取消批准的决定依第83条上诉时，上诉人须随上诉通知附上决定通知副本及任何支持文件。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉人",
+      "action": "须随上诉通知附上决定通知副本及任何支持文件",
+      "conditions": "就依第58条暂停或取消批准的决定依第83条上诉时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_041",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3708-L3718",
+      "pinpoint": "SCHEDULE 14 · 1(2)(f)",
+      "quote": "(2)  The notice mentioned in paragraph (1) will be accompanied by— \n(a)  a statement of the grounds of appeal; \n(b)  where the appeal relates to refusal to grant approval under regulation 55 or 61, a copy of \nthe appellant’s application and any supporting documents; \n(c)  where the appeal relates to refusal to grant an extension of approval under regulation 62, \na copy of the appellant’s application and any supporting documents; \n(d)  where the appeal relates to withdrawal of approval under regulation 58, a copy of the \nnotification of the decision and any supporting documents; \n(e)  where the appeal relates to suspension or cancellation of approval under regulation 58, a \ncopy of the notification of the decision and any supporting documents; \n(f)  a copy of any correspondence relevant to the appeal;",
+      "statement": "依第83条上诉时，上诉人须随上诉通知附上所有相关往来函件的副本。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉人",
+      "action": "须随上诉通知附上所有相关往来函件的副本",
+      "conditions": "依第83条上诉时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_042",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3708-L3719",
+      "pinpoint": "SCHEDULE 14 · 1(2)(g)",
+      "quote": "(2)  The notice mentioned in paragraph (1) will be accompanied by— \n(a)  a statement of the grounds of appeal; \n(b)  where the appeal relates to refusal to grant approval under regulation 55 or 61, a copy of \nthe appellant’s application and any supporting documents; \n(c)  where the appeal relates to refusal to grant an extension of approval under regulation 62, \na copy of the appellant’s application and any supporting documents; \n(d)  where the appeal relates to withdrawal of approval under regulation 58, a copy of the \nnotification of the decision and any supporting documents; \n(e)  where the appeal relates to suspension or cancellation of approval under regulation 58, a \ncopy of the notification of the decision and any supporting documents; \n(f)  a copy of any correspondence relevant to the appeal; \n(g)  a copy of any other document relevant to the appeal; and",
+      "statement": "依第83条上诉时，上诉人须随上诉通知附上其他任何相关文件的副本。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉人",
+      "action": "须随上诉通知附上其他任何相关文件的副本",
+      "conditions": "依第83条上诉时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_043",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3708-L3721",
+      "pinpoint": "SCHEDULE 14 · 1(2)(h)",
+      "quote": "(2)  The notice mentioned in paragraph (1) will be accompanied by— \n(a)  a statement of the grounds of appeal; \n(b)  where the appeal relates to refusal to grant approval under regulation 55 or 61, a copy of \nthe appellant’s application and any supporting documents; \n(c)  where the appeal relates to refusal to grant an extension of approval under regulation 62, \na copy of the appellant’s application and any supporting documents; \n(d)  where the appeal relates to withdrawal of approval under regulation 58, a copy of the \nnotification of the decision and any supporting documents; \n(e)  where the appeal relates to suspension or cancellation of approval under regulation 58, a \ncopy of the notification of the decision and any supporting documents; \n(f)  a copy of any correspondence relevant to the appeal; \n(g)  a copy of any other document relevant to the appeal; and \n(h)  a statement indicating whether the appellant wishes the appeal to be in the form of a \nhearing or to be determined on the basis of written representations.",
+      "statement": "依第83条上诉时，上诉人须随上诉通知附上说明希望通过听证还是根据书面陈述裁决的声明。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉人",
+      "action": "须随上诉通知附上说明希望通过听证还是根据书面陈述裁决的声明",
+      "conditions": "依第83条上诉时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_044",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3722-L3723",
+      "pinpoint": "SCHEDULE 14 · 1(3)",
+      "quote": "(3)  The appellant will serve a copy of his notice of appeal on the appropriate authority whose \ndecision is being appealed together with copies of the documents mentioned in sub-paragraph (2).",
+      "statement": "依第83条上诉时，上诉人须向作出被诉决定的主管机关送达上诉通知副本及第1(2)段文件副本。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉人",
+      "action": "须向作出被诉决定的主管机关送达上诉通知副本及第1(2)段文件副本",
+      "conditions": "依第83条上诉时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_045",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3724-L3727",
+      "pinpoint": "SCHEDULE 14 · 2(1)–(2)",
+      "quote": "2. —(1) Subject to sub-paragraph (2), notice of appeal will be given before the expiry of the \nperiod of two months beginning with the date of the decision that is the subject of the appeal. \n(2)  The appeal body may for good reason at any time allow notice of an appeal to be given after \nthe expiry of the period mentioned in sub-paragraph (1).",
+      "statement": "依第83条上诉时，上诉人原则上须在自被诉决定日期起算的两个月期间届满前提交通知。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉人",
+      "action": "原则上须在自被诉决定日期起算的两个月期间届满前提交通知",
+      "conditions": "依第83条上诉时",
+      "exceptions": "有正当理由时上诉机构可随时准许逾期通知",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_046",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3724-L3727",
+      "pinpoint": "SCHEDULE 14 · 2(2)",
+      "quote": "2. —(1) Subject to sub-paragraph (2), notice of appeal will be given before the expiry of the \nperiod of two months beginning with the date of the decision that is the subject of the appeal. \n(2)  The appeal body may for good reason at any time allow notice of an appeal to be given after \nthe expiry of the period mentioned in sub-paragraph (1).",
+      "statement": "有正当理由时，上诉机构（appeal body）可随时准许在自被诉决定日期起算的两个月期间届满后提交通知。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉机构（appeal body）",
+      "action": "可随时准许在自被诉决定日期起算的两个月期间届满后提交通知",
+      "conditions": "有正当理由时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_047",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3728-L3731",
+      "pinpoint": "SCHEDULE 14 · 3",
+      "quote": "3.  Where under regulation 84(2) the appeal is by way of a hearing, the person hearing the appeal \nwill, unless he has been appointed to determine an appeal under regulation 84(1)(a), make a \nwritten report to the appeal body that appointed him under regulation 84(1)(b) which will include \nhis conclusions and recommendations or his reasons for not making any recommendations.",
+      "statement": "依第84(2)条听证且听证人并非依第84(1)(a)条获任裁决者时，听证人须向依第84(1)(b)条任命其的上诉机构提交书面报告，列明结论和建议，或说明不提建议的理由。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "听证人",
+      "action": "须向依第84(1)(b)条任命其的上诉机构提交书面报告，列明结论和建议，或说明不提建议的理由",
+      "conditions": "依第84(2)条听证且听证人并非依第84(1)(a)条获任裁决者时",
+      "exceptions": "依第84(1)(a)条获任裁决者除外",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_048",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3732-L3733",
+      "pinpoint": "SCHEDULE 14 · 4(1)",
+      "quote": "4. —(1) The appeal body or other person determining an appeal will notify the appellant in \nwriting of its or his decision and of the reasons for that decision.",
+      "statement": "裁决上诉时，上诉机构（appeal body）或其他裁决人须书面通知上诉人决定及理由。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉机构（appeal body）或其他裁决人",
+      "action": "须书面通知上诉人决定及理由",
+      "conditions": "裁决上诉时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_049",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3734-L3735",
+      "pinpoint": "SCHEDULE 14 · 4(2)",
+      "quote": "(2)  If the appeal body determines an appeal after a hearing under regulation 84(2), he or they \nwill provide the appellant with a copy of any report made to it under paragraph 3.",
+      "statement": "上诉机构在第84(2)条听证后作出裁决时，上诉机构（appeal body）须向上诉人提供其收到的任何第3段报告的副本。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉机构（appeal body）",
+      "action": "须向上诉人提供其收到的任何第3段报告的副本",
+      "conditions": "上诉机构在第84(2)条听证后作出裁决时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_050",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3736-L3738",
+      "pinpoint": "SCHEDULE 14 · 4(3)",
+      "quote": "(3)  The appeal body or other person determining an appeal will, at the same time as notifying \nthe appellant of its or his decision, send the appropriate authority a copy of any document sent to \nthe appellant under this paragraph.",
+      "statement": "向上诉人通知决定时，上诉机构（appeal body）或其他裁决人须同时向主管机关发送依第4段交给上诉人的所有文件副本。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "actor": "上诉机构（appeal body）或其他裁决人",
+      "action": "须同时向主管机关发送依第4段交给上诉人的所有文件副本",
+      "conditions": "向上诉人通知决定时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "所给法规文本所载规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_051",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3740-L3741",
+      "pinpoint": "EXPLANATORY NOTE · 开头",
+      "quote": "EXPLANATORY NOTE \n(This note is not part of the Order)",
+      "statement": "说明注概述：原文明确写明本说明不属于 Order 的组成部分。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "execution"
+      ],
+      "method": "读取非规范性 EXPLANATORY NOTE 的交叉指引，未据此确认所引正文或实际执行。"
+    },
+    {
+      "fact_id": "WE17_052",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3742-L3745",
+      "pinpoint": "EXPLANATORY NOTE · 首段",
+      "quote": "These Regulations transpose the main provisions of Council Directive 2012/19/EU of 4th July \n2012 on waste electrical and electronic equipment (OJ No L197, 24.7.2012, p.38) (“the \nDirective”) which recasts Council Directive 2002/96/EC (OJ no. L37, 13.2.2003, p.24) as \namended by Council Directive 2003/108/EC (OJ No. L345, 31.12.2003, p.106).",
+      "statement": "说明注概述：本法规转化 Council Directive 2012/19/EU 的主要规定。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "method": "读取非规范性 EXPLANATORY NOTE 的交叉指引，未据此确认所引正文或实际执行。"
+    },
+    {
+      "fact_id": "WE17_053",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3742-L3745",
+      "pinpoint": "EXPLANATORY NOTE · 首段",
+      "quote": "These Regulations transpose the main provisions of Council Directive 2012/19/EU of 4th July \n2012 on waste electrical and electronic equipment (OJ No L197, 24.7.2012, p.38) (“the \nDirective”) which recasts Council Directive 2002/96/EC (OJ no. L37, 13.2.2003, p.24) as \namended by Council Directive 2003/108/EC (OJ No. L345, 31.12.2003, p.106).",
+      "statement": "说明注概述：Council Directive 2012/19/EU 重铸了经 Council Directive 2003/108/EC 修订的 Council Directive 2002/96/EC。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "method": "读取非规范性 EXPLANATORY NOTE 的交叉指引，未据此确认所引正文或实际执行。"
+    },
+    {
+      "fact_id": "WE17_054",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3746-L3747",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Part 1 (General) deals with extent (regulation 1), interpretation (regulations 2 and 3) and service \nof documents (regulation 4). Regulations 59 and 65, which deal with charges, do not extend to",
+      "statement": "说明注概述：第1条涉及地域范围，第2、3条涉及解释，第4条涉及文件送达。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "method": "读取非规范性 EXPLANATORY NOTE 的交叉指引，未据此确认所引正文或实际执行。"
+    },
+    {
+      "fact_id": "WE17_055",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3746-L3748",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Part 1 (General) deals with extent (regulation 1), interpretation (regulations 2 and 3) and service \nof documents (regulation 4). Regulations 59 and 65, which deal with charges, do not extend to \nNorthern Ireland. The following terms used in these regulations have the same meaning as in the",
+      "statement": "说明注概述：收费条款第59条不延及北爱尔兰（Northern Ireland）。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK-Northern Ireland",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "actor": "收费条款第59条",
+      "action": "不延及北爱尔兰（Northern Ireland）",
+      "conditions": "本项范围内；其他适用条件未核",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_056",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3746-L3748",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Part 1 (General) deals with extent (regulation 1), interpretation (regulations 2 and 3) and service \nof documents (regulation 4). Regulations 59 and 65, which deal with charges, do not extend to \nNorthern Ireland. The following terms used in these regulations have the same meaning as in the",
+      "statement": "说明注概述：收费条款第65条不延及北爱尔兰（Northern Ireland）。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK-Northern Ireland",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "actor": "收费条款第65条",
+      "action": "不延及北爱尔兰（Northern Ireland）",
+      "conditions": "本项范围内；其他适用条件未核",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_057",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的有源植入式医疗器械（active implantable medical device）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "active implantable medical device"
+    },
+    {
+      "fact_id": "WE17_058",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的收集（collection）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "collection"
+    },
+    {
+      "fact_id": "WE17_059",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的处置（disposal）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "disposal"
+    },
+    {
+      "fact_id": "WE17_060",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的分销商（distributor）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "distributor"
+    },
+    {
+      "fact_id": "WE17_061",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的电气电子设备（electrical and electronic equipment (“EEE”)）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "electrical and electronic equipment (“EEE”)"
+    },
+    {
+      "fact_id": "WE17_062",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的危险废物（hazardous waste）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "hazardous waste"
+    },
+    {
+      "fact_id": "WE17_063",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的体外诊断医疗器械（in vitro diagnostic medical device）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "in vitro diagnostic medical device"
+    },
+    {
+      "fact_id": "WE17_064",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的大型固定装置（large scale fixed installations）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "large scale fixed installations"
+    },
+    {
+      "fact_id": "WE17_065",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的大型工业工具（large scale industrial tools）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "large scale industrial tools"
+    },
+    {
+      "fact_id": "WE17_066",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的在市场上提供（making available on the market）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "making available on the market"
+    },
+    {
+      "fact_id": "WE17_067",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的医疗器械（medical device）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "medical device"
+    },
+    {
+      "fact_id": "WE17_068",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的非道路移动机械（non-road mobile machinery）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "non-road mobile machinery"
+    },
+    {
+      "fact_id": "WE17_069",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的预防（prevention）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "prevention"
+    },
+    {
+      "fact_id": "WE17_070",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的生产者（producer）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "producer"
+    },
+    {
+      "fact_id": "WE17_071",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的回收利用（recovery）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "recovery"
+    },
+    {
+      "fact_id": "WE17_072",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的再循环（recycling）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "recycling"
+    },
+    {
+      "fact_id": "WE17_073",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的再使用（reuse）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "reuse"
+    },
+    {
+      "fact_id": "WE17_074",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的分类收集（separate collection）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "separate collection"
+    },
+    {
+      "fact_id": "WE17_075",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的处理（treatment）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "treatment"
+    },
+    {
+      "fact_id": "WE17_076",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的废弃电气电子设备（waste electrical and electronic equipment）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "waste electrical and electronic equipment"
+    },
+    {
+      "fact_id": "WE17_077",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3748-L3754",
+      "pinpoint": "EXPLANATORY NOTE · Part 1",
+      "quote": "Northern Ireland. The following terms used in these regulations have the same meaning as in the \nDirective: “active implantable medical device”, “collection”, “disposal”, “distributor”, “electrical \nand electronic equipment (“EEE”)”, “hazardous waste”, “in vitro diagnostic medical device”, \n“large scale fixed installations”, “large scale industrial tools”, “making available on the market”, \n“medical device”, “non-road mobile machinery”, “prevention”, “producer”, “recovery”, \n“recycling”, “reuse”, “separate collection”, “treatment”, “waste electrical and electronic \nequipment” (“WEEE”) and “WEEE from private households”.",
+      "statement": "说明注概述：本法规中的家庭来源废弃电气电子设备（WEEE from private households）与所引 Directive 2012/19/EU 同义，具体定义及排除范围本段未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "term": "WEEE from private households"
+    },
+    {
+      "fact_id": "WE17_078",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3755-L3758",
+      "pinpoint": "EXPLANATORY NOTE · Part 2 · regulation 5",
+      "quote": "Part 2 (Application) provides that these Regulations will apply, with certain exceptions, to the \ncategories of EEE specified in Schedule 1, during the transitional period (i.e. the period from 1st \nJanuary 2014 to 31st December 2018). The products listed in Schedule 2 fall within the categories \nlisted in Schedule 1 (regulation 5). From 1st January 2019, these regulations will apply, with",
+      "statement": "说明注概述：2014-01-01，本法规开始按附表1的 EEE 类别适用，存在例外。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "event",
+      "date": "2014-01-01",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "timeline"
+      ],
+      "event_type": "过渡期开始",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_079",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3755-L3758",
+      "pinpoint": "EXPLANATORY NOTE · Part 2 · regulation 5",
+      "quote": "Part 2 (Application) provides that these Regulations will apply, with certain exceptions, to the \ncategories of EEE specified in Schedule 1, during the transitional period (i.e. the period from 1st \nJanuary 2014 to 31st December 2018). The products listed in Schedule 2 fall within the categories \nlisted in Schedule 1 (regulation 5). From 1st January 2019, these regulations will apply, with",
+      "statement": "说明注概述：2018-12-31，本法规按附表1类别适用的过渡期于当日结束。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "event",
+      "date": "2018-12-31",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "timeline"
+      ],
+      "event_type": "过渡期结束",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_080",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3758-L3760",
+      "pinpoint": "EXPLANATORY NOTE · Part 2 · regulation 6",
+      "quote": "listed in Schedule 1 (regulation 5). From 1st January 2019, these regulations will apply, with \ncertain exceptions, to the categories of EEE specified in Schedule 3. The products listed in \nSchedule 4 fall within the categories listed in Schedule 3 (regulation 6). Regulation 9 provides that",
+      "statement": "说明注概述：2019-01-01，本法规开始按附表3的 EEE 类别适用，存在例外。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "event",
+      "date": "2019-01-01",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "timeline"
+      ],
+      "event_type": "适用类别切换",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_081",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3760-L3762",
+      "pinpoint": "EXPLANATORY NOTE · Part 2 · regulation 9",
+      "quote": "Schedule 4 fall within the categories listed in Schedule 3 (regulation 6). Regulation 9 provides that \nthese regulations will have effect in relation to the first compliance period (i.e. the period from 1st \nJanuary 2014 to 31st December 2014) subject to the amendments made by Schedule 5.",
+      "statement": "说明注概述：2014-01-01，本法规受附表5修改约束的首个合规期开始。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "event",
+      "date": "2014-01-01",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "timeline"
+      ],
+      "event_type": "首个合规期开始",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_082",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3760-L3762",
+      "pinpoint": "EXPLANATORY NOTE · Part 2 · regulation 9",
+      "quote": "Schedule 4 fall within the categories listed in Schedule 3 (regulation 6). Regulation 9 provides that \nthese regulations will have effect in relation to the first compliance period (i.e. the period from 1st \nJanuary 2014 to 31st December 2014) subject to the amendments made by Schedule 5.",
+      "statement": "说明注概述：2014-12-31，本法规受附表5修改约束的首个合规期结束。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "event",
+      "date": "2014-12-31",
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "timeline"
+      ],
+      "event_type": "首个合规期结束",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_083",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3755-L3758",
+      "pinpoint": "EXPLANATORY NOTE · Part 2 · regulation 5",
+      "quote": "Part 2 (Application) provides that these Regulations will apply, with certain exceptions, to the \ncategories of EEE specified in Schedule 1, during the transitional period (i.e. the period from 1st \nJanuary 2014 to 31st December 2018). The products listed in Schedule 2 fall within the categories \nlisted in Schedule 1 (regulation 5). From 1st January 2019, these regulations will apply, with",
+      "statement": "说明注概述：2014-01-01至2018-12-31过渡期内，本法规在有例外的前提下适用于附表1的 EEE 类别，附表2所列产品归入这些类别。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "timeline"
+      ],
+      "actor": "本法规",
+      "action": "在有例外的前提下适用于附表1的 EEE 类别，附表2所列产品归入这些类别",
+      "conditions": "2014-01-01至2018-12-31过渡期内",
+      "exceptions": "例外存在，内容未载",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_084",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3758-L3760",
+      "pinpoint": "EXPLANATORY NOTE · Part 2 · regulation 6",
+      "quote": "listed in Schedule 1 (regulation 5). From 1st January 2019, these regulations will apply, with \ncertain exceptions, to the categories of EEE specified in Schedule 3. The products listed in \nSchedule 4 fall within the categories listed in Schedule 3 (regulation 6). Regulation 9 provides that",
+      "statement": "说明注概述：自2019-01-01起，本法规在有例外的前提下适用于附表3的 EEE 类别，附表4所列产品归入这些类别。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "timeline"
+      ],
+      "actor": "本法规",
+      "action": "在有例外的前提下适用于附表3的 EEE 类别，附表4所列产品归入这些类别",
+      "conditions": "自2019-01-01起",
+      "exceptions": "例外存在，内容未载",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_085",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3760-L3762",
+      "pinpoint": "EXPLANATORY NOTE · Part 2 · regulation 9",
+      "quote": "Schedule 4 fall within the categories listed in Schedule 3 (regulation 6). Regulation 9 provides that \nthese regulations will have effect in relation to the first compliance period (i.e. the period from 1st \nJanuary 2014 to 31st December 2014) subject to the amendments made by Schedule 5.",
+      "statement": "说明注概述：首个合规期（2014-01-01至2014-12-31）内，本法规须按附表5所作修改适用。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "classification"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "timeline"
+      ],
+      "actor": "本法规",
+      "action": "须按附表5所作修改适用",
+      "conditions": "首个合规期（2014-01-01至2014-12-31）内",
+      "exceptions": "附表5未提供",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_086",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3763-L3768",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 11",
+      "quote": "Part 3 (Producer obligations) provides that all producers who place EEE on the market in the \nUnited Kingdom in a compliance period will be responsible for financing the costs of the \ncollection, treatment, recovery and environmentally sound disposal of (a) WEEE from private \nhouseholds that is deposited at designated collection facilities, or returned under regulation 43 in \nthat compliance period (regulation 11); and WEEE from users other than private households that \narises during that compliance period (regulation 12). Regulation 13 places certain obligations on",
+      "statement": "说明注概述：在某合规期内向英国市场投放 EEE 时，生产者（producer）原则上须承担该期内交存指定收集设施或按第43条退回的家庭来源 WEEE的收集费用。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "原则上须承担该期内交存指定收集设施或按第43条退回的家庭来源 WEEE的收集费用",
+      "conditions": "在某合规期内向英国市场投放 EEE 时",
+      "exceptions": "计划成员存续期间免于直接履行；计划批准撤回时义务回归。条文细则未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_087",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3763-L3768",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 11",
+      "quote": "Part 3 (Producer obligations) provides that all producers who place EEE on the market in the \nUnited Kingdom in a compliance period will be responsible for financing the costs of the \ncollection, treatment, recovery and environmentally sound disposal of (a) WEEE from private \nhouseholds that is deposited at designated collection facilities, or returned under regulation 43 in \nthat compliance period (regulation 11); and WEEE from users other than private households that \narises during that compliance period (regulation 12). Regulation 13 places certain obligations on",
+      "statement": "说明注概述：在某合规期内向英国市场投放 EEE 时，生产者（producer）原则上须承担该期内交存指定收集设施或按第43条退回的家庭来源 WEEE的处理费用。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "原则上须承担该期内交存指定收集设施或按第43条退回的家庭来源 WEEE的处理费用",
+      "conditions": "在某合规期内向英国市场投放 EEE 时",
+      "exceptions": "计划成员存续期间免于直接履行；计划批准撤回时义务回归。条文细则未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_088",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3763-L3768",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 11",
+      "quote": "Part 3 (Producer obligations) provides that all producers who place EEE on the market in the \nUnited Kingdom in a compliance period will be responsible for financing the costs of the \ncollection, treatment, recovery and environmentally sound disposal of (a) WEEE from private \nhouseholds that is deposited at designated collection facilities, or returned under regulation 43 in \nthat compliance period (regulation 11); and WEEE from users other than private households that \narises during that compliance period (regulation 12). Regulation 13 places certain obligations on",
+      "statement": "说明注概述：在某合规期内向英国市场投放 EEE 时，生产者（producer）原则上须承担该期内交存指定收集设施或按第43条退回的家庭来源 WEEE的回收利用（recovery）费用。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "原则上须承担该期内交存指定收集设施或按第43条退回的家庭来源 WEEE的回收利用（recovery）费用",
+      "conditions": "在某合规期内向英国市场投放 EEE 时",
+      "exceptions": "计划成员存续期间免于直接履行；计划批准撤回时义务回归。条文细则未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_089",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3763-L3768",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 11",
+      "quote": "Part 3 (Producer obligations) provides that all producers who place EEE on the market in the \nUnited Kingdom in a compliance period will be responsible for financing the costs of the \ncollection, treatment, recovery and environmentally sound disposal of (a) WEEE from private \nhouseholds that is deposited at designated collection facilities, or returned under regulation 43 in \nthat compliance period (regulation 11); and WEEE from users other than private households that \narises during that compliance period (regulation 12). Regulation 13 places certain obligations on",
+      "statement": "说明注概述：在某合规期内向英国市场投放 EEE 时，生产者（producer）原则上须承担该期内交存指定收集设施或按第43条退回的家庭来源 WEEE的环境无害化处置费用。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "原则上须承担该期内交存指定收集设施或按第43条退回的家庭来源 WEEE的环境无害化处置费用",
+      "conditions": "在某合规期内向英国市场投放 EEE 时",
+      "exceptions": "计划成员存续期间免于直接履行；计划批准撤回时义务回归。条文细则未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_090",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3763-L3768",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 12",
+      "quote": "Part 3 (Producer obligations) provides that all producers who place EEE on the market in the \nUnited Kingdom in a compliance period will be responsible for financing the costs of the \ncollection, treatment, recovery and environmentally sound disposal of (a) WEEE from private \nhouseholds that is deposited at designated collection facilities, or returned under regulation 43 in \nthat compliance period (regulation 11); and WEEE from users other than private households that \narises during that compliance period (regulation 12). Regulation 13 places certain obligations on",
+      "statement": "说明注概述：在某合规期内向英国市场投放 EEE 时，生产者（producer）原则上须承担该期内产生的非家庭用户来源 WEEE的收集费用。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "原则上须承担该期内产生的非家庭用户来源 WEEE的收集费用",
+      "conditions": "在某合规期内向英国市场投放 EEE 时",
+      "exceptions": "计划成员存续期间免于直接履行；计划批准撤回时义务回归。条文细则未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_091",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3763-L3768",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 12",
+      "quote": "Part 3 (Producer obligations) provides that all producers who place EEE on the market in the \nUnited Kingdom in a compliance period will be responsible for financing the costs of the \ncollection, treatment, recovery and environmentally sound disposal of (a) WEEE from private \nhouseholds that is deposited at designated collection facilities, or returned under regulation 43 in \nthat compliance period (regulation 11); and WEEE from users other than private households that \narises during that compliance period (regulation 12). Regulation 13 places certain obligations on",
+      "statement": "说明注概述：在某合规期内向英国市场投放 EEE 时，生产者（producer）原则上须承担该期内产生的非家庭用户来源 WEEE的处理费用。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "原则上须承担该期内产生的非家庭用户来源 WEEE的处理费用",
+      "conditions": "在某合规期内向英国市场投放 EEE 时",
+      "exceptions": "计划成员存续期间免于直接履行；计划批准撤回时义务回归。条文细则未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_092",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3763-L3768",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 12",
+      "quote": "Part 3 (Producer obligations) provides that all producers who place EEE on the market in the \nUnited Kingdom in a compliance period will be responsible for financing the costs of the \ncollection, treatment, recovery and environmentally sound disposal of (a) WEEE from private \nhouseholds that is deposited at designated collection facilities, or returned under regulation 43 in \nthat compliance period (regulation 11); and WEEE from users other than private households that \narises during that compliance period (regulation 12). Regulation 13 places certain obligations on",
+      "statement": "说明注概述：在某合规期内向英国市场投放 EEE 时，生产者（producer）原则上须承担该期内产生的非家庭用户来源 WEEE的回收利用（recovery）费用。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "原则上须承担该期内产生的非家庭用户来源 WEEE的回收利用（recovery）费用",
+      "conditions": "在某合规期内向英国市场投放 EEE 时",
+      "exceptions": "计划成员存续期间免于直接履行；计划批准撤回时义务回归。条文细则未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_093",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3763-L3768",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 12",
+      "quote": "Part 3 (Producer obligations) provides that all producers who place EEE on the market in the \nUnited Kingdom in a compliance period will be responsible for financing the costs of the \ncollection, treatment, recovery and environmentally sound disposal of (a) WEEE from private \nhouseholds that is deposited at designated collection facilities, or returned under regulation 43 in \nthat compliance period (regulation 11); and WEEE from users other than private households that \narises during that compliance period (regulation 12). Regulation 13 places certain obligations on",
+      "statement": "说明注概述：在某合规期内向英国市场投放 EEE 时，生产者（producer）原则上须承担该期内产生的非家庭用户来源 WEEE的环境无害化处置费用。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "原则上须承担该期内产生的非家庭用户来源 WEEE的环境无害化处置费用",
+      "conditions": "在某合规期内向英国市场投放 EEE 时",
+      "exceptions": "计划成员存续期间免于直接履行；计划批准撤回时义务回归。条文细则未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_094",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3768-L3769",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 13",
+      "quote": "arises during that compliance period (regulation 12). Regulation 13 places certain obligations on \nproducers supplying EEE to a Member State other than the United Kingdom and; together with",
+      "statement": "说明注概述：第13条对向英国以外成员国（Member State）供应 EEE 的生产者设有义务，具体内容未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "method": "读取非规范性 EXPLANATORY NOTE 的交叉指引，未据此确认所引正文或实际执行。"
+    },
+    {
+      "fact_id": "WE17_095",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3768-L3772",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulations 13–14",
+      "quote": "arises during that compliance period (regulation 12). Regulation 13 places certain obligations on \nproducers supplying EEE to a Member State other than the United Kingdom and; together with \nregulation 14 provides that any producer who has an obligation under regulations 11 and 12 must \njoin a producer compliance scheme, either on their own behalf or by appointing an authorised \nrepresentative unless, he is registered with the Environment Agency as a small producer. Any",
+      "statement": "说明注概述：负有第11、12条项下义务时，生产者（producer）须自行或通过指定授权代表加入生产者合规计划（producer compliance scheme），但已向 Environment Agency 登记为小型生产者者除外。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "须自行或通过指定授权代表加入生产者合规计划（producer compliance scheme），但已向 Environment Agency 登记为小型生产者者除外",
+      "conditions": "负有第11、12条项下义务时",
+      "exceptions": "已向 Environment Agency 登记为小型生产者",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_096",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3772-L3775",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · scheme membership",
+      "quote": "representative unless, he is registered with the Environment Agency as a small producer. Any \nproducer who is registered with a producer compliance scheme will be exempt from complying \nwith any obligation they have under regulations 11 and 12 for the period during which his \nmembership of the scheme subsists.",
+      "statement": "说明注概述：已在生产者合规计划登记且成员资格存续时，生产者（producer）免于直接履行第11、12条项下义务。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "免于直接履行第11、12条项下义务",
+      "conditions": "已在生产者合规计划登记且成员资格存续时",
+      "exceptions": "批准撤回时义务回归",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_097",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3776-L3778",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · withdrawal",
+      "quote": "Where a schemes’ approval is withdrawn, the obligations under regulations 11 and 12 will revert \nback to individual members of that scheme (i.e. producers) who will be notified of any such \nobligation in relation to WEEE from private households by the appropriate authority. Regulation",
+      "statement": "说明注概述：计划批准被撤回时，各生产者成员重新承担第11、12条项下义务。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "各生产者成员",
+      "action": "重新承担第11、12条项下义务",
+      "conditions": "计划批准被撤回时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_098",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3776-L3778",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · withdrawal",
+      "quote": "Where a schemes’ approval is withdrawn, the obligations under regulations 11 and 12 will revert \nback to individual members of that scheme (i.e. producers) who will be notified of any such \nobligation in relation to WEEE from private households by the appropriate authority. Regulation",
+      "statement": "说明注概述：计划批准被撤回时，主管机关（appropriate authority）须就家庭来源 WEEE 的相关义务通知各生产者成员。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "主管机关（appropriate authority）",
+      "action": "须就家庭来源 WEEE 的相关义务通知各生产者成员",
+      "conditions": "计划批准被撤回时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_099",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3778-L3780",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 11",
+      "quote": "obligation in relation to WEEE from private households by the appropriate authority. Regulation \n11 sets out rules for working out the level of a producer’s financing obligation under that \nregulation. Regulations 15 to 17 set out the obligations that are placed upon a producer who falls",
+      "statement": "说明注概述：第11条规定生产者出资义务的计算规则，具体算法未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "method": "读取非规范性 EXPLANATORY NOTE 的交叉指引，未据此确认所引正文或实际执行。"
+    },
+    {
+      "fact_id": "WE17_100",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3780-L3781",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulations 15–17",
+      "quote": "regulation. Regulations 15 to 17 set out the obligations that are placed upon a producer who falls \nwithin the definition of “small producer” set out in regulation 2. A producer must provide a",
+      "statement": "说明注概述：第15至17条规定符合第2条 small producer 定义者的义务，门槛和义务细节未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "method": "读取非规范性 EXPLANATORY NOTE 的交叉指引，未据此确认所引正文或实际执行。"
+    },
+    {
+      "fact_id": "WE17_101",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3781-L3784",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 19",
+      "quote": "within the definition of “small producer” set out in regulation 2. A producer must provide a \ndeclaration of compliance, together with supporting evidence, to the appropriate authority \n(regulation 19). Schedule 7 specifies the information that must be included in a declaration of \ncompliance. For the purposes of these Regulations, the appropriate authority will be the EA, the",
+      "statement": "说明注概述：生产者（producer）须向主管机关提交合规声明及支持证据。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "须向主管机关提交合规声明及支持证据",
+      "conditions": "本项范围内；其他适用条件未核",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_102",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3783-L3784",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · Schedule 7",
+      "quote": "(regulation 19). Schedule 7 specifies the information that must be included in a declaration of \ncompliance. For the purposes of these Regulations, the appropriate authority will be the EA, the",
+      "statement": "说明注概述：提交合规声明时，生产者（producer）须在合规声明中列入附表7指定的信息。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "须在合规声明中列入附表7指定的信息",
+      "conditions": "提交合规声明时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_103",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3784-L3785",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 2",
+      "quote": "compliance. For the purposes of these Regulations, the appropriate authority will be the EA, the \nNRBW, the SEPA or the Department of the Environment in Northern Ireland (regulation 2).",
+      "statement": "说明注概述：本法规的主管机关（appropriate authority）为 EA、NRBW、SEPA 或北爱尔兰环境部（Department of the Environment in Northern Ireland），分工未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "term": "appropriate authority"
+    },
+    {
+      "fact_id": "WE17_104",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3786-L3787",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 22",
+      "quote": "A producer must mark EEE that he puts on the market with the crossed out wheeled bin symbol \nshown in Schedule 6 (regulation 22) and a date mark (regulation 23). A producer must also",
+      "statement": "说明注概述：向市场投放 EEE 时，生产者（producer）须在所投放设备上标示附表6所示打叉带轮垃圾桶符号（crossed out wheeled bin symbol）。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty",
+        "features"
+      ],
+      "actor": "生产者（producer）",
+      "action": "须在所投放设备上标示附表6所示打叉带轮垃圾桶符号（crossed out wheeled bin symbol）",
+      "conditions": "向市场投放 EEE 时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_105",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3786-L3787",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 23",
+      "quote": "A producer must mark EEE that he puts on the market with the crossed out wheeled bin symbol \nshown in Schedule 6 (regulation 22) and a date mark (regulation 23). A producer must also",
+      "statement": "说明注概述：向市场投放 EEE 时，生产者（producer）须在所投放设备上标示日期标记（date mark）。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty",
+        "features"
+      ],
+      "actor": "生产者（producer）",
+      "action": "须在所投放设备上标示日期标记（date mark）",
+      "conditions": "向市场投放 EEE 时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_106",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3787-L3789",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 24",
+      "quote": "shown in Schedule 6 (regulation 22) and a date mark (regulation 23). A producer must also \nprovide information on reuse and environmentally sound treatment for each new type of EEE that \nthey put on the market (regulation 24).",
+      "statement": "说明注概述：向市场投放新类型 EEE 时，生产者（producer）须按每一新类型提供再使用信息。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "须按每一新类型提供再使用信息",
+      "conditions": "向市场投放新类型 EEE 时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_107",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3787-L3789",
+      "pinpoint": "EXPLANATORY NOTE · Part 3 · regulation 24",
+      "quote": "shown in Schedule 6 (regulation 22) and a date mark (regulation 23). A producer must also \nprovide information on reuse and environmentally sound treatment for each new type of EEE that \nthey put on the market (regulation 24).",
+      "statement": "说明注概述：向市场投放新类型 EEE 时，生产者（producer）须按每一新类型提供环境无害化处理信息。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "生产者（producer）",
+      "action": "须按每一新类型提供环境无害化处理信息",
+      "conditions": "向市场投放新类型 EEE 时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_108",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3790-L3793",
+      "pinpoint": "EXPLANATORY NOTE · Part 4 · regulations 25–26",
+      "quote": "Part 4 (Scheme obligations) requires an operator of an approved compliance scheme to register \nor notify the appropriate authority of each producer who is a member of that scheme (regulations \n 84  \n25 and 26). Regulation 27 and Schedule 8 set out the procedure for registering producers who are",
+      "statement": "说明注概述：生产者为该计划成员时，获批合规计划运营者须就每一生产者成员办理登记或通知主管机关。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "获批合规计划运营者",
+      "action": "须就每一生产者成员办理登记或通知主管机关",
+      "conditions": "生产者为该计划成员时",
+      "exceptions": "本段未另列，完整除外条款未核",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_109",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3793-L3794",
+      "pinpoint": "EXPLANATORY NOTE · Part 4 · regulation 27 / Schedule 8",
+      "quote": "25 and 26). Regulation 27 and Schedule 8 set out the procedure for registering producers who are \nmembers of a scheme. An operator of an approved scheme must meet the financing obligations",
+      "statement": "说明注概述：第27条和附表8规定计划成员生产者的登记程序。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "method": "读取非规范性 EXPLANATORY NOTE 的交叉指引，未据此确认所引正文或实际执行。"
+    },
+    {
+      "fact_id": "WE17_110",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3794-L3797",
+      "pinpoint": "EXPLANATORY NOTE · Part 4 · regulations 28–29",
+      "quote": "members of a scheme. An operator of an approved scheme must meet the financing obligations \nthat its members would have had, but for their membership of the scheme. Any financing \nobligation placed upon a producer by regulations 11 and 12 will be passed to an operator of a \nscheme where a producer is a member of that scheme (regulations 28 and 29). An operator of a",
+      "statement": "说明注概述：生产者为该计划成员时，获批合规计划运营者须承担若非因加入计划本应由该生产者承担的第11、12条出资义务。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "actor": "获批合规计划运营者",
+      "action": "须承担若非因加入计划本应由该生产者承担的第11、12条出资义务",
+      "conditions": "生产者为该计划成员时",
+      "exceptions": "计划批准撤回时义务回归成员",
+      "legal_status": "说明注非规范正文，仅反映所述规则；截至2026-12-22效力未核"
+    },
+    {
+      "fact_id": "WE17_111",
+      "source_id": "WE",
+      "instrument_id": "UK-UKSI-2013-3113-as-made",
+      "locator": "L3797-L3798",
+      "pinpoint": "EXPLANATORY NOTE · Part 4 · regulation 30",
+      "quote": "scheme where a producer is a member of that scheme (regulations 28 and 29). An operator of a \nscheme has certain obligations in relation to the reuse of whole appliances (regulation 30),",
+      "statement": "说明注概述：第30条对计划运营者规定整机再使用相关义务，具体内容未载。",
+      "family": "电子电气设备废弃物管理",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "电气电子设备（EEE）及其废弃物（WEEE）；雾化产品是否涵盖未明",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "important-laws",
+        "structure",
+        "duty"
+      ],
+      "method": "读取非规范性 EXPLANATORY NOTE 的交叉指引，未据此确认所引正文或实际执行。"
+    }
+  ],
+  "origin_id": "legislation.gov.uk:uksi:2013:3113",
+  "version_status": "uncertain",
+  "version_basis": "S26 / WE：The Waste Electrical and Electronic Equipment Regulations 2013，https://www.legislation.gov.uk/uksi/2013/3113/pdfs/uksi_20133113_en.pdf；快照哈希 ff005202dc5a2b54ebecfaa03f74eef901507aef91940bdb9dc16cc7dbca59bf。官方编号英文 PDF 按原始版标识，L3755–3762 仅能核对说明注所列过渡期和类别切换，不能证明截至2026-12-22的修订、废止或地域适用状态。",
+  "dataset_id": null,
+  "gap": "已读 L3602–L3798。开头 ATF 补费条款残缺，PART 3 所属附表号在片段中不可见；已提取出口批准条件28–39、附表12–14及说明注至 Part 4 第30条提示，末句截断。未把说明注当作规范正文，未将 ATF 的28日补费期套用于出口商；第30段 paragraph 2(a)/(b) 引用待核。未取得第1–30、43、53、55、58、59、61、62、65、66、70、77、83、84条及附表1–9等被引正文、操作守则、欧盟指令和废物运输法规、后续修订与生效资料。不能据此确定雾化设备或一次性产品的分类、例外、现行费用、处罚或实际执行。"
+}

@@ -1,0 +1,176 @@
+{
+  "request_id": "dd59c5d2c13c59fb4f98e877be841e1e31c94175367bea1d4e5063b274c788de",
+  "claims": [
+    {
+      "id": "K0-001",
+      "section": "boundary",
+      "kind": "ai_prior",
+      "statement": "以雾化液生成吸入气溶胶的消费产品为核心，分列器具、烟弹、补充液和套装；含尼古丁、无尼古丁和宣称治疗用途分别标记。",
+      "source_refs": [],
+      "verification": "抽查包装、说明书及用途宣称，逐项对照英国药品和医疗产品监管局（MHRA）分类指南与各文书定义。",
+      "owner": "MI04"
+    },
+    {
+      "id": "K0-002",
+      "section": "boundary",
+      "kind": "ai_prior",
+      "statement": "卷烟、加热烟草、口含尼古丁袋和尼古丁替代疗法可作为不同使用任务的对照，不默认并入电子烟市场。",
+      "source_refs": [],
+      "verification": "按作用介质、摄入方式和用途核对调查选项，另查用户转换记录判断是否实际替代。",
+      "owner": "MI04"
+    },
+    {
+      "id": "K0-003",
+      "section": "boundary",
+      "kind": "ai_prior",
+      "statement": "英国（UK）研究分英格兰、苏格兰、威尔士和北爱尔兰；大不列颠（GB）口径不含北爱尔兰。",
+      "source_refs": [],
+      "verification": "分别核对法规地域适用条款及统计抽样框；只有GB数据时单列北爱尔兰缺口。",
+      "owner": "LN"
+    },
+    {
+      "id": "K0-004",
+      "section": "product",
+      "kind": "ai_prior",
+      "statement": "典型装置由电池、触发与控制电路、储液仓、导液材料、雾化芯和气道组成；线圈（coil）是加热部件，可能随烟弹（pod）整体更换。",
+      "source_refs": [],
+      "verification": "对照分解图、备件目录和更换说明，记录实际可分离单元。",
+      "owner": "MI06"
+    },
+    {
+      "id": "K0-005",
+      "section": "product",
+      "kind": "ai_prior",
+      "statement": "一体式、预注液换弹式和自行注液式可作初筛标签。充电、换弹、补液、换芯是不同属性，不能仅凭充电口判定复用能力。",
+      "source_refs": [],
+      "verification": "按型号核查操作手册和配套耗材可购性，再另查各地对单次使用产品的定义。",
+      "owner": "MI06"
+    },
+    {
+      "id": "K0-006",
+      "section": "product",
+      "kind": "ai_prior",
+      "statement": "烟液记录基液丙二醇（PG）、植物甘油（VG）、香味成分及尼古丁形态；浓度、装液量与实际吸入剂量是不同指标。",
+      "source_refs": [],
+      "verification": "核对标签单位、配方和批次检测，另查气溶胶排放试验条件，不用标称口数推算摄入量。",
+      "owner": "MI06"
+    },
+    {
+      "id": "K0-007",
+      "section": "market",
+      "kind": "ai_prior",
+      "statement": "市场测量宜分终端零售额、设备件数、烟弹颗数与烟液体积；套装金额只计一次，拆包统计实物量时保留套装标识。",
+      "source_refs": [],
+      "verification": "检查扫码数据的包装倍数、退货、折扣与含税口径，用套装样本回算总额。",
+      "owner": "MI01"
+    },
+    {
+      "id": "K0-008",
+      "section": "market",
+      "kind": "gap",
+      "statement": "尚缺覆盖英国各地区、可跨期比较的终端规模与增长序列，用户比例不能代替销售额。",
+      "source_refs": [],
+      "verification": "索取零售面板覆盖说明及历史样本，核对线上和独立门店漏计；在固定渠道和品类下拆分价格、销量及产品组合变化。",
+      "owner": "MI01"
+    },
+    {
+      "id": "K0-009",
+      "section": "users",
+      "kind": "ai_prior",
+      "statement": "将每日、偶尔、曾经使用与从未使用设为互斥调查类别时，应把曾经使用限定为目前已不用；另与卷烟使用状态交叉识别双重使用。",
+      "source_refs": [],
+      "verification": "查英国国家统计局（ONS）Opinions and Lifestyle Survey 问卷的跳题、年龄、地域和权重；青少年调查单独核对。",
+      "owner": "MI08"
+    },
+    {
+      "id": "K0-010",
+      "section": "users",
+      "kind": "hypothesis",
+      "statement": "有替烟意向的成年用户在外出或通勤时，可能因漏液、续航不足或补充耗材难买而中断使用。",
+      "source_refs": [],
+      "verification": "以使用日记配对故障和后续行为，区分临时停用、改换设备和恢复吸烟，不以自述动机判断戒烟结果。",
+      "owner": "MI08"
+    },
+    {
+      "id": "K0-011",
+      "section": "competition",
+      "kind": "ai_prior",
+      "statement": "企业地图可分品牌持有人、原始设计制造商（ODM）、代工厂、烟液调配商、进口商与零售自有品牌；同一主体可兼任多个角色。",
+      "source_refs": [],
+      "verification": "按型号比对包装责任人、商标权属、企业登记和供货合同，分开记录品牌归属与生产关系。",
+      "owner": "MI11"
+    },
+    {
+      "id": "K0-012",
+      "section": "competition",
+      "kind": "gap",
+      "statement": "品牌排名、集团集中度及不同渠道的领先者均待核，通知名录中的型号数量不能代替销售份额。",
+      "source_refs": [],
+      "verification": "以同期同渠道终端成交为分母，按交易时点的股权归属归并品牌，分别核算设备和耗材并披露未识别项。",
+      "owner": "MI11"
+    },
+    {
+      "id": "K0-013",
+      "section": "channel",
+      "kind": "ai_prior",
+      "statement": "从制造、进口、批发到专门店、便利店或线上零售，区分向渠道出货（sell-in）与终端售出（sell-out），避免重复累计。",
+      "source_refs": [],
+      "verification": "串联订单、发票、库存变化、退货和收银记录，标明直销及跨渠道调货。",
+      "owner": "MI02"
+    },
+    {
+      "id": "K0-014",
+      "section": "channel",
+      "kind": "ai_prior",
+      "statement": "远程交易应分别记录平台、实际卖家、发货地、交付地及收款方，不能仅凭网站域名判断交易地域。",
+      "source_refs": [],
+      "verification": "抽查订单和配送条款，对照英国政府跨境远程销售登记指南的适用范围，单查涉及北爱尔兰的流向。",
+      "owner": "MI02"
+    },
+    {
+      "id": "K0-015",
+      "section": "regulation",
+      "kind": "gap",
+      "statement": "含与不含尼古丁的器具及补充液分别涉及哪些通知、包装、成分和排放要求，尚待按地区核实。",
+      "source_refs": [],
+      "verification": "从 legislation.gov.uk 核对 Tobacco and Related Products Regulations 及修订、生效与过渡条款；分查MHRA的GB与北爱尔兰指南，区别提交、公开列名和批准。",
+      "owner": "LN"
+    },
+    {
+      "id": "K0-016",
+      "section": "regulation",
+      "kind": "gap",
+      "statement": "单次使用产品、年龄核验、广告、消费税与废弃回收的适用对象和起算日须分别核定，不能从销售限制推及个人持有。",
+      "source_refs": [],
+      "verification": "截至2026-12-21逐地核对法令正文、生效令、税务海关总署指引和地方执法材料，分列制造、进口、销售、赠送、持有及例外。",
+      "owner": "LN"
+    },
+    {
+      "id": "K0-017",
+      "section": "regulation",
+      "kind": "ai_prior",
+      "statement": "电池热风险、误开误食、漏液和排放需分项审查；检测报告只能直接说明受测样品与测试条件。",
+      "source_refs": [],
+      "verification": "核对英国产品安全与标准办公室召回记录、适用标准版本、法条引用方式和实验室报告的型号批次，区分强制要求与自愿测试。",
+      "owner": "MI10"
+    },
+    {
+      "id": "K0-018",
+      "section": "evolution",
+      "kind": "ai_prior",
+      "statement": "仿烟式、储液罐式、封闭烟弹式与一体式可作为历史检索标签，不预设新形态依次取代旧形态。",
+      "source_refs": [],
+      "verification": "按年份比对产品目录、说明书和零售记录，分别标记首次观察、实际销售和停售，校正同名改款。",
+      "owner": "SX"
+    },
+    {
+      "id": "K0-019",
+      "section": "evolution",
+      "kind": "hypothesis",
+      "statement": "若供应限制促使用户转向可换弹设备，主机复用可能减少设备废弃，但烟弹和包装废弃量可能抵消部分收益。",
+      "source_refs": [],
+      "verification": "先核实各地实施时间，再对照前后同类用户的主机寿命、耗材复购和废弃物称重，控制囤货及渠道迁移。",
+      "owner": "SX"
+    }
+  ]
+}

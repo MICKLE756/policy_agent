@@ -6,21 +6,21 @@
       "region": "UK",
       "purpose": "国家电子烟政策基线与版图"
     },
-    "sha256": "e21c299b9d1d58600ac0d43d57a6b161e288c5d52cc80cb047bf4d3abba25371",
-    "as_of": "2026-12-17",
-    "round": "a1-2026-12-17",
+    "sha256": "a27e8dbb1b9f3bdb454072eaedce341cbdf1697717002f3d8a52fdb1f424b59e",
+    "as_of": "2026-12-21",
+    "round": "a1-2026-12-21",
     "approval": "candidate_unapproved"
   },
   "MI08": {
-    "path": "07_implications\\product-implications_state.json",
+    "path": "03_landscape\\landscape_state.json",
     "scope": {
       "industry_id": "e-cigarette",
       "region": "UK",
       "purpose": "国家电子烟政策基线与版图"
     },
-    "sha256": "e51d2662c60e5c2de5b99154587fc60ed3c200bca6d86d29e176ace4a1e80fee",
-    "as_of": "2026-12-17",
-    "round": "product-implications-2026-12-17",
+    "sha256": "847eaba7a4e9045d7ab4d6bf1301337620f92d4396ef871009072d841149c562",
+    "as_of": "2026-12-21",
+    "round": "landscape-2026-12-21",
     "approval": "candidate_unapproved"
   }
 }

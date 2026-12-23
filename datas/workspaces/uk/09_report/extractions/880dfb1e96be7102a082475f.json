@@ -1,0 +1,596 @@
+{
+  "Facts": [
+    {
+      "fact_id": "GROCER-F01",
+      "source_id": "GROCER",
+      "locator": "L711",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第2段",
+      "quote": "According to specialist convenience insight agency Talysis, the value of tobacco , vapes and smoking alternatives fell by 4.4% and by 7.8% in volume during the first quarter of 2026.",
+      "statement": "据 The Grocer 转述的 Talysis 数据，2026年第一季度便利零售渠道的烟草、雾化产品及吸烟替代品（合计）销售额下降4.4%。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草、雾化产品及吸烟替代品（合计）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure"
+      ],
+      "kind": "stat",
+      "date": "2026-05-06",
+      "method": "The Grocer 转述 Talysis 的便利零售数据；未提供原表、抽样、加权、缺失处理或绝对销售基数。下降记负，上升记正。",
+      "period": "2026年第一季度",
+      "population": "英国独立便利零售渠道（报道语境；具体门店及地区覆盖未载）；烟草、雾化产品及吸烟替代品（合计）",
+      "denominator": "比较期对应指标（原文未明确基期）",
+      "value": -4.4,
+      "unit": "%（相对变动）"
+    },
+    {
+      "fact_id": "GROCER-F02",
+      "source_id": "GROCER",
+      "locator": "L711",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第2段",
+      "quote": "According to specialist convenience insight agency Talysis, the value of tobacco , vapes and smoking alternatives fell by 4.4% and by 7.8% in volume during the first quarter of 2026.",
+      "statement": "据 The Grocer 转述的 Talysis 数据，2026年第一季度便利零售渠道的烟草、雾化产品及吸烟替代品（合计）销量（volume）下降7.8%。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草、雾化产品及吸烟替代品（合计）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure"
+      ],
+      "kind": "stat",
+      "date": "2026-05-06",
+      "method": "The Grocer 转述 Talysis 的便利零售数据；未提供原表、抽样、加权、缺失处理或绝对销售基数。下降记负，上升记正。",
+      "period": "2026年第一季度",
+      "population": "英国独立便利零售渠道（报道语境；具体门店及地区覆盖未载）；烟草、雾化产品及吸烟替代品（合计）",
+      "denominator": "比较期对应指标（原文未明确基期）",
+      "value": -7.8,
+      "unit": "%（相对变动）"
+    },
+    {
+      "fact_id": "GROCER-F03",
+      "source_id": "GROCER",
+      "locator": "L713",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第3段",
+      "quote": "The vaping subcategory also saw decreases of 3.9% in value and 10.3% in volume sales over the same period compared with last year.",
+      "statement": "据 The Grocer 转述的 Talysis 数据，2026年第一季度便利零售渠道的雾化产品子类（vaping subcategory）销售额同比下降3.9%。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品子类（vaping subcategory）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure"
+      ],
+      "kind": "stat",
+      "date": "2026-05-06",
+      "method": "The Grocer 转述 Talysis 的便利零售数据；未提供原表、抽样、加权、缺失处理或绝对销售基数。下降记负，上升记正。",
+      "period": "2026年第一季度",
+      "population": "英国独立便利零售渠道（报道语境；具体门店及地区覆盖未载）；雾化产品子类（vaping subcategory）",
+      "denominator": "2025年第一季度该子类的对应销售指标",
+      "value": -3.9,
+      "unit": "%（相对变动）"
+    },
+    {
+      "fact_id": "GROCER-F04",
+      "source_id": "GROCER",
+      "locator": "L713",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第3段",
+      "quote": "The vaping subcategory also saw decreases of 3.9% in value and 10.3% in volume sales over the same period compared with last year.",
+      "statement": "据 The Grocer 转述的 Talysis 数据，2026年第一季度便利零售渠道的雾化产品子类（vaping subcategory）销量（volume sales）同比下降10.3%。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品子类（vaping subcategory）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure"
+      ],
+      "kind": "stat",
+      "date": "2026-05-06",
+      "method": "The Grocer 转述 Talysis 的便利零售数据；未提供原表、抽样、加权、缺失处理或绝对销售基数。下降记负，上升记正。",
+      "period": "2026年第一季度",
+      "population": "英国独立便利零售渠道（报道语境；具体门店及地区覆盖未载）；雾化产品子类（vaping subcategory）",
+      "denominator": "2025年第一季度该子类的对应销售指标",
+      "value": -10.3,
+      "unit": "%（相对变动）"
+    },
+    {
+      "fact_id": "GROCER-F05",
+      "source_id": "GROCER",
+      "locator": "L715",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第4段",
+      "quote": "This year’s “worrying decline” adds to the pressures felt by the sector in 2025, when Talysis revealed tobacco, vapes and smoking alternatives fell by 8% in value and 13.4% in volume.",
+      "statement": "据 The Grocer 转述的 Talysis 数据，2025年（未载具体起止日）便利零售渠道的烟草、雾化产品及吸烟替代品（合计）销售额下降8%。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草、雾化产品及吸烟替代品（合计）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure"
+      ],
+      "kind": "stat",
+      "date": "2026-05-06",
+      "method": "The Grocer 转述 Talysis 的便利零售数据；未提供原表、抽样、加权、缺失处理或绝对销售基数。下降记负，上升记正。",
+      "period": "2025年（未载具体起止日）",
+      "population": "英国独立便利零售渠道（报道语境；具体门店及地区覆盖未载）；烟草、雾化产品及吸烟替代品（合计）",
+      "denominator": "比较期对应指标（原文未明确基期）",
+      "value": -8,
+      "unit": "%（相对变动）"
+    },
+    {
+      "fact_id": "GROCER-F06",
+      "source_id": "GROCER",
+      "locator": "L715",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第4段",
+      "quote": "This year’s “worrying decline” adds to the pressures felt by the sector in 2025, when Talysis revealed tobacco, vapes and smoking alternatives fell by 8% in value and 13.4% in volume.",
+      "statement": "据 The Grocer 转述的 Talysis 数据，2025年（未载具体起止日）便利零售渠道的烟草、雾化产品及吸烟替代品（合计）销量（volume）下降13.4%。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草、雾化产品及吸烟替代品（合计）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure"
+      ],
+      "kind": "stat",
+      "date": "2026-05-06",
+      "method": "The Grocer 转述 Talysis 的便利零售数据；未提供原表、抽样、加权、缺失处理或绝对销售基数。下降记负，上升记正。",
+      "period": "2025年（未载具体起止日）",
+      "population": "英国独立便利零售渠道（报道语境；具体门店及地区覆盖未载）；烟草、雾化产品及吸烟替代品（合计）",
+      "denominator": "比较期对应指标（原文未明确基期）",
+      "value": -13.4,
+      "unit": "%（相对变动）"
+    },
+    {
+      "fact_id": "GROCER-F07",
+      "source_id": "GROCER",
+      "locator": "L717",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第5段",
+      "quote": "There are, however, shoots of growth in some of the smaller categories. Oral nicotine is thriving, showing a 42.5% increase in value and a 46% rise in units during Q1 in 2026, which portrayed its “rapid acceptance among consumers”, Talysis said.",
+      "statement": "据 The Grocer 转述的 Talysis 数据，2026年第一季度便利零售渠道的口含尼古丁产品（oral nicotine）销售额上升42.5%。",
+      "jurisdiction": "英国（UK）",
+      "product": "口含尼古丁产品（oral nicotine）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure"
+      ],
+      "kind": "stat",
+      "date": "2026-05-06",
+      "method": "The Grocer 转述 Talysis 的便利零售数据；未提供原表、抽样、加权、缺失处理或绝对销售基数。下降记负，上升记正。",
+      "period": "2026年第一季度",
+      "population": "英国独立便利零售渠道（报道语境；具体门店及地区覆盖未载）；口含尼古丁产品（oral nicotine）",
+      "denominator": "比较期对应指标（原文未明确基期）",
+      "value": 42.5,
+      "unit": "%（相对变动）"
+    },
+    {
+      "fact_id": "GROCER-F08",
+      "source_id": "GROCER",
+      "locator": "L717",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第5段",
+      "quote": "There are, however, shoots of growth in some of the smaller categories. Oral nicotine is thriving, showing a 42.5% increase in value and a 46% rise in units during Q1 in 2026, which portrayed its “rapid acceptance among consumers”, Talysis said.",
+      "statement": "据 The Grocer 转述的 Talysis 数据，2026年第一季度便利零售渠道的口含尼古丁产品（oral nicotine）售出件数（units）上升46%。",
+      "jurisdiction": "英国（UK）",
+      "product": "口含尼古丁产品（oral nicotine）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure"
+      ],
+      "kind": "stat",
+      "date": "2026-05-06",
+      "method": "The Grocer 转述 Talysis 的便利零售数据；未提供原表、抽样、加权、缺失处理或绝对销售基数。下降记负，上升记正。",
+      "period": "2026年第一季度",
+      "population": "英国独立便利零售渠道（报道语境；具体门店及地区覆盖未载）；口含尼古丁产品（oral nicotine）",
+      "denominator": "比较期对应指标（原文未明确基期）",
+      "value": 46,
+      "unit": "%（相对变动）"
+    },
+    {
+      "fact_id": "GROCER-F09",
+      "source_id": "GROCER",
+      "locator": "L717",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第5段",
+      "quote": "There are, however, shoots of growth in some of the smaller categories. Oral nicotine is thriving, showing a 42.5% increase in value and a 46% rise in units during Q1 in 2026, which portrayed its “rapid acceptance among consumers”, Talysis said.",
+      "statement": "Talysis 将2026年第一季度口含尼古丁产品销售增长解读为消费者迅速接受这一品类。",
+      "jurisdiction": "英国（UK）",
+      "product": "口含尼古丁产品（oral nicotine）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F10",
+      "source_id": "GROCER",
+      "locator": "L719",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第6段",
+      "quote": "It follows sharp increases during 2025, but the subcategory still represented “[such] a tiny share of the market that its growth is almost inconsequential”, the insight specialist added.",
+      "statement": "报道称口含尼古丁产品在2025年已有大幅增长，但未给出该年增幅。",
+      "jurisdiction": "英国（UK）",
+      "product": "口含尼古丁产品（oral nicotine）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F11",
+      "source_id": "GROCER",
+      "locator": "L719",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第6段",
+      "quote": "It follows sharp increases during 2025, but the subcategory still represented “[such] a tiny share of the market that its growth is almost inconsequential”, the insight specialist added.",
+      "statement": "Talysis 认为口含尼古丁产品的市场份额很小，其增长对整体市场的影响几乎可以忽略；未报告具体份额。",
+      "jurisdiction": "英国（UK）",
+      "product": "口含尼古丁产品（oral nicotine）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F12",
+      "source_id": "GROCER",
+      "locator": "L721",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第7段",
+      "quote": "Talysis said the latest data highlighted the inadvertent effects of the vaping ban, namely the continued impact on turnover and footfall. It was demonstrating that retailers were losing out, not necessarily because consumption has decreased, but because the formats have changed.",
+      "statement": "Talysis 认为一次性雾化产品禁令持续影响零售商营业额。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品子类（vaping subcategory）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F13",
+      "source_id": "GROCER",
+      "locator": "L721",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第7段",
+      "quote": "Talysis said the latest data highlighted the inadvertent effects of the vaping ban, namely the continued impact on turnover and footfall. It was demonstrating that retailers were losing out, not necessarily because consumption has decreased, but because the formats have changed.",
+      "statement": "Talysis 认为禁令持续影响到店客流。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品子类（vaping subcategory）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F14",
+      "source_id": "GROCER",
+      "locator": "L721",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第7段",
+      "quote": "Talysis said the latest data highlighted the inadvertent effects of the vaping ban, namely the continued impact on turnover and footfall. It was demonstrating that retailers were losing out, not necessarily because consumption has decreased, but because the formats have changed.",
+      "statement": "Talysis 将零售商的损失归因于产品形态变化，并未认定消费量已经下降。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品子类（vaping subcategory）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F15",
+      "source_id": "GROCER",
+      "locator": "L723",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第8段",
+      "quote": "Purchasing patterns indicated that the shift towards reusable formats was “far from embedded” among consumers. Puff kits are currently outselling standard refill pods, despite being designed for repeated use.",
+      "statement": "报道称，从购买模式看，消费者转向可重复使用产品的习惯尚未稳固。",
+      "jurisdiction": "英国（UK）",
+      "product": "可重复使用的雾化产品",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F16",
+      "source_id": "GROCER",
+      "locator": "L723",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第8段",
+      "quote": "Purchasing patterns indicated that the shift towards reusable formats was “far from embedded” among consumers. Puff kits are currently outselling standard refill pods, despite being designed for repeated use.",
+      "statement": "报道称，当时 puff kits 比标准补充烟弹（standard refill pods）更畅销；未说明按件数还是销售额比较。",
+      "jurisdiction": "英国（UK）",
+      "product": "puff kits；standard refill pods",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F17",
+      "source_id": "GROCER",
+      "locator": "L725",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第9段",
+      "quote": "At the same time, pricing dynamics are also influencing category performance. Consumers can now purchase double the liquid for a similar price to the previous single-use disposable vape, creating a cost saving for those who adopt reusable formats.",
+      "statement": "报道称，消费者采用可重复使用产品时，以与原一次性产品相近的价格可购买两倍的烟液；未列具体产品、价格或容量。",
+      "jurisdiction": "英国（UK）",
+      "product": "可重复使用产品与原一次性雾化产品",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F18",
+      "source_id": "GROCER",
+      "locator": "L727",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第10段",
+      "quote": "In addition, the rapid growth of ‘big puff’ products meant consumers were able to access significantly larger volumes of e-liquid in a single purchase, with the knock-on effect of reducing footfall in store.",
+      "statement": "报道称，大口数产品快速增长，消费者一次购买可取得的烟液量显著增加。",
+      "jurisdiction": "英国（UK）",
+      "product": "大口数产品（‘big puff’ products）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F19",
+      "source_id": "GROCER",
+      "locator": "L727",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第10段",
+      "quote": "In addition, the rapid growth of ‘big puff’ products meant consumers were able to access significantly larger volumes of e-liquid in a single purchase, with the knock-on effect of reducing footfall in store.",
+      "statement": "报道将单次购买可取得更多烟液与到店客流减少联系起来，未给出客流测量结果。",
+      "jurisdiction": "英国（UK）",
+      "product": "大口数产品（‘big puff’ products）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F20",
+      "source_id": "GROCER",
+      "locator": "L731",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第12段",
+      "quote": "“The ban still isn’t working as intended, but is creating further pressure points for an already struggling sector. What was previously around £20m per week concentrated in disposable vapes is now spread across multiple subcategories.",
+      "statement": "Talysis 总经理 Ed Roberts 称，过去集中在一次性雾化产品上的销售额约为每周2,000万英镑。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2026-05-06",
+      "method": "The Grocer 引述 Ed Roberts 的概数；around £20m per week 按 20 × 1,000,000 换算，非精确测量。",
+      "period": "过去，每周；具体周次未载",
+      "population": "英国独立便利零售渠道（报道语境；具体门店及地区覆盖未载）；一次性雾化产品",
+      "denominator": "每周；非占比",
+      "value": 20000000,
+      "unit": "英镑/周（约数）"
+    },
+    {
+      "fact_id": "GROCER-F21",
+      "source_id": "GROCER",
+      "locator": "L731",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第12段",
+      "quote": "“The ban still isn’t working as intended, but is creating further pressure points for an already struggling sector. What was previously around £20m per week concentrated in disposable vapes is now spread across multiple subcategories.",
+      "statement": "Ed Roberts 称，原本集中于一次性雾化产品的支出现已分散到多个子类；未列各子类金额。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性雾化产品及其他子类",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F22",
+      "source_id": "GROCER",
+      "locator": "L731",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第12段",
+      "quote": "“The ban still isn’t working as intended, but is creating further pressure points for an already struggling sector. What was previously around £20m per week concentrated in disposable vapes is now spread across multiple subcategories.",
+      "statement": "Ed Roberts 认为禁令没有达到预期，反而给独立便利零售业增加压力；这是受访者评价，而非政策效果测量。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性雾化产品",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    },
+    {
+      "fact_id": "GROCER-F23",
+      "source_id": "GROCER",
+      "locator": "L733",
+      "pinpoint": "News／Vape ban fallout deepens as sales and volumes continue to fall／正文第13段",
+      "quote": "“This fragmentation, combined with improved value per ml for consumers, suggests that while total spend may appear to be declining, usage levels may not be falling at the same rate.”",
+      "statement": "Ed Roberts 认为，支出分散且每毫升烟液更划算，因此即便总支出看似下降，使用量也未必以相同速度下降。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品子类（vaping subcategory）",
+      "family": "便利零售市场",
+      "topics": [
+        "market",
+        "retail",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "structure",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2026-05-06",
+      "method": "报道所述观察或受访者判断；未提供可独立复算的交易或使用量记录。"
+    }
+  ],
+  "origin_id": "The-Grocer:718556",
+  "version_status": "uncertain",
+  "version_basis": "L701、L703可核对标题、作者 Alice Leader 及发表时间 2026-05-06T11:29:00+01:00。快照未列抓取或修订日期，不能确认截至2026-12-22的页面版本，也不能将报道时的市场观察延伸至该截点。",
+  "dataset_id": null,
+  "gap": "已检查快照首尾，提取L709-L733的报道数据、渠道观察及具名判断；L707为导语，合计指标与L711重复。导航、相关报道标题、评论及页脚未作证据。未附Talysis原始数据表或调查标识；待核基期、样本覆盖、销量单位及渠道代表性。销售额、件数与实际使用量不可互换；该报道不能单独确认禁令法律范围或客流变化的因果关系。"
+}

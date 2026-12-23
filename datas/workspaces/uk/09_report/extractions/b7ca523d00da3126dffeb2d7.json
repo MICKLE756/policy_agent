@@ -1,0 +1,939 @@
+{
+  "Facts": [
+    {
+      "fact_id": "NIQB53-F001",
+      "source_id": "NIQB53",
+      "locator": "L7-L18",
+      "pinpoint": "判决首页，Delivered / 案名",
+      "quote": "Delivered: 12/06/18\n\nIN THE HIGH COURT OF JUSTICE IN NORTHERN IRELAND \n________ \nQUEEN’S BENCH DIVISION (JUDICIAL REVIEW) \n________ \nIn the Matter of an Application by DENMIN LIMITED \nfor leave to apply for Judicial Review \n-v \nCLERK OF PETTY SESSIONS, DISTRICT OF LISBURN \n________ \nMcCLOSKEY J",
+      "statement": "北爱尔兰高等法院王座庭就 Denmin Limited 的司法审查许可申请于2018年6月12日交付判决。",
+      "kind": "event",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": "2018-06-12",
+      "event_type": "判决交付",
+      "legal_status": "[2018] NIQB 53 个案材料；不代表现行通则"
+    },
+    {
+      "fact_id": "NIQB53-F002",
+      "source_id": "NIQB53",
+      "locator": "L20-L21",
+      "pinpoint": "[1]",
+      "quote": "[1] Given the factor of urgency this judicial review challenge has been processed \non a fast track, via the so-called “rolled up” mechanism.",
+      "statement": "因案情紧急，法院采用合并审理程序（“rolled up” mechanism）加速处理本案。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "法院说明程序选择。"
+    },
+    {
+      "fact_id": "NIQB53-F003",
+      "source_id": "NIQB53",
+      "locator": "L27-L36",
+      "pinpoint": "[3]",
+      "quote": "[3] The target of the Applicant’s challenge is: \n“… the decision of the Clerk of Petty Sessions made on or \nabout 19 September 2017 to renew the licence held by \nMichael Gallagher in respect of Laurel Glen Road House, \nDairy Farm District Centre, 208 Stewartstown Road, \nBelfast”. \nThe words quoted describe the intoxicating liquor business of a competitor at the \nDairy Farm District Centre (hereinafter “Dairy Farm”), evidently less than a mile \nfrom the Applicant’s proposed place of business of a comparable nature, described \nin para [6] infra.",
+      "statement": "Denmin 挑战的是竞争者 Michael Gallagher 在 Dairy Farm District Centre 的 Laurel Glen Road House 酒牌续期决定，而非电子烟经营许可。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "电子烟（E-Cigarettes）；争议涉及店址的酒类许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "申请标的及法院对业务性质的说明。"
+    },
+    {
+      "fact_id": "NIQB53-F004",
+      "source_id": "NIQB53",
+      "locator": "L39-L43",
+      "pinpoint": "[4]",
+      "quote": "[4] The author of the impugned decision is the Clerk of Petty Sessions in the \nPetty Session District of Lisburn (the “CPS”). The evidence establishes that on 19 \nSeptember 2017 the CPS made a paper order whereby the licence in respect of the \nDairy Farm business was renewed until 30 September 2022. This is evidenced by an \nextract from the Register of Licences for the Petty Sessions District of Lisburn.",
+      "statement": "Lisburn 的 Clerk of Petty Sessions（CPS）以书面命令将 Dairy Farm 酒牌续至2022年9月30日。",
+      "kind": "event",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": "2017-09-19",
+      "event_type": "酒牌书面续期（受争议）",
+      "legal_status": "[2018] NIQB 53 个案材料；不代表现行通则"
+    },
+    {
+      "fact_id": "NIQB53-F005",
+      "source_id": "NIQB53",
+      "locator": "L44-L49",
+      "pinpoint": "[5]",
+      "quote": "[5] The Applicant avers that on 20 February 2018 he learned, via one Michael \nRodgers, an architect in independent practice retained by the Applicant in \nconnection with a pending licensing application at another location (infra), that \ncertain structural alterations to the Dairy Farm licensed premises had been made. \nThe effect of these was to create a sub-divided business engaged in the activity of an \nE-Cigarette retail shop. There is clear photographic and diagrammatic evidence of",
+      "statement": "申请方称其于2018年2月20日经建筑师 Michael Rodgers 得知持牌场所已改建并隔出电子烟零售店；这不是改建日期。",
+      "kind": "event",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "电子烟（E-Cigarettes）；争议涉及店址的酒类许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": "2018-02-20",
+      "event_type": "申请方自述知悉改建",
+      "legal_status": "[2018] NIQB 53 个案材料；不代表现行通则"
+    },
+    {
+      "fact_id": "NIQB53-F006",
+      "source_id": "NIQB53",
+      "locator": "L47-L52",
+      "pinpoint": "[5]",
+      "quote": "certain structural alterations to the Dairy Farm licensed premises had been made. \nThe effect of these was to create a sub-divided business engaged in the activity of an \nE-Cigarette retail shop. There is clear photographic and diagrammatic evidence of \nthis discrete retail activity, which occupies a substantial proportion of the formally \nlicensed area, previously designated as a lounge, together with part of the \npreviously designated off sales area. Evidence of the signage contained in two",
+      "statement": "Dairy Farm 持牌区域被隔出独立电子烟店，店面占用了原休息厅区域的相当部分以及部分原外带售酒区。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "电子烟（E-Cigarettes）；争议涉及店址的酒类许可证",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "法院依据照片及图示描述单一店址；未载面积数值。"
+    },
+    {
+      "fact_id": "NIQB53-F007",
+      "source_id": "NIQB53",
+      "locator": "L52-L55",
+      "pinpoint": "[5]",
+      "quote": "previously designated off sales area. Evidence of the signage contained in two \n“Google Street View” photographs is invoked in support of the assertion that the E \nCigarette retail activity was inaugurated some time in advance of the impugned \norder of the CPS.",
+      "statement": "当事方以两张 Google Street View 照片中的招牌支持电子烟业务早于争议续期命令开业的主张。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "电子烟（E-Cigarettes）；争议涉及店址的酒类许可证",
+      "topics": [
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "判决记录一方援引的间接证据；未确定开业日。"
+    },
+    {
+      "fact_id": "NIQB53-F008",
+      "source_id": "NIQB53",
+      "locator": "L56-L59",
+      "pinpoint": "[6]",
+      "quote": "[6] The context in which Mr Rodgers was engaged and that in which the \nApplicant brings these proceedings is that the company is currently applying for a \nlicence in respect of specified units at The Colin Centre, Pembroke Loop Road, \nBelfast. The Dairy Farm licensee is objecting to this application. A hearing at",
+      "statement": "Denmin 正为 Belfast 的 The Colin Centre 指定单元申请酒牌。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "判决记载申请背景。"
+    },
+    {
+      "fact_id": "NIQB53-F009",
+      "source_id": "NIQB53",
+      "locator": "L59-L62",
+      "pinpoint": "[6]",
+      "quote": "Belfast. The Dairy Farm licensee is objecting to this application. A hearing at \nLisburn County Court is scheduled on 08 June 2018. The Applicant contends that, \nby reason of the factual framework outlined above, the Dairy Farm licensee is \ndisabled from maintaining an objection to the Applicant’s Colin Centre application.",
+      "statement": "Dairy Farm 持牌人对 Denmin 的 Colin Centre 申请提出异议。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "判决记载；非本案申请人反对 Dairy Farm 续期的记录。"
+    },
+    {
+      "fact_id": "NIQB53-F010",
+      "source_id": "NIQB53",
+      "locator": "L59-L60",
+      "pinpoint": "[6]",
+      "quote": "Belfast. The Dairy Farm licensee is objecting to this application. A hearing at \nLisburn County Court is scheduled on 08 June 2018. The Applicant contends that,",
+      "statement": "Lisburn County Court 原定于2018年6月8日审理 Colin Centre 申请；本段未确认实际开庭。",
+      "kind": "event",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": "2018-06-08",
+      "event_type": "预定听证",
+      "legal_status": "[2018] NIQB 53 个案材料；不代表现行通则"
+    },
+    {
+      "fact_id": "NIQB53-F011",
+      "source_id": "NIQB53",
+      "locator": "L60-L62",
+      "pinpoint": "[6]",
+      "quote": "Lisburn County Court is scheduled on 08 June 2018. The Applicant contends that, \nby reason of the factual framework outlined above, the Dairy Farm licensee is \ndisabled from maintaining an objection to the Applicant’s Colin Centre application.",
+      "statement": "Denmin 主张 Dairy Farm 持牌人不能继续反对 Colin Centre 的申请。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "申请方主张，非裁判结论。"
+    },
+    {
+      "fact_id": "NIQB53-F012",
+      "source_id": "NIQB53",
+      "locator": "L63-L71",
+      "pinpoint": "[7]",
+      "quote": "[7] The nub of the Applicant’s case is that the impugned order of the CPS is \nvitiated by a failure by the Dairy Farm licensee to notify an alteration/change of use \nof part of the licensed premises to the retail sale of E-Cigarettes. A consequential \nbreach of Article 14 of the Licensing (NI) Order 1996 is asserted. The effect of the \nApplicant’s central contention, if correct in law, would appear to be that the \npurported renewal of the Dairy Farm licensee’s licence was legally ineffective, with \nthe result that no legally valid licence has been in existence in respect of such \npremises since the expiry of the former licence which, but for the impugned \ndecision, would have occurred on 30 September 2017.",
+      "statement": "Denmin 主张未报告持牌区域部分改作电子烟零售违反第14条，使续期无效；2017年9月30日为其论证中原酒牌本应届满之日。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "电子烟（E-Cigarettes）；争议涉及店址的酒类许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "判决转述申请理由及其条件性后果。",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F013",
+      "source_id": "NIQB53",
+      "locator": "L79-L84",
+      "pinpoint": "[8]",
+      "quote": "“The licensee, Michael Gallagher, did not notify the CPS \nor the Court that any alterations had taken place to the \nlicensed premises, such as would have required the CPS to \nlist the renewal application for hearing and to notify \nobjectors in accordance with Article 14 of the Licensing \n(NI) Order 1996 …..",
+      "statement": "CPS 的答辩宣誓书称 Michael Gallagher 未向 CPS 或法院通知相关场所改建。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "电子烟（E-Cigarettes）；争议涉及店址的酒类许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "答辩宣誓书引文，非电子烟经营者普遍申报义务。"
+    },
+    {
+      "fact_id": "NIQB53-F014",
+      "source_id": "NIQB53",
+      "locator": "L85-L90",
+      "pinpoint": "[8]",
+      "quote": "The licensee specified on his [renewal] application ….. \nthat ‘no alteration as specified in Article 31 of the \nLicensing Order 1996’ had been made since the last \nrenewal and he did not indicate that any other alterations \nhad been made to the premises.” \nThese averments are confirmed by the renewal application which is exhibited.",
+      "statement": "据宣誓书，持牌人在续期表上称未作第31条所指改建，也未填报其他改建。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "电子烟（E-Cigarettes）；争议涉及店址的酒类许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "法院以作为证物提交的续期表核对宣誓书。",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F015",
+      "source_id": "NIQB53",
+      "locator": "L92-L97",
+      "pinpoint": "[9] Art 14(1)",
+      "quote": "[9] Article 14 of the Licensing (NI) Order 1996 (the “1996 Order”) regulates the \nsubject of renewal of intoxicating liquor licences. It provides: \n“14. - (1) An application for the renewal of a licence shall \nbe made to a court of summary jurisdiction except where \nthe licence is renewed by the clerk of petty sessions under \nthis Article.",
+      "statement": "酒牌续期原则上应向简易管辖法院（court of summary jurisdiction）申请。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "续期申请人",
+      "action": "向简易管辖法院申请",
+      "conditions": "申请酒牌续期",
+      "exceptions": "依本条由 CPS 续期的除外",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F016",
+      "source_id": "NIQB53",
+      "locator": "L98-L99",
+      "pinpoint": "[9] Art 14(2)",
+      "quote": "(2) `The procedure for applications for the renewal of \nlicences is set out in Part I of Schedule 4.",
+      "statement": "酒牌续期申请程序见附表4第一部分。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "续期申请人",
+      "action": "按附表4第一部分办理",
+      "conditions": "酒牌续期申请",
+      "exceptions": "附表未完整提供",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F017",
+      "source_id": "NIQB53",
+      "locator": "L100-L105",
+      "pinpoint": "[9] Art 14(3)",
+      "quote": "(3) `Subject to paragraph (4), where notice of an \napplication for the renewal of a licence otherwise than \nunder Article 16 or 23 has been served upon the clerk of \npetty sessions, he may renew the licence as if the \napplication had been made to him and may do so in the \nabsence of the applicant.",
+      "statement": "在第(4)款限制下，续期通知送达 CPS 后，CPS 可视同申请向其提出而续期；申请人可不在场。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "CPS",
+      "action": "可办理续期",
+      "conditions": "续期通知已送达，非依第16或23条申请",
+      "exceptions": "受第14(4)款约束",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F018",
+      "source_id": "NIQB53",
+      "locator": "L106-L115",
+      "pinpoint": "[9] Art 14(4)(a)–(g)",
+      "quote": "(4) Where- \n(a) a notice of application is in respect of the \nrenewal of a licence which has been in force \nfor a period determined by the court under \nArticle 13(1)(a)(ii) or (b)(ii) or Article 21 \n(1)(b)(ii) or (c)(ii), or \n(b) a notice of objection has been served on the \nclerk and has not been withdrawn, or \n\n(c) the licensed premises have been altered since the last previous renewal of the licence (or, where the renewal applied for is the first renewal of the licence, since the licence was granted), or (d) the application for renewal is in respect of premises of a kind mentioned in Article 5(1)(a) for which the applicant has also applied to the court for-(i) a direction specifying that on Sunday there shall be no permitted hours on the premises, or (ii) the cancellation of such a direction, or (e) the application for renewal is made by virtue of Article 18 or with respect to a licence to which Article 77(4) or Article 80(3) applies, or (f) the application for renewal is in respect of licensed premises for which the applicant has also applied to the court for the variation of a direction specifying the number of gaming machines which may be made available on the licensed premises or, where such a direction has not been given in respect of the licensed premises, for which the sub-divisional commander of the police division in which the licensed premises are situated has applied for such a direction, or (g) the clerk is of the opinion, for any other reason, that an application for the renewal of the licence should be made to the court, the clerk shall require the application to be made to the court and shall notify the applicant and the objectors, if any, of the requirement and of the time and place of the hearing. (5) Where a licence is renewed, the clerk shall note the renewal on the licence.” By Article 31 of the 1996 Order:",
+      "statement": "第14(4)条列举的七类情形是择一触发；只要满足其中之一，CPS 即须要求向法院申请续期，而不能自行书面续期。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "CPS",
+      "action": "要求向法院申请",
+      "conditions": "以下任一情形：(a)酒牌期间由法院依第13(1)(a)(ii)或(b)(ii)或第21(1)(b)(ii)或(c)(ii)条确定；(b)异议已送达且未撤回；(c)上次续期后（首次续期则自发牌后）场所已改建；(d)第5(1)(a)条场所申请人同时请求法院指定周日无许可时段或撤销该指定；(e)依第18条续期或酒牌适用第77(4)或80(3)条；(f)申请人同时请求法院变更可设游戏机数量指令，或无此指令而当地警区分区指挥官已申请该指令；(g)书记官因任何其他理由认为应向法院申请。",
+      "exceptions": "所引款未另列例外",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F019",
+      "source_id": "NIQB53",
+      "locator": "L106-L115",
+      "pinpoint": "[9] Art 14(4)(a)–(g)",
+      "quote": "(4) Where- \n(a) a notice of application is in respect of the \nrenewal of a licence which has been in force \nfor a period determined by the court under \nArticle 13(1)(a)(ii) or (b)(ii) or Article 21 \n(1)(b)(ii) or (c)(ii), or \n(b) a notice of objection has been served on the \nclerk and has not been withdrawn, or \n\n(c) the licensed premises have been altered since the last previous renewal of the licence (or, where the renewal applied for is the first renewal of the licence, since the licence was granted), or (d) the application for renewal is in respect of premises of a kind mentioned in Article 5(1)(a) for which the applicant has also applied to the court for-(i) a direction specifying that on Sunday there shall be no permitted hours on the premises, or (ii) the cancellation of such a direction, or (e) the application for renewal is made by virtue of Article 18 or with respect to a licence to which Article 77(4) or Article 80(3) applies, or (f) the application for renewal is in respect of licensed premises for which the applicant has also applied to the court for the variation of a direction specifying the number of gaming machines which may be made available on the licensed premises or, where such a direction has not been given in respect of the licensed premises, for which the sub-divisional commander of the police division in which the licensed premises are situated has applied for such a direction, or (g) the clerk is of the opinion, for any other reason, that an application for the renewal of the licence should be made to the court, the clerk shall require the application to be made to the court and shall notify the applicant and the objectors, if any, of the requirement and of the time and place of the hearing. (5) Where a licence is renewed, the clerk shall note the renewal on the licence.” By Article 31 of the 1996 Order:",
+      "statement": "须转法院审理时，CPS 应告知申请人及异议人（如有）此项要求与听证时间、地点。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "CPS",
+      "action": "通知申请人及异议人",
+      "conditions": "以下任一情形：(a)酒牌期间由法院依第13(1)(a)(ii)或(b)(ii)或第21(1)(b)(ii)或(c)(ii)条确定；(b)异议已送达且未撤回；(c)上次续期后（首次续期则自发牌后）场所已改建；(d)第5(1)(a)条场所申请人同时请求法院指定周日无许可时段或撤销该指定；(e)依第18条续期或酒牌适用第77(4)或80(3)条；(f)申请人同时请求法院变更可设游戏机数量指令，或无此指令而当地警区分区指挥官已申请该指令；(g)书记官因任何其他理由认为应向法院申请。",
+      "exceptions": "所引款未另列例外",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F020",
+      "source_id": "NIQB53",
+      "locator": "L115",
+      "pinpoint": "[9] Art 14(5)",
+      "quote": "Where a licence is renewed, the clerk shall note the renewal on the licence.",
+      "statement": "酒牌获续期后，书记官须在酒牌上注明续期。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "CPS",
+      "action": "在酒牌上记录续期",
+      "conditions": "酒牌已获续期",
+      "exceptions": "所引款未另列例外",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F021",
+      "source_id": "NIQB53",
+      "locator": "L117",
+      "pinpoint": "[9] Art 31(1)",
+      "quote": "“31. - (1) An alteration shall not be made to premises for which a licence is in force if the alteration-(a) gives increased facilities for drinking in a public or common part of the premises; or (b) adds to the premises a public or common part in which intoxicating liquor is sold, or substitutes one such part for another; or (c) conceals from observation a public or common part of the premises in which intoxicating liquor is sold; or (d) affects the means of passage between the public part of the premises where intoxicating liquor is sold and the remainder of the premises or any road or other public place, unless either-(i) an application under this Article has been made by the holder of the licence to a county court and the court has made an order consenting to the alteration; or (ii) the alteration is required by order of some lawful authority and, before the alteration is made, notice of the requirement is served by the holder of the licence on the clerk of petty sessions. [am. 2015 NI c.9 on 31 Oct 2016].",
+      "statement": "持牌场所不得进行第31(1)(a)至(d)项所指改建，除非满足两条例外路径之一。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "持牌场所改建方",
+      "action": "不得进行特定改建",
+      "conditions": "场所酒牌有效，且改建有任一效果：增加公共或共用部分的饮酒设施；新增或替换公共或共用售酒部分；遮挡该售酒部分使人无法观察；影响公共售酒区与场所其余部分、道路或其他公共场所间的通行。",
+      "exceptions": "二择一：持牌人已向郡法院申请并取得同意改建的命令；或合法机关命令要求改建且持牌人在动工前已向 CPS 送达该要求的通知。",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F022",
+      "source_id": "NIQB53",
+      "locator": "L117",
+      "pinpoint": "[9] Art 31(2) / Sch 8 Pt I",
+      "quote": "The procedure for applications under paragraph (1)(i) is set out in Part I of Schedule 8, and Part II of that Schedule shall have effect in relation to notices under paragraph (1)(ii).",
+      "statement": "向郡法院申请同意改建的程序见附表8第一部分。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "持牌人",
+      "action": "按附表8第一部分申请",
+      "conditions": "依第31(1)(i)条申请",
+      "exceptions": "未核附表8",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F023",
+      "source_id": "NIQB53",
+      "locator": "L117",
+      "pinpoint": "[9] Art 31(2) / Sch 8 Pt II",
+      "quote": "The procedure for applications under paragraph (1)(i) is set out in Part I of Schedule 8, and Part II of that Schedule shall have effect in relation to notices under paragraph (1)(ii).",
+      "statement": "就合法机关要求改建而作的通知适用附表8第二部分。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "持牌人",
+      "action": "按附表8第二部分通知",
+      "conditions": "依第31(1)(ii)条通知",
+      "exceptions": "未核附表8",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F024",
+      "source_id": "NIQB53",
+      "locator": "L117",
+      "pinpoint": "[9] Art 31(3)",
+      "quote": "If any alteration such as is mentioned in paragraph (1) is made to premises otherwise than in accordance with an order of the county court or an order of some lawful authority, a court of summary jurisdiction may order the holder of the licence to restore, as far as is practicable, the premises to their original condition within a period fixed by the order.",
+      "statement": "未经相应命令实施第31(1)款所指改建时，简易管辖法院可命持牌人在指定期限内尽可能恢复原状。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "简易管辖法院",
+      "action": "可命限期恢复原状",
+      "conditions": "第31(1)款所述改建不符合郡法院或合法机关命令",
+      "exceptions": "所引款未另列例外",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F025",
+      "source_id": "NIQB53",
+      "locator": "L117",
+      "pinpoint": "[9] Art 31(4)",
+      "quote": "The period fixed by an order under paragraph (3) may be extended by order of a court of summary jurisdiction on the application of the holder of the licence.",
+      "statement": "经持牌人申请，简易管辖法院可下令延长恢复期限。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "简易管辖法院",
+      "action": "可延长恢复期限",
+      "conditions": "持牌人就第31(3)款命令期限提出申请",
+      "exceptions": "所引款未另列例外",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F026",
+      "source_id": "NIQB53",
+      "locator": "L119-L122",
+      "pinpoint": "[9] Art 31(5)",
+      "quote": "(5) If paragraph (1)(ii) is not complied with, the holder \nof the licence shall be guilty of an offence and shall be liable \non summary conviction to a fine not exceeding level 2 on \nthe standard scale.",
+      "statement": "未遵守第31(1)(ii)款构成犯罪，持牌人经简易定罪可被处以不超过标准等级2的罚款。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "持牌人",
+      "action": "承担刑责",
+      "conditions": "不遵守第31(1)(ii)款；刑罚以简易定罪为条件",
+      "exceptions": "所引款未另列例外",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F027",
+      "source_id": "NIQB53",
+      "locator": "L123-L128",
+      "pinpoint": "[9] Art 31(6)",
+      "quote": "(6) If the holder of the licence makes default in \ncomplying with an order under paragraph (3), he shall be \nguilty of an offence and shall be liable on summary \nconviction to a fine not exceeding level 5 on the standard \nscale or to imprisonment for a term not exceeding 6 months \nor to both.”",
+      "statement": "持牌人不履行恢复命令构成犯罪；经简易定罪可处罚款（标准等级5以下，含等级5）或不超过6个月监禁，或两者并处。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "持牌人",
+      "action": "承担刑责",
+      "conditions": "不履行第31(3)款命令；刑罚以简易定罪为条件",
+      "exceptions": "所引款未另列例外",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F028",
+      "source_id": "NIQB53",
+      "locator": "L129-L137",
+      "pinpoint": "[9] Sch 4 para 5",
+      "quote": "Paragraph 5 of Schedule 4 to the 1996 Order provides: \n“5. A sub-divisional commander upon whom notice is \nrequired by paragraph 3 to be served, the district council \nmentioned in that paragraph or any person owning, or \nresiding or carrying on business in, premises in the \nvicinity of the premises for which the renewal of the licence \nis sought may appear at the hearing of the application and \nobject to the renewal of the licence on any ground \nmentioned in Article 15(2).”",
+      "statement": "获指定的警务人员、区议会或邻近物业相关人可在续期听证出席并依第15(2)条所列理由反对续期。",
+      "kind": "rule",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "execution",
+        "dossiers"
+      ],
+      "family": "酒牌续期与场所改建",
+      "date": null,
+      "actor": "附表4第3段要求送达通知的分区指挥官、该段所指区议会，或在邻近场所拥有物业、居住或经营的人",
+      "action": "可出席并提出异议",
+      "conditions": "续期申请听证；限第15(2)条所列任一理由",
+      "exceptions": "第3段和第15(2)条未附全文",
+      "legal_status": "判决所引历史条文；截至2026-12-22的效力未核",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F029",
+      "source_id": "NIQB53",
+      "locator": "L139-L146",
+      "pinpoint": "[10]",
+      "quote": "[10] The assembled evidence establishes to the satisfaction of the court that this is \na case to which Article 14(4)(c), together with the ensuing mandatory provisions, \napplied at the time of submission of the Dairy Farm licensee’s renewal application to \nthe CPS by Notice dated 31 July 2017. This Notice contained the following \nrepresentation: \n“No alteration such as is specified in Article 31 ….. has \nbeen made to the premises since the licence was last \ngranted.”",
+      "statement": "法院认定，Dairy Farm 持牌人以日期为2017年7月31日的通知申请续期时，第14(4)(c)条及其强制性后续程序适用。",
+      "kind": "event",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "电子烟（E-Cigarettes）；争议涉及店址的酒类许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": "2017-07-31",
+      "event_type": "续期申请通知所载日期",
+      "legal_status": "[2018] NIQB 53 个案材料；不代表现行通则",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F030",
+      "source_id": "NIQB53",
+      "locator": "L142-L148",
+      "pinpoint": "[10]",
+      "quote": "the CPS by Notice dated 31 July 2017. This Notice contained the following \nrepresentation: \n“No alteration such as is specified in Article 31 ….. has \nbeen made to the premises since the licence was last \ngranted.” \nGiven the factual matrix outlined above, this was a demonstrable misrepresentation. \nThe conclusion that the CPS was misled in consequence is readily made.",
+      "statement": "法院认定通知中关于未作第31条所指改建的陈述失实。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "电子烟（E-Cigarettes）；争议涉及店址的酒类许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "法院对申请通知与案件事实的比对。",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F031",
+      "source_id": "NIQB53",
+      "locator": "L147-L148",
+      "pinpoint": "[10]",
+      "quote": "Given the factual matrix outlined above, this was a demonstrable misrepresentation. \nThe conclusion that the CPS was misled in consequence is readily made.",
+      "statement": "法院认定 CPS 因该失实陈述受到误导。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "电子烟（E-Cigarettes）；争议涉及店址的酒类许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "法院事实认定。"
+    },
+    {
+      "fact_id": "NIQB53-F032",
+      "source_id": "NIQB53",
+      "locator": "L149-L152",
+      "pinpoint": "[11]",
+      "quote": "[11] It is necessary at this juncture to apply the framework of public law. The \nApplicant seeks an Order quashing the impugned decision of the CPS. It is \nappropriate to dispose of two issues at once. First, the fundamental qualifying \ncondition that the CPS was exercising public law powers is plainly satisfied. Second,",
+      "statement": "Denmin 请求法院撤销 CPS 的续期决定。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "申请的救济，不等于已获撤销。"
+    },
+    {
+      "fact_id": "NIQB53-F033",
+      "source_id": "NIQB53",
+      "locator": "L151-L152",
+      "pinpoint": "[11]",
+      "quote": "appropriate to dispose of two issues at once. First, the fundamental qualifying \ncondition that the CPS was exercising public law powers is plainly satisfied. Second,",
+      "statement": "法院确认 CPS 作出争议决定时行使的是公法权力。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "法院对司法审查前提的判断。"
+    },
+    {
+      "fact_id": "NIQB53-F034",
+      "source_id": "NIQB53",
+      "locator": "L153-L158",
+      "pinpoint": "[11]",
+      "quote": "having expressly raised with the parties’ representatives, and having duly \nconsidered, the question of whether the Applicant has at its disposal any alternative \nremedy, in particular a statutory right of appeal against the impugned order, I am \n\nsatisfied from a consideration of the statutory code that this form of recourse is not \navailable.",
+      "statement": "法院审阅法定制度后认为申请人不能以法定上诉挑战本案命令。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "法院对本案替代救济的判断。"
+    },
+    {
+      "fact_id": "NIQB53-F035",
+      "source_id": "NIQB53",
+      "locator": "L165-L172",
+      "pinpoint": "[12]",
+      "quote": "factor or has disregarded something material. The question for the court is not \nwhether either of these public law misdemeanours has occurred in some \nblameworthy manner. Rather, the court is concerned to establish only the legal \nstatus of the fact or consideration in question as something material – or, as the case \nmay be, immaterial – and, having done so, to determine the purely factual question \nof whether the matter in question was properly taken into account or was \ndisregarded. Applying this template, it matters not in law that the CPS is properly \nto be considered blameless in the present context.",
+      "statement": "法院认为 CPS 在本案并无过错，不影响对其是否考虑相关事项的合法性审查。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "法院区分过错与决定的客观合法性。"
+    },
+    {
+      "fact_id": "NIQB53-F036",
+      "source_id": "NIQB53",
+      "locator": "L173-L179",
+      "pinpoint": "[13]",
+      "quote": "[13] The critical provision in the statutory matrix is Article 14(4)(c) of the 1996 \nOrder. The effect of this is that where an application for the renewal of a licence is \nmade, this may be granted by the CPS concerned unless the licensed premises have \nbeen altered since the last previous renewal. Where this is the case, the CPS is \ndisempowered from renewing the licence and, rather, shall require the renewal \napplication to be made to the Court and shall notify the applicant and the objectors, \nif any, accordingly.",
+      "statement": "法院解释，若持牌场所自上次续期后已有改建，CPS 无权自行续期，须转由法院处理并通知相关当事人。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "法院对第14(4)(c)条的解释；首次续期的起算规则见[9]。",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F037",
+      "source_id": "NIQB53",
+      "locator": "L180-L188",
+      "pinpoint": "[14]",
+      "quote": "[14] In the absence of adversarial argument (see infra), the only issue which has \ngiven rise to some degree of hesitation on my part is that of the interplay between \nArticle 14 and Article 31 of the 1996 Order. Neither of these two discrete provisions \nmakes reference to the other. While Article 14(4) purports to be exhaustive of the \ngrounds upon which the CPS shall refuse to make a renewal order on paper and \nshall require the application to be made to the court, with due notification to \nspecified parties, it is striking that the 7th in the menu of grounds upon which the \nCPS shall take this course is one which invests the CPS with a discretion of \ndemonstrable breadth –",
+      "statement": "法官指出，第14条与第31条互未援引，两者关系在缺乏对抗性辩论时仍需斟酌。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "法院说明解释难点；不能据此将两条的改建范围等同。",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    },
+    {
+      "fact_id": "NIQB53-F038",
+      "source_id": "NIQB53",
+      "locator": "L186-L195",
+      "pinpoint": "[14]",
+      "quote": "specified parties, it is striking that the 7th in the menu of grounds upon which the \nCPS shall take this course is one which invests the CPS with a discretion of \ndemonstrable breadth – \n“Where … the clerk is of the opinion, for any other \nreason, that an application for the renewal of the licence \nshould be made to the Court …” \n[My emphasis.] \nThis is the first – and clear – statutory indication that the CPS was undoubtedly \nempowered to take this course vis-à-vis the Dairy Farm licensee’s renewal \napplication giving rise to the impugned order.",
+      "statement": "法院认为，第14(4)条第七项赋予 CPS 广泛裁量以其他理由要求向法院申请，这为将 Dairy Farm 续期申请交法院处理提供了依据。",
+      "kind": "observation",
+      "jurisdiction": "英国·北爱尔兰（Northern Ireland）",
+      "product": "酒类营业场所许可证（intoxicating liquor licence），非电子烟销售许可证",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "family": "司法审查",
+      "date": null,
+      "method": "法院对第14(4)(g)项的解释；并非任意批准续期的权力。",
+      "instrument_id": "Northern Ireland|Licensing (NI) Order 1996|[2018] NIQB 53 [9]所引版本"
+    }
+  ],
+  "origin_id": "High Court of Justice in Northern Ireland (Queen’s Bench Division)|[2018] NIQB 53",
+  "version_status": "uncertain",
+  "version_basis": "L1–L18 给出中立引证、法院、交付日期及准予宣读但可作编辑修正的说明。可核对2018年历史个案；输入止于[14]，并非截至2026-12-22的完整裁判或法规整合文本。",
+  "dataset_id": null,
+  "gap": "已读L1–L196（首页及[1]–[14]）。末行空白，[14]仅说明第一项法定依据，未见最终处置；不能断言已撤销续期或酒牌已失效。仅有判决节引的 Licensing (NI) Order 1996，未附完整附表4、8及所转引条款、后续修法或上诉资料。照片、图纸、申请表与宣誓书原件未附，开店日期和占用面积无法精确核实。排除公司地址等与争点无关资料；个案不证明电子烟本身须领酒牌或北爱尔兰电子烟零售的一般准入条件。"
+}

@@ -1,0 +1,2304 @@
+{
+  "Facts": [
+    {
+      "fact_id": "COST_3_001",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 样本筛选",
+      "quote": "switched from face-to-face tO telephone interviews, we also excluded a ny participants aged 16 一 17 recruited before April 2020 for consistency (note that 0 ur prevlous paper9 included all participants 16 years).",
+      "statement": "为保持口径一致，研究排除了2020年4月前招募的16至17岁参与者。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_002",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "Weekly expenditure on CIgarettes was assessed in current smokers with the question: \"On average about hOW much per week dO you think you spend on cigarettes or tobacco?. ”",
+      "statement": "研究询问当前吸烟者平均每周在卷烟或烟草上的支出。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_003",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "Weekly expenditure on Other nicotlne nroducts wa S assessed ln current users with the question: “ On about hOW much per week dO you think you spend on USIIIÜ this nicotine replacement product or products ？ · \" This questi0i'x followed the assessment Of current use Of e-cigarettes, NRT, he•ofed tobacco products, and nicotine pouches and referred tO tine product(s) the participant reported using.",
+      "statement": "研究用同一问题询问当前使用者所报替代尼古丁产品的合计周支出。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_004",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "Participants were asked tO only answer questions on expenditure if they were fairly confident that they knew.",
+      "statement": "调查要求仅在较有把握时回答支出问题。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_005",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "Responses t0 b0th items were given tO the nearest pound.",
+      "statement": "两项支出均按最接近的整数英镑填报。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_006",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "Because the item on expend- iture on alternative nicotine products did not differentiate be- tween product groups, we analyzed expenditure overall (ie, average expenditure across all alternative 111C0tine users) and among exclusive users Of e-cigarettes, NRT, heated tobacco products, and nicotine pouches.",
+      "statement": "问项不区分替代产品类别，研究分别分析所有替代产品使用者及仅使用单一替代品类者的支出。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_007",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "We log-transformed expend- iture variables for analysis tO normalize skewed distributions and reported results as geometric means (note that our pre- VIOLIS paper reported arithmetic means, SO the figures are not directly comparable).",
+      "statement": "研究将支出取对数并报告几何均值，不能直接与前文的算术均值比较。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_008",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "lnflation adjustment was calculated usmg pthly inflation figures (ie, we assumed £ 1 in June 2022 wa s eq• .lvalent to £ 0 · 99 in May 2022 ， £ 0 · 98 in April 2022 ， £ 0 · 95 in March 2022 ， etc.).",
+      "statement": "通胀调整以2022年6月英镑购买力为参照。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_009",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "Among smokers: Daily cigarette consumption, main typ e of cigarettes smoked (manufactured or hand-rolled);",
+      "statement": "研究记录日吸烟量及主要卷烟类型（机制或手卷）。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_010",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "Among e-cigarette users: Main typ e Of e-cigarettes used (disposable, refillable, or pod).",
+      "statement": "研究按主要使用设备区分一次性（disposable）、可注液（refillable）及烟弹式（pod）电子烟。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "消费支出调查",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_011",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "The Smoking TooIkit Study uses survey weights t0 adjust data SO that th e sample matches the demographic profile of EngIand on age, social grade, region, housing tenure, ethnicity, and working Status sex.",
+      "statement": "Smoking Toolkit Study 使用调查权重使样本在年龄、社会等级、地区、住房占有方式、族裔等方面匹配英格兰人口结构。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_012",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "Where there were sufficient data, we estimated the average (geometric mean) weekly expenditure on （ 1 ） cigarettes, （ 2 ） any alternative nicotine product, （ 3 ） e-cigarettes, （ 4 ） NRT （ 5 ） heated tobacco, and （ 6 ） nicotine pouches by all, exclusive, 1587 and dual users 0f these prodp-cts. This analysis was done with and without adJustment for inflation.",
+      "statement": "数据充足时，研究对全部、单用及双用者分别估算经通胀调整及未经调整的周支出几何均值。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_013",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "Within each product category and user group, we ran a linear regression model with log expenditure as the outcome and time modeled using restricted cubic splines with three knots placed at the earliest, middle, and latest months.",
+      "statement": "时间趋势模型以对数支出为因变量，在首、中、末月设置限制性三次样条的三个节点。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_014",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "For the overall analyses, models only included time as a predictor.",
+      "statement": "总体趋势模型仅以时间为预测变量。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_015",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "For analyses looking at specific subtypes Of cigarettes (hand-rolled or manufactured) and e-cigarettes (disposable, refillable, or pod), models included time, sub- typ e ， and their interaction as predictors—thus allowing time trends to differ across subtypes.",
+      "statement": "卷烟和电子烟亚型趋势模型纳入时间、亚型及二者交互项。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和电子烟（e-cigarettes）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_016",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "Similarly, for analyses looking at differences between exclusive users and dual users, models included time, use typ e ， and their interactlon as predictors.",
+      "statement": "比较单用与双用的模型纳入时间、使用类型及二者交互项。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_017",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "We used predicted estimates from these models to （ 1 ） plot average weekly expenditure over the study period and （ 2 ） obtain specific predictions fO r current levels Of expenditure ()n June 2022 ） ， incorporating information from all survey tnonths and thus increasmg statistical precision. We also re- ported predicted expenditure for the first month of the time series (September 2018 ） and raw descriptive data on expend- iture on each product category aggregated across partlcipants in all survey months.",
+      "statement": "2018年9月及2022年6月的支出为模型预测值，与全期合并描述数据分列。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_018",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "comparison With data on expenditure on cigarettes, ℃ estimated the average (geometric mean) daily cigarette con- sumption by smokers, and modeled changes over tlme and interactions with main typ e Of cigarettes smoked (hand-rolled, manufactured) and use typ e (exclusive, dual) using linear re- gression with log-clgarette consumptlon as the outcome and survey month modeled using restricted cubic svcnes, as described above.",
+      "statement": "日吸烟量以几何均值表示，并对其对数进行线性回归分析。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_019",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "We also estimated the percentage Of smo«ers and e-cigarette users whO predominantly used each product subtype (ie, hand-rolled vs · manufactured cigarettes, and disposable vs · refillable vs · pod e-cigarettes), and modeled changes over time using log-binomial regression with the use Of each product subtype as the outcome and survey month modeled using restricted cubic splines. 、",
+      "statement": "研究用对数二项回归分析主要使用各亚型者所占比例的时间变化。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和电子烟（e-cigarettes）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_020",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "We then used multiple linear regresslon models tO examme independent associations between sociodemographic and product use characteristics and expenditure on （ 1 ） cigarettes among current smokers, （ 2 ） all alternative mcotine products, （ 3 ） e-cigarettes, and （ 4 ） NRT among users of these products.",
+      "statement": "多元线性回归分别考察卷烟、全部替代产品、电子烟及NRT使用者支出与人口及使用特征的关联。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_021",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "We had intended tO examine associations with heated tobacco products and nicotine pouches, b ut tOO few partlcipants re- ported using them.",
+      "statement": "使用人数太少，研究未对加热烟草及尼古丁袋分别开展支出关联分析。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "加热烟草产品和尼古丁袋",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_022",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "AII models included age, gender, social grade, daily versus non-daily use, dual versus exclusive use, and survey month.",
+      "statement": "支出关联模型纳入年龄、性别、社会等级、是否每日使用、双用或单用及调查月份。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_023",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "The model for smokers also included cigarette type ·",
+      "statement": "吸烟者支出关联模型还纳入卷烟类型。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_024",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures / Statistical Analysis",
+      "quote": "The model fo r e-cigarette users also included e-cigarette device type ·",
+      "statement": "电子烟使用者支出关联模型还纳入设备类型。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "研究方法自述，仅限英格兰调查；未核补充文件。"
+    },
+    {
+      "fact_id": "COST_3_025",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures · 产品使用特征",
+      "quote": "Among all smokers and alternative nicotine users: age, gender, occupational social grade, daily versus non-daily use, exclusive (ie, C1garettes or alternatlve mcotlne only) versus dual use (ie, bOth cigarettes and alternative mco- tine);",
+      "statement": "本研究中，单用指仅使用卷烟或仅使用替代尼古丁产品。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "exclusive"
+    },
+    {
+      "fact_id": "COST_3_026",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Measures · 产品使用特征",
+      "quote": "Among all smokers and alternative nicotine users: age, gender, occupational social grade, daily versus non-daily use, exclusive (ie, C1garettes or alternatlve mcotlne only) versus dual use (ie, bOth cigarettes and alternative mco- tine);",
+      "statement": "本研究中，双用指同时使用卷烟与替代尼古丁产品。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "dual use"
+    },
+    {
+      "fact_id": "COST_3_027",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Results · 样本构成",
+      "quote": "There were 74 091 respondents to the survey between September 2018 and June 2022 ， 11 396 of wiam reported current cigarette smoking or current use Of an alternative mc- otine product. We excluded 1073 participants （ 9 · 4 ％ ） wh o responded \"don't know ” tO the question(s) on expenditure （ 742 exclusive smokers, 18 8 exclusive users Of alternative nic- otine, and 143 dual users), resulting in a final sample for anal- ysis of 10 323 respondents.",
+      "statement": "调查受访者共74091人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "调查受访者",
+      "denominator": "不适用，调查总数",
+      "value": 74091,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_028",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Results · 样本构成",
+      "quote": "There were 74 091 respondents to the survey between September 2018 and June 2022 ， 11 396 of wiam reported current cigarette smoking or current use Of an alternative mc- otine product. We excluded 1073 participants （ 9 · 4 ％ ） wh o responded \"don't know ” tO the question(s) on expenditure （ 742 exclusive smokers, 18 8 exclusive users Of alternative nic- otine, and 143 dual users), resulting in a final sample for anal- ysis of 10 323 respondents.",
+      "statement": "当前吸烟或使用替代尼古丁产品者共11396人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "当前吸烟或使用替代尼古丁产品者",
+      "denominator": "74091名受访者",
+      "value": 11396,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_029",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Results · 样本构成",
+      "quote": "There were 74 091 respondents to the survey between September 2018 and June 2022 ， 11 396 of wiam reported current cigarette smoking or current use Of an alternative mc- otine product. We excluded 1073 participants （ 9 · 4 ％ ） wh o responded \"don't know ” tO the question(s) on expenditure （ 742 exclusive smokers, 18 8 exclusive users Of alternative nic- otine, and 143 dual users), resulting in a final sample for anal- ysis of 10 323 respondents.",
+      "statement": "因支出回答不知道而排除者共1073人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "因支出回答不知道而排除者",
+      "denominator": "11396名当前使用者",
+      "value": 1073,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_030",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Results · 样本构成",
+      "quote": "There were 74 091 respondents to the survey between September 2018 and June 2022 ， 11 396 of wiam reported current cigarette smoking or current use Of an alternative mc- otine product. We excluded 1073 participants （ 9 · 4 ％ ） wh o responded \"don't know ” tO the question(s) on expenditure （ 742 exclusive smokers, 18 8 exclusive users Of alternative nic- otine, and 143 dual users), resulting in a final sample for anal- ysis of 10 323 respondents.",
+      "statement": "因支出不明被排除的仅吸烟者共742人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "因支出不明被排除的仅吸烟者",
+      "denominator": "1073名被排除者",
+      "value": 742,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_031",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Results · 样本构成",
+      "quote": "There were 74 091 respondents to the survey between September 2018 and June 2022 ， 11 396 of wiam reported current cigarette smoking or current use Of an alternative mc- otine product. We excluded 1073 participants （ 9 · 4 ％ ） wh o responded \"don't know ” tO the question(s) on expenditure （ 742 exclusive smokers, 18 8 exclusive users Of alternative nic- otine, and 143 dual users), resulting in a final sample for anal- ysis of 10 323 respondents.",
+      "statement": "因支出不明被排除的仅用替代产品者共188人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "因支出不明被排除的仅用替代产品者",
+      "denominator": "1073名被排除者",
+      "value": 188,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_032",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Results · 样本构成",
+      "quote": "There were 74 091 respondents to the survey between September 2018 and June 2022 ， 11 396 of wiam reported current cigarette smoking or current use Of an alternative mc- otine product. We excluded 1073 participants （ 9 · 4 ％ ） wh o responded \"don't know ” tO the question(s) on expenditure （ 742 exclusive smokers, 18 8 exclusive users Of alternative nic- otine, and 143 dual users), resulting in a final sample for anal- ysis of 10 323 respondents.",
+      "statement": "因支出不明被排除的双用者共143人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "因支出不明被排除的双用者",
+      "denominator": "1073名被排除者",
+      "value": 143,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_033",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Results · 样本构成",
+      "quote": "There were 74 091 respondents to the survey between September 2018 and June 2022 ， 11 396 of wiam reported current cigarette smoking or current use Of an alternative mc- otine product. We excluded 1073 participants （ 9 · 4 ％ ） wh o responded \"don't know ” tO the question(s) on expenditure （ 742 exclusive smokers, 18 8 exclusive users Of alternative nic- otine, and 143 dual users), resulting in a final sample for anal- ysis of 10 323 respondents.",
+      "statement": "最终分析样本共10323人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "最终分析样本",
+      "denominator": "11396名当前使用者",
+      "value": 10323,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_034",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 6962 exclusive smokers, 536 exclusive users Of alternative nicotine products (all of whom were ex-smokers) and 2825 dual users. Of the dual users, 739 only reported expenditure on C1garettes and 132 only reported expenditure on alterna- t1Ve mcotlne, SO were not lncluded in analyses Of expenditure on th e Other product.",
+      "statement": "最终样本中仅吸烟者共6962人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "最终样本中仅吸烟者",
+      "denominator": "10323人",
+      "value": 6962,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_035",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 6962 exclusive smokers, 536 exclusive users Of alternative nicotine products (all of whom were ex-smokers) and 2825 dual users. Of the dual users, 739 only reported expenditure on C1garettes and 132 only reported expenditure on alterna- t1Ve mcotlne, SO were not lncluded in analyses Of expenditure on th e Other product.",
+      "statement": "最终样本中仅用替代产品者共536人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "最终样本中仅用替代产品者",
+      "denominator": "10323人",
+      "value": 536,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_036",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 6962 exclusive smokers, 536 exclusive users Of alternative nicotine products (all of whom were ex-smokers) and 2825 dual users. Of the dual users, 739 only reported expenditure on C1garettes and 132 only reported expenditure on alterna- t1Ve mcotlne, SO were not lncluded in analyses Of expenditure on th e Other product.",
+      "statement": "最终样本中双用者共2825人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "最终样本中双用者",
+      "denominator": "10323人",
+      "value": 2825,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_037",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 6962 exclusive smokers, 536 exclusive users Of alternative nicotine products (all of whom were ex-smokers) and 2825 dual users. Of the dual users, 739 only reported expenditure on C1garettes and 132 only reported expenditure on alterna- t1Ve mcotlne, SO were not lncluded in analyses Of expenditure on th e Other product.",
+      "statement": "仅报告卷烟支出、未纳入替代产品支出分析的双用者共739人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "仅报告卷烟支出、未纳入替代产品支出分析的双用者",
+      "denominator": "2825名双用者",
+      "value": 739,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_038",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 6962 exclusive smokers, 536 exclusive users Of alternative nicotine products (all of whom were ex-smokers) and 2825 dual users. Of the dual users, 739 only reported expenditure on C1garettes and 132 only reported expenditure on alterna- t1Ve mcotlne, SO were not lncluded in analyses Of expenditure on th e Other product.",
+      "statement": "仅报告替代产品支出、未纳入卷烟支出分析的双用者共132人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "仅报告替代产品支出、未纳入卷烟支出分析的双用者",
+      "denominator": "2825名双用者",
+      "value": 132,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_039",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 47 nicotine pouch users the sample, Of whom 22 reported expenditure on a lternative nlcotine (the remainder were included in the sample because they were dual users whO reported expenditure on clgarettes) · However, all 22 used another alternative nicotine product （ 17 e-cigarettes, 13 NRT, and 5 heated tobtcco products ） as well as mcotlne pouches, meamng were tO analyze ex- penditure on nicotine pouches separately.",
+      "statement": "最终样本中尼古丁袋使用者共47人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "尼古丁袋",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "最终样本中尼古丁袋使用者",
+      "denominator": "10323人",
+      "value": 47,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_040",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 47 nicotine pouch users the sample, Of whom 22 reported expenditure on a lternative nlcotine (the remainder were included in the sample because they were dual users whO reported expenditure on clgarettes) · However, all 22 used another alternative nicotine product （ 17 e-cigarettes, 13 NRT, and 5 heated tobtcco products ） as well as mcotlne pouches, meamng were tO analyze ex- penditure on nicotine pouches separately.",
+      "statement": "报告替代产品支出的尼古丁袋使用者共22人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "尼古丁袋",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "报告替代产品支出的尼古丁袋使用者",
+      "denominator": "47名尼古丁袋使用者",
+      "value": 22,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_041",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 47 nicotine pouch users the sample, Of whom 22 reported expenditure on a lternative nlcotine (the remainder were included in the sample because they were dual users whO reported expenditure on clgarettes) · However, all 22 used another alternative nicotine product （ 17 e-cigarettes, 13 NRT, and 5 heated tobtcco products ） as well as mcotlne pouches, meamng were tO analyze ex- penditure on nicotine pouches separately.",
+      "statement": "报告替代产品支出的尼古丁袋使用者中还使用电子烟（e-cigarettes）者共17人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "尼古丁袋和电子烟（e-cigarettes）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "报告替代产品支出的尼古丁袋使用者中还使用电子烟（e-cigarettes）者",
+      "denominator": "22人，品类可重叠",
+      "value": 17,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_042",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 47 nicotine pouch users the sample, Of whom 22 reported expenditure on a lternative nlcotine (the remainder were included in the sample because they were dual users whO reported expenditure on clgarettes) · However, all 22 used another alternative nicotine product （ 17 e-cigarettes, 13 NRT, and 5 heated tobtcco products ） as well as mcotlne pouches, meamng were tO analyze ex- penditure on nicotine pouches separately.",
+      "statement": "报告替代产品支出的尼古丁袋使用者中还使用尼古丁替代疗法产品（NRT）者共13人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "尼古丁袋和尼古丁替代疗法产品（NRT）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "报告替代产品支出的尼古丁袋使用者中还使用尼古丁替代疗法产品（NRT）者",
+      "denominator": "22人，品类可重叠",
+      "value": 13,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_043",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 47 nicotine pouch users the sample, Of whom 22 reported expenditure on a lternative nlcotine (the remainder were included in the sample because they were dual users whO reported expenditure on clgarettes) · However, all 22 used another alternative nicotine product （ 17 e-cigarettes, 13 NRT, and 5 heated tobtcco products ） as well as mcotlne pouches, meamng were tO analyze ex- penditure on nicotine pouches separately.",
+      "statement": "报告替代产品支出的尼古丁袋使用者中还使用加热烟草产品者共5人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "尼古丁袋和加热烟草产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "报告替代产品支出的尼古丁袋使用者中还使用加热烟草产品者",
+      "denominator": "22人，品类可重叠",
+      "value": 5,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_044",
+      "source_id": "COST",
+      "locator": "L8",
+      "pinpoint": "第1587页 Results · 样本构成",
+      "quote": "There were 74 091 respondents to the survey between September 2018 and June 2022 ， 11 396 of wiam reported current cigarette smoking or current use Of an alternative mc- otine product. We excluded 1073 participants （ 9 · 4 ％ ） wh o responded \"don't know ” tO the question(s) on expenditure （ 742 exclusive smokers, 18 8 exclusive users Of alternative nic- otine, and 143 dual users), resulting in a final sample for anal- ysis of 10 323 respondents.",
+      "statement": "当前使用者中9.4%因不知道支出而被排除。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "原文报告的样本排除比例。",
+      "period": "2018-09至2022-06",
+      "population": "支出回答不知道者",
+      "denominator": "11396名当前使用者",
+      "value": 9.4,
+      "unit": "%"
+    },
+    {
+      "fact_id": "COST_3_045",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 6962 exclusive smokers, 536 exclusive users Of alternative nicotine products (all of whom were ex-smokers) and 2825 dual users. Of the dual users, 739 only reported expenditure on C1garettes and 132 only reported expenditure on alterna- t1Ve mcotlne, SO were not lncluded in analyses Of expenditure on th e Other product.",
+      "statement": "仅使用替代产品的536人均为既往吸烟者。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "样本描述，不能外推至全部使用者。"
+    },
+    {
+      "fact_id": "COST_3_046",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Results · 样本构成",
+      "quote": "There were 47 nicotine pouch users the sample, Of whom 22 reported expenditure on a lternative nlcotine (the remainder were included in the sample because they were dual users whO reported expenditure on clgarettes) · However, all 22 used another alternative nicotine product （ 17 e-cigarettes, 13 NRT, and 5 heated tobtcco products ） as well as mcotlne pouches, meamng were tO analyze ex- penditure on nicotine pouches separately.",
+      "statement": "报告替代产品支出的22名尼古丁袋使用者均同时使用其他替代产品。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "尼古丁袋",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "合并支出问项不能识别尼古丁袋单独支出。"
+    },
+    {
+      "fact_id": "COST_3_047",
+      "source_id": "COST",
+      "locator": "L8-L11",
+      "pinpoint": "第1587–1588页 Results · Supplementary File 2 引述",
+      "quote": "Weighted sociodemographic and product use characterls- tics Of smokers @7 = 9655 ） ， all alternative nicotlne users （ 77\n\n----- page 4 -----\n1588 = 2622L e-cigarette users 仂 = 1669L NRT users 仂 = 604 ） ， and heated tobacco users 仂 = 33 ） who provided expenditure data are summarized in Supplementary FiIe 2 ·",
+      "statement": "正文列出提供支出数据的卷烟使用者9655人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "卷烟支出样本",
+      "denominator": "最终样本10323人，各组可重叠",
+      "value": 9655,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_048",
+      "source_id": "COST",
+      "locator": "L8-L11",
+      "pinpoint": "第1587–1588页 Results · Supplementary File 2 引述",
+      "quote": "Weighted sociodemographic and product use characterls- tics Of smokers @7 = 9655 ） ， all alternative nicotlne users （ 77\n\n----- page 4 -----\n1588 = 2622L e-cigarette users 仂 = 1669L NRT users 仂 = 604 ） ， and heated tobacco users 仂 = 33 ） who provided expenditure data are summarized in Supplementary FiIe 2 ·",
+      "statement": "正文列出提供支出数据的替代尼古丁产品使用者2622人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "替代尼古丁产品支出样本",
+      "denominator": "最终样本10323人，各组可重叠",
+      "value": 2622,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_049",
+      "source_id": "COST",
+      "locator": "L8-L11",
+      "pinpoint": "第1587–1588页 Results · Supplementary File 2 引述",
+      "quote": "Weighted sociodemographic and product use characterls- tics Of smokers @7 = 9655 ） ， all alternative nicotlne users （ 77\n\n----- page 4 -----\n1588 = 2622L e-cigarette users 仂 = 1669L NRT users 仂 = 604 ） ， and heated tobacco users 仂 = 33 ） who provided expenditure data are summarized in Supplementary FiIe 2 ·",
+      "statement": "正文列出提供支出数据的电子烟（e-cigarettes）使用者1669人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "电子烟（e-cigarettes）支出样本",
+      "denominator": "最终样本10323人，各组可重叠",
+      "value": 1669,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_050",
+      "source_id": "COST",
+      "locator": "L8-L11",
+      "pinpoint": "第1587–1588页 Results · Supplementary File 2 引述",
+      "quote": "Weighted sociodemographic and product use characterls- tics Of smokers @7 = 9655 ） ， all alternative nicotlne users （ 77\n\n----- page 4 -----\n1588 = 2622L e-cigarette users 仂 = 1669L NRT users 仂 = 604 ） ， and heated tobacco users 仂 = 33 ） who provided expenditure data are summarized in Supplementary FiIe 2 ·",
+      "statement": "正文列出提供支出数据的尼古丁替代疗法产品（NRT）使用者604人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "尼古丁替代疗法产品（NRT）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "尼古丁替代疗法产品（NRT）支出样本",
+      "denominator": "最终样本10323人，各组可重叠",
+      "value": 604,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_051",
+      "source_id": "COST",
+      "locator": "L8-L11",
+      "pinpoint": "第1587–1588页 Results · Supplementary File 2 引述",
+      "quote": "Weighted sociodemographic and product use characterls- tics Of smokers @7 = 9655 ） ， all alternative nicotlne users （ 77\n\n----- page 4 -----\n1588 = 2622L e-cigarette users 仂 = 1669L NRT users 仂 = 604 ） ， and heated tobacco users 仂 = 33 ） who provided expenditure data are summarized in Supplementary FiIe 2 ·",
+      "statement": "正文列出提供支出数据的加热烟草产品使用者33人。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "加热烟草产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "调查样本计数，非加权人口推算。",
+      "period": "2018-09至2022-06",
+      "population": "加热烟草产品支出样本",
+      "denominator": "最终样本10323人，各组可重叠",
+      "value": 33,
+      "unit": "人"
+    },
+    {
+      "fact_id": "COST_3_052",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 表头",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size.",
+      "statement": "表1以英镑列示经通胀调整的周支出，区分全期合并数据与首末月模型估计。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "读取OCR表头及品类顺序。"
+    },
+    {
+      "fact_id": "COST_3_053",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 注2–5",
+      "quote": "2Raw estimates aggregated across partlclpants in all survey waves (September 2018 through June 2022 ） · 3Data for September 2018 and June 2022 are weighte d estimates from linear regresslon with survey month modeled non-linearly using restricted cubic splines (three knots). 4Geometric means are reported t0 account for the skewed distributions (see Supplementary File 3 ， Figure S3 · 1 ） · 5Percentage change between September 2018 and June 2022 ·",
+      "statement": "表1报告几何均值，首末月采用三节点限制性三次样条加权回归，变化率比较2018年9月与2022年6月。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "表下注释。"
+    },
+    {
+      "fact_id": "COST_3_054",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 注6",
+      "quote": "6Changes in expenditure on heated tobacco products over time were not analyzed due tO insufficient sample size.",
+      "statement": "样本不足，研究没有分析加热烟草支出的时间变化。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "加热烟草产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "表下注释。"
+    },
+    {
+      "fact_id": "COST_3_055",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 注后",
+      "quote": "Corresponding estlmates 0f expenditure without inflation adjustment are shown in Supplementary File 4 ， Table S4 · 1 · Corresponding estlmates 0f expenditure for exclu sive users and dual users (separately) are shown in Supplementary File 5 ， Table S5 · 1 (inflation-adjusted) and Supplementary File 5 ， TabIe S5 · 2 (without inflation adjustment).",
+      "statement": "未调整结果见补表S4.1，单用和双用分组结果见补表S5.1及S5.2。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟和替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "仅核正文索引，未核补表。"
+    },
+    {
+      "fact_id": "COST_3_056",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 卷烟 · Raw data",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09至2022-06当前吸烟者的全期合并周支出几何均值为20.49英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09至2022-06",
+      "population": "当前吸烟者",
+      "denominator": "9655人",
+      "value": 20.49,
+      "unit": "英镑/人/周",
+      "ci95": [
+        20.09,
+        20.91
+      ]
+    },
+    {
+      "fact_id": "COST_3_057",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 手卷卷烟 · Raw data",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09至2022-06主要吸手卷卷烟者的全期合并周支出几何均值为15.96英镑。表中与正文15.69不一致，待核。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "手卷卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09至2022-06",
+      "population": "主要吸手卷卷烟者",
+      "denominator": "4652人",
+      "value": 15.96,
+      "unit": "英镑/人/周",
+      "ci95": [
+        15.49,
+        16.28
+      ]
+    },
+    {
+      "fact_id": "COST_3_058",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 机制卷烟 · Raw data",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09至2022-06主要吸机制卷烟者的全期合并周支出几何均值为27.66英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "机制卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09至2022-06",
+      "population": "主要吸机制卷烟者",
+      "denominator": "OCR样本量不清",
+      "value": 27.66,
+      "unit": "英镑/人/周",
+      "ci95": [
+        26.84,
+        null
+      ]
+    },
+    {
+      "fact_id": "COST_3_059",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 替代尼古丁产品 · Raw data",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09至2022-06全部替代产品使用者的全期合并周支出几何均值为6.42英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09至2022-06",
+      "population": "全部替代产品使用者",
+      "denominator": "2622人",
+      "value": 6.42,
+      "unit": "英镑/人/周",
+      "ci95": [
+        6.11,
+        6.69
+      ]
+    },
+    {
+      "fact_id": "COST_3_060",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 电子烟（e-cigarettes） · Raw data",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09至2022-06电子烟使用者的全期合并周支出几何均值为6.30英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09至2022-06",
+      "population": "电子烟使用者",
+      "denominator": "1669人",
+      "value": 6.3,
+      "unit": "英镑/人/周",
+      "ci95": [
+        5.99,
+        null
+      ]
+    },
+    {
+      "fact_id": "COST_3_061",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 一次性电子烟（disposable） · Raw data",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09至2022-06主要用一次性电子烟者的全期合并周支出几何均值为8.41英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable）",
+      "family": "消费支出调查",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09至2022-06",
+      "population": "主要用一次性电子烟者",
+      "denominator": "OCR样本量不清",
+      "value": 8.41,
+      "unit": "英镑/人/周",
+      "ci95": [
+        7.17,
+        9.78
+      ]
+    },
+    {
+      "fact_id": "COST_3_062",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 可注液电子烟（refillable） · Raw data",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09至2022-06主要用可注液电子烟者的全期合并周支出几何均值为5.93英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "可注液电子烟（refillable）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09至2022-06",
+      "population": "主要用可注液电子烟者",
+      "denominator": "OCR样本量不清",
+      "value": 5.93,
+      "unit": "英镑/人/周",
+      "ci95": [
+        5.64,
+        6.3
+      ]
+    },
+    {
+      "fact_id": "COST_3_063",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 烟弹式电子烟（pod） · Raw data",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09至2022-06主要用烟弹式电子烟者的全期合并周支出几何均值为6.42英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "烟弹式电子烟（pod）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09至2022-06",
+      "population": "主要用烟弹式电子烟者",
+      "denominator": "267人",
+      "value": 6.42,
+      "unit": "英镑/人/周",
+      "ci95": [
+        5.58,
+        7.39
+      ]
+    },
+    {
+      "fact_id": "COST_3_064",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 尼古丁替代疗法产品（NRT） · Raw data",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09至2022-06NRT使用者的全期合并周支出几何均值为6.11英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "尼古丁替代疗法产品（NRT）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09至2022-06",
+      "population": "NRT使用者",
+      "denominator": "604人",
+      "value": 6.11,
+      "unit": "英镑/人/周",
+      "ci95": [
+        null,
+        6.69
+      ]
+    },
+    {
+      "fact_id": "COST_3_065",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 加热烟草产品 · Raw data",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09至2022-06加热烟草使用者的全期合并周支出几何均值为13.87英镑。区间较宽，精度有限。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "加热烟草产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09至2022-06",
+      "population": "加热烟草使用者",
+      "denominator": "33人",
+      "value": 13.87,
+      "unit": "英镑/人/周",
+      "ci95": [
+        9.58,
+        20.09
+      ]
+    },
+    {
+      "fact_id": "COST_3_066",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 卷烟 · Modeled estimates 2018-09",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09当前吸烟者的模型预测周支出几何均值为19.49英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09",
+      "population": "当前吸烟者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 19.49,
+      "unit": "英镑/人/周",
+      "ci95": [
+        18.56,
+        20.46
+      ]
+    },
+    {
+      "fact_id": "COST_3_067",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 机制卷烟 · Modeled estimates 2018-09",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09主要吸机制卷烟者的模型预测周支出几何均值为26.21英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "机制卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09",
+      "population": "主要吸机制卷烟者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 26.21,
+      "unit": "英镑/人/周",
+      "ci95": [
+        24.42,
+        28.12
+      ]
+    },
+    {
+      "fact_id": "COST_3_068",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 替代尼古丁产品 · Modeled estimates 2018-09",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09全部替代产品使用者的模型预测周支出几何均值为6.00英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09",
+      "population": "全部替代产品使用者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 6,
+      "unit": "英镑/人/周",
+      "ci95": [
+        5.35,
+        6.72
+      ]
+    },
+    {
+      "fact_id": "COST_3_069",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 电子烟（e-cigarettes） · Modeled estimates 2018-09",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09电子烟使用者的模型预测周支出几何均值为6.00英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09",
+      "population": "电子烟使用者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 6,
+      "unit": "英镑/人/周",
+      "ci95": [
+        5.25,
+        6.87
+      ]
+    },
+    {
+      "fact_id": "COST_3_070",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 一次性电子烟（disposable） · Modeled estimates 2018-09",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09主要用一次性电子烟者的模型预测周支出几何均值为5.31英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable）",
+      "family": "消费支出调查",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09",
+      "population": "主要用一次性电子烟者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 5.31,
+      "unit": "英镑/人/周",
+      "ci95": [
+        2.67,
+        10.57
+      ]
+    },
+    {
+      "fact_id": "COST_3_071",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 可注液电子烟（refillable） · Modeled estimates 2018-09",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09主要用可注液电子烟者的模型预测周支出几何均值为5.95英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "可注液电子烟（refillable）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09",
+      "population": "主要用可注液电子烟者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 5.95,
+      "unit": "英镑/人/周",
+      "ci95": [
+        5.1,
+        6.94
+      ]
+    },
+    {
+      "fact_id": "COST_3_072",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 烟弹式电子烟（pod） · Modeled estimates 2018-09",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09主要用烟弹式电子烟者的模型预测周支出几何均值为5.41英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "烟弹式电子烟（pod）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09",
+      "population": "主要用烟弹式电子烟者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 5.41,
+      "unit": "英镑/人/周",
+      "ci95": [
+        3.91,
+        7.48
+      ]
+    },
+    {
+      "fact_id": "COST_3_073",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 尼古丁替代疗法产品（NRT） · Modeled estimates 2018-09",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2018-09NRT使用者的模型预测周支出几何均值为5.69英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "尼古丁替代疗法产品（NRT）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2018-09",
+      "population": "NRT使用者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 5.69,
+      "unit": "英镑/人/周",
+      "ci95": [
+        4.51,
+        7.19
+      ]
+    },
+    {
+      "fact_id": "COST_3_074",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 卷烟 · Modeled estimates 2022-06",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2022-06当前吸烟者的模型预测周支出几何均值为19.24英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2022-06",
+      "population": "当前吸烟者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 19.24,
+      "unit": "英镑/人/周",
+      "ci95": [
+        null,
+        20.36
+      ]
+    },
+    {
+      "fact_id": "COST_3_075",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 手卷卷烟 · Modeled estimates 2022-06",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2022-06主要吸手卷卷烟者的模型预测周支出几何均值为15.03英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "手卷卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2022-06",
+      "population": "主要吸手卷卷烟者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 15.03,
+      "unit": "英镑/人/周",
+      "ci95": [
+        14.03,
+        16.11
+      ]
+    },
+    {
+      "fact_id": "COST_3_076",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 机制卷烟 · Modeled estimates 2022-06",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2022-06主要吸机制卷烟者的模型预测周支出几何均值为27.03英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "机制卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2022-06",
+      "population": "主要吸机制卷烟者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 27.03,
+      "unit": "英镑/人/周",
+      "ci95": [
+        24.79,
+        29.49
+      ]
+    },
+    {
+      "fact_id": "COST_3_077",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 替代尼古丁产品 · Modeled estimates 2022-06",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2022-06全部替代产品使用者的模型预测周支出几何均值为8.09英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2022-06",
+      "population": "全部替代产品使用者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 8.09,
+      "unit": "英镑/人/周",
+      "ci95": [
+        7.26,
+        9.03
+      ]
+    },
+    {
+      "fact_id": "COST_3_078",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 电子烟（e-cigarettes） · Modeled estimates 2022-06",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2022-06电子烟使用者的模型预测周支出几何均值为7.90英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "电子烟（e-cigarettes）",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2022-06",
+      "population": "电子烟使用者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 7.9,
+      "unit": "英镑/人/周",
+      "ci95": [
+        6.95,
+        8.97
+      ]
+    },
+    {
+      "fact_id": "COST_3_079",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · 一次性电子烟（disposable） · Modeled estimates 2022-06",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "2022-06主要用一次性电子烟者的模型预测周支出几何均值为9.65英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable）",
+      "family": "消费支出调查",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。OCR小数符号统一为十进制点，区间端点不清记null。",
+      "period": "2022-06",
+      "population": "主要用一次性电子烟者",
+      "denominator": "全部调查月份相应使用者；未列单月分母",
+      "value": 9.65,
+      "unit": "英镑/人/周",
+      "ci95": [
+        7.46,
+        12.5
+      ]
+    },
+    {
+      "fact_id": "COST_3_080",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Overall Estimates of Expenditure",
+      "quote": "Those who mainly smoked manufactured cigarettes spent around twice as much on smoking each week as those wh o mainly smoked hand-rolled cigarettes （ £ 27 · 66 vs. £ 15 · 69 ； 卜 le I), despite smoking on average one fewer cig- arette per day qc,eometric mean 6 · 62 vs · 7 · 69 ； Supplementary Jackson et a l. File 6 ， TabIe S6 · 1 ） ·",
+      "statement": "正文报告主要吸手卷卷烟者周支出几何均值为15.69英镑。表1另列15.96，待核。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "手卷卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。",
+      "period": "2018-09至2022-06",
+      "population": "主要吸手卷卷烟者",
+      "denominator": "4652人",
+      "value": 15.69,
+      "unit": "英镑/人/周"
+    },
+    {
+      "fact_id": "COST_3_081",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Overall Estimates of Expenditure",
+      "quote": "ExpenGiture on cigarettes wa s similar among exclusive smokers and those WhO alSO used alterna- tive nicotine （ £ 20 · 29 vs. £ 21 · 12 ， respectively; Supplementary Table S5 · 1 ） ·",
+      "statement": "正文报告仅吸烟者周支出几何均值为20.29英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。",
+      "period": "2018-09至2022-06",
+      "population": "仅吸烟者",
+      "denominator": "6962人",
+      "value": 20.29,
+      "unit": "英镑/人/周"
+    },
+    {
+      "fact_id": "COST_3_082",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Overall Estimates of Expenditure",
+      "quote": "ExpenGiture on cigarettes wa s similar among exclusive smokers and those WhO alSO used alterna- tive nicotine （ £ 20 · 29 vs. £ 21 · 12 ， respectively; Supplementary Table S5 · 1 ） ·",
+      "statement": "正文报告双用者的卷烟部分周支出几何均值为21.12英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。",
+      "period": "2018-09至2022-06",
+      "population": "双用者的卷烟部分",
+      "denominator": "报告卷烟支出的双用者",
+      "value": 21.12,
+      "unit": "英镑/人/周"
+    },
+    {
+      "fact_id": "COST_3_083",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Overall Estimates of Expenditure",
+      "quote": "Exclusive users Of alternative nlcotine spent on average £ 7 · 69 and those who also smoked spent £ 6 · 11 (Supplementary TabIe S5 · 1 ） ·",
+      "statement": "正文报告仅用替代产品者周支出几何均值为7.69英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。",
+      "period": "2018-09至2022-06",
+      "population": "仅用替代产品者",
+      "denominator": "536人",
+      "value": 7.69,
+      "unit": "英镑/人/周"
+    },
+    {
+      "fact_id": "COST_3_084",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Overall Estimates of Expenditure",
+      "quote": "Exclusive users Of alternative nlcotine spent on average £ 7 · 69 and those who also smoked spent £ 6 · 11 (Supplementary TabIe S5 · 1 ） ·",
+      "statement": "正文报告双用者的替代产品部分周支出几何均值为6.11英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "替代尼古丁产品",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。",
+      "period": "2018-09至2022-06",
+      "population": "双用者的替代产品部分",
+      "denominator": "报告替代产品支出的双用者",
+      "value": 6.11,
+      "unit": "英镑/人/周"
+    },
+    {
+      "fact_id": "COST_3_085",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Overall Estimates of Expenditure",
+      "quote": "Those who mainly smoked manufactured cigarettes spent around twice as much on smoking each week as those wh o mainly smoked hand-rolled cigarettes （ £ 27 · 66 vs. £ 15 · 69 ； 卜 le I), despite smoking on average one fewer cig- arette per day qc,eometric mean 6 · 62 vs · 7 · 69 ； Supplementary Jackson et a l. File 6 ， TabIe S6 · 1 ） ·",
+      "statement": "主要吸手卷卷烟者日吸烟量几何均值为7.69支。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "手卷卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "正文引述补表S6.1，几何均值。",
+      "period": "2018-09至2022-06",
+      "population": "主要吸手卷卷烟者",
+      "denominator": "日吸烟量有效人数未载",
+      "value": 7.69,
+      "unit": "支/人/日"
+    },
+    {
+      "fact_id": "COST_3_086",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Overall Estimates of Expenditure",
+      "quote": "Those who mainly smoked manufactured cigarettes spent around twice as much on smoking each week as those wh o mainly smoked hand-rolled cigarettes （ £ 27 · 66 vs. £ 15 · 69 ； 卜 le I), despite smoking on average one fewer cig- arette per day qc,eometric mean 6 · 62 vs · 7 · 69 ； Supplementary Jackson et a l. File 6 ， TabIe S6 · 1 ） ·",
+      "statement": "主要吸机制卷烟者日吸烟量几何均值为6.62支。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "机制卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "正文引述补表S6.1，几何均值。",
+      "period": "2018-09至2022-06",
+      "population": "主要吸机制卷烟者",
+      "denominator": "日吸烟量有效人数未载",
+      "value": 6.62,
+      "unit": "支/人/日"
+    },
+    {
+      "fact_id": "COST_3_087",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Overall Estimates of Expenditure",
+      "quote": "E-cigarette users who mainly used disposable devices spent around 40 ％ more than those who used refillable devices （ £ 8 · 41 vs · £ 5 · 93 ） ·",
+      "statement": "主要用一次性电子烟者的周支出比主要用可注液设备者约高40%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable）与可注液电子烟（refillable）",
+      "family": "消费支出调查",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "正文概数；自报周支出，按2022年6月购买力调整，几何均值；合并全部调查波次，非单月估计。",
+      "period": "2018-09至2022-06",
+      "population": "主要用一次性电子烟者",
+      "denominator": "主要用可注液设备者周支出几何均值",
+      "value": 40,
+      "unit": "%"
+    },
+    {
+      "fact_id": "COST_3_088",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Table 1 · Disposable · % change，注5",
+      "quote": "TabIe 1 ． Week y InfIation-Adjusted cxpenditure ()n £ ） on Cigarettes and AIternative Nicotine Products: Raw Data Aggregated Across the Study Period (September 2018—June 2022 ） and Moae.ed Estimates for the First and Last Months in the Time Series Raw data 2 〈 S eptember 2018 _ June 2022 ） Modeled estimates Septemb er 20183 Cigarettes Hand-rolled cigarettes Manufactured cigarettes All a lternative nicotine products E-cigarettes Disposable e-crgarettes Refillable e-cigarettes PO d e-cigarettes NRT Heated tobacco products 6 PJ 95 ％ confidence interval. lUnv 、 rc ighte d sample size. 965 下 4652 4 下 67 2622 7669 7 “ 巧 7 7 69 267 604 33 4 Mean 20 ． 49 15 ， 96 27 ． 66 6 ． 42 6 ． 30 8 ． 41 5 ， 93 6 ． 42 6 ． 11 13 ． 87 Lower CI 20 ． 09 15 ， 49 26 ． 84 6 ， 11 5 ， 99 7 ． 17 5 ． 64 5 ． 58 5 巧 3 9 ． 58 Upper CI 20 · 91 16 ， 28 28 巧 0 6 ． 69 6 巧 5 9 ． 78 6 ， 30 7 ． 39 6 · 69 20 ． 09 Mean 19 · 49 1 生 35 26 ． 21 6 · 00 6 ． 00 5 · 31 5 · 95 5 ． 41 5 · 69 Lower CI 18 · 56 13 · 52 24 ． 42 5 · 35 5 ， 25 2 · 67 5 · 10 3 ． 91 4 · 51 Upper CI 20 · 46 15 · 22 28 ． 12 6 · 72 6 ． 87 10 · 57 6 · 94 7 ． 48 7 · 19 3 June 2022 4 19 ， 24 15 ， 03 27 ． 03 8 ， 09 7 ， 90 9 ， 65 7 ． 81 7 ， 07 Lower CI 1 & 19 14 ， 03 24 ． 79 7 · 26 6 ， 95 7 · 46 5 · 96 5 ． 39 Upper CI 20 ． 36 16 ． 11 29 ． 49 9 ． 03 8 ． 97 12 ． 50 826 11.31 923 ％ change 5 + 生 7 + 3 彐 + 3 生 8 + 3L7 + 81.7 + 1 & 0 + 44 ． 4 + 24 ． 3",
+      "statement": "表1列示一次性电子烟组首末月模型周支出增长81.7%。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "一次性电子烟（disposable）",
+      "family": "消费支出调查",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。按表列变化率，未从舍入均值重算。",
+      "period": "2018-09至2022-06",
+      "population": "主要用一次性电子烟者",
+      "denominator": "2018年9月模型周支出",
+      "value": 81.7,
+      "unit": "%"
+    },
+    {
+      "fact_id": "COST_3_089",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Time trends · Figure 1A 引述",
+      "quote": "Over the stu dy period, geometnc mean inflation-adjusted expenditure on cigarettes increased (peaking at £ 21 · 41 in July 2020 ） and then decreased (Figure (A).",
+      "statement": "吸烟者周支出几何均值在2020年7月达到峰值21.41英镑。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "stat",
+      "date": null,
+      "method": "自报周支出，按2022年6月购买力调整，几何均值；利用全期调查月份的三节点限制性三次样条加权对数支出线性回归。",
+      "period": "2020-07",
+      "population": "当前吸烟者",
+      "denominator": "全期报告支出的吸烟者，未列单月分母",
+      "value": 21.41,
+      "unit": "英镑/人/周"
+    },
+    {
+      "fact_id": "COST_3_090",
+      "source_id": "COST",
+      "locator": "L11",
+      "pinpoint": "第1588页 Time trends · Supplementary File 6 引述",
+      "quote": "Daily cigarette con- sumption was relatively stable between September 2018 and July 2020 and then decreased (Supplementary File 6 冫",
+      "statement": "日吸烟量在2018年9月至2020年7月相对稳定，此后下降。",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "卷烟",
+      "family": "消费支出调查",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "sources"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "正文趋势描述，未核补件。"
+    }
+  ],
+  "origin_id": "Nicotine-and-Tobacco-Research:2023:25:9:Jackson-et-al:PMC10439490",
+  "version_status": "uncertain",
+  "version_basis": "S18题名与L8的2023年卷25期9、L11的Jackson et al.及调查期间相符。仅有第1587–1588页OCR片段，不能确认截至2026-12-22的版本及更正状态。",
+  "dataset_id": "Smoking-Toolkit-Study:England:2018-09:2022-06",
+  "gap": "已读L8–L13，L9、L12为空，L10、L13为分页标记。提取测量、分析、样本、分组支出及表1可辨数值。未提供前后页、图1及补件1–6。需核原表：手卷烟正文15.69与表列15.96冲突；电子烟人数正文1669与表格OCR不一致，采用正文；部分样本数、区间、2018年9月手卷烟均值、2022年6月可注液及其后列值和多数变化率残缺或错位，未推填。尼古丁袋无法分离支出，加热烟草无趋势分析。英格兰历史自报支出不代表全英国现价或政策因果效应。"
+}

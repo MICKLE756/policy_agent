@@ -1,0 +1,939 @@
+{
+  "Facts": [
+    {
+      "fact_id": "HAN2-12-F001",
+      "source_id": "HAN2",
+      "locator": "L1531",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Kilmarnock and Loudoun 选区议员，吸烟相关死亡段",
+      "quote": "Almost 80,000 people die each year from smoking-related illness,",
+      "statement": "发言者称，英国每年死于吸烟相关疾病的人数接近80,000。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "吸烟相关死亡",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "辩论中援引的数值；未列原始调查、计算方法或误差范围。",
+      "value": 80000,
+      "unit": "人/年",
+      "period": "每年；基准年未载",
+      "population": "吸烟相关疾病死亡者",
+      "denominator": "不适用：年度总量，非比率",
+      "qualifier": "接近而非等于"
+    },
+    {
+      "fact_id": "HAN2-12-F002",
+      "source_id": "HAN2",
+      "locator": "L1531",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Kilmarnock and Loudoun 选区议员，选民反馈段",
+      "quote": "many of my constituents have told me they wish that they had never started smoking in the first place.",
+      "statement": "发言者称，多名选民向其表示后悔开始吸烟。",
+      "jurisdiction": "英国·Kilmarnock and Loudoun",
+      "product": "烟草制品",
+      "family": "选民反馈",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F003",
+      "source_id": "HAN2",
+      "locator": "L1531",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Kilmarnock and Loudoun 选区议员，医疗成本段",
+      "quote": "every year smoking costs the NHS more than £3 billion",
+      "statement": "发言者称，吸烟每年使英国国民医疗服务体系（NHS）承担超过30亿英镑成本。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "医疗成本",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "辩论中援引的数值；未列原始调查、计算方法或误差范围。",
+      "value": 3000000000,
+      "unit": "英镑/年",
+      "period": "每年；基准年未载",
+      "population": "NHS",
+      "denominator": "不适用：年度总量，非比率",
+      "qualifier": "大于；billion 按十亿换算"
+    },
+    {
+      "fact_id": "HAN2-12-F004",
+      "source_id": "HAN2",
+      "locator": "L1531",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Kilmarnock and Loudoun 选区议员，生产力损失段",
+      "quote": "every year smoking costs the NHS more than £3 billion and sees our economy lose more than £18 billion in productivity.",
+      "statement": "发言者称，英国每年因吸烟损失的生产力超过180亿英镑。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "生产力损失",
+      "topics": [
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "辩论中援引的数值；未列原始调查、计算方法或误差范围。",
+      "value": 18000000000,
+      "unit": "英镑/年",
+      "period": "每年；基准年未载",
+      "population": "英国经济",
+      "denominator": "不适用：年度总量，非比率",
+      "qualifier": "大于；billion 按十亿换算"
+    },
+    {
+      "fact_id": "HAN2-12-F005",
+      "source_id": "HAN2",
+      "locator": "L1533",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Kilmarnock and Loudoun 选区议员，出生队列限制段",
+      "quote": "with the banning of tobacco products for anyone born in or after 2009.",
+      "statement": "发言者称，法案拟对2009年及以后出生者设置烟草产品禁限；本句未说明具体禁止行为。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "出生队列限制",
+      "topics": [
+        "age",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": "2025-03-26",
+      "actor": "受规制义务主体未载",
+      "action": "按出生队列限制烟草产品",
+      "conditions": "出生于2009年或以后",
+      "exceptions": "发言未列；未核条文及附件。",
+      "legal_status": "辩论中的提案描述，未证实通过或生效。"
+    },
+    {
+      "fact_id": "HAN2-12-F006",
+      "source_id": "HAN2",
+      "locator": "L1533",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Kilmarnock and Loudoun 选区议员，未成年人使用段",
+      "quote": "In my constituency, I have seen people as young as 12 puffing on vapes on their way to school and when returning home.",
+      "statement": "发言者称，在选区见过年仅12岁的人在上下学途中使用雾化产品。",
+      "jurisdiction": "英国·Kilmarnock and Loudoun",
+      "product": "雾化产品",
+      "family": "未成年人使用",
+      "topics": [
+        "age",
+        "access"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议员亲见的个案，不是最低使用年龄或使用率调查。"
+    },
+    {
+      "fact_id": "HAN2-12-F007",
+      "source_id": "HAN2",
+      "locator": "L1536",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，John Slinger，广告政策立场段",
+      "quote": "Does she agree that the ban on advertising vapes cannot come quickly enough?",
+      "statement": "John Slinger 主张尽早禁止雾化产品广告。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "广告政策立场",
+      "topics": [
+        "advertising",
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F008",
+      "source_id": "HAN2",
+      "locator": "L1536",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，John Slinger，店铺形象段",
+      "quote": "In my constituency of Rugby, I see shops that look like sweet shops and whose names sound like sweet shops that are clearly designed to encourage and frankly entice young people to take up this unpleasant habit.",
+      "statement": "John Slinger 称，Rugby 选区有外观和店名都像糖果店的商店；吸引青少年是他对这种做法的解释。",
+      "jurisdiction": "英国·Rugby",
+      "product": "雾化产品",
+      "family": "店铺形象",
+      "topics": [
+        "retail",
+        "advertising",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "选区见闻，未载店铺数量或受众调查。"
+    },
+    {
+      "fact_id": "HAN2-12-F009",
+      "source_id": "HAN2",
+      "locator": "L1539",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Lillian Jones，广告政策立场段",
+      "quote": "I absolutely agree with my hon. Friend on those points.",
+      "statement": "Lillian Jones 表示赞同 John Slinger 刚才关于雾化广告与店铺吸引青少年的发言。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "广告政策立场",
+      "topics": [
+        "advertising",
+        "retail",
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F010",
+      "source_id": "HAN2",
+      "locator": "L1541",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Lillian Jones，口味监管授权段",
+      "quote": "This Bill does exactly the right thing in giving the Secretary of State the power to ban flavoured vapes that are very obviously marketed to children and young people.",
+      "statement": "据 Lillian Jones 介绍，法案拟授权国务大臣（Secretary of State）禁止明显向儿童和年轻人营销的调味雾化产品；并非已经禁售所有口味。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "口味监管授权",
+      "topics": [
+        "flavour",
+        "age",
+        "advertising"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "features",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": "2025-03-26",
+      "actor": "Secretary of State",
+      "action": "可禁止调味雾化产品",
+      "conditions": "发言限定为明显向儿童和年轻人营销的产品",
+      "exceptions": "发言未列；未核条文及附件。",
+      "legal_status": "辩论中的提案描述，未证实通过或生效。"
+    },
+    {
+      "fact_id": "HAN2-12-F011",
+      "source_id": "HAN2",
+      "locator": "L1541",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Lillian Jones，在售口味段",
+      "quote": "Researching the flavours on offer, I found cola gummies flavour, pink lemonade flavour, strawberry chew flavour and tropic bubblegum flavour, to name just a few.",
+      "statement": "Lillian Jones 查看到的在售口味包括 cola gummies、pink lemonade、strawberry chew 和 tropic bubblegum。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "在售口味",
+      "topics": [
+        "flavour",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "发言者自行查看；渠道、日期及抽样范围未载。"
+    },
+    {
+      "fact_id": "HAN2-12-F012",
+      "source_id": "HAN2",
+      "locator": "L1543",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Lillian Jones，商业街经营段",
+      "quote": "This Bill will regulate the wild west of vaping, which we have seen expand on our high streets over the last decade.",
+      "statement": "Lillian Jones 称，过去十年商业街上的雾化产品经营有所扩张。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "商业街经营",
+      "topics": [
+        "market",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F013",
+      "source_id": "HAN2",
+      "locator": "L1543",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Lillian Jones，产品安全段",
+      "quote": "It will also address the issue of poor-quality vapes, which are a safety concern, including single-use vapes, and end the scourge of these products littering our streets and communities.",
+      "statement": "Lillian Jones 将低质量雾化产品（包括一次性雾化产品）列为安全问题。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "产品安全",
+      "topics": [
+        "technical",
+        "single-use"
+      ],
+      "chapters": [
+        "features"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F014",
+      "source_id": "HAN2",
+      "locator": "L1543",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Lillian Jones，废弃物段",
+      "quote": "It will also address the issue of poor-quality vapes, which are a safety concern, including single-use vapes, and end the scourge of these products littering our streets and communities.",
+      "statement": "Lillian Jones 将街道和社区中丢弃雾化产品列为法案要处理的问题。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "废弃物",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F015",
+      "source_id": "HAN2",
+      "locator": "L1550",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，非法市场成因段",
+      "quote": "What is clear from the data and evidence is that previous attempts to deal with the issue of smoking have resulted in a huge surge in illegal tobacco.",
+      "statement": "Sir John Hayes 认为，以往控烟措施导致非法烟草大增；引述未提供因果识别依据。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "非法市场成因",
+      "topics": [
+        "tax",
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "execution",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F016",
+      "source_id": "HAN2",
+      "locator": "L1550",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，未税烟草购买段",
+      "quote": "Some 83% of smokers report purchasing tobacco not subject to UK tax in 2024.",
+      "statement": "Sir John Hayes 称，约83%的吸烟者自报在2024年买过不征英国税的烟草；不是未税产品的销量占比。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "未税烟草购买",
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "duty",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "辩论中援引的数值；未列原始调查、计算方法或误差范围。",
+      "value": 83,
+      "unit": "%",
+      "period": "2024",
+      "population": "自报烟草购买情况的吸烟者",
+      "denominator": "吸烟者；样本数和覆盖地域未载",
+      "qualifier": "约"
+    },
+    {
+      "fact_id": "HAN2-12-F017",
+      "source_id": "HAN2",
+      "locator": "L1550",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，未税购买趋势段",
+      "quote": "That number has increased hugely since that earlier legislation.",
+      "statement": "Sir John Hayes 称，前述自报购买未税烟草的数字自较早立法以来大幅增加；未给出基期或增量。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "未税购买趋势",
+      "topics": [
+        "tax",
+        "market"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F018",
+      "source_id": "HAN2",
+      "locator": "L1550",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，私下供货渠道段",
+      "quote": "Three quarters of smokers claim to buy tobacco not subject to UK tax from under-the-counter suppliers,",
+      "statement": "Sir John Hayes 称，四分之三的吸烟者自称从私下供货者购买不征英国税的烟草。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "私下供货渠道",
+      "topics": [
+        "tax",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "辩论中援引的数值；未列原始调查、计算方法或误差范围。",
+      "value": 75,
+      "unit": "%（Three quarters 换算为75%）",
+      "period": "本句未明示，不据上一句推定",
+      "population": "自报购买渠道的吸烟者",
+      "denominator": "原文为 smokers，非上项83%的子集；样本数未载"
+    },
+    {
+      "fact_id": "HAN2-12-F019",
+      "source_id": "HAN2",
+      "locator": "L1561",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Dr Beccy Cooper，吸烟变化段",
+      "quote": "population health interventions have seen a reduction in smoking and a reduction in health-related damage from smoking",
+      "statement": "Dr Beccy Cooper 称，实施人群健康干预后，吸烟有所减少。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "吸烟变化",
+      "topics": [
+        "health",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F020",
+      "source_id": "HAN2",
+      "locator": "L1561",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Dr Beccy Cooper，健康损害变化段",
+      "quote": "population health interventions have seen a reduction in smoking and a reduction in health-related damage from smoking",
+      "statement": "Dr Beccy Cooper 称，实施人群健康干预后，与吸烟相关的健康损害有所减少。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "健康损害变化",
+      "topics": [
+        "health",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F021",
+      "source_id": "HAN2",
+      "locator": "L1564",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，执法优先次序段",
+      "quote": "Rather than introducing a rolling age of consent, which, by the way, is entirely unenforceable, they ought to target their efforts, draw on their resources and seek the almost limitless expertise that is available to Government to deal with an issue that, frankly, is going largely unrestricted.",
+      "statement": "Sir John Hayes 主张优先打击非法烟草销售，而不是引入滚动年龄门槛。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "执法优先次序",
+      "topics": [
+        "enforcement",
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F022",
+      "source_id": "HAN2",
+      "locator": "L1566",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，地方执法段",
+      "quote": "Good work is being done by trading standards in my constituency in Lincolnshire and by local police, but they struggle, because the legislation is inadequate.",
+      "statement": "Sir John Hayes 称，Lincolnshire 选区的交易标准执法部门（trading standards）和当地警方在开展工作时受现有立法不足所限。",
+      "jurisdiction": "英国·Lincolnshire（议员选区）",
+      "product": "烟草制品",
+      "family": "地方执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F023",
+      "source_id": "HAN2",
+      "locator": "L1566",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，零售许可段",
+      "quote": "I would have supported a Bill, had it come to the House— I will not digress too much, Madam Deputy Speaker, because you will not allow me to do so—that licensed the sale of tobacco.",
+      "statement": "Sir John Hayes 表示支持为烟草销售设立许可制度；这是其政策立场，而非许可义务。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "零售许可",
+      "topics": [
+        "retail",
+        "access",
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F024",
+      "source_id": "HAN2",
+      "locator": "L1566",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，许可反馈段",
+      "quote": "I know that police would like to see that kind of measure, which is rather like what we do with alcohol.",
+      "statement": "Sir John Hayes 称警方希望看到类似酒类销售的烟草许可措施。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "许可反馈",
+      "topics": [
+        "retail",
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议员转述，未附警方声明；不能推及全部警队。"
+    },
+    {
+      "fact_id": "HAN2-12-F025",
+      "source_id": "HAN2",
+      "locator": "L1568",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，年龄核验争议段",
+      "quote": "On the rolling age of consent, the right hon. Member for East Antrim (Sammy Wilson), who has tabled amendment 4, is right that it cannot be enforced.",
+      "statement": "Sir John Hayes 认为，以出生队列滚动提高年龄门槛的规定无法执行。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "年龄核验争议",
+      "topics": [
+        "age",
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "execution",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F026",
+      "source_id": "HAN2",
+      "locator": "L1577",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Euan Stainbank，核龄实践段",
+      "quote": "I was a retail and hospitality worker myself in Scotland, and we applied “Check 25” regularly.",
+      "statement": "Euan Stainbank 称，他在苏格兰从事零售和餐旅工作时曾经常执行“Check 25”。",
+      "jurisdiction": "英国·苏格兰",
+      "product": "未指明商品；用于比较烟草核龄实践",
+      "family": "核龄实践",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "个人从业经历；未说明适用的具体商品、频率或全行业义务。"
+    },
+    {
+      "fact_id": "HAN2-12-F027",
+      "source_id": "HAN2",
+      "locator": "L1577",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Euan Stainbank，核龄建议段",
+      "quote": "Would the simple question not be, “Were you born before or after 1 January 2009?”",
+      "statement": "Euan Stainbank 建议以是否在2009年1月1日前或后出生来提问核龄；其问句未交代当日出生者。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "核龄建议",
+      "topics": [
+        "age",
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "execution",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F028",
+      "source_id": "HAN2",
+      "locator": "L1596",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，new clause 2段",
+      "quote": "I think that her new clause 2 would be a helpful addition to the Bill, and I should be amazed if the Minister did not embrace and adopt it. Perhaps it could be tabled as a Government amendment, but we may vote on it later. I am sure that the Government Whips will want to whip their Members to support it, because it is environmentally right, terribly sensible and entirely deliverable. It would oblige the industry to do the right thing and create filters that are biodegradable and which, as we heard earlier, are produced in immense numbers.",
+      "statement": "据 Sir John Hayes 介绍，Dame Caroline Dinenage 的 new clause 2 拟要求行业制造可生物降解的滤嘴。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草滤嘴",
+      "family": "new clause 2",
+      "topics": [
+        "environment",
+        "technical"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": "2025-03-26",
+      "actor": "滤嘴行业",
+      "action": "制造可生物降解的滤嘴",
+      "conditions": "关于塑料滤嘴的拟议新条款，详细范围未载",
+      "exceptions": "发言未列；未核条文及附件。",
+      "legal_status": "辩论中的提案描述，未证实通过或生效。"
+    },
+    {
+      "fact_id": "HAN2-12-F029",
+      "source_id": "HAN2",
+      "locator": "L1598",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，amendment 4段",
+      "quote": "I have mentioned amendment 4, in the name of the right hon. Member for East Antrim, which deals with this nonsense of the rolling age of consent. It is a straightforward amendment that proposes that the age of consent should be 21—a considerable increase on where we are now—and that retailers must observe that.",
+      "statement": "据 Sir John Hayes 介绍，East Antrim 议员 Sammy Wilson 提交的 amendment 4 拟用固定的21岁门槛替代滚动门槛，零售商须按该门槛售烟。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "amendment 4",
+      "topics": [
+        "age",
+        "retail",
+        "access"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": "2025-03-26",
+      "actor": "烟草零售商",
+      "action": "遵守拟定的21岁年龄门槛",
+      "conditions": "amendment 4 所述零售交易；未核修正案原文",
+      "exceptions": "发言未列；未核条文及附件。",
+      "legal_status": "辩论中的提案描述，未证实通过或生效。"
+    },
+    {
+      "fact_id": "HAN2-12-F030",
+      "source_id": "HAN2",
+      "locator": "L1607",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，John Slinger，营销对象争议段",
+      "quote": "Regarding the age of consent and the amendment calling for it to be raised to 21, does he not accept that the tobacco industry would merely target its immense marketing power on those who were over 21, and that that that could have a very bad effect on public health?",
+      "statement": "John Slinger 质疑改用21岁固定门槛是否会导致烟草业转向对21岁以上者营销；这是预测而非已观察到的结果。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "营销对象争议",
+      "topics": [
+        "age",
+        "advertising",
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F031",
+      "source_id": "HAN2",
+      "locator": "L1610",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，吸烟起始年龄段",
+      "quote": "The vast majority of smokers acquire the habit early in their lives.",
+      "statement": "Sir John Hayes 称，大多数吸烟者在年轻时养成习惯，未列起始年龄分布。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "吸烟起始年龄",
+      "topics": [
+        "age",
+        "health"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F032",
+      "source_id": "HAN2",
+      "locator": "L1610",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，家庭个案段",
+      "quote": "My father probably started smoking at 13. He gave up overnight when he was 75, because the price of Golden Virginia went up.",
+      "statement": "Sir John Hayes 回忆其父可能从13岁开始吸烟。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "家庭个案",
+      "topics": [
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "家庭回忆；开始年龄为估计。"
+    },
+    {
+      "fact_id": "HAN2-12-F033",
+      "source_id": "HAN2",
+      "locator": "L1610",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，价格与戒烟个案段",
+      "quote": "He gave up overnight when he was 75, because the price of Golden Virginia went up.",
+      "statement": "Sir John Hayes 称其父75岁时因 Golden Virginia 涨价而戒烟。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "价格与戒烟个案",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "家庭回忆，不能据此估算价格弹性。"
+    },
+    {
+      "fact_id": "HAN2-12-F034",
+      "source_id": "HAN2",
+      "locator": "L1612",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，学校执行反馈段",
+      "quote": "Headteachers and teachers tell me that it is something that they have to be religious in scrutinising, because these things can find their way into schools so easily—in someone’s bag, for instance.",
+      "statement": "Sir John Hayes 转述校长和教师的反馈：学生容易把雾化产品装在包里带入学校，因此需要持续检查。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "学校执行反馈",
+      "topics": [
+        "age",
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "execution",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议员转述校方人员反馈；学校数、地区和检查数据未载。"
+    },
+    {
+      "fact_id": "HAN2-12-F035",
+      "source_id": "HAN2",
+      "locator": "L1612",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，校园管控立场段",
+      "quote": "Rather as with mobile phones, we must enforce a ban on vapes in schools with rigour.",
+      "statement": "Sir John Hayes 主张严格执行校园雾化产品禁令；发言未指明禁令来源或覆盖哪些学校。",
+      "jurisdiction": "英国（UK）",
+      "product": "雾化产品",
+      "family": "校园管控立场",
+      "topics": [
+        "age",
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "execution",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F036",
+      "source_id": "HAN2",
+      "locator": "L1614",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，new clause 12段",
+      "quote": "On new clause 12, which stands in my name, I again find it hard to believe that the Government will not accept it willingly, because it simply says that we should review how effective the legislation is.",
+      "statement": "Sir John Hayes 称，他提出的 new clause 12 要求评估立法成效；发言未说明评估主体、期限或是否通过。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品及雾化产品",
+      "family": "new clause 12",
+      "topics": [
+        "feedback",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F037",
+      "source_id": "HAN2",
+      "locator": "L1625",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Tom Hayes，儿童人口占比段",
+      "quote": "Children make up one in five of our population,",
+      "statement": "Tom Hayes 称，儿童占人口的五分之一。",
+      "jurisdiction": "英国（UK）",
+      "product": "不适用（儿童人口背景）",
+      "family": "儿童人口占比",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2025-03-26",
+      "method": "辩论中援引的数值；未列原始调查、计算方法或误差范围。",
+      "value": 20,
+      "unit": "%（one in five 换算为20%）",
+      "period": "原文未载",
+      "population": "儿童；年龄界定未载",
+      "denominator": "发言中的 our population；未列人口基期及具体统计范围"
+    },
+    {
+      "fact_id": "HAN2-12-F038",
+      "source_id": "HAN2",
+      "locator": "L1625",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Tom Hayes，游乐场二手烟段",
+      "quote": "If a child is able to make their way into a playground, they are now subject to second-hand smoke, because to date there is no law to stop that.",
+      "statement": "Tom Hayes 称，辩论当时没有法律阻止儿童在游乐场接触二手烟；这不是对各法域及场地规则的独立核实。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "游乐场二手烟",
+      "topics": [
+        "age",
+        "environment"
+      ],
+      "chapters": [
+        "structure",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F039",
+      "source_id": "HAN2",
+      "locator": "L1625",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Tom Hayes，二手烟保护段",
+      "quote": "Does he agree with me that one of the great things about this Bill is that we are going to protect children against second-hand smoke and make sure that their health is better as a result?",
+      "statement": "Tom Hayes 将保护儿童免受二手烟危害列为法案目的。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "二手烟保护",
+      "topics": [
+        "age",
+        "health"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    },
+    {
+      "fact_id": "HAN2-12-F040",
+      "source_id": "HAN2",
+      "locator": "L1628",
+      "pinpoint": "Tobacco and Vapes Bill 辩论，Sir John Hayes，二手烟保护立场段",
+      "quote": "Rightly, as the hon. Gentleman says, we need to prevent their being affected by the smoking of others, so what he said is of course perfectly reasonable.",
+      "statement": "Sir John Hayes 赞同应防止年轻人受到他人吸烟影响。",
+      "jurisdiction": "英国（UK）",
+      "product": "烟草制品",
+      "family": "二手烟保护立场",
+      "topics": [
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": "2025-03-26",
+      "method": "议会发言记录；证明发言内容，不独立验证其判断。"
+    }
+  ],
+  "origin_id": "UK-House-of-Commons-Hansard-AB0F9438-782E-4884-AFFC-0E30C18D1E36",
+  "version_status": "uncertain",
+  "version_basis": "指定快照来源为英国下议院 Hansard，URL、标题及来源日期对应2025-03-26的 Tobacco and Vapes Bill 辩论。仅取得该记录的 L1531–L1632；它可证明当日发言，不证明修正案获通过或截至2026-12-22的法律状态。事实的 date 为辩论日，统计期间另列。",
+  "dataset_id": null,
+  "gap": "已核 L1531–L1632 全段，包括末段二手烟讨论。已提取提案描述、争议、地方及学校见闻和有口径的引述数值；未将程序性插话、修辞、假设性核龄场景或预期收益当作实绩。材料未附法案条文、new clause 2、amendment 4、new clause 12 原文、表决结果、后续法律及启动文书；无法据此确定各地适用范围、例外或截至截点的效力。未附死亡、NHS 成本、生产力损失、未税购买及儿童人口占比的原始数据或统计说明。"
+}

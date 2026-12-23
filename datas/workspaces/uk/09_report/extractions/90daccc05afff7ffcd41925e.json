@@ -1,0 +1,484 @@
+{
+  "Facts": [
+    {
+      "fact_id": "TAR_2_01",
+      "source_id": "TAR",
+      "locator": "L367",
+      "pinpoint": "税款说明（More information 前）",
+      "quote": "Whether excise study applies and at what rate does not depend on classification. The duty is set out by the Tobacco Products (Descriptions of Products) Order 2003.",
+      "statement": "按指南表述，商品归类不决定是否适用消费税（原文作 excise study）。",
+      "product": "指南所涉烟草产品（本段未细分）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对 GOV.UK 指南；原文作 excise study，结合后句 duty 理解为消费税，未核所引法令。"
+    },
+    {
+      "fact_id": "TAR_2_02",
+      "source_id": "TAR",
+      "locator": "L367",
+      "pinpoint": "税款说明（More information 前）",
+      "quote": "Whether excise study applies and at what rate does not depend on classification. The duty is set out by the Tobacco Products (Descriptions of Products) Order 2003.",
+      "statement": "按指南表述，商品归类不决定消费税税率（原文作 excise study）。",
+      "product": "指南所涉烟草产品（本段未细分）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对 GOV.UK 指南；原文作 excise study，结合后句 duty 理解为消费税，未核所引法令。"
+    },
+    {
+      "fact_id": "TAR_2_03",
+      "source_id": "TAR",
+      "locator": "L367",
+      "pinpoint": "税款说明（More information 前）",
+      "quote": "Whether excise study applies and at what rate does not depend on classification. The duty is set out by the Tobacco Products (Descriptions of Products) Order 2003.",
+      "statement": "指南将 Tobacco Products (Descriptions of Products) Order 2003 列为所述税款的依据。",
+      "product": "指南所涉烟草产品（本段未细分）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs",
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "observation",
+      "date": null,
+      "method": "逐句核对 GOV.UK 指南；原文作 excise study，结合后句 duty 理解为消费税，未核所引法令。"
+    },
+    {
+      "fact_id": "TAR_2_04",
+      "source_id": "TAR",
+      "locator": "L373",
+      "pinpoint": "More information",
+      "quote": "If this guidance does not cover your specific item in detail and you’re importing goods into Great Britain (England, Scotland, and Wales) you can search for it in the UK Integrated Online Tariff .",
+      "statement": "向大不列颠（英格兰、苏格兰和威尔士）进口且指南未详细涵盖该商品时，进口人可在 UK Integrated Online Tariff 中查询商品。",
+      "product": "指南涉及的进出口货物（不限于雾化产品）",
+      "jurisdiction": "UK — Great Britain (England, Scotland, and Wales)",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "family": "tariff",
+      "kind": "rule",
+      "date": null,
+      "actor": "进口人",
+      "conditions": "向大不列颠（英格兰、苏格兰和威尔士）进口且指南未详细涵盖该商品",
+      "action": "可在 UK Integrated Online Tariff 中查询商品",
+      "exceptions": "所给段落未列其他例外",
+      "legal_status": "指南所述操作口径；截至截点的法律效力未核实",
+      "event_type": "不适用，非日期事件"
+    },
+    {
+      "fact_id": "TAR_2_05",
+      "source_id": "TAR",
+      "locator": "L375-L377",
+      "pinpoint": "More information",
+      "quote": "If you’re importing goods into Northern Ireland from outside the UK and the EU, and the goods are:\n\nnot ‘at risk’ of onward movement to the EU, you should also use the UK Integrated Online Tariff",
+      "statement": "从英国和欧盟以外地区向北爱尔兰进口货物，且货物不属于有转运至欧盟风险（‘at risk’）的货物时，进口人应使用 UK Integrated Online Tariff。",
+      "product": "指南涉及的进出口货物（不限于雾化产品）",
+      "jurisdiction": "UK — Northern Ireland",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "family": "tariff",
+      "kind": "rule",
+      "date": null,
+      "actor": "进口人",
+      "conditions": "从英国和欧盟以外地区向北爱尔兰进口货物，且货物不属于有转运至欧盟风险（‘at risk’）的货物",
+      "action": "应使用 UK Integrated Online Tariff",
+      "exceptions": "所给段落未列其他例外",
+      "legal_status": "指南所述操作口径；截至截点的法律效力未核实",
+      "event_type": "不适用，非日期事件"
+    },
+    {
+      "fact_id": "TAR_2_06",
+      "source_id": "TAR",
+      "locator": "L375-L379",
+      "pinpoint": "More information",
+      "quote": "If you’re importing goods into Northern Ireland from outside the UK and the EU, and the goods are:\n\nnot ‘at risk’ of onward movement to the EU, you should also use the UK Integrated Online Tariff\n\nat risk of onward movement to the EU, you should use the Northern Ireland Online Tariff",
+      "statement": "从英国和欧盟以外地区向北爱尔兰进口货物，且货物存在转运至欧盟的风险时，进口人应使用 Northern Ireland Online Tariff。",
+      "product": "指南涉及的进出口货物（不限于雾化产品）",
+      "jurisdiction": "UK — Northern Ireland",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "family": "tariff",
+      "kind": "rule",
+      "date": null,
+      "actor": "进口人",
+      "conditions": "从英国和欧盟以外地区向北爱尔兰进口货物，且货物存在转运至欧盟的风险",
+      "action": "应使用 Northern Ireland Online Tariff",
+      "exceptions": "所给段落未列其他例外",
+      "legal_status": "指南所述操作口径；截至截点的法律效力未核实",
+      "event_type": "不适用，非日期事件"
+    },
+    {
+      "fact_id": "TAR_2_07",
+      "source_id": "TAR",
+      "locator": "L381",
+      "pinpoint": "More information",
+      "quote": "If this guidance does cover your item, you’ll still need to look up the full commodity code to use in your declaration on the appropriate Tariff.",
+      "statement": "指南已涵盖拟申报商品时，申报人仍须在适用税则中查找申报所用的完整商品编码。",
+      "product": "指南涉及的进出口货物（不限于雾化产品）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "family": "tariff",
+      "kind": "rule",
+      "date": null,
+      "actor": "申报人",
+      "conditions": "指南已涵盖拟申报商品",
+      "action": "仍须在适用税则中查找申报所用的完整商品编码",
+      "exceptions": "所给段落未列其他例外",
+      "legal_status": "指南所述操作口径；截至截点的法律效力未核实",
+      "event_type": "不适用，非日期事件"
+    },
+    {
+      "fact_id": "TAR_2_08",
+      "source_id": "TAR",
+      "locator": "L393-L394",
+      "pinpoint": "Updates to this page / 7 August 2023",
+      "quote": "7 August 2023 \nThis page has been updated under the sub-heading &#39;Electronic cigarettes and nicotine inhalers&#39;. It shows commodity code 2404 12 00 10, for nicotine cartridges and refills containing a preparation of nicotine intended to assist smokers to stop smoking.",
+      "statement": "指南更新了 Electronic cigarettes and nicotine inhalers 小节。",
+      "product": "含有旨在帮助吸烟者戒烟的尼古丁制剂的尼古丁烟弹及补充装（nicotine cartridges and refills）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "event",
+      "date": "2023-08-07",
+      "event_type": "指南更新",
+      "legal_status": "网页发布记录，不代表法规或税则生效日期"
+    },
+    {
+      "fact_id": "TAR_2_09",
+      "source_id": "TAR",
+      "locator": "L393-L394",
+      "pinpoint": "Updates to this page / 7 August 2023",
+      "quote": "7 August 2023 \nThis page has been updated under the sub-heading &#39;Electronic cigarettes and nicotine inhalers&#39;. It shows commodity code 2404 12 00 10, for nicotine cartridges and refills containing a preparation of nicotine intended to assist smokers to stop smoking.",
+      "statement": "据该次更新记录，含有旨在帮助吸烟者戒烟的尼古丁制剂的尼古丁烟弹及补充装对应商品编码 2404 12 00 10。",
+      "product": "含有旨在帮助吸烟者戒烟的尼古丁制剂的尼古丁烟弹及补充装（nicotine cartridges and refills）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "structure",
+        "features",
+        "duty",
+        "execution",
+        "dossiers"
+      ],
+      "family": "tariff",
+      "kind": "observation",
+      "date": "2023-08-07",
+      "commodity_code": "2404 12 00 10",
+      "method": "逐句核对 GOV.UK 指南更新记录；仅说明该次更新所载编码，未核税则正文。"
+    },
+    {
+      "fact_id": "TAR_2_10",
+      "source_id": "TAR",
+      "locator": "L396-L397",
+      "pinpoint": "Updates to this page / 30 March 2023",
+      "quote": "30 March 2023 \nUpdated to reflect the impact of new heading 2404 and two related new notes to chapter 24.",
+      "statement": "指南更新以反映新品目 2404 及第24章两条相关新注释的影响。",
+      "product": "品目 2404 及第24章相关商品",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "event",
+      "date": "2023-03-30",
+      "event_type": "指南更新",
+      "legal_status": "网页发布记录，不代表法规或税则生效日期"
+    },
+    {
+      "fact_id": "TAR_2_11",
+      "source_id": "TAR",
+      "locator": "L399-L400",
+      "pinpoint": "Updates to this page / 3 July 2019",
+      "quote": "3 July 2019 \nThis page has been updated with guidance on tobacco for heating",
+      "statement": "指南增加了关于加热用烟草（tobacco for heating）的指引。",
+      "product": "加热用烟草",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "event",
+      "date": "2019-07-03",
+      "event_type": "指南更新",
+      "legal_status": "网页发布记录，不代表法规或税则生效日期"
+    },
+    {
+      "fact_id": "TAR_2_12",
+      "source_id": "TAR",
+      "locator": "L402-L403",
+      "pinpoint": "Updates to this page / 18 January 2019",
+      "quote": "18 January 2019 \n&#39;Loose hand-rolling and pipe tobacco&#39; section has been updated with more information on cartridges and refills in water pipes.",
+      "statement": "指南在 Loose hand-rolling and pipe tobacco 小节增补了水烟管用烟弹及补充装的信息。",
+      "product": "水烟管用烟弹及补充装（cartridges and refills in water pipes）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "event",
+      "date": "2019-01-18",
+      "event_type": "指南更新",
+      "legal_status": "网页发布记录，不代表法规或税则生效日期"
+    },
+    {
+      "fact_id": "TAR_2_13",
+      "source_id": "TAR",
+      "locator": "L405-L406",
+      "pinpoint": "Updates to this page / 6 April 2017",
+      "quote": "6 April 2017 \nAdditional information added relating to unprocessed tobacco and smoking tobacco. Change to product number with regard to nicotine based hand gel. Change to heading number for nicotine patches. Change to heading number with regard to nicotine cartridge.",
+      "statement": "指南补充了未加工烟草和吸用烟草的信息。",
+      "product": "unprocessed tobacco and smoking tobacco",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "event",
+      "date": "2017-04-06",
+      "event_type": "指南更新",
+      "legal_status": "网页发布记录，不代表法规或税则生效日期"
+    },
+    {
+      "fact_id": "TAR_2_14",
+      "source_id": "TAR",
+      "locator": "L405-L406",
+      "pinpoint": "Updates to this page / 6 April 2017",
+      "quote": "6 April 2017 \nAdditional information added relating to unprocessed tobacco and smoking tobacco. Change to product number with regard to nicotine based hand gel. Change to heading number for nicotine patches. Change to heading number with regard to nicotine cartridge.",
+      "statement": "指南更改了含尼古丁手部凝胶的产品编号。",
+      "product": "nicotine based hand gel",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "event",
+      "date": "2017-04-06",
+      "event_type": "指南更新",
+      "legal_status": "网页发布记录，不代表法规或税则生效日期"
+    },
+    {
+      "fact_id": "TAR_2_15",
+      "source_id": "TAR",
+      "locator": "L405-L406",
+      "pinpoint": "Updates to this page / 6 April 2017",
+      "quote": "6 April 2017 \nAdditional information added relating to unprocessed tobacco and smoking tobacco. Change to product number with regard to nicotine based hand gel. Change to heading number for nicotine patches. Change to heading number with regard to nicotine cartridge.",
+      "statement": "指南更改了尼古丁贴片的品目号。",
+      "product": "nicotine patches",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "event",
+      "date": "2017-04-06",
+      "event_type": "指南更新",
+      "legal_status": "网页发布记录，不代表法规或税则生效日期"
+    },
+    {
+      "fact_id": "TAR_2_16",
+      "source_id": "TAR",
+      "locator": "L405-L406",
+      "pinpoint": "Updates to this page / 6 April 2017",
+      "quote": "6 April 2017 \nAdditional information added relating to unprocessed tobacco and smoking tobacco. Change to product number with regard to nicotine based hand gel. Change to heading number for nicotine patches. Change to heading number with regard to nicotine cartridge.",
+      "statement": "指南更改了尼古丁烟弹的品目号。",
+      "product": "nicotine cartridge",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "event",
+      "date": "2017-04-06",
+      "event_type": "指南更新",
+      "legal_status": "网页发布记录，不代表法规或税则生效日期"
+    },
+    {
+      "fact_id": "TAR_2_17",
+      "source_id": "TAR",
+      "locator": "L408-L409",
+      "pinpoint": "Updates to this page / 13 April 2016",
+      "quote": "13 April 2016 \nAmendments to commodity code 382490.",
+      "statement": "指南记录了对商品编码 382490 的修订。",
+      "product": "编码 382490 所涉商品（未指明品名）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "event",
+      "date": "2016-04-13",
+      "event_type": "指南更新",
+      "legal_status": "网页发布记录，不代表法规或税则生效日期"
+    },
+    {
+      "fact_id": "TAR_2_18",
+      "source_id": "TAR",
+      "locator": "L420-L421",
+      "pinpoint": "Updates to this page / 3 August 2012",
+      "quote": "3 August 2012 \nFirst published.",
+      "statement": "指南首次发布。",
+      "product": "指南所涉烟草产品（本段未细分）",
+      "jurisdiction": "UK",
+      "topics": [
+        "classification",
+        "customs"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "sources"
+      ],
+      "family": "tariff",
+      "kind": "event",
+      "date": "2012-08-03",
+      "event_type": "指南首发",
+      "legal_status": "网页发布记录，不代表法规或税则生效日期"
+    }
+  ],
+  "origin_id": "GOV.UK/guidance/classifying-tobacco",
+  "version_status": "uncertain",
+  "version_basis": "GOV.UK《Classifying tobacco for import and export》L385-L389 标示 Last updated: 7 August 2023，L393-L394 对应该次更新，L420-L421 载首次发布日期。未提供抓取日期、署名部门或截至 2026-12-22 的适用税则及版本沿革，不能验证截点适用性。",
+  "dataset_id": null,
+  "gap": "已读 L367-L554，提取消费税与归类关系、分地区查税则口径、申报编码及产品相关更新。L367 的 excise study 字样存疑；未见 L1-L366 及所引 2003 年法令、两套在线税则、第24章注释和转运风险判定标准。不可将戒烟制剂编码外推至一般雾化产品。未将 L369、L383 导航、L411-L418 联系信息及含义不明的编号变动、L423-L554 页尾链接和反馈界面作为产品政策事实。"
+}

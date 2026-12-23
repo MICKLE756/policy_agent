@@ -1,0 +1,255 @@
+{
+  "Facts": [
+    {
+      "fact_id": "F0ceae1bbcfef-1-1",
+      "source_id": "FA125",
+      "instrument_id": "UK-UKPGA-2026-c11@2026-03-18",
+      "locator": "L5",
+      "pinpoint": "s.125(1)",
+      "quote": "(1) A person who sells, offers for sale or otherwise deals in unstamped vaping products packaged for retail sale is liable to a penalty.",
+      "statement": "销售、要约出售或以其他方式经营已为零售而包装的未加印花雾化产品的人，须承担民事罚款责任。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售、要约出售或以其他方式经营已为零售而包装的未加印花雾化产品的人",
+      "action": "承担民事罚款责任",
+      "conditions": "产品未加印花且已为零售而包装；销售、要约出售或以其他方式经营，三者择一。",
+      "exceptions": "第125条节选未列例外；其他条款未核。",
+      "legal_status": "2026-03-18版本载有此条；截至2026-12-22的生效及修订状态未核实"
+    },
+    {
+      "fact_id": "F0ceae1bbcfef-1-2",
+      "source_id": "FA125",
+      "instrument_id": "UK-UKPGA-2026-c11@2026-03-18",
+      "locator": "L6-L8",
+      "pinpoint": "s.125(2)(a)–(b)",
+      "quote": "(2) The penalty under subsection (1) is the amount indicated in the table, to be determined by cross-referencing— &#xD;\n(a) the number of units in respect of which the penalty is imposed, and &#xD;\n(b) whether it is the first, second or further time that the person has been liable to a penalty under subsection (1) since the beginning of the relevant period.",
+      "statement": "第125(1)款罚款须按本次受罚单位数，以及该人自相关期间开始以来第几次依同款承担罚款责任，交叉查表确定。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售、要约出售或以其他方式经营已为零售而包装的未加印花雾化产品的人",
+      "action": "按数量与责任次数两项查表确定罚款",
+      "conditions": "产品未加印花且已为零售而包装；销售、要约出售或以其他方式经营，三者择一。",
+      "exceptions": "第125条节选未列例外；其他条款未核。",
+      "legal_status": "2026-03-18版本载有此条；截至2026-12-22的生效及修订状态未核实"
+    },
+    {
+      "fact_id": "F0ceae1bbcfef-1-3",
+      "source_id": "FA125",
+      "instrument_id": "UK-UKPGA-2026-c11@2026-03-18",
+      "locator": "L9",
+      "pinpoint": "s.125(2), table — column headings",
+      "quote": "| 1 to 99 units | 100 to 299 units | 300 to 499 units | 500 units or more |",
+      "statement": "第125(2)款罚款表将本次受罚单位数分为1至99、100至299、300至499及500以上（含500）四档。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售、要约出售或以其他方式经营已为零售而包装的未加印花雾化产品的人",
+      "action": "按受罚单位数分档",
+      "conditions": "产品未加印花且已为零售而包装；销售、要约出售或以其他方式经营，三者择一。用于确定第125(1)款罚款。",
+      "exceptions": "第125条节选未列例外；其他条款未核。",
+      "legal_status": "2026-03-18版本载有此条；截至2026-12-22的生效及修订状态未核实"
+    },
+    {
+      "fact_id": "F0ceae1bbcfef-1-4",
+      "source_id": "FA125",
+      "instrument_id": "UK-UKPGA-2026-c11@2026-03-18",
+      "locator": "L10",
+      "pinpoint": "s.125(2), table: First time × 1 to 99 units",
+      "quote": "First time | £2,500 | £5,000 | £7,500 | £10,000 |",
+      "statement": "依第125(1)款承担罚款责任者，在以本次责任发生日为末日的24个月内属首次承担该责任，且本次涉及1至99个单位时，罚款为£2,500。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售、要约出售或以其他方式经营已为零售而包装的未加印花雾化产品的人",
+      "action": "承担表定金额的民事罚款",
+      "conditions": "产品未加印花且已为零售而包装；销售、要约出售或以其他方式经营，三者择一。以本次承担责任之日为末日的24个月内，该人首次依第125(1)款承担责任；本次涉及1至99个单位（unit，按单独零售包装计）。",
+      "exceptions": "第125条节选未列例外；其他条款未核。",
+      "legal_status": "2026-03-18版本载有此条；截至2026-12-22的生效及修订状态未核实",
+      "value": 2500,
+      "unit": "GBP",
+      "table_header_fact_id": "FA125-F03"
+    },
+    {
+      "fact_id": "F0ceae1bbcfef-1-8",
+      "source_id": "FA125",
+      "instrument_id": "UK-UKPGA-2026-c11@2026-03-18",
+      "locator": "L11",
+      "pinpoint": "s.125(2), table: Second time × 1 to 99 units",
+      "quote": "Second time | £5,000 | £7,500 | £10,000 | £10,000 |",
+      "statement": "依第125(1)款承担罚款责任者，在以本次责任发生日为末日的24个月内属第二次承担该责任，且本次涉及1至99个单位时，罚款为£5,000。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售、要约出售或以其他方式经营已为零售而包装的未加印花雾化产品的人",
+      "action": "承担表定金额的民事罚款",
+      "conditions": "产品未加印花且已为零售而包装；销售、要约出售或以其他方式经营，三者择一。以本次承担责任之日为末日的24个月内，该人第二次依第125(1)款承担责任；本次涉及1至99个单位（unit，按单独零售包装计）。",
+      "exceptions": "第125条节选未列例外；其他条款未核。",
+      "legal_status": "2026-03-18版本载有此条；截至2026-12-22的生效及修订状态未核实",
+      "value": 5000,
+      "unit": "GBP",
+      "table_header_fact_id": "FA125-F03"
+    },
+    {
+      "fact_id": "F0ceae1bbcfef-1-12",
+      "source_id": "FA125",
+      "instrument_id": "UK-UKPGA-2026-c11@2026-03-18",
+      "locator": "L12",
+      "pinpoint": "s.125(2), table: Further time × 1 to 99 units",
+      "quote": "Further time | £7,500 | £10,000 | £10,000 | £10,000 |",
+      "statement": "依第125(1)款承担罚款责任者，在以本次责任发生日为末日的24个月内属第三次或之后承担该责任，且本次涉及1至99个单位时，罚款为£7,500。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售、要约出售或以其他方式经营已为零售而包装的未加印花雾化产品的人",
+      "action": "承担表定金额的民事罚款",
+      "conditions": "产品未加印花且已为零售而包装；销售、要约出售或以其他方式经营，三者择一。以本次承担责任之日为末日的24个月内，该人第三次或之后依第125(1)款承担责任；本次涉及1至99个单位（unit，按单独零售包装计）。",
+      "exceptions": "第125条节选未列例外；其他条款未核。",
+      "legal_status": "2026-03-18版本载有此条；截至2026-12-22的生效及修订状态未核实",
+      "value": 7500,
+      "unit": "GBP",
+      "table_header_fact_id": "FA125-F03"
+    },
+    {
+      "fact_id": "F0ceae1bbcfef-1-16",
+      "source_id": "FA125",
+      "instrument_id": "UK-UKPGA-2026-c11@2026-03-18",
+      "locator": "L14-L15",
+      "pinpoint": "s.125(3), “relevant period”",
+      "quote": "(3) For the purpose of determining a penalty under subsection (2)— &#xD;\n“ relevant period ” means the period of 24 months ending with the day on which the person becomes liable to the penalty being determined;",
+      "statement": "确定第125(2)款罚款时，“相关期间”（relevant period）是以当事人承担本次罚款责任之日为末日的24个月。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "relevant period"
+    },
+    {
+      "fact_id": "F0ceae1bbcfef-1-17",
+      "source_id": "FA125",
+      "instrument_id": "UK-UKPGA-2026-c11@2026-03-18",
+      "locator": "L17",
+      "pinpoint": "s.125(3), “unit”",
+      "quote": "“ unit ” means an amount of vaping product packaged for individual retail sale.",
+      "statement": "确定第125(2)款罚款时，一个“单位”（unit）指为单独零售而包装的一份雾化产品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "execution",
+        "dossiers",
+        "important-laws",
+        "structure"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "unit"
+    }
+  ]
+}

@@ -79,10 +79,10 @@ class ServiceTest(unittest.TestCase):
             with self.assertRaises(ValueError):s.ack(self.c,'MI09',n[0]['id'])
             s.ack(self.c,expert,n[0]['id']);self.assertFalse(s.notifications(self.c,expert,'test-appliance','US'))
     def test_pdf_parser(self):
-        import fitz
+        fitz = __import__('pytest').importorskip('fitz')
         p=self.d/'fixture.pdf';doc=fitz.open();page=doc.new_page();page.insert_text((50,70),'Fixture only: Steel housing.');page2=doc.new_page();doc.save(p);doc.close();l.register(self.c,'pdf',p,'test-appliance','US','product_text','tester','2026-12-02',root=self.d);self.c.commit();o=s.parse(self.c,'pdf','pdf');self.assertEqual(len(o['record_ids']),1);self.assertIn('page 2:',str(o['notes']));r=self.c.execute('SELECT locator,payload FROM records WHERE id=?',(o['record_ids'][0],)).fetchone();self.assertIn('page:1:block:1',r[0]);self.assertIn('Steel housing',r[1]);self.assertIn('bbox',r[1])
     def test_image_metadata_not_style(self):
-        from PIL import Image
+        Image = __import__('pytest').importorskip('PIL.Image')
         p=self.d/'fixture.png';Image.new('RGB',(20,30),'white').save(p);l.register(self.c,'img',p,'test-appliance','US','product_image','tester','2026-12-02',root=self.d);self.c.commit();o=s.parse(self.c,'img','image');r=json.loads(self.c.execute('SELECT payload FROM records WHERE id=?',(o['record_ids'][0],)).fetchone()[0]);self.assertEqual(r['state'],'vision_review_required');self.assertEqual((r['width'],r['height']),(20,30));self.assertFalse(self.c.execute('SELECT 1 FROM assertions WHERE record_id=?',(o['record_ids'][0],)).fetchone())
     def test_integrity(self):self.assertEqual(self.c.execute('PRAGMA integrity_check').fetchone()[0],'ok');self.assertFalse(self.c.execute('PRAGMA foreign_key_check').fetchall())
 

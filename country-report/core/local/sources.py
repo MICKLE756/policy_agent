@@ -8,7 +8,7 @@ import logging
 from collections import Counter
 from pathlib import Path
 
-from ..config import RAW_ROOT, intake_dir, profile_value
+from ..config import intake_dir, profile_value, snapshot_dir
 
 logger = logging.getLogger(__name__)
 
@@ -90,11 +90,10 @@ def ledger_for(country: str, plan: dict) -> dict:
     """
     path = intake_dir(country) / "ledger_sources.json"
     snapshot_ledger = False
-    if plan.get("snapshot"):
-        local = RAW_ROOT / country / plan["snapshot"] / "ledger_sources.json"
-        if local.is_file():
-            path = local
-            snapshot_ledger = True
+    local = snapshot_dir(country) / "ledger_sources.json"
+    if local.is_file():
+        path = local
+        snapshot_ledger = True
     if path.is_file():
         try:
             loaded = json.loads(path.read_text(encoding="utf-8"))
@@ -130,38 +129,70 @@ def ledger_for(country: str, plan: dict) -> dict:
 
 
 def resolve_snapshot(country: str, as_of: str) -> Path:
-    """快照解析（method.md 5.2 方案 A）：取 ≤ as_of 的最新下载快照目录。
+    """读取该国当前下载快照。截止日写在底账里，不按日期挑选目录。
 
-    日期目录名只记实际下载日，不承担截点语义——改 as_of、跨天补跑
-    不再需要改名或 junction。精确同名优先；其余按 ISO 日期解析比较，
-    非日期目录名（如 _archive）不参与。没有可用快照硬停。
+    底账截止日晚于报告截止日时硬停。没有可用正文时硬停。
     """
     import datetime as _dt
-    base = RAW_ROOT / country
-    exact = base / as_of
-    if exact.is_dir():
-        return exact
     try:
         cutoff = _dt.date.fromisoformat(as_of)
     except ValueError:
         raise SystemExit(f"{country} 的截止日期不是 ISO 日期：{as_of!r}") from None
-    candidates: list[tuple[_dt.date, Path]] = []
-    if base.is_dir():
-        for path in base.iterdir():
-            if not path.is_dir():
-                continue
+    root = snapshot_dir(country)
+    files = sorted(root.glob("*/extracted.txt")) if root.is_dir() else []
+    if not files:
+        dated = []
+        if root.is_dir():
+            for path in root.iterdir():
+                if not path.is_dir():
+                    continue
+                try:
+                    _dt.date.fromisoformat(path.name)
+                except ValueError:
+                    continue
+                dated.append(path.name)
+        extra = ""
+        if dated:
+            extra = f"。发现旧日期目录 {', '.join(sorted(dated))}，请先把内容上移到 {root}"
+        raise SystemExit(f"找不到 {country} 的当前下载快照：{root}{extra}")
+    ledger = root / "ledger_sources.json"
+    if ledger.is_file():
+        try:
+            recorded = str(json.loads(ledger.read_text(encoding="utf-8")).get("as_of") or "")
+        except (OSError, json.JSONDecodeError):
+            raise ValueError(f"底账损坏 {ledger}") from None
+        if recorded:
             try:
-                day = _dt.date.fromisoformat(path.name)
+                snap_day = _dt.date.fromisoformat(recorded)
             except ValueError:
-                continue
-            if day <= cutoff:
-                candidates.append((day, path))
-    if not candidates:
-        raise SystemExit(f"找不到 {country} 在 {as_of} 当天或之前的下载快照：{base}")
-    candidates.sort(key=lambda kv: kv[0])
-    chosen = candidates[-1][1]
-    if chosen.name != as_of:
-        logger.info("快照解析：as_of=%s → 下载快照 %s（≤ 截点最新）", as_of, chosen.name)
+                raise SystemExit(f"{country} 快照底账截止日期不是 ISO 日期：{recorded!r}") from None
+            if snap_day > cutoff:
+                raise SystemExit(
+                    f"{country} 当前快照截止日 {recorded} 晚于报告截止日 {as_of}。"
+                    "请先归档或恢复不晚于截止日的快照。"
+                )
+    return root
+
+
+def reuse_historical_snapshot(country: str, as_of: str) -> Path | None:
+    """全链下载前的快照选择（method.md 5.2）。
+
+    截止日等于运行日时返回 None，由调用方更新当前快照。
+    截止日早于运行日时复用当前快照；底账截止日晚于报告截止日或没有可用快照则硬停。
+    """
+    import datetime as _dt
+    today = _dt.date.today().isoformat()
+    if as_of >= today:
+        return None
+    try:
+        chosen = resolve_snapshot(country, as_of)
+    except SystemExit as exc:
+        raise SystemExit(
+            f"{country} 的截止日 {as_of} 早于运行日 {today}，且没有可用的当前下载快照。"
+            "历史报告复用当前快照，且快照底账截止日不得晚于报告截止日。"
+            "不写 default_as_of 时截点取运行日；需要旧版原文时先恢复已归档快照，再用 make_report 取证。"
+        ) from exc
+    logger.info("截点 %s 早于运行日 %s，复用当前快照 %s，跳过本轮下载", as_of, today, chosen)
     return chosen
 
 
@@ -170,7 +201,7 @@ def discover(country: str, as_of: str | None) -> dict:
 
     不依赖任何已有文件——每次运行重新发现，避免用到过期的
     ``sources.plan.json``。计划落盘只作审计留痕（见 :func:`save_plan`）。
-    快照目录经 :func:`resolve_snapshot` 解析（≤ as_of 最新），不要求精确同名。
+    快照目录经 :func:`resolve_snapshot` 解析为该国当前快照。
     """
     if not as_of:
         raise SystemExit(f"没有 {country} 的截止日期，无法分批取证")
@@ -194,7 +225,7 @@ def discover(country: str, as_of: str | None) -> dict:
         raise SystemExit(f"找不到原文：{root}")
 
     kept, stats = dedupe(files)
-    plan = {"country": country, "as_of": as_of, "snapshot": root.name,
+    plan = {"country": country, "as_of": as_of, "snapshot": country,
             "stats": stats, "batches": plan_batches(kept)}
 
     logger.info("原文 %s 份，去重后 %s 份，%s 批", stats["files"], stats["unique"], len(plan["batches"]))
@@ -215,7 +246,7 @@ def save_plan(plan: dict) -> Path:
     return path
 
 
-def coverage_from_facts(plan: dict, fact_jsons: list[Path]) -> dict:
+def coverage_from_facts(plan: dict, fact_jsons: list[Path], sources: dict | None = None) -> dict:
     """统计每个来源产出了多少条事实，供 ``coverage.json`` 与配额核对。
 
     用途：回答「哪几份原文其实没被读」。曾出现 17/31 个来源 0 事实而报告
@@ -235,7 +266,13 @@ def coverage_from_facts(plan: dict, fact_jsons: list[Path]) -> dict:
     for batch in plan.get("batches") or []:
         for item in batch.get("items") or []:
             sid = item.get("source_id") or item["name"].removesuffix(".txt")
-            rows.append({"source_id": sid, "facts": counts.get(sid, 0), "mode": item["mode"]})
+            row = {"source_id": sid, "facts": counts.get(sid, 0), "mode": item["mode"]}
+            if not row["facts"]:
+                source = (sources or {}).get(sid) or {}
+                reasons = [d.get("gap") for d in source.get("audit") or [] if d.get("gap")]
+                row["gap"] = reasons[0] if reasons else (
+                    "未能取得正文" if source.get("status") == "gap" else "已读材料未抽出事实")
+            rows.append(row)
     return {
         "sources": rows,
         "with_facts": sum(1 for r in rows if r["facts"]),
@@ -246,7 +283,7 @@ def coverage_from_facts(plan: dict, fact_jsons: list[Path]) -> dict:
 
 def default_as_of(country: str) -> str:
     """默认截止日期（method.md 6.1）：档案 ``default_as_of`` 不写 = 取运行日；
-    显式写日期 = 钉住既有数据截点（分步跨天补跑用），**写未来日期直接报错**
+    显式写过去日期 = 复用该截点及之前的已有快照，**写未来日期直接报错**
     （P19 机器防线：名义截点晚于数据实际截点属缺陷，报告只能披露兜底）。
     """
     import datetime as _dt

@@ -1,0 +1,470 @@
+{
+  "Facts": [
+    {
+      "fact_id": "NTS-1-001",
+      "source_id": "NTS",
+      "locator": "L61-L125",
+      "quote": "Value\n \nFor\n \nMoney\n \nfigures\n \nare\n \ncalculated\n \nby\n \ndetriment\n \nprevented\n \nagainst\n \nspent\n \nfrom\n \nthose\n \ngrants\n \nwhere\n \ndetriment\n \nfigures\n \nhave\n \nbeen\n \ncalculated\n \nand\n \ninclude\n \nrevenue\n \nvalue\n \nof\n \nseized\n \ntobacco\n \nand\n \nvalue\n \nof\n \nseized\n \nillicit\n \nvapes.",
+      "pinpoint": "Value For Money",
+      "statement": "NTS计算资金效益（Value For Money）时，仅就已计算损害额的拨款，将避免的损害额与支出比较。",
+      "method": "NTS年报自述的汇总口径，无法分离雾化产品贡献。",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "observation",
+      "family": "统计口径",
+      "date": null
+    },
+    {
+      "fact_id": "NTS-1-002",
+      "source_id": "NTS",
+      "locator": "L61-L125",
+      "quote": "Value\n \nFor\n \nMoney\n \nfigures\n \nare\n \ncalculated\n \nby\n \ndetriment\n \nprevented\n \nagainst\n \nspent\n \nfrom\n \nthose\n \ngrants\n \nwhere\n \ndetriment\n \nfigures\n \nhave\n \nbeen\n \ncalculated\n \nand\n \ninclude\n \nrevenue\n \nvalue\n \nof\n \nseized\n \ntobacco\n \nand\n \nvalue\n \nof\n \nseized\n \nillicit\n \nvapes.",
+      "pinpoint": "Value For Money",
+      "statement": "NTS的资金效益（Value For Money）指标计入查获的非法雾化产品的价值（value of seized illicit vapes）。",
+      "method": "NTS年报自述的汇总口径，无法分离雾化产品贡献。此处未说明估价方法。",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "product": "非法雾化产品（illicit vapes）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "observation",
+      "family": "统计口径",
+      "date": null
+    },
+    {
+      "fact_id": "NTS-1-003",
+      "source_id": "NTS",
+      "locator": "L139-L155",
+      "quote": "Between\n \nApril\n \n2025\n \nand\n \nMarch\n \n2026,\n \nNational\n \nTrading\n \nStandards:",
+      "pinpoint": "Annual Report 2025-2026，年度成果摘要，期间标题",
+      "statement": "National Trading Standards（NTS）年度成果摘要的统计期为2025年4月至2026年3月。",
+      "method": "依据摘要引导句界定下列项目的期间。",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "observation",
+      "family": "统计口径",
+      "date": null
+    },
+    {
+      "fact_id": "NTS-1-004",
+      "source_id": "NTS",
+      "locator": "L313-L327",
+      "quote": "Detained\n \n1,537,172\n \nillegal\n \nvapes\n \nat\n \nports,\n \nin\n \nEngland.",
+      "pinpoint": "Annual Report 2025-2026，年度成果摘要，Detained 项",
+      "statement": "2025年4月至2026年3月，NTS在英格兰口岸扣留了1,537,172件非法雾化产品。",
+      "method": "NTS年度执法记录汇总，仅限英格兰口岸扣留（detained），不等于最终没收；未载检查总量、违法类型或抽样方法。",
+      "topics": [
+        "customs",
+        "enforcement"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "product": "非法雾化产品（illegal vapes）",
+      "jurisdiction": "英国英格兰（England）",
+      "kind": "stat",
+      "family": "执法",
+      "date": null,
+      "period": "April 2025–March 2026",
+      "population": "NTS在英格兰口岸扣留的非法雾化产品",
+      "denominator": "不适用：总量而非比率",
+      "value": 1537172,
+      "unit": "件",
+      "context_fact_ids": [
+        "NTS-1-003"
+      ]
+    },
+    {
+      "fact_id": "NTS-1-005",
+      "source_id": "NTS",
+      "locator": "L313-L341",
+      "quote": "Detained\n \n1,537,172\n \nillegal\n \nvapes\n \nat\n \nports,\n \nin\n \nEngland.\n  \nThis\n \nhas\n \na\n \ntotal\n \nvalue\n \nof\n \n£9,535,170.",
+      "pinpoint": "Annual Report 2025-2026，年度成果摘要，Detained 项",
+      "statement": "2025年4月至2026年3月，NTS在英格兰口岸扣留的非法雾化产品总值为£9,535,170。",
+      "method": "NTS年度执法记录汇总，仅限英格兰口岸扣留（detained），不等于最终没收；未载检查总量、违法类型或抽样方法。未载估价基准。",
+      "topics": [
+        "customs",
+        "enforcement"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "product": "非法雾化产品（illegal vapes）",
+      "jurisdiction": "英国英格兰（England）",
+      "kind": "stat",
+      "family": "执法",
+      "date": null,
+      "period": "April 2025–March 2026",
+      "population": "NTS在英格兰口岸扣留的非法雾化产品",
+      "denominator": "不适用：总量而非比率",
+      "value": 9535170,
+      "unit": "GBP",
+      "context_fact_ids": [
+        "NTS-1-003"
+      ]
+    },
+    {
+      "fact_id": "NTS-1-006",
+      "source_id": "NTS",
+      "locator": "L380-L450",
+      "quote": "Money\n \nfigures\n \nare\n \ncalculated\n \nby\n \ndetriment\n \nprevented\n \nagainst\n \nspend\n \nfrom\n \nthose\n \ngrants\n \nwhere\n \ndetriment\n \nfigures\n \nhave\n \nbeen\n \ncalculated.\n  \nIt\n \nincludes\n \nRIT,\n \nE\n \nCrime,\n \nScams,\n \nNTG\n \nfunded\n \nwork,\n \nEAT,\n \nLAT,\n \nOfS,\n \nrevenue\n \nvalues\n \nof\n \ntobacco\n \nand\n \nvapes.",
+      "pinpoint": "年度成果摘要后 Money figures 说明",
+      "statement": "年度金额说明将烟草和雾化产品的收入价值（revenue values）计入综合金额。",
+      "method": "NTS年报自述的汇总口径，无法分离雾化产品贡献。未明确该术语与口岸扣留项的 total value 是否等同。",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "observation",
+      "family": "统计口径",
+      "date": null
+    },
+    {
+      "fact_id": "NTS-1-007",
+      "source_id": "NTS",
+      "locator": "L454-L472",
+      "quote": "NTS\n \nFunding\n \n2025/26\n \n \nTotal\n \nFunding\n \nReceived\n \n \nFunding\n \nBody\n \nPurpose",
+      "pinpoint": "Table 1- NTS Funding，表头",
+      "statement": "NTS Funding 2025/26表按收到的资金总额（Total Funding Received）、拨款机构（Funding Body）和用途（Purpose）列示。",
+      "method": "按表头与表题（L645-L651）识别列序，表题年度不替代行内资助期。",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "observation",
+      "family": "执法经费",
+      "date": null
+    },
+    {
+      "fact_id": "NTS-1-008",
+      "source_id": "NTS",
+      "locator": "L573-L607",
+      "quote": "£2,147,000\n \nDepartment\n \nfor\n \nHealth\n \nand\n \nSocial\n \nCare\n \nVaping\n \nenforcement\n \nand\n \ncompliance\n \nwork\n \n–\n \nfunding\n \nperiod\n \nJul\n \n23-Mar\n \n25",
+      "pinpoint": "Table 1- NTS Funding，Department for Health and Social Care 行",
+      "statement": "NTS在2025/26资金表列出Department for Health and Social Care用于雾化产品执法与合规工作的£2,147,000，行内资助期为2023年7月至2025年3月。",
+      "method": "按表1收到资金总额列摘录，采用该行明示资助期；未载到账日期或实际支出。",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "product": "雾化产品（vapes）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "stat",
+      "family": "执法经费",
+      "date": null,
+      "period": "Jul 23-Mar 25",
+      "population": "NTS雾化产品执法与合规工作专项资金",
+      "denominator": "不适用：总量而非比率",
+      "value": 2147000,
+      "unit": "GBP",
+      "context_fact_ids": [
+        "NTS-1-007"
+      ]
+    },
+    {
+      "fact_id": "NTS-1-009",
+      "source_id": "NTS",
+      "locator": "L1016-L1040",
+      "quote": "The\n \nNTS\n \nNational\n \nControl\n \nStrategy\n \nfor\n \n2025-26:\n  \nThis\n \nwas\n \npublished\n \nin\n \nJuly\n \n2025.",
+      "pinpoint": "The NTS National Control Strategy for 2025-26",
+      "statement": "NTS于2025年7月发布2025-26年度全国管控策略（National Control Strategy）。",
+      "method": "NTS年报转述，未核策略或评估原件；不证明法定义务。",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "structure",
+        "execution",
+        "outlook",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "event",
+      "family": "执法规划",
+      "date": "2025-07",
+      "event_type": "发布",
+      "legal_status": "机构工作文件发布，非立法生效"
+    },
+    {
+      "fact_id": "NTS-1-010",
+      "source_id": "NTS",
+      "locator": "L1016-L1066",
+      "quote": "The\n \nNTS\n \nNational\n \nControl\n \nStrategy\n \nfor\n \n2025-26:\n  \nThis\n \nwas\n \npublished\n \nin\n \nJuly\n \n2025.\n  \nIt\n \ninformed\n \nand\n \ndirected\n \nthe\n \nwork\n \nNTS\n \nfunds\n \nacross\n \nits\n \nkey\n \npriority\n \nareas.",
+      "pinpoint": "The NTS National Control Strategy for 2025-26",
+      "statement": "2025-26年度全国管控策略指导NTS在重点领域资助的工作。",
+      "method": "NTS年报转述，未核策略或评估原件；不证明法定义务。",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "observation",
+      "family": "执法",
+      "date": null
+    },
+    {
+      "fact_id": "NTS-1-011",
+      "source_id": "NTS",
+      "locator": "L1296-L1316",
+      "quote": "The\n \n2025\n \nNTS\n \nStrategic\n \nAssessment:\n  \nThis\n \nwas\n \nagreed\n \nin\n \nOctober\n \n2025.",
+      "pinpoint": "The 2025 NTS Strategic Assessment",
+      "statement": "NTS的2025年战略评估（Strategic Assessment）于2025年10月获议定。",
+      "method": "NTS年报转述，未核策略或评估原件；不证明法定义务。",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "structure",
+        "execution",
+        "outlook",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "event",
+      "family": "执法规划",
+      "date": "2025-10",
+      "event_type": "议定",
+      "legal_status": "机构工作文件议定，非立法生效"
+    },
+    {
+      "fact_id": "NTS-1-012",
+      "source_id": "NTS",
+      "locator": "L1296-L1366",
+      "quote": "The\n \n2025\n \nNTS\n \nStrategic\n \nAssessment:\n  \nThis\n \nwas\n \nagreed\n \nin\n \nOctober\n \n2025.\n  \nIt\n \nuses\n \ndata\n \nfrom\n \n01/04/24\n \nto\n \n31/03/25\n \nand\n \nidentifies\n \nthe\n \nNTS\n \nkey\n \nnational\n \nthreats,\n \nemerging\n \nissues,\n \nand\n \npriority\n \nareas\n \nfor\n \nthe\n \n2026/27\n \nNTS\n \nControl\n \nStrategy.",
+      "pinpoint": "The 2025 NTS Strategic Assessment",
+      "statement": "NTS的2025年战略评估使用2024年4月1日至2025年3月31日的数据，为2026/27年度管控策略（Control Strategy）识别全国主要威胁、新出现的问题和重点领域。",
+      "method": "NTS年报转述，未核策略或评估原件；不证明法定义务。",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "timeline",
+        "structure",
+        "execution",
+        "outlook",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "observation",
+      "family": "执法规划",
+      "date": null
+    },
+    {
+      "fact_id": "NTS-1-013",
+      "source_id": "NTS",
+      "locator": "L1368-L1402",
+      "quote": "These\n \nare\n \ndoorstep\n \ncrime\n \nand\n \ncold\n \ncalling,\n \nlettings\n \n(England\n \nonly),\n \nmass\n \nmarketing\n \nfraud/scams,\n \nthe\n \nimportation\n \nof\n \nillicit\n \nvapes",
+      "pinpoint": "The 2025 NTS Strategic Assessment，领域清单（脚注2前）",
+      "statement": "NTS在2026/27年度管控策略相关清单中列入非法雾化产品进口（the importation of illicit vapes），仅限英格兰。",
+      "method": "NTS年报转述，未核策略或评估原件；不证明法定义务。地域限定见脚注2后续文L1499-L1501。",
+      "topics": [
+        "customs",
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "summary",
+        "structure",
+        "execution",
+        "outlook",
+        "dossiers",
+        "sources"
+      ],
+      "product": "非法雾化产品（illicit vapes）",
+      "jurisdiction": "英国英格兰（England）",
+      "kind": "observation",
+      "family": "执法规划",
+      "date": null,
+      "context_fact_ids": [
+        "NTS-1-012",
+        "NTS-1-014"
+      ]
+    },
+    {
+      "fact_id": "NTS-1-014",
+      "source_id": "NTS",
+      "locator": "L1499-L1505",
+      "quote": "(England\n \nonly),\n \nillicit\n \ntobacco,",
+      "pinpoint": "The 2025 NTS Strategic Assessment，脚注2后续列",
+      "statement": "清单在非法雾化产品进口项后标注“England only”，随后另列非法烟草（illicit tobacco）。",
+      "method": "按L1394-L1402与此处列举顺序核对；中间L1404-L1494为PND检索脚注2，不是进口项正文。",
+      "topics": [
+        "customs",
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "sources"
+      ],
+      "product": "非法雾化产品（illicit vapes）",
+      "jurisdiction": "英国英格兰（England）",
+      "kind": "observation",
+      "family": "执法规划",
+      "date": null
+    },
+    {
+      "fact_id": "NTS-1-015",
+      "source_id": "NTS",
+      "locator": "L1539-L1591",
+      "quote": "eCrime\n \nand\n \nthe\n \nuse\n \nof\n \nsocial\n \nmedia/online\n \nplatforms,\n \nserious\n \n&\n \norganised\n \ncrime\n \nand\n \nthe\n \ncost\n \nof\n \nliving\n \ncrisis\n \nare\n \ncross\n \ncutting\n \nissues,\n \nimpacting\n \non\n \neach\n \npriority\n \narea.",
+      "pinpoint": "The 2025 NTS Strategic Assessment，cross cutting issues",
+      "statement": "NTS将电子犯罪（eCrime）及社交媒体或线上平台的使用（social media/online platforms）列为影响各重点领域的跨领域问题。",
+      "method": "NTS年报转述，未核策略或评估原件；不证明法定义务。未量化对雾化产品的单独影响。",
+      "topics": [
+        "online",
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "observation",
+      "family": "执法规划",
+      "date": null,
+      "context_fact_ids": [
+        "NTS-1-012"
+      ]
+    },
+    {
+      "fact_id": "NTS-1-016",
+      "source_id": "NTS",
+      "locator": "L1539-L1591",
+      "quote": "eCrime\n \nand\n \nthe\n \nuse\n \nof\n \nsocial\n \nmedia/online\n \nplatforms,\n \nserious\n \n&\n \norganised\n \ncrime\n \nand\n \nthe\n \ncost\n \nof\n \nliving\n \ncrisis\n \nare\n \ncross\n \ncutting\n \nissues,\n \nimpacting\n \non\n \neach\n \npriority\n \narea.",
+      "pinpoint": "The 2025 NTS Strategic Assessment，cross cutting issues",
+      "statement": "NTS将严重及有组织犯罪（serious & organised crime）列为影响各重点领域的跨领域问题。",
+      "method": "NTS年报转述，未核策略或评估原件；不证明法定义务。未量化对雾化产品的单独影响。",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "observation",
+      "family": "执法规划",
+      "date": null,
+      "context_fact_ids": [
+        "NTS-1-012"
+      ]
+    },
+    {
+      "fact_id": "NTS-1-017",
+      "source_id": "NTS",
+      "locator": "L1539-L1591",
+      "quote": "eCrime\n \nand\n \nthe\n \nuse\n \nof\n \nsocial\n \nmedia/online\n \nplatforms,\n \nserious\n \n&\n \norganised\n \ncrime\n \nand\n \nthe\n \ncost\n \nof\n \nliving\n \ncrisis\n \nare\n \ncross\n \ncutting\n \nissues,\n \nimpacting\n \non\n \neach\n \npriority\n \narea.",
+      "pinpoint": "The 2025 NTS Strategic Assessment，cross cutting issues",
+      "statement": "NTS将生活成本危机（cost of living crisis）列为影响各重点领域的跨领域问题。",
+      "method": "NTS年报转述，未核策略或评估原件；不证明法定义务。未量化对雾化产品的单独影响。",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "execution",
+        "outlook",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "observation",
+      "family": "执法规划",
+      "date": null,
+      "context_fact_ids": [
+        "NTS-1-012"
+      ]
+    },
+    {
+      "fact_id": "NTS-1-018",
+      "source_id": "NTS",
+      "locator": "L1593-L1633",
+      "quote": "NTS\n \nwill\n \nalso\n \nundertake\n \nwork\n \non\n \nspecific\n \nactivities,\n \nwhere\n \ndirect\n \nfunding\n \nis\n \nprovided\n \nfor\n \na\n \nprogramme\n \nof\n \nwork\n \nto\n \nbe\n \ndelivered.",
+      "pinpoint": "The 2025 NTS Strategic Assessment，专项工作说明",
+      "statement": "NTS表示，如工作项目获得直接资助，也将开展相应专项活动。",
+      "method": "NTS年报转述，未核策略或评估原件；不证明法定义务。未指明具体雾化项目。",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "structure",
+        "execution",
+        "outlook",
+        "sources"
+      ],
+      "product": "跨品类（包括雾化产品，非雾化专项）",
+      "jurisdiction": "英国（UK；项目覆盖地区未细分）",
+      "kind": "observation",
+      "family": "执法规划",
+      "date": null
+    }
+  ],
+  "origin_id": "National Trading Standards|Annual Report 2025-2026",
+  "version_status": "uncertain",
+  "version_basis": "L1-L11标明ANNUAL REPORT 2025-2026 Version 2，L139-L155载明National Trading Standards及年度期间，来源网址文件名含v2。输入未载发布日期、修订记录或截至2026-12-22的版本确认，快照末句不完整。",
+  "dataset_id": null,
+  "gap": "已读L1-L1680，提取雾化产品扣留量与价值、经费、统计口径和执法规划。未将跨品类损害金额、定罪、网站处置、表2情报总数、非法烟草检查或其他行业拨款归为雾化执法。L657-L685脚注1限于赔偿项。L1636起Report Fraud段落截断，后文及附件未提供。待核完整年报与版本记录、口岸扣留明细和估价依据、表1年度与行内资助期差异、2025年战略评估及2026/27管控策略原件。"
+}

@@ -1,0 +1,1647 @@
+{
+  "Facts": [
+    {
+      "fact_id": "UKIA-4-001",
+      "source_id": "UKIA",
+      "locator": "L560-L561",
+      "pinpoint": "§23 前段末",
+      "quote": "Reusable vapes have a  \nmore modular design with removable batteries and are easier to recycle.",
+      "statement": "评估认为，可重复使用电子烟采用模块化设计和可拆卸电池，比一次性产品更易回收。",
+      "jurisdiction": "英国（UK）",
+      "product": "可重复使用电子烟（reusable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-002",
+      "source_id": "UKIA",
+      "locator": "L563-L565",
+      "pinpoint": "§23",
+      "quote": "23. As a result of the lack of recycling of disposable vapes, the critical materials within them are \nlost forever when they are disposed of.",
+      "statement": "评估指出，丢弃而未回收的一次性电子烟会造成其中关键材料永久损失。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-003",
+      "source_id": "UKIA",
+      "locator": "L564-L566",
+      "pinpoint": "§23",
+      "quote": "There are many valuable materials inside the \nbatteries that can be reused if recycled properly, including lithium. Once recovered, the \nmaterials can be reused in other things, like electronics or to produce new batteries.",
+      "statement": "妥善回收的电池材料（包括锂）可用于其他电子产品或新电池。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-004",
+      "source_id": "UKIA",
+      "locator": "L566-L569",
+      "pinpoint": "§23；注40",
+      "quote": "It is \nestimated that as much as 10 tonnes of lithium is lost each year when disposable vapes are \nthrown away in the UK, which could be used to make other batteries, including those for \nelectric vehicles. 40",
+      "statement": "据评估所引估计，英国每年因丢弃一次性电子烟而损失的锂可多达10吨。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每年；基准年份未载",
+      "population": "英国丢弃的一次性电子烟中的锂",
+      "denominator": "不适用：绝对量，不是比例。",
+      "value": 10,
+      "unit": "吨锂/年（上限估计）",
+      "method": "转引 Recycle Your Electricals；未载称重或推算方法。"
+    },
+    {
+      "fact_id": "UKIA-4-005",
+      "source_id": "UKIA",
+      "locator": "L571-L572",
+      "pinpoint": "§24；注41",
+      "quote": "24. Disposable vapes are a prime example of a linear economy, whereby they are built without \nfully considering their potential longevity and follow the “make, use, dispose” approach. 41",
+      "statement": "评估以一次性电子烟为线性经济实例：产品按“制造、使用、丢弃”设计，未充分考虑延长使用寿命。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-006",
+      "source_id": "UKIA",
+      "locator": "L573-L574",
+      "pinpoint": "§24",
+      "quote": "Disposable vapes pose several barriers to circularity whereby even if they are recycled, it \nmay not seem efficient to do so due to the cost of recycling them.",
+      "statement": "评估指出，即使可以回收一次性电子烟，回收成本也可能使其缺乏经济性。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-007",
+      "source_id": "UKIA",
+      "locator": "L574-L575",
+      "pinpoint": "§24",
+      "quote": "Reusable alternatives \nexist and are not commonly littered.",
+      "statement": "评估称，可重复使用的替代品不常被随意丢弃。",
+      "jurisdiction": "英国（UK）",
+      "product": "可重复使用电子烟（reusable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-008",
+      "source_id": "UKIA",
+      "locator": "L575-L576",
+      "pinpoint": "§24；注42",
+      "quote": "Reusable vape batteries can typically last through \nhundreds of charge cycles, usually somewhere in the region of around 300 charge cycles 42",
+      "statement": "评估引述的典型可重复使用电子烟电池寿命约为300个充电循环。",
+      "jurisdiction": "英国（UK）",
+      "product": "可重复使用电子烟（reusable vapes）",
+      "family": "产品规格",
+      "topics": [
+        "technical",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "典型使用寿命；年份未载",
+      "population": "可重复使用电子烟电池",
+      "denominator": "不适用：绝对量，不是比例。",
+      "value": 300,
+      "unit": "次充电循环/电池（约）",
+      "method": "转引 The Electronic Cigarette Company 指南；未载测试条件。"
+    },
+    {
+      "fact_id": "UKIA-4-009",
+      "source_id": "UKIA",
+      "locator": "L575-L578",
+      "pinpoint": "§24",
+      "quote": "Reusable vape batteries can typically last through \nhundreds of charge cycles, usually somewhere in the region of around 300 charge cycles 42  \nmeaning that the vape will last anywhere from several months to over a year for most vape \nusers.",
+      "statement": "评估据电池循环寿命估计，对大多数使用者，可重复使用电子烟可用数月至一年以上。",
+      "jurisdiction": "英国（UK）",
+      "product": "可重复使用电子烟（reusable vapes）",
+      "family": "产品规格",
+      "topics": [
+        "technical",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-010",
+      "source_id": "UKIA",
+      "locator": "L580-L581",
+      "pinpoint": "§25",
+      "quote": "25. More generally, there are negative externalities associated with critical raw material \nextraction of lithium and production of disposable vapes.",
+      "statement": "评估认为，开采锂和生产一次性电子烟均涉及负外部性。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-011",
+      "source_id": "UKIA",
+      "locator": "L601",
+      "pinpoint": "§25（续上页）",
+      "quote": "relies on non-renewable resources",
+      "statement": "评估指出，一次性电子烟生产依赖不可再生资源。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-012",
+      "source_id": "UKIA",
+      "locator": "L601",
+      "pinpoint": "§25（续上页）",
+      "quote": "relies on non-renewable resources and generates greenhouse gas emissions.",
+      "statement": "评估指出，一次性电子烟生产产生温室气体排放。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-013",
+      "source_id": "UKIA",
+      "locator": "L601-L604",
+      "pinpoint": "§25；注43",
+      "quote": "The UK’s \nCritical Minerals Strategy,43  published in 2022, sets out an approach to improve the \nresilience of critical mineral supply chains to increase the security of supply and action plan \nto best conserve critical raw materials.",
+      "statement": "英国于2022年发布《关键矿产战略》（Critical Minerals Strategy），旨在增强关键矿产供应链韧性。",
+      "jurisdiction": "英国（UK）",
+      "product": "关键矿产（含电子烟电池用锂）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2022",
+      "event_type": "战略发布",
+      "legal_status": "已发布战略；非产品义务"
+    },
+    {
+      "fact_id": "UKIA-4-014",
+      "source_id": "UKIA",
+      "locator": "L604-L606",
+      "pinpoint": "§25；注43",
+      "quote": "The strategy commits Defra to explore regulatory \ninterventions to promote reuse, recycling, and recovery of critical minerals.",
+      "statement": "《关键矿产战略》要求 Defra 探索促进关键矿产再使用、回收及回收利用的监管干预措施；本段未称已出台措施。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "outlook"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-015",
+      "source_id": "UKIA",
+      "locator": "L606-L609",
+      "pinpoint": "§25",
+      "quote": "The resources \nused to make disposable vapes, including oil for plastic casing and metals like copper and \nlithium, could be better used in the manufacture of other products, like lithium being used in \nthe creation of batteries for electric vehicles.",
+      "statement": "评估认为，用于一次性电子烟的石油、铜和锂等资源可用于其他产品，例如电动汽车电池。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-016",
+      "source_id": "UKIA",
+      "locator": "L613-L614",
+      "pinpoint": "§26；注44",
+      "quote": "26. Vapes were invented in China in 2003",
+      "statement": "据评估回顾，电子烟于2003年在中国发明。",
+      "jurisdiction": "中国（China）",
+      "product": "电子烟（vapes）",
+      "family": "市场",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2003",
+      "event_type": "产品发明",
+      "legal_status": "不适用：产品历史"
+    },
+    {
+      "fact_id": "UKIA-4-017",
+      "source_id": "UKIA",
+      "locator": "L613-L614",
+      "pinpoint": "§26；注44",
+      "quote": "26. Vapes were invented in China in 2003 and first introduced in the UK in 2005 (then more \ncommonly known as electronic cigarettes or e-cigarettes).44",
+      "statement": "据评估回顾，电子烟于2005年首次引入英国。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2005",
+      "event_type": "市场引入",
+      "legal_status": "不适用：市场事件"
+    },
+    {
+      "fact_id": "UKIA-4-018",
+      "source_id": "UKIA",
+      "locator": "L614-L616",
+      "pinpoint": "§26；注45",
+      "quote": "Since then, the vaping market \nhas boomed with an influx of new devices, including disposable vapes, vape pens, pod \nvapes and box modes, available across many brands.45",
+      "statement": "评估列举英国多品牌市场的新设备类型，包括 disposable vapes、vape pens、pod vapes 和原文所称 box modes。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-019",
+      "source_id": "UKIA",
+      "locator": "L616-L618",
+      "pinpoint": "§26",
+      "quote": "The opacity and frequent changes, \nin addition to the diversity of companies involved in the importation and distribution, makes \nthe UK vape market complex to understand.",
+      "statement": "评估称，进口和分销参与者多样、市场不透明且变化频繁，使英国电子烟市场难以掌握。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场",
+      "topics": [
+        "market",
+        "customs"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "duty",
+        "inventory"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-020",
+      "source_id": "UKIA",
+      "locator": "L618-L619",
+      "pinpoint": "§26",
+      "quote": "Low barriers to entry allow new and \nopportunistic companies to import vape products.",
+      "statement": "评估认为，较低的进入门槛使新企业及寻求短期机会的企业能够进口电子烟产品。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场",
+      "topics": [
+        "market",
+        "customs"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "duty",
+        "inventory"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-021",
+      "source_id": "UKIA",
+      "locator": "L619-L621",
+      "pinpoint": "§26",
+      "quote": "The innovation and the development of \nnew types of vaping products provides opportunities for new entrants to satisfy demand for \nnovel and innovative products.",
+      "statement": "评估认为，新型电子烟开发给新进入企业提供了满足新产品需求的机会。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-022",
+      "source_id": "UKIA",
+      "locator": "L621-L623",
+      "pinpoint": "§26；注46",
+      "quote": "The market has grown rapidly and is likely to continue \ndeveloping, with a high number of new entrants bringing products to the UK market and a \nrange of retail channels bringing products to consumers. 46",
+      "statement": "评估描述英国电子烟市场迅速增长，有众多新进入者及多种零售渠道，并预计市场可能继续发展。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场",
+      "topics": [
+        "market",
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-023",
+      "source_id": "UKIA",
+      "locator": "L625-L626",
+      "pinpoint": "§27；注47",
+      "quote": "27. In 2022, it was estimated that nearly 14 million disposable vapes were bought each month, \nequating to 167.5 million a year. 47",
+      "statement": "2022年英国每月购买的一次性电子烟估计接近1400万支。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "市场",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022年",
+      "population": "英国一次性电子烟购买量",
+      "denominator": "不适用：绝对量，不是比例。",
+      "value": 14000000,
+      "unit": "支/月（接近）",
+      "method": "Material Focus (2022) 估计；million 按百万换算，月度近似值与原文年化值分别保留。"
+    },
+    {
+      "fact_id": "UKIA-4-024",
+      "source_id": "UKIA",
+      "locator": "L625-L626",
+      "pinpoint": "§27；注47",
+      "quote": "27. In 2022, it was estimated that nearly 14 million disposable vapes were bought each month, \nequating to 167.5 million a year. 47",
+      "statement": "评估将2022年英国一次性电子烟购买量折合为每年1.675亿支。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "市场",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2022",
+      "period": "2022年",
+      "population": "英国一次性电子烟购买量",
+      "denominator": "不适用：绝对量，不是比例。",
+      "value": 167500000,
+      "unit": "支/年",
+      "method": "Material Focus (2022) 估计；million 按百万换算，月度近似值与原文年化值分别保留。"
+    },
+    {
+      "fact_id": "UKIA-4-025",
+      "source_id": "UKIA",
+      "locator": "L626-L628",
+      "pinpoint": "§27；注48",
+      "quote": "The annual figure more than doubled in 2023, where it \nwas estimated that 360 million disposable vapes were placed on the UK market,48",
+      "statement": "评估援引估计，2023年英国市场投放的一次性电子烟为3.6亿支；原文用的是投放量，而非零售成交量。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "市场",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": "2023",
+      "period": "2023年",
+      "population": "英国市场投放的一次性电子烟",
+      "denominator": "不适用：绝对量，不是比例。",
+      "value": 360000000,
+      "unit": "支/年",
+      "method": "Material Focus (2023) 估计；360 million 换算为支。"
+    },
+    {
+      "fact_id": "UKIA-4-026",
+      "source_id": "UKIA",
+      "locator": "L628-L633",
+      "pinpoint": "§27；注49",
+      "quote": "By \nprojecting the 2023 figure forward, it is predicted that by 2030 the number of disposable \nvapes placed on the UK market per year could rise to around 1 billion. This assumes that \nconsumption will continue to increase but at a declining rate relative to the rapid growth seen \nover the last couple of years, in the absence of any policy interventions targeted at \ndisposable vapes.49",
+      "statement": "若无针对一次性电子烟的政策干预，且消费继续增长但增速放缓，评估预计到2030年英国年投放量可能约为10亿支。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "市场",
+      "topics": [
+        "market",
+        "outlook"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2030年（情景预测）",
+      "population": "英国市场年度一次性电子烟投放量",
+      "denominator": "不适用：绝对量，不是比例。",
+      "value": 1000000000,
+      "unit": "支/年（约；预测）",
+      "method": "以2023年数字外推；1 billion 换算为支。注49指向 Eunomia (2023)，非实测。"
+    },
+    {
+      "fact_id": "UKIA-4-027",
+      "source_id": "UKIA",
+      "locator": "L635-L637",
+      "pinpoint": "§28",
+      "quote": "28. Though it could be argued that users of disposable vapes will switch to reusables because \nthey are cheaper in the longer term, this will not be true for all users, especially those using \nthese devices more casually in social settings and not as a means to quit smoking.",
+      "statement": "评估认为，可重复使用产品虽长期成本较低，但并非所有一次性电子烟使用者都会转换，尤其是社交场合偶尔使用而非为戒烟者。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "市场",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-028",
+      "source_id": "UKIA",
+      "locator": "L637-L640",
+      "pinpoint": "§28",
+      "quote": "In regard \nto youth vaping, these users are not incentivised to limit their use and switch to reusable \nalternatives. If these users cannot take disposable vapes home or if they get confiscated, \nthey are cheap and easy to replace.",
+      "statement": "评估指出，青少年若不能把产品带回家或产品被没收，一次性电子烟价格低且易替换，削弱转换至可重复使用产品的动机。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "age",
+        "market"
+      ],
+      "chapters": [
+        "features",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-029",
+      "source_id": "UKIA",
+      "locator": "L640-L641",
+      "pinpoint": "§28",
+      "quote": "Disposable vapes have a very low upfront cost, which \nmakes them more accessible to experimental users and those with limited money to spend.",
+      "statement": "评估认为，一次性电子烟的初始购买成本低，使尝试者及预算有限者更易获得。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "市场",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-030",
+      "source_id": "UKIA",
+      "locator": "L662-L664",
+      "pinpoint": "§29",
+      "quote": "29. An increase in consumption is concerning as this will lead to an increase in the absolute \nnumber of those that are incorrectly disposed, thereby leading to greater environmental \nharm.",
+      "statement": "评估预计消费增长会增加不当处置的绝对数量，进而加大环境损害。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-031",
+      "source_id": "UKIA",
+      "locator": "L664-L666",
+      "pinpoint": "§29",
+      "quote": "Additionally, there will be an increased demand for these devices leading to greater \nenvironmental harm associated with raw material extraction and the production of \ndisposable vapes.",
+      "statement": "评估预计，设备需求上升会加大原材料开采及生产环节的环境损害。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-032",
+      "source_id": "UKIA",
+      "locator": "L668-L670",
+      "pinpoint": "§30",
+      "quote": "30. The UK vape market is challenging to understand, with stakeholders from across the \nindustry uncertain as to the overall size of the market. Large parts of the market are illicit, \nand not accurately recorded",
+      "statement": "行业相关方难以确定英国电子烟市场总规模；评估称非法部分记录不准确。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场",
+      "topics": [
+        "market",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-033",
+      "source_id": "UKIA",
+      "locator": "L669-L671",
+      "pinpoint": "§30；注50",
+      "quote": "with it being estimated that the illegal vape market is \ncomparable in size to the legal vape market by industry stakeholders.50",
+      "statement": "行业相关方估计英国非法电子烟市场与合法市场规模相当；评估未给出可换算的份额。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "市场",
+      "topics": [
+        "market",
+        "enforcement"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "转述 Eunomia (2023) 所引行业估计；规模指标及样本不明。"
+    },
+    {
+      "fact_id": "UKIA-4-034",
+      "source_id": "UKIA",
+      "locator": "L672-L675",
+      "pinpoint": "§30；注51–52（注51指向 regulation 36）",
+      "quote": "regulations currently in place for vapes under the Tobacco and Related Products \nRegulations 2016 (TRPR). 51  Under these regulations, disposable vapes must contain no \nmore than 2ml of e-liquid (approximately 600 ‘puffs’) and a maximum nicotine strength of \n20mg/ml. 52",
+      "statement": "按评估对《The Tobacco and Related Products Regulations 2016》（TRPR）的概述，一次性电子烟烟液不得超过2毫升；评估将其近似为600口，不是独立的法定口数上限。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "产品规格",
+      "topics": [
+        "technical",
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers",
+        "execution",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "instrument_id": "UK-SI-2016-507@version-uncertain",
+      "actor": "受 TRPR 产品要求约束者；本段未细分",
+      "action": "限制烟液容量",
+      "conditions": "评估所述一次性电子烟；具体法定产品范围未核",
+      "exceptions": "评估未载；法规正文未核",
+      "legal_status": "评估称在当时已实施；截至研究截点的版本未核",
+      "value": 2,
+      "unit": "ml"
+    },
+    {
+      "fact_id": "UKIA-4-035",
+      "source_id": "UKIA",
+      "locator": "L672-L675",
+      "pinpoint": "§30；注51–52（注51指向 regulation 36）",
+      "quote": "regulations currently in place for vapes under the Tobacco and Related Products \nRegulations 2016 (TRPR). 51  Under these regulations, disposable vapes must contain no \nmore than 2ml of e-liquid (approximately 600 ‘puffs’) and a maximum nicotine strength of \n20mg/ml. 52",
+      "statement": "按评估对《The Tobacco and Related Products Regulations 2016》（TRPR）的概述，一次性电子烟尼古丁浓度最高为20毫克/毫升。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "产品规格",
+      "topics": [
+        "technical",
+        "access",
+        "enforcement"
+      ],
+      "chapters": [
+        "features",
+        "inventory",
+        "dossiers",
+        "execution",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "instrument_id": "UK-SI-2016-507@version-uncertain",
+      "actor": "受 TRPR 产品要求约束者；本段未细分",
+      "action": "限制尼古丁浓度",
+      "conditions": "评估所述一次性电子烟；具体法定产品范围未核",
+      "exceptions": "评估未载；法规正文未核",
+      "legal_status": "评估称在当时已实施；截至研究截点的版本未核",
+      "value": 20,
+      "unit": "mg/ml"
+    },
+    {
+      "fact_id": "UKIA-4-036",
+      "source_id": "UKIA",
+      "locator": "L675-L676",
+      "pinpoint": "§30",
+      "quote": "Despite these limits, there is evidence that a significant number of illegal \nproducts above this limit are being sold.",
+      "statement": "评估称有证据显示，市场上有相当数量超出限值的非法产品在售，但本段未量化。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "market"
+      ],
+      "chapters": [
+        "execution",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-037",
+      "source_id": "UKIA",
+      "locator": "L676-L678",
+      "pinpoint": "§30；注53",
+      "quote": "The most common forms of illegal vapes include \nthose having tank sizes larger than the legal limit, those exceeding the legal nicotine \nstrength, and those containing banned ingredients.53",
+      "statement": "评估将储液罐容量超限列为常见非法电子烟情形之一，并非要求三项同时成立。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "technical"
+      ],
+      "chapters": [
+        "execution",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-038",
+      "source_id": "UKIA",
+      "locator": "L676-L678",
+      "pinpoint": "§30；注53",
+      "quote": "The most common forms of illegal vapes include \nthose having tank sizes larger than the legal limit, those exceeding the legal nicotine \nstrength, and those containing banned ingredients.53",
+      "statement": "评估将尼古丁浓度超限列为常见非法电子烟情形之一，并非要求三项同时成立。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "technical"
+      ],
+      "chapters": [
+        "execution",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-039",
+      "source_id": "UKIA",
+      "locator": "L676-L678",
+      "pinpoint": "§30；注53",
+      "quote": "The most common forms of illegal vapes include \nthose having tank sizes larger than the legal limit, those exceeding the legal nicotine \nstrength, and those containing banned ingredients.53",
+      "statement": "评估将含有被禁成分列为常见非法电子烟情形之一，并非要求三项同时成立。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "technical"
+      ],
+      "chapters": [
+        "execution",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-040",
+      "source_id": "UKIA",
+      "locator": "L678-L680",
+      "pinpoint": "§30；注54",
+      "quote": "strength, and those containing banned ingredients.53  The overwhelming majority \n(approximately 99%) of seized illegal vapes were single-use, as confirmed by Trading \nStandards. 54",
+      "statement": "在被查获的非法电子烟中，约99%为一次性产品；该比例不代表全部在售电子烟。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "single-use"
+      ],
+      "chapters": [
+        "execution",
+        "features",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "查获期间原文未载",
+      "population": "被查获的非法电子烟中的一次性产品",
+      "denominator": "被查获的非法电子烟；总支数未载。",
+      "value": 99,
+      "unit": "%（约）",
+      "method": "评估引述 Trading Standards 确认的数据，注54指向 Eunomia (2023)；无样本数或抽样框。"
+    },
+    {
+      "fact_id": "UKIA-4-041",
+      "source_id": "UKIA",
+      "locator": "L682-L684",
+      "pinpoint": "§31",
+      "quote": "31. Information campaigns to increase recycling are already in place in the UK, though these \ncover waste electricals more generally as opposed to being specifically targeted at \ndisposable vapes.",
+      "statement": "英国已有提高回收率的宣传活动，覆盖一般废弃电器，并非专门针对一次性电子烟。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-042",
+      "source_id": "UKIA",
+      "locator": "L684-L685",
+      "pinpoint": "§31；注55",
+      "quote": "Material Focus, an independent organisation funded via the \nUK WEEE Regulations Compliance Fees,55",
+      "statement": "评估称，独立机构 Material Focus 的资金来自 UK WEEE Regulations Compliance Fees。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-043",
+      "source_id": "UKIA",
+      "locator": "L684-L688",
+      "pinpoint": "§31；注56",
+      "quote": "Material Focus, an independent organisation funded via the \nUK WEEE Regulations Compliance Fees,55  launched the ‘Recycle Your Electricals’ \ncampaign 56  in 2020. This is a behaviour change campaign aimed at getting more people to \nrecycle their waste electricals (including disposable vapes) by raising awareness of their \ndisposal options.",
+      "statement": "Material Focus 于2020年启动 Recycle Your Electricals 宣传活动，通过告知处置选项，鼓励回收包括一次性电子烟在内的废弃电器。",
+      "jurisdiction": "英国（UK）",
+      "product": "废弃电器（含一次性电子烟）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2020",
+      "event_type": "回收宣传启动",
+      "legal_status": "已启动宣传，非强制措施"
+    },
+    {
+      "fact_id": "UKIA-4-044",
+      "source_id": "UKIA",
+      "locator": "L713-L714",
+      "pinpoint": "§31 注55",
+      "quote": "55  The compliance fees are paid by electrical producers if they don’t meet annual recycling targets set by the government.",
+      "statement": "据注55，电器生产者未达到政府年度回收目标时缴纳合规费。",
+      "jurisdiction": "英国（UK）",
+      "product": "电器（一般制度）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-045",
+      "source_id": "UKIA",
+      "locator": "L713-L714",
+      "pinpoint": "§31 注55",
+      "quote": "The fees are set \nhigher than the average costs of collections to encourage collections to take place.",
+      "statement": "据注55，合规费设定高于平均收集成本，以鼓励实际收集。",
+      "jurisdiction": "英国（UK）",
+      "product": "电器（一般制度）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-046",
+      "source_id": "UKIA",
+      "locator": "L690-L693",
+      "pinpoint": "§32",
+      "quote": "32. Though there are other options to resolve the issues in relation to disposable vapes, they do \nnot pose a comprehensive solution to address a growing problem with many complexities as \nhave been highlighted so far in this IA. Therefore, government intervention is necessary to \nprevent the environmental harms from persisting and address the problem quickly.",
+      "statement": "评估认为，其他选项不足以全面解决问题，需要政府干预以防止环境损害持续。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "outlook"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-047",
+      "source_id": "UKIA",
+      "locator": "L695-L698",
+      "pinpoint": "§33；注57",
+      "quote": "33. The Environmental Improvement Plan 57 , the first revision of the 25 Year Environment Plan, \nstates that one of the Government’s goals is to “maximise our resources, minimise our \nwaste” involving managing materials at the end of their life to minimise the impact on the \nenvironment.",
+      "statement": "《Environmental Improvement Plan》是对《25 Year Environment Plan》的首次修订，提出“maximise our resources, minimise our waste”，包括管理寿命终结的材料以减轻环境影响。",
+      "jurisdiction": "英国（UK）",
+      "product": "一般资源与废物",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-048",
+      "source_id": "UKIA",
+      "locator": "L698-L700",
+      "pinpoint": "§33；注57",
+      "quote": "environment. One of the targets within this is to reduce residual waste, underpinned by \nsome interim targets including that to reduce residual waste in total tonnes by 21% by 31 \nJanuary 2028.",
+      "statement": "计划的阶段性目标是到2028年1月31日使残余废物总吨数减少21%；这不是电子烟专项目标，也不是已实现的降幅。",
+      "jurisdiction": "英国（UK）",
+      "product": "残余废物（非电子烟专属）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "outlook"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "截至2028-01-31的目标；基期未载",
+      "population": "残余废物总重量",
+      "denominator": "基期残余废物总吨数；年份及吨数未载。",
+      "value": 21,
+      "unit": "%（目标降幅）",
+      "method": "UKIA 转述 Environmental Improvement Plan 2023 的阶段性目标。"
+    },
+    {
+      "fact_id": "UKIA-4-049",
+      "source_id": "UKIA",
+      "locator": "L700-L702",
+      "pinpoint": "§33",
+      "quote": "The single-use design of disposable vapes has been considered a problem, \nand the prevalence of them goes against the general trend associated with single-use items, \nespecially various single-use plastic items which have been banned over the last few years,",
+      "statement": "评估认为，一次性电子烟的普及有悖于减少一次性用品的趋势，并提到近年已有多种一次性塑料制品被禁。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-050",
+      "source_id": "UKIA",
+      "locator": "L722-L724",
+      "pinpoint": "§33（续上页）",
+      "quote": "In the absence of proper management, disposable \nvapes are more hazardous to the environment than single-use plastics because of the \nchemicals they contain as well as the battery-related fire risk they pose.",
+      "statement": "评估认为，若未妥善管理，一次性电子烟所含化学物质及电池起火风险使其比一次性塑料制品对环境更危险。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-051",
+      "source_id": "UKIA",
+      "locator": "L727-L730",
+      "pinpoint": "§34；注59",
+      "quote": "New \nZealand introduced a ban on most disposable vapes in 2023 whereby only vaping devices \nthat have a removable battery, a child-safety mechanism, follow new nicotine requirements \nand comply with new labelling requirements, could be sold.59",
+      "statement": "据英国评估回顾，新西兰于2023年对多数一次性电子烟引入禁令，并非所有一次性产品一律禁售。",
+      "jurisdiction": "新西兰（New Zealand）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "市场准入",
+      "topics": [
+        "access",
+        "single-use"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features",
+        "industry-baseline",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2023",
+      "event_type": "引入禁令",
+      "legal_status": "评估回顾，未核新西兰法令版本"
+    },
+    {
+      "fact_id": "UKIA-4-052",
+      "source_id": "UKIA",
+      "locator": "L728-L730",
+      "pinpoint": "§34；注59",
+      "quote": "Zealand introduced a ban on most disposable vapes in 2023 whereby only vaping devices \nthat have a removable battery, a child-safety mechanism, follow new nicotine requirements \nand comply with new labelling requirements, could be sold.59",
+      "statement": "据评估对新西兰2023年措施的描述，设备只有同时具备可拆卸电池、儿童安全机制，并符合新的尼古丁和标签要求，才可销售。",
+      "jurisdiction": "新西兰（New Zealand）",
+      "product": "电子烟（vapes）",
+      "family": "市场准入",
+      "topics": [
+        "access",
+        "technical",
+        "age"
+      ],
+      "chapters": [
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "rule",
+      "date": "2023",
+      "actor": "销售雾化设备者",
+      "action": "仅销售符合所列条件的设备",
+      "conditions": "可拆卸电池、儿童安全机制、新尼古丁要求及新标签要求须同时满足",
+      "exceptions": "本段未载其他例外",
+      "legal_status": "2023年措施的二手描述；正式编号、版本及截点状态未载"
+    },
+    {
+      "fact_id": "UKIA-4-053",
+      "source_id": "UKIA",
+      "locator": "L730-L732",
+      "pinpoint": "§34；注59",
+      "quote": "This was to improve product \nsafety as removable batteries enable the battery to be inspected and prevent risk of battery \nfailure or explosion, as well as contributing to combat their high volume of underage vapers.",
+      "statement": "评估称，新西兰措施旨在提高产品安全性（包括通过可拆电池进行检查），并应对未成年人使用电子烟问题。",
+      "jurisdiction": "新西兰（New Zealand）",
+      "product": "电子烟（vapes）",
+      "family": "产品规格",
+      "topics": [
+        "technical",
+        "age"
+      ],
+      "chapters": [
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-054",
+      "source_id": "UKIA",
+      "locator": "L733-L734",
+      "pinpoint": "§34；注60",
+      "quote": "Further to this, in March 2024, the New Zealand government announced that they would ban \nall disposable vapes in a bid to prevent minors from taking up vaping.60",
+      "statement": "新西兰政府于2024年3月宣布拟全面禁止一次性电子烟，以防未成年人开始使用；该月是宣布时间。",
+      "jurisdiction": "新西兰（New Zealand）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "政策展望",
+      "topics": [
+        "outlook",
+        "age",
+        "single-use"
+      ],
+      "chapters": [
+        "outlook",
+        "features",
+        "industry-baseline",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2024-03",
+      "event_type": "宣布禁令计划",
+      "legal_status": "宣布拟禁，非生效证明"
+    },
+    {
+      "fact_id": "UKIA-4-055",
+      "source_id": "UKIA",
+      "locator": "L734-L736",
+      "pinpoint": "§34；注61",
+      "quote": "France is also \nconsidering a ban on disposable vapes amid health and environmental concerns, likely to \ncome into effect by September 2024.61",
+      "statement": "该评估称，法国因健康与环境问题考虑禁止一次性电子烟，当时预计可能到2024年9月生效；并未证实已生效。",
+      "jurisdiction": "法国（France）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "政策展望",
+      "topics": [
+        "outlook",
+        "environment"
+      ],
+      "chapters": [
+        "outlook",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-056",
+      "source_id": "UKIA",
+      "locator": "L736-L737",
+      "pinpoint": "§34；注62",
+      "quote": "Australia banned the imports of disposable vapes \nfrom January 2024, in an effort to curb nicotine addiction in children.62",
+      "statement": "据该评估，澳大利亚自2024年1月起禁止进口一次性电子烟，目的是遏制儿童尼古丁成瘾。",
+      "jurisdiction": "澳大利亚（Australia）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "进口",
+      "topics": [
+        "customs",
+        "age",
+        "single-use"
+      ],
+      "chapters": [
+        "duty",
+        "inventory",
+        "features",
+        "industry-baseline",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2024-01",
+      "event_type": "进口禁令开始",
+      "legal_status": "评估转述；未核例外、后续版本及截点状态"
+    },
+    {
+      "fact_id": "UKIA-4-057",
+      "source_id": "UKIA",
+      "locator": "L737-L739",
+      "pinpoint": "§34",
+      "quote": "Ireland and Germany \nare also considering bans on disposable vapes due to their concerns about environmental \nimpacts and disposal issues.",
+      "statement": "爱尔兰（Ireland）因环境影响及处置问题考虑禁止一次性电子烟；评估未称已通过。",
+      "jurisdiction": "爱尔兰（Ireland）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "政策展望",
+      "topics": [
+        "outlook",
+        "environment"
+      ],
+      "chapters": [
+        "outlook",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-058",
+      "source_id": "UKIA",
+      "locator": "L737-L739",
+      "pinpoint": "§34",
+      "quote": "Ireland and Germany \nare also considering bans on disposable vapes due to their concerns about environmental \nimpacts and disposal issues.",
+      "statement": "德国（Germany）因环境影响及处置问题考虑禁止一次性电子烟；评估未称已通过。",
+      "jurisdiction": "德国（Germany）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "政策展望",
+      "topics": [
+        "outlook",
+        "environment"
+      ],
+      "chapters": [
+        "outlook",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-059",
+      "source_id": "UKIA",
+      "locator": "L739-L741",
+      "pinpoint": "§34；注63",
+      "quote": "Other countries, such as Qatar and Singapore, have gone \nfurther and banned the use of vapes in their entirety, whereby the possession or sale of \nthem can result in a penalty fine.63",
+      "statement": "按评估对卡塔尔（Qatar）的描述，使用电子烟被禁止。",
+      "jurisdiction": "卡塔尔（Qatar）",
+      "product": "电子烟（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关使用者、持有人或销售者，按行为区分",
+      "action": "使用",
+      "conditions": "电子烟，不限于一次性产品；其他条件未载",
+      "exceptions": "评估未载，外国法律原文未核",
+      "legal_status": "评估时点的二手转述，未核正式文号、版本或截点效力"
+    },
+    {
+      "fact_id": "UKIA-4-060",
+      "source_id": "UKIA",
+      "locator": "L739-L741",
+      "pinpoint": "§34；注63",
+      "quote": "Other countries, such as Qatar and Singapore, have gone \nfurther and banned the use of vapes in their entirety, whereby the possession or sale of \nthem can result in a penalty fine.63",
+      "statement": "按评估对卡塔尔（Qatar）的描述，持有电子烟可能被罚款。",
+      "jurisdiction": "卡塔尔（Qatar）",
+      "product": "电子烟（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关使用者、持有人或销售者，按行为区分",
+      "action": "持有",
+      "conditions": "电子烟，不限于一次性产品；其他条件未载",
+      "exceptions": "评估未载，外国法律原文未核",
+      "legal_status": "评估时点的二手转述，未核正式文号、版本或截点效力"
+    },
+    {
+      "fact_id": "UKIA-4-061",
+      "source_id": "UKIA",
+      "locator": "L739-L741",
+      "pinpoint": "§34；注63",
+      "quote": "Other countries, such as Qatar and Singapore, have gone \nfurther and banned the use of vapes in their entirety, whereby the possession or sale of \nthem can result in a penalty fine.63",
+      "statement": "按评估对卡塔尔（Qatar）的描述，销售电子烟可能被罚款。",
+      "jurisdiction": "卡塔尔（Qatar）",
+      "product": "电子烟（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关使用者、持有人或销售者，按行为区分",
+      "action": "销售",
+      "conditions": "电子烟，不限于一次性产品；其他条件未载",
+      "exceptions": "评估未载，外国法律原文未核",
+      "legal_status": "评估时点的二手转述，未核正式文号、版本或截点效力"
+    },
+    {
+      "fact_id": "UKIA-4-062",
+      "source_id": "UKIA",
+      "locator": "L739-L741",
+      "pinpoint": "§34；注63",
+      "quote": "Other countries, such as Qatar and Singapore, have gone \nfurther and banned the use of vapes in their entirety, whereby the possession or sale of \nthem can result in a penalty fine.63",
+      "statement": "按评估对新加坡（Singapore）的描述，使用电子烟被禁止。",
+      "jurisdiction": "新加坡（Singapore）",
+      "product": "电子烟（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关使用者、持有人或销售者，按行为区分",
+      "action": "使用",
+      "conditions": "电子烟，不限于一次性产品；其他条件未载",
+      "exceptions": "评估未载，外国法律原文未核",
+      "legal_status": "评估时点的二手转述，未核正式文号、版本或截点效力"
+    },
+    {
+      "fact_id": "UKIA-4-063",
+      "source_id": "UKIA",
+      "locator": "L739-L741",
+      "pinpoint": "§34；注63",
+      "quote": "Other countries, such as Qatar and Singapore, have gone \nfurther and banned the use of vapes in their entirety, whereby the possession or sale of \nthem can result in a penalty fine.63",
+      "statement": "按评估对新加坡（Singapore）的描述，持有电子烟可能被罚款。",
+      "jurisdiction": "新加坡（Singapore）",
+      "product": "电子烟（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关使用者、持有人或销售者，按行为区分",
+      "action": "持有",
+      "conditions": "电子烟，不限于一次性产品；其他条件未载",
+      "exceptions": "评估未载，外国法律原文未核",
+      "legal_status": "评估时点的二手转述，未核正式文号、版本或截点效力"
+    },
+    {
+      "fact_id": "UKIA-4-064",
+      "source_id": "UKIA",
+      "locator": "L739-L741",
+      "pinpoint": "§34；注63",
+      "quote": "Other countries, such as Qatar and Singapore, have gone \nfurther and banned the use of vapes in their entirety, whereby the possession or sale of \nthem can result in a penalty fine.63",
+      "statement": "按评估对新加坡（Singapore）的描述，销售电子烟可能被罚款。",
+      "jurisdiction": "新加坡（Singapore）",
+      "product": "电子烟（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "access"
+      ],
+      "chapters": [
+        "execution",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关使用者、持有人或销售者，按行为区分",
+      "action": "销售",
+      "conditions": "电子烟，不限于一次性产品；其他条件未载",
+      "exceptions": "评估未载，外国法律原文未核",
+      "legal_status": "评估时点的二手转述，未核正式文号、版本或截点效力"
+    },
+    {
+      "fact_id": "UKIA-4-065",
+      "source_id": "UKIA",
+      "locator": "L743-L745",
+      "pinpoint": "§35；注64",
+      "quote": "35. In October 2023, the UK government issued the ‘Stopping the Start: Our new plan to create \na smokefree generation’ command paper that outlined future proposals the government will \ntake to tackle smoking and youth vaping. 64",
+      "statement": "英国政府于2023年10月发布政策文件 Stopping the Start: Our new plan to create a smokefree generation，概述应对吸烟及青少年使用电子烟的后续建议。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "政策展望",
+      "topics": [
+        "outlook",
+        "age"
+      ],
+      "chapters": [
+        "outlook",
+        "features",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2023-10",
+      "event_type": "发布 command paper",
+      "legal_status": "政策建议，非禁令生效"
+    },
+    {
+      "fact_id": "UKIA-4-066",
+      "source_id": "UKIA",
+      "locator": "L745-L747",
+      "pinpoint": "§35",
+      "quote": "Within this, it was highlighted that there are \nconcerns about the threat that single-use disposable products pose to the environment and \nthe large number of children that are using disposable vapes.",
+      "statement": "政策文件指出两项关切：一次性产品对环境的威胁，以及大量儿童使用一次性电子烟。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "age",
+        "environment"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-067",
+      "source_id": "UKIA",
+      "locator": "L747-L750",
+      "pinpoint": "§35；注65",
+      "quote": "Following publication of the \ncommand paper, DHSC launched the ‘Creating a smokefree generation and tackling youth \nvaping’ consultation 65",
+      "statement": "政策文件发布后，DHSC 启动 Creating a smokefree generation and tackling youth vaping 咨询；此段没有给出启动日。",
+      "jurisdiction": "英国（UK）",
+      "product": "电子烟（vapes）",
+      "family": "政策展望",
+      "topics": [
+        "outlook",
+        "age"
+      ],
+      "chapters": [
+        "outlook",
+        "features",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-068",
+      "source_id": "UKIA",
+      "locator": "L748-L750",
+      "pinpoint": "§35；注65",
+      "quote": "command paper, DHSC launched the ‘Creating a smokefree generation and tackling youth \nvaping’ consultation 65  within which Defra had a section relating to proposals to restrict the \nsupply and sale of disposable vapes due to their environmental impacts.",
+      "statement": "在 DHSC 咨询中，Defra 就一次性电子烟的环境影响提出限制供应和销售的建议，而非报告限制已实施。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "政策展望",
+      "topics": [
+        "outlook",
+        "access",
+        "environment"
+      ],
+      "chapters": [
+        "outlook",
+        "inventory",
+        "dossiers",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-069",
+      "source_id": "UKIA",
+      "locator": "L753-L756",
+      "pinpoint": "Policy objectives；§36，第1项",
+      "quote": "Policy objectives \n36. The policy objectives of the intervention are to: \n• Rapidly reduce environmental harm caused by the incorrect disposal of disposable \nvapes, by reducing the number of vapes in residual waste streams and being littered.",
+      "statement": "干预目标是通过减少进入残余废物流及被随意丢弃的电子烟，迅速减轻一次性电子烟处置不当造成的环境损害。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "环境与回收",
+      "topics": [
+        "environment",
+        "single-use",
+        "outlook"
+      ],
+      "chapters": [
+        "features",
+        "outlook",
+        "industry-baseline",
+        "summary"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    },
+    {
+      "fact_id": "UKIA-4-070",
+      "source_id": "UKIA",
+      "locator": "L754-L757",
+      "pinpoint": "Policy objectives；§36，第2项（片段末尾）",
+      "quote": "• Stop business and consumer use of disposable vapes",
+      "statement": "干预目标包括停止企业及消费者使用一次性电子烟；这是政策目标，不是已生效的使用禁令。",
+      "jurisdiction": "英国（UK）",
+      "product": "一次性电子烟（disposable vapes）",
+      "family": "一次性产品",
+      "topics": [
+        "single-use",
+        "outlook"
+      ],
+      "chapters": [
+        "features",
+        "industry-baseline",
+        "outlook",
+        "summary"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "UKIA 2024/176 的分析或转述；非本次独立实测。"
+    }
+  ],
+  "origin_id": "Defra-UKIA-2024-176",
+  "version_status": "uncertain",
+  "version_basis": "指定来源元数据标为 UKIA 2024/176、2024年，链接指向 legislation.gov.uk 的编号 PDF；§32自称 IA。仅取得 L560–L757，不能核实完整封面、修订历史或截至2026-12-22的适用状态。评估所引法规、外国措施和方案预测均不等同于现行法或实施结果。",
+  "dataset_id": null,
+  "gap": "已复核 L560–L757（§23前段尾句至§36第2项中途，含注37–57）。抽取环境与市场根据、技术限值、查获样本、国内外措施及政策目标。未将页码、引文目录或承接上文而主体缺失的残句作为独立观测；未补写第2项目标的替代品。题名所提表40不在本批。未获注58–65全文、原调查样本与估算方法、完整评估附表、TRPR历史文本及外国法令；注38/48/53/54等须按所指作品归并，不能视为多项独立调查。"
+}

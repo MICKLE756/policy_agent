@@ -1,6 +1,4 @@
-# 2026-12-17 清理轮：截点随运行日（数据目录 raw-data/UK/2026-12-17，98 源）；
-# 旧 2026-12-31 未来日期目录与 2026-12-16 junction/残留已清除（P19 口径）。
-default_as_of: 2026-12-17
+# 截点不写 default_as_of，取运行日（method.md 6.1）。下载写入当前快照目录，截止日只进底账和报告。
 country: UK
 industry_id: e-cigarette
 region: UK
@@ -95,11 +93,17 @@ extra_sources: |
   {"source_id": "ORG", "url": "https://www.gov.uk/guidance/check-your-goods-meet-the-rules-of-origin", "role": "guidance", "family": "origin", "title": "核查货物是否符合原产地规则", "jurisdiction": "UK", "date": null},
   {"source_id": "SC26", "url": "https://www.legislation.gov.uk/ssi/2026/278/pdfs/ssi_20260278_en.pdf", "role": "statute", "family": "federal", "title": "苏格兰 SSI 2026/278：烟草销售杂项与连带修订", "jurisdiction": "Scotland", "date": "2026"},
   {"source_id": "TAR", "url": "https://www.gov.uk/trade-tariff", "role": "guidance", "family": "tariff", "title": "Trade Tariff：商品编码、关税与 VAT 查询入口", "jurisdiction": "UK", "date": null},
-  {"source_id": "WD", "url": "https://www.gov.wales/single-use-vapes-ban-direction-local-authorities", "role": "local_gov", "family": "disposable", "title": "威尔士政府：单一用途电子烟禁令对地方当局的指令（仅 1KB 薄页，缺口候选）", "jurisdiction": "Wales", "date": null},
+  {"source_id": "WD", "url": "https://www.gov.wales/single-use-vapes-ban-direction-local-authorities", "role": "local_gov", "family": "disposable", "title": "威尔士政府：单一用途电子烟禁令对地方当局的指令（入口页）", "jurisdiction": "Wales", "date": null},
   {"source_id": "WEA", "url": "https://www.legislation.gov.uk/uksi/2025/910/pdfs/uksi_20250910_en.pdf", "role": "statute", "family": "other", "title": "SI 2025/910 WEEE 修订条例（电子烟单列 7.1 类独立吨位）", "jurisdiction": "UK", "date": "2025"},
   {"source_id": "WEEE", "url": "https://www.legislation.gov.uk/uksi/2013/3113/pdfs/uksi_20133113_en.pdf", "role": "statute", "family": "other", "title": "SI 2013/3113 WEEE 条例（废弃电子电气设备基础法）", "jurisdiction": "UK", "date": "2013"},
   {"source_id": "HL2730", "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-23/hl2730", "role": "parliament_record", "family": "federal", "title": "上议院书面答复 HL2730：烟草与电子烟二级立法时间表", "jurisdiction": "UK", "date": "2026-07-23"},
   {"source_id": "ONS25", "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/adultsmokinghabitsingreatbritain/2025", "role": "statistics", "family": "other", "title": "ONS 成年人吸烟习惯与电子烟流行率公报（2025）", "jurisdiction": "UK", "date": "2026"},
   {"source_id": "NTS", "url": "https://www.nationaltradingstandards.uk/uploads/annual%20report%2024-25.pdf", "role": "enforcement", "family": "other", "title": "国家贸易标准局 2024–25 年报（查扣 227.3 万支）", "jurisdiction": "UK", "date": "2025"},
-  {"source_id": "CONSD", "url": "https://www.gov.uk/government/consultations/tobacco-and-vapes-packaging-appearance-and-display/tobacco-and-vapes-packaging-appearance-and-display", "role": "regulator", "family": "presentation", "title": "烟草与电子烟包装、外观与陈列征求意见正文", "jurisdiction": "UK", "date": null}
+  {"source_id": "CONSD", "url": "https://www.gov.uk/government/consultations/tobacco-and-vapes-packaging-appearance-and-display/tobacco-and-vapes-packaging-appearance-and-display", "role": "regulator", "family": "presentation", "title": "烟草与电子烟包装、外观与陈列征求意见正文", "jurisdiction": "UK", "date": null},
+  {"source_id": "FLAV", "url": "https://www.gov.uk/government/calls-for-evidence/tobacco-and-vapes-evidence-to-support-legislation/tobacco-and-vapes-evidence-to-support-legislation", "role": "regulator", "family": "flavor", "title": "烟草与电子烟：支持立法的证据征集", "jurisdiction": "UK", "date": "2025-10-29"},
+  {"source_id": "WDDIR", "url": "https://www.gov.wales/environmental-protection-act-1990-environmental-protection-single-use-vapes-wales-direction-2025", "role": "local_gov", "family": "disposable", "title": "威尔士单一用途电子烟方向 2025 正文", "jurisdiction": "Wales", "date": "2025-06-20"},
+  {"source_id": "NIQB53", "url": "https://www.judiciaryni.uk/files/judiciaryni/decisions/Denmin%20Limited%27s%20Application%20v%20Clerk%20of%20Petty%20Sessions%2C%20District%20of%20Lisburn_0.pdf", "role": "court", "family": "other", "title": "Denmin Limited 诉 Lisburn 简易法庭书记官 [2018] NIQB 53", "jurisdiction": "Northern Ireland", "date": "2018-06-12"},
+  {"source_id": "UKFTT1115", "url": "http://www.bailii.org/uk/cases/UKFTT/TC/2024/TC09381.html", "role": "court", "family": "other", "title": "Gongsi 等诉边境税务局长 [2024] UKFTT 1115 (TC)", "jurisdiction": "UK", "date": "2024-12-09"},
+  {"source_id": "SC2010", "url": "https://www.legislation.gov.uk/asp/2010/3/part/1", "role": "statute", "family": "federal", "title": "苏格兰 2010 年烟草与初级医疗服务法 Part 1", "jurisdiction": "Scotland", "date": "2010"},
+  {"source_id": "GPSR", "url": "https://www.legislation.gov.uk/uksi/2005/1803", "role": "statute", "family": "other", "title": "一般产品安全条例 2005", "jurisdiction": "UK", "date": "2005"}
   ]

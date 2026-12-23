@@ -213,7 +213,7 @@ def _curl_get(url: str) -> bytes | None:
             continue
         response = _curl_open(curl_requests, url, proxy, name, _headers(url))
         if response is None:
-            return None
+            continue
         status = int(getattr(response, "status_code", 0) or 0)
         if status == 200:
             try:
@@ -221,6 +221,9 @@ def _curl_get(url: str) -> bytes | None:
             except Exception as exc:
                 logger.warning("指纹 %s 失败 %s %s", name, type(exc).__name__, url)
                 return None
+            if data is None:
+                logger.warning("指纹 %s 超时 %s", name, url)
+                continue
             if data and _acceptable(url, data):
                 logger.info("指纹 %s 取得 %s 字节 %s", name, len(data), url)
                 return data
@@ -237,7 +240,8 @@ def http_get(url: str) -> bytes | None:
     """下载一个 URL，返回原始字节；失败返回 ``None``。
 
     requests 直连失败、被拦截、或返回 JS 验证页 / 伪 PDF 时，回退 curl_cffi
-    浏览器指纹。PDF 按 2 MB 分段续传，整份上限 360 秒；指纹只在被拦截时轮换。
+    浏览器指纹。PDF 按 2 MB 分段续传，整份上限 360 秒；PDF 超时或断连不换指纹。
+    HTML 整页超时后改走指纹，并在超时后轮换。
     """
     try:
         import requests
@@ -254,8 +258,8 @@ def http_get(url: str) -> bytes | None:
     except requests.RequestException as exc:
         logger.warning("下载失败 %s %s", type(exc).__name__, url)
         return _curl_get(url)
-    if data is None:                    # 已超整份时限，不再换指纹重下
-        return None
+    if data is None:                    # HTML 超时改走指纹；PDF 超时不换指纹
+        return None if _pdf(url) else _curl_get(url)
     if status == 200 and _acceptable(url, data):
         logger.info("下载完成 %s 字节 %s", len(data), url)
         return data
@@ -265,8 +269,44 @@ def http_get(url: str) -> bytes | None:
     return None
 
 
+def _html_charset(data: bytes) -> str:
+    """从页面开头的 meta charset 识别编码。认不出时用 UTF-8。"""
+    head = data[:8192]
+    match = re.search(br"(?is)<meta[^>]+charset\s*=\s*[\"']?\s*([A-Za-z0-9._-]+)", head)
+    if not match:
+        match = re.search(br"(?is)<meta[^>]+content\s*=\s*[\"'][^\"']*charset\s*=\s*([A-Za-z0-9._-]+)", head)
+    if not match:
+        return "utf-8"
+    name = match.group(1).decode("ascii", "ignore")
+    try:
+        import codecs
+        codecs.lookup(name)
+    except LookupError:
+        return "utf-8"
+    return name
+
+
+def usable_text(text: str) -> bool:
+    """正文过短，或去掉脚本未启用提示后仍不足时，不能当作已抽出原文。"""
+    body = " ".join((text or "").split())
+    if len(body) < 400:
+        return False
+    low = body.lower()
+    if "javascript is disabled" in low or "enable javascript" in low:
+        stripped = re.sub(
+            r"you appear to have javascript disabled.{0,160}enabled\.?",
+            " ", low, flags=re.I)
+        stripped = re.sub(r"enable javascript.{0,80}", " ", stripped, flags=re.I)
+        if len(" ".join(stripped.split())) < 400:
+            return False
+    return True
+
+
 def html_to_text(data: bytes) -> str:
-    text = data.decode("utf-8", errors="replace")
+    try:
+        text = data.decode(_html_charset(data), errors="replace")
+    except LookupError:
+        text = data.decode("utf-8", errors="replace")
     text = re.sub(r"(?is)<script.*?</script>|<style.*?</style>|<ix:header.*?</ix:header>|<ix:hidden.*?</ix:hidden>", " ", text)
     text = re.sub(r"(?is)<ix:references.*?</ix:references>|<ix:resources.*?</ix:resources>", " ", text)
     # 块级标签转换行（表格行/段落分开，分窗抽取才有结构）；行内标签转空格
@@ -319,8 +359,8 @@ def write_document(folder: Path, *, doc_id: str, url: str, form: str, as_of: str
     if data[:4] == b"%PDF" and not text:
         logger.warning("PDF 未取出正文 %s", doc_id)
     text = text.strip()
-    status = "extracted" if text else "unreadable"
-    if text:
+    status = "extracted" if usable_text(text) else "unreadable"
+    if status == "extracted":
         (folder / "extracted.txt").write_text(text, encoding="utf-8")
     write_manifest(folder, {
         "doc_id": doc_id, "url": url, "form": form, "as_of": as_of,

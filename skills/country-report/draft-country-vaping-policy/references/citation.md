@@ -8,10 +8,10 @@
 
 ## 文件与引用
 
-ledger_sources.json 为数组，每个版本独立编号。下面是字段示意。status 表示取得情况，另记法规效力。无公开地址时 url 留空，正文用纯文本标明本地材料。
+报告目录的 ledger_sources.json 为数组，每个版本独立编号，检查器只读这个数组。04_intake 的同名文件是带 sources 的对象，不要原样放到报告目录。status 只写 downloaded 或 gap，法规效力另记。无公开地址时 url 留空，正文用纯文本标明本地材料。
 
 ```json
-[{"s":"S01","source_id":"doc1","title":"文书原题","url":"https://example.org/doc","role":"发布机构及文种","family":"准入","date":"版本日期","retrieved_at":"获取日期","jurisdiction":"适用地区","status":"已取得","origin_id":"work1","version_status":"verified"}]
+[{"s":"S01","source_id":"doc1","title":"文书原题","url":"https://example.org/doc","role":"发布机构及文种","family":"准入","date":"版本日期","retrieved_at":"获取日期","jurisdiction":"适用地区","status":"downloaded","origin_id":"work1","version_status":"verified"}]
 ```
 
 facts.json 使用 {"Facts":[...]} 或数组。每条保留 fact_id、source_id、locator、quote、date、kind、family。locator 如 L15-L17，指向同一版本的原文，quote 为连续原句或保留表头对应关系的原始表格摘录。若提供文本快照，在底账加 text_path（相对报告目录的 UTF-8 文本路径，从 1 计行），检查器会比对原句。缺少快照时按条款或页码人工复查。多批 facts.NN.json 合并时保持 ID 唯一。

@@ -1,0 +1,497 @@
+{
+  "Facts": [
+    {
+      "fact_id": "NTS-3-01",
+      "source_id": "NTS",
+      "locator": "L3531-L3551",
+      "quote": "eCrime Apr-Jun 25 Jul-Sep 25 Oct-Dec 25 Jan-Mar 26 Total 25-26",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜eCrime 表头",
+      "statement": "表3按2025年4月至2026年3月的四个季度列示网络犯罪团队（eCrime Team）数据，末列为2025–26年度总栏。",
+      "method": "按原表列序读取；表头不区分产品。",
+      "kind": "observation",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null
+    },
+    {
+      "fact_id": "NTS-3-02",
+      "source_id": "NTS",
+      "locator": "L3628-L3665",
+      "quote": "No of website/social media takedowns or suspensions, or   other successful interventions outside the courts    552 121,399 3,048 322 125,321",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜No of website/social media takedowns or suspensions, or other successful interventions outside the courts / Apr-Jun 25（L3657）",
+      "statement": "2025年4至6月，表3记录的eCrime 团队的网站或社交媒体下架、暂停或其他成功庭外干预次数为552次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Apr-Jun 25",
+      "population": "eCrime 团队的网站或社交媒体下架、暂停或其他成功庭外干预记录",
+      "denominator": "不适用，绝对次数",
+      "value": 552,
+      "unit": "次",
+      "raw_value": "552",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-03",
+      "source_id": "NTS",
+      "locator": "L3628-L3665",
+      "quote": "No of website/social media takedowns or suspensions, or   other successful interventions outside the courts    552 121,399 3,048 322 125,321",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜No of website/social media takedowns or suspensions, or other successful interventions outside the courts / Jul-Sep 25（L3659）",
+      "statement": "2025年7至9月，表3记录的eCrime 团队的网站或社交媒体下架、暂停或其他成功庭外干预次数为121,399次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Jul-Sep 25",
+      "population": "eCrime 团队的网站或社交媒体下架、暂停或其他成功庭外干预记录",
+      "denominator": "不适用，绝对次数",
+      "value": 121399,
+      "unit": "次",
+      "raw_value": "121,399",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-04",
+      "source_id": "NTS",
+      "locator": "L3628-L3665",
+      "quote": "No of website/social media takedowns or suspensions, or   other successful interventions outside the courts    552 121,399 3,048 322 125,321",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜No of website/social media takedowns or suspensions, or other successful interventions outside the courts / Oct-Dec 25（L3661）",
+      "statement": "2025年10至12月，表3记录的eCrime 团队的网站或社交媒体下架、暂停或其他成功庭外干预次数为3,048次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Oct-Dec 25",
+      "population": "eCrime 团队的网站或社交媒体下架、暂停或其他成功庭外干预记录",
+      "denominator": "不适用，绝对次数",
+      "value": 3048,
+      "unit": "次",
+      "raw_value": "3,048",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-05",
+      "source_id": "NTS",
+      "locator": "L3628-L3665",
+      "quote": "No of website/social media takedowns or suspensions, or   other successful interventions outside the courts    552 121,399 3,048 322 125,321",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜No of website/social media takedowns or suspensions, or other successful interventions outside the courts / Jan-Mar 26（L3663）",
+      "statement": "2026年1至3月，表3记录的eCrime 团队的网站或社交媒体下架、暂停或其他成功庭外干预次数为322次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Jan-Mar 26",
+      "population": "eCrime 团队的网站或社交媒体下架、暂停或其他成功庭外干预记录",
+      "denominator": "不适用，绝对次数",
+      "value": 322,
+      "unit": "次",
+      "raw_value": "322",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-06",
+      "source_id": "NTS",
+      "locator": "L3628-L3665",
+      "quote": "No of website/social media takedowns or suspensions, or   other successful interventions outside the courts    552 121,399 3,048 322 125,321",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜No of website/social media takedowns or suspensions, or other successful interventions outside the courts / Total 25-26（L3665）",
+      "statement": "2025年4月至2026年3月，表3记录的eCrime 团队的网站或社交媒体下架、暂停或其他成功庭外干预次数为125,321次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Total 25-26",
+      "population": "eCrime 团队的网站或社交媒体下架、暂停或其他成功庭外干预记录",
+      "denominator": "不适用，绝对次数",
+      "value": 125321,
+      "unit": "次",
+      "raw_value": "125,321",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-07",
+      "source_id": "NTS",
+      "locator": "L3699-L3713",
+      "quote": "Operation CeCe takedowns 510 742 610 8,924 10,786",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜Operation CeCe takedowns / Apr-Jun 25（L3705）",
+      "statement": "2025年4至6月，表3记录的CeCe 行动（Operation CeCe）的下架次数为510次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Apr-Jun 25",
+      "population": "CeCe 行动（Operation CeCe）的下架记录",
+      "denominator": "不适用，绝对次数",
+      "value": 510,
+      "unit": "次",
+      "raw_value": "510",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-08",
+      "source_id": "NTS",
+      "locator": "L3699-L3713",
+      "quote": "Operation CeCe takedowns 510 742 610 8,924 10,786",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜Operation CeCe takedowns / Jul-Sep 25（L3707）",
+      "statement": "2025年7至9月，表3记录的CeCe 行动（Operation CeCe）的下架次数为742次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Jul-Sep 25",
+      "population": "CeCe 行动（Operation CeCe）的下架记录",
+      "denominator": "不适用，绝对次数",
+      "value": 742,
+      "unit": "次",
+      "raw_value": "742",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-09",
+      "source_id": "NTS",
+      "locator": "L3699-L3713",
+      "quote": "Operation CeCe takedowns 510 742 610 8,924 10,786",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜Operation CeCe takedowns / Oct-Dec 25（L3709）",
+      "statement": "2025年10至12月，表3记录的CeCe 行动（Operation CeCe）的下架次数为610次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Oct-Dec 25",
+      "population": "CeCe 行动（Operation CeCe）的下架记录",
+      "denominator": "不适用，绝对次数",
+      "value": 610,
+      "unit": "次",
+      "raw_value": "610",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-10",
+      "source_id": "NTS",
+      "locator": "L3699-L3713",
+      "quote": "Operation CeCe takedowns 510 742 610 8,924 10,786",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜Operation CeCe takedowns / Jan-Mar 26（L3711）",
+      "statement": "2026年1至3月，表3记录的CeCe 行动（Operation CeCe）的下架次数为8,924次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Jan-Mar 26",
+      "population": "CeCe 行动（Operation CeCe）的下架记录",
+      "denominator": "不适用，绝对次数",
+      "value": 8924,
+      "unit": "次",
+      "raw_value": "8,924",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-11",
+      "source_id": "NTS",
+      "locator": "L3699-L3713",
+      "quote": "Operation CeCe takedowns 510 742 610 8,924 10,786",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜Operation CeCe takedowns / Total 25-26（L3713）",
+      "statement": "2025年4月至2026年3月，表3记录的CeCe 行动（Operation CeCe）的下架次数为10,786次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Total 25-26",
+      "population": "CeCe 行动（Operation CeCe）的下架记录",
+      "denominator": "不适用，绝对次数",
+      "value": 10786,
+      "unit": "次",
+      "raw_value": "10,786",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-12",
+      "source_id": "NTS",
+      "locator": "L3715-L3729",
+      "quote": "Operation Joseph takedowns 0 0 0 19,895 19,895",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜Operation Joseph takedowns / Apr-Jun 25（L3721）",
+      "statement": "2025年4至6月，表3记录的Joseph 行动（Operation Joseph）的下架次数为0次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Apr-Jun 25",
+      "population": "Joseph 行动（Operation Joseph）的下架记录",
+      "denominator": "不适用，绝对次数",
+      "value": 0,
+      "unit": "次",
+      "raw_value": "0",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-13",
+      "source_id": "NTS",
+      "locator": "L3715-L3729",
+      "quote": "Operation Joseph takedowns 0 0 0 19,895 19,895",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜Operation Joseph takedowns / Jul-Sep 25（L3723）",
+      "statement": "2025年7至9月，表3记录的Joseph 行动（Operation Joseph）的下架次数为0次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Jul-Sep 25",
+      "population": "Joseph 行动（Operation Joseph）的下架记录",
+      "denominator": "不适用，绝对次数",
+      "value": 0,
+      "unit": "次",
+      "raw_value": "0",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-14",
+      "source_id": "NTS",
+      "locator": "L3715-L3729",
+      "quote": "Operation Joseph takedowns 0 0 0 19,895 19,895",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜Operation Joseph takedowns / Oct-Dec 25（L3725）",
+      "statement": "2025年10至12月，表3记录的Joseph 行动（Operation Joseph）的下架次数为0次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Oct-Dec 25",
+      "population": "Joseph 行动（Operation Joseph）的下架记录",
+      "denominator": "不适用，绝对次数",
+      "value": 0,
+      "unit": "次",
+      "raw_value": "0",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-15",
+      "source_id": "NTS",
+      "locator": "L3715-L3729",
+      "quote": "Operation Joseph takedowns 0 0 0 19,895 19,895",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜Operation Joseph takedowns / Jan-Mar 26（L3727）",
+      "statement": "2026年1至3月，表3记录的Joseph 行动（Operation Joseph）的下架次数为19,895次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Jan-Mar 26",
+      "population": "Joseph 行动（Operation Joseph）的下架记录",
+      "denominator": "不适用，绝对次数",
+      "value": 19895,
+      "unit": "次",
+      "raw_value": "19,895",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    },
+    {
+      "fact_id": "NTS-3-16",
+      "source_id": "NTS",
+      "locator": "L3715-L3729",
+      "quote": "Operation Joseph takedowns 0 0 0 19,895 19,895",
+      "pinpoint": "Table 3 - eCrime Team Data（L3904-L3914）｜Operation Joseph takedowns / Total 25-26（L3729）",
+      "statement": "2025年4月至2026年3月，表3记录的Joseph 行动（Operation Joseph）的下架次数为19,895次。",
+      "method": "按年报表3原列读取，千位逗号仅在数值字段去除。未说明去重方式、产品或各行是否重叠；不跨行加总。",
+      "kind": "stat",
+      "family": "网络执法",
+      "jurisdiction": "UK（报告归属，表中未细分辖区）",
+      "product": "产品未注明，不能归为雾化产品专属数据",
+      "topics": [
+        "online",
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers",
+        "sources"
+      ],
+      "date": null,
+      "period": "Total 25-26",
+      "population": "Joseph 行动（Operation Joseph）的下架记录",
+      "denominator": "不适用，绝对次数",
+      "value": 19895,
+      "unit": "次",
+      "raw_value": "19,895",
+      "header_fact_id": "NTS-3-01",
+      "header_locator": "L3531-L3551"
+    }
+  ],
+  "origin_id": "National Trading Standards|Annual Report 2025–26",
+  "version_status": "uncertain",
+  "version_basis": "输入标题及 nationaltradingstandards.uk 下载路径标识 Annual Report 2025–26，文件名含 v2；表3列期相符。快照哈希为 1bfcbe48380a2d4ae34f563bdf185d3432cbc9b05e6823d390ef8285fe01a6f1。未载发布日期、修订记录或截至2026-12-22的版本确认，不能仅凭文件名核定。",
+  "dataset_id": null,
+  "gap": "已读 L3083-L4640，首尾均为残句。提取表3表头、网络干预及两项具名行动的下架数据，仅作执法背景。L3231附近正文年度干预数与表中重复，不另计。表注 **、*** 对应其他行。2026年1至3月干预行列322次，Joseph 行列19,895次，不能认定后者为前者的子集。片段未说明两项行动的产品范围，未得到雾化产品专属事实。排除无产品关联的团队一般业务、金额、刑罚、评论、网站、培训及个案。需补核行动说明、统计口径和报告版本；未核本片段外正文及附件。"
+}

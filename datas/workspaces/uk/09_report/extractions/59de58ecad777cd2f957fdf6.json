@@ -1,0 +1,294 @@
+{
+  "Facts": [
+    {
+      "fact_id": "NTS-2-1-F01",
+      "source_id": "NTS-2",
+      "locator": "L16-L18",
+      "quote": "NTS Funding 2024/25 \n \nFunding Funding Body Purpose",
+      "pinpoint": "Table 1- NTS Funding，表题及列名",
+      "statement": "NTS 的 2024/25 资金表按金额（Funding）、出资机构（Funding Body）及用途（Purpose）列项。",
+      "kind": "observation",
+      "jurisdiction": "英国（项目的具体地域范围未载）",
+      "product": "多领域（含雾化产品）",
+      "family": "资金口径",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "method": "读取表头；各行实际资助期间以该行标注为准。"
+    },
+    {
+      "fact_id": "NTS-2-1-F02",
+      "source_id": "NTS-2",
+      "locator": "L31-L34",
+      "quote": "£3,000,000 Department for Health and Social \nCare \nVaping enforcement and compliance work – \nfunding period Jul 23-Mar 25",
+      "pinpoint": "Table 1- NTS Funding，Department for Health and Social Care 行",
+      "statement": "卫生与社会关怀部（Department for Health and Social Care）为雾化产品执法与合规工作提供的资助为 3,000,000 英镑，资助期为 2023 年 7 月至 2025 年 3 月。",
+      "kind": "stat",
+      "jurisdiction": "英国（项目的具体地域范围未载）",
+      "product": "雾化产品（vapes）",
+      "family": "执法资金",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "period": "Jul 23-Mar 25",
+      "population": "Table 1 中雾化产品执法与合规工作资助项",
+      "denominator": "不适用：资助总额",
+      "value": 3000000,
+      "unit": "GBP",
+      "method": "采用年报资助表原列金额；不是单一财政年度的实际支出。"
+    },
+    {
+      "fact_id": "NTS-2-1-F03",
+      "source_id": "NTS-2",
+      "locator": "L48-L49",
+      "quote": "• Seized 1,038,712 illegal vapes inland and detained 1,234,023 \nat ports, in England.  This has a total value of £25,000,085.",
+      "pinpoint": "In 2024/25, National Trading Standards，illegal vapes 项",
+      "statement": "2024/25 年度，National Trading Standards（NTS）在英格兰内陆查获（seized）1,038,712 支非法雾化产品。",
+      "kind": "stat",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "非法雾化产品（illegal vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "summary",
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "period": "2024/25（L37）",
+      "population": "英格兰内陆查获的非法雾化产品",
+      "denominator": "不适用：执法记录总量，非比率",
+      "value": 1038712,
+      "unit": "支",
+      "method": "取自 NTS 年度执法汇总，非市场抽样；未载计数去重或估值方法。"
+    },
+    {
+      "fact_id": "NTS-2-1-F04",
+      "source_id": "NTS-2",
+      "locator": "L48-L49",
+      "quote": "• Seized 1,038,712 illegal vapes inland and detained 1,234,023 \nat ports, in England.  This has a total value of £25,000,085.",
+      "pinpoint": "In 2024/25, National Trading Standards，illegal vapes 项",
+      "statement": "2024/25 年度，National Trading Standards（NTS）在英格兰港口扣留（detained）1,234,023 支非法雾化产品。",
+      "kind": "stat",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "非法雾化产品（illegal vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "customs"
+      ],
+      "chapters": [
+        "summary",
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "period": "2024/25（L37）",
+      "population": "英格兰港口扣留的非法雾化产品",
+      "denominator": "不适用：执法记录总量，非比率",
+      "value": 1234023,
+      "unit": "支",
+      "method": "取自 NTS 年度执法汇总，非市场抽样；未载计数去重或估值方法。"
+    },
+    {
+      "fact_id": "NTS-2-1-F05",
+      "source_id": "NTS-2",
+      "locator": "L48-L49",
+      "quote": "• Seized 1,038,712 illegal vapes inland and detained 1,234,023 \nat ports, in England.  This has a total value of £25,000,085.",
+      "pinpoint": "In 2024/25, National Trading Standards，illegal vapes 项",
+      "statement": "2024/25 年度，National Trading Standards（NTS）报告英格兰内陆查获及港口扣留的非法雾化产品合计价值为 25,000,085 英镑。",
+      "kind": "stat",
+      "jurisdiction": "英国·英格兰（England）",
+      "product": "非法雾化产品（illegal vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "customs"
+      ],
+      "chapters": [
+        "summary",
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "period": "2024/25（L37）",
+      "population": "英格兰两类执法记录涉及的非法雾化产品",
+      "denominator": "不适用：执法记录总量，非比率",
+      "value": 25000085,
+      "unit": "GBP",
+      "method": "取自 NTS 年度执法汇总，非市场抽样；未载计数去重或估值方法。"
+    },
+    {
+      "fact_id": "NTS-2-1-F06",
+      "source_id": "NTS-2",
+      "locator": "L60",
+      "quote": "The NTS National Control Strategy for 2024-25:  This was published in May 2024.",
+      "pinpoint": "Intelligence / The NTS National Control Strategy for 2024-25",
+      "statement": "NTS 于 2024 年 5 月发布《The NTS National Control Strategy for 2024-25》。",
+      "kind": "event",
+      "jurisdiction": "英国（其中雾化销售优先事项仅限英格兰）",
+      "product": "多领域（含雾化产品）",
+      "family": "执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "execution",
+        "dossiers"
+      ],
+      "date": "2024-05",
+      "event_type": "战略发布",
+      "legal_status": "已发布的工作战略，非立法生效"
+    },
+    {
+      "fact_id": "NTS-2-1-F07",
+      "source_id": "NTS-2",
+      "locator": "L60-L65",
+      "quote": "The NTS National Control Strategy for 2024-25:  This was published in May 2024.   \nIt informs and directs the work that NTS funds with the following key priorities:  \n• Doorstep crime and cold calling (including energy fraud). \n• Lettings (England only). \n• Mass marketing fraud/scams. \n• Illicit and underage sale of vapes (England only).",
+      "pinpoint": "Intelligence / National Control Strategy，优先事项第4项",
+      "statement": "NTS 的 2024–25 战略将非法销售雾化产品及向未达年龄者销售雾化产品列为其资助工作的优先事项；该项仅限英格兰。",
+      "kind": "observation",
+      "jurisdiction": "英国·英格兰（England only）",
+      "product": "雾化产品（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "method": "年报列举战略优先事项；不据此推断违法构成、年龄门槛或查获率。"
+    },
+    {
+      "fact_id": "NTS-2-1-F08",
+      "source_id": "NTS-2",
+      "locator": "L158-L163",
+      "quote": "• Two intelligence products for Operation Joseph: a short report provided an \noverview of the key issues with vape sales, and a briefing document on the \nlinks to serious and organised crime that highlighted the criminality involved in \nthe supply and sales of vaping products and pointed to a constantly changing \nmarket, the involvement of organised crime groups, and links to the supply of \nillicit tobacco.",
+      "pinpoint": "Intelligence / The NTS Intelligence Team produced / Operation Joseph",
+      "statement": "NTS 情报团队为 Operation Joseph 编制了一份短报告，概述雾化产品销售中的主要问题。",
+      "kind": "observation",
+      "jurisdiction": "英国（项目的具体地域范围未载）",
+      "product": "雾化产品（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "retail"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "method": "年报对 Operation Joseph 情报成果的摘要；未附原报告、样本、地区分布或规模估计。"
+    },
+    {
+      "fact_id": "NTS-2-1-F09",
+      "source_id": "NTS-2",
+      "locator": "L158-L163",
+      "quote": "• Two intelligence products for Operation Joseph: a short report provided an \noverview of the key issues with vape sales, and a briefing document on the \nlinks to serious and organised crime that highlighted the criminality involved in \nthe supply and sales of vaping products and pointed to a constantly changing \nmarket, the involvement of organised crime groups, and links to the supply of \nillicit tobacco.",
+      "pinpoint": "Intelligence / The NTS Intelligence Team produced / Operation Joseph",
+      "statement": "NTS 情报团队为 Operation Joseph 编制了一份关于雾化产品供应、销售与严重及有组织犯罪之间联系的简报。",
+      "kind": "observation",
+      "jurisdiction": "英国（项目的具体地域范围未载）",
+      "product": "雾化产品（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "method": "年报对 Operation Joseph 情报成果的摘要；未附原报告、样本、地区分布或规模估计。"
+    },
+    {
+      "fact_id": "NTS-2-1-F10",
+      "source_id": "NTS-2",
+      "locator": "L158-L163",
+      "quote": "• Two intelligence products for Operation Joseph: a short report provided an \noverview of the key issues with vape sales, and a briefing document on the \nlinks to serious and organised crime that highlighted the criminality involved in \nthe supply and sales of vaping products and pointed to a constantly changing \nmarket, the involvement of organised crime groups, and links to the supply of \nillicit tobacco.",
+      "pinpoint": "Intelligence / The NTS Intelligence Team produced / Operation Joseph",
+      "statement": "NTS 情报团队为 Operation Joseph 在简报中指出，所述雾化产品市场不断变化。",
+      "kind": "observation",
+      "jurisdiction": "英国（项目的具体地域范围未载）",
+      "product": "雾化产品（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "market"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "method": "年报对 Operation Joseph 情报成果的摘要；未附原报告、样本、地区分布或规模估计。"
+    },
+    {
+      "fact_id": "NTS-2-1-F11",
+      "source_id": "NTS-2",
+      "locator": "L158-L163",
+      "quote": "• Two intelligence products for Operation Joseph: a short report provided an \noverview of the key issues with vape sales, and a briefing document on the \nlinks to serious and organised crime that highlighted the criminality involved in \nthe supply and sales of vaping products and pointed to a constantly changing \nmarket, the involvement of organised crime groups, and links to the supply of \nillicit tobacco.",
+      "pinpoint": "Intelligence / The NTS Intelligence Team produced / Operation Joseph",
+      "statement": "NTS 情报团队为 Operation Joseph 在简报中指出，有组织犯罪集团参与了所述雾化产品市场。",
+      "kind": "observation",
+      "jurisdiction": "英国（项目的具体地域范围未载）",
+      "product": "雾化产品（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "market"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "method": "年报对 Operation Joseph 情报成果的摘要；未附原报告、样本、地区分布或规模估计。"
+    },
+    {
+      "fact_id": "NTS-2-1-F12",
+      "source_id": "NTS-2",
+      "locator": "L158-L163",
+      "quote": "• Two intelligence products for Operation Joseph: a short report provided an \noverview of the key issues with vape sales, and a briefing document on the \nlinks to serious and organised crime that highlighted the criminality involved in \nthe supply and sales of vaping products and pointed to a constantly changing \nmarket, the involvement of organised crime groups, and links to the supply of \nillicit tobacco.",
+      "pinpoint": "Intelligence / The NTS Intelligence Team produced / Operation Joseph",
+      "statement": "NTS 情报团队为 Operation Joseph 在简报中指出，所述雾化产品市场与非法烟草供应存在联系。",
+      "kind": "observation",
+      "jurisdiction": "英国（项目的具体地域范围未载）",
+      "product": "雾化产品（vapes）",
+      "family": "执法",
+      "topics": [
+        "enforcement",
+        "market"
+      ],
+      "chapters": [
+        "execution",
+        "dossiers"
+      ],
+      "date": null,
+      "method": "年报对 Operation Joseph 情报成果的摘要；未附原报告、样本、地区分布或规模估计。"
+    }
+  ],
+  "origin_id": "National Trading Standards | ANNUAL REPORT 2024-2025",
+  "version_status": "uncertain",
+  "version_basis": "L1–L3 标明年度，L16、L37 明确资助表及执法汇总的报告期，来源登记指向 National Trading Standards 年报 PDF。给定片段足以定位历史记录，但无修订记录或截至 2026-12-22 的版本确认，不能表明该战略在截点仍适用。",
+  "dataset_id": null,
+  "gap": "已读给定快照 L1–L320；末行止于 Operation Bess 个案中途，未核全文后续章节、附件及 Operation Joseph 原始情报文件。仅提取雾化产品相关资助、执法、优先事项和情报摘要；未将全机构网站下架数、定罪数、传统非法烟草税收价值或其他案件计作雾化产品指标。L48–L49 未按违法原因或产品类型细分，也未给出检查总数，不能计算违法率，不能将两类数量均称为最终没收。"
+}

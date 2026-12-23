@@ -1,0 +1,878 @@
+{
+  "Facts": [
+    {
+      "fact_id": "Feb25c01e24f7-1-1",
+      "source_id": "IMP",
+      "locator": "L113-L118",
+      "pinpoint": "Published · From:…",
+      "quote": "From: \n\n HM Revenue &amp; Customs \n\n Published: \n 1 April 2026",
+      "statement": "英国税务海关总署（HM Revenue & Customs，HMRC）于2026年4月1日发布《Importing and exporting vaping products》指南。",
+      "family": "雾化产品税与进出口",
+      "kind": "event",
+      "date": "2026-04-01",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "timeline"
+      ],
+      "event_type": "指南发布",
+      "legal_status": "页面标明发布日期，不代表法规生效日"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-2",
+      "source_id": "IMP",
+      "locator": "L138",
+      "pinpoint": "Imports · You must account for Vaping Pr…",
+      "quote": "You must account for Vaping Products Duty at import unless the goods immediately enter duty suspension (for example, an approved excise or customs warehouse).",
+      "statement": "进口雾化产品时，进口人须在进口环节核算雾化产品税（Vaping Products Duty），但货物立即进入暂缓缴税安排的除外。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution",
+        "summary"
+      ],
+      "actor": "进口人",
+      "conditions": "进口雾化产品时",
+      "action": "须在进口环节核算雾化产品税（Vaping Products Duty），但货物立即进入暂缓缴税安排的除外",
+      "exceptions": "立即进入暂缓缴税安排，例如进入获批的消费税仓库或海关仓库",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-3",
+      "source_id": "IMP",
+      "locator": "L140",
+      "pinpoint": "Imports · Products released for UK consu…",
+      "quote": "Products released for UK consumption on or after 1 October 2026 must be stamped in accordance with Vaping Duty Stamps Scheme rules before release. Where stamping is arranged overseas, an approved UK representative must purchase and manage the stamps.",
+      "statement": "自2026年10月1日（含）起放行供英国消费的产品，须在放行前按雾化税印花计划（Vaping Duty Stamps Scheme）规则贴花。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": "2026-10-01",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution",
+        "summary",
+        "timeline"
+      ],
+      "actor": "贴花责任人（本句未指明）",
+      "conditions": "2026年10月1日或之后放行供英国消费的产品",
+      "action": "须在放行前按雾化税印花计划（Vaping Duty Stamps Scheme）规则贴花",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "按放行日确定贴花适用范围"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-6",
+      "source_id": "IMP",
+      "locator": "L142",
+      "pinpoint": "Imports · If goods enter duty suspension…",
+      "quote": "If goods enter duty suspension at the border, you must maintain movement or warehouse records. You must also:",
+      "statement": "货物在边境进入暂缓缴税安排（duty suspension）时，进口人须保存运输流转记录或仓储记录。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "进口人",
+      "conditions": "货物在边境进入暂缓缴税安排（duty suspension）时",
+      "action": "须保存运输流转记录或仓储记录",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-7",
+      "source_id": "IMP",
+      "locator": "L142-L144",
+      "pinpoint": "Imports · If goods enter duty suspension…",
+      "quote": "If goods enter duty suspension at the border, you must maintain movement or warehouse records. You must also:\n\n align your customs declaration with excise treatment",
+      "statement": "货物在边境进入暂缓缴税安排（duty suspension）时，进口人须使海关申报与消费税处理一致。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "进口人",
+      "conditions": "货物在边境进入暂缓缴税安排（duty suspension）时",
+      "action": "须使海关申报与消费税处理一致",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-8",
+      "source_id": "IMP",
+      "locator": "L142-L146",
+      "pinpoint": "Imports · If goods enter duty suspension…",
+      "quote": "If goods enter duty suspension at the border, you must maintain movement or warehouse records. You must also:\n\n align your customs declaration with excise treatment\n\n declare the correct tariff code and provide accurate product descriptors (including net liquid volume in litres)",
+      "statement": "货物在边境进入暂缓缴税安排（duty suspension）时，进口人须申报正确的税则编码。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "进口人",
+      "conditions": "货物在边境进入暂缓缴税安排（duty suspension）时",
+      "action": "须申报正确的税则编码",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-10",
+      "source_id": "IMP",
+      "locator": "L142-L148",
+      "pinpoint": "Imports · If goods enter duty suspension…",
+      "quote": "If goods enter duty suspension at the border, you must maintain movement or warehouse records. You must also:\n\n align your customs declaration with excise treatment\n\n declare the correct tariff code and provide accurate product descriptors (including net liquid volume in litres)\n\n keep bills of lading, invoices, packing lists and measurement evidence",
+      "statement": "货物在边境进入暂缓缴税安排（duty suspension）时，进口人须保存提单、发票、装箱单和计量证据。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "进口人",
+      "conditions": "货物在边境进入暂缓缴税安排（duty suspension）时",
+      "action": "须保存提单、发票、装箱单和计量证据",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-11",
+      "source_id": "IMP",
+      "locator": "L152",
+      "pinpoint": "Exports · If duty has not been paid (goo…",
+      "quote": "If duty has not been paid (goods held under duty suspension), you can export without paying UK Vaping Products Duty. You must keep export evidence (for example the Customs Declaration Service declaration, transport documents) and warehouse or movement records.",
+      "statement": "货物处于暂缓缴税状态且尚未缴税而出口时，出口人可不缴英国雾化产品税（Vaping Products Duty）而出口。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "出口人",
+      "conditions": "货物处于暂缓缴税状态且尚未缴税而出口时",
+      "action": "可不缴英国雾化产品税（Vaping Products Duty）而出口",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-14",
+      "source_id": "IMP",
+      "locator": "L154",
+      "pinpoint": "Exports · If duty has already been paid …",
+      "quote": "If duty has already been paid (duty‑paid stock), you may be eligible to claim drawback of UK excise duty provided statutory conditions are met.",
+      "statement": "出口已缴税库存且符合法定条件时，出口人可能有资格申请英国消费税退税（drawback）。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "出口人",
+      "conditions": "出口已缴税库存且符合法定条件时",
+      "action": "可能有资格申请英国消费税退税（drawback）",
+      "exceptions": "完整法定条件原文未载",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-15",
+      "source_id": "IMP",
+      "locator": "L156",
+      "pinpoint": "Exports · Vaping duty stamps are require…",
+      "quote": "Vaping duty stamps are required for products released for consumption in the UK. Goods intended solely for export should not be released for UK consumption and therefore should not be stamped.",
+      "statement": "货物仅供出口时，出口人不应将货物放行供英国消费。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "出口人",
+      "conditions": "货物仅供出口时",
+      "action": "不应将货物放行供英国消费",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-17",
+      "source_id": "IMP",
+      "locator": "L158",
+      "pinpoint": "Exports · If you intend to export duty-p…",
+      "quote": "If you intend to export duty-paid stamped stock, you must destroy the affixed duty stamps, and record this event on the duty stamps system, before exporting the goods.",
+      "statement": "拟出口已缴税且已贴印花的库存时，出口人须在出口前销毁已贴的税印花。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "出口人",
+      "conditions": "拟出口已缴税且已贴印花的库存时",
+      "action": "须在出口前销毁已贴的税印花",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-19",
+      "source_id": "IMP",
+      "locator": "L162",
+      "pinpoint": "Northern Ireland · Vaping Products Duty applies a…",
+      "quote": "Vaping Products Duty applies across the UK, including in Northern Ireland.",
+      "statement": "雾化产品税（Vaping Products Duty）适用于全英国，包括北爱尔兰（Northern Ireland）。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution",
+        "summary",
+        "structure"
+      ],
+      "actor": "雾化产品税（Vaping Products Duty）",
+      "conditions": "地域适用范围",
+      "action": "适用于全英国，包括北爱尔兰（Northern Ireland）",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-20",
+      "source_id": "IMP",
+      "locator": "L164",
+      "pinpoint": "Northern Ireland · Movements of excise goods betw…",
+      "quote": "Movements of excise goods between Northern Ireland and the EU are monitored using the Excise Movement and Control System ( EMCS ). Find out more information on how to use EMCS .",
+      "statement": "指南称北爱尔兰与欧盟（EU）之间的消费税货物流转通过消费税货物流转与控制系统（Excise Movement and Control System，EMCS）监测。",
+      "family": "雾化产品税与进出口",
+      "kind": "observation",
+      "date": null,
+      "jurisdiction": "UK（北爱尔兰，Northern Ireland）",
+      "product": "消费税货物（excise goods）",
+      "topics": [
+        "tax",
+        "customs",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution",
+        "structure"
+      ],
+      "method": "据 HMRC 指南对监测机制的说明，不是实际监测样本。"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-21",
+      "source_id": "IMP",
+      "locator": "L168",
+      "pinpoint": "Northern Ireland > Imports into Northern Ireland and stamping · For commercial movements arriv…",
+      "quote": "For commercial movements arriving in Northern Ireland from the EU, vaping products must be treated as duty-suspended and consigned to an approved excise warehouse or an approved manufacturer’s premises before release for consumption. They must be stamped before release.",
+      "statement": "欧盟（EU）商业货运进入北爱尔兰时，货运相关责任方（具体主体未指明）须将雾化产品按暂缓缴税货物处理。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK（北爱尔兰，Northern Ireland）",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution",
+        "summary",
+        "structure"
+      ],
+      "actor": "货运相关责任方（具体主体未指明）",
+      "conditions": "欧盟（EU）商业货运进入北爱尔兰时",
+      "action": "须将雾化产品按暂缓缴税货物处理",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-24",
+      "source_id": "IMP",
+      "locator": "L170",
+      "pinpoint": "Northern Ireland > Imports into Northern Ireland and stamping · An electronic administrative d…",
+      "quote": "An electronic administrative document (eAD) must be created on EMCS by the approved business receiving the goods. This must be in place at the time the vaping products enter Northern Ireland. Once the goods are received, the receiving business must complete the normal EMCS receipt or closure steps for duty-suspended movements.",
+      "statement": "欧盟（EU）商业货运进入北爱尔兰时，获批收货企业须在 EMCS 上创建电子行政单证（electronic administrative document，eAD）。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK（北爱尔兰，Northern Ireland）",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution",
+        "structure"
+      ],
+      "actor": "获批收货企业",
+      "conditions": "欧盟（EU）商业货运进入北爱尔兰时",
+      "action": "须在 EMCS 上创建电子行政单证（electronic administrative document，eAD）",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-27",
+      "source_id": "IMP",
+      "locator": "L172",
+      "pinpoint": "Northern Ireland > Imports into Northern Ireland and stamping · Vaping Products entering North…",
+      "quote": "Vaping Products entering Northern Ireland from outside of the EU follow the same rules as imports into Great Britain. Vaping Products Duty must be paid upon arrival unless the goods are immediately placed into a duty suspension arrangement. If you want to pay the duty on arrival, the vaping products must have duty stamps affixed before they arrive in the UK.",
+      "statement": "从欧盟以外进口至北爱尔兰时，进口人适用与进口至大不列颠（Great Britain）相同的规则。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK（北爱尔兰，Northern Ireland）",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs",
+        "packaging"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution",
+        "summary",
+        "structure"
+      ],
+      "actor": "进口人",
+      "conditions": "从欧盟以外进口至北爱尔兰时",
+      "action": "适用与进口至大不列颠（Great Britain）相同的规则",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-30",
+      "source_id": "IMP",
+      "locator": "L174",
+      "pinpoint": "Northern Ireland > Imports into Northern Ireland and stamping · Movements from elsewhere in th…",
+      "quote": "Movements from elsewhere in the UK should follow the same rules as any other domestic movement.",
+      "statement": "从英国其他地区运往北爱尔兰时，货物流转相关方（具体主体未指明）应遵循与其他英国国内流转相同的规则。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK（北爱尔兰，Northern Ireland）",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution",
+        "structure"
+      ],
+      "actor": "货物流转相关方（具体主体未指明）",
+      "conditions": "从英国其他地区运往北爱尔兰时",
+      "action": "应遵循与其他英国国内流转相同的规则",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-31",
+      "source_id": "IMP",
+      "locator": "L178",
+      "pinpoint": "Drawback · Drawback is a refund of UK exc…",
+      "quote": "Drawback is a refund of UK excise duty for eligible goods that have not been and will not be consumed in the UK (for example, exported or destroyed).",
+      "statement": "本指南所称 drawback 是对过去未在英国消费且今后也不会在英国消费的合资格货物退还英国消费税，例如已出口或已销毁的货物。",
+      "family": "雾化产品税与进出口",
+      "kind": "definition",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources"
+      ],
+      "term": "Drawback"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-32",
+      "source_id": "IMP",
+      "locator": "L180",
+      "pinpoint": "Drawback · The minimum claim value is £50…",
+      "quote": "The minimum claim value is £500. The event causing drawback must occur within 3 years of the date UK duty was paid.",
+      "statement": "消费税退税（drawback）的最低申请金额为500英镑（£500）。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution",
+        "summary"
+      ],
+      "actor": "退税申请人",
+      "conditions": "申请消费税退税（drawback）时",
+      "action": "的最低申请金额为500英镑（£500）",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径",
+      "value": 500,
+      "unit": "GBP"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-34",
+      "source_id": "IMP",
+      "locator": "L182",
+      "pinpoint": "Drawback · You should normally be the ori…",
+      "quote": "You should normally be the original duty payer to claim drawback. If you are not, you must get sufficient evidence of duty payment from the original duty payer.",
+      "statement": "申请消费税退税（drawback）时，退税申请人通常应为原缴税人。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "退税申请人",
+      "conditions": "申请消费税退税（drawback）时",
+      "action": "通常应为原缴税人",
+      "exceptions": "非原缴税人须从原缴税人处取得充分缴税证据",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-36",
+      "source_id": "IMP",
+      "locator": "L184-L186",
+      "pinpoint": "Drawback · You must keep records of:…",
+      "quote": "You must keep records of:\n\n linking batches",
+      "statement": "申请消费税退税（drawback）时，退税申请人须保存批次关联记录。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "退税申请人",
+      "conditions": "申请消费税退税（drawback）时",
+      "action": "须保存批次关联记录",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-37",
+      "source_id": "IMP",
+      "locator": "L184-L188",
+      "pinpoint": "Drawback · You must keep records of:…",
+      "quote": "You must keep records of:\n\n linking batches\n\n duty payment",
+      "statement": "申请消费税退税（drawback）时，退税申请人须保存缴税记录。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "退税申请人",
+      "conditions": "申请消费税退税（drawback）时",
+      "action": "须保存缴税记录",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-38",
+      "source_id": "IMP",
+      "locator": "L184-L190",
+      "pinpoint": "Drawback · You must keep records of:…",
+      "quote": "You must keep records of:\n\n linking batches\n\n duty payment\n\n the export or destruction event",
+      "statement": "申请消费税退税（drawback）时，退税申请人须保存出口或销毁事件记录。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "退税申请人",
+      "conditions": "申请消费税退税（drawback）时",
+      "action": "须保存出口或销毁事件记录",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-39",
+      "source_id": "IMP",
+      "locator": "L192",
+      "pinpoint": "Drawback · HMRC may reject or reduce clai…",
+      "quote": "HMRC may reject or reduce claims if records are incomplete or conditions are not met.",
+      "statement": "消费税退税（drawback）记录不完整或条件未满足时，英国税务海关总署（HMRC）可拒绝申请。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax",
+        "customs",
+        "enforcement"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "英国税务海关总署（HMRC）",
+      "conditions": "消费税退税（drawback）记录不完整或条件未满足时",
+      "action": "可拒绝申请",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-41",
+      "source_id": "IMP",
+      "locator": "L196",
+      "pinpoint": "Repayments and reliefs · If duty has been over‑declared…",
+      "quote": "If duty has been over‑declared or over‑paid on a monthly return, apply for repayment or credit in line with excise repayment procedures, supported by measurement and reconciliation evidence.",
+      "statement": "月度申报表中税款多报或多缴时，申报人应按消费税退还程序申请退款或抵扣（credit）。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "申报人",
+      "conditions": "月度申报表中税款多报或多缴时",
+      "action": "应按消费税退还程序申请退款或抵扣（credit）",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-43",
+      "source_id": "IMP",
+      "locator": "L198",
+      "pinpoint": "Repayments and reliefs · Where vaping liquids are spoil…",
+      "quote": "Where vaping liquids are spoiled or destroyed before release for consumption, no duty is payable but you must keep an appropriate record of this event in your production records.",
+      "statement": "雾化液放行供消费前变质或被销毁时，生产方无须缴纳该笔税款。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化液（vaping liquids）",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "生产方",
+      "conditions": "雾化液放行供消费前变质或被销毁时",
+      "action": "无须缴纳该笔税款",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-45",
+      "source_id": "IMP",
+      "locator": "L200",
+      "pinpoint": "Repayments and reliefs · Where goods are spoiled after …",
+      "quote": "Where goods are spoiled after release for consumption and returned to you, as the original manufacturer, for destruction, relief may be available. Keep evidence of this, for example:",
+      "statement": "货物放行供消费后变质并退回原制造商销毁时，原制造商可能获得税收减免（relief）。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "原制造商",
+      "conditions": "货物放行供消费后变质并退回原制造商销毁时",
+      "action": "可能获得税收减免（relief）",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-46",
+      "source_id": "IMP",
+      "locator": "L200-L206",
+      "pinpoint": "Repayments and reliefs · Where goods are spoiled after …",
+      "quote": "Where goods are spoiled after release for consumption and returned to you, as the original manufacturer, for destruction, relief may be available. Keep evidence of this, for example:\n\n incident reports\n\n disposal or destruction certificates\n\n volume reconciliations",
+      "statement": "货物放行供消费后变质并退回原制造商销毁时，原制造商应保存相关证据，例如事件报告、处置或销毁证明、体积核对资料。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution"
+      ],
+      "actor": "原制造商",
+      "conditions": "货物放行供消费后变质并退回原制造商销毁时",
+      "action": "应保存相关证据，例如事件报告、处置或销毁证明、体积核对资料",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    },
+    {
+      "fact_id": "Feb25c01e24f7-1-47",
+      "source_id": "IMP",
+      "locator": "L208",
+      "pinpoint": "Repayments and reliefs · You must not claim both spoilt…",
+      "quote": "You must not claim both spoilt goods relief and excise drawback on the same goods. Where relief or offset is available in your returns, drawback is not normally appropriate.",
+      "statement": "针对同一批货物时，申请人不得同时申请变质货物减免（spoilt goods relief）和消费税退税（excise drawback）。",
+      "family": "雾化产品税与进出口",
+      "kind": "rule",
+      "date": null,
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "inventory",
+        "duty",
+        "dossiers",
+        "sources",
+        "execution",
+        "summary"
+      ],
+      "actor": "申请人",
+      "conditions": "针对同一批货物时",
+      "action": "不得同时申请变质货物减免（spoilt goods relief）和消费税退税（excise drawback）",
+      "exceptions": "该段未列其他例外，完整例外未知",
+      "legal_status": "HMRC 指南所述口径，截点效力未核实",
+      "event_type": "不适用：指南规则口径"
+    }
+  ]
+}

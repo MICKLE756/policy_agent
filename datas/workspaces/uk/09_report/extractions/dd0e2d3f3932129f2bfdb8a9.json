@@ -1,0 +1,2377 @@
+{
+  "Facts": [
+    {
+      "fact_id": "FLAV-L3-1",
+      "source_id": "FLAV",
+      "locator": "L3",
+      "quote": "Closed call for evidence",
+      "pinpoint": "网页题头，L3",
+      "statement": "快照将本次证据征集标为已关闭，未列关闭日期。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "征证范围",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L7-1",
+      "source_id": "FLAV",
+      "locator": "L7",
+      "quote": "Updated 29 October 2025",
+      "pinpoint": "网页题头，L7",
+      "statement": "该征证页标示的更新日期为2025年10月29日。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "征证范围",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "needs",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "event",
+      "date": "2025-10-29",
+      "event_type": "网页更新",
+      "legal_status": "征证资料更新，非法规生效"
+    },
+    {
+      "fact_id": "FLAV-L21-1",
+      "source_id": "FLAV",
+      "locator": "L21",
+      "quote": "As outlined in the government’s 10 Year Health Plan for England, our ambition is to create a smoke-free UK and to shift the dial from sickness to prevention. Bringing smoking prevalence to essentially zero during the expected lifetime of a child born today will prove transformative for our health, as well as the NHS’s financial sustainability and the economy. We want to see fewer lives being lost to the biggest killers, including cancer, cardiovascular disease and stroke, all of which can be caused by smoking. This means enabling people to better manage their health and care and ensuring that we have appropriate measures and services in place to help do that.",
+      "pinpoint": "The case for change，L21",
+      "statement": "政府以在当下出生儿童的预期寿命内使吸烟率降至接近零为目标。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L23-1",
+      "source_id": "FLAV",
+      "locator": "L23-L25",
+      "quote": "Respondents to this call for evidence should be aware that we will also launch a separate consultation at a later date on proposals for:\n\n- smoke-free, vape-free and heated tobacco-free places",
+      "pinpoint": "The case for change，L23",
+      "statement": "政府拟就无烟、无雾化及无加热烟草场所另行咨询，而非在本轮征证中确定规则。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "outlook",
+        "timeline",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L23-2",
+      "source_id": "FLAV",
+      "locator": "L23-L26",
+      "quote": "Respondents to this call for evidence should be aware that we will also launch a separate consultation at a later date on proposals for:\n\n- smoke-free, vape-free and heated tobacco-free places\n- rules on the display of products",
+      "pinpoint": "The case for change，L23",
+      "statement": "政府拟就产品陈列另行咨询，而非在本轮征证中确定规则。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "inventory",
+        "structure",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L23-3",
+      "source_id": "FLAV",
+      "locator": "L23-L27",
+      "quote": "Respondents to this call for evidence should be aware that we will also launch a separate consultation at a later date on proposals for:\n\n- smoke-free, vape-free and heated tobacco-free places\n- rules on the display of products\n- restrictions to elements of devices such as branding and colour",
+      "pinpoint": "The case for change，L23",
+      "statement": "政府拟就设备品牌和颜色等要素另行咨询，而非在本轮征证中确定规则。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "family": "技术要求",
+      "topics": [
+        "technical",
+        "advertising",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L23-4",
+      "source_id": "FLAV",
+      "locator": "L23-L28",
+      "quote": "Respondents to this call for evidence should be aware that we will also launch a separate consultation at a later date on proposals for:\n\n- smoke-free, vape-free and heated tobacco-free places\n- rules on the display of products\n- restrictions to elements of devices such as branding and colour\n- the packaging of tobacco products",
+      "pinpoint": "The case for change，L23",
+      "statement": "政府拟就烟草制品包装另行咨询，而非在本轮征证中确定规则。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "packaging",
+      "topics": [
+        "packaging",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L23-5",
+      "source_id": "FLAV",
+      "locator": "L23-L29",
+      "quote": "Respondents to this call for evidence should be aware that we will also launch a separate consultation at a later date on proposals for:\n\n- smoke-free, vape-free and heated tobacco-free places\n- rules on the display of products\n- restrictions to elements of devices such as branding and colour\n- the packaging of tobacco products\n- the packaging of vape and nicotine products",
+      "pinpoint": "The case for change，L23",
+      "statement": "政府拟就雾化及尼古丁产品包装另行咨询，而非在本轮征证中确定规则。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "packaging",
+      "topics": [
+        "packaging",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L31-1",
+      "source_id": "FLAV",
+      "locator": "L31",
+      "quote": "On these topics, we consider there to be enough evidence to progress straight to consultation. The topics in this call for evidence need further information to help inform proposals for a future consultation.",
+      "pinpoint": "The case for change，L31",
+      "statement": "政府认为另行咨询的议题已有足够证据，而本轮征证议题仍需资料以形成未来咨询方案。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "征证范围",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "needs",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L35-1",
+      "source_id": "FLAV",
+      "locator": "L35",
+      "quote": "Tobacco is a uniquely harmful product. Smoking is the single most entirely preventable cause of ill health, disability and death in the UK. It is responsible for around 80,000 deaths a year, including around:",
+      "pinpoint": "Effects of smoking，L35",
+      "statement": "征证页报告UK每年约有80,000人死亡可归因于吸烟。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每年；具体统计年未载",
+      "population": "UK人口",
+      "denominator": "计数，不适用",
+      "value": 80000,
+      "unit": "人/年",
+      "method": "政府汇述归因估计；模型、年份和可比性未载。"
+    },
+    {
+      "fact_id": "FLAV-L35-2",
+      "source_id": "FLAV",
+      "locator": "L35-L37",
+      "quote": "Tobacco is a uniquely harmful product. Smoking is the single most entirely preventable cause of ill health, disability and death in the UK. It is responsible for around 80,000 deaths a year, including around:\n\n- 64,000 deaths each year in England (as reported by the Department of Health and Social Care’s Smoking profiles)",
+      "pinpoint": "Effects of smoking，L35",
+      "statement": "征证页报告England每年约有64,000人死亡可归因于吸烟。",
+      "jurisdiction": "England",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每年；具体统计年未载",
+      "population": "England人口",
+      "denominator": "计数，不适用",
+      "value": 64000,
+      "unit": "人/年",
+      "method": "政府汇述归因估计；模型、年份和可比性未载。"
+    },
+    {
+      "fact_id": "FLAV-L35-3",
+      "source_id": "FLAV",
+      "locator": "L35-L38",
+      "quote": "Tobacco is a uniquely harmful product. Smoking is the single most entirely preventable cause of ill health, disability and death in the UK. It is responsible for around 80,000 deaths a year, including around:\n\n- 64,000 deaths each year in England (as reported by the Department of Health and Social Care’s Smoking profiles)\n- 8,900 deaths each year in Scotland (as reported by the Scottish Public Health Observatory’s Tobacco use: smoking attributable deaths)",
+      "pinpoint": "Effects of smoking，L35",
+      "statement": "征证页报告Scotland每年约有8,900人死亡可归因于吸烟。",
+      "jurisdiction": "Scotland",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每年；具体统计年未载",
+      "population": "Scotland人口",
+      "denominator": "计数，不适用",
+      "value": 8900,
+      "unit": "人/年",
+      "method": "政府汇述归因估计；模型、年份和可比性未载。"
+    },
+    {
+      "fact_id": "FLAV-L35-4",
+      "source_id": "FLAV",
+      "locator": "L35-L39",
+      "quote": "Tobacco is a uniquely harmful product. Smoking is the single most entirely preventable cause of ill health, disability and death in the UK. It is responsible for around 80,000 deaths a year, including around:\n\n- 64,000 deaths each year in England (as reported by the Department of Health and Social Care’s Smoking profiles)\n- 8,900 deaths each year in Scotland (as reported by the Scottish Public Health Observatory’s Tobacco use: smoking attributable deaths)\n- 5,600 deaths each year in Wales (as reported by the Public Health Wales’ Smoking in Wales report)",
+      "pinpoint": "Effects of smoking，L35",
+      "statement": "征证页报告Wales每年约有5,600人死亡可归因于吸烟。",
+      "jurisdiction": "Wales",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每年；具体统计年未载",
+      "population": "Wales人口",
+      "denominator": "计数，不适用",
+      "value": 5600,
+      "unit": "人/年",
+      "method": "政府汇述归因估计；模型、年份和可比性未载。"
+    },
+    {
+      "fact_id": "FLAV-L35-5",
+      "source_id": "FLAV",
+      "locator": "L35-L40",
+      "quote": "Tobacco is a uniquely harmful product. Smoking is the single most entirely preventable cause of ill health, disability and death in the UK. It is responsible for around 80,000 deaths a year, including around:\n\n- 64,000 deaths each year in England (as reported by the Department of Health and Social Care’s Smoking profiles)\n- 8,900 deaths each year in Scotland (as reported by the Scottish Public Health Observatory’s Tobacco use: smoking attributable deaths)\n- 5,600 deaths each year in Wales (as reported by the Public Health Wales’ Smoking in Wales report)\n- 2,200 deaths each year in Northern Ireland (as reported in the Northern Ireland Department of Health’s Ten year tobacco control strategy for Northern Ireland)",
+      "pinpoint": "Effects of smoking，L35",
+      "statement": "征证页报告Northern Ireland每年约有2,200人死亡可归因于吸烟。",
+      "jurisdiction": "Northern Ireland",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每年；具体统计年未载",
+      "population": "Northern Ireland人口",
+      "denominator": "计数，不适用",
+      "value": 2200,
+      "unit": "人/年",
+      "method": "政府汇述归因估计；模型、年份和可比性未载。"
+    },
+    {
+      "fact_id": "FLAV-L42-1",
+      "source_id": "FLAV",
+      "locator": "L42",
+      "quote": "No other consumer product kills up to two-thirds of its users. The Office for National Statistics’ Adult smoking habits in 2023 reported that 6.4 million people aged 18 years or over in the UK were current smokers. This was 11.9% of people in the UK and:",
+      "pinpoint": "Effects of smoking，L42",
+      "statement": "据征证页转引，2023年UK成人当前吸烟率为11.9%。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023",
+      "population": "18岁及以上居民",
+      "denominator": "UK的18岁及以上人口；样本数未载",
+      "value": 11.9,
+      "unit": "%",
+      "method": "转引ONS Adult smoking habits in 2023；权重未载。"
+    },
+    {
+      "fact_id": "FLAV-L42-2",
+      "source_id": "FLAV",
+      "locator": "L42-L44",
+      "quote": "No other consumer product kills up to two-thirds of its users. The Office for National Statistics’ Adult smoking habits in 2023 reported that 6.4 million people aged 18 years or over in the UK were current smokers. This was 11.9% of people in the UK and:\n\n- 11.6% in England",
+      "pinpoint": "Effects of smoking，L42",
+      "statement": "据征证页转引，2023年England成人当前吸烟率为11.6%。",
+      "jurisdiction": "England",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023",
+      "population": "18岁及以上居民",
+      "denominator": "England的18岁及以上人口；样本数未载",
+      "value": 11.6,
+      "unit": "%",
+      "method": "转引ONS Adult smoking habits in 2023；权重未载。"
+    },
+    {
+      "fact_id": "FLAV-L42-3",
+      "source_id": "FLAV",
+      "locator": "L42-L45",
+      "quote": "No other consumer product kills up to two-thirds of its users. The Office for National Statistics’ Adult smoking habits in 2023 reported that 6.4 million people aged 18 years or over in the UK were current smokers. This was 11.9% of people in the UK and:\n\n- 11.6% in England\n- 12.6% in Wales",
+      "pinpoint": "Effects of smoking，L42",
+      "statement": "据征证页转引，2023年Wales成人当前吸烟率为12.6%。",
+      "jurisdiction": "Wales",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023",
+      "population": "18岁及以上居民",
+      "denominator": "Wales的18岁及以上人口；样本数未载",
+      "value": 12.6,
+      "unit": "%",
+      "method": "转引ONS Adult smoking habits in 2023；权重未载。"
+    },
+    {
+      "fact_id": "FLAV-L42-4",
+      "source_id": "FLAV",
+      "locator": "L42-L46",
+      "quote": "No other consumer product kills up to two-thirds of its users. The Office for National Statistics’ Adult smoking habits in 2023 reported that 6.4 million people aged 18 years or over in the UK were current smokers. This was 11.9% of people in the UK and:\n\n- 11.6% in England\n- 12.6% in Wales\n- 13.3% in Northern Ireland",
+      "pinpoint": "Effects of smoking，L42",
+      "statement": "据征证页转引，2023年Northern Ireland成人当前吸烟率为13.3%。",
+      "jurisdiction": "Northern Ireland",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023",
+      "population": "18岁及以上居民",
+      "denominator": "Northern Ireland的18岁及以上人口；样本数未载",
+      "value": 13.3,
+      "unit": "%",
+      "method": "转引ONS Adult smoking habits in 2023；权重未载。"
+    },
+    {
+      "fact_id": "FLAV-L42-5",
+      "source_id": "FLAV",
+      "locator": "L42-L47",
+      "quote": "No other consumer product kills up to two-thirds of its users. The Office for National Statistics’ Adult smoking habits in 2023 reported that 6.4 million people aged 18 years or over in the UK were current smokers. This was 11.9% of people in the UK and:\n\n- 11.6% in England\n- 12.6% in Wales\n- 13.3% in Northern Ireland\n- 13.5% in Scotland",
+      "pinpoint": "Effects of smoking，L42",
+      "statement": "据征证页转引，2023年Scotland成人当前吸烟率为13.5%。",
+      "jurisdiction": "Scotland",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023",
+      "population": "18岁及以上居民",
+      "denominator": "Scotland的18岁及以上人口；样本数未载",
+      "value": 13.5,
+      "unit": "%",
+      "method": "转引ONS Adult smoking habits in 2023；权重未载。"
+    },
+    {
+      "fact_id": "FLAV-L42-6",
+      "source_id": "FLAV",
+      "locator": "L42",
+      "quote": "No other consumer product kills up to two-thirds of its users. The Office for National Statistics’ Adult smoking habits in 2023 reported that 6.4 million people aged 18 years or over in the UK were current smokers. This was 11.9% of people in the UK and:",
+      "pinpoint": "Effects of smoking，L42",
+      "statement": "2023年英国18岁及以上当前吸烟者为640万人。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2023",
+      "population": "18岁及以上当前吸烟者",
+      "denominator": "人口数估计，不适用",
+      "value": 6400000,
+      "unit": "人",
+      "method": "转引ONS；6.4 million换算为人数。"
+    },
+    {
+      "fact_id": "FLAV-L51-1",
+      "source_id": "FLAV",
+      "locator": "L51",
+      "quote": "Smoking causes around 1 in 4 of cancer deaths in England (NHS England, 2023) and is responsible for the great majority of lung cancer cases. Smoking is also a major cause of premature heart disease, stroke and heart failure, and increases the risk of dementia (Livingston and others, 2020). Smokers lose an average of 10 years of life expectancy, or around 1 year for every 4 smoking years (Le and others, 2024).",
+      "pinpoint": "Effects of smoking，L51",
+      "statement": "英格兰约四分之一的癌症死亡归因于吸烟。",
+      "jurisdiction": "England",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "引用NHS England, 2023；观测期未载",
+      "population": "癌症死亡者",
+      "denominator": "英格兰全部癌症死亡",
+      "value": 25,
+      "unit": "%",
+      "method": "政府转述；around 1 in 4 换算为约25%。"
+    },
+    {
+      "fact_id": "FLAV-L51-2",
+      "source_id": "FLAV",
+      "locator": "L51",
+      "quote": "Smoking causes around 1 in 4 of cancer deaths in England (NHS England, 2023) and is responsible for the great majority of lung cancer cases. Smoking is also a major cause of premature heart disease, stroke and heart failure, and increases the risk of dementia (Livingston and others, 2020). Smokers lose an average of 10 years of life expectancy, or around 1 year for every 4 smoking years (Le and others, 2024).",
+      "pinpoint": "Effects of smoking，L51",
+      "statement": "政府转引研究称吸烟者平均预期寿命损失10年。",
+      "jurisdiction": "研究地区未载",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "研究引年2024，观测期未载",
+      "population": "吸烟者",
+      "denominator": "按吸烟者计，具体样本未载",
+      "value": 10,
+      "unit": "年",
+      "method": "转引Le and others, 2024；模型未载。"
+    },
+    {
+      "fact_id": "FLAV-L53-1",
+      "source_id": "FLAV",
+      "locator": "L53",
+      "quote": "As a result, smoking puts significant pressure on the NHS. In England, for example, almost every minute of every day someone is admitted to hospital because of smoking. Analysis by Cancer Research UK has shown that up to 75,000 GP appointments could be attributed to smoking each month, which is equivalent to over 100 appointments every hour.",
+      "pinpoint": "Effects of smoking，L53",
+      "statement": "政府转引分析称每月多达75,000次全科就诊可归因于吸烟。",
+      "jurisdiction": "英格兰语境；分析覆盖范围未另列",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "每月，年份未载",
+      "population": "全科就诊",
+      "denominator": "计数，不适用",
+      "value": 75000,
+      "unit": "次/月（上限）",
+      "method": "转引Cancer Research UK归因分析。"
+    },
+    {
+      "fact_id": "FLAV-L55-1",
+      "source_id": "FLAV",
+      "locator": "L55",
+      "quote": "Smoking also causes socioeconomic and geographic inequality in health outcomes. A total of 230,000 households in the UK live in smoking-induced poverty (Nyakutsikwa and others, 2022) and the children of smokers are 3 times more likely to start smoking (Turner-Warwick, 1992), perpetuating the cycle of disadvantage.",
+      "pinpoint": "Effects of smoking，L55",
+      "statement": "政府转引研究称有23万英国家庭处于吸烟导致的贫困中。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "引用2022年研究；观测期未载",
+      "population": "英国家庭",
+      "denominator": "户数，不适用",
+      "value": 230000,
+      "unit": "户",
+      "method": "转引Nyakutsikwa and others, 2022。"
+    },
+    {
+      "fact_id": "FLAV-L57-1",
+      "source_id": "FLAV",
+      "locator": "L57",
+      "quote": "Three-quarters of smokers wish they had never started smoking (Nayak and others, 2017) but are unable to quit due to the addictive nature of tobacco. In a YouGov poll for Action on Smoking and Health (ASH) in May 2025, 71% of adults supported the goal to “make Britain a country where no one smokes”.",
+      "pinpoint": "Effects of smoking，L57",
+      "statement": "2025年5月民调中，71%的受访成年人支持让英国成为无人吸烟的国家。",
+      "jurisdiction": "英国政策目标；调查抽样地域未载",
+      "product": "烟草制品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025-05",
+      "population": "受访成年人",
+      "denominator": "该民调成年人；样本数未载",
+      "value": 71,
+      "unit": "%",
+      "method": "YouGov为ASH开展的民调；权重未载。"
+    },
+    {
+      "fact_id": "FLAV-L61-1",
+      "source_id": "FLAV",
+      "locator": "L61",
+      "quote": "Vaping is less harmful than smoking and can play a role in helping adult smokers to quit. For this reason, the government’s advice on smoking is clear: if you smoke, you should switch to vaping. But if you don’t smoke, don’t vape, and children should never vape.",
+      "pinpoint": "Vapes and nicotine products，L61",
+      "statement": "政府称雾化相比吸烟危害较小。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L61-2",
+      "source_id": "FLAV",
+      "locator": "L61",
+      "quote": "Vaping is less harmful than smoking and can play a role in helping adult smokers to quit. For this reason, the government’s advice on smoking is clear: if you smoke, you should switch to vaping. But if you don’t smoke, don’t vape, and children should never vape.",
+      "pinpoint": "Vapes and nicotine products，L61",
+      "statement": "政府称雾化可帮助成年吸烟者戒烟。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L61-3",
+      "source_id": "FLAV",
+      "locator": "L61",
+      "quote": "Vaping is less harmful than smoking and can play a role in helping adult smokers to quit. For this reason, the government’s advice on smoking is clear: if you smoke, you should switch to vaping. But if you don’t smoke, don’t vape, and children should never vape.",
+      "pinpoint": "Vapes and nicotine products，L61",
+      "statement": "政府建议吸烟者转向雾化。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L61-4",
+      "source_id": "FLAV",
+      "locator": "L61",
+      "quote": "Vaping is less harmful than smoking and can play a role in helping adult smokers to quit. For this reason, the government’s advice on smoking is clear: if you smoke, you should switch to vaping. But if you don’t smoke, don’t vape, and children should never vape.",
+      "pinpoint": "Vapes and nicotine products，L61",
+      "statement": "政府建议非吸烟者不要使用雾化产品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L61-5",
+      "source_id": "FLAV",
+      "locator": "L61",
+      "quote": "Vaping is less harmful than smoking and can play a role in helping adult smokers to quit. For this reason, the government’s advice on smoking is clear: if you smoke, you should switch to vaping. But if you don’t smoke, don’t vape, and children should never vape.",
+      "pinpoint": "Vapes and nicotine products，L61",
+      "statement": "政府建议儿童绝不使用雾化产品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "family": "年龄",
+      "topics": [
+        "age",
+        "market"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "summary",
+        "inventory",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L63-1",
+      "source_id": "FLAV",
+      "locator": "L63",
+      "quote": "However, despite this and the fact that nicotine vapes should only ever be sold to people aged 18 or older, the ASH 2025 youth survey found that among 11 to 17 year olds in England regular vaping more than doubled between 2021 and 2022, and in 2025 1 in 5 have tried vaping.",
+      "pinpoint": "Vapes and nicotine products，L63",
+      "statement": "征证页称含尼古丁雾化产品仅应售予年满18岁者。",
+      "jurisdiction": "UK",
+      "product": "含尼古丁雾化产品",
+      "family": "年龄",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "summary",
+        "inventory",
+        "structure",
+        "important-laws"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "仅向18岁及以上者销售",
+      "conditions": "销售含尼古丁雾化产品",
+      "exceptions": "该页未载",
+      "legal_status": "征证页对当时要求的概述，未附法条",
+      "value": 18,
+      "unit": "岁"
+    },
+    {
+      "fact_id": "FLAV-L63-2",
+      "source_id": "FLAV",
+      "locator": "L63",
+      "quote": "However, despite this and the fact that nicotine vapes should only ever be sold to people aged 18 or older, the ASH 2025 youth survey found that among 11 to 17 year olds in England regular vaping more than doubled between 2021 and 2022, and in 2025 1 in 5 have tried vaping.",
+      "pinpoint": "Vapes and nicotine products，L63",
+      "statement": "据ASH 2025 youth survey，英格兰11至17岁人群经常雾化的水平在2021至2022年间增至两倍以上。",
+      "jurisdiction": "England",
+      "product": "雾化产品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline",
+        "summary",
+        "inventory"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "政府转引ASH调查；未列两期绝对率及“regular”频率阈值。"
+    },
+    {
+      "fact_id": "FLAV-L63-3",
+      "source_id": "FLAV",
+      "locator": "L63",
+      "quote": "However, despite this and the fact that nicotine vapes should only ever be sold to people aged 18 or older, the ASH 2025 youth survey found that among 11 to 17 year olds in England regular vaping more than doubled between 2021 and 2022, and in 2025 1 in 5 have tried vaping.",
+      "pinpoint": "Vapes and nicotine products，L63",
+      "statement": "2025年英格兰11至17岁人群中五分之一曾尝试雾化。",
+      "jurisdiction": "England",
+      "product": "雾化产品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline"
+      ],
+      "kind": "stat",
+      "date": null,
+      "period": "2025",
+      "population": "英格兰11至17岁人群",
+      "denominator": "该年龄组受访者；样本数未载",
+      "value": 20,
+      "unit": "%",
+      "method": "ASH 2025 youth survey；1 in 5换算为20%，非当前使用率。"
+    },
+    {
+      "fact_id": "FLAV-L65-1",
+      "source_id": "FLAV",
+      "locator": "L65",
+      "quote": "Evidence shows that this growth in youth vaping in Great Britain (England, Scotland and Wales) has been caused by marketing (Smith and Hilton, 2023). This includes the wide range of flavours, colourful packaging and displaying these products in prominent shop locations, sometimes alongside confectionery.",
+      "pinpoint": "Vapes and nicotine products，L65",
+      "statement": "征证页将大不列颠青少年雾化增长归因于营销，所举营销形式包括多种口味、彩色包装及在店内显眼处（有时靠近糖果）陈列。",
+      "jurisdiction": "Great Britain",
+      "product": "雾化产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "advertising",
+        "packaging",
+        "retail",
+        "age"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "inventory",
+        "structure"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "政府援引Smith and Hilton, 2023；未给各因素的独立效应。"
+    },
+    {
+      "fact_id": "FLAV-L67-1",
+      "source_id": "FLAV",
+      "locator": "L67",
+      "quote": "There is also emerging evidence of increased use of nicotine products, such as nicotine pouches, among young people in Great Britain, particularly younger men (Brose and others, 2025). This is especially concerning given that young brains and lungs are particularly susceptible to the effects of nicotine compared to adults.",
+      "pinpoint": "Vapes and nicotine products，L67",
+      "statement": "政府转引初步证据称大不列颠年轻人使用尼古丁袋等产品有所增加，尤见于年轻男性。",
+      "jurisdiction": "Great Britain",
+      "product": "尼古丁产品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market",
+        "age"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline",
+        "summary",
+        "inventory"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "转引Brose and others, 2025；未列增幅。"
+    },
+    {
+      "fact_id": "FLAV-L71-1",
+      "source_id": "FLAV",
+      "locator": "L71",
+      "quote": "The Tobacco and Vapes Bill is currently being considered by Parliament. The provisions of the bill, together with the new regulation-making powers it will provide, will help us achieve our ambition for a smoke-free UK and protect future generations from the harms of nicotine. The bill will enable us to:",
+      "pinpoint": "The Tobacco and Vapes Bill，L71",
+      "statement": "按该页所述，Tobacco and Vapes Bill 当时正由议会审议。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L73-1",
+      "source_id": "FLAV",
+      "locator": "L73",
+      "quote": "- create a smoke-free generation, gradually ending the sale of tobacco products across the country and breaking the cycle of addiction and disadvantage",
+      "pinpoint": "The Tobacco and Vapes Bill，L73",
+      "statement": "征证页称，拟逐步终止烟草制品销售以形成无烟世代。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "inventory",
+        "structure",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L74-1",
+      "source_id": "FLAV",
+      "locator": "L74",
+      "quote": "- strengthen the existing ban on smoking in public places and introduce vape and heated tobacco-free places to reduce the harms of passive smoking in certain outdoor settings, particularly for children and vulnerable people",
+      "pinpoint": "The Tobacco and Vapes Bill，L74",
+      "statement": "征证页称，拟加强现有公共场所禁烟规定。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "execution",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L74-2",
+      "source_id": "FLAV",
+      "locator": "L74",
+      "quote": "- strengthen the existing ban on smoking in public places and introduce vape and heated tobacco-free places to reduce the harms of passive smoking in certain outdoor settings, particularly for children and vulnerable people",
+      "pinpoint": "The Tobacco and Vapes Bill，L74",
+      "statement": "征证页称，拟在某些户外环境设立禁雾化和禁加热烟草场所。",
+      "jurisdiction": "UK",
+      "product": "雾化与加热烟草产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L75-1",
+      "source_id": "FLAV",
+      "locator": "L75",
+      "quote": "- stop vapes and nicotine products from being deliberately promoted and advertised to appeal to children to stop the next generation from becoming addicted to nicotine through restrictions on product features, ingredients and flavourings, among other things",
+      "pinpoint": "The Tobacco and Vapes Bill，L75",
+      "statement": "征证页称，拟通过限制产品特征、成分及调味等方式阻止刻意针对儿童的推广与广告。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "advertising",
+        "technical",
+        "age",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "inventory",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L76-1",
+      "source_id": "FLAV",
+      "locator": "L76",
+      "quote": "- provide powers to introduce a licensing scheme for the retail sale of tobacco, vapes and nicotine products in England, Wales and Northern Ireland (the Scottish Government is improving the current register for the retail of these products in Scotland)",
+      "pinpoint": "The Tobacco and Vapes Bill，L76",
+      "statement": "征证页称，拟授予引入零售许可制度的权力。",
+      "jurisdiction": "England, Wales and Northern Ireland",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "access",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "inventory",
+        "structure",
+        "execution",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L76-2",
+      "source_id": "FLAV",
+      "locator": "L76",
+      "quote": "- provide powers to introduce a licensing scheme for the retail sale of tobacco, vapes and nicotine products in England, Wales and Northern Ireland (the Scottish Government is improving the current register for the retail of these products in Scotland)",
+      "pinpoint": "The Tobacco and Vapes Bill，L76",
+      "statement": "征证页称，政府称苏格兰正在改进现有零售登记制度。",
+      "jurisdiction": "Scotland",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "inventory",
+        "structure",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L77-1",
+      "source_id": "FLAV",
+      "locator": "L77",
+      "quote": "- strengthen enforcement activity to support the implementation of the above, including through introducing a new product registration scheme in the UK",
+      "pinpoint": "The Tobacco and Vapes Bill，L77",
+      "statement": "征证页称，拟以引入新产品登记制度等方式加强执行。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "access",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "execution",
+        "inventory",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L81-1",
+      "source_id": "FLAV",
+      "locator": "L81",
+      "quote": "- discourage uptake of smoking and tobacco consumption and to create a smoke-free generation",
+      "pinpoint": "The Tobacco and Vapes Bill，L81",
+      "statement": "政府列明的配套政策目标是遏制开始吸烟及消费烟草。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L82-1",
+      "source_id": "FLAV",
+      "locator": "L82",
+      "quote": "- support people who already consume tobacco to quit, including through evidence-based quit-aids",
+      "pinpoint": "The Tobacco and Vapes Bill，L82",
+      "statement": "政府列明的配套政策目标是支持现有烟草使用者戒烟，包括使用有证据支持的戒烟辅助品。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L83-1",
+      "source_id": "FLAV",
+      "locator": "L83",
+      "quote": "- discourage vaping by children and young people",
+      "pinpoint": "The Tobacco and Vapes Bill，L83",
+      "statement": "政府列明的配套政策目标是劝阻儿童和青少年雾化。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "family": "年龄",
+      "topics": [
+        "age",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "summary",
+        "inventory",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L84-1",
+      "source_id": "FLAV",
+      "locator": "L84",
+      "quote": "- enforce legal requirements and protect public health",
+      "pinpoint": "The Tobacco and Vapes Bill，L84",
+      "statement": "政府列明的配套政策目标是落实法律要求并保护公共健康。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L92-1",
+      "source_id": "FLAV",
+      "locator": "L92",
+      "quote": "Tobacco products: a product consisting wholly or partly of tobacco and intended to be smoked, sniffed, sucked, chewed or consumed in any other way.",
+      "pinpoint": "Products in scope for this call for evidence，L92",
+      "statement": "本次征证将 Tobacco products 界定为全部或部分由烟草组成，拟供吸、嗅、吮、嚼或以其他方式消费的产品。",
+      "jurisdiction": "UK",
+      "product": "Tobacco products",
+      "family": "定义与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "structure",
+        "inventory"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Tobacco products"
+    },
+    {
+      "fact_id": "FLAV-L94-1",
+      "source_id": "FLAV",
+      "locator": "L94",
+      "quote": "Tobacco related devices: a device, other than a vape, which enables a tobacco product to be consumed (for example, a heated tobacco device or pipe), or an item which is intended to form part of the device.",
+      "pinpoint": "Products in scope for this call for evidence，L94",
+      "statement": "本次征证将 Tobacco related devices 界定为不属于雾化装置、可供消费烟草的器具（例如加热烟草设备或烟斗），或拟成为该器具一部分的物件。",
+      "jurisdiction": "UK",
+      "product": "Tobacco related devices",
+      "family": "定义与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "structure",
+        "inventory"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Tobacco related devices"
+    },
+    {
+      "fact_id": "FLAV-L96-1",
+      "source_id": "FLAV",
+      "locator": "L96",
+      "quote": "Flavours: any product intended to be used in connection with a relevant product to impart flavour. This includes accessories to tobacco products such as crush balls (small capsules inserted into tobacco products, like cigarettes, that release a flavour, such as menthol, when crushed).",
+      "pinpoint": "Products in scope for this call for evidence，L96",
+      "statement": "本次征证将 Flavours 界定为拟与相关产品合用以赋味的产品，包括捏碎释味的烟草配件 crush balls。",
+      "jurisdiction": "UK",
+      "product": "Flavours",
+      "family": "定义与范围",
+      "topics": [
+        "classification",
+        "flavour"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "structure",
+        "inventory",
+        "features",
+        "summary"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Flavours"
+    },
+    {
+      "fact_id": "FLAV-L98-1",
+      "source_id": "FLAV",
+      "locator": "L98",
+      "quote": "Herbal smoking products: a product consisting wholly or partly of vegetable matter and intended to be smoked but not containing tobacco.",
+      "pinpoint": "Products in scope for this call for evidence，L98",
+      "statement": "本次征证将 Herbal smoking products 界定为全部或部分由植物物质组成、拟供吸食且不含烟草的产品。",
+      "jurisdiction": "UK",
+      "product": "Herbal smoking products",
+      "family": "定义与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "structure",
+        "inventory"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Herbal smoking products"
+    },
+    {
+      "fact_id": "FLAV-L100-1",
+      "source_id": "FLAV",
+      "locator": "L100",
+      "quote": "Cigarette papers: includes anything intended to be used for encasing tobacco products or herbal smoking products to enable them to be smoked.",
+      "pinpoint": "Products in scope for this call for evidence，L100",
+      "statement": "本次征证将 Cigarette papers 界定为包括拟用于包裹烟草或草本吸烟制品以供吸食的物件。",
+      "jurisdiction": "UK",
+      "product": "Cigarette papers",
+      "family": "定义与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "structure",
+        "inventory"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Cigarette papers"
+    },
+    {
+      "fact_id": "FLAV-L102-1",
+      "source_id": "FLAV",
+      "locator": "L102",
+      "quote": "Vapes: a device, or an item that is intended to form part of the device, which vaporises substances, other than tobacco, for inhalation through a mouthpiece (whether or not it also vaporises tobacco). This includes anything intended to be attached to the device with a view to imparting flavour. Medical devices or medicinal products are not in scope.",
+      "pinpoint": "Products in scope for this call for evidence，L102",
+      "statement": "本次征证将 Vapes 界定为经吸嘴供人吸入、将烟草以外物质雾化的设备或其预定组成物，不论设备是否也雾化烟草；包括拟附着于设备以赋味的物件，不包括医疗器械或药品。",
+      "jurisdiction": "UK",
+      "product": "Vapes",
+      "family": "定义与范围",
+      "topics": [
+        "classification",
+        "flavour"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "structure",
+        "inventory",
+        "features",
+        "summary"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Vapes"
+    },
+    {
+      "fact_id": "FLAV-L104-1",
+      "source_id": "FLAV",
+      "locator": "L104",
+      "quote": "Vaping substances: a substance, other than tobacco, that is intended to be vaporised by a vape (for example, an e-liquid). When we refer to ‘vaping products’ in this call for evidence, this includes both vapes and vaping substances.",
+      "pinpoint": "Products in scope for this call for evidence，L104",
+      "statement": "本次征证将 Vaping substances 界定为拟由雾化装置雾化的非烟草物质，如烟液。",
+      "jurisdiction": "UK",
+      "product": "Vaping substances",
+      "family": "定义与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "structure",
+        "inventory"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Vaping substances"
+    },
+    {
+      "fact_id": "FLAV-L104-2",
+      "source_id": "FLAV",
+      "locator": "L104",
+      "quote": "Vaping substances: a substance, other than tobacco, that is intended to be vaporised by a vape (for example, an e-liquid). When we refer to ‘vaping products’ in this call for evidence, this includes both vapes and vaping substances.",
+      "pinpoint": "Products in scope for this call for evidence，L104",
+      "statement": "本次征证将 vaping products 界定为同时涵盖雾化装置（vapes）和雾化物质（vaping substances）的集合。",
+      "jurisdiction": "UK",
+      "product": "vaping products",
+      "family": "定义与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "structure",
+        "inventory"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "vaping products"
+    },
+    {
+      "fact_id": "FLAV-L106-1",
+      "source_id": "FLAV",
+      "locator": "L106",
+      "quote": "Nicotine products: products that enable nicotine to be delivered into the human body, excluding medicinal products or nicotine vapes. Forms of nicotine products currently on the UK market include nicotine pouches, nicotine gum, nicotine strips and nicotine pearls. Only commercially available nicotine products are in the scope of this call for evidence and not medically licensed ones.",
+      "pinpoint": "Products in scope for this call for evidence，L106",
+      "statement": "本次征证将 Nicotine products 界定为可将尼古丁递送入人体的产品，不包括药品或含尼古丁雾化装置；本次征证仅涉及市售而非取得医疗许可的产品。",
+      "jurisdiction": "UK",
+      "product": "Nicotine products",
+      "family": "定义与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "structure",
+        "inventory"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Nicotine products"
+    },
+    {
+      "fact_id": "FLAV-L106-2",
+      "source_id": "FLAV",
+      "locator": "L106",
+      "quote": "Nicotine products: products that enable nicotine to be delivered into the human body, excluding medicinal products or nicotine vapes. Forms of nicotine products currently on the UK market include nicotine pouches, nicotine gum, nicotine strips and nicotine pearls. Only commercially available nicotine products are in the scope of this call for evidence and not medically licensed ones.",
+      "pinpoint": "Products in scope for this call for evidence，L106",
+      "statement": "征证页列举英国市场的尼古丁产品形态，包括袋、胶、条及珠。",
+      "jurisdiction": "UK",
+      "product": "尼古丁产品",
+      "family": "使用与健康背景",
+      "topics": [
+        "market",
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "industry-baseline",
+        "structure",
+        "inventory"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L108-1",
+      "source_id": "FLAV",
+      "locator": "L108",
+      "quote": "The government plans to use the new regulation-making powers as soon as possible after the bill receives royal assent. This is part of a co-ordinated and comprehensive approach across the 4 nations to further tackle the harms associated with the use of tobacco, vapes and nicotine products.",
+      "pinpoint": "Products in scope for this call for evidence，L108",
+      "statement": "政府计划在法案获得御准后尽快使用新规章制定权，并协调四地行动；未给出固定实施日。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L114-1",
+      "source_id": "FLAV",
+      "locator": "L114",
+      "quote": "- substances and ingredients used to create flavours in products, such as vapes and nicotine products, and associated emissions from these products",
+      "pinpoint": "What we need further evidence on，L114",
+      "statement": "本轮征集关于用于赋味的物质和成分以及相关排放的证据，并非宣布规定实施。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "technical",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L115-1",
+      "source_id": "FLAV",
+      "locator": "L115",
+      "quote": "- levels of nicotine that should be permitted in nicotine-containing products, such as nicotine pouches",
+      "pinpoint": "What we need further evidence on，L115",
+      "statement": "本轮征集关于含尼古丁产品（例如尼古丁袋）应准许的尼古丁水平的证据，并非宣布规定实施。",
+      "jurisdiction": "UK",
+      "product": "尼古丁产品",
+      "family": "技术要求",
+      "topics": [
+        "technical",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L116-1",
+      "source_id": "FLAV",
+      "locator": "L116",
+      "quote": "- size and shape of vapes, vape-like devices and tanks, as well as the role of technology in these devices",
+      "pinpoint": "What we need further evidence on，L116",
+      "statement": "本轮征集关于雾化装置、类似装置及储液罐的大小、形状与设备中技术的作用的证据，并非宣布规定实施。",
+      "jurisdiction": "UK",
+      "product": "雾化产品",
+      "family": "技术要求",
+      "topics": [
+        "technical",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L117-1",
+      "source_id": "FLAV",
+      "locator": "L117",
+      "quote": "- proposal to introduce a new licensing scheme for the retail sale of products including tobacco, vaping and nicotine products in England, Wales and Northern Ireland (the Scottish Government is improving the current register for the retail of these products in Scotland)",
+      "pinpoint": "What we need further evidence on，L117",
+      "statement": "本轮征集关于引入零售许可的提议的证据，并非宣布规定实施。",
+      "jurisdiction": "England, Wales and Northern Ireland",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "零售",
+      "topics": [
+        "retail",
+        "access",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "inventory",
+        "structure",
+        "execution",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L118-1",
+      "source_id": "FLAV",
+      "locator": "L118",
+      "quote": "- proposal to introduce a new product registration scheme in the UK which could require a producer or manufacturer to provide details on products such as tobacco, vaping and nicotine products before they can be supplied to the UK market",
+      "pinpoint": "What we need further evidence on，L118",
+      "statement": "本轮征集关于英国新产品登记方案，即可能要求生产者或制造商在供应英国市场前提交产品资料的证据，并非宣布规定实施。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "access",
+      "topics": [
+        "access",
+        "enforcement",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "inventory",
+        "execution",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L120-1",
+      "source_id": "FLAV",
+      "locator": "L120",
+      "quote": "When we have gathered this evidence, we will consult on policy proposals related to the above topics.",
+      "pinpoint": "What we need further evidence on，L120",
+      "statement": "政府计划在收集证据后就上述议题的政策提案咨询。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "征证范围",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "needs",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L122-1",
+      "source_id": "FLAV",
+      "locator": "L122",
+      "quote": "You do not need to provide evidence on all of these topics. You will be able to choose which sections to give evidence on, and you can skip questions if you do not have any relevant evidence to provide.",
+      "pinpoint": "What we need further evidence on，L122",
+      "statement": "回应者可选择提交证据的章节，并可跳过没有相关证据的问题。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "征证范围",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L124-1",
+      "source_id": "FLAV",
+      "locator": "L124",
+      "quote": "We have summarised the evidence we need in each section. For the full list of questions, see the ‘Call for evidence questions’ section.",
+      "pinpoint": "What we need further evidence on，L124",
+      "statement": "网页指向 Call for evidence questions 小节以查阅完整问题清单。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "征证范围",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L128-1",
+      "source_id": "FLAV",
+      "locator": "L128",
+      "quote": "Health policy is a devolved matter in Scotland, Wales and Northern Ireland. The Department of Health and Social Care (DHSC) in England, the Directorate for Population Health in Scotland, the Health and Social Services Group in Wales and the Department of Health in Northern Ireland are each responsible for improving public health. This includes reducing tobacco use by implementing comprehensive tobacco control strategies and tackling the health risks of youth vaping.",
+      "pinpoint": "Territorial extent，L128",
+      "statement": "卫生政策在苏格兰、威尔士和北爱尔兰属下放事务。",
+      "jurisdiction": "Scotland, Wales and Northern Ireland",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "定义与范围",
+      "topics": [
+        "classification"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "structure",
+        "inventory"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L128-2",
+      "source_id": "FLAV",
+      "locator": "L128",
+      "quote": "Health policy is a devolved matter in Scotland, Wales and Northern Ireland. The Department of Health and Social Care (DHSC) in England, the Directorate for Population Health in Scotland, the Health and Social Services Group in Wales and the Department of Health in Northern Ireland are each responsible for improving public health. This includes reducing tobacco use by implementing comprehensive tobacco control strategies and tackling the health risks of youth vaping.",
+      "pinpoint": "Territorial extent，L128",
+      "statement": "Department of Health and Social Care (DHSC) 在England负责改善公共卫生，包括控烟和应对青少年雾化的健康风险。",
+      "jurisdiction": "England",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "age"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "execution",
+        "summary",
+        "inventory"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L128-3",
+      "source_id": "FLAV",
+      "locator": "L128",
+      "quote": "Health policy is a devolved matter in Scotland, Wales and Northern Ireland. The Department of Health and Social Care (DHSC) in England, the Directorate for Population Health in Scotland, the Health and Social Services Group in Wales and the Department of Health in Northern Ireland are each responsible for improving public health. This includes reducing tobacco use by implementing comprehensive tobacco control strategies and tackling the health risks of youth vaping.",
+      "pinpoint": "Territorial extent，L128",
+      "statement": "Directorate for Population Health 在Scotland负责改善公共卫生，包括控烟和应对青少年雾化的健康风险。",
+      "jurisdiction": "Scotland",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "age"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "execution",
+        "summary",
+        "inventory"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L128-4",
+      "source_id": "FLAV",
+      "locator": "L128",
+      "quote": "Health policy is a devolved matter in Scotland, Wales and Northern Ireland. The Department of Health and Social Care (DHSC) in England, the Directorate for Population Health in Scotland, the Health and Social Services Group in Wales and the Department of Health in Northern Ireland are each responsible for improving public health. This includes reducing tobacco use by implementing comprehensive tobacco control strategies and tackling the health risks of youth vaping.",
+      "pinpoint": "Territorial extent，L128",
+      "statement": "Health and Social Services Group 在Wales负责改善公共卫生，包括控烟和应对青少年雾化的健康风险。",
+      "jurisdiction": "Wales",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "age"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "execution",
+        "summary",
+        "inventory"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L128-5",
+      "source_id": "FLAV",
+      "locator": "L128",
+      "quote": "Health policy is a devolved matter in Scotland, Wales and Northern Ireland. The Department of Health and Social Care (DHSC) in England, the Directorate for Population Health in Scotland, the Health and Social Services Group in Wales and the Department of Health in Northern Ireland are each responsible for improving public health. This includes reducing tobacco use by implementing comprehensive tobacco control strategies and tackling the health risks of youth vaping.",
+      "pinpoint": "Territorial extent，L128",
+      "statement": "Department of Health 在Northern Ireland负责改善公共卫生，包括控烟和应对青少年雾化的健康风险。",
+      "jurisdiction": "Northern Ireland",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "执行",
+      "topics": [
+        "enforcement",
+        "age"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "execution",
+        "summary",
+        "inventory"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L130-1",
+      "source_id": "FLAV",
+      "locator": "L130",
+      "quote": "The UK government and the governments of Scotland, Wales and Northern Ireland have been working together on the Tobacco and Vapes Bill, which applies across the UK.",
+      "pinpoint": "Territorial extent，L130",
+      "statement": "英国政府及三个下放政府共同推进适用范围覆盖全英国的 Tobacco and Vapes Bill。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "政策进程",
+      "topics": [
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L132-1",
+      "source_id": "FLAV",
+      "locator": "L132",
+      "quote": "The UK government and the devolved governments will continue to work together to develop future policy proposals. So, this call for evidence seeks information from across the UK, as well as international examples and evidence. We will analyse the information collected through this process and any evidence provided. This will be followed by a separate consultation on these issues where the evidence provided and public health rationale supports taking action.",
+      "pinpoint": "Territorial extent，L132",
+      "statement": "本轮征证接受来自全英国以及国际的例证和证据。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "征证范围",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L132-2",
+      "source_id": "FLAV",
+      "locator": "L132",
+      "quote": "The UK government and the devolved governments will continue to work together to develop future policy proposals. So, this call for evidence seeks information from across the UK, as well as international examples and evidence. We will analyse the information collected through this process and any evidence provided. This will be followed by a separate consultation on these issues where the evidence provided and public health rationale supports taking action.",
+      "pinpoint": "Territorial extent，L132",
+      "statement": "政府称，若证据和公共卫生理由支持采取行动，将另行咨询。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "征证范围",
+      "topics": [
+        "feedback",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "needs",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L136-1",
+      "source_id": "FLAV",
+      "locator": "L136",
+      "quote": "The UK is a party to the World Health Organization Framework Convention on Tobacco Control and so has an obligation to protect the development of public health policy from the vested interests of the tobacco industry. To meet this obligation, we ask all respondents to disclose whether they have any direct or indirect links to, or receive funding from, the tobacco industry.",
+      "pinpoint": "Tobacco industry declaration，L136",
+      "statement": "政府称英国作为 WHO Framework Convention on Tobacco Control 缔约方，有义务保护公共卫生政策制定免受烟草业既得利益影响。",
+      "jurisdiction": "UK",
+      "product": "烟草制品",
+      "family": "征证范围",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L136-2",
+      "source_id": "FLAV",
+      "locator": "L136",
+      "quote": "The UK is a party to the World Health Organization Framework Convention on Tobacco Control and so has an obligation to protect the development of public health policy from the vested interests of the tobacco industry. To meet this obligation, we ask all respondents to disclose whether they have any direct or indirect links to, or receive funding from, the tobacco industry.",
+      "pinpoint": "Tobacco industry declaration，L136",
+      "statement": "政府要求所有回应者披露与烟草业的直接或间接联系，或是否收到其资助。",
+      "jurisdiction": "UK",
+      "product": "烟草、雾化及尼古丁产品",
+      "family": "征证范围",
+      "topics": [
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L142-1",
+      "source_id": "FLAV",
+      "locator": "L142",
+      "quote": "The Tobacco and Vapes Bill provides powers to restrict flavours and certain ingredients, and to set limits on nicotine strengths and emissions. The government intends to take an approach across the 4 nations on flavours and substances, to reduce youth appeal and use. We are seeking evidence on the ingredients and substances within vaping products and nicotine products. This will help us decide on a preferred regulatory approach.",
+      "pinpoint": "Vape and nicotine flavours and ingredients / Introduction，L142",
+      "statement": "征证页将限制口味列为法案拟赋予的权力，而非已经制定的限制。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L142-2",
+      "source_id": "FLAV",
+      "locator": "L142",
+      "quote": "The Tobacco and Vapes Bill provides powers to restrict flavours and certain ingredients, and to set limits on nicotine strengths and emissions. The government intends to take an approach across the 4 nations on flavours and substances, to reduce youth appeal and use. We are seeking evidence on the ingredients and substances within vaping products and nicotine products. This will help us decide on a preferred regulatory approach.",
+      "pinpoint": "Vape and nicotine flavours and ingredients / Introduction，L142",
+      "statement": "征证页将限制某些成分列为法案拟赋予的权力，而非已经制定的限制。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "technical",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L142-3",
+      "source_id": "FLAV",
+      "locator": "L142",
+      "quote": "The Tobacco and Vapes Bill provides powers to restrict flavours and certain ingredients, and to set limits on nicotine strengths and emissions. The government intends to take an approach across the 4 nations on flavours and substances, to reduce youth appeal and use. We are seeking evidence on the ingredients and substances within vaping products and nicotine products. This will help us decide on a preferred regulatory approach.",
+      "pinpoint": "Vape and nicotine flavours and ingredients / Introduction，L142",
+      "statement": "征证页将设定尼古丁强度限值列为法案拟赋予的权力，而非已经制定的限制。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "技术要求",
+      "topics": [
+        "technical",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L142-4",
+      "source_id": "FLAV",
+      "locator": "L142",
+      "quote": "The Tobacco and Vapes Bill provides powers to restrict flavours and certain ingredients, and to set limits on nicotine strengths and emissions. The government intends to take an approach across the 4 nations on flavours and substances, to reduce youth appeal and use. We are seeking evidence on the ingredients and substances within vaping products and nicotine products. This will help us decide on a preferred regulatory approach.",
+      "pinpoint": "Vape and nicotine flavours and ingredients / Introduction，L142",
+      "statement": "征证页将设定排放限值列为法案拟赋予的权力，而非已经制定的限制。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "技术要求",
+      "topics": [
+        "technical",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L142-5",
+      "source_id": "FLAV",
+      "locator": "L142",
+      "quote": "The Tobacco and Vapes Bill provides powers to restrict flavours and certain ingredients, and to set limits on nicotine strengths and emissions. The government intends to take an approach across the 4 nations on flavours and substances, to reduce youth appeal and use. We are seeking evidence on the ingredients and substances within vaping products and nicotine products. This will help us decide on a preferred regulatory approach.",
+      "pinpoint": "Vape and nicotine flavours and ingredients / Introduction，L142",
+      "statement": "政府拟在四地协调处理口味与物质问题，以降低对青少年的吸引力和青少年使用。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "age",
+        "outlook"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "inventory",
+        "outlook",
+        "timeline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L142-6",
+      "source_id": "FLAV",
+      "locator": "L142",
+      "quote": "The Tobacco and Vapes Bill provides powers to restrict flavours and certain ingredients, and to set limits on nicotine strengths and emissions. The government intends to take an approach across the 4 nations on flavours and substances, to reduce youth appeal and use. We are seeking evidence on the ingredients and substances within vaping products and nicotine products. This will help us decide on a preferred regulatory approach.",
+      "pinpoint": "Vape and nicotine flavours and ingredients / Introduction，L142",
+      "statement": "政府征集雾化及尼古丁产品所含成分与物质的证据，以决定优先采用何种监管方式。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L146-1",
+      "source_id": "FLAV",
+      "locator": "L146",
+      "quote": "- better evaluate the role of flavours and ingredients in vaping and nicotine products",
+      "pinpoint": "Vape and nicotine flavours and ingredients / Introduction，L146",
+      "statement": "征证目标是评估口味和成分在雾化及尼古丁产品中的作用。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L147-1",
+      "source_id": "FLAV",
+      "locator": "L147",
+      "quote": "- understand the risks of flavourings and other ingredients",
+      "pinpoint": "Vape and nicotine flavours and ingredients / Introduction，L147",
+      "statement": "征证目标是了解调味剂及其他成分的风险。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L148-1",
+      "source_id": "FLAV",
+      "locator": "L148",
+      "quote": "- understand where efforts to control flavours have been successful or not",
+      "pinpoint": "Vape and nicotine flavours and ingredients / Introduction，L148",
+      "statement": "征证目标是了解管控口味的措施在哪些情况下成功或未成功。",
+      "jurisdiction": "UK",
+      "product": "雾化及尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L150-1",
+      "source_id": "FLAV",
+      "locator": "L150",
+      "quote": "On nicotine limits, we want to ensure that all nicotine-containing products contain a safe level of nicotine. We are seeking evidence to inform these limits.",
+      "pinpoint": "Vape and nicotine flavours and ingredients / Introduction，L150",
+      "statement": "征证目标是为所有含尼古丁产品的安全尼古丁限值提供证据。",
+      "jurisdiction": "UK",
+      "product": "含尼古丁产品",
+      "family": "技术要求",
+      "topics": [
+        "technical",
+        "feedback"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "needs",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "对英国政府征证页的文本核读；表述反映该页当时的说明，不证明后续实施。"
+    },
+    {
+      "fact_id": "FLAV-L154-1",
+      "source_id": "FLAV",
+      "locator": "L154",
+      "quote": "While The Tobacco and Related Products Regulations 2016 (TRPR) bans certain ingredients in nicotine vapes, including colourings, caffeine and taurine, it does not regulate or control flavourings or specify permitted flavours. Non-nicotine vapes and nicotine products also have no restrictions on flavours or ingredients; these products are regulated by The General Product Safety Regulations 2005 (GPSR).",
+      "pinpoint": "Flavours in vapes and nicotine products，L154",
+      "statement": "据征证页对当时法规的概述，含尼古丁雾化产品禁止使用某些成分，包括着色剂、咖啡因及牛磺酸。",
+      "jurisdiction": "UK",
+      "product": "含尼古丁雾化产品",
+      "family": "技术要求",
+      "topics": [
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "important-laws",
+        "inventory"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该类产品的经营主体；具体义务主体未载",
+      "action": "禁止使用某些成分，包括着色剂、咖啡因及牛磺酸",
+      "conditions": "仅限含尼古丁雾化产品及该页所述法规范围",
+      "exceptions": "原法规及附表未提供，不能据此排除其他要求。",
+      "legal_status": "2025年页面对当时法规的概述；截至截点的效力未核",
+      "instrument_id": "UK-Tobacco-and-Related-Products-Regulations-2016-version-unconfirmed"
+    },
+    {
+      "fact_id": "FLAV-L154-2",
+      "source_id": "FLAV",
+      "locator": "L154",
+      "quote": "While The Tobacco and Related Products Regulations 2016 (TRPR) bans certain ingredients in nicotine vapes, including colourings, caffeine and taurine, it does not regulate or control flavourings or specify permitted flavours. Non-nicotine vapes and nicotine products also have no restrictions on flavours or ingredients; these products are regulated by The General Product Safety Regulations 2005 (GPSR).",
+      "pinpoint": "Flavours in vapes and nicotine products，L154",
+      "statement": "据征证页对当时法规的概述，含尼古丁雾化产品没有通过该法规管控调味剂或指定允许的口味。",
+      "jurisdiction": "UK",
+      "product": "含尼古丁雾化产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "important-laws",
+        "inventory"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该类产品的经营主体；具体义务主体未载",
+      "action": "没有通过该法规管控调味剂或指定允许的口味",
+      "conditions": "仅限含尼古丁雾化产品及该页所述法规范围",
+      "exceptions": "原法规及附表未提供，不能据此排除其他要求。",
+      "legal_status": "2025年页面对当时法规的概述；截至截点的效力未核",
+      "instrument_id": "UK-Tobacco-and-Related-Products-Regulations-2016-version-unconfirmed"
+    },
+    {
+      "fact_id": "FLAV-L154-3",
+      "source_id": "FLAV",
+      "locator": "L154",
+      "quote": "While The Tobacco and Related Products Regulations 2016 (TRPR) bans certain ingredients in nicotine vapes, including colourings, caffeine and taurine, it does not regulate or control flavourings or specify permitted flavours. Non-nicotine vapes and nicotine products also have no restrictions on flavours or ingredients; these products are regulated by The General Product Safety Regulations 2005 (GPSR).",
+      "pinpoint": "Flavours in vapes and nicotine products，L154",
+      "statement": "据征证页对当时法规的概述，不含尼古丁的雾化产品受一般产品安全法规监管；征证页称当时无专门的口味或成分限制。",
+      "jurisdiction": "UK",
+      "product": "不含尼古丁的雾化产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "important-laws",
+        "inventory"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该类产品的经营主体；具体义务主体未载",
+      "action": "受一般产品安全法规监管；征证页称当时无专门的口味或成分限制",
+      "conditions": "仅限不含尼古丁的雾化产品及该页所述法规范围",
+      "exceptions": "原法规及附表未提供，不能据此排除其他要求。",
+      "legal_status": "2025年页面对当时法规的概述；截至截点的效力未核",
+      "instrument_id": "UK-General-Product-Safety-Regulations-2005-version-unconfirmed"
+    },
+    {
+      "fact_id": "FLAV-L154-4",
+      "source_id": "FLAV",
+      "locator": "L154",
+      "quote": "While The Tobacco and Related Products Regulations 2016 (TRPR) bans certain ingredients in nicotine vapes, including colourings, caffeine and taurine, it does not regulate or control flavourings or specify permitted flavours. Non-nicotine vapes and nicotine products also have no restrictions on flavours or ingredients; these products are regulated by The General Product Safety Regulations 2005 (GPSR).",
+      "pinpoint": "Flavours in vapes and nicotine products，L154",
+      "statement": "据征证页对当时法规的概述，尼古丁产品受一般产品安全法规监管；征证页称当时无专门的口味或成分限制。",
+      "jurisdiction": "UK",
+      "product": "尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary",
+        "important-laws",
+        "inventory"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "该类产品的经营主体；具体义务主体未载",
+      "action": "受一般产品安全法规监管；征证页称当时无专门的口味或成分限制",
+      "conditions": "仅限尼古丁产品及该页所述法规范围",
+      "exceptions": "原法规及附表未提供，不能据此排除其他要求。",
+      "legal_status": "2025年页面对当时法规的概述；截至截点的效力未核",
+      "instrument_id": "UK-General-Product-Safety-Regulations-2005-version-unconfirmed"
+    },
+    {
+      "fact_id": "FLAV-L156-1",
+      "source_id": "FLAV",
+      "locator": "L156",
+      "quote": "Many of the ingredients (including solvents, sweeteners and flavouring compounds) in e-liquids and nicotine products were originally developed for ingestion, not inhalation after heating or absorption. While some of these ingredients are recognised as safe in food and for ingestion, inhaling or absorbing these substances may carry risks that are not yet fully understood. There are also some health risks associated with some ingredients in vapes and nicotine products (Shehata and others, 2023). For example, propylene glycol and glycerine (components of e-liquids) can produce toxic compounds if they are overheated (Phillips and others, 2017).",
+      "pinpoint": "Flavours in vapes and nicotine products，L156",
+      "statement": "烟液和尼古丁产品中许多成分最初为摄食而开发，而不是供加热吸入或吸收。",
+      "jurisdiction": "UK",
+      "product": "烟液及尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "政府征证页的风险综述；过热示例转引Phillips and others, 2017，未载温度、剂量或发生率。"
+    },
+    {
+      "fact_id": "FLAV-L156-2",
+      "source_id": "FLAV",
+      "locator": "L156",
+      "quote": "Many of the ingredients (including solvents, sweeteners and flavouring compounds) in e-liquids and nicotine products were originally developed for ingestion, not inhalation after heating or absorption. While some of these ingredients are recognised as safe in food and for ingestion, inhaling or absorbing these substances may carry risks that are not yet fully understood. There are also some health risks associated with some ingredients in vapes and nicotine products (Shehata and others, 2023). For example, propylene glycol and glycerine (components of e-liquids) can produce toxic compounds if they are overheated (Phillips and others, 2017).",
+      "pinpoint": "Flavours in vapes and nicotine products，L156",
+      "statement": "部分成分在食品或摄食用途下获认定为安全，但吸入或吸收这些物质的风险尚未充分了解。",
+      "jurisdiction": "UK",
+      "product": "烟液及尼古丁产品",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "政府征证页的风险综述；过热示例转引Phillips and others, 2017，未载温度、剂量或发生率。"
+    },
+    {
+      "fact_id": "FLAV-L156-3",
+      "source_id": "FLAV",
+      "locator": "L156",
+      "quote": "Many of the ingredients (including solvents, sweeteners and flavouring compounds) in e-liquids and nicotine products were originally developed for ingestion, not inhalation after heating or absorption. While some of these ingredients are recognised as safe in food and for ingestion, inhaling or absorbing these substances may carry risks that are not yet fully understood. There are also some health risks associated with some ingredients in vapes and nicotine products (Shehata and others, 2023). For example, propylene glycol and glycerine (components of e-liquids) can produce toxic compounds if they are overheated (Phillips and others, 2017).",
+      "pinpoint": "Flavours in vapes and nicotine products，L156",
+      "statement": "烟液中的丙二醇及甘油在过热时可能产生有毒化合物。",
+      "jurisdiction": "UK",
+      "product": "烟液",
+      "family": "口味与成分",
+      "topics": [
+        "flavour",
+        "technical"
+      ],
+      "chapters": [
+        "dossiers",
+        "sources",
+        "features",
+        "summary"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "政府征证页的风险综述；过热示例转引Phillips and others, 2017，未载温度、剂量或发生率。"
+    }
+  ],
+  "origin_id": "UK-Government:Tobacco-and-vapes-evidence-to-support-legislation",
+  "version_status": "uncertain",
+  "version_basis": "S92题头L3、L5、L7标明征证已关闭、原题及2025-10-29更新日期；L71仍将法案描述为审议中。该快照不能核实2026-12-22时的立法状态。",
+  "dataset_id": null,
+  "gap": "已读给定L1–L157。此为政府征证说明而非立法原文；不以征证问题推断口味白名单、阈值或许可已经实施。未提供完整问题、附表、法案和法规原文、官方编号及修订链、后续咨询与实施文件；亦未提供所引调查的样本、加权和完整方法。一般政策愿景、版权说明及与雾化政策关系较远的吸烟疾病背景未逐项作为规则提取。"
+}

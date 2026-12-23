@@ -1,0 +1,1134 @@
+{
+  "Facts": [
+    {
+      "fact_id": "HM-F001",
+      "source_id": "HM",
+      "locator": "L144",
+      "pinpoint": "Contents（目录后提示）",
+      "quote": "Applications open for approval for Vaping Products Duty and the Vaping Duty Stamps Scheme.",
+      "statement": "HMRC 在指南中说明，雾化产品税（Vaping Products Duty，VPD）及税标方案（Vaping Duty Stamps Scheme）的审批申请已开放；本句未注明开放日期。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 HMRC 指南正文；不是对企业行为的调查。"
+    },
+    {
+      "fact_id": "HM-F002",
+      "source_id": "HM",
+      "locator": "L146",
+      "pinpoint": "Contents（目录后提示）",
+      "quote": "You must have the appropriate approval before carrying out an activity that required approval.",
+      "statement": "须审批的活动必须在取得相应批准后才能开展。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "从事须审批活动者",
+      "action": "事前取得相应批准",
+      "conditions": "拟从事的具体活动要求批准",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F003",
+      "source_id": "HM",
+      "locator": "L152",
+      "pinpoint": "Who is impacted",
+      "quote": "a manufacturer of vaping products (including products made at home) based in the UK",
+      "statement": "HMRC 将英国境内制造商，包括在家制造雾化产品者列为受影响对象。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 Who is impacted 清单；各项承接 L150 的“You are affected if you are:”，不是必须同时满足的条件。"
+    },
+    {
+      "fact_id": "HM-F004",
+      "source_id": "HM",
+      "locator": "L154",
+      "pinpoint": "Who is impacted",
+      "quote": "an overseas manufacturer of vaping products that you plan to send to the UK",
+      "statement": "HMRC 将计划将其雾化产品运往英国的境外制造商列为受影响对象。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "customs",
+        "access"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 Who is impacted 清单；各项承接 L150 的“You are affected if you are:”，不是必须同时满足的条件。"
+    },
+    {
+      "fact_id": "HM-F005",
+      "source_id": "HM",
+      "locator": "L156",
+      "pinpoint": "Who is impacted",
+      "quote": "a customs or excise warehousekeeper already approved by HMRC (if you want to apply or have already applied for approval from HMRC)",
+      "statement": "HMRC 将已获 HMRC 批准、拟申请或已申请 HMRC 审批的海关或消费税仓库经营者列为受影响对象。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access",
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 Who is impacted 清单；各项承接 L150 的“You are affected if you are:”，不是必须同时满足的条件。"
+    },
+    {
+      "fact_id": "HM-F006",
+      "source_id": "HM",
+      "locator": "L158",
+      "pinpoint": "Who is impacted",
+      "quote": "an owner of vaping products held in a warehouse which is not an approved customs or excise warehouse",
+      "statement": "HMRC 将在未经批准为海关仓库或消费税仓库的仓库内存放雾化产品的货主列为受影响对象。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 Who is impacted 清单；各项承接 L150 的“You are affected if you are:”，不是必须同时满足的条件。"
+    },
+    {
+      "fact_id": "HM-F007",
+      "source_id": "HM",
+      "locator": "L160",
+      "pinpoint": "Who is impacted",
+      "quote": "importing vaping products into the UK",
+      "statement": "HMRC 将向英国进口雾化产品者列为受影响对象。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 Who is impacted 清单；各项承接 L150 的“You are affected if you are:”，不是必须同时满足的条件。"
+    },
+    {
+      "fact_id": "HM-F008",
+      "source_id": "HM",
+      "locator": "L162",
+      "pinpoint": "Who is impacted",
+      "quote": "acquiring vaping products from EU member states, if you’re a business in Northern Ireland",
+      "statement": "HMRC 将从欧盟成员国取得雾化产品的北爱尔兰企业列为受影响对象。",
+      "jurisdiction": "UK（Northern Ireland）",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "customs"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 Who is impacted 清单；各项承接 L150 的“You are affected if you are:”，不是必须同时满足的条件。"
+    },
+    {
+      "fact_id": "HM-F009",
+      "source_id": "HM",
+      "locator": "L164",
+      "pinpoint": "Who is impacted",
+      "quote": "selling vaping products by wholesale (selling directly to a business) or retail (selling directly to the customer) in the UK",
+      "statement": "HMRC 将在英国批发（直接售予企业）或零售（直接售予顾客）雾化产品者列为受影响对象。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "retail"
+      ],
+      "chapters": [
+        "structure",
+        "duty",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "核读 Who is impacted 清单；各项承接 L150 的“You are affected if you are:”，不是必须同时满足的条件。"
+    },
+    {
+      "fact_id": "HM-F010",
+      "source_id": "HM",
+      "locator": "L168",
+      "pinpoint": "What Vaping Products Duty is",
+      "quote": "Vaping Products Duty is a new excise duty on vaping products. The duty applies to the vaping liquid (sometimes known as e-liquid).",
+      "statement": "雾化产品税（Vaping Products Duty）是以雾化液（vaping liquid，亦称 e-liquid）为征税对象的消费税。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "classification"
+      ],
+      "chapters": [
+        "summary",
+        "structure",
+        "duty"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "Vaping Products Duty"
+    },
+    {
+      "fact_id": "HM-F011",
+      "source_id": "HM",
+      "locator": "L170-L176",
+      "pinpoint": "What Vaping Products Duty is",
+      "quote": "All substances intended for vaping are covered by Vaping Products Duty. This includes those made at home from ingredients such as:\n\npropylene glycol (PG)\n\nvegetable glycerine (VG)\n\nflavourings",
+      "statement": "凡拟用于雾化的物质均在 VPD 范围内，包括以丙二醇（PG）、植物甘油（VG）或调味料等原料在家制成的雾化物质。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "classification"
+      ],
+      "chapters": [
+        "structure",
+        "duty"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "雾化用途物质的相关纳税主体（本段未具体列明）",
+      "action": "纳入 VPD 范围",
+      "conditions": "物质拟用于雾化",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F012",
+      "source_id": "HM",
+      "locator": "L178",
+      "pinpoint": "What Vaping Products Duty is",
+      "quote": "Products will be liable for Vaping Products Duty whether the liquids contain nicotine or not.",
+      "statement": "雾化液不因不含尼古丁而免于 VPD。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "classification"
+      ],
+      "chapters": [
+        "summary",
+        "structure",
+        "duty"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关纳税主体（本句未具体列明）",
+      "action": "雾化液是否含尼古丁均适用 VPD",
+      "conditions": "液体拟用于雾化",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F013",
+      "source_id": "HM",
+      "locator": "L184",
+      "pinpoint": "Vaping products used for testing / Who can undertake regulatory testing",
+      "quote": "A laboratory undertaking regulatory testing of vaping products does not need any specific HMRC approval for that activity, as long as it is a genuine testing laboratory holding appropriate third-party accreditation (for example ISO/IEC or UKAS) for the work undertaken. If a trader can test their own products, checks should be made to make sure that this is a genuine testing facility.",
+      "statement": "真正的检测实验室如具备与所做工作相称的第三方认可，开展雾化产品监管检测无需 HMRC 专项批准。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "开展监管检测的实验室",
+      "action": "该检测活动无需 HMRC 专项批准",
+      "conditions": "确属检测实验室，持有与所做工作相称的第三方认可（例如 ISO/IEC 或 UKAS）",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F014",
+      "source_id": "HM",
+      "locator": "L184",
+      "pinpoint": "Vaping products used for testing / Who can undertake regulatory testing",
+      "quote": "A laboratory undertaking regulatory testing of vaping products does not need any specific HMRC approval for that activity, as long as it is a genuine testing laboratory holding appropriate third-party accreditation (for example ISO/IEC or UKAS) for the work undertaken. If a trader can test their own products, checks should be made to make sure that this is a genuine testing facility.",
+      "statement": "经营者可自行检测其产品时，应核查有关设施确为检测设施。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical",
+        "enforcement"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "核查主体（原文未指明）",
+      "action": "应核实设施确为检测设施",
+      "conditions": "经营者可自行检测其产品",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F015",
+      "source_id": "HM",
+      "locator": "L184-L186",
+      "pinpoint": "Vaping products used for testing / Who can undertake regulatory testing",
+      "quote": "A laboratory undertaking regulatory testing of vaping products does not need any specific HMRC approval for that activity, as long as it is a genuine testing laboratory holding appropriate third-party accreditation (for example ISO/IEC or UKAS) for the work undertaken. If a trader can test their own products, checks should be made to make sure that this is a genuine testing facility. \n\nThis also applies if the laboratory handles vaping products on which Vaping Products Duty has not been paid and the products are destroyed as an essential part of the testing process.",
+      "statement": "符合认可条件的实验室处理未完税雾化产品时，如销毁产品是检测不可或缺的环节，同样无需为该检测另获 HMRC 专项批准。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "开展监管检测的实验室",
+      "action": "就该检测活动无需专项批准",
+      "conditions": "确属检测实验室，持有与所做工作相称的第三方认可（例如 ISO/IEC 或 UKAS）；处理未完税产品且销毁是检测不可或缺的环节",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F016",
+      "source_id": "HM",
+      "locator": "L188",
+      "pinpoint": "Vaping products used for testing / Who can undertake regulatory testing",
+      "quote": "The trader should be able to provide copies of any regulatory testing reports to an HMRC Officer when requested.",
+      "statement": "HMRC 官员提出要求时，经营者应能提供监管检测报告副本。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者（trader）",
+      "action": "应能提供监管检测报告副本",
+      "conditions": "HMRC 官员提出要求",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F017",
+      "source_id": "HM",
+      "locator": "L192",
+      "pinpoint": "Vaping products used for testing / Regulatory testing where testing results in destruction",
+      "quote": "Vaping products that are only for regulatory testing may be supplied without payment of Vaping Products Duty and without a duty stamp, as long as this testing process results in the destruction of the entire sample. It is acceptable for the destruction of the sample to happen immediately after the testing process.",
+      "statement": "产品仅供监管检测且整个样本因检测而销毁时，供应者可不缴 VPD 供应样品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "监管检测样品供应者",
+      "action": "可不缴 VPD 供应",
+      "conditions": "产品仅供监管检测，且检测使整个样本销毁（可紧接检测后销毁）",
+      "exceptions": "不适用于消费者测试；未销毁或仅部分销毁样本时须完税并贴标。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F018",
+      "source_id": "HM",
+      "locator": "L192",
+      "pinpoint": "Vaping products used for testing / Regulatory testing where testing results in destruction",
+      "quote": "Vaping products that are only for regulatory testing may be supplied without payment of Vaping Products Duty and without a duty stamp, as long as this testing process results in the destruction of the entire sample. It is acceptable for the destruction of the sample to happen immediately after the testing process.",
+      "statement": "产品仅供监管检测且整个样本因检测而销毁时，供应者可不贴税标供应样品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical",
+        "packaging"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "监管检测样品供应者",
+      "action": "可不贴税标供应",
+      "conditions": "产品仅供监管检测，且检测使整个样本销毁（可紧接检测后销毁）",
+      "exceptions": "不适用于消费者测试；未销毁或仅部分销毁样本时须完税并贴标。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F019",
+      "source_id": "HM",
+      "locator": "L192",
+      "pinpoint": "Vaping products used for testing / Regulatory testing where testing results in destruction",
+      "quote": "Vaping products that are only for regulatory testing may be supplied without payment of Vaping Products Duty and without a duty stamp, as long as this testing process results in the destruction of the entire sample. It is acceptable for the destruction of the sample to happen immediately after the testing process.",
+      "statement": "仅供监管检测的样本可以在检测结束后立即整份销毁，不要求在检测进行中完成销毁。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "检测方",
+      "action": "可在检测结束后立即销毁整个样本",
+      "conditions": "产品仅供监管检测，且检测使整个样本销毁（可紧接检测后销毁）",
+      "exceptions": "不适用于消费者测试；未销毁或仅部分销毁样本时须完税并贴标。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F020",
+      "source_id": "HM",
+      "locator": "L192-L194",
+      "pinpoint": "Vaping products used for testing / Regulatory testing where testing results in destruction",
+      "quote": "Vaping products that are only for regulatory testing may be supplied without payment of Vaping Products Duty and without a duty stamp, as long as this testing process results in the destruction of the entire sample. It is acceptable for the destruction of the sample to happen immediately after the testing process.  \n\nThere is no requirement for vaping products supplied in these circumstances to be moved under EMCS.",
+      "statement": "仅供监管检测且整个样本因检测而销毁时，所供应产品无需通过 EMCS 移动。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical",
+        "customs"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "相关运输责任人",
+      "action": "无需通过 EMCS 移动产品",
+      "conditions": "产品仅供监管检测，且检测使整个样本销毁（可紧接检测后销毁）",
+      "exceptions": "不适用于消费者测试；未销毁或仅部分销毁样本时须完税并贴标。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F021",
+      "source_id": "HM",
+      "locator": "L196",
+      "pinpoint": "Vaping products used for testing / Regulatory testing where testing results in destruction",
+      "quote": "This process will be treated as a destruction of the vaping product, and the trader should notify HMRC in line with section 14.8 of Receive goods into and remove goods from an excise warehouse (Excise Notice 197) .",
+      "statement": "HMRC 将上述全样本销毁的监管检测按雾化产品销毁处理。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "HMRC",
+      "action": "按产品销毁处理",
+      "conditions": "产品仅供监管检测，且检测使整个样本销毁（可紧接检测后销毁）",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F022",
+      "source_id": "HM",
+      "locator": "L196",
+      "pinpoint": "Vaping products used for testing / Regulatory testing where testing results in destruction",
+      "quote": "This process will be treated as a destruction of the vaping product, and the trader should notify HMRC in line with section 14.8 of Receive goods into and remove goods from an excise warehouse (Excise Notice 197) .",
+      "statement": "对于整个样本因监管检测而销毁的情形，经营者应依 Excise Notice 197 第 14.8 节通知 HMRC。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "enforcement",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "经营者（trader）",
+      "action": "应按 Excise Notice 197 第 14.8 节通知 HMRC",
+      "conditions": "产品仅供监管检测，且检测使整个样本销毁（可紧接检测后销毁）",
+      "exceptions": "被引用的第 14.8 节未随材料提供。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F023",
+      "source_id": "HM",
+      "locator": "L200",
+      "pinpoint": "Vaping products used for testing / Regulatory testing with no or partial destruction",
+      "quote": "Where the testing process will result in none or only some of the sample being destroyed, then the vaping product must be duty paid and stamped.",
+      "statement": "监管检测不销毁样本或只销毁一部分时，使用的雾化产品必须是已完税产品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "监管检测相关经营者",
+      "action": "必须使用已完税产品",
+      "conditions": "监管检测不销毁样本或仅销毁部分样本",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F024",
+      "source_id": "HM",
+      "locator": "L200",
+      "pinpoint": "Vaping products used for testing / Regulatory testing with no or partial destruction",
+      "quote": "Where the testing process will result in none or only some of the sample being destroyed, then the vaping product must be duty paid and stamped.",
+      "statement": "监管检测不销毁样本或只销毁一部分时，使用的雾化产品必须已贴税标。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical",
+        "packaging"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "监管检测相关经营者",
+      "action": "必须使用已贴税标产品",
+      "conditions": "监管检测不销毁样本或仅销毁部分样本",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F025",
+      "source_id": "HM",
+      "locator": "L200-L202",
+      "pinpoint": "Vaping products used for testing / Regulatory testing with no or partial destruction",
+      "quote": "Where the testing process will result in none or only some of the sample being destroyed, then the vaping product must be duty paid and stamped.\n\nUnder no circumstances must duty suspended vaping products be used for this purpose.",
+      "statement": "不得将暂缓缴税（duty suspended）的雾化产品用于不销毁或仅部分销毁样本的监管检测。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "监管检测相关经营者",
+      "action": "不得使用暂缓缴税的产品",
+      "conditions": "监管检测不销毁样本或仅销毁部分样本",
+      "exceptions": "原文明确为任何情况下均不得使用。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F026",
+      "source_id": "HM",
+      "locator": "L206",
+      "pinpoint": "Vaping products used for testing / Regulatory testing where consumption takes place",
+      "quote": "The rules on regulatory testing do not apply to consumer testing, which must always be duty paid and have a duty stamp attached (for example, testing a new flavour with consumers).",
+      "statement": "消费者测试不适用监管检测规则。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "组织消费者测试的经营者",
+      "action": "不得适用监管检测规则",
+      "conditions": "消费者测试（例如请消费者测试新口味）",
+      "exceptions": "原文未列消费者测试例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F027",
+      "source_id": "HM",
+      "locator": "L206",
+      "pinpoint": "Vaping products used for testing / Regulatory testing where consumption takes place",
+      "quote": "The rules on regulatory testing do not apply to consumer testing, which must always be duty paid and have a duty stamp attached (for example, testing a new flavour with consumers).",
+      "statement": "消费者测试须始终使用已完税产品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "组织消费者测试的经营者",
+      "action": "须使用已完税产品",
+      "conditions": "消费者测试（例如请消费者测试新口味）",
+      "exceptions": "原文未列消费者测试例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F028",
+      "source_id": "HM",
+      "locator": "L206",
+      "pinpoint": "Vaping products used for testing / Regulatory testing where consumption takes place",
+      "quote": "The rules on regulatory testing do not apply to consumer testing, which must always be duty paid and have a duty stamp attached (for example, testing a new flavour with consumers).",
+      "statement": "消费者测试所用产品必须贴有税标。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical",
+        "packaging"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "组织消费者测试的经营者",
+      "action": "须使用已贴标产品",
+      "conditions": "消费者测试（例如请消费者测试新口味）",
+      "exceptions": "原文未列消费者测试例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F029",
+      "source_id": "HM",
+      "locator": "L208",
+      "pinpoint": "Vaping products used for testing / Regulatory testing where consumption takes place",
+      "quote": "Duty-suspended vaping products must never be used for testing involving consumption by a person.",
+      "statement": "凡测试涉及人员实际消费，均不得使用暂缓缴税的雾化产品。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "technical"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "组织测试者",
+      "action": "不得使用暂缓缴税的产品",
+      "conditions": "测试涉及人员实际消费",
+      "exceptions": "原文明确为一律不得。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F030",
+      "source_id": "HM",
+      "locator": "L212",
+      "pinpoint": "What vaping duty stamps are",
+      "quote": "From 1 April 2027, all vaping products outside of duty suspension in the UK must have a vaping duty stamp attached.",
+      "statement": "自2027年4月1日起，在英国且不处于暂缓缴税状态的所有雾化产品均须附有税标。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "packaging"
+      ],
+      "chapters": [
+        "summary",
+        "timeline",
+        "duty",
+        "execution",
+        "outlook"
+      ],
+      "kind": "rule",
+      "date": "2027-04-01",
+      "actor": "相关产品责任人（未指明具体角色）",
+      "action": "须确保产品附有雾化产品税标",
+      "conditions": "自 2027-04-01 起，产品在英国且不处于暂缓缴税状态",
+      "exceptions": "本句不涵盖暂缓缴税状态下的产品。",
+      "legal_status": "指南所列未来要求，截点时尚未到启动日。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F031",
+      "source_id": "HM",
+      "locator": "L214-L216",
+      "pinpoint": "What vaping duty stamps are",
+      "quote": "You must apply for approval from HMRC to attach vaping duty stamps to the vaping products retail packaging in your premises if you’re a:\n\nUK manufacturer",
+      "statement": "英国制造商如拟在自己的场所给雾化产品零售包装贴税标，须向 HMRC 申请批准。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access",
+        "packaging"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "英国制造商",
+      "action": "须向 HMRC 申请贴标批准",
+      "conditions": "拟在自己的场所将雾化产品税标贴到产品零售包装上",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F032",
+      "source_id": "HM",
+      "locator": "L214-L218",
+      "pinpoint": "What vaping duty stamps are",
+      "quote": "You must apply for approval from HMRC to attach vaping duty stamps to the vaping products retail packaging in your premises if you’re a:\n\nUK manufacturer\n\nexcise or customs warehousekeeper",
+      "statement": "消费税仓库或海关仓库经营者如拟在自己的场所给雾化产品零售包装贴税标，须向 HMRC 申请批准。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access",
+        "packaging"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "消费税仓库或海关仓库经营者",
+      "action": "须向 HMRC 申请贴标批准",
+      "conditions": "拟在自己的场所将雾化产品税标贴到产品零售包装上",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F033",
+      "source_id": "HM",
+      "locator": "L224",
+      "pinpoint": "Manufacturing vaping products overseas to send and sell in the UK",
+      "quote": "If you’re an overseas manufacturer who wants to attach vaping duty stamps as part of your manufacturing process, you’ll have to appoint a UK representative to apply for approval for the Vaping Duty Stamps Scheme. The UK representative will buy vaping duty stamps on your behalf.",
+      "statement": "境外制造商如拟在生产过程中给输英销售的产品贴税标，须委任英国代表申请税标方案批准。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access",
+        "customs",
+        "packaging"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "境外制造商",
+      "action": "须委任英国代表申请税标方案批准",
+      "conditions": "境外制造商希望在制造过程中给拟运往英国销售的产品贴税标",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F034",
+      "source_id": "HM",
+      "locator": "L224",
+      "pinpoint": "Manufacturing vaping products overseas to send and sell in the UK",
+      "quote": "If you’re an overseas manufacturer who wants to attach vaping duty stamps as part of your manufacturing process, you’ll have to appoint a UK representative to apply for approval for the Vaping Duty Stamps Scheme. The UK representative will buy vaping duty stamps on your behalf.",
+      "statement": "拟在生产中贴标的境外制造商由其英国代表代购税标。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "customs",
+        "packaging"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "英国代表",
+      "action": "代表境外制造商购买税标",
+      "conditions": "境外制造商希望在制造过程中给拟运往英国销售的产品贴税标；获批后的购买渠道见 L226",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F035",
+      "source_id": "HM",
+      "locator": "L226",
+      "pinpoint": "Manufacturing vaping products overseas to send and sell in the UK",
+      "quote": "If we approve the application, the UK representative will be able to buy vaping duty stamps from the specialist supplier chosen by HMRC.",
+      "statement": "申请获批后，英国代表可向 HMRC 选定的专业供应商购买税标。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access",
+        "packaging"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "境外制造商的英国代表",
+      "action": "可向 HMRC 选定的专业供应商购买税标",
+      "conditions": "HMRC 批准该申请",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F036",
+      "source_id": "HM",
+      "locator": "L228",
+      "pinpoint": "Manufacturing vaping products overseas to send and sell in the UK",
+      "quote": "Digital vaping duty stamps have a scannable feature which must be scanned at set points in the supply chain for information to be uploaded.",
+      "statement": "数字雾化产品税标（digital vaping duty stamps）具有可扫描以供上传信息的特征。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "packaging",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "duty",
+        "execution"
+      ],
+      "kind": "definition",
+      "date": null,
+      "term": "digital vaping duty stamps（所述技术特征）"
+    },
+    {
+      "fact_id": "HM-F037",
+      "source_id": "HM",
+      "locator": "L228-L230",
+      "pinpoint": "Manufacturing vaping products overseas to send and sell in the UK",
+      "quote": "Digital vaping duty stamps have a scannable feature which must be scanned at set points in the supply chain for information to be uploaded.\n\nThe businesses who are responsible for the vaping products at these points must scan the stamp to let HMRC check where the vaping products have been, and who is responsible for them.",
+      "statement": "在供应链指定环节，对产品负责的企业必须扫描数字税标，供上传信息，使 HMRC 能核查产品去向及责任方。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "packaging",
+        "enforcement"
+      ],
+      "chapters": [
+        "features",
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "指定环节对雾化产品负责的企业",
+      "action": "必须扫描税标以上传信息",
+      "conditions": "产品使用数字税标，且处于供应链指定环节（具体节点未列）",
+      "exceptions": "本段未列其他例外。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F038",
+      "source_id": "HM",
+      "locator": "L232",
+      "pinpoint": "Manufacturing vaping products overseas to send and sell in the UK",
+      "quote": "Transitional stamps are available until 30 November 2026.",
+      "statement": "过渡税标（transitional stamps）的供应期限截至2026年11月30日；该句未规定存量税标的使用期限。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "packaging"
+      ],
+      "chapters": [
+        "timeline",
+        "duty",
+        "execution"
+      ],
+      "kind": "event",
+      "date": "2026-11-30",
+      "event_type": "过渡税标供应截止",
+      "legal_status": "指南所列供应截止日已过。"
+    },
+    {
+      "fact_id": "HM-F039",
+      "source_id": "HM",
+      "locator": "L236",
+      "pinpoint": "What to do next",
+      "quote": "If you are impacted by this, you must apply for approval for Vaping Products Duty and the Vaping Duty Stamps Scheme .",
+      "statement": "指南要求受影响者申请 VPD 与税标方案的批准。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax",
+        "access"
+      ],
+      "chapters": [
+        "duty",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "受影响者",
+      "action": "须申请 VPD 与税标方案的相应批准",
+      "conditions": "属于指南所述受影响对象；具体审批取决于所从事的活动",
+      "exceptions": "L184–L186 对符合条件的实验室监管检测明确免于该活动的专项审批。",
+      "legal_status": "HMRC 指南所述要求；非独立法条。",
+      "event_type": "不适用（规则口径）"
+    },
+    {
+      "fact_id": "HM-F040",
+      "source_id": "HM",
+      "locator": "L246-L247",
+      "pinpoint": "Updates to this page",
+      "quote": "12 November 2026 \nInformation about vaping products used for testing has been added.",
+      "statement": "指南增补了雾化产品用于检测的信息。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "duty"
+      ],
+      "kind": "event",
+      "date": "2026-11-12",
+      "event_type": "指南修订",
+      "legal_status": "指南版本事件，不是法规生效事件。"
+    },
+    {
+      "fact_id": "HM-F041",
+      "source_id": "HM",
+      "locator": "L249-L250",
+      "pinpoint": "Updates to this page",
+      "quote": "7 October 2026 \nGuidance about manufacturing vaping products overseas to send and sell in the UK has been updated.",
+      "statement": "指南更新了有关在境外制造雾化产品并运往英国销售的说明。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "duty"
+      ],
+      "kind": "event",
+      "date": "2026-10-07",
+      "event_type": "指南修订",
+      "legal_status": "指南版本事件，不是法规生效事件。"
+    },
+    {
+      "fact_id": "HM-F042",
+      "source_id": "HM",
+      "locator": "L252-L253",
+      "pinpoint": "Updates to this page",
+      "quote": "28 April 2026 \nThe guidance has been updated to remove Northern Ireland trader types that are not relevant for the purposes of Vaping Products Duty.",
+      "statement": "指南删去了与 VPD 无关的北爱尔兰经营者类别；未列出被删类别。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "duty"
+      ],
+      "kind": "event",
+      "date": "2026-04-28",
+      "event_type": "指南修订",
+      "legal_status": "指南版本事件，不是法规生效事件。"
+    },
+    {
+      "fact_id": "HM-F043",
+      "source_id": "HM",
+      "locator": "L255-L256",
+      "pinpoint": "Updates to this page",
+      "quote": "1 April 2026 \nFirst published.",
+      "statement": "HMRC 首次发布本指南。",
+      "jurisdiction": "UK",
+      "product": "雾化产品（vaping products）",
+      "family": "tax",
+      "topics": [
+        "tax"
+      ],
+      "chapters": [
+        "timeline",
+        "sources",
+        "duty"
+      ],
+      "kind": "event",
+      "date": "2026-04-01",
+      "event_type": "指南首发",
+      "legal_status": "指南版本事件，不是法规生效事件。"
+    }
+  ],
+  "origin_id": "HMRC:check-if-youre-impacted-by-vaping-products-duty-and-the-vaping-duty-stamps-scheme",
+  "version_status": "uncertain",
+  "version_basis": "L107–L121 将材料标为 HMRC 指南，载明 2026-04-01 首发、2026-11-12 最后更新；L238–L256 的逐次更新记录与之相符。可核实所引文字属于该指南版本，但输入无抓取日期或截至 2026-12-22 仍为适用版本的记录，不能据此独立核实法令效力。",
+  "dataset_id": null,
+  "gap": "已读 L1–L381；提取 L144–L236 的审批、对象、税基、检测、贴标与过渡口径及 L238–L256 的版本事件。排除站点导航、Cookie、目录重复、反馈表与页脚。未取得 Excise Notice 197 第 14.8 节、税标运作与审批链接正文或基础法令；无法核定通知程序、具体扫描节点、税率、VPD 一般起征日或实际执行情况。2027-04-01 仅为 L212 所述贴标要求的日期。"
+}

@@ -7,9 +7,15 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from cli import prepare
+from cli import open_api, prepare
+from core.config import workspace_for
 from core.flow.pipeline import run_pipeline
-from core.remote.api import Api
+
+_REPORT_INPUTS = (
+    "06_policy-world/law_dossiers.json",
+    "07_implications/implications.json",
+    "08_engine/mi08_run/run.json",
+)
 
 
 def execute(argv, fresh):
@@ -23,7 +29,13 @@ def execute(argv, fresh):
         if not all(chapters):
             parser.error("--chapters 不能包含空章节")
     country, as_of = prepare([args.country] if args.country else [])
-    run_pipeline(Api(), country, as_of, fresh=fresh, chapters=chapters)
+    if not chapters:
+        missing = [name for name in _REPORT_INPUTS if not (workspace_for(country) / name).is_file()]
+        if missing:
+            raise SystemExit("整稿缺少第 6–8 步产物：" + "、".join(missing)
+                             + "。请先跑全链或对应分步驱动，片段可用 --chapters")
+    with open_api() as api:
+        run_pipeline(api, country, as_of, fresh=fresh, chapters=chapters)
     return 0
 
 

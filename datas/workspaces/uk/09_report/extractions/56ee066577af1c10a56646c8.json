@@ -1,0 +1,1943 @@
+{
+  "Facts": [
+    {
+      "fact_id": "UKIA-3-001",
+      "source_id": "UKIA",
+      "locator": "L373-L375",
+      "pinpoint": "第11段前的续段",
+      "quote": "Until recently, retailers that sold \nover £100,000 worth of vapes were obliged to offer take-back services for recycling (i.e. they \nmust provide a vape disposal bin in store).",
+      "statement": "据评估，门槛变更前，雾化产品销售额超过£100,000的零售商须提供回收服务，做法是在店内设回收箱。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "零售商",
+      "action": "提供回收服务",
+      "conditions": "雾化产品销售额超过£100,000；统计周期未载",
+      "exceptions": "本段未载；未核法律原文。",
+      "legal_status": "历史要求（评估转述）"
+    },
+    {
+      "fact_id": "UKIA-3-002",
+      "source_id": "UKIA",
+      "locator": "L375-L377",
+      "pinpoint": "第11段前的续段",
+      "quote": "There are low levels of awareness amongst store \nowners and distributors for takeback schemes, as well as low levels of customer \nparticipation reported.19",
+      "statement": "据报告，店主和分销商对回收计划的知晓度低。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "retail",
+        "feedback"
+      ],
+      "chapters": [
+        "execution",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Eunomia (2023)，脚注19所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-003",
+      "source_id": "UKIA",
+      "locator": "L375-L377",
+      "pinpoint": "第11段前的续段",
+      "quote": "There are low levels of awareness amongst store \nowners and distributors for takeback schemes, as well as low levels of customer \nparticipation reported.19",
+      "statement": "据报告，客户参与回收计划的程度低。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "retail",
+        "feedback"
+      ],
+      "chapters": [
+        "execution",
+        "industry-baseline"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "Eunomia (2023)，脚注19所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-004",
+      "source_id": "UKIA",
+      "locator": "L377-L379",
+      "pinpoint": "第11段前的续段",
+      "quote": "In January 2024, these thresholds changed with it now being a \nrequirement for all retailers of vape products to provide take-back for recycling of used vape \nproducts on a one-for-one, like-for-like basis.",
+      "statement": "据评估，零售商回收门槛于2024年1月变更。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2024-01",
+      "event_type": "回收门槛变更",
+      "legal_status": "评估记载已变更"
+    },
+    {
+      "fact_id": "UKIA-3-005",
+      "source_id": "UKIA",
+      "locator": "L377-L379",
+      "pinpoint": "第11段前的续段",
+      "quote": "In January 2024, these thresholds changed with it now being a \nrequirement for all retailers of vape products to provide take-back for recycling of used vape \nproducts on a one-for-one, like-for-like basis.",
+      "statement": "据评估，变更后所有雾化产品零售商均须一换一、同类换同类地接收使用过的雾化产品供回收。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "retail",
+        "environment"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "所有雾化产品零售商",
+      "action": "接收旧品供回收",
+      "conditions": "2024年1月变更后；one-for-one, like-for-like",
+      "exceptions": "本段未载；未核法律原文。",
+      "legal_status": "评估所述当时要求；截点状态未核"
+    },
+    {
+      "fact_id": "UKIA-3-006",
+      "source_id": "UKIA",
+      "locator": "L381-L383",
+      "pinpoint": "第11段",
+      "quote": "11. It is also important to note that the WEEE regulations are currently being reviewed with one \nof the proposed changes within these regulations being for vapes to become their own \ncategory of EEE.",
+      "statement": "WEEE改革咨询拟将雾化产品单列为电气电子设备（EEE）的一个类别。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "classification",
+        "outlook"
+      ],
+      "chapters": [
+        "structure",
+        "inventory",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-007",
+      "source_id": "UKIA",
+      "locator": "L383-L384",
+      "pinpoint": "第11段",
+      "quote": "This proposed change set out in the WEEE consultation which closed on 7 \nMarch 2024 20",
+      "statement": "WEEE改革咨询于2024年3月7日截止。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2024-03-07",
+      "event_type": "咨询截止",
+      "legal_status": "咨询结束，不代表提案通过"
+    },
+    {
+      "fact_id": "UKIA-3-008",
+      "source_id": "UKIA",
+      "locator": "L384-L387",
+      "pinpoint": "第11段",
+      "quote": "March 2024 20 , specifically related to vapes, envisages a re-distribution of costs within the \ncurrent system to ensure producers of all types of vaping products are solely responsible in \nfuture for the costs of collection and proper treatment in respect of those waste vapes that \nenter the system established by revisions to the WEEE Regulations.",
+      "statement": "咨询方案拟由各类雾化产品的生产者独自承担进入修订后WEEE体系的废旧雾化产品的收集和妥善处理费用。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "structure",
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-009",
+      "source_id": "UKIA",
+      "locator": "L387-L390",
+      "pinpoint": "第11段",
+      "quote": "Wider reforms \nproposed in the consultation included measures to increase convenience for householders \nseeking to dispose of all types of waste electricals with new responsibilities placed on \nproducers and distributors.",
+      "statement": "更广泛的改革建议拟赋予生产者和分销商新责任，使住户更便于处置各类废旧电器。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "各类废旧电器",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-010",
+      "source_id": "UKIA",
+      "locator": "L390-L391",
+      "pinpoint": "第11段",
+      "quote": "This includes provision of producer financed communications to \ninform householders of how to properly dispose of unwanted items.",
+      "statement": "方案包括由生产者出资，告知住户如何正确处置不再需要的物品。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "废旧电器",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-011",
+      "source_id": "UKIA",
+      "locator": "L391-L394",
+      "pinpoint": "第11段",
+      "quote": "However, it should be \nnoted that communications campaigns generally take time to change consumer behaviour \nand so it is not expected that there will be a significant additional recycled tonnage of vapes \nas a result of this specifically.",
+      "statement": "评估预计，仅靠宣传不会显著增加雾化产品回收吨数，因为改变行为需要时间。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估正文所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-012",
+      "source_id": "UKIA",
+      "locator": "L396-L397",
+      "pinpoint": "第12段",
+      "quote": "A typical \ndisposable vape contains plastic, copper and a lithium battery.",
+      "statement": "典型一次性雾化产品含塑料、铜和锂电池。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注21–23所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-013",
+      "source_id": "UKIA",
+      "locator": "L398-L399",
+      "pinpoint": "第12段",
+      "quote": "Lithium and other critical \nmaterials included in disposable vapes, such as cobalt and copper, are finite resources.",
+      "statement": "评估将一次性产品中的锂、钴、铜列为有限资源。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注21–23所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-014",
+      "source_id": "UKIA",
+      "locator": "L420-L421",
+      "pinpoint": "第12段",
+      "quote": "It is estimated that the total amount of disposable vapes thrown away in 2023 \ncontained enough lithium to provide batteries for 5000 electric vehicles.22",
+      "statement": "据估算，2023年丢弃的一次性雾化产品所含锂足以供5,000辆电动车配备电池。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 5000,
+      "unit": "辆电动车的电池用锂当量",
+      "population": "2023年丢弃的一次性雾化产品",
+      "denominator": "不适用：材料总量折合车辆数",
+      "period": "2023",
+      "method": "Material Focus (2023)，脚注22；锂当量估算，非实际回收或产量。"
+    },
+    {
+      "fact_id": "UKIA-3-015",
+      "source_id": "UKIA",
+      "locator": "L422-L423",
+      "pinpoint": "第12段",
+      "quote": "valuable resources for a product that has a short life-span, where they can last for as little as \none to a few days for more frequent users.",
+      "statement": "较频繁使用者的一次性产品可能仅用一天至数天。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注21–23所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-016",
+      "source_id": "UKIA",
+      "locator": "L424-L426",
+      "pinpoint": "第12段",
+      "quote": "there are also environmental impacts with raw material extraction, disposable vape \nproduction and manufacturing. Most notably, this includes greenhouse gas emissions and \nwater consumption generated in their manufacture.23",
+      "statement": "制造一次性雾化产品会产生温室气体排放。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注21–23所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-017",
+      "source_id": "UKIA",
+      "locator": "L424-L426",
+      "pinpoint": "第12段",
+      "quote": "there are also environmental impacts with raw material extraction, disposable vape \nproduction and manufacturing. Most notably, this includes greenhouse gas emissions and \nwater consumption generated in their manufacture.23",
+      "statement": "制造一次性雾化产品会消耗水。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注21–23所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-018",
+      "source_id": "UKIA",
+      "locator": "L428",
+      "pinpoint": "第13段",
+      "quote": "13. Disposable vapes are the cheapest vape product for a one-off purchase. Reusable vapes",
+      "statement": "就单次购买而言，一次性雾化产品价格最低。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性及可重复使用雾化产品",
+      "family": "回收与环境",
+      "topics": [
+        "market",
+        "technical",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注24所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-019",
+      "source_id": "UKIA",
+      "locator": "L428-L429",
+      "pinpoint": "第13段",
+      "quote": "13. Disposable vapes are the cheapest vape product for a one-off purchase. Reusable vapes \nare a readily available alternative to disposable vapes and have a much longer lifespan.",
+      "statement": "可重复使用产品是容易取得的替代品。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性及可重复使用雾化产品",
+      "family": "回收与环境",
+      "topics": [
+        "market",
+        "technical",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注24所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-020",
+      "source_id": "UKIA",
+      "locator": "L429-L430",
+      "pinpoint": "第13段",
+      "quote": "are a readily available alternative to disposable vapes and have a much longer lifespan. \nThey are made from more durable materials and are built to last longer. Although they are",
+      "statement": "可重复使用产品使用寿命较长，采用较耐用的材料。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性及可重复使用雾化产品",
+      "family": "回收与环境",
+      "topics": [
+        "market",
+        "technical",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注24所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-021",
+      "source_id": "UKIA",
+      "locator": "L430-L431",
+      "pinpoint": "第13段",
+      "quote": "They are made from more durable materials and are built to last longer. Although they are \nmore expensive initially, reusable vapes are more cost-effective in the long term. Disposable",
+      "statement": "可重复使用产品初次购买较贵，但评估认为其长期使用更划算。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性及可重复使用雾化产品",
+      "family": "回收与环境",
+      "topics": [
+        "market",
+        "technical",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注24所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-022",
+      "source_id": "UKIA",
+      "locator": "L431-L434",
+      "pinpoint": "第13段",
+      "quote": "more expensive initially, reusable vapes are more cost-effective in the long term. Disposable \nvapes often contain the same components and materials as reusable vapes, however they \nusually have a smaller tank and battery, a cheaper plastic exterior, and parts that are not \nnormally recyclable. 24  Reusable vapes are considered to be less environmentally damaging,",
+      "statement": "一次性与可重复使用产品常采用相同部件和材料，但前者通常配较小的储液仓和电池、较便宜的塑料外壳，并含通常不能回收的部件。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性及可重复使用雾化产品",
+      "family": "回收与环境",
+      "topics": [
+        "market",
+        "technical",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注24所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-023",
+      "source_id": "UKIA",
+      "locator": "L434-L436",
+      "pinpoint": "第13段",
+      "quote": "normally recyclable. 24  Reusable vapes are considered to be less environmentally damaging, \nsince the same vape can be used for an extended period of time. This causes little change \nin consumer experience while reducing environmental impacts.",
+      "statement": "评估认为，同一设备可长期使用，使可重复使用产品的环境损害相对较小。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性及可重复使用雾化产品",
+      "family": "回收与环境",
+      "topics": [
+        "market",
+        "technical",
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注24所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-024",
+      "source_id": "UKIA",
+      "locator": "L438-L440",
+      "pinpoint": "第14段",
+      "quote": "14. Disposable vapes tend to dominate the casual and beginner entry points of the market, with \nretailers including convenience stores primarily selling single-use products, whilst specialist \nvape stores tend to sell more reusable vapes and refill products. 25",
+      "statement": "一次性产品往往占据偶尔使用者及初学者的入门市场。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注25–27所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-025",
+      "source_id": "UKIA",
+      "locator": "L438-L440",
+      "pinpoint": "第14段",
+      "quote": "14. Disposable vapes tend to dominate the casual and beginner entry points of the market, with \nretailers including convenience stores primarily selling single-use products, whilst specialist \nvape stores tend to sell more reusable vapes and refill products. 25",
+      "statement": "便利店等零售商主要出售一次性产品。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注25–27所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-026",
+      "source_id": "UKIA",
+      "locator": "L438-L440",
+      "pinpoint": "第14段",
+      "quote": "14. Disposable vapes tend to dominate the casual and beginner entry points of the market, with \nretailers including convenience stores primarily selling single-use products, whilst specialist \nvape stores tend to sell more reusable vapes and refill products. 25",
+      "statement": "雾化产品专卖店则倾向于销售更多可重复使用产品及补充装。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "single-use",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注25–27所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-027",
+      "source_id": "UKIA",
+      "locator": "L440-L442",
+      "pinpoint": "第14段",
+      "quote": "It has been estimated \nthat there is an approximate split of 60% turnover from disposable vapes in comparison to \n40% from reusable vapes, refill cartridges and e-liquid. 26",
+      "statement": "Eunomia估算，一次性产品约占所述雾化市场营业额的60%。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 60,
+      "unit": "%",
+      "population": "所述雾化产品市场",
+      "denominator": "所述市场营业额（非销量）",
+      "period": "原文未载（脚注26来源发表于2023年）",
+      "method": "评估转引Eunomia (2023)的近似营业额分布，样本及加权未载。"
+    },
+    {
+      "fact_id": "UKIA-3-028",
+      "source_id": "UKIA",
+      "locator": "L440-L442",
+      "pinpoint": "第14段",
+      "quote": "It has been estimated \nthat there is an approximate split of 60% turnover from disposable vapes in comparison to \n40% from reusable vapes, refill cartridges and e-liquid. 26",
+      "statement": "Eunomia估算，可重复使用产品、替换烟弹及烟液合计约占所述雾化市场营业额的40%。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "可重复使用产品、替换烟弹及烟液",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 40,
+      "unit": "%",
+      "population": "所述雾化产品市场",
+      "denominator": "所述市场营业额（非销量）",
+      "period": "原文未载（脚注26来源发表于2023年）",
+      "method": "评估转引Eunomia (2023)的近似营业额分布，样本及加权未载。"
+    },
+    {
+      "fact_id": "UKIA-3-029",
+      "source_id": "UKIA",
+      "locator": "L442-L444",
+      "pinpoint": "第14段",
+      "quote": "40% from reusable vapes, refill cartridges and e-liquid. 26  There has been a surge in \npopularity in disposable vapes, largely due to their affordability with most types costing \nunder £10, 27",
+      "statement": "据2023年12月案头研究，多数一次性雾化产品类型的价格低于£10。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "脚注27：2023年12月案头研究；未载商品清单或销量权重。"
+    },
+    {
+      "fact_id": "UKIA-3-030",
+      "source_id": "UKIA",
+      "locator": "L444-L447",
+      "pinpoint": "第14段",
+      "quote": "under £10, 27  together with them being easy to access where they can be purchased through \navenues such as newsagents and supermarkets, as well as specialist vape shops and \nonline retailers (including dedicated online vape retailers as well as major e-commerce \nplatforms).",
+      "statement": "一次性产品可在报刊店、超市、专卖店、专业网店及大型电商平台购买。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "single-use",
+        "online",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注25–27所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-031",
+      "source_id": "UKIA",
+      "locator": "L442-L445",
+      "pinpoint": "第14段",
+      "quote": "40% from reusable vapes, refill cartridges and e-liquid. 26  There has been a surge in \npopularity in disposable vapes, largely due to their affordability with most types costing \nunder £10, 27  together with them being easy to access where they can be purchased through \navenues such as newsagents and supermarkets, as well as specialist vape shops and",
+      "statement": "评估将一次性产品受欢迎程度的上升主要归因于价格可负担及购买方便。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注25–27所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-032",
+      "source_id": "UKIA",
+      "locator": "L449-L450",
+      "pinpoint": "第15段",
+      "quote": "15. Until a few years ago, the only widely available disposable vapes were ‘cigarette-like’ e-\ncigarettes which were more generally produced by tobacco companies.",
+      "statement": "评估称，此前广泛销售的一次性设备仅有仿卷烟型（‘cigarette-like’），多由烟草公司生产；未给具体年份。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注28–29所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-033",
+      "source_id": "UKIA",
+      "locator": "L450-L452",
+      "pinpoint": "第15段",
+      "quote": "Now, the newer \ndisposable vape brands are designed in a more aesthetically appealing way, making them \nlook more ‘trendy’ and therefore more attractive to a younger demographic. 28",
+      "statement": "评估认为较新的一次性品牌外观更时尚，对年轻人更具吸引力。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "age",
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注28–29所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-034",
+      "source_id": "UKIA",
+      "locator": "L452-L455",
+      "pinpoint": "第15段",
+      "quote": "The use of \ndisposable vapes has risen particularly quickly among younger adults, where it is estimated \nthat 57% of current vapers aged 18-24 used disposables as their main type of device in \n2023. 29",
+      "statement": "2023年，大不列颠18–24岁当前雾化产品使用者中，估计57%主要使用一次性设备。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "market",
+        "single-use",
+        "age"
+      ],
+      "chapters": [
+        "summary",
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 57,
+      "unit": "%",
+      "population": "18–24岁当前雾化产品使用者",
+      "denominator": "该年龄组的当前使用者；非全体同龄人口",
+      "period": "2023",
+      "method": "评估转引ASH (2023)成人调查（脚注29）；样本量、加权未载。"
+    },
+    {
+      "fact_id": "UKIA-3-035",
+      "source_id": "UKIA",
+      "locator": "L457-L458",
+      "pinpoint": "第16段",
+      "quote": "16. Disposable vapes still remain popular due to convenience and ease of use – they are ready \nto use out of the package with no need to recharge and refill.",
+      "statement": "评估称一次性产品开包即用，不需要充电或补液。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "technical",
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注30–31所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-036",
+      "source_id": "UKIA",
+      "locator": "L458-L460",
+      "pinpoint": "第16段",
+      "quote": "Despite there being a reusable \nalternative, the popularity of disposable vapes amongst certain groups of users is likely to \npersist.",
+      "statement": "即使存在可重复使用的替代品，评估仍预计部分使用群体会继续偏好一次性产品。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "single-use",
+        "outlook"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注30–31所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-037",
+      "source_id": "UKIA",
+      "locator": "L460",
+      "pinpoint": "第16段",
+      "quote": "Users of disposable vapes tend to be in the moment, ad-hoc purchasers,",
+      "statement": "一次性产品购买者倾向于临时起意购买。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "single-use"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注30–31所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-038",
+      "source_id": "UKIA",
+      "locator": "L481",
+      "pinpoint": "第16段",
+      "quote": "more generally has become a core aspect of the way some vapers socialise with friends. 30",
+      "statement": "Ipsos研究称，对部分使用者来说，使用雾化产品已成为与朋友社交的重要方式。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "市场与产品",
+      "topics": [
+        "market",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注30–31所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-039",
+      "source_id": "UKIA",
+      "locator": "L482-L484",
+      "pinpoint": "第16段",
+      "quote": "Younger vapers are more likely to use disposable vapes, and the social nature of vaping and \nit being a social or behavioural “norm” among friends and peer groups makes it challenging \nto give up.31",
+      "statement": "较年轻的使用者更可能使用一次性产品。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "market",
+        "single-use",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注30–31所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-040",
+      "source_id": "UKIA",
+      "locator": "L482-L484",
+      "pinpoint": "第16段",
+      "quote": "Younger vapers are more likely to use disposable vapes, and the social nature of vaping and \nit being a social or behavioural “norm” among friends and peer groups makes it challenging \nto give up.31",
+      "statement": "据评估援引的研究，雾化行为成为同伴群体中的社交或行为常态，会使戒用更困难。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "age",
+        "feedback"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注30–31所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-041",
+      "source_id": "UKIA",
+      "locator": "L486",
+      "pinpoint": "第17段",
+      "quote": "17. Vaping is also not recommended for children and carries a risk of future harm and addiction.",
+      "statement": "评估不建议儿童使用雾化产品，指出存在未来健康损害及成瘾风险。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "age"
+      ],
+      "chapters": [
+        "features",
+        "needs"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注32–33所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-042",
+      "source_id": "UKIA",
+      "locator": "L487",
+      "pinpoint": "第17段",
+      "quote": "It is an offence to sell vapes to children under the age of 18 in the UK.",
+      "statement": "评估称，在英国向未满18岁儿童销售雾化产品属于违法行为。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "age",
+        "retail",
+        "enforcement"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers",
+        "execution"
+      ],
+      "kind": "rule",
+      "date": null,
+      "actor": "销售者",
+      "action": "不得向未满18岁者销售",
+      "conditions": "在英国销售；购买者未满18岁",
+      "exceptions": "本段未载；未核法律原文。",
+      "legal_status": "评估转述当时法律；未核截点法条"
+    },
+    {
+      "fact_id": "UKIA-3-043",
+      "source_id": "UKIA",
+      "locator": "L487-L489",
+      "pinpoint": "第17段",
+      "quote": "Despite this, it has \nbeen estimated that 20.5% of children aged between 11 and 17 in Great Britain had tried \nvaping and purchase from shops is the most common source. 32",
+      "statement": "据估计，大不列颠11–17岁儿童中有20.5%曾尝试使用雾化产品。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "age",
+        "market"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution",
+        "features"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 20.5,
+      "unit": "%",
+      "population": "11–17岁儿童",
+      "denominator": "该年龄组儿童；非仅当前使用者",
+      "period": "调查期未载；脚注32报告发表于2023年",
+      "method": "评估转引ASH (2023)青年调查，脚注32；样本量及加权未载。"
+    },
+    {
+      "fact_id": "UKIA-3-044",
+      "source_id": "UKIA",
+      "locator": "L488-L489",
+      "pinpoint": "第17段",
+      "quote": "been estimated that 20.5% of children aged between 11 and 17 in Great Britain had tried \nvaping and purchase from shops is the most common source. 32",
+      "statement": "该青年调查报告，商店购买是最常见的雾化产品来源。",
+      "jurisdiction": "大不列颠（Great Britain）",
+      "product": "雾化产品（vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "age",
+        "retail"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "execution"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注32–33所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-045",
+      "source_id": "UKIA",
+      "locator": "L491-L493",
+      "pinpoint": "第17段",
+      "quote": "Products are available in a variety of flavours \n(including various fruit, sweet and soft drink flavours) with attractive packaging which \npotentially increases the risk for children to be attracted to these products. Research",
+      "statement": "评估列出水果、甜食、软饮料等口味，并认为口味及包装可能提高产品对儿童的吸引力。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "age",
+        "flavour",
+        "packaging"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注32–33所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-046",
+      "source_id": "UKIA",
+      "locator": "L493-L494",
+      "pinpoint": "第17段",
+      "quote": "Research \nsuggests that the majority of these vape users mainly used disposable vapes in 2023. 33",
+      "statement": "据评估转述，2023年所述未成年雾化产品使用者中多数主要使用一次性产品。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "未成年人保护",
+      "topics": [
+        "market",
+        "single-use",
+        "age"
+      ],
+      "chapters": [
+        "industry-baseline",
+        "features"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估及脚注32–33所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-047",
+      "source_id": "UKIA",
+      "locator": "L496-L498",
+      "pinpoint": "第18段",
+      "quote": "18. The Department of Health and Social Care (DHSC) published a call for evidence on youth \nvaping in April 2023 34  which included a chapter on ‘The impact of vaping products on the \nenvironment’.",
+      "statement": "英国卫生和社会保健部（DHSC）于2023年4月就青少年使用雾化产品征集证据，其中专章讨论环境影响。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "age",
+        "feedback",
+        "environment"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2023-04",
+      "event_type": "发布证据征集",
+      "legal_status": "已发布；不是法规"
+    },
+    {
+      "fact_id": "UKIA-3-048",
+      "source_id": "UKIA",
+      "locator": "L498-L500",
+      "pinpoint": "第18段",
+      "quote": "A summary of responses to this call for evidence was published in October \n2023,35  highlighting many of the key issues in relation to the damaging impact on the \nenvironment caused by disposable vapes as already mentioned so far in this IA.",
+      "statement": "上述征集的回应摘要于2023年10月公布，指出一次性产品造成环境损害的问题。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "age",
+        "feedback",
+        "environment"
+      ],
+      "chapters": [
+        "timeline",
+        "inventory",
+        "dossiers"
+      ],
+      "kind": "event",
+      "date": "2023-10",
+      "event_type": "发布回应摘要",
+      "legal_status": "已发布；不是法规"
+    },
+    {
+      "fact_id": "UKIA-3-049",
+      "source_id": "UKIA",
+      "locator": "L508-L511",
+      "pinpoint": "第20段",
+      "quote": "20. There is a negative externality to the environment when disposable vapes are disposed of \nincorrectly whereby they are discarded in the bin and/or littered. This occurs because users \nof disposable vapes do not face private costs equivalent to the external social costs imposed \nby the incorrect disposal of them. Disposable vapes can lead to environmental externalities",
+      "statement": "评估认为，用户随一般垃圾丢弃或乱扔一次性产品时，并不承担等同于其外部社会成本的私人成本。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的干预理由所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-050",
+      "source_id": "UKIA",
+      "locator": "L511-L514",
+      "pinpoint": "第20段",
+      "quote": "by the incorrect disposal of them. Disposable vapes can lead to environmental externalities \nat end-of-life treatment as a result of their incorrect disposal, such as soil pollution through \nleakage of hazardous substances when they are landfilled, or greenhouse gas emissions \nwhen they are incinerated. The littering of disposable vapes costs public money to clean up",
+      "statement": "处置不当的一次性产品被填埋时，有害物质泄漏可能污染土壤。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的干预理由所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-051",
+      "source_id": "UKIA",
+      "locator": "L512-L514",
+      "pinpoint": "第20段",
+      "quote": "at end-of-life treatment as a result of their incorrect disposal, such as soil pollution through \nleakage of hazardous substances when they are landfilled, or greenhouse gas emissions \nwhen they are incinerated. The littering of disposable vapes costs public money to clean up",
+      "statement": "处置不当的一次性产品被焚烧时可能产生温室气体排放。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的干预理由所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-052",
+      "source_id": "UKIA",
+      "locator": "L514-L515",
+      "pinpoint": "第20段",
+      "quote": "when they are incinerated. The littering of disposable vapes costs public money to clean up \nand imposes other costs on society including visual pollution and environmental harm. The",
+      "statement": "清理乱扔的一次性产品耗费公共资金。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的干预理由所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-053",
+      "source_id": "UKIA",
+      "locator": "L515-L517",
+      "pinpoint": "第20段",
+      "quote": "and imposes other costs on society including visual pollution and environmental harm. The \nmaterials in disposable vapes, can lead to dangerous chemicals entering the environment, \nleaching into soil, groundwater, and waterways. Furthermore, the increased risk of fires from",
+      "statement": "废弃产品中的危险化学物质可能渗入土壤、地下水及水道。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的干预理由所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-054",
+      "source_id": "UKIA",
+      "locator": "L517-L520",
+      "pinpoint": "第20段",
+      "quote": "leaching into soil, groundwater, and waterways. Furthermore, the increased risk of fires from \nincorrect disposal imposes a wider social cost and can result in increased bills for LAs, \nproperty damage, and legal and admin costs from fires, as well as potential risk to life or \ninjury for recycling plant staff. The potential yearly cost of recycling all vapes that are",
+      "statement": "不当处置增加火灾风险，可能增加地方当局开支，并造成财产损失、法律及行政费用。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的干预理由所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-055",
+      "source_id": "UKIA",
+      "locator": "L517-L520",
+      "pinpoint": "第20段",
+      "quote": "leaching into soil, groundwater, and waterways. Furthermore, the increased risk of fires from \nincorrect disposal imposes a wider social cost and can result in increased bills for LAs, \nproperty damage, and legal and admin costs from fires, as well as potential risk to life or \ninjury for recycling plant staff. The potential yearly cost of recycling all vapes that are",
+      "statement": "不当处置引起的火灾可能危及回收厂人员生命或造成人身伤害。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的干预理由所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-056",
+      "source_id": "UKIA",
+      "locator": "L520-L522",
+      "pinpoint": "第20段",
+      "quote": "The potential yearly cost of recycling all vapes that are \ndiscarded incorrectly could be £200 million a year – this cost is not met by manufacturers, \nimporters, retailers or consumers, but by taxpayers instead. 36",
+      "statement": "若回收全部被错误丢弃的雾化产品，潜在成本可能为每年2亿英镑。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 200000000,
+      "unit": "GBP/年（原文£200 million a year）",
+      "population": "全部被错误丢弃的雾化产品",
+      "denominator": "不适用：假设情形下的年度总成本",
+      "period": "每年；基准年未载",
+      "method": "脚注36引Local Government Association (2023)；假设成本，非实际财政支出。百万英镑乘以1,000,000。"
+    },
+    {
+      "fact_id": "UKIA-3-057",
+      "source_id": "UKIA",
+      "locator": "L520-L522",
+      "pinpoint": "第20段",
+      "quote": "The potential yearly cost of recycling all vapes that are \ndiscarded incorrectly could be £200 million a year – this cost is not met by manufacturers, \nimporters, retailers or consumers, but by taxpayers instead. 36",
+      "statement": "评估将上述潜在回收成本归于纳税人，而非制造商、进口商、零售商或消费者。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "雾化产品（vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的干预理由所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-058",
+      "source_id": "UKIA",
+      "locator": "L541-L543",
+      "pinpoint": "第21段",
+      "quote": "21. There is an information failure with users of disposable vapes lacking awareness about the \nenvironmental impacts of incorrectly discarding vapes as well as lacking knowledge about \nthe correct forms of disposal. Most disposable vapes end up in household general waste",
+      "statement": "评估认为，一次性产品使用者缺乏对不当处置环境影响和正确处置方式的了解。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的干预理由，脚注37–38所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-059",
+      "source_id": "UKIA",
+      "locator": "L543-L544",
+      "pinpoint": "第21段",
+      "quote": "Most disposable vapes end up in household general waste \nrather than being taken to facilities for electrical waste treatment.",
+      "statement": "评估称多数一次性雾化产品最终进入家庭一般垃圾，而非电器废物处理设施。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的干预理由，脚注37–38所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-060",
+      "source_id": "UKIA",
+      "locator": "L544-L546",
+      "pinpoint": "第21段",
+      "quote": "45% of householders are \nunaware of the fire risk and 40% of householders are unaware of any information regarding \nhow they should safely recycle their batteries, including those found in disposable vapes.37",
+      "statement": "评估转引的估计中，45%的住户不知道火灾风险。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "电池（含一次性产品所用电池）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 45,
+      "unit": "%",
+      "population": "住户",
+      "denominator": "住户；样本规模未载",
+      "period": "原文未载",
+      "method": "评估转述脚注37；本批未含该注正文，调查地区、期间及加权未核。"
+    },
+    {
+      "fact_id": "UKIA-3-061",
+      "source_id": "UKIA",
+      "locator": "L544-L546",
+      "pinpoint": "第21段",
+      "quote": "45% of householders are \nunaware of the fire risk and 40% of householders are unaware of any information regarding \nhow they should safely recycle their batteries, including those found in disposable vapes.37",
+      "statement": "评估转引的估计中，40%的住户不知道有关如何安全回收电池的信息。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "电池（含一次性产品所用电池）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 40,
+      "unit": "%",
+      "population": "住户",
+      "denominator": "住户；样本规模未载",
+      "period": "原文未载",
+      "method": "评估转述脚注37；本批未含该注正文，调查地区、期间及加权未核。"
+    },
+    {
+      "fact_id": "UKIA-3-062",
+      "source_id": "UKIA",
+      "locator": "L546-L548",
+      "pinpoint": "第21段",
+      "quote": "It \nhas been estimated that 70% of people throw away their disposable vapes because they did \nnot know they could be recycled. 38",
+      "statement": "评估转引的估计中，70%的人因不知道一次性产品可以回收而将其丢弃。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "feedback"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 70,
+      "unit": "%",
+      "population": "原文称people，调查对象筛选条件未载",
+      "denominator": "原文称people，调查对象筛选条件未载；样本规模未载",
+      "period": "原文未载",
+      "method": "评估转述脚注38；本批未含该注正文，调查地区、期间及加权未核。"
+    },
+    {
+      "fact_id": "UKIA-3-063",
+      "source_id": "UKIA",
+      "locator": "L548-L552",
+      "pinpoint": "第21段",
+      "quote": "However, this information failure would not be the main \nreason for government intervention as it would not address the problem related to the single-\nuse design of disposable vapes, as there is an inefficiency with critical resources being \nconsumed in an item with limited use when that same item could be designed to be reused \nmany times.",
+      "statement": "评估不将信息不足视为政府干预的主要理由，因为纠正信息不足并不能解决一次性设计消耗关键资源的问题。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的干预理由，脚注37–38所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-064",
+      "source_id": "UKIA",
+      "locator": "L554-L555",
+      "pinpoint": "第22段",
+      "quote": "22. Even though disposable vapes are indeed recyclable, in practice it is difficult. They are \ndifficult to disassemble, the costs of recycling them are high and there is limited recycling",
+      "statement": "一次性产品虽可回收，但拆解困难。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的回收分析，脚注39所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-065",
+      "source_id": "UKIA",
+      "locator": "L564-L566",
+      "pinpoint": "第23段",
+      "quote": "lost forever when they are disposed of. There are many valuable materials inside the \nbatteries that can be reused if recycled properly, including lithium. Once recovered, the \nmaterials can be reused in other things, like electronics or to produce new batteries. It is",
+      "statement": "妥善回收电池中的锂等材料后，可用于电子设备或生产新电池。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的材料分析，脚注40所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-066",
+      "source_id": "UKIA",
+      "locator": "L566-L569",
+      "pinpoint": "第23段",
+      "quote": "It is \nestimated that as much as 10 tonnes of lithium is lost each year when disposable vapes are \nthrown away in the UK, which could be used to make other batteries, including those for \nelectric vehicles. 40",
+      "statement": "据估算，英国每年丢弃一次性雾化产品造成的锂损失可达10吨。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 10,
+      "unit": "吨锂/年（as much as，非精确年均值）",
+      "population": "英国被丢弃的一次性雾化产品",
+      "denominator": "不适用：年度总损失",
+      "period": "每年；基准年未载",
+      "method": "影响评估转引脚注40；本批缺该注正文及换算参数。"
+    },
+    {
+      "fact_id": "UKIA-3-067",
+      "source_id": "UKIA",
+      "locator": "L555-L556",
+      "pinpoint": "第22段",
+      "quote": "difficult to disassemble, the costs of recycling them are high and there is limited recycling \ncapacity in the UK. Caution is also required when manually disassembling them for recycling",
+      "statement": "评估称一次性产品的回收成本高。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的回收分析，脚注39所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-068",
+      "source_id": "UKIA",
+      "locator": "L564-L566",
+      "pinpoint": "第23段",
+      "quote": "lost forever when they are disposed of. There are many valuable materials inside the \nbatteries that can be reused if recycled properly, including lithium. Once recovered, the \nmaterials can be reused in other things, like electronics or to produce new batteries. It is",
+      "statement": "妥善回收电池中的锂等材料后，可用于电子设备或生产新电池。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的材料分析，脚注40所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-069",
+      "source_id": "UKIA",
+      "locator": "L566-L569",
+      "pinpoint": "第23段",
+      "quote": "It is \nestimated that as much as 10 tonnes of lithium is lost each year when disposable vapes are \nthrown away in the UK, which could be used to make other batteries, including those for \nelectric vehicles. 40",
+      "statement": "据估算，英国每年丢弃一次性雾化产品造成的锂损失可达10吨。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 10,
+      "unit": "吨锂/年（as much as，非精确年均值）",
+      "population": "英国被丢弃的一次性雾化产品",
+      "denominator": "不适用：年度总损失",
+      "period": "每年；基准年未载",
+      "method": "影响评估转引脚注40；本批缺该注正文及换算参数。"
+    },
+    {
+      "fact_id": "UKIA-3-070",
+      "source_id": "UKIA",
+      "locator": "L555-L556",
+      "pinpoint": "第22段",
+      "quote": "difficult to disassemble, the costs of recycling them are high and there is limited recycling \ncapacity in the UK. Caution is also required when manually disassembling them for recycling",
+      "statement": "评估称英国对一次性产品的回收处理能力有限。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的回收分析，脚注39所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-071",
+      "source_id": "UKIA",
+      "locator": "L564-L566",
+      "pinpoint": "第23段",
+      "quote": "lost forever when they are disposed of. There are many valuable materials inside the \nbatteries that can be reused if recycled properly, including lithium. Once recovered, the \nmaterials can be reused in other things, like electronics or to produce new batteries. It is",
+      "statement": "妥善回收电池中的锂等材料后，可用于电子设备或生产新电池。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的材料分析，脚注40所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-072",
+      "source_id": "UKIA",
+      "locator": "L566-L569",
+      "pinpoint": "第23段",
+      "quote": "It is \nestimated that as much as 10 tonnes of lithium is lost each year when disposable vapes are \nthrown away in the UK, which could be used to make other batteries, including those for \nelectric vehicles. 40",
+      "statement": "据估算，英国每年丢弃一次性雾化产品造成的锂损失可达10吨。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 10,
+      "unit": "吨锂/年（as much as，非精确年均值）",
+      "population": "英国被丢弃的一次性雾化产品",
+      "denominator": "不适用：年度总损失",
+      "period": "每年；基准年未载",
+      "method": "影响评估转引脚注40；本批缺该注正文及换算参数。"
+    },
+    {
+      "fact_id": "UKIA-3-073",
+      "source_id": "UKIA",
+      "locator": "L556-L557",
+      "pinpoint": "第22段",
+      "quote": "capacity in the UK. Caution is also required when manually disassembling them for recycling \nas puncturing the lithium battery during removal risks starting a chemical fire. 39  And so, even",
+      "statement": "手工拆解时若刺穿锂电池，有引起化学火灾的风险。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的回收分析，脚注39所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-074",
+      "source_id": "UKIA",
+      "locator": "L564-L566",
+      "pinpoint": "第23段",
+      "quote": "lost forever when they are disposed of. There are many valuable materials inside the \nbatteries that can be reused if recycled properly, including lithium. Once recovered, the \nmaterials can be reused in other things, like electronics or to produce new batteries. It is",
+      "statement": "妥善回收电池中的锂等材料后，可用于电子设备或生产新电池。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的材料分析，脚注40所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-075",
+      "source_id": "UKIA",
+      "locator": "L566-L569",
+      "pinpoint": "第23段",
+      "quote": "It is \nestimated that as much as 10 tonnes of lithium is lost each year when disposable vapes are \nthrown away in the UK, which could be used to make other batteries, including those for \nelectric vehicles. 40",
+      "statement": "据估算，英国每年丢弃一次性雾化产品造成的锂损失可达10吨。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 10,
+      "unit": "吨锂/年（as much as，非精确年均值）",
+      "population": "英国被丢弃的一次性雾化产品",
+      "denominator": "不适用：年度总损失",
+      "period": "每年；基准年未载",
+      "method": "影响评估转引脚注40；本批缺该注正文及换算参数。"
+    },
+    {
+      "fact_id": "UKIA-3-076",
+      "source_id": "UKIA",
+      "locator": "L557-L559",
+      "pinpoint": "第22段",
+      "quote": "as puncturing the lithium battery during removal risks starting a chemical fire. 39  And so, even \nif all disposable vapes were taken back to HWRCs and retailers to be recycled, the vast \nmajority of them would likely end up being sent to landfill following this. This can lead to",
+      "statement": "评估预计，即使所有一次性产品都交回HWRCs或零售商回收，绝大多数仍可能最终被送往填埋场；这不是实测填埋率。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的回收分析，脚注39所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-077",
+      "source_id": "UKIA",
+      "locator": "L564-L566",
+      "pinpoint": "第23段",
+      "quote": "lost forever when they are disposed of. There are many valuable materials inside the \nbatteries that can be reused if recycled properly, including lithium. Once recovered, the \nmaterials can be reused in other things, like electronics or to produce new batteries. It is",
+      "statement": "妥善回收电池中的锂等材料后，可用于电子设备或生产新电池。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的材料分析，脚注40所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-078",
+      "source_id": "UKIA",
+      "locator": "L566-L569",
+      "pinpoint": "第23段",
+      "quote": "It is \nestimated that as much as 10 tonnes of lithium is lost each year when disposable vapes are \nthrown away in the UK, which could be used to make other batteries, including those for \nelectric vehicles. 40",
+      "statement": "据估算，英国每年丢弃一次性雾化产品造成的锂损失可达10吨。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 10,
+      "unit": "吨锂/年（as much as，非精确年均值）",
+      "population": "英国被丢弃的一次性雾化产品",
+      "denominator": "不适用：年度总损失",
+      "period": "每年；基准年未载",
+      "method": "影响评估转引脚注40；本批缺该注正文及换算参数。"
+    },
+    {
+      "fact_id": "UKIA-3-079",
+      "source_id": "UKIA",
+      "locator": "L560-L561",
+      "pinpoint": "第22段",
+      "quote": "environmental and social disbenefits that reduce natural capital. Reusable vapes have a  \nmore modular design with removable batteries and are easier to recycle.",
+      "statement": "评估称可重复使用产品采用更模块化的设计和可拆卸电池，更容易回收。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "可重复使用雾化产品",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的回收分析，脚注39所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-080",
+      "source_id": "UKIA",
+      "locator": "L564-L566",
+      "pinpoint": "第23段",
+      "quote": "lost forever when they are disposed of. There are many valuable materials inside the \nbatteries that can be reused if recycled properly, including lithium. Once recovered, the \nmaterials can be reused in other things, like electronics or to produce new batteries. It is",
+      "statement": "妥善回收电池中的锂等材料后，可用于电子设备或生产新电池。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use",
+        "technical"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "observation",
+      "date": null,
+      "method": "影响评估的材料分析，脚注40所述；未独立核验底层材料。"
+    },
+    {
+      "fact_id": "UKIA-3-081",
+      "source_id": "UKIA",
+      "locator": "L566-L569",
+      "pinpoint": "第23段",
+      "quote": "It is \nestimated that as much as 10 tonnes of lithium is lost each year when disposable vapes are \nthrown away in the UK, which could be used to make other batteries, including those for \nelectric vehicles. 40",
+      "statement": "据估算，英国每年丢弃一次性雾化产品造成的锂损失可达10吨。",
+      "jurisdiction": "英国（UK；影响评估背景，未另列分地区结果）",
+      "product": "一次性雾化产品（disposable vapes）",
+      "family": "回收与环境",
+      "topics": [
+        "environment",
+        "single-use"
+      ],
+      "chapters": [
+        "features",
+        "outlook"
+      ],
+      "kind": "stat",
+      "date": null,
+      "value": 10,
+      "unit": "吨锂/年（as much as，非精确年均值）",
+      "population": "英国被丢弃的一次性雾化产品",
+      "denominator": "不适用：年度总损失",
+      "period": "每年；基准年未载",
+      "method": "影响评估转引脚注40；本批缺该注正文及换算参数。"
+    }
+  ],
+  "origin_id": "Defra:UKIA-2024-176",
+  "version_status": "uncertain",
+  "version_basis": "输入标识为Defra影响评估UKIA 2024/176（2024），提供快照片段L373–L570；只支持评估当时的叙述，不含版本沿革，不能确认截至2026-12-22的法规状态。",
+  "dataset_id": null,
+  "gap": "已核L373–L570：第11段前续文及第11–23段、所附脚注16–36。L373开头残句未用；第19段为章节导语。未将咨询提案当成已制定规则，亦未将青年调查当作违法销售率。脚注17、18、19、25、26同引Eunomia；30、31同引Ipsos，不分别作为独立调查。脚注37–40正文、调查底表与方法、所涉法规正式编号及历史版本、咨询后续均未取得；本批没有表40或关税数据。"
+}
