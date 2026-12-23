@@ -1,7 +1,6 @@
 .env
 
 # Local runs and Python caches
-/logs/
 /reports/
 __pycache__/
 *.py[cod]
